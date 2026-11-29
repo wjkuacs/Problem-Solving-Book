@@ -1,0 +1,33 @@
+% fig_285_1: Particle collision in uniform magnetic field
+\begin{tikzpicture}[
+  scale=1.0,
+  Bcross/.style={
+    circle, draw, thick, minimum size=4.8mm, inner sep=0pt,
+    path picture={
+      \draw[thick] (path picture bounding box.south west) -- (path picture bounding box.north east)
+                   (path picture bounding box.north west) -- (path picture bounding box.south east);
+    }
+  }
+]
+  % Uniform magnetic field symbols (into page)
+  \node[Bcross] (B1) at (-2.0, 1.2) {};
+  \node[Bcross] (B2) at ( 2.0, 1.2) {};
+  \node[Bcross] (B3) at (-2.0,-1.0) {};
+  \node[Bcross] (B4) at ( 2.0,-1.0) {};
+
+  \node[left=2pt] at (B1.west) {$\boldsymbol{B}$};
+  \node[right=2pt] at (B4.east) {$\boldsymbol{B}$};
+
+  % Incoming particles K- and p
+  \node[dot_node] (K) at (0, 1.15) {};
+  \node[right=2pt] at (K) {$\mathrm{K}^-$};
+  \node[dot_node] (p) at (0, 0.55) {};
+  \node[right=2pt] at (p) {$\mathrm{p}$};
+
+  % Outgoing trajectories in magnetic field
+  \draw[thick, ->] (-0.22,0.8) .. controls (-1.1,0.78) and (-2.1,0.38) .. (-2.95,-0.32)
+    node[dot_node, pos=0.85, label={[below right=-1pt]$\pi^+$}] {};
+
+  \draw[thick, ->] (0.22,0.8) .. controls (1.1,0.78) and (1.95,0.43) .. (2.65,-0.2);
+  \node[below left=1pt] at (2.55,-0.15) {$x$};
+\end{tikzpicture}

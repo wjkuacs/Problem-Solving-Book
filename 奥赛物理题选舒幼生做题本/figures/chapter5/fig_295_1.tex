@@ -1,0 +1,22 @@
+% 【题8】正方形面板发光
+\begin{tikzpicture}
+  % Coordinate axes
+  \draw[axis, thick] (-0.5,0) -- (5.4,0) node[right] {$x$};
+  \draw[axis, thick] (0,-0.4) -- (0,4.0) node[left] {$y$};
+  \node[below left=1pt and 1pt] at (0,0) {$O$};
+  \node[left=2pt] at (-0.1,1.95) {$S\text{ 系}$};
+
+  % Moving square ABCD
+  \draw[very thick] (1.25,1.15) rectangle (3.45,3.35);
+  \node[above left=1pt and 1pt] at (1.25,3.35) {$A$};
+  \node[below left=1pt and 1pt] at (1.25,1.15) {$B$};
+  \node[below right=1pt and 1pt] at (3.45,1.15) {$C$};
+  \node[above right=1pt and 1pt] at (3.45,3.35) {$D$};
+
+  % Edge length labels
+  \node[right=2pt] at (1.25,2.25) {$L$};
+  \node[above=2pt] at (2.35,1.15) {$(L)$};
+
+  % Velocity arrow
+  \draw[vec] (3.9,2.25) -- (4.7,2.25) node[right] {$v$};
+\end{tikzpicture}

@@ -1,0 +1,25 @@
+\begin{tikzpicture}[scale=1.0]
+  % East-West road
+  \draw[thick] (-2.6, 0) -- (2.6, 0);
+  \node[left=2pt] at (-2.6, 0) {\text{西}};
+  \node[right=2pt] at (2.6, 0) {\text{东}};
+
+  % Car B moving west with speed v
+  \draw[thick] (1.15, 0.17) rectangle (1.85, 0.52);
+  \draw[thick] (1.30, 0.085) circle (0.085);
+  \draw[thick] (1.70, 0.085) circle (0.085);
+  \node[above=2pt] at (1.50, 0.52) {$B$};
+  \draw[vec] (1.02, 0.35) -- (0.42, 0.35);
+  \node[above=2pt] at (0.72, 0.35) {$v$};
+
+  % House H at vertical distance L south of road
+  \coordinate (H) at (0, -1.8);
+  \draw[dashed, thick] (0, 0) -- (H);
+  \node[right=2pt] at (0, -0.9) {$L$};
+  \node[dot_node] at (H) {};
+  \node[right=2pt] at (H) {$H$};
+
+  % Incoming electromagnetic wave from southwest
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.55 with {\arrow{Latex}}}]
+    (-2.1, -2.75) -- (H);
+\end{tikzpicture}

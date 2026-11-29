@@ -1,0 +1,33 @@
+% fig_248_1: 会聚透镜在屏幕上形成圆斑 (点物 S, 物距 u, 透镜半径 R, 屏距 l, 亮斑半径 r)
+\begin{tikzpicture}
+  % 主光轴
+  \draw[thick] (-3.3,0) -- (2.9,0);
+
+  % 点物 S
+  \node[dot_node] (S) at (-2.55,0) {};
+  \node[above left=1pt] at (S) {$S$};
+
+  % 会聚透镜符号及半径 R 标注
+  \draw[{Latex}-{Latex}, thick] (0,-1.5) -- (0,1.5);
+  \node[right=2pt] at (0,0.70) {$R$};
+  \node[right=2pt] at (0,-0.48) {$R$};
+
+  % 屏幕与亮斑
+  \def\xs{2.1}
+  \draw[thin] (\xs,-1.65) -- (\xs,1.7);
+  \draw[line width=1.8pt] (\xs,-0.45) -- (\xs,0.45);
+  \node[right=2pt] at (\xs,1.4) {\text{屏幕}};
+  \node[right=2pt] at (\xs,0.25) {$r$};
+  \node[right=2pt] at (\xs,-0.25) {$r$};
+  \node[right=18pt] at (\xs,0) {\text{亮斑}};
+
+  % 距离 u 与 l 标注
+  \draw[thick] (-2.55,-0.65) -- (-2.55,-1.25);
+  \draw[->, >=Latex, thick] (-1.52,-0.98) -- (-2.55,-0.98);
+  \draw[->, >=Latex, thick] (-1.03,-0.98) -- (0,-0.98);
+  \node at (-1.275,-0.98) {$u$};
+
+  \draw[->, >=Latex, thick] (0.82,-0.98) -- (0,-0.98);
+  \draw[->, >=Latex, thick] (1.28,-0.98) -- (\xs,-0.98);
+  \node at (1.05,-0.98) {$l$};
+\end{tikzpicture}

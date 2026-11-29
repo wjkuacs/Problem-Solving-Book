@@ -1,0 +1,49 @@
+\begin{tikzpicture}[scale=1.0]
+  % Cross-section of prism in xy-plane, shifted vertically by y0
+  \def\yzero{0.35}
+  \def\h{1.65}
+  \def\xbase{0.72}
+  \coordinate (Apex) at (0, \yzero);
+  \coordinate (Top) at (\xbase, {\yzero+\h});
+  \coordinate (Bot) at (\xbase, {\yzero-\h});
+
+  \draw[thick] (Top) -- (Apex) -- (Bot) -- cycle;
+
+  % Angles alpha and A inside prism
+  \pgfmathsetmacro{\angTA}{atan2(-\h, -\xbase)}
+  \draw (Top) ++(-90:0.58) arc (-90:\angTA:0.58);
+  \node at ($(Top)+(-0.22, -0.88)$) {$\alpha$};
+
+  \pgfmathsetmacro{\angBA}{atan2(\h, -\xbase)}
+  \draw (Bot) ++(90:0.58) arc (90:\angBA:0.58);
+  \node at ($(Bot)+(-0.22, 0.88)$) {$\alpha$};
+
+  \pgfmathsetmacro{\angAT}{atan2(\h, \xbase)}
+  \pgfmathsetmacro{\angAB}{atan2(-\h, \xbase)}
+  \draw (Apex) ++(\angAB:0.26) arc (\angAB:\angAT:0.26);
+  \node at ($(Apex)+(0.42, 0)$) {$A$};
+
+  % Coordinate axes: x-axis along y=0, y-axis at x=2.25, z-axis (odot) at (2.25, 0)
+  \draw[vec] (\xbase, 0) -- (3.10, 0) node[below=2pt] {$x$};
+  \draw[vec] (2.25, 0) -- (2.25, 2.10) node[left=2pt] {$y$};
+  \draw[thick, fill=white] (2.25, 0) circle (0.14);
+  \node[dot_node] at (2.25, 0) {};
+  \node[below=4pt] at (2.25, 0) {$z$};
+
+  % Dimension 2h on the right of prism
+  \draw (Top) -- ++(0.85, 0);
+  \draw (Bot) -- ++(0.85, 0);
+  \draw[<->, >=Latex] ($(Top)+(0.65,0)$) -- ($(Bot)+(0.65,0)$)
+    node[midway, fill=white, inner sep=2pt] {$2h$};
+
+  % Dashed horizontal lines for y0
+  \draw[dashed, thick] (-1.30, \yzero) -- (Apex);
+  \draw[dashed, thick] (-1.30, 0) -- (\xbase, 0);
+  \draw[<->, >=Latex] (-0.95, 0) -- (-0.95, \yzero)
+    node[midway, fill=white, inner sep=1.5pt] {$y_0$};
+
+  % Non-uniform incident laser beam (denser near y = 0)
+  \foreach \y in {1.12, 0.72, 0.35, 0.14, -0.02, -0.09, -0.24, -0.58, -1.05, -1.65} {
+    \draw[vec] (-2.65, \y) -- (-1.45, \y);
+  }
+\end{tikzpicture}

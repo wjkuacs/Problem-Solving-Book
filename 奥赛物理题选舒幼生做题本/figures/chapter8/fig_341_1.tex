@@ -1,0 +1,31 @@
+\begin{tikzpicture}[scale=1.0]
+  % Isosceles right triangle prism ABC (BC vertical on the left, A on the right)
+  \coordinate (B) at (0, 3.6);
+  \coordinate (C) at (0, 0);
+  \coordinate (A) at (1.8, 1.8);
+  \draw[thick] (B) -- (A) -- (C) -- cycle;
+
+  % Vertex and refractive index labels
+  \node[above] at (B) {$B$};
+  \node[below] at (C) {$C$};
+  \node[right] at (A) {$A$};
+  \node[right] at (0.05, 1.75) {$n$};
+
+  % Right-angle mark and 90 degree label at A
+  \draw ($(A) + (-0.22, 0.22)$) -- ($(A) + (-0.44, 0)$) -- ($(A) + (-0.22, -0.22)$);
+  \node[left] at ($(A) + (-0.42, 0)$) {$90^\circ$};
+
+  % Point D on BC (BD = BC / 4)
+  \coordinate (D) at (0, 2.7);
+  \node[below left] at (D) {$D$};
+
+  % Normal incident solid ray and 30-degree oblique dashed ray
+  \draw[thick, decoration={markings, mark=at position 0.55 with {\arrow{Latex[length=2.2mm]}}}, postaction={decorate}]
+    (-1.45, 2.7) -- (D);
+  \draw[dashed, thick, -{Latex[length=2.2mm]}]
+    ($(D) + (150:1.45)$) -- (D);
+
+  % Angle 30 degrees arc
+  \draw ($(D) + (180:0.65)$) arc[start angle=180, end angle=150, radius=0.65];
+  \node[left] at ($(D) + (165:0.78)$) {$30^\circ$};
+\end{tikzpicture}

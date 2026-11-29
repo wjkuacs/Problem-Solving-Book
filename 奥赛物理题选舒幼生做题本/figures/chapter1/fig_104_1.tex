@@ -1,0 +1,49 @@
+\begin{tikzpicture}[>=Latex]
+  % Elliptical orbit rotated by 48 degrees
+  \def\alpha{48}
+  \def\a{2.30}
+  \def\b{1.92}
+  \pgfmathsetmacro{\c}{sqrt(\a*\a - \b*\b)}
+  \pgfmathsetmacro{\Rzero}{\a - \c}
+
+  \begin{scope}[rotate=\alpha]
+    % Ellipse centered at (0,0), focus M at (-c, 0), perigee Q at (-a, 0), apogee P at (a, 0)
+    \coordinate (M) at (-\c, 0);
+    \coordinate (Q) at (-\a, 0);
+    \coordinate (P) at (\a, 0);
+    \coordinate (K) at ({-\c + \Rzero}, 0); % opposite side of circle along major axis
+
+    % Elliptical orbit
+    \draw[thick] (0,0) ellipse [x radius=\a, y radius=\b];
+
+    % Circular orbit of radius R0 around M
+    \draw[thick, postaction={decorate}, decoration={
+      markings,
+      mark=at position 0.90 with {\arrow{Latex}}
+    }] (M) circle (\Rzero);
+
+    % Dashed major axis line Q-M-P
+    \draw[dashed] (Q) -- (P);
+
+    % Points M, P, and satellite m on circular orbit
+    \node[dot_node] at (M) {};
+    \node[dot_node] at (P) {};
+    \node[dot_node] (m_node) at ($(M)+(-75:\Rzero)$) {};
+
+    % Velocity arrows
+    % u_1 at Q (counterclockwise tangent -> downwards in rotated frame: -90 deg)
+    \draw[->, thick] (Q) -- ++(-90:0.90) node[below left=1pt] {$u_1$};
+    % u_2 at P (counterclockwise tangent -> upwards in rotated frame: +90 deg)
+    \draw[->, thick] (P) -- ++(90:0.90) node[above right=1pt] {$u_2$};
+    % u_0 at K (counterclockwise tangent -> +90 deg)
+    \draw[->, thick] (K) -- ++(90:0.90) node[above right=1pt] {$u_0$};
+
+    % Labels
+    \node[above left=2pt] at (M) {$M$};
+    \node[below left=2pt] at (Q) {$Q$};
+    \node[right=3pt] at (P) {$P$};
+    \node[below right=2pt] at (m_node) {$m$};
+    \node[below right=1pt] at ($(Q)!0.55!(M)$) {$R_0$};
+    \node[below right=2pt] at ($(M)!0.55!(P)$) {$R_1$};
+  \end{scope}
+\end{tikzpicture}

@@ -1,0 +1,31 @@
+% fig_121_1: 竖直放置的下端封口细长试管
+\begin{tikzpicture}[scale=1.0]
+  % 试管管壁（下端 A 封口，上端 B 开口）
+  \draw[thick] (-0.24, 5.1) -- (-0.24, 0) -- (0.24, 0) -- (0.24, 5.1);
+
+  % 水银柱上下液面（底段空气 0.85 cm，水银柱 3.40 cm，上段空气 0.85 cm）
+  \draw[thick] (-0.24, 0.85) -- (0.24, 0.85);
+  \draw[thick] (-0.24, 4.25) -- (0.24, 4.25);
+
+  % 水银柱内部短虚线纹理
+  \foreach \y in {1.02, 1.22, ..., 4.10} {
+    \draw[dashed] (-0.18, \y) -- (0.18, \y);
+  }
+  \foreach \y in {1.12, 1.32, ..., 4.00} {
+    \draw[dashed] (-0.10, \y) -- (0.20, \y);
+  }
+
+  % 上下端与大气标注
+  \node[above=4pt] at (0, 5.1) {大气};
+  \node[right=4pt] at (0.24, 5.05) {$B$};
+  \node[below=3pt] at (0, 0) {$A$};
+
+  % 左侧长度标注
+  \node[left=4pt] at (-0.24, 4.68) {$L_0$};
+  \node[left=4pt] at (-0.24, 2.55) {$L=4L_0$};
+  \node[left=4pt] at (-0.24, 0.42) {$L_0$};
+
+  % 右侧物质标注
+  \node[right=5pt, align=center] at (0.24, 2.55) {水\\银\\柱};
+  \node[right=5pt] at (0.24, 0.42) {空气};
+\end{tikzpicture}

@@ -1,0 +1,26 @@
+\begin{tikzpicture}[>=Latex]
+  % Crossroads walls (road half-width = 0.35)
+  \def\w{0.35}
+  % Top-left corner
+  \draw[thick] (-0.85, \w) -- (-\w, \w) -- (-\w, 0.95);
+  % Top-right corner
+  \draw[thick] (4.3, \w) -- (\w, \w) -- (\w, 0.95);
+  % Bottom-left corner
+  \draw[thick] (-0.85, -\w) -- (-\w, -\w) -- (-\w, -4.1);
+  % Bottom-right corner
+  \draw[thick] (4.3, -\w) -- (\w, -\w) -- (\w, -4.1);
+
+  % Origin O at intersection
+  \node[dot_node] (O) at (0, 0) {};
+  \node[above=4pt] at (O) {$O$};
+
+  % Car A on horizontal road
+  \filldraw[thick, pattern=north east lines] (2.9, -0.17) rectangle (3.38, 0.17);
+  \node[above=3pt] at (3.14, 0.17) {$A$};
+  \draw[->, thick] (3.48, 0) -- (4.25, 0) node[right=1pt] {$v_A$};
+
+  % Car B on vertical road
+  \filldraw[thick, pattern=north east lines] (-0.17, -3.1) rectangle (0.17, -2.62);
+  \node[left=3pt] at (-0.17, -2.86) {$B$};
+  \draw[->, thick] (0, -3.2) -- (0, -3.95) node[below=1pt] {$v_B$};
+\end{tikzpicture}

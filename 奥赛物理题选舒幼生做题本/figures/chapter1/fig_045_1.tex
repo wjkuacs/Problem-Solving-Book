@@ -1,0 +1,19 @@
+\begin{tikzpicture}
+  % Circular tube of mass M
+  \draw[thick] (0, 0) circle (1.65);
+  \draw[thick] (0, 0) circle (1.38);
+  \node at (-1.92, 0) {$M$};
+  % Center and vertical diameter AB
+  \node[dot_node] at (0, 0) {};
+  \draw[dashed] (0, 1.515) -- (0, -1.515);
+  % Two beads at A and B
+  \fill (0, 1.515) circle (2.2pt);
+  \fill (0, -1.515) circle (2.2pt);
+  \node at (0, 1.92) {$m$};
+  \node at (0, -1.92) {$m$};
+  \node at (-0.28, 1.12) {$A$};
+  \node at (-0.28, -1.12) {$B$};
+  % Initial velocities
+  \draw[vec] (0.08, 1.515) -- (1.18, 1.515) node[right] {$v_0$};
+  \draw[vec] (0.08, -1.515) -- (1.18, -1.515) node[right] {$v_0$};
+\end{tikzpicture}

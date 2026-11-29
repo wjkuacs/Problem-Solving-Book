@@ -1,0 +1,38 @@
+% fig_068_2: Solution diagram for falling flexible rope
+\begin{tikzpicture}[>=Latex]
+  % Ceiling
+  \draw[thick] (-0.45, 0) -- (1.85, 0);
+  \foreach \x in {-0.35, -0.15, 0.05, 0.25, 0.45, 0.65, 0.85, 1.05, 1.25, 1.45, 1.65} {
+    \draw[thin] (\x, 0) -- (\x+0.14, 0.16);
+  }
+
+  % Vertical x-axis downward
+  \draw[->, >=Latex, thick] (1.45, 0) -- (1.45, -4.45) node[right] {$x$};
+
+  % Rope U-shape: left strand at x=0, right strand at x=0.44, bend center at y=-3.45
+  \def\yC{-1.50}
+  \def\yB{-2.32}
+  \def\yBend{-3.45}
+
+  \draw[thick] (0, 0) -- (0, \yBend) arc (180:360:0.22) -- (0.44, \yB);
+
+  % Detachment cross at A
+  \node at (0, 0) {$\times$};
+  \node[below left=1pt] at (0, 0) {$A$};
+
+  % Point C and B nodes
+  \node[dot_node, label={left:$C$}] (C) at (0, \yC) {};
+  \node[dot_node, label={below right:$B$}] (B) at (0.44, \yB) {};
+
+  % Horizontal dashed lines to x-axis
+  \draw[dashed, thick] (0, \yC) -- (1.45, \yC) node[right=2pt] {$x_C = \dfrac{7}{16}L$};
+  \draw[dashed, thick] (0.44, \yB) -- (1.45, \yB) node[right=2pt] {$x_B = \dfrac{1}{2}L$};
+  \draw[dashed, thick] (0.44, \yBend) -- (1.45, \yBend) node[right=2pt] {$\dfrac{3}{4}L$};
+
+  % Velocity arrows v_C0 and v_B0
+  \draw[->, >=Latex, thick] (-0.65, -1.60) -- (-0.65, -2.25);
+  \node[below] at (-0.65, -2.25) {$v_{C0}$};
+
+  \draw[->, >=Latex, thick] (0.44, -2.85) -- (0.44, -3.40);
+  \node[right=2pt] at (0.44, -3.10) {$v_{B0}$};
+\end{tikzpicture}

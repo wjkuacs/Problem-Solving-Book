@@ -1,0 +1,38 @@
+\begin{tikzpicture}
+  % Uniform magnetic field B into the page (outside the dashed loop)
+  \node[font=\bfseries] at (-1.85,2.75) {$\boldsymbol{B}$};
+  \foreach \y in {2.5, 0.0, -2.5} {
+    \node at (-1.55,\y) {$\times$};
+  }
+  \node at (0.8,2.5) {$\times$};
+  \node at (0.8,-2.5) {$\times$};
+
+  % Outer dashed loop and inner solid loop L
+  \begin{scope}[shift={(0.75,0)}, rotate=-22]
+    \draw[thick, dashed] (0,0) ellipse (1.82 and 2.28);
+    \draw[thick] (0,0) ellipse (0.98 and 1.38);
+    % Inner CCW orientation arrow
+    \draw[-{Latex[length=2.2mm]}, thick] (-0.24,0.24) arc (150:370:0.34 and 0.50);
+    \node[below] at (0,-1.44) {$L$};
+
+    % Element dl on right side of inner loop
+    \coordinate (A1) at (0.91,-0.50);
+    \coordinate (A2) at (0.98,0.02);
+    \coordinate (B1) at (1.74,-0.65);
+    \coordinate (B2) at (1.82,-0.02);
+
+    \draw[thin] ($(A1)+(170:0.10)$) -- ($(A1)+(-10:0.10)$);
+    \draw[thin] ($(A2)+(170:0.10)$) -- ($(A2)+(-10:0.10)$);
+    \draw[-{Latex[length=2.2mm]}, thick] (A1) -- (A2);
+
+    % Displacement vectors v dt and swept area dS
+    \draw[-{Latex[length=2.0mm]}, thick] (A2) -- (B2);
+    \draw[-{Latex[length=2.0mm]}, thick] (A1) -- (B1);
+    \coordinate (Vmid) at ($(A1)!0.45!(B1)$);
+  \end{scope}
+
+  % Labels placed cleanly without overlapping curves or arrows
+  \node at (1.36,-0.15) {$\mathrm{d}\boldsymbol{l}$};
+  \node at (2.15,-0.02) {$\mathrm{d}\boldsymbol{S}$};
+  \node[below=3pt] at (Vmid) {$\boldsymbol{v}\mathrm{d}t$};
+\end{tikzpicture}

@@ -1,0 +1,35 @@
+\begin{tikzpicture}[scale=1.0]
+  % Cylinder geometry
+  \def\rx{0.35}
+  \def\ry{0.95}
+  \def\len{2.1}
+
+  % Left end cap (visible left half-ellipse)
+  \draw[thick] (-\len, \ry) arc (90:270:{\rx} and {\ry});
+
+  % Right end cap (full ellipse)
+  \draw[thick] (\len, 0) ellipse ({\rx} and {\ry});
+
+  % Top and bottom cylinder walls
+  \draw[thick] (-\len, \ry) -- (\len, \ry);
+  \draw[thick] (-\len, -\ry) -- (\len, -\ry);
+
+  % Center cross-section loop at x = 0 (upward arrow on front/left arc)
+  \draw[thick, postaction={decorate},
+    decoration={markings, mark=at position 0.50 with {\arrow{Latex}}}]
+    (0, -\ry) arc (270:90:{\rx} and {\ry});
+  \draw[thick, dashed] (0, -\ry) arc (-90:90:{\rx} and {\ry});
+
+  % x-axis (solid outside, dashed inside)
+  \draw[thick] (-3.5, 0) -- ({-\len - \rx}, 0);
+  \draw[thick, dashed] ({-\len - \rx}, 0) -- ({\len - \rx}, 0);
+  \draw[thick, ->] ({\len - \rx}, 0) -- (3.7, 0) node[right] {$x$};
+
+  % Origin O and radius R
+  \node[dot_node] (O) at (0, 0) {};
+  \node[above=2pt] at (O) {$O$};
+  \draw[thick, ->] (O) -- (0, -\ry) node[midway, right=2pt] {$R$};
+
+  % Current label
+  \node[left=3pt, fill=white, inner sep=1pt] at (-\rx, -0.05) {$I_0$};
+\end{tikzpicture}

@@ -1,0 +1,18 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\ra{0.8}
+  \def\rb{1.9}
+
+  % Concentric circles of radii a and b
+  \draw[thick] (0,0) circle (\ra);
+  \draw[thick] (0,0) circle (\rb);
+
+  % Radius arrows a and b
+  \draw[vec] (0,0) -- (-45:\ra) node[midway, above right=-1pt] {$a$};
+  \draw[vec] (0,0) -- (-135:\rb) node[midway, above left=-1pt] {$b$};
+
+  % Magnetic field label B and outward dots in annulus
+  \node at (0, 1.45) {$\boldsymbol{B}$};
+  \foreach \ang in {5, 48, 132, 178, 240, 275, 318} {
+    \fill (\ang:1.38) circle (1.6pt);
+  }
+\end{tikzpicture}

@@ -1,0 +1,41 @@
+\begin{tikzpicture}[scale=1.0]
+  % Axes
+  \draw[axis, thick] (0, 0) -- (5.2, 0) node[right] {$V$};
+  \draw[axis, thick] (0, 0) -- (0, 3.8) node[left] {$p$};
+  \node[below left] at (0, 0) {$O$};
+
+  % Key coordinates for thermodynamic cycle A -> B -> C -> D -> A
+  \coordinate (A) at (1.3, 1.25);
+  \coordinate (B) at (1.3, 2.95);
+  \coordinate (C) at (3.9, 2.50);
+  \coordinate (D) at (3.9, 1.05);
+
+  % Dashed vertical projection lines to V-axis
+  \draw[dashed] (A) -- (1.3, 0) node[below] {$V_0$};
+  \draw[dashed] (D) -- (3.9, 0) node[below] {$3V_0$};
+
+  % Cycle paths with mid-segment directional arrows
+  \begin{scope}[
+    thick,
+    decoration={markings, mark=at position 0.52 with {\arrow{Latex[length=2.3mm]}}}
+  ]
+    % A -> B (isochoric heating)
+    \draw[postaction={decorate}] (A) -- (B);
+    % B -> C (isothermal expansion at 3T_0)
+    \draw[postaction={decorate}] (B) .. controls (2.1, 2.62) and (3.0, 2.48) .. (C);
+    % C -> D (isochoric cooling)
+    \draw[postaction={decorate}] (C) -- (D);
+    % D -> A (isothermal compression at T_0)
+    \draw[postaction={decorate}] (D) .. controls (3.0, 1.00) and (2.1, 1.08) .. (A);
+  \end{scope}
+
+  % State labels
+  \node[left] at (A) {$A$};
+  \node[left] at (B) {$B$};
+  \node[right] at (C) {$C$};
+  \node[right] at (D) {$D$};
+
+  % Isotherm labels
+  \node at (2.6, 3.05) {$3T_0\text{等温线}$};
+  \node at (2.6, 0.65) {$T_0\text{等温线}$};
+\end{tikzpicture}

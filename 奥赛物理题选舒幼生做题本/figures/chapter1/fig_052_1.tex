@@ -1,0 +1,13 @@
+\begin{tikzpicture}
+  % Balls 1 and 2 connected by taut string of length 4a
+  \node[dot_node, label=above:$1$] (B1) at (0, 0) {};
+  \node[dot_node, label=above:$2$] (B2) at (4.4, 0) {};
+  \draw[very thick] (B1) -- (B2);
+  \node at (0.55, 0.28) {$a$};
+  \node at (2.75, 0.28) {$3a$};
+  % Downward velocities
+  \draw[vec] (B1) -- (0, -0.85);
+  \draw[vec] (B2) -- (4.4, -0.85);
+  % Nail below the string at distance a from ball 1
+  \node[dot_node, label=below:$\text{钉}$] at (1.1, -0.22) {};
+\end{tikzpicture}

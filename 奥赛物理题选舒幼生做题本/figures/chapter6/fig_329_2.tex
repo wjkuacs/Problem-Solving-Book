@@ -1,0 +1,48 @@
+\begin{tikzpicture}[scale=1.0, >=Latex]
+  % Five adjacent rounded cells (each width 1.40, height 1.30)
+  \def\cw{1.40}
+  \def\ch{1.30}
+  \foreach \i [count=\idx from 0] in {1, 2, 3, 4, 5} {
+    \draw[thick, rounded corners=8pt] (\idx*\cw, 0) rectangle (\idx*\cw + \cw, \ch);
+    \node[above=3pt] at (\idx*\cw + 0.5*\cw, \ch) {\i};
+  }
+
+  % Continuation dashed lines on the right of cell 5
+  \draw[dashed] (5*\cw - 0.20, \ch) -- (5*\cw + 0.75, \ch);
+  \draw[dashed] (5*\cw - 0.20, 0) -- (5*\cw + 0.75, 0);
+
+  % Horizontal dashed reference line below cells
+  \draw[dashed] (0, -0.25) -- (5*\cw + 0.75, -0.25);
+
+  % Left voltage source V0
+  \draw (-0.65, 0.45) -- (-0.65, -0.50) -- (0.70, -0.50) -- (0.70, -0.25);
+  \draw[->] (-0.65, 0.57) -- (-0.65, 0.92) -- (0.48, 0.92);
+  \draw (-0.82, 0.57) -- (-0.48, 0.57);
+  \draw[very thick] (-0.74, 0.45) -- (-0.56, 0.45);
+  \node[left=3pt] at (-0.82, 0.51) {$V_0$};
+
+  % Zigzag resistor R_A across membrane between cell 3 and cell 4 (x = 3*\cw = 4.20)
+  \draw (3.65, 0.65) -- (3.95, 0.65) -- (4.01, 0.77) -- (4.13, 0.53) -- (4.25, 0.77) -- (4.37, 0.53) -- (4.43, 0.65) -- (4.68, 0.65);
+  \node[right=1pt] at (4.68, 0.65) {$R_A$};
+
+  % Vertical zigzag resistor R_B inside cell 5 (shifted slightly left of center so label fits cleanly)
+  \def\xrb{6.12}
+  \draw (\xrb, \ch) -- (\xrb, 0.96) -- (\xrb+0.12, 0.90) -- (\xrb-0.12, 0.78) -- (\xrb+0.12, 0.66) -- (\xrb-0.12, 0.54) -- (\xrb, 0.48) -- (\xrb, 0);
+  \node[right=2pt] at (\xrb+0.10, 0.65) {$R_B$};
+
+  % Voltmeter V measuring inside cell 3 relative to dashed reference line
+  \def\xprobe{3.40}
+  \draw[->] (\xprobe, -0.82) -- (\xprobe, 0.90);
+  \draw (\xprobe, -0.82) -- (3.95, -0.82);
+  \draw (4.51, -0.82) -- (4.95, -0.82) -- (4.95, -0.25);
+  \draw (4.23, -0.82) circle (0.28);
+  \node at (4.23, -0.82) {$\text{V}$};
+
+  % Arrow at x=0 pointing to bottom-left corner of cell 1
+  \draw[->] (0, -0.85) -- (0, -0.02);
+  \draw[dashed] (0, -0.90) -- (0, -1.55) node[below=2pt] {$x=0$};
+
+  % Dimension x from x=0 to probe position in cell 3
+  \draw[dashed] (\xprobe, -0.88) -- (\xprobe, -1.55);
+  \draw[<->] (0, -1.30) -- (\xprobe, -1.30) node[midway, fill=white, inner sep=2pt] {$x$};
+\end{tikzpicture}

@@ -1,0 +1,28 @@
+\begin{tikzpicture}[scale=1.0]
+  % Wall and horizontal floor
+  \fill[wall] (-0.25, -0.25) rectangle (0, 2.0);
+  \fill[ground] (0, -0.25) rectangle (5.3, 0);
+  \draw[thick] (0, 2.0) -- (0, 0) -- (5.3, 0);
+
+  % Spring attached to wall and block
+  \draw (0, 0.6) -- (0.45, 0.6);
+  \draw[spring] (0.45, 0.6) -- (2.55, 0.6);
+  \draw (2.55, 0.6) -- (3.1, 0.6);
+  \node at (0.85, 1.05) {$R$};
+
+  % Block of mass M and width d
+  \draw[mass_box] (3.1, 0.03) rectangle (4.3, 1.25) node[midway] {$M$};
+  \draw (3.1, 1.38) -- (3.1, 1.66);
+  \draw (4.3, 1.38) -- (4.3, 1.66);
+  \node (dlab) at (3.7, 1.52) {$d$};
+  \draw[vec] (3.1, 1.52) -- (dlab.west);
+  \draw[vec] (4.3, 1.52) -- (dlab.east);
+
+  % Bullet of mass m with velocity v_0
+  \draw[thick]
+    (2.05, 0.95) .. controls (2.05, 1.07) and (2.25, 1.05) .. (2.40, 0.97)
+                 .. controls (2.44, 0.95) and (2.44, 0.95) .. (2.40, 0.93)
+                 .. controls (2.25, 0.85) and (2.05, 0.83) .. (2.05, 0.95);
+  \node at (1.90, 1.22) {$m$};
+  \draw[vec] (2.48, 0.95) -- (3.06, 0.95) node[midway, above] {$v_0$};
+\end{tikzpicture}

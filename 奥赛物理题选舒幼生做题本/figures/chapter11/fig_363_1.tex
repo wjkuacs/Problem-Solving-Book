@@ -1,0 +1,28 @@
+\begin{tikzpicture}[scale=1.0]
+  % Left parallel plate
+  \draw[thick] (0, 0) rectangle (0.28, 3.0);
+  \node[above=2pt] at (0.14, 3.0) {$3Q$};
+  \node[left=3pt] at (0, 1.5) {$S$};
+
+  % Right parallel plate
+  \draw[thick] (1.88, 0) rectangle (2.16, 3.0);
+  \node[above=2pt] at (2.02, 3.0) {$3Q$};
+  \node[left=3pt] at (1.88, 1.5) {$S$};
+
+  % Distance d between plates
+  \draw[->, >=Latex] (0.84, 0.52) -- (0.28, 0.52);
+  \draw[->, >=Latex] (1.32, 0.52) -- (1.88, 0.52);
+  \node at (1.08, 0.52) {$d$};
+
+  % Point charge (m, -q) at P
+  \draw[dashed, thick] (2.16, 1.15) -- (3.76, 1.15);
+  \node[dot_node] (P) at (3.76, 1.15) {};
+  \node[right=3pt] at (P) {$P$};
+  \node[above=3pt] at (3.42, 1.15) {$m,\ -q$};
+
+  % Distance d from right plate to P
+  \draw[thin] (3.76, 0.35) -- (3.76, 0.72);
+  \draw[->, >=Latex] (2.72, 0.52) -- (2.16, 0.52);
+  \draw[->, >=Latex] (3.20, 0.52) -- (3.76, 0.52);
+  \node at (2.96, 0.52) {$d$};
+\end{tikzpicture}

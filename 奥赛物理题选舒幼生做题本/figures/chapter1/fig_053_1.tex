@@ -1,0 +1,39 @@
+% fig_053_1: Ball moving in a horizontal circle on the smooth inner wall of an inverted cone
+\begin{tikzpicture}[>=Latex]
+  \def\phiang{23}
+  \def\Hzero{2.3}
+  \def\Htop{3.8}
+  \pgfmathsetmacro{\rzero}{\Hzero * tan(\phiang)}
+  \pgfmathsetmacro{\rtop}{\Htop * tan(\phiang)}
+
+  % Horizontal reference plane
+  \draw[dashed, thick] (-1.5, 0) -- (1.6, 0) node[right] {水平面};
+  \node[below] at (0, -0.05) {$O$};
+
+  % Vertical axis
+  \draw[dashed, thick] (0, 0) -- (0, \Htop + 0.15);
+
+  % Cone walls
+  \draw[thick] (-\rtop, \Htop) -- (0, 0) -- (\rtop, \Htop);
+
+  % Half-angle phi
+  \draw[->, thin] (0, 0.85) arc[start angle=90, end angle=90-\phiang, radius=0.85];
+  \node at (0.24, 1.08) {$\phi$};
+
+  % Horizontal circular trajectory (dashed ellipse) with arrows
+  \def\ry{0.28}
+  % Upper (back) half with leftward arrow
+  \draw[dashed, thick] (-\rzero, \Hzero) arc[start angle=180, end angle=0, x radius=\rzero, y radius=\ry];
+  \draw[->, thick] (0.22, \Hzero + \ry*0.97) -- (0.04, \Hzero + \ry);
+  \node[above right] at (0.18, \Hzero + \ry + 0.02) {$v_0$};
+
+  % Lower (front) half with rightward arrow
+  \draw[dashed, thick] (-\rzero, \Hzero) arc[start angle=180, end angle=360, x radius=\rzero, y radius=\ry];
+  \draw[->, thick] (-0.28, \Hzero - \ry*0.95) -- (-0.10, \Hzero - \ry);
+  \node[below left] at (-0.12, \Hzero - \ry - 0.02) {$v_0$};
+
+  % Height dimension H_0
+  \draw[thin] (\rzero + 0.08, \Hzero) -- (\rzero + 0.50, \Hzero);
+  \draw[<->, thin] (\rzero + 0.29, 0) -- (\rzero + 0.29, \Hzero)
+    node[midway, fill=white, inner sep=1.5pt] {$H_0$};
+\end{tikzpicture}

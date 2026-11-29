@@ -1,0 +1,44 @@
+% fig_352_1: Three moving rods 1, 2, 3 in frame S
+\begin{tikzpicture}[>=Latex]
+  % x-axis
+  \draw[axis, thick] (-0.4, 0) -- (7.8, 0) node[below] {$x$};
+  \node[below] at (0.15, -0.08) {$S\text{系}$};
+
+  % Rod dimensions
+  \def\rw{1.35}
+  \def\rh{0.36}
+  \def\ry{0.35}
+  \def\gap{1.5}
+
+  % Rod 1, 2, 3
+  \foreach \i/\x/\vel in {
+    1/0.2/{v_1 = \dfrac{2}{5}c},
+    2/3.0/{v_2 = \dfrac{3}{5}c},
+    3/5.8/{v_3 = \dfrac{4}{5}c}
+  } {
+    % Rod rectangle
+    \draw[thick] (\x, \ry) rectangle (\x+\rw, \ry+\rh);
+    \node at (\x+\rw/2, \ry+\rh/2) {$\i$};
+
+    % Proper length label (l_0) above rod
+    \node at (\x+\rw/2, \ry+\rh+0.25) {$(l_0)$};
+
+    % Left vertical line (tall) and right vertical line (short)
+    \draw[thin] (\x, \ry+\rh) -- (\x, \ry+\rh+0.95);
+    \draw[thin] (\x+\rw, \ry+\rh) -- (\x+\rw, \ry+\rh+0.55);
+
+    % Dashed line down to x-axis at P_i
+    \draw[dashed, thin] (\x+\rw, \ry) -- (\x+\rw, 0);
+    \node[below] at (\x+\rw, -0.05) {$P_{\i}$};
+
+    % Velocity arrow and label
+    \draw[->, thick] (\x+0.35, \ry+\rh+0.78) -- (\x+0.95, \ry+\rh+0.78);
+    \node[above] at (\x+0.65, \ry+\rh+0.92) {$\vel$};
+  }
+
+  % Spacing L between rod 1 and 2, and between rod 2 and 3
+  \draw[<->, thin] (0.2+\rw, \ry+\rh/2) -- (3.0, \ry+\rh/2)
+    node[midway, fill=white, inner sep=1.5pt] {$L$};
+  \draw[<->, thin] (3.0+\rw, \ry+\rh/2) -- (5.8, \ry+\rh/2)
+    node[midway, fill=white, inner sep=1.5pt] {$L$};
+\end{tikzpicture}

@@ -1,0 +1,64 @@
+% fig_349_2: Circuit with battery, resistors, switches K1, K2, and plates A, B, C, D
+\begin{tikzpicture}[>=Latex, thick]
+  % Coordinates
+  \coordinate (batt_top) at (0, 3.6);
+  \coordinate (batt_bot) at (0, 0.0);
+  \coordinate (j_top) at (1.8, 3.6);
+  \coordinate (j_mid) at (1.8, 1.8);
+  \coordinate (j_bot) at (1.8, 0.0);
+
+  % Battery on left (long thin positive top, short thick negative bottom)
+  \draw (0, 3.6) -- (0, 1.9);
+  \draw (0, 1.7) -- (0, 0.0);
+  \draw (-0.28, 1.9) -- (0.28, 1.9);
+  \draw[line width=1.6pt] (-0.14, 1.7) -- (0.14, 1.7);
+  \node[left] at (-0.25, 1.8) {$\varepsilon$};
+
+  % Top and bottom rails up to junction
+  \draw (batt_top) -- (j_top);
+  \draw (batt_bot) -- (j_bot);
+
+  % Vertical divider branch with R0 and Rx
+  \draw (j_top) -- (1.8, 3.15);
+  \draw[fill=white] (1.66, 2.35) rectangle (1.94, 3.15);
+  \node[right] at (1.96, 2.75) {$R_0$};
+  \draw (1.8, 2.35) -- (j_mid);
+
+  \draw (j_mid) -- (1.8, 1.25);
+  \draw[fill=white] (1.66, 0.45) rectangle (1.94, 1.25);
+  \node[right] at (1.96, 0.85) {$R_x$};
+  \draw (1.8, 0.45) -- (j_bot);
+
+  % Switch K1 on top wire
+  \draw (j_top) -- (2.7, 3.6);
+  \draw (2.7, 3.6) -- (3.35, 3.92);
+  \node[above] at (3.05, 3.92) {$\mathrm{K}_1$};
+  \draw (3.4, 3.6) -- (5.2, 3.6) -- (5.2, 2.86);
+
+  % Middle horizontal branch with r and switch K2
+  \draw (j_mid) -- (2.2, 1.8);
+  \draw[fill=white] (2.2, 1.66) rectangle (3.0, 1.94);
+  \node[below] at (2.6, 1.64) {$r$};
+  \draw (3.0, 1.8) -- (3.45, 1.8);
+  \draw (3.45, 1.8) -- (4.05, 2.1);
+  \node[above] at (3.75, 2.1) {$\mathrm{K}_2$};
+  \draw (4.1, 1.8) -- (5.2, 1.8);
+
+  % Four plates A, B, C, D on the right
+  \def\px{5.2}
+  \def\pw{1.6}
+  \def\ph{0.14}
+  \def\yA{2.79}
+  \def\yB{2.14}
+  \def\yC{1.46}
+  \def\yD{0.81}
+
+  \foreach \y/\lbl in {\yA/A, \yB/B, \yC/C, \yD/D} {
+    \draw[fill=white] (\px-\pw/2, \y-\ph/2) rectangle (\px+\pw/2, \y+\ph/2);
+    \node[right] at (\px+\pw/2+0.1, \y) {$\lbl$};
+  }
+
+  % Wire connecting B and C, and bottom wire to D
+  \draw (\px, \yB-\ph/2) -- (\px, \yC+\ph/2);
+  \draw (j_bot) -- (\px, 0.0) -- (\px, \yD-\ph/2);
+\end{tikzpicture}

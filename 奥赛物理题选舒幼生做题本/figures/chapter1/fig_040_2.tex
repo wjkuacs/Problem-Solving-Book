@@ -1,0 +1,65 @@
+% fig_040_2: Solution diagram for equilateral triangle kinetic energy region
+\begin{tikzpicture}
+  \coordinate (A2) at (0, 0);
+  \coordinate (A3) at (6.4, 0);
+  \coordinate (A1) at (3.2, 5.5426);
+  \coordinate (M1) at (3.2, 0);
+  \coordinate (M2) at (4.8, 2.7713);
+  \coordinate (M3) at (1.6, 2.7713);
+  \coordinate (O)  at (3.2, 1.8475);
+  \coordinate (P)  at (3.76, 3.62);
+
+  % Triangle
+  \draw[thick] (A1) -- (A2) -- (A3) -- cycle;
+
+  % Vertex labels
+  \node[above=2pt] at (A1) {$A_1$};
+  \node[below left=1pt and 1pt] at (A2) {$A_2$};
+  \node[below right=1pt and 1pt] at (A3) {$A_3$};
+
+  % Three dashed altitudes
+  \draw[dashed, semithick] (A1) -- (M1);
+  \draw[dashed, semithick] (A2) -- (M2);
+  \draw[dashed, semithick] (A3) -- (M3);
+
+  % Center O
+  \node[below left=1pt and 2pt] at (O) {$O$};
+
+  % Projections of P onto the three altitudes
+  \coordinate (Q1) at ($(A1)!(P)!(M1)$);
+  \coordinate (Q2) at ($(A2)!(P)!(M2)$);
+  \coordinate (Q3) at ($(A3)!(P)!(M3)$);
+
+  \draw[dashed, semithick] (P) -- (Q1);
+  \draw[dashed, semithick] (P) -- (Q2);
+  \draw[dashed, semithick] (P) -- (Q3);
+
+  % Right-angle marks and 90 degree labels
+  \pic[draw, angle radius=4.5pt] {right angle = O--Q1--P};
+  \pic[draw, angle radius=4.5pt] {right angle = O--Q2--P};
+  \pic[draw, angle radius=4.5pt] {right angle = O--Q3--P};
+
+  \node[left=4pt] at (Q1) {$90^\circ$};
+  \node[above=5pt] at ($(Q3) + (-0.18, 0.05)$) {$90^\circ$};
+  \node[below=5pt] at ($(Q2) + (-0.06, -0.02)$) {$90^\circ$};
+
+  % Projections of P onto the three sides
+  \coordinate (P1) at ($(A2)!(P)!(A3)$);
+  \coordinate (P2) at ($(A1)!(P)!(A3)$);
+  \coordinate (P3) at ($(A1)!(P)!(A2)$);
+
+  \draw[semithick] (P) -- (P1) node[pos=0.76, right=2pt] {$E_{\mathrm{k}1}$};
+  \draw[semithick] (P) -- (P2);
+  \node[above=2pt] at ($(P)!0.18!(P2)$) {$E_{\mathrm{k}2}$};
+  \draw[semithick] (P) -- (P3);
+  \node[above=2pt] at ($(P)!0.66!(P3)$) {$E_{\mathrm{k}3}$};
+
+  % Vector r from O to P and angle phi
+  \draw[vec] (O) -- (P) node[pos=0.52, right=1pt] {$\boldsymbol{r}$};
+  \pic[draw, angle radius=10pt] {angle = P--O--A1};
+  \node at ($(O) + (81:0.63)$) {\small$\phi$};
+
+  % Point P
+  \node[dot_node] at (P) {};
+  \node[below right=0pt and 2pt] at (P) {$P$};
+\end{tikzpicture}

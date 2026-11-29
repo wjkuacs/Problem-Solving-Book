@@ -1,0 +1,35 @@
+% fig_037_1: Narrow curved tube y = cos x in horizontal Oxy plane
+\begin{tikzpicture}
+  % Parameters: a = 0.85 cm/rad, b = 1.55 cm, half-width w = 0.095 cm
+  \def\ax{0.85}
+  \def\by{1.55}
+  \def\hw{0.095}
+
+  % Axes
+  \draw[axis, semithick] (-1.75, 0) -- (7.45, 0) node[below=3pt] {$x$};
+  \draw[axis, semithick] (0, -2.05) -- (0, 2.25) node[left=2pt] {$y$};
+
+  % Ticks on x-axis
+  \draw ({\ax*pi}, 0) -- ({\ax*pi}, 0.08);
+  \draw ({\ax*1.5*pi}, 0) -- ({\ax*1.5*pi}, 0.08);
+  \draw ({\ax*2*pi}, 0) -- ({\ax*2*pi}, 0.08);
+
+  % Tube walls (normal offset from y = cos x)
+  \draw[semithick, smooth] plot[domain=-0.52*pi:2.58*pi, samples=160]
+    ({\ax*\x + \hw*\by*sin(\x r)/sqrt(\ax*\ax + \by*\by*sin(\x r)*sin(\x r))},
+     {\by*cos(\x r) + \hw*\ax/sqrt(\ax*\ax + \by*\by*sin(\x r)*sin(\x r))});
+  \draw[semithick, smooth] plot[domain=-0.52*pi:2.58*pi, samples=160]
+    ({\ax*\x - \hw*\by*sin(\x r)/sqrt(\ax*\ax + \by*\by*sin(\x r)*sin(\x r))},
+     {\by*cos(\x r) - \hw*\ax/sqrt(\ax*\ax + \by*\by*sin(\x r)*sin(\x r))});
+
+  % Particle and initial velocity v_0
+  \node[dot_node] at (0, \by) {};
+  \draw[->, >=Latex, semithick] (0, \by) -- (0.88, \by) node[right=2pt] {$v_0$};
+
+  % Axis labels
+  \node[below left=2pt and 1pt] at (0, 0) {$O$};
+  \node[below left=3pt and 2pt] at ({\ax*0.5*pi}, 0) {$\dfrac{\pi}{2}$};
+  \node[below=3pt] at ({\ax*pi}, 0) {$\pi$};
+  \node[anchor=north] at ({\ax*1.22*pi}, -0.08) {$\dfrac{3\pi}{2}$};
+  \node[below=3pt] at ({\ax*2*pi}, 0) {$2\pi$};
+\end{tikzpicture}

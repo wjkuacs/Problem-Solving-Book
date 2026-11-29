@@ -1,0 +1,29 @@
+% 【题4】单原子分子理想气体的 x 过程与等温线 T0（p-V 图）
+\begin{tikzpicture}[scale=1.0]
+  % 坐标轴
+  \draw[axis, semithick] (-0.5, 0) -- (5.4, 0) node[right] {$V$};
+  \draw[axis, semithick] (0, -0.4) -- (0, 3.8) node[left] {$p$};
+  \node[below left] at (0,0) {$O$};
+
+  % 参数：曲线 T0 为 p = 2.1/V，x 过程向右平移 dV = 1.55
+  \def\c{2.1}
+  \def\dV{1.55}
+
+  % 等温线 T0 及箭头
+  \draw[thick, domain=0.62:3.75, samples=80, smooth] plot (\x, {\c/\x});
+  \draw[-{Latex[length=2.2mm, width=1.4mm]}, thick] (1.42, {\c/1.42}) -- (1.35, {\c/1.35});
+  \node[below left, inner sep=2pt] at (1.55, {\c/1.55 - 0.12}) {$T_0$};
+
+  % x 过程曲线及箭头（与 T0 水平相差 V0）
+  \draw[thick, domain=0.62:3.05, samples=80, smooth] plot ({\x + \dV}, {\c/\x});
+  \draw[-{Latex[length=2.2mm, width=1.4mm]}, thick] ({1.28 + \dV}, {\c/1.28}) -- ({1.21 + \dV}, {\c/1.21});
+  \node[right, inner sep=3pt] at ({0.96 + \dV}, {\c/0.96}) {$x\text{过程}$};
+
+  % 三条水平虚线表示体积差 V0
+  \foreach \y in {1.05, 1.85, 2.75} {
+    \pgfmathsetmacro{\xL}{\c/\y}
+    \pgfmathsetmacro{\xR}{\xL + \dV}
+    \draw[dashed, semithick] (\xL, \y) -- (\xR, \y)
+      node[midway, above, inner sep=2pt] {$V_0$};
+  }
+\end{tikzpicture}

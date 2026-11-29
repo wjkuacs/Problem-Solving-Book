@@ -1,0 +1,23 @@
+% 【题22】图2：Delta x - t 坐标系
+\begin{tikzpicture}[scale=0.85]
+  % 坐标轴
+  \draw[axis] (0, 0) -- (5.3, 0);
+  \draw[axis] (0, 0) -- (0, 4.3);
+  \node[below left] at (0, 0) {$0$};
+
+  % 坐标轴标签
+  \node[above left] at (5.05, 0.08) {$t/\mathrm{s}$};
+  \node[right] at (0.08, 4.15) {$\Delta x / c \cdot \mathrm{s}$};
+
+  % 横轴刻度 1..5
+  \foreach \x in {1, 2, 3, 4, 5} {
+    \draw (\x*0.85, 0) -- (\x*0.85, 0.10);
+    \node[below] at (\x*0.85, 0) {$\x$};
+  }
+
+  % 纵轴刻度 1..4
+  \foreach \y in {1, 2, 3, 4} {
+    \draw (0, \y*0.85) -- (0.10, \y*0.85);
+    \node[left] at (0, \y*0.85) {$\y$};
+  }
+\end{tikzpicture}

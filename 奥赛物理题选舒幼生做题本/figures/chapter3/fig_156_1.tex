@@ -1,0 +1,24 @@
+\begin{tikzpicture}[scale=1]
+  % Concentric cylinders
+  \draw[thick] (0,0) circle (2.0);
+  \draw[thick] (0,0) circle (0.85);
+
+  % Potential label
+  \node at (0, 1.15) {$U_0$};
+
+  % Radii arrows
+  \draw[->, >=Latex] (0,0) -- (-40:0.85);
+  \node[right=1pt] at (-40:0.95) {$r_0$};
+
+  \draw[->, >=Latex] (0,0) -- (-130:2.0);
+  \node[above left=-1pt] at (-130:1.25) {$R$};
+
+  % Grounding symbol
+  \coordinate (Gstart) at (-65:2.0);
+  \coordinate (Gcorner) at ($(Gstart) + (0.75, 0)$);
+  \coordinate (Gend) at ($(Gcorner) + (0, -0.55)$);
+  \draw (Gstart) -- (Gcorner) -- (Gend);
+  \draw[thick] ($(Gend) + (-0.28, 0)$) -- ($(Gend) + (0.28, 0)$);
+  \draw[thick] ($(Gend) + (-0.18, -0.1)$) -- ($(Gend) + (0.18, -0.1)$);
+  \draw[thick] ($(Gend) + (-0.08, -0.2)$) -- ($(Gend) + (0.08, -0.2)$);
+\end{tikzpicture}

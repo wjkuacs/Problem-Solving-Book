@@ -1,0 +1,78 @@
+\begin{tikzpicture}[scale=1.0]
+  % Shared base line and planes S (steep) and S0 (horizontal in perspective)
+  \coordinate (O_L) at (0,0);
+  \coordinate (O_R) at (4.6,0);
+  \coordinate (S_TL) at (1.45, 3.15);
+  \coordinate (S_TR) at (6.05, 3.15);
+  \coordinate (S0_BL) at (2.05, 2.55);
+  \coordinate (S0_BR) at (6.65, 2.55);
+
+  % Intersection of S right edge (O_R -- S_TR) with S0 top edge (y = 2.55)
+  \pgfmathsetmacro{\tx}{4.6 + (2.55/3.15)*1.45}
+  \coordinate (S0_top_vis) at (\tx, 2.55);
+
+  % Draw plane S0 (hidden edges dashed, visible edges solid)
+  \draw[dashed, thick] (O_L) -- (S0_BL) -- (S0_top_vis);
+  \draw[thick] (S0_top_vis) -- (S0_BR) -- (O_R);
+  \node[below left=1pt] at (S0_BR) {$S_0$};
+
+  % Draw plane S
+  \draw[thick] (O_L) -- (O_R) -- (S_TR) -- (S_TL) -- cycle;
+  \node[below left=1pt] at (S_TR) {$S$};
+
+  % Angle phi between S and S0
+  \pgfmathsetmacro{\angS}{atan2(3.15, 1.45)}
+  \pgfmathsetmacro{\angSzero}{atan2(2.55, 2.05)}
+  \draw (O_R) ++(\angSzero:1.25) arc (\angSzero:\angS:1.25);
+  \node at ($(O_R)+({0.5*(\angSzero+\angS)}:1.65)$) {$\phi$};
+
+  % Rhombus BCED inside plane S
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (1.20, 0);
+  \coordinate (D) at (3.45, 0);
+  \coordinate (C) at (2.02, 1.80);
+  \coordinate (E) at (4.27, 1.80);
+
+  \draw[thick] (B) -- (C) -- (E) -- (D);
+  \draw[thick] (B) -- (E);
+
+  % Incident beam A -> B and outgoing beam E -> F
+  \draw[vec] (A) -- (B);
+  \draw[vec] (E) -- (5.30, 1.80);
+  \node[above=2pt] at (5.20, 1.80) {$F$};
+
+  % Three parallel hatched crystal slabs parallel to BE
+  \pgfmathsetmacro{\angBE}{atan2(1.80, 3.07)}
+  % Slab at BE
+  \draw[thick, fill=white, pattern=north east lines]
+    ($(B)+({\angBE+90}:0.055)$) -- ($(E)+({\angBE+90}:0.055)$) --
+    ($(E)+({\angBE-90}:0.055)$) -- ($(B)+({\angBE-90}:0.055)$) -- cycle;
+  % Slab at C
+  \draw[thick, fill=white, pattern=north east lines]
+    ($(C)+(\angBE:-0.65)+({\angBE+90}:0.055)$) -- ($(C)+(\angBE:0.65)+({\angBE+90}:0.055)$) --
+    ($(C)+(\angBE:0.65)+({\angBE-90}:0.055)$) -- ($(C)+(\angBE:-0.65)+({\angBE-90}:0.055)$) -- cycle;
+  % Slab at D
+  \draw[thick, fill=white, pattern=north east lines]
+    ($(D)+(\angBE:-0.65)+({\angBE+90}:0.055)$) -- ($(D)+(\angBE:0.65)+({\angBE+90}:0.055)$) --
+    ($(D)+(\angBE:0.65)+({\angBE-90}:0.055)$) -- ($(D)+(\angBE:-0.65)+({\angBE-90}:0.055)$) -- cycle;
+
+  % Angle arcs theta at B
+  \pgfmathsetmacro{\angBC}{atan2(1.80, 0.82)}
+  \draw (B) ++(\angBE:0.55) arc (\angBE:\angBC:0.55);
+  \node at ($(B)+({0.5*(\angBE+\angBC)}:0.82)$) {$\theta$};
+  \draw (B) ++(0:0.72) arc (0:\angBE:0.72);
+  \node at ($(B)+({0.5*\angBE}:1.02)$) {$\theta$};
+
+  % Side length labels l
+  \node[left=2pt] at ($(B)!0.5!(C)$) {$l$};
+  \node[above=2pt] at ($(C)!0.5!(E)$) {$l$};
+  \node[right=2pt] at ($(E)!0.5!(D)$) {$l$};
+  \node[below=2pt] at ($(B)!0.5!(D)$) {$l$};
+
+  % Vertex labels
+  \node[below=2pt] at (A) {$A$};
+  \node[below=2pt] at (B) {$B$};
+  \node[below=2pt] at (D) {$D$};
+  \node[below right=2pt] at (C) {$C$};
+  \node[above left=2pt] at (E) {$E$};
+\end{tikzpicture}

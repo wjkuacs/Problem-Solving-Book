@@ -1,0 +1,37 @@
+% fig_258_2: 等腰直角棱镜反射成像光路等效图（注：原图物体长度标示处仅印有 cm）
+\begin{tikzpicture}[scale=1.0]
+  % 正方形棱镜等效轮廓（边长 2.2）
+  \draw[thick] (0, 0) -- (2.2, 0) -- (2.2, -2.2) -- cycle;
+  \draw[dashed, thick] (0, 0) -- (0, -2.2) -- (2.2, -2.2);
+
+  % 斜面反射面及阴影短线
+  \foreach \t in {0.06, 0.12, ..., 2.14} {
+    \draw (\t, -\t) -- ++(-0.10, -0.10);
+  }
+
+  % 顶点字母 P, P', Q, Q'
+  \node[above left=1pt] at (0, 0) {$P$};
+  \node[below left=1pt] at (0, -0.05) {$P'$};
+  \node[above right=1pt] at (2.2, 0) {$Q$};
+  \node[below left=1pt] at (0, -2.2) {$Q'$};
+
+  % 上方类实物箭头
+  \draw[->, thick] (0.55, 1.85) -- (1.65, 1.85);
+  \node[above=2pt] at (1.10, 1.85) {$\text{cm}$};
+  \node[right=3pt] at (1.65, 1.85) {（类实物）};
+
+  % 物距 u2 = 9cm 标注
+  \draw[->] (1.10, 1.25) -- (1.10, 1.85);
+  \draw[->] (1.10, 0.65) -- (1.10, 0);
+  \node at (1.10, 0.95) {$u_2=9\text{cm}$};
+
+  % 左侧虚像（倒立）
+  \draw[->, dashed, thick] (-2.2, -0.55) -- (-2.2, -1.65);
+  \node[left=4pt, align=center] at (-2.2, -1.10) {虚\\像};
+  \node[below=3pt] at (-2.10, -1.65) {（倒立）$v_2=9\text{cm}$};
+
+  % 像距 9cm 标注
+  \draw[->] (-1.55, -1.10) -- (-2.2, -1.10);
+  \draw[->] (-0.65, -1.10) -- (0, -1.10);
+  \node at (-1.10, -1.10) {$9\text{cm}$};
+\end{tikzpicture}

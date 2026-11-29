@@ -1,0 +1,30 @@
+\begin{tikzpicture}[scale=1.0, >=Latex]
+  % Axes
+  \draw[->] (-1.6, 0) -- (3.0, 0) node[below=2pt] {$x'$};
+  % Intermediate arrowhead labeled x on the shared horizontal axis
+  \draw[->] (1.8, 0) -- (2.2, 0) node[below=2pt] {$x$};
+
+  % y-axis (S frame)
+  \draw[->] (0, -2.0) -- (0, 2.3) node[left=2pt] {$y$};
+  % y'-axis (S' frame)
+  \draw[->] (1.2, -2.0) -- (1.2, 2.3) node[left=2pt] {$y'$};
+
+  % Frame labels
+  \node at (-0.65, 1.55) {$S\text{系}$};
+  \node at (1.95, 1.55) {$S'\text{系}$};
+
+  % Origins O and O'
+  \fill (0, 0) circle (1.6pt) node[below left=1pt] {$O$};
+  \fill (1.2, 0) circle (1.6pt) node[below left=1pt] {$O'$};
+
+  % Particles A and B on y'-axis
+  \fill (1.2, 0.45) circle (1.6pt) node[right=3pt] {$A$};
+  \fill (1.2, -0.45) circle (1.6pt) node[right=3pt] {$B$};
+
+  % Acceleration vectors a_0
+  \draw[->] (1.2, 0.72) -- (1.2, 1.35) node[midway, right=2pt] {$a_0$};
+  \draw[->] (1.2, -0.72) -- (1.2, -1.35) node[midway, right=2pt] {$a_0$};
+
+  % Relative velocity vector v of S' frame
+  \draw[->] (2.75, 0.48) -- (3.45, 0.48) node[midway, above=2pt] {$\boldsymbol{v}$};
+\end{tikzpicture}

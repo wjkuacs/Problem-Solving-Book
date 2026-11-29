@@ -1,0 +1,28 @@
+% fig_117_1: 均匀水平弹簧与滑块振动系统
+\begin{tikzpicture}[scale=1.0]
+  % 左侧墙面与地面
+  \fill[wall] (-0.25, 0) rectangle (0, 2.6);
+  \draw[thick] (0, 2.6) -- (0, 0) -- (6.2, 0);
+  \fill[ground] (0, -0.22) rectangle (5.9, 0);
+  \draw[axis] (5.9, 0) -- (6.5, 0) node[below=2pt] {$x$};
+
+  % 弹簧（两端带小段直杆）
+  \draw[thick] (0, 1.35) -- (0.45, 1.35);
+  \draw[thick, spring] (0.45, 1.35) -- (3.35, 1.35);
+  \draw[thick] (3.35, 1.35) -- (3.8, 1.35);
+  \node[above=5pt] at (1.9, 1.45) {$m,\ k$};
+
+  % 小物块 M
+  \draw[mass_box] (3.8, 0.03) rectangle (4.7, 2.15);
+  \node at (4.25, 1.09) {$M$};
+  \node[below=3pt] at (4.25, 0) {$x=0$};
+
+  % 弹簧坐标系 \xi 轴
+  \draw[axis] (0.4, 0.68) -- (3.55, 0.68);
+  \node[dot_node] (xi0) at (0.65, 0.68) {};
+  \node[dot_node] (xi)  at (1.80, 0.68) {};
+  \node[dot_node] (xil) at (2.95, 0.68) {};
+  \node[below=3pt] at (xi0) {$\xi=0$};
+  \node[below=3pt] at (xi)  {$\xi$};
+  \node[below=3pt] at (xil) {$\xi=l_0$};
+\end{tikzpicture}

@@ -1,0 +1,23 @@
+% 【题20】全反射体 S' 与光源 S
+\begin{tikzpicture}[scale=1.0]
+  % 全反射体 S'（竖直镜面及背面斜线）
+  \draw[thick] (0, -1.1) -- (0, 1.1);
+  \foreach \y in {-0.95, -0.75, ..., 1.05} {
+    \draw[thin] (0, \y) -- (-0.14, \y - 0.14);
+  }
+  \node[above] at (0, 1.20) {$S'$};
+
+  % 反射体速度箭头 v
+  \draw[vec] (0, 0) -- (1.25, 0) node[midway, above] {$\boldsymbol{v}$};
+
+  % 平行光束（三条平行线与左向大箭头）
+  \draw[semithick] (2.40, 0.09) -- (3.55, 0.09);
+  \draw[semithick] (2.31, 0) -- (3.55, 0);
+  \draw[semithick] (2.40, -0.09) -- (3.55, -0.09);
+  \draw[semithick] (2.56, 0.20) -- (2.30, 0) -- (2.56, -0.20);
+  \node at (2.95, 0.42) {光束};
+
+  % 光源 S
+  \node[dot_node] (S) at (3.72, 0) {};
+  \node[right] at (S) {$S$};
+\end{tikzpicture}

@@ -1,0 +1,24 @@
+% 【题7】水平玻璃板上的水银圆饼竖直截面
+\begin{tikzpicture}[scale=1.0]
+  \def\h{0.92}
+  \def\r{\h/2}
+  \def\a{1.25}
+
+  % 水平玻璃板
+  \draw[thick] (-2.6, 0) -- (2.6, 0);
+  \node[right, inner sep=4pt] at (2.65, 0) {水平};
+
+  % 水银截面轮廓（圆角矩形，接触角 180 度）
+  \begin{scope}
+    \clip (-\a, 0) arc (270:90:\r) -- (\a, \h) arc (90:-90:\r) -- cycle;
+    \foreach \x in {-1.55, -1.10, -0.65, 0.35, 0.80, 1.25} {
+      \draw[semithick] (\x, 0.14) -- (\x + 0.38, 0.78);
+    }
+  \end{scope}
+  \draw[thick] (-\a, 0) arc (270:90:\r) -- (\a, \h) arc (90:-90:\r) -- cycle;
+
+  % 厚度 h 及上下指示箭头
+  \node at (0, \r) {$h$};
+  \draw[->, semithick] (0, \h + 0.58) -- (0, \h);
+  \draw[->, semithick] (0, -0.58) -- (0, 0);
+\end{tikzpicture}

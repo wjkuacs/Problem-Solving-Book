@@ -1,0 +1,28 @@
+\begin{tikzpicture}[scale=1.0]
+  % Coordinate axes
+  \draw[axis] (-2.15, 0) -- (2.55, 0) node[below right=-1pt] {$x$};
+  \draw[axis] (0, -2.15) -- (0, 2.55) node[left=1pt] {$y$};
+
+  % Frame label
+  \node at (-1.75, 1.55) {$S\text{系}$};
+
+  % Circular ring
+  \draw[very thick] (0, 0) circle (1.35);
+
+  % Origin and marked points a, b, c, d
+  \node[below left=1pt] at (0, 0) {$O$};
+  \node[dot_node] at (-1.35, 0) {};
+  \node[below left=1pt] at (-1.35, 0) {$a$};
+  \node[dot_node] at (0, -1.35) {};
+  \node[below left=1pt] at (0, -1.35) {$b$};
+  \node[dot_node] at (1.35, 0) {};
+  \node[below right=1pt] at (1.35, 0) {$c$};
+  \node[dot_node] at (0, 1.35) {};
+  \node[above left=1pt] at (0, 1.35) {$d$};
+
+  % Velocity arrows v
+  \draw[->, >=Latex, thick] (1.60, 0.88) -- (2.35, 0.88)
+    node[midway, above=2pt] {$\boldsymbol{v}$};
+  \draw[->, >=Latex, thick] (1.60, -0.88) -- (2.35, -0.88)
+    node[midway, below=2pt] {$\boldsymbol{v}$};
+\end{tikzpicture}

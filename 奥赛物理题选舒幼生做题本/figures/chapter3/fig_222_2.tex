@@ -1,0 +1,65 @@
+% fig_222_2: 三端电容网络的 △—Y 变换（图3）
+\begin{tikzpicture}[
+  scale=1.0,
+  dot_small/.style={circle, fill=black, inner sep=1.1pt},
+  cap/.pic={
+    \fill[white] (-0.065, -0.22) rectangle (0.065, 0.22);
+    \draw[thick] (-0.065, -0.20) -- (-0.065, 0.20);
+    \draw[thick] ( 0.065, -0.20) -- ( 0.065, 0.20);
+  }
+]
+  \def\triR{1.05}
+  \def\lead{0.34}
+  \def\yR{1.22}
+
+  % ---------- 左侧 △ 型电容网络 ----------
+  \begin{scope}[shift={(1.45, 1.35)}]
+    \coordinate (VA) at (150:\triR);
+    \coordinate (VB) at (30:\triR);
+    \coordinate (VC) at (-90:\triR);
+    \coordinate (A)  at (150:\triR+\lead);
+    \coordinate (B)  at (30:\triR+\lead);
+    \coordinate (C)  at (-90:\triR+\lead);
+
+    \draw[thick] (VA) -- (VB) -- (VC) -- cycle;
+    \draw[thick] (VA) -- (A) (VB) -- (B) (VC) -- (C);
+    \node[dot_small] at (A) {};
+    \node[dot_small] at (B) {};
+    \node[dot_small] at (C) {};
+
+    \pic at ($(VA)!0.5!(VB)$) {cap};
+    \pic[rotate=-60] at ($(VA)!0.5!(VC)$) {cap};
+    \pic[rotate=60]  at ($(VB)!0.5!(VC)$) {cap};
+
+    \node[above left=1pt]  at (A) {$A$};
+    \node[above right=1pt] at (B) {$B$};
+    \node[below=2pt]       at (C) {$C$};
+    \node[above=6pt]       at ($(VA)!0.5!(VB)$) {$C_{AB}$};
+    \node[below left=4pt]  at ($(VA)!0.5!(VC)$) {$C_{CA}$};
+    \node[below right=4pt] at ($(VB)!0.5!(VC)$) {$C_{BC}$};
+  \end{scope}
+
+  % ---------- 右侧 Y 型电容网络 ----------
+  \begin{scope}[shift={(4.45, 1.35)}]
+    \coordinate (O) at (0, 0);
+    \coordinate (a) at (150:\yR);
+    \coordinate (b) at (30:\yR);
+    \coordinate (c) at (-90:\yR);
+
+    \draw[thick] (O) -- (a) (O) -- (b) (O) -- (c);
+    \node[dot_small] at (a) {};
+    \node[dot_small] at (b) {};
+    \node[dot_small] at (c) {};
+
+    \pic[rotate=-30] at ($(O)!0.5!(a)$) {cap};
+    \pic[rotate=30]  at ($(O)!0.5!(b)$) {cap};
+    \pic[rotate=90]  at ($(O)!0.5!(c)$) {cap};
+
+    \node[above left=1pt]  at (a) {$a$};
+    \node[above right=1pt] at (b) {$b$};
+    \node[below=2pt]       at (c) {$c$};
+    \node[below left=4pt]  at ($(O)!0.5!(a)$) {$C_a$};
+    \node[below right=4pt] at ($(O)!0.5!(b)$) {$C_b$};
+    \node[right=6pt]       at ($(O)!0.5!(c)$) {$C_c$};
+  \end{scope}
+\end{tikzpicture}

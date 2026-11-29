@@ -1,0 +1,34 @@
+% fig_253_1: 球面薄壁鱼缸与小鱼、观察者位置
+\begin{tikzpicture}[scale=1.0]
+  \def\R{2.0}
+  \def\ang{32}
+
+  % 鱼缸截面（上下平切的球形轮廓）
+  \draw[thick]
+    ({180-\ang}:\R) arc ({180-\ang}:{180+\ang}:\R)
+    -- ({-\ang}:\R) arc ({-\ang}:{\ang}:\R) -- cycle;
+
+  % 顶部直径 2R 标注（对齐球面左右最外侧）
+  \pgfmathsetmacro{\ytop}{\R*sin(\ang)}
+  \draw[thin] (-\R, \ytop+0.18) -- (-\R, \ytop+0.68);
+  \draw[thin] (\R, \ytop+0.18) -- (\R, \ytop+0.68);
+  \draw[->] (-0.38, \ytop+0.44) -- (-\R, \ytop+0.44);
+  \draw[->] (0.38, \ytop+0.44) -- (\R, \ytop+0.44);
+  \node at (0, \ytop+0.44) {$2R$};
+
+  % 鱼的位置与速度矢量
+  \node[dot_node] (fish) at (-1.85, 0) {};
+  \node[left=4pt] at (-\R, 0) {鱼};
+  \draw[->, thick] (fish) -- (-0.95, 0);
+  \node[above=2pt] at (-1.40, 0) {$v_{\text{鱼}}$};
+
+  % 球心与半径 R 矢量
+  \node[dot_node] (O) at (0, 0) {};
+  \draw[->, thick] (O) -- (\R, 0);
+  \node[above=2pt] at (1.05, 0) {$R$};
+
+  % 右侧观察者
+  \draw[dashed, thick] (\R, 0) -- (3.15, 0);
+  \node at (3.28, 0) {$\ast$};
+  \node[below=4pt] at (3.28, 0) {观察者};
+\end{tikzpicture}

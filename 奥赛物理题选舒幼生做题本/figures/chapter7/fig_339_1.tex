@@ -1,0 +1,41 @@
+\begin{tikzpicture}[scale=1.0]
+  % Frame S and Frame S' axes
+  \draw[axis, thick] (0, 0) -- (5.2, 0) node[right] {$x'$};
+  \node[below] at (4.35, -0.05) {$x$};
+  \draw[axis, thick] (0, 0) -- (0, 3.0) node[left] {$y$};
+  \node[below left] at (0, 0) {$O$};
+  \node[left] at (-0.1, 1.45) {$S\text{系}$};
+
+  % Frame S' vertical axis at O'
+  \coordinate (Op) at (1.3, 0);
+  \draw[axis, thick] (Op) -- (1.3, 3.0) node[left] {$y'$};
+  \node[below left] at (Op) {$O'$};
+  \node[left] at (1.2, 1.45) {$S'\text{系}$};
+
+  % Velocity arrow v of frame S'
+  \draw[vec] (4.35, 0.35) -- (5.15, 0.35) node[midway, above] {$v$};
+
+  % Circular ring of radius R centered at (x'=R, y'=R)
+  \def\R{1.05}
+  \coordinate (C) at (1.3 + \R, \R);
+  \draw[thick] (C) circle (\R);
+  \node[dot_node] at (C) {};
+
+  % Dashed horizontal and vertical radii/diameter
+  \draw[dashed, thick] (1.3, \R) -- (C);
+  \node[left] at (1.25, \R) {$R$};
+  \draw[dashed, thick] (1.3 + \R, 0) -- (1.3 + \R, 2*\R);
+  \node[below] at (1.3 + \R, -0.05) {$R$};
+
+  % Particles P1 and P2 near top of the ring
+  \coordinate (P1) at (1.3 + \R - 0.13, 2*\R - 0.10);
+  \coordinate (P2) at (1.3 + \R + 0.13, 2*\R - 0.10);
+  \node[dot_node] at (P1) {};
+  \node[dot_node] at (P2) {};
+  \node[below left, inner sep=1.5pt] at (P1) {$P_1$};
+  \node[below right, inner sep=1.5pt] at (P2) {$P_2$};
+
+  % Velocity arrows at top of ring (3v left, v right)
+  \draw[vec] (1.3 + \R, 2*\R) -- ++(-1.05, 0) node[midway, above] {$3v$};
+  \draw[vec] (1.3 + \R, 2*\R) -- ++(1.05, 0) node[midway, above] {$v$};
+\end{tikzpicture}

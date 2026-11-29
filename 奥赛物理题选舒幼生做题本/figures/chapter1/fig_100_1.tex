@@ -1,0 +1,21 @@
+\begin{tikzpicture}[scale=1.0]
+  % Open-top rectangular container of length L
+  \draw[thick] (0, 3.0) -- (0, 0) -- (3.6, 0) -- (3.6, 3.0);
+
+  % Equilibrium water level (height h) and tilted water surface
+  \draw[dashed, thick] (0, 1.8) -- (3.6, 1.8);
+  \draw[thick] (0, 1.25) -- (3.6, 2.35);
+
+  % Length L dimension below
+  \draw (0, -0.18) -- (0, -0.58);
+  \draw (3.6, -0.18) -- (3.6, -0.58);
+  \draw[{Latex}-{Latex}] (0, -0.38) -- (3.6, -0.38) node[midway, fill=white, inner sep=2pt] {$L$};
+
+  % Right-side height dimensions h and xi
+  \draw (3.72, 0) -- (4.22, 0);
+  \draw (3.72, 1.8) -- (4.22, 1.8);
+  \draw (3.72, 2.35) -- (4.22, 2.35);
+  \draw[{Latex}-{Latex}] (3.97, 0) -- (3.97, 1.8) node[midway, fill=white, inner sep=1.5pt] {$h$};
+  \node at (3.97, 2.075) {$\xi$};
+  \draw[vec] (3.97, 2.95) -- (3.97, 2.35);
+\end{tikzpicture}

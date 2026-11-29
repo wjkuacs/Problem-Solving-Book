@@ -1,0 +1,40 @@
+\begin{tikzpicture}[>=Latex, font=\small]
+  % Magnetic field crosses (into the page)
+  \node at (1.55, 2.70) {$\times$};
+  \node at (1.85, 0.72) {$\times$};
+  \node at (1.55, -0.75) {$\times$};
+  \node at (4.70, 2.70) {$\times$};
+  \node at (4.70, 0.72) {$\times$};
+  \node at (4.70, -0.75) {$\times$};
+
+  % Vertical channel/slot of height h on the left
+  \draw[thick] (0, 0) -- (0, 2.0);
+  \draw[thick] (0.30, 0) -- (0.30, 2.0);
+  \node[left] at (-0.05, 1.95) {$N$};
+  \node[left] at (-0.05, 0.02) {$M$};
+  \node[left] at (-0.05, 1.0) {$h$};
+
+  % Point P_1 inside channel near bottom
+  \node[dot_node] (P1) at (0.15, 0.22) {};
+  \node[right] at (0.35, 0.22) {$P_1$};
+
+  % Velocity u_1 from right wall midpoint
+  \draw[->, thick] (0.30, 1.0) -- (1.65, 1.0);
+  \node[right] at (1.70, 1.0) {$\boldsymbol{u}_1$};
+
+  % Point P_2 on the right and 2h horizontal distance indicator
+  \node[dot_node] (P2) at (3.70, 1.90) {};
+  \node[right] at (3.85, 1.90) {$P_2$};
+
+  \draw[<-, thick] (0.32, 1.90) -- (1.45, 1.90);
+  \node at (1.95, 1.90) {$2h$};
+  \draw[->, thick] (2.45, 1.90) -- (3.62, 1.90);
+
+  % Velocity u_2 at 45 degrees up-left near P_2
+  \draw[->, thick] (3.62, 2.02) -- ++(135:1.10);
+  \node[right] at (3.00, 2.68) {$\boldsymbol{u}_2$};
+
+  % 45 degree angle arc between horizontal left and u_2
+  \draw (3.18, 1.90) arc (180:135:0.44);
+  \node at (2.82, 2.14) {$45^\circ$};
+\end{tikzpicture}

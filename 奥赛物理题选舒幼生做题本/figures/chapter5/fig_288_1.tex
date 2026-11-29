@@ -1,0 +1,40 @@
+% fig_288_1: Moving train car with circuit and light signals
+\begin{tikzpicture}[scale=1.0]
+  % Train car body
+  \draw[thick] (0.3,0.45) rectangle (5.9,3.2);
+  \node[above left=0pt] at (0.25,3.1) {车厢};
+
+  % Velocity arrow of car
+  \draw[thick, ->] (6.1,1.82) -- (6.85,1.82);
+
+  % Reference frame S axis
+  \draw[thick, ->] (-0.2,0.05) -- (6.9,0.05);
+  \node[below=2pt] at (0.55,0.05) {$S$系};
+
+  % Internal DC circuit
+  % Top wire and bulb B
+  \draw[thick] (0.75,2.15) -- (0.75,2.82) -- (2.9,2.82);
+  \draw[thick] (3.3,2.82) -- (5.45,2.82) -- (5.45,2.15);
+  \draw[thick, fill=white] (3.1,2.82) circle (0.2);
+  \node[above=2pt] at (3.1,3.22) {$B$};
+
+  % Bottom wire and battery
+  \draw[thick] (0.75,1.45) -- (0.75,0.82) -- (3.02,0.82);
+  \draw[thick] (3.18,0.82) -- (5.45,0.82) -- (5.45,1.45);
+  \draw[thick] (3.02,0.6) -- (3.02,1.04);
+  \draw[very thick] (3.18,0.7) -- (3.18,0.94);
+
+  % Switches K1 and K2
+  \draw[thick] (0.75,1.45) -- (0.98,2.05);
+  \node[right=3pt] at (0.8,1.5) {$\mathrm{K}_1$};
+
+  \draw[thick] (5.45,1.45) -- (5.22,2.05);
+  \node[left=3pt] at (5.4,1.5) {$\mathrm{K}_2$};
+
+  % Point light source P and light signals
+  \node at (3.1,1.75) {$\ast$};
+  \node[above=3pt] at (3.1,1.84) {$P$};
+
+  \draw[thick, ->] (2.75,1.75) -- (1.65,1.75) node[midway, above=2pt] {光讯号};
+  \draw[thick, ->] (3.45,1.75) -- (4.55,1.75) node[midway, above=2pt] {光讯号};
+\end{tikzpicture}

@@ -1,0 +1,25 @@
+% 【题3】图1：直角三角板 ABC 初始位置（AB 靠在 y 轴上，B 与 O 重合）
+\begin{tikzpicture}[scale=1.0]
+  % 坐标轴
+  \draw[axis] (0,0) -- (2.9,0) node[right] {$x$};
+  \draw[axis] (0,0) -- (0,3.5) node[above left] {$y$};
+  \node[below left] at (0,0) {$O$};
+
+  % 三角板 ABC（角 C 为直角，BC=a，AC=b，AB=3.0，略右移以与 y 轴区分）
+  \coordinate (B) at (0.07, 0.06);
+  \coordinate (A) at (0.07, 3.06);
+  \coordinate (C) at (1.37, 2.31);
+
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+
+  % 边长与顶点标签
+  \node[left] at (-0.02, 2.95) {$A$};
+  \node[above right] at (0.38, 0.12) {$B$};
+  \node[below right] at (C) {$C$};
+  \path (A) -- (C) node[midway, above right, inner sep=2pt] {$b$};
+  \path (B) -- (C) node[midway, below right, inner sep=2pt] {$a$};
+
+  % 运动方向箭头
+  \draw[vec] (-0.22, 2.65) -- (-0.22, 1.80);
+  \draw[vec] (0.90, 0.28) -- (1.85, 0.28);
+\end{tikzpicture}

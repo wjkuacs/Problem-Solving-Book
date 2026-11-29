@@ -1,0 +1,21 @@
+% fig_284_1: Doppler velocimetry setup
+\begin{tikzpicture}[scale=1.0]
+  % Tunable laser box
+  \node[draw, thick, align=center, minimum width=2.4cm, minimum height=1.2cm] (laser) at (0,0) {波长 $\lambda$ 可变的\\激光器};
+
+  % Laser beam arrow pointing right
+  \draw[thick, ->] (laser.east) -- ++(1.05,0);
+
+  % Ion (+)
+  \node[circle, draw, thick, minimum size=5.5mm, inner sep=0pt] (ion) at (3.6,0) {$+$};
+  \node[above=3pt] at (ion.north) {激发};
+
+  % Ion velocity / counter-propagating arrow pointing left
+  \draw[thick, ->] (ion.west) -- ++(-0.85,0);
+
+  % Emitted photon arrow pointing down
+  \draw[thick, ->] (ion.south) -- ++(0,-0.9) node[midway, right=3pt] {发射的光子};
+
+  % Detector box
+  \node[draw, thick, minimum width=1.6cm, minimum height=0.75cm, below=0.9cm of ion] {探测器};
+\end{tikzpicture}

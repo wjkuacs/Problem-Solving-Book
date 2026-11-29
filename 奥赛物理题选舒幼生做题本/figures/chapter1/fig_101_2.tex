@@ -1,0 +1,31 @@
+\begin{tikzpicture}[>=Latex]
+  % Pivot at top
+  \coordinate (P) at (0, 3.8);
+  % Rod angle theta from vertical downward (say 22 degrees)
+  \def\ang{22}
+  \def\Lrod{3.4}
+  \coordinate (M) at ($(P)+(-90+\ang:\Lrod)$);
+
+  % Vertical dashed reference line
+  \draw[dashed] (P) -- ++(0, -1.9);
+
+  % Angle theta arc
+  \draw (P) ++(-90:0.75) arc (-90:-90+\ang:0.75);
+  \node at ($(P)+(-90+\ang/2:1.08)$) {$\theta$};
+
+  % Suspension rod and tension / centripetal acceleration along the rod
+  \draw[thick] (P) -- (M);
+  \draw[->, thick] (M) -- ($(M)+(90+\ang:1.85)$) node[right=2pt, pos=0.95] {$T$};
+  \draw[->, thick] (M) -- ($(M)+(90+\ang:1.05)$) node[left=2pt, pos=0.95] {$a_{\text{心}}$};
+
+  % Tangential acceleration perpendicular to rod
+  \draw[->, thick] (M) -- ($(M)+(\ang:1.45)$) node[above=2pt] {$a_{\text{切}}$};
+
+  % Mass M dot
+  \node[dot_node] (Mdot) at (M) {};
+  \node[below right=0pt and 4pt] at (M) {$M$};
+
+  % Two downward force arrows: N (left, shorter) and Mg (right, longer)
+  \draw[->, thick] ($(M)+(-0.09,-0.16)$) -- ++(0, -1.15) node[left=2pt, pos=0.9] {$N$};
+  \draw[->, thick] ($(M)+(0.09,-0.16)$) -- ++(0, -1.70) node[right=2pt, pos=0.9] {$Mg$};
+\end{tikzpicture}

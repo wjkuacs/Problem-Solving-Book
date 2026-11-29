@@ -1,0 +1,18 @@
+% 【题3】图1 隧道佯谬（S1系）
+\begin{tikzpicture}
+  % Tunnel walls
+  \draw[very thick] (0,1.0) -- (3.0,1.0);
+  \draw[very thick] (0,0) -- (3.0,0);
+  \node[left=2pt] at (0,1.0) {$A_1$};
+  \node[right=1pt] at (3.0,1.02) {$B_1$};
+  \node[below=2pt] at (1.5,0) {隧道};
+
+  % Velocity arrow entering tunnel
+  \draw[vec] (2.75,0.5) -- (2.05,0.5) node[left=2pt] {$v$};
+
+  % Train
+  \draw[very thick] (3.65,0.12) rectangle (7.25,0.88);
+  \node[above=2pt] at (5.45,0.88) {火车};
+  \node[below=2pt] at (3.80,0.12) {$A_2$};
+  \node[below=2pt] at (7.10,0.12) {$B_2$};
+\end{tikzpicture}

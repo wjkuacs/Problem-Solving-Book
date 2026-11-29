@@ -1,0 +1,31 @@
+\begin{tikzpicture}[scale=1.0]
+  % Vertical cylindrical magnet at the bottom
+  \draw[thick] (-1.65, -1.25) -- (-1.65, 0);
+  \draw[thick] (1.65, -1.25) -- (1.65, 0);
+  \draw[thick] (0, 0) ellipse (1.65 and 0.58);
+
+  % Lower part of central z-axis (from magnet top to bottom of ring)
+  \draw[thin] (0, 0) -- (0, 1.38);
+
+  % Superconducting ring (short cylindrical band)
+  \draw[thick, fill=white] (-0.52, 1.66) -- (-0.52, 1.44)
+    arc (180:360:0.52 and 0.18) -- (0.52, 1.66) -- cycle;
+  \draw[thick, fill=white] (0, 1.66) ellipse (0.52 and 0.18);
+  % Dashed arrow along the front band of the ring
+  \draw[->, >=Latex, dashed, thick]
+    ({0.52*cos(195)}, {1.55 + 0.18*sin(195)})
+    arc (195:335:0.52 and 0.18);
+
+  % Upper part of central z-axis
+  \draw[->, >=Latex, thin] (0, 1.66) -- (0, 3.05);
+  \node[left=2pt] at (0, 2.85) {$z$};
+
+  % Magnetic field lines B (left and right pairs)
+  \draw[->, >=Latex, thick] (-0.42, 0.06) .. controls (-0.52, 0.95) and (-0.90, 1.75) .. (-1.35, 2.38);
+  \draw[->, >=Latex, thick] (-0.98, 0.02) .. controls (-1.10, 0.90) and (-1.45, 1.50) .. (-1.85, 2.02);
+  \node at (-1.52, 2.42) {$\boldsymbol{B}$};
+
+  \draw[->, >=Latex, thick] (0.42, 0.06) .. controls (0.52, 0.95) and (0.90, 1.75) .. (1.35, 2.38);
+  \draw[->, >=Latex, thick] (0.98, 0.02) .. controls (1.10, 0.90) and (1.45, 1.50) .. (1.85, 2.02);
+  \node at (1.72, 2.42) {$\boldsymbol{B}$};
+\end{tikzpicture}

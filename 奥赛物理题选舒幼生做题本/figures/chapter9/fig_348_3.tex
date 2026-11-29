@@ -1,0 +1,43 @@
+\begin{tikzpicture}[scale=1.0]
+  % Centerline rectangle A(0,3.5), B1(-1.68,2.24), C(0,0), B2(1.68,1.26)
+  % Uniform tube half-width d = 0.08
+  \coordinate (Ao) at (0.016, 3.612);
+  \coordinate (B1o) at (-1.792, 2.256);
+  \coordinate (Co) at (-0.016, -0.112);
+  \coordinate (B2o) at (1.792, 1.244);
+
+  \coordinate (Ai) at (-0.016, 3.388);
+  \coordinate (B1i) at (-1.568, 2.224);
+  \coordinate (Ci) at (0.016, 0.112);
+  \coordinate (B2i) at (1.568, 1.276);
+
+  % Outer and inner rectangle walls
+  \draw[thick] (Ao) -- (B1o) -- (Co) -- (B2o) -- cycle;
+  \draw[thick] (Ai) -- (B1i) -- (Ci) -- (B2i) -- cycle;
+
+  % Vertical dashed line AC
+  \draw[dashed] (0, 3.388) -- (0, 0.112);
+
+  % Labels
+  \node[above=3pt] at (0.42, 3.68) {$A\text{（固定）}$};
+  \node[left=2pt] at (B1o) {$B_1$};
+  \node[right=2pt] at (B2o) {$B_2$};
+
+  % Bottom C and horizontal forces F
+  \node[below=1pt] at (0, -0.12) {$C$};
+  \draw[vec] (-0.28, -0.32) -- (-0.98, -0.32) node[left] {$\boldsymbol{F}$};
+  \draw[vec] (0.28, -0.32) -- (0.98, -0.32) node[right] {$\boldsymbol{F}$};
+  \node at (-1.15, -0.78) {$?$};
+  \node at (0, -0.78) {\text{（可动）}};
+  \node at (1.15, -0.78) {$?$};
+
+  % Balls 1 and 2 near A
+  \fill (-0.11, 3.42) circle (1.2pt);
+  \node[above left=2pt] at (-0.28, 3.36) {$1$};
+  \fill (0.09, 3.38) circle (1.2pt);
+  \node[above right=2pt] at (0.24, 3.24) {$2$};
+
+  % Gravity vector g
+  \draw[vec] (-0.24, 2.15) -- (-0.24, 1.45);
+  \node[left=2pt] at (-0.24, 1.8) {$\boldsymbol{g}$};
+\end{tikzpicture}

@@ -1,0 +1,19 @@
+% 【题8】灯柱顶端小灯泡爆炸碎片初速度方向
+\begin{tikzpicture}[scale=1.0]
+  % 地面
+  \fill[ground] (-2.2,-0.25) rectangle (2.2,0);
+  \draw[thick] (-2.2,0) -- (2.2,0);
+
+  % 灯柱与小灯泡
+  \draw[thick] (0,0) -- (0,2.2);
+  \node[left] at (-0.12, 0.95) {$h$};
+  \node[right, align=center] at (0.18, 0.95) {灯\\柱};
+
+  \node[draw, thick, fill=white, circle, inner sep=1.6pt] (bulb) at (0,2.26) {};
+  \node[left] at (-0.25, 2.26) {小灯泡};
+
+  % 碎片初速度箭头
+  \foreach \ang in {46, 0, -36, 134, -134} {
+    \draw[vec] ($(bulb) + (\ang:0.20)$) -- ($(bulb) + (\ang:1.05)$);
+  }
+\end{tikzpicture}

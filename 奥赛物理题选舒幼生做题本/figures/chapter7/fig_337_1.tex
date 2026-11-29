@@ -1,0 +1,32 @@
+\begin{tikzpicture}[scale=1.0]
+  % Top and bottom capacitor plates
+  \draw[thick] (-1.5, 1.85) rectangle (1.5, 2.00);
+  \draw[thick] (-1.5, -0.25) rectangle (1.5, -0.10);
+
+  % Upper dielectric slab
+  \draw[thick] (-1.5, 0.92) rectangle (1.5, 1.78);
+  \node at (-0.65, 1.35) {$\varepsilon_{\mathrm{r}1}$};
+  \node at (0.65, 1.35) {$\rho_1$};
+  \node[right] at (1.55, 1.35) {$d_1$};
+
+  % Lower dielectric slab
+  \draw[thick] (-1.5, -0.03) rectangle (1.5, 0.83);
+  \node at (-0.65, 0.40) {$\varepsilon_{\mathrm{r}2}$};
+  \node at (0.65, 0.40) {$\rho_2$};
+  \node[right] at (1.55, 0.40) {$d_2$};
+
+  % Connecting wires and terminals
+  \draw[thin] (0, 2.00) -- (0, 2.85) -- (3.05, 2.85);
+  \draw[thin] (0, -0.25) -- (0, -1.05) -- (3.05, -1.05);
+
+  \node[left] at (-0.08, 2.42) {$S$};
+  \node[left] at (-0.08, -0.65) {$S$};
+
+  \draw[thick, fill=white] (3.12, 2.85) circle (2pt);
+  \draw[thick, fill=white] (3.12, -1.05) circle (2pt);
+  \node[above] at (3.12, 2.95) {$+$};
+
+  % Voltage V double-headed arrow
+  \draw[{Latex[length=2.2mm]}-{Latex[length=2.2mm]}, thin]
+    (3.12, -0.97) -- (3.12, 2.77) node[midway, fill=white, inner sep=2.5pt] {$V$};
+\end{tikzpicture}

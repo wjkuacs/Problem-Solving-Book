@@ -1,0 +1,36 @@
+\begin{tikzpicture}[scale=1.0]
+  % Equilateral triangle ADC (angle A1 = 60 deg, angle ACD = 60 deg)
+  % Right triangle/prism ABC attached on AC (angle ACB = A2 = 30 deg, angle BCD = 90 deg)
+  \coordinate (D) at (0,0);
+  \coordinate (C) at (3.2,0);
+  \coordinate (A) at (1.6,{1.6*sqrt(3)});
+  \coordinate (B) at (3.2,3.25);
+
+  % Prism outlines
+  \draw[thick] (D) -- (C) -- (B) -- (A) -- cycle;
+  \draw[thick] (A) -- (C);
+
+  % Angle A1 at A (between AD and AC)
+  \draw (A) ++(-120:0.48) arc (-120:-60:0.48);
+  \node at ($(A)+(-90:0.78)$) {$A_1$};
+
+  % Total angle C = 90 deg (arc from CD to CB)
+  \draw (C) ++(180:0.55) arc (180:90:0.55);
+
+  % Angle A2 at C (between AC and CB)
+  \draw (C) ++(120:0.82) arc (120:90:0.82);
+  \node at ($(C)+(105:1.15)$) {$A_2$};
+
+  % Refractive indices
+  \node at (1.6, 1.05) {$n_1$};
+  \node at (2.55, 2.25) {$n_2$};
+
+  % Vertex labels
+  \node[below left=1pt] at (D) {$D$};
+  \node[below right=1pt] at (C) {$C$};
+  \node[above=1pt] at (A) {$A$};
+  \node[above right=1pt] at (B) {$B$};
+
+  % Incident ray
+  \draw[vec] (-0.65, 0.92) -- (0.72, 1.25);
+\end{tikzpicture}

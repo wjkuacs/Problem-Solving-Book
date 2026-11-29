@@ -1,0 +1,25 @@
+% 【题14】直角三角板 ABC 某瞬时位形（AC 平行于 x 轴）
+\begin{tikzpicture}[scale=1.0]
+  % 坐标轴
+  \draw[axis] (0,0) -- (3.8,0) node[right] {$x$};
+  \draw[axis] (0,0) -- (0,3.4) node[above left] {$y$};
+  \node[below left] at (0,0) {$O$};
+
+  % 三角板 ABC（AC=b=2.1, BC=a=2.7）
+  \coordinate (A) at (0, 2.7);
+  \coordinate (C) at (2.1, 2.7);
+  \coordinate (B) at (2.1, 0);
+
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+
+  % 顶点与边长标注
+  \node[above right] at (0.04, 2.74) {$A$};
+  \node[above right] at (C) {$C$};
+  \node[above right] at (B) {$B$};
+  \path (A) -- (C) node[midway, above] {$b$};
+  \path (B) -- (C) node[midway, right] {$a$};
+
+  % 速度矢量箭头
+  \draw[vec] (-0.20, 2.55) -- (-0.20, 1.65) node[midway, left] {$v_A$};
+  \draw[vec] (2.10, -0.22) -- (3.00, -0.22);
+\end{tikzpicture}

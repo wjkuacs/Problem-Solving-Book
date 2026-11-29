@@ -1,0 +1,42 @@
+\begin{tikzpicture}[scale=1.0, >=Latex]
+  % Axes
+  \draw[->] (-1.1, 0) -- (5.2, 0) node[right=2pt] {$x$};
+  \draw[->] (0, -3.0) -- (0, 1.8) node[left=2pt] {$y$};
+
+  % Frame label
+  \node at (2.5, 1.35) {$S\text{系}$};
+
+  % Key coordinates: 3/4 c*s -> 2.0, 3/2 c*s -> 4.0
+  \coordinate (O) at (0, 0);
+  \coordinate (Col) at (2.0, 0);
+  \coordinate (B) at (4.0, 0);
+  \coordinate (C) at (2.0, -2.0);
+  \coordinate (Cy) at (0, -2.0);
+
+  % Particle A at O
+  \fill (O) circle (1.8pt);
+  \node[above left=2pt] at (O) {$A$};
+  \node[below left=2pt] at (O) {$O$};
+  \draw[->] (0.15, 0.14) -- (0.85, 0.14) node[midway, above=2pt] {$0.6c$};
+
+  % Collision point (3/4 c*s, 0)
+  \fill (Col) circle (1.8pt);
+  \node[below right=2pt] at (Col) {$\dfrac{3}{4}c\cdot\text{s}$};
+
+  % Particle B at (3/2 c*s, 0)
+  \fill (B) circle (1.8pt);
+  \node[above=3pt] at (B) {$B$};
+  \node[below=3pt] at (B) {$\dfrac{3}{2}c\cdot\text{s}$};
+  \draw[->] (3.85, 0.14) -- (3.15, 0.14);
+
+  % Particle C at (3/4 c*s, -3/4 c*s)
+  \fill (C) circle (1.8pt);
+  \node[below=3pt] at (C) {$C$};
+  \draw[->] (2.0, -1.85) -- (2.0, -1.05);
+  \draw[dashed] (2.0, -1.05) -- (Col);
+
+  % Dashed horizontal projection to y-axis
+  \fill (Cy) circle (1.8pt);
+  \node[left=3pt] at (Cy) {$-\dfrac{3}{4}c\cdot\text{s}$};
+  \draw[dashed] (Cy) -- (C);
+\end{tikzpicture}

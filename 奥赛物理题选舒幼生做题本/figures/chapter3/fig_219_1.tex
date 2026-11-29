@@ -1,0 +1,33 @@
+% fig_219_1: 无限二等分三角形电阻丝网络
+\begin{tikzpicture}[scale=1.0]
+  % 等边三角形边长 L = 5.4 cm
+  \def\L{5.4}
+  \pgfmathsetmacro{\H}{\L * sqrt(3) / 2}
+
+  \coordinate (A) at (0, 0);
+  \coordinate (B) at (\L, 0);
+  \coordinate (Top) at (0.5*\L, \H);
+  \coordinate (M) at (0.5*\L, 0);
+
+  % 外轮廓与竖直中线
+  \draw[thick] (A) -- (Top) -- (B) -- cycle;
+  \draw[thick] (Top) -- (M);
+
+  % 三条水平二等分横线（距顶点比例 1/2, 1/4, 1/8）
+  \foreach \f in {0.5, 0.25, 0.125} {
+    \draw[thick] ($(Top)!\f!(A)$) -- ($(Top)!\f!(B)$);
+  }
+
+  % 顶端两侧表示无限二等分的省略黑点
+  \foreach \dx/\dy in {-0.08/0.19, -0.14/0.32, -0.06/0.32} {
+    \fill ($(Top) + (\dx, -\dy)$) circle (0.7pt);
+    \fill ($(Top) + (-\dx, -\dy)$) circle (0.7pt);
+  }
+
+  % 字母标注
+  \node[below left=1pt]  at (A) {$A$};
+  \node[below right=1pt] at (B) {$B$};
+  \node[below=2pt]       at (M) {$a$};
+  \node[left=2pt]  at ($(Top)!0.5!(A)$) {$a$};
+  \node[right=2pt] at ($(Top)!0.5!(B)$) {$a$};
+\end{tikzpicture}

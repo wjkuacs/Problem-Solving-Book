@@ -1,0 +1,36 @@
+\begin{tikzpicture}[scale=1.0]
+  % Smooth horizontal ground with hatching
+  \fill[ground] (-0.65, -0.22) rectangle (6.15, 0);
+  \draw[thick] (-0.65, 0) -- (6.15, 0);
+
+  % U-shaped trough AB of mass m
+  \draw[thick, fill=white]
+    (0, 0) -- (5.55, 0) -- (5.55, 1.75) -- (5.39, 1.75) -- (5.39, 0.16)
+    -- (0.16, 0.16) -- (0.16, 1.75) -- (0, 1.75) -- cycle;
+  \node[above=2pt] at (0.08, 1.75) {$A$};
+  \node[above=2pt] at (5.47, 1.75) {$B$};
+  \node[left=3pt] at (0, 0.88) {$m$};
+
+  % Flat plate of mass m and length 3l inside trough
+  \draw[thick, fill=white] (1.66, 0.16) rectangle (4.66, 0.56);
+  \node at (3.16, 0.36) {$m \quad 3l$};
+
+  % Vertical baffle at left end of the plate
+  \draw[thick] (1.66, 0.56) -- (1.66, 1.45);
+
+  % Dimension l_x between inner wall A and baffle
+  \draw[->, >=Latex] (0.68, 0.88) -- (0.16, 0.88);
+  \draw[->, >=Latex] (1.14, 0.88) -- (1.66, 0.88);
+  \node at (0.91, 0.88) {$l_x$};
+
+  % Spring (stiffness k, free length 2l)
+  \draw[thick, decorate, decoration={coil, aspect=0.45, segment length=3.0mm, amplitude=1.4mm, pre length=1.5mm, post length=1.5mm}]
+    (1.72, 0.88) -- (3.62, 0.88);
+  \node[above=5pt] at (2.67, 0.90) {$k,\ 2l$};
+
+  % Small block m moving left with velocity v_0
+  \draw[thick, fill=white] (4.12, 0.56) rectangle (4.58, 1.00);
+  \node[above=2pt] at (4.35, 1.00) {$m$};
+  \draw[->, >=Latex, thick] (4.06, 0.80) -- (3.66, 0.80);
+  \node[above=2pt] at (3.86, 0.82) {$v_0$};
+\end{tikzpicture}

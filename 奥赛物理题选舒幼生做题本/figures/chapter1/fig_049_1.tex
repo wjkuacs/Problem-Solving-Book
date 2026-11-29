@@ -1,0 +1,26 @@
+\begin{tikzpicture}
+  % Four identical spheres
+  \draw[thick] (-2.5, 0) circle (0.65);
+  \node[dot_node] (C1) at (-2.5, 0) {};
+  \node at (-2.5, 0.90) {$1$};
+
+  \draw[thick] (0, 0.65) circle (0.65);
+  \node[dot_node] (C2) at (0, 0.65) {};
+  \node at (0, 1.55) {$2$};
+
+  \draw[thick] (0, -0.65) circle (0.65);
+  \node[dot_node] (C3) at (0, -0.65) {};
+  \node at (0, -1.55) {$3$};
+
+  \draw[thick] (1.22, 0) circle (0.65);
+  \node[dot_node] (C4) at (1.22, 0) {};
+  \node at (1.22, 0.90) {$4$};
+
+  % Centerlines
+  \draw[dashed] (C1) -- (C4);
+  \draw[dashed] (C2) -- (C3);
+
+  % Initial velocity of sphere 1
+  \draw[vec] (-1.62, 0) -- (-0.95, 0);
+  \node at (-1.28, 0.28) {$v_0$};
+\end{tikzpicture}

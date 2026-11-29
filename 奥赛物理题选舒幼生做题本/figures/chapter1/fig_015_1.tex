@@ -1,0 +1,37 @@
+% 【题15】R 圆的渐开线
+\begin{tikzpicture}[scale=1.0]
+  \def\R{1.35}
+  \def\ang{128} % 展开角 theta（度数）
+  \pgfmathsetmacro{\thrad}{\ang*pi/180}
+
+  % 圆心与圆环
+  \coordinate (O) at (0,0);
+  \draw[thick] (O) circle (\R);
+
+  % 垂直虚线半径 R（带箭头）
+  \draw[dashed, ->, >=Latex] (O) -- (0,\R) node[midway, left] {$R$};
+
+  % 切点 M（从 +y 顺时针转过 ang 度，即极角 90 - ang）
+  \coordinate (M) at ({90-\ang}:\R);
+  \draw (O) -- (M);
+  \node[below right] at (M) {$M$};
+
+  % 角度 theta 弧线
+  \draw (90:0.45) arc (90:{90-\ang}:0.45);
+  \node at ({90-\ang/2}:0.70) {$\theta$};
+
+  % 圆的渐开线轨迹（虚线）
+  \draw[dashed, thick, domain=0:\thrad, samples=70]
+    plot ({\R*(sin(deg(\x)) - \x*cos(deg(\x)))},
+          {\R*(cos(deg(\x)) + \x*sin(deg(\x)))});
+
+  % 端点 P 与切线绳段 PM
+  \coordinate (P) at ({\R*(sin(\ang) - \thrad*cos(\ang))},
+                      {\R*(cos(\ang) + \thrad*sin(\ang))});
+  \draw (M) -- (P);
+  \node[dot_node] at (P) {};
+  \node[above] at ($(P) + (0, 0.08)$) {$P$};
+
+  % P 端速度箭头（垂直于 PM，即沿 OM 方向）
+  \draw[vec] (P) -- ($(P) + ({90-\ang}:0.78)$);
+\end{tikzpicture}

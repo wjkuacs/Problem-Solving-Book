@@ -1,0 +1,31 @@
+\begin{tikzpicture}
+  % Medium slab with wavy sides
+  \draw[thick] (-2.2,0) -- (2.6,0);
+  \draw[thick] (-2.2,-1.55) -- (2.6,-1.55);
+  \draw[thick] (-2.2,0) .. controls (-2.34,-0.5) and (-2.06,-1.05) .. (-2.2,-1.55);
+  \draw[thick] (2.6,0) .. controls (2.74,-0.5) and (2.46,-1.05) .. (2.6,-1.55);
+
+  % Labels for media
+  \node at (0.2,-0.78) {介质};
+  \node at (2.0,1.0) {真空};
+
+  % Normal line
+  \draw[dashed] (0,0) -- (0,1.65);
+
+  % Incident ray (37 deg from normal) and reflected ray (51 deg from normal)
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.5 with {\arrow{Latex}}}]
+    (-1.45,1.92) -- (0,0);
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.55 with {\arrow{Latex}}}]
+    (0,0) -- (2.05,1.66);
+
+  % Angle arcs and labels
+  \draw (0,0.72) arc[start angle=90, end angle=127, radius=0.72];
+  \node at (108.5:1.0) {$\theta_i$};
+
+  \draw (0,0.48) arc[start angle=90, end angle=39, radius=0.48];
+  \node at (64.5:0.78) {$\theta_r$};
+
+  % Downward velocity arrow u
+  \draw[->, thick] (0.35,-1.85) -- (0.35,-2.95);
+  \node[left=2pt] at (0.35,-2.4) {$u$};
+\end{tikzpicture}

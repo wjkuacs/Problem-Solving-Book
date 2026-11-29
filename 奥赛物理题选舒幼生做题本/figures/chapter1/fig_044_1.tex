@@ -1,0 +1,10 @@
+\begin{tikzpicture}
+  % Vertical rod (solid outside, dashed through and between beads)
+  \draw[thick] (0, 4.55) -- (0, 3.96);
+  \draw[dashed, thick] (0, 3.96) -- (0, -0.36);
+  \draw[thick] (0, -0.36) -- (0, -0.95);
+  % Five identical beads
+  \foreach \y in {0, 0.9, 1.8, 2.7, 3.6} {
+    \draw[thick] (0, \y) circle (0.36);
+  }
+\end{tikzpicture}

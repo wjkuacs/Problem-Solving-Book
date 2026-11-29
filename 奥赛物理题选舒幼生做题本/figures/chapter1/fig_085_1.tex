@@ -1,0 +1,48 @@
+\begin{tikzpicture}[scale=1.0]
+  % Left diagram
+  \draw[thick] (0, 1.5) -- (2.0, 1.5);
+  \node[left=2pt] at (0, 1.5) {$A$};
+  \node[right=2pt] at (2.0, 1.5) {$B$};
+  \draw[dashed] (2.0, 1.5) -- (2.0, 0.72);
+  \draw[vec] (2.0, 0) -- (2.0, 0.72);
+  \node[dot_node] at (2.0, 0) {};
+  \node[right=2pt] at (2.0, 0) {$P$};
+
+  % Middle diagram
+  \begin{scope}[xshift=3.7cm]
+    \draw[thick] (0, 1.5) -- (2.2, 1.5);
+    \node[left=2pt] at (0, 1.5) {$A$};
+    \node[right=2pt] at (2.2, 1.5) {$B$};
+    \node[dot_node] (C1) at (1.1, 1.5) {};
+    \node[above=2pt] at (C1) {$M$};
+    \node[below=2pt] at (C1) {$C$};
+    \node[below=2pt] at (0.55, 1.5) {$L$};
+    \node[below=2pt] at (1.65, 1.5) {$L$};
+
+    \draw[dashed] (2.2, 1.5) -- (2.2, 0.72);
+    \draw[vec] (2.2, 0) -- (2.2, 0.72) node[right=2pt] {$v_0$};
+    \node[dot_node] (P1) at (2.2, 0) {};
+    \node[left=2pt] at (P1) {$m$};
+    \node[right=2pt] at (P1) {$P$};
+  \end{scope}
+
+  % Right diagram
+  \begin{scope}[xshift=7.7cm]
+    \draw[thick] (0, 1.0) -- (2.2, 1.0);
+    \node[left=2pt] at (0, 1.0) {$A$};
+    \node[above=2pt] at (2.22, 1.0) {$B$};
+    \node[below=2pt] at (1.1, 1.0) {$C$};
+
+    % Velocity v_C
+    \draw[vec] (1.1, 1.15) -- (1.1, 1.95) node[midway, left=2pt] {$v_C$};
+
+    % Rotation arrows omega (counterclockwise)
+    \draw[vec] (1.82, 1.08) arc[start angle=-15, end angle=35, radius=1.1] node[above=1pt] {$\omega$};
+    \draw[vec] (0.28, 0.92) arc[start angle=165, end angle=215, radius=1.1] node[right=2pt] {$\omega$};
+
+    % Ball P and velocity v
+    \node[dot_node] (P2) at (2.2, 0.78) {};
+    \node[below=2pt] at (P2) {$P$};
+    \draw[vec] (2.68, 0.65) -- (2.68, 1.45) node[midway, right=2pt] {$v$};
+  \end{scope}
+\end{tikzpicture}

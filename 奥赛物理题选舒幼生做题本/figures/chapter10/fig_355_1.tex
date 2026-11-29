@@ -1,0 +1,29 @@
+% fig_355_1: Amber sphere of radius R, refractive index n, bug P at distance r from O
+\begin{tikzpicture}[>=Latex]
+  \def\R{1.9}
+  \coordinate (O) at (0, 0);
+  \coordinate (P) at (-0.95, 0);
+  \coordinate (B) at (-\R, 0);
+  \coordinate (A) at (\R, 0);
+
+  % Sphere outline
+  \draw[thick] (O) circle (\R);
+
+  % Diameter AB
+  \draw[dashed, thick] (B) -- (A);
+  \node[left] at (B) {$B$};
+  \node[right] at (A) {$A$};
+
+  % Center O and point P
+  \node[dot_node] at (O) {};
+  \node[above] at (0, 0.08) {$O$};
+  \node[dot_node] at (P) {};
+  \node[above] at (-0.95, 0.08) {$P$};
+  \node[below] at (-0.48, -0.05) {$r$};
+
+  % Radius R arrow
+  \draw[->, thick] (O) -- (42:\R) node[midway, above left] {$R$};
+
+  % Refractive index n
+  \node at (0, -0.95) {$n$};
+\end{tikzpicture}

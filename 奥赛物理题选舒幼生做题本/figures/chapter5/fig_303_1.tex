@@ -1,0 +1,24 @@
+% 【题16】惯性系 S 与 S' 及质点 P_1, P_2
+\begin{tikzpicture}[scale=1.0]
+  % S 系坐标轴
+  \draw[axis] (0, 0) -- (0, 2.5) node[left] {$y$};
+  \draw[axis] (0, 0) -- (4.0, 0) node[below] {$x$};
+  \node[below] at (0, 0) {$O$};
+  \node at (-0.55, 1.45) {$S\text{ 系}$};
+
+  % S' 系坐标轴（x' 与 x 共线向右延伸）
+  \draw[axis] (1.2, 0) -- (1.2, 2.5) node[left] {$y'$};
+  \draw[axis] (4.0, 0) -- (5.1, 0) node[below] {$x'$};
+  \node[dot_node] (Op) at (1.2, 0) {};
+  \node[below] at (Op) {$O'$};
+  \node[above right=2pt] at (Op) {$P_1$};
+  \node at (1.80, 1.45) {$S'\text{ 系}$};
+
+  % 质点 P_2
+  \node[dot_node] (P2) at (3.25, 0) {};
+  \node[above=2pt] at (P2) {$P_2$};
+  \node[below=2pt] at (2.85, 0) {$x'_{20}=L_0$};
+
+  % 相对速度箭头 v
+  \draw[vec] (4.45, 0.45) -- (5.15, 0.45) node[midway, above] {$v$};
+\end{tikzpicture}

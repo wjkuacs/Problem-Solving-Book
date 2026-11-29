@@ -1,0 +1,32 @@
+% fig_222_3: 等边三角形电阻网络（图4）
+\begin{tikzpicture}[scale=1.0]
+  % 单位网格边长 s = 0.70 cm，总边长 9s = 6.30 cm
+  \def\s{0.70}
+  \pgfmathsetmacro{\sx}{0.5*\s}
+  \pgfmathsetmacro{\sy}{\s*sqrt(3)/2}
+
+  % 绘制6个3x3子三角形网格（原点以网格坐标 (i, j) 表示）
+  \foreach \i/\j in {0/0, 3/0, 6/0, 0/3, 3/3, 0/6} {
+    \begin{scope}[shift={({(\i + 0.5*\j)*\s}, {\j*\sy})}]
+      % 水平线段（含底边）
+      \foreach \v in {0, 1, 2} {
+        \pgfmathsetmacro{\umax}{3 - \v}
+        \draw[thick] (\v*\sx, \v*\sy) -- (\umax*\s + \v*\sx, \v*\sy);
+      }
+      % 左斜线段（60度方向）
+      \foreach \u in {0, 1, 2} {
+        \pgfmathsetmacro{\vmax}{3 - \u}
+        \draw[thick] (\u*\s, 0) -- (\u*\s + \vmax*\sx, \vmax*\sy);
+      }
+      % 右斜线段（120度方向）
+      \foreach \k in {1, 2, 3} {
+        \draw[thick] (\k*\s, 0) -- (\k*\sx, \k*\sy);
+      }
+    \end{scope}
+  }
+
+  % 顶点标注 A, B, C
+  \node[above=2pt]       at (4.5*\s, 9*\sy) {$A$};
+  \node[below left=1pt]  at (0, 0)          {$B$};
+  \node[below right=1pt] at (9*\s, 0)       {$C$};
+\end{tikzpicture}

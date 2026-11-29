@@ -1,0 +1,43 @@
+\begin{tikzpicture}[scale=1.0, >=Latex]
+  % Ellipse semi-axes: a = 2.8, b = 1.65, focus c = 0.75
+  \def\a{2.8}
+  \def\b{1.65}
+  \def\c{0.75}
+
+  % Axes
+  \draw (-3.4, 0) -- (3.4, 0);
+  \draw (0, -2.1) -- (0, 2.1);
+
+  % Orbit ellipse
+  \draw[thick] (0, 0) ellipse (\a cm and \b cm);
+
+  % Key points D, E, F, G, P, Earth
+  \coordinate (D) at (-\a, 0);
+  \coordinate (F) at (\a, 0);
+  \coordinate (E) at (0, \b);
+  \coordinate (G) at (0, -\b);
+  \coordinate (P) at ({-\a*cos(38)}, {\b*sin(38)});
+  \coordinate (Earth) at (\c, 0);
+
+  \fill (D) circle (1.8pt) node[above left=1pt] {$D$};
+  \fill (F) circle (1.8pt) node[below right=1pt] {$F$};
+  \fill (E) circle (1.8pt) node[above right=1pt] {$E$};
+  \fill (G) circle (1.8pt) node[below right=1pt] {$G$};
+  \fill (P) circle (1.8pt) node[above left=1pt] {$P$};
+  \fill (Earth) circle (2.0pt);
+  \node[below=3pt] at (Earth) {地球};
+
+  % Dimension A (from D to vertical axis)
+  \draw[thin] (-\a, -0.18) -- (-\a, -0.78);
+  \draw[<->] (-\a, -0.58) -- (0, -0.58) node[midway, fill=white, inner sep=2pt] {$A$};
+
+  % Dimension B (from horizontal axis to E)
+  \draw[thin] (-0.18, \b) -- (-0.90, \b);
+  \draw[<->] (-0.70, 0) -- (-0.70, \b) node[midway, fill=white, inner sep=2pt] {$B$};
+
+  % Dimension C (between vertical axis and Earth)
+  \draw[thin] (\c, 0.16) -- (\c, 0.56);
+  \draw[->] (-0.42, 0.40) -- (0, 0.40);
+  \draw[->] (\c+0.42, 0.40) -- (\c, 0.40);
+  \node at (0.375, 0.42) {$C$};
+\end{tikzpicture}

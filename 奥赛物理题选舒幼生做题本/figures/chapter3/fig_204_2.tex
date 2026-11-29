@@ -1,0 +1,38 @@
+\begin{tikzpicture}
+  % Left and right rail extensions
+  \draw[thick] (-2.3,1.15) -- (-0.12,1.15);
+  \draw[thick] (0.12,1.15) -- (2.3,1.15);
+  \draw[thick] (-2.3,-1.15) -- (-0.55,-1.15);
+  \draw[thick] (-0.41,-1.15) -- (0.15,-1.15);
+  \draw[thick] (0.75,-1.15) -- (2.3,-1.15);
+
+  % Top horizontal capacitor C'
+  \draw[very thick] (-0.12,0.92) -- (-0.12,1.38);
+  \draw[very thick] (0.12,0.92) -- (0.12,1.38);
+  \node[below=2pt] at (0,0.92) {$C'$};
+
+  % Left vertical branch with capacitor C
+  \draw[thick] (-1.5,1.15) -- (-1.5,0.11);
+  \draw[thick] (-1.5,-1.15) -- (-1.5,-0.11);
+  \draw[very thick] (-1.74,0.11) -- (-1.26,0.11);
+  \draw[very thick] (-1.74,-0.11) -- (-1.26,-0.11);
+  \node[left=3pt] at (-1.70,0.15) {$C$};
+
+  % Right vertical branch with capacitor C
+  \draw[thick] (1.5,1.15) -- (1.5,0.11);
+  \draw[thick] (1.5,-1.15) -- (1.5,-0.11);
+  \draw[very thick] (1.26,0.11) -- (1.74,0.11);
+  \draw[very thick] (1.26,-0.11) -- (1.74,-0.11);
+  \node[right=3pt] at (1.70,0.15) {$C$};
+
+  % Bottom battery epsilon'
+  \draw[thick] (-0.55,-1.40) -- (-0.55,-0.90);
+  \draw[very thick] (-0.41,-1.27) -- (-0.41,-1.03);
+  \node[below=2pt] at (-0.48,-1.38) {$\varepsilon'$};
+
+  % Bottom open switch K
+  \draw[thick] (0.21,-1.15) -- (0.70,-0.90);
+  \draw[thick, fill=white] (0.15,-1.15) circle (0.065);
+  \draw[thick, fill=white] (0.75,-1.15) circle (0.065);
+  \node[above] at (0.45,-0.85) {$\mathrm{K}$};
+\end{tikzpicture}

@@ -1,0 +1,47 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\R{1.05}
+  % Left ceiling at y = 0, right ceiling at y = R, step at x = 0
+  \draw[thick] (-2.1*\R, 0) -- (0, 0) -- (0, \R) -- (2.1*\R, \R);
+  \fill[wall] (-2.1*\R, 0) rectangle (0, 0.22);
+  \fill[wall] (0, \R) rectangle (2.1*\R, \R+0.22);
+
+  % Vertical dashed continuation below step
+  \draw[dashed] (0, 0) -- (0, -1.05*\R);
+
+  % Dimension R for ceiling height difference
+  \draw[thin] (0.12, 0) -- (0.52, 0);
+  \draw[vec] (0.35, -0.45) -- (0.35, 0);
+  \draw[vec] (0.35, \R+0.45) -- (0.35, \R);
+  \node at (0.35, 0.5*\R) {$R$};
+
+  % Right pendulum: pivot at x = 1.05*R, y = R
+  \coordinate (P2) at (1.05*\R, \R);
+  \coordinate (Top2) at (1.05*\R, -\R);
+  \coordinate (C2) at (1.05*\R, -2*\R);
+  \draw[thick] (P2) -- (Top2);
+  \draw[dashed] (Top2) -- (C2);
+  \draw[thick] (C2) circle (\R);
+  \draw[vec] (C2) -- ++(-45:\R) node[midway, below left=0pt] {$R$};
+  \node[above right=1pt and 2pt] at (C2) {$m_2$};
+
+  % Dimension 2R on the right
+  \draw[thin] (1.65*\R, -\R) -- (2.05*\R, -\R);
+  \draw[vec] (1.85*\R, 0.35*\R) -- (1.85*\R, \R);
+  \draw[vec] (1.85*\R, -0.35*\R) -- (1.85*\R, -\R);
+  \node at (1.85*\R, 0) {$2R$};
+
+  % Left pendulum: pivot at x = -0.9*R, y = 0, rod tilted 28 deg from vertical
+  \def\ang{28}
+  \coordinate (P1) at (-0.9*\R, 0);
+  \coordinate (Rim1) at ($(P1) + ({-\R*sin(\ang)}, {-\R*cos(\ang)})$);
+  \coordinate (C1) at ($(P1) + ({-2*\R*sin(\ang)}, {-2*\R*cos(\ang)})$);
+  \draw[thick] (P1) -- (Rim1);
+  \draw[dashed] (Rim1) -- (C1);
+  \draw[thick] (C1) circle (\R);
+  \draw[vec] (C1) -- ++(195:\R) node[midway, below=2pt] {$R$};
+  \node[above right=1pt and 2pt] at (C1) {$m_1$};
+  \node[right=3pt] at ($(P1)!0.5!(Rim1)$) {$R$};
+
+  % Curved swing arrow below left disk
+  \draw[vec] ($(C1) + (-105:1.35*\R)$) arc[start angle=-105, end angle=-75, radius=1.35*\R];
+\end{tikzpicture}

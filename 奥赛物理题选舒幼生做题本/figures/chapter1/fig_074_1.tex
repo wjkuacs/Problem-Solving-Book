@@ -1,0 +1,61 @@
+% fig_074_1: Table of height 1 m with hole and coiled chain hanging down
+\begin{tikzpicture}[>=Latex]
+  % Tabletop oblique perspective parameters:
+  % Front-left top corner (0,0), width 4.0, depth vector (1.35, 1.15), thickness 0.14
+  \def\w{4.0}
+  \def\dx{1.35}
+  \def\dy{1.15}
+  \def\th{0.14}
+  \def\H{1.65}
+
+  % Back-left leg (drawn behind tabletop/front)
+  \draw[thick, fill=white] (1.35, 0) -- (1.35, -0.58) -- (1.60, -0.58) -- (1.60, 0);
+  \draw[thick, fill=white] (1.60, -0.58) -- (1.72, -0.46) -- (1.72, 0);
+
+  % Back-right leg
+  \draw[thick, fill=white] (4.55, 0.45) -- (4.55, -0.48) -- (4.80, -0.48) -- (4.80, 0.65);
+  \draw[thick, fill=white] (4.80, -0.48) -- (4.92, -0.36) -- (4.92, 0.75);
+
+  % Hanging chain below the hole (hole center projected underneath tabletop ~ (2.68, 0.57))
+  % Since tabletop front edge is y=0, hanging chain becomes visible below y = -0.14 at x ~ 2.68
+  \foreach \y in {-0.18, -0.32, -0.46, -0.60, -0.74, -0.88} {
+    \draw[thick] (2.68, \y) ellipse (0.045 and 0.085);
+  }
+  \draw[thick] (2.66, -0.96) arc (180:360:0.035 and 0.05);
+
+  % Front-left leg
+  \draw[thick, fill=white] (0.28, -\th) -- (0.28, -\H) -- (0.55, -\H) -- (0.55, -\th);
+  \draw[thick, fill=white] (0.55, -\H) -- (0.68, -\H+0.12) -- (0.68, -\th);
+
+  % Front-right leg
+  \draw[thick, fill=white] (3.32, -\th) -- (3.32, -\H) -- (3.59, -\H) -- (3.59, -\th);
+  \draw[thick, fill=white] (3.59, -\H) -- (3.72, -\H+0.12) -- (3.72, -\th);
+
+  % Tabletop slab (front face, right side face, top face)
+  \draw[thick, fill=white] (0, 0) -- (\w, 0) -- (\w, -\th) -- (0, -\th) -- cycle;
+  \draw[thick, fill=white] (\w, 0) -- (\w+\dx, \dy) -- (\w+\dx, \dy-\th) -- (\w, -\th) -- cycle;
+  \draw[thick, fill=white] (0, 0) -- (\w, 0) -- (\w+\dx, \dy) -- (\dx, \dy) -- cycle;
+
+  % Center hole and coiled chain on tabletop
+  \coordinate (H) at ({0.5*\w + 0.5*\dx}, {0.5*\dy});
+  \draw[thick, fill=white] (H) ellipse (0.11 and 0.075);
+
+  % Coiled chain links around the hole
+  \foreach \ang/\rad/\rot in {
+    15/0.22/20, 55/0.24/70, 95/0.21/110, 140/0.23/150,
+    185/0.22/10, 230/0.21/50, 275/0.22/95, 320/0.23/140,
+    35/0.14/45, 125/0.15/135, 215/0.14/30, 305/0.15/115
+  } {
+    \draw[thick, fill=white, rotate around={\rot:($(H)+(\ang:\rad)$)}]
+      ($(H)+(\ang:\rad)$) ellipse (0.075 and 0.045);
+  }
+  % Re-draw inner hole rim slightly visible
+  \draw[thick, fill=white] (H) ellipse (0.085 and 0.06);
+
+  % Height dimension 1 m on left
+  \draw[thin] (-0.52, 0) -- (-0.06, 0);
+  \draw[thin] (-0.52, -\H) -- (0.20, -\H);
+  \draw[->, >=Latex] (-0.34, -0.58) -- (-0.34, 0);
+  \draw[->, >=Latex] (-0.34, -1.05) -- (-0.34, -\H);
+  \node at (-0.34, -0.82) {$1\,\text{m}$};
+\end{tikzpicture}

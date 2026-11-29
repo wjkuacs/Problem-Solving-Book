@@ -1,0 +1,35 @@
+% fig_022_1: Pulley with friction, masses M and m, radius R, angle theta
+\begin{tikzpicture}[scale=1]
+  \def\R{0.95}
+
+  % Ceiling with hatching
+  \fill[ground] (-1.2, 1.85) rectangle (1.2, 2.05);
+  \draw[thick] (-1.2, 1.85) -- (1.2, 1.85);
+
+  % Suspension rod from ceiling to pulley center
+  \draw[thin] (0, 1.85) -- (0, 0);
+
+  % Pulley wheel
+  \draw[thick] (0, 0) circle (\R);
+
+  % Horizontal dashed reference line and label
+  \draw[dashed] (0, 0) -- (2.15, 0);
+  \node[below=2pt] at (1.72, 0) {水平线};
+
+  % Radius arrows: down-left labeled R, up-right at angle theta
+  \draw[->, >=Latex, thin] (0, 0) -- (218:\R) node[midway, above left=0pt and 1pt] {$R$};
+  \draw[->, >=Latex, thin] (0, 0) -- (28:\R);
+
+  % Angle arc theta from horizontal up to radius arrow
+  \draw[->, >=Latex, thin] (0.58, 0) arc[start angle=0, end angle=28, radius=0.58];
+  \node[below=1pt] at (0.56, -0.02) {$\theta$};
+
+  % Hanging ropes and blocks M (left) and m (right)
+  \draw[thick] (-\R, 0) -- (-\R, -2.65);
+  \draw[thick] (-\R - 0.36, -2.65) rectangle (-\R + 0.36, -3.32);
+  \node[left=2pt] at (-\R - 0.36, -3.15) {$M$};
+
+  \draw[thick] (\R, 0) -- (\R, -2.45);
+  \draw[thick] (\R - 0.32, -2.45) rectangle (\R + 0.32, -2.98);
+  \node[right=2pt] at (\R + 0.32, -2.85) {$m$};
+\end{tikzpicture}

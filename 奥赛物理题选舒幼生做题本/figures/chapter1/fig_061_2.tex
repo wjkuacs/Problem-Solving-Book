@@ -1,0 +1,46 @@
+% fig_061_2: Repulsive hyperbolic scattering trajectory of (m, q) around Q
+\begin{tikzpicture}[>=Latex]
+  \def\a{1.25}
+  \def\b{1.02}
+  \pgfmathsetmacro{\c}{sqrt(\a*\a + \b*\b)}
+  \pgfmathsetmacro{\alphaang}{atan(\b/\a)}
+
+  \coordinate (C) at (0, 0);
+  \coordinate (Q) at (-\c, 0);
+
+  % Horizontal symmetry axis through focus Q and asymptote intersection C
+  \draw[dashed, thick] (Q) -- (2.5, 0);
+
+  % Asymptotes intersecting at C
+  \draw[dashed, thick] ($(C) + (180+\alphaang:0.75)$) -- ($(C) + (\alphaang:3.6)$);
+  \draw[dashed, thick, ->] ($(C) + (180-\alphaang:0.75)$) -- ($(C) + (-\alphaang:4.25)$);
+
+  % Parallel dashed line through Q (impact parameter reference)
+  \draw[dashed, thick] (Q) -- ++(\alphaang:4.0);
+
+  % Hyperbola (repulsive branch bending away from Q)
+  \draw[thick, samples=60, smooth, domain=-1.65:1.55]
+    plot ({\a * cosh(\x)}, {\b * sinh(\x)});
+
+  % Focus Q
+  \node[dot_node] at (Q) {};
+  \node[below=2pt] at (Q) {$Q$};
+
+  % Particle (m, q) on incoming branch and incoming arrow
+  \def\tm{1.55}
+  \coordinate (mp) at ({\a * cosh(\tm)}, {\b * sinh(\tm)});
+  \node[dot_node] at (mp) {};
+  \node[right=2pt] at (mp) {$m,\ q$};
+  \draw[->, thick] ($(mp) + (180+\alphaang:0.15)$) -- ($(mp) + (180+\alphaang:0.95)$);
+
+  % Impact parameter b between upper asymptote (at mp) and parallel line from Q
+  \coordinate (mpProj) at ($(Q)!(mp)!($(Q) + (\alphaang:1)$)$);
+  \draw[thin] (mpProj) -- ($(mpProj) + (\alphaang+90:0.35)$);
+  \draw[<->, thin] ($(mp) + (\alphaang+90:0.18)$) -- ($(mpProj) + (\alphaang+90:0.18)$)
+    node[midway, fill=white, inner sep=1.5pt] {$b$};
+
+  % Scattering angle theta at asymptote intersection C
+  \draw[->, thin] ($(C) + (180+\alphaang:0.50)$)
+    arc[start angle=180+\alphaang, end angle=360-\alphaang, radius=0.50];
+  \node[below] at ($(C) + (270:0.55)$) {$\theta$};
+\end{tikzpicture}

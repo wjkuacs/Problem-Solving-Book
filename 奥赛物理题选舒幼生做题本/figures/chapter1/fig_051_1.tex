@@ -1,0 +1,37 @@
+\begin{tikzpicture}
+  % Force center O and initial position P_0
+  \node[dot_node] (O) at (3.2, 0) {};
+  \node[below=2pt] at (O) {$O(\text{力心})$};
+  \node[dot_node] (P0) at (0, 3.0) {};
+  \node[above right=1pt and 1pt] at (P0) {$P_0$};
+  \node[below left=1pt and 2pt] at (P0) {$m$};
+
+  % Orthogonal distance legs a, a
+  \draw[dashed] (P0) -- node[left] {$a$} (0, 0) -- node[below] {$a$} (O);
+  \draw (0, 0.42) arc (90:0:0.42);
+  \node at (0.55, 0.42) {$90^\circ$};
+
+  % Position vector r_0 and initial force F_0
+  \draw[thick] (O) -- (P0);
+  \node at (1.22, 1.38) {$\boldsymbol{r}_0$};
+  \draw[vec] (P0) -- ++(135:1.15);
+  \node at (-0.42, 4.18) {$F_0 = \alpha\boldsymbol{r}_0,\; \alpha > 0$};
+
+  % Initial velocity v_0 and 90 degree mark
+  \draw[vec] (P0) -- (1.45, 3.0) node[below=2pt] {$\boldsymbol{v}_0$};
+  \draw[->, >=Latex] (0, 2.40) arc (-90:0:0.60);
+  \node at (0.86, 2.66) {$90^\circ$};
+
+  % Trajectory (tangent to v_0 at P_0, tangent to v_e at P_e, curving smoothly upward)
+  \coordinate (Pe) at (2.2, 3.30);
+  \draw[dashed, thick, ->, >=Latex]
+    (P0) .. controls (0.9, 3.0) and (1.6, 3.12) .. (Pe)
+         .. controls (3.0, 3.53) and (3.8, 3.95) .. (4.45, 4.65);
+
+  % Point P_e, r_e, v_e, and 90 degree mark
+  \node[above=2pt] at (Pe) {$P_{\mathrm{e}}$};
+  \draw[dashed, ->, >=Latex] (O) -- (Pe) node[midway, right=2pt] {$\boldsymbol{r}_{\mathrm{e}}$};
+  \draw[vec] (Pe) -- ++(16.8:1.50) node[right] {$\boldsymbol{v}_{\mathrm{e}}$};
+  \draw[->, >=Latex] ($(Pe)+(-73.2:0.56)$) arc (-73.2:16.8:0.56);
+  \node at ($(Pe)+(-28:0.94)$) {$90^\circ$};
+\end{tikzpicture}

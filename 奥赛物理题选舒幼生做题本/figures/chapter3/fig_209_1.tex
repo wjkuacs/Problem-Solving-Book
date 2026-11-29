@@ -1,0 +1,45 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\R{1.45}
+  \coordinate (O) at (0, 0);
+  \coordinate (P) at (-4.6, 0);
+  \def\ang{108}
+  \coordinate (T) at ({\ang}:\R);
+
+  % Magnetic field circle
+  \draw[thick] (O) circle (\R);
+  \node[dot_node] at (O) {};
+
+  % Magnetic field dots (out of page)
+  \foreach \a in {60, 145, 195, 255, 315, 10} {
+    \fill (\a:{0.72*\R}) circle (1.5pt);
+  }
+  \node[right=4pt] at (\R, 0) {$\boldsymbol{B}\sim t$};
+
+  % Dashed horizontal line P to O and radius R
+  \draw[dashed, thick] (P) -- (O);
+  \draw[dashed, thick, ->] (O) -- (T) node[midway, right=2pt] {$R$};
+
+  % Angle theta
+  \pic[draw, angle radius=0.52cm, angle eccentricity=1.45, "$\theta$"] {angle = T--O--P};
+
+  % Particle P and initial velocity arrow
+  \node[dot_node] at (P) {};
+  \node[above=2pt] at (P) {$P$};
+  \node[below=3pt] at (P) {$m,\; q>0$};
+  \draw[thick, ->] (P) -- ++(0.85, 0);
+
+  % Curved trajectory tangent to circle at T
+  % Tangent direction at 108 deg (clockwise/rightward) is 18 deg
+  \draw[thick,
+    postaction={decorate},
+    decoration={
+      markings,
+      mark=at position 0.34 with {\arrow{Latex}},
+      mark=at position 0.90 with {\arrow{Latex}}
+    }]
+    (P) .. controls (-2.8, 0.25) and ($(T) + (198:1.1)$) .. (T)
+        .. controls ($(T) + (18:0.95)$) and (1.1, 1.95) .. (1.65, 2.75);
+
+  % Horizontal arrow from tangent point T
+  \draw[thick, ->] (T) -- ($(T) + (2.3, 0)$);
+\end{tikzpicture}

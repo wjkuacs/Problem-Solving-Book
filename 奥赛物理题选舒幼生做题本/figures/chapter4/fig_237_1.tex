@@ -1,0 +1,17 @@
+\begin{tikzpicture}
+  % Axes
+  \draw[axis] (0,-2.0) -- (0,2.2) node[right] {$z$};
+  \draw[axis] (0,0) -- (4.6,0) node[right] {$C$};
+  \node[left] at (0,0) {$O$};
+
+  % Dashed lines at z_s and -z_b
+  \draw[dashed] (0,1.5) -- (3.8,1.5);
+  \node[left] at (0,1.5) {$z_{\mathrm{s}}$};
+  \draw[dashed] (0,-1.5) -- (3.8,-1.5);
+  \node[left] at (0,-1.5) {$-z_{\mathrm{b}}$};
+
+  % Sound speed profile
+  \draw[thick] (2.65,1.5) -- (0.95,0) -- (2.65,-1.5);
+  \node[below right=1pt] at (1.75,0.75) {$C = C_0 + bz$};
+  \node[above right=1pt] at (1.75,-0.75) {$C = C_0 - bz$};
+\end{tikzpicture}

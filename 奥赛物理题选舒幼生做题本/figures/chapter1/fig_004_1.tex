@@ -1,0 +1,65 @@
+% 【题4】自动推拉门 PQ 与物体 M 示意图
+\begin{tikzpicture}[scale=1.0]
+  % 尺寸参数：半圆半径 R=3.5，每半扇门长 l0=1.85
+  \def\R{3.5}
+  \def\Lhalf{1.85}
+  \def\ang{54} % 夹角 theta（与左半扇门夹角）
+  \def\w{0.56} % 物体半宽
+
+  % 墙体与门扇
+  \coordinate (O) at (0,0);
+  \coordinate (P) at (-\Lhalf,0);
+  \coordinate (Q) at (\Lhalf,0);
+
+  \draw[thick] (-\R,0) -- (P);
+  \draw[thick] (Q) -- (\R,0);
+  \node[above] at (-2.70, 0.06) {墙};
+  \node[above] at (2.70, 0.06) {墙};
+
+  % 左、右半扇推拉门（略微错开以示门扇）
+  \draw[thick] (-\Lhalf, 0.10) -- (-0.12, 0.10);
+  \draw[thick] (0.12, 0.10) -- (\Lhalf, 0.10);
+  \node[above] at (-0.98, 0.12) {左半扇};
+  \node[above] at (0.98, 0.12) {右半扇};
+  \node[above] at (0, 0.12) {$O$};
+  \node[above left, inner sep=2pt] at (-\Lhalf, 0.10) {$P$};
+  \node[above right, inner sep=2pt] at (\Lhalf, 0.10) {$Q$};
+  \node[dot_node] at (P) {};
+  \node[dot_node] at (Q) {};
+
+  % 感应半圆周
+  \draw[dashed, thick] (180:\R) arc (180:360:\R);
+
+  % 物体 M 位置（中心在 180+\ang 方向，前缘中心在半圆周上）
+  \coordinate (Mfront) at ({180+\ang}:\R);
+  \coordinate (E) at ({-\w/sin(\ang)}, 0.10);
+  \coordinate (H) at ($(O)!(E)!(Mfront)$);
+
+  % 物体前端角点 A、B
+  \path (Mfront) ++({90+\ang}:\w) coordinate (A);
+  \path (Mfront) ++({-90+\ang}:\w) coordinate (B);
+  \path (A) ++({180+\ang}:0.65) coordinate (Aback);
+  \path (B) ++({180+\ang}:0.65) coordinate (Bback);
+
+  \draw[thick] (A) -- (B) -- (Bback) -- (Aback) -- cycle;
+  \node at ($(Mfront) + ({180+\ang}:0.325)$) {$M$};
+  \node[left, inner sep=2.5pt] at (A) {$A$};
+  \node[below right, inner sep=2pt] at (B) {$B$};
+
+  % 虚线连线与垂线 EH
+  \draw[dashed] (O) -- (Mfront) node[pos=0.52, below right, inner sep=2pt] {$R$};
+  \draw[dashed] (A) -- (E);
+  \draw[dashed] (E) -- (H);
+
+  \node[dot_node] at (E) {};
+  \node[left, inner sep=2pt] at ($(E) + (-0.06, -0.14)$) {$E$};
+  \node[dot_node] at (H) {};
+  \node[below right, inner sep=2pt] at (H) {$H$};
+
+  % 速度箭头 v
+  \draw[vec] (Mfront) -- ($(Mfront) + (\ang:0.80)$) node[midway, below right, inner sep=2pt] {$v$};
+
+  % 角度 theta
+  \draw (180:0.50) arc (180:{180+\ang}:0.50);
+  \node at ({180+\ang/2}:0.72) {$\theta$};
+\end{tikzpicture}

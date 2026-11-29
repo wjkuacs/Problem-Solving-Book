@@ -1,0 +1,35 @@
+% fig_368_1: Two opposite charges (+q, -q) connected by a rod along y-axis in uniform B-field
+\begin{tikzpicture}[scale=1.0]
+  % Axes
+  \draw[axis] (-2.2, 0) -- (2.6, 0) node[right] {$x$};
+  \draw[axis] (0, -2.35) -- (0, 2.4) node[left, pos=0.97] {$y$};
+  \node[below left] at (0, 0) {$O$};
+
+  % Magnetic field B and unit vector k (out of page)
+  \node at (-1.9, 2.15) {$\boldsymbol{B}$};
+  \draw[thick] (-1.5, 2.15) circle (0.14);
+  \fill (-1.5, 2.15) circle (0.04);
+
+  \draw[thick] (1.7, 2.15) circle (0.14);
+  \fill (1.7, 2.15) circle (0.04);
+  \node at (2.05, 2.15) {$\boldsymbol{k}$};
+
+  % Reference markers on y-axis at l/2 and -l/2
+  \fill (0, 1.35) circle (0.045);
+  \node[left] at (-0.06, 1.35) {$\dfrac{l}{2}$};
+  \fill (0, -1.35) circle (0.045);
+  \node[below left=1pt] at (-0.04, -1.38) {$-\dfrac{l}{2}$};
+
+  % Rod slightly offset to the right of y-axis for visual clarity
+  \draw[thick] (0.22, -1.35) -- (0.22, 1.35);
+  \fill (0.22, 1.35) circle (0.05) node[above right=-1pt] {$m,\, q$};
+  \fill (0.22, 0) circle (0.05) node[above right] {$C$};
+  \fill (0.22, -1.35) circle (0.05) node[below right=-1pt] {$m,\, -q$};
+
+  % Initial angular velocity arrows omega_0 (clockwise)
+  \draw[->, >=Latex, thick] (0.30, 1.15) arc[start angle=90, end angle=20, radius=0.45];
+  \node[right] at (0.76, 0.88) {$\omega_0$};
+
+  \draw[->, >=Latex, thick] (-0.04, -1.25) .. controls (-0.30, -1.23) and (-0.48, -1.16) .. (-0.65, -1.03);
+  \node[left] at (-0.66, -1.00) {$\omega_0$};
+\end{tikzpicture}

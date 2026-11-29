@@ -1,0 +1,27 @@
+\begin{tikzpicture}[scale=1.0]
+  % Horizontal ground
+  \fill[ground] (-1.4, -0.25) rectangle (2.6, 0);
+  \draw[thick] (-1.4, 0) -- (2.6, 0);
+
+  % Horizontal reference dashed line
+  \draw[dashed, thick] (-1.0, 1.6) -- (2.3, 1.6);
+  \node[below, font=\small] at (1.45, 1.55) {水平方位线};
+
+  % Rod AB at 60 degrees
+  \coordinate (A) at (0, 1.6);
+  \coordinate (B) at ($(A) + (60:2.5)$);
+  \coordinate (H) at (1.0, 1.6);
+  \draw[thick] (A) -- (B);
+
+  \node[above left] at (A) {$A$};
+  \node[above] at (B) {$B$};
+  \node[above left] at ($(A)!0.5!(B)$) {$l$};
+
+  % 60 degree angle
+  \pic[draw, angle radius=5.5mm, angle eccentricity=1.45, "$60^\circ$"] {angle=H--A--B};
+
+  % Height h_0 dimension
+  \node (h0) at (-0.35, 0.8) {$h_0$};
+  \draw[vec] (h0.north) -- (-0.35, 1.6);
+  \draw[vec] (h0.south) -- (-0.35, 0);
+\end{tikzpicture}

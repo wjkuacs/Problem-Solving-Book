@@ -1,0 +1,25 @@
+% 【题9】运动细杆AB
+\begin{tikzpicture}
+  % Coordinate axes
+  \draw[axis, thick] (-0.7,0) -- (5.0,0) node[right] {$x$};
+  \draw[axis, thick] (0,-0.6) -- (0,3.0) node[left] {$y$};
+  \node[below left=1pt and 1pt] at (0,0) {$O$};
+  \node[below right=1pt and 1pt] at (0,0) {$A$};
+
+  % Rod AB
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (3.6,1.75);
+  \draw[thick] (A) -- (B) node[right=2pt] {$B$};
+
+  % Angle phi
+  \draw[thin] (0.75,0) arc (0:25.9:0.75);
+  \node at (1.12,0.28) {$\phi$};
+
+  % Point P near origin
+  \node[dot_node] at (0.24,0.26) {};
+  \node[above=2pt] at (0.24,0.28) {$P$};
+
+  % Velocity arrow
+  \draw[vec] (3.65,1.05) -- (4.75,1.05);
+  \node[above=1pt] at (4.20,1.05) {$v$};
+\end{tikzpicture}

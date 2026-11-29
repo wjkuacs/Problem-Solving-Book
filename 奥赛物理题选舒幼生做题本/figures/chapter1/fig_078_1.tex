@@ -1,0 +1,18 @@
+\begin{tikzpicture}[scale=1.0]
+  % Uniform thin rod AOB
+  \draw[thick] (-2.3, -0.11) rectangle (2.3, 0.11);
+
+  % Three smooth small holes at A, O, B
+  \draw[thick, fill=white] (-2.05, 0) circle (0.075);
+  \draw[thick, fill=white] (0, 0) circle (0.075);
+  \draw[thick, fill=white] (2.05, 0) circle (0.075);
+
+  % Labels A, O, B
+  \node[below=4pt] at (-2.05, -0.11) {$A$};
+  \node[below=4pt] at (0, -0.11) {$O$};
+  \node[below=4pt] at (2.05, -0.11) {$B$};
+
+  % Clockwise rotation arrows omega_0
+  \draw[vec] (-2.2, 0.30) arc[start angle=175, end angle=142, radius=2.3] node[right=2pt] {$\omega_0$};
+  \draw[vec] (2.2, -0.30) arc[start angle=-5, end angle=-38, radius=2.3] node[left=2pt] {$\omega_0$};
+\end{tikzpicture}

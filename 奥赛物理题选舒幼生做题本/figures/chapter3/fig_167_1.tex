@@ -1,0 +1,48 @@
+\begin{tikzpicture}[>=Latex, font=\small]
+  % Dielectric slab on the left
+  \draw[thick] (-2.8, -0.55) rectangle (0, 0.55);
+  \node at (-1.65, 0) {$\varepsilon_r$};
+  \node[above] at (-1.4, 0.60) {$S,\;l$};
+  \node[below] at (-1.4, -0.60) {$S,\;l$};
+
+  % Applied force F
+  \draw[->, thick] (-3.7, 0) -- (-2.85, 0);
+  \node[above] at (-3.3, 0.05) {$\boldsymbol{F}$};
+
+  % Parallel plate capacitor
+  \draw[thick] (0, 0.55) rectangle (2.8, 0.70);
+  \draw[thick] (0, -0.70) rectangle (2.8, -0.55);
+  \node[above] at (0.95, 0.75) {$S$};
+  \node[above] at (2.15, 0.75) {$l$};
+
+  % Plate separation d arrows (inside dielectric near right edge & inside capacitor near right edge)
+  \draw[<->, thick] (-0.25, -0.52) -- (-0.25, 0.52);
+  \node[left] at (-0.28, 0) {$d$};
+  \draw[<->, thick] (2.55, -0.52) -- (2.55, 0.52);
+  \node[left] at (2.52, 0) {$d$};
+
+  % Circuit wiring
+  \draw[thick] (1.4, 0.70) -- (1.4, 1.75) -- (2.95, 1.75);
+  \draw[thick] (3.45, 1.75) -- (4.8, 1.75) -- (4.8, 0.70);
+
+  % Switch K (closed)
+  \fill (2.95, 1.75) circle (1.6pt);
+  \fill (3.45, 1.75) circle (1.6pt);
+  \draw[thick] (2.95, 1.82) -- (3.45, 1.82);
+  \node[above] at (3.20, 1.88) {$\mathrm{K}$};
+
+  % Resistor R
+  \draw[thick] (4.67, 0.05) rectangle (4.93, 0.70);
+  \node[right] at (4.98, 0.375) {$R$};
+
+  % Wire from R to battery
+  \draw[thick] (4.8, 0.05) -- (4.8, -0.60);
+
+  % Battery U_0 (long thin upper plate, short thick lower plate)
+  \draw[thick] (4.55, -0.60) -- (5.05, -0.60);
+  \draw[very thick] (4.68, -0.78) -- (4.92, -0.78);
+  \node[right] at (5.05, -0.69) {$U_0$};
+
+  % Return wire to lower capacitor plate
+  \draw[thick] (4.8, -0.78) -- (4.8, -1.75) -- (1.4, -1.75) -- (1.4, -0.70);
+\end{tikzpicture}

@@ -1,0 +1,61 @@
+% fig_222_4: 等边三角形电容网络（图5）
+\begin{tikzpicture}[
+  scale=1.0,
+  cap/.pic={
+    \fill[white] (-0.048, -0.17) rectangle (0.048, 0.17);
+    \draw[thick] (-0.048, -0.15) -- (-0.048, 0.15);
+    \draw[thick] ( 0.048, -0.15) -- ( 0.048, 0.15);
+  }
+]
+  % 单位网格边长 s = 0.70 cm，总边长 9s = 6.30 cm
+  \def\s{0.70}
+  \pgfmathsetmacro{\sx}{0.5*\s}
+  \pgfmathsetmacro{\sy}{\s*sqrt(3)/2}
+
+  % 6个3x3子三角形及其内部与外侧电容
+  \foreach \i/\j in {0/0, 3/0, 6/0, 0/3, 3/3, 0/6} {
+    \begin{scope}[shift={({(\i + 0.5*\j)*\s}, {\j*\sy})}]
+      % 底层三角形网线
+      \foreach \v in {0, 1, 2} {
+        \pgfmathsetmacro{\umax}{3 - \v}
+        \draw[thick] (\v*\sx, \v*\sy) -- (\umax*\s + \v*\sx, \v*\sy);
+      }
+      \foreach \u in {0, 1, 2} {
+        \pgfmathsetmacro{\vmax}{3 - \u}
+        \draw[thick] (\u*\s, 0) -- (\u*\s + \vmax*\sx, \vmax*\sy);
+      }
+      \foreach \k in {1, 2, 3} {
+        \draw[thick] (\k*\s, 0) -- (\k*\sx, \k*\sy);
+      }
+
+      % 外侧斜边上的电容器（左3个 60度，右3个 -60度）
+      \foreach \v in {0.5, 1.5, 2.5} {
+        \pic[rotate=60]  at (\v*\sx, \v*\sy) {cap};
+        \pic[rotate=-60] at ({3*\s - \v*\sx}, \v*\sy) {cap};
+      }
+
+      % 中层2条水平边与顶层1条水平边上的电容器
+      \pic at (0.5*\s + \sx, \sy) {cap};
+      \pic at (1.5*\s + \sx, \sy) {cap};
+      \pic at (0.5*\s + 2*\sx, 2*\sy) {cap};
+
+      % 中心六星中上下4条斜向辐条上的电容器
+      \pic[rotate=-60] at (1.5*\sx + 0.5*\s, 1.5*\sy) {cap};
+      \pic[rotate=60]  at (1.5*\sx + 1.0*\s, 1.5*\sy) {cap};
+      \pic[rotate=60]  at (0.5*\sx + 1.0*\s, 0.5*\sy) {cap};
+      \pic[rotate=-60] at (0.5*\sx + 1.5*\s, 0.5*\sy) {cap};
+    \end{scope}
+  }
+
+  % 底边 BC 上（j = 0 的3个子三角形底边共9段）的电容器
+  \foreach \i in {0, 3, 6} {
+    \foreach \u in {0.5, 1.5, 2.5} {
+      \pic at ({(\i + \u)*\s}, 0) {cap};
+    }
+  }
+
+  % 顶点标注 A, B, C
+  \node[above=2pt]       at (4.5*\s, 9*\sy) {$A$};
+  \node[below left=1pt]  at (0, 0)          {$B$};
+  \node[below right=1pt] at (9*\s, 0)       {$C$};
+\end{tikzpicture}

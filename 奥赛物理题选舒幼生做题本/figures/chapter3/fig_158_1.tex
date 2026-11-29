@@ -1,0 +1,37 @@
+\begin{tikzpicture}[scale=1]
+  % Axis MN
+  \draw[dashed, thick] (-0.8, 0) -- (6.7, 0);
+  \node[below] at (-0.8, -0.05) {$M$};
+  \node[below] at (6.7, -0.05) {$N$};
+
+  % Point P
+  \coordinate (P) at (-0.3, 0);
+  \node[dot_node] at (P) {};
+  \node[above=2pt] at (P) {$P$};
+
+  % Sphere A
+  \coordinate (CA) at (1.85, 0);
+  \def\rA{1.1}
+  \draw[thick] (CA) circle (\rA);
+  \node[above=2pt] at ($(CA) + (0, \rA)$) {$4Q$};
+  \node at ($(CA) + (0, -0.45)$) {$A$};
+
+  % Sphere B
+  \coordinate (CB) at (5.05, 0);
+  \def\rB{0.72}
+  \draw[thick] (CB) circle (\rB);
+  \node[above=2pt] at ($(CB) + (0, \rB)$) {$Q$};
+  \node at ($(CB) + (0, -0.32)$) {$B$};
+
+  % Small holes on MN
+  \foreach \x in {1.85-\rA, 1.85+\rA, 5.05-\rB, 5.05+\rB} {
+    \node[draw, thick, fill=white, circle, inner sep=1.3pt] at (\x, 0) {};
+  }
+
+  % Dimension lines for x and d
+  \draw[thin] (-0.3, -1.35) -- (-0.3, -1.85);
+  \draw[thin] (1.85, -1.35) -- (1.85, -1.85);
+  \draw[thin] (5.05, -1.35) -- (5.05, -1.85);
+  \draw[<->, >=Latex] (-0.3, -1.6) -- (1.85, -1.6) node[midway, fill=white, inner sep=2pt] {$x$};
+  \draw[<->, >=Latex] (1.85, -1.6) -- (5.05, -1.6) node[midway, fill=white, inner sep=2pt] {$d$};
+\end{tikzpicture}

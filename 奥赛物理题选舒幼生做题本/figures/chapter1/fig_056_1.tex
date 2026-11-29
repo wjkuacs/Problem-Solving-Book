@@ -1,0 +1,22 @@
+% fig_056_1: Smooth circular ring with launcher P inside
+\begin{tikzpicture}
+  \def\Rout{1.75}
+  \def\Rin{1.43}
+  \def\angL{112}
+  \def\angR{68}
+
+  % Outer circular ring
+  \draw[thick] (0, 0) circle[radius=\Rout];
+
+  % Center dot
+  \node[dot_node] at (0, 0) {};
+
+  % Launcher P (curved block along inner top of ring)
+  \draw[thick] (\angR:\Rout) -- (\angR:\Rin)
+    arc[start angle=\angR, end angle=\angL, radius=\Rin] -- (\angL:\Rout);
+
+  % Labels
+  \node at (0, 0.85) {$P$};
+  \node at (-0.90, 0.72) {尾};
+  \node at (0.90, 0.72) {头};
+\end{tikzpicture}

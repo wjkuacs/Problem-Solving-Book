@@ -1,0 +1,58 @@
+\begin{tikzpicture}
+  % Wheel centers
+  \coordinate (C1) at (-2.1,0);
+  \coordinate (C2) at (2.1,0);
+  \def\R{1.3}
+
+  % Magnetic field B into the page
+  \node at (0,2.35) {$\times$};
+  \node at (0,-1.65) {$\times$};
+  \node[below] at (0,-1.85) {$\boldsymbol{B}$};
+
+  % Wheel 1
+  \draw[very thick] (C1) circle (\R);
+  \foreach \ang in {42, 132, 222, 312} {
+    \draw[thick] (C1) -- ++(\ang:\R);
+  }
+  \draw[thick, fill=white] (C1) circle (0.09);
+  \node at (-2.1,-1.8) {1};
+
+  % Wheel 2
+  \draw[very thick] (C2) circle (\R);
+  \foreach \ang in {42, 132, 222, 312} {
+    \draw[thick] (C2) -- ++(\ang:\R);
+  }
+  \draw[thick, fill=white] (C2) circle (0.09);
+  \node at (2.1,-1.8) {2};
+
+  % Top rim brushes and connecting wire (kissing rim at y = 1.32)
+  \draw[rounded corners=3pt, thick] (-2.28,1.52) -- (-2.1,1.32) -- (-1.92,1.52);
+  \draw[rounded corners=3pt, thick] (1.92,1.52) -- (2.1,1.32) -- (2.28,1.52);
+  \draw[thick, rounded corners=5pt] (-2.1,1.39) -- (-2.1,1.95) -- (2.1,1.95) -- (2.1,1.39);
+
+  % Axle brushes and connecting wire (white halo where crossing spokes)
+  \draw[rounded corners=2.5pt, thick] (-2.24,0.16) -- (-2.1,0.02) -- (-1.96,0.16);
+  \draw[rounded corners=2.5pt, thick] (1.96,0.16) -- (2.1,0.02) -- (2.24,0.16);
+  \draw[thick, rounded corners=5pt, preaction={draw=white, line width=3pt}]
+    (-2.1,0.09) -- (-2.1,0.68) -- (2.1,0.68) -- (2.1,0.09);
+
+  % Rotation arrows omega_1 (solid) and omega_2 (dashed)
+  \draw[-{Latex[length=2.2mm]}, thick] ($(C1)+(170:1.62)$) arc (170:202:1.62);
+  \node[below left=1pt] at ($(C1)+(202:1.62)$) {$\omega_1$};
+
+  \draw[-{Latex[length=2.2mm]}, thick, dashed] ($(C2)+(170:1.68)$) arc (170:202:1.68);
+  \node[below=2pt] at ($(C2)+(202:1.68)$) {$\omega_2$};
+
+  % Brake shoe / block on right rim of wheel 2
+  \path[draw, thick, pattern=north east lines, pattern color=gray!80]
+    ($(C2)+(22:\R)$) arc (22:-22:\R)
+    -- ($(C2)+(-22:\R) + (0.28,0)$)
+    .. controls ($(C2)+(-25:\R) + (0.42,-0.15)$) and ($(C2)+(-30:\R) + (0.55,-0.15)$) .. ($(C2)+(0:\R) + (0.65,-0.55)$)
+    -- ($(C2)+(0:\R) + (0.65,0.55)$)
+    .. controls ($(C2)+(30:\R) + (0.55,0.15)$) and ($(C2)+(25:\R) + (0.42,0.15)$) .. ($(C2)+(22:\R) + (0.28,0)$)
+    -- cycle;
+
+  % Friction force arrow F below the brake
+  \draw[-{Latex[length=2.2mm]}, thick] ($(C2)+(-28:1.58)$) arc (-28:-52:1.58);
+  \node[below right] at ($(C2)+(-46:1.58)$) {$F$};
+\end{tikzpicture}

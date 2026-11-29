@@ -1,0 +1,63 @@
+\begin{tikzpicture}[scale=1.0]
+  % Flat glass plate at bottom
+  \draw[thick] (-2.2, -0.95) rectangle (2.2, 0);
+  \node at (0, -0.475) {\text{平板玻璃}};
+
+  % Plano-convex lens resting on plate at (0,0)
+  % Circular arc with radius R_draw = 2.8 centered at (0, 2.8)
+  \def\Rarc{2.8}
+  \def\xedge{1.75}
+  \pgfmathsetmacro{\ytop}{\Rarc - sqrt(\Rarc*\Rarc - \xedge*\xedge)}
+  \pgfmathsetmacro{\angedge}{asin(\xedge/\Rarc)}
+  \draw[thick] (-\xedge, \ytop) -- (\xedge, \ytop);
+  \draw[thick] (-\xedge, \ytop) arc ({270-\angedge}:{270+\angedge}:\Rarc);
+  \node[left=3pt] at (-\xedge, 0.30) {\text{平凸透镜}};
+
+  % Labels d for air gap on both sides
+  \node at (-1.45, 0.14) {$d$};
+  \node at (1.45, 0.14) {$d$};
+
+  % Beam splitter (half-silvered mirror) along y = 1.85 - x
+  \draw[thick] (-1.15, 3.00) -- (1.15, 0.70);
+  \node[right=2pt] at (1.08, 0.90) {\text{半透膜}};
+
+  % Observer at top
+  \draw (-0.70, 4.18) -- (-0.70, 3.78) -- (0.70, 3.78) -- (0.70, 4.18);
+  \node at (0, 4.00) {\text{观察者}};
+
+  % Dashed lines for R and r
+  \def\xray{0.85}
+  \pgfmathsetmacro{\yP}{\Rarc - sqrt(\Rarc*\Rarc - \xray*\xray)}
+  \coordinate (C) at (0, 3.55);
+  \coordinate (P) at (-\xray, \yP);
+  \draw[dashed, thick] (0, 0) -- (C);
+  \draw[dashed, thick] (P) -- (C);
+  \draw[dashed, thick] (P) -- (0, \yP);
+  \node at (-0.56, 2.00) {$R$};
+  \node[above=1pt] at (-0.38, \yP) {$r$};
+
+  % Light rays: horizontal incident rays (left) -> reflected down -> reflected up to observer
+  % Upper ray hits beam splitter at x = -0.85, y = 2.70
+  \pgfmathsetmacro{\yhitL}{1.85 - (-\xray)}
+  \pgfmathsetmacro{\yhitR}{1.85 - \xray}
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.55 with {\arrow{Latex}}}]
+    (-2.15, \yhitL) -- (-\xray, \yhitL);
+  \draw[thick, postaction={decorate}, decoration={markings,
+      mark=at position 0.35 with {\arrow{Latex}},
+      mark=at position 0.78 with {\arrow{Latex}}}]
+    (-\xray, \yhitL) -- (-\xray, 0);
+  \draw[vec] (-\xray, \yhitL) -- (-\xray, 3.48);
+
+  % Lower ray hits beam splitter at x = +0.85, y = 1.00
+  \draw[thick, postaction={decorate}, decoration={markings,
+      mark=at position 0.25 with {\arrow{Latex}},
+      mark=at position 0.92 with {\arrow{Latex}}}]
+    (-2.15, \yhitR) -- (\xray, \yhitR);
+  \draw[thick, postaction={decorate}, decoration={markings,
+      mark=at position 0.45 with {\arrow{Latex}}}]
+    (\xray, \yhitR) -- (\xray, 0);
+  \draw[vec] (\xray, \yhitR) -- (\xray, 3.48);
+
+  % Incident light label
+  \node[left=2pt] at (-2.15, 1.85) {\text{入射光}};
+\end{tikzpicture}

@@ -1,0 +1,29 @@
+\begin{tikzpicture}
+  % Long straight wire with current I1
+  \draw[thick] (0,-2.0) -- (0,2.0);
+  \draw[-{Latex[length=2.2mm]}, thick] (0,-1.6) -- (0,-1.25);
+  \node[left] at (-0.08,-1.55) {$I_1$};
+  \draw[-{Latex[length=2.2mm]}, thick] (0,1.2) -- (0,1.55);
+  \node[left] at (-0.08,1.38) {$I_1$};
+
+  % Circular loop with center O and radius R
+  \coordinate (O) at (2.4,0);
+  \draw[thick] (O) circle (1.35);
+  \node[dot_node] at (O) {};
+  \node[left=2pt] at (O) {$O$};
+
+  % Radius arrow R
+  \draw[-{Latex[length=2.2mm]}, thick] (O) -- ++(-12:1.35);
+  \node[above] at ($(O)+(-12:0.7)$) {$R$};
+
+  % Current arrows I2 on the loop (matching reference figure)
+  \draw[-{Latex[length=2.2mm]}, thick] ($(O)+(118:1.35)$) arc (118:132:1.35);
+  \node[above left] at ($(O)+(125:1.38)$) {$I_2$};
+  \draw[-{Latex[length=2.2mm]}, thick] ($(O)+(-38:1.35)$) arc (-38:-52:1.35);
+  \node[below right] at ($(O)+(-45:1.38)$) {$I_2$};
+
+  % Distance L between wire and center O
+  \draw[-{Latex[length=2.2mm]}, thick] (0.95,-1.75) -- (0,-1.75);
+  \draw[-{Latex[length=2.2mm]}, thick] (1.45,-1.75) -- (2.4,-1.75);
+  \node at (1.2,-1.75) {$L$};
+\end{tikzpicture}

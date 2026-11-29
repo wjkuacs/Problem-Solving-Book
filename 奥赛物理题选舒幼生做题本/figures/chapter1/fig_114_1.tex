@@ -1,0 +1,24 @@
+\begin{tikzpicture}[>=Latex]
+  % Source S and receiver B
+  \coordinate (S) at (0, 0);
+  \coordinate (B) at (3.6, 0);
+
+  % Cross marks at S and B
+  \node at (S) {$\times$};
+  \node at (B) {$\times$};
+  \node[above=3pt] at (S) {$S$};
+  \node[right=4pt] at (B) {$B$};
+
+  % Dashed line between S and B
+  \draw[dashed, thick] (S) -- (B);
+
+  % Velocity v upward from B
+  \draw[->, thick] ($(B)+(0,0.16)$) -- ++(0, 1.15) node[right=2pt, pos=0.9] {$v$};
+
+  % Distance L dimension below
+  \draw (0, -0.30) -- (0, -0.78);
+  \draw (3.6, -0.30) -- (3.6, -0.78);
+  \node (Llbl) at (1.8, -0.54) {$L$};
+  \draw[->, thick] (Llbl.west) -- (0, -0.54);
+  \draw[->, thick] (Llbl.east) -- (3.6, -0.54);
+\end{tikzpicture}

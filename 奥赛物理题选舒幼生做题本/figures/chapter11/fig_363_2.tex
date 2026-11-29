@@ -1,0 +1,58 @@
+\begin{tikzpicture}[scale=0.84]
+  \def\W{3.2}
+  \def\L{1.05}
+  \pgfmathsetmacro{\yC}{\L}
+  \pgfmathsetmacro{\yB}{\L + 0.5*\L}
+  \pgfmathsetmacro{\yA}{\L + 4.0*\L}
+
+  % Ground at bottom
+  \fill[ground] (-0.55, -0.22) rectangle (\W+0.55, 0);
+  \draw[thick] (-0.55, 0) -- (\W+0.55, 0);
+
+  % Cylinder walls
+  \draw[thick] (0, 0) -- (0, \yA + 1.1);
+  \draw[thick] (\W, 0) -- (\W, \yA + 1.1);
+
+  % Partition C with tapered hole and valve K2
+  \draw[thick, pattern=north east lines]
+    (0, \yC-0.20) -- (1.30, \yC-0.20) -- (1.42, \yC) -- (0, \yC) -- cycle;
+  \draw[thick, pattern=north east lines]
+    (1.78, \yC) -- (\W, \yC) -- (\W, \yC-0.20) -- (1.90, \yC-0.20) -- cycle;
+  \draw[very thick] (1.26, \yC-0.20) -- (1.94, \yC-0.20);
+  \node[below=1pt] at (1.60, \yC-0.20) {$\mathrm{K}_2$};
+  \node[above=2pt] at (1.82, \yC+0.02) {$C$};
+
+  % Fixed annular stop B
+  \draw[thick, pattern=north east lines] (0, \yB) rectangle (0.82, \yB+0.18);
+  \draw[thick, pattern=north east lines] (2.38, \yB) rectangle (\W, \yB+0.18);
+  \node[above=2pt] at (2.68, \yB+0.18) {$B$};
+
+  % Piston A with hole and valve K1
+  \draw[thick, pattern=north east lines] (0, \yA) rectangle (0.55, \yA+0.24);
+  \draw[very thick] (0.50, \yA) -- (1.02, \yA);
+  \node[below=1pt] at (0.76, \yA) {$\mathrm{K}_1$};
+  \draw[thick, pattern=north east lines]
+    (0.97, \yA) -- (\W, \yA) -- (\W, \yA+0.24) -- (2.15, \yA+0.24)
+    -- (2.15, \yA+0.52) -- (1.28, \yA+0.52) -- (1.28, \yA+0.24) -- (0.97, \yA+0.24) -- cycle;
+  \node[above=2pt] at (1.72, \yA+0.52) {$A$};
+
+  % Left dimension: L/2
+  \draw[thin] (-0.48, \yB) -- (0, \yB);
+  \draw[thin] (-0.48, \yC) -- (0, \yC);
+  \draw[->, >=Latex] (-0.28, \yB+0.42) -- (-0.28, \yB);
+  \draw[->, >=Latex] (-0.28, \yC-0.42) -- (-0.28, \yC);
+  \node[left=2pt] at (-0.30, 0.5*\yB+0.5*\yC) {$L/2$};
+
+  % Right dimensions: 4L and L
+  \draw[thin] (\W, \yA) -- (\W+0.55, \yA);
+  \draw[thin] (\W, \yC) -- (\W+0.55, \yC);
+  \draw[thin] (\W, 0) -- (\W+0.55, 0);
+
+  \draw[->, >=Latex] (\W+0.32, 0.5*\yA+0.5*\yC+0.28) -- (\W+0.32, \yA);
+  \draw[->, >=Latex] (\W+0.32, 0.5*\yA+0.5*\yC-0.28) -- (\W+0.32, \yC);
+  \node at (\W+0.32, 0.5*\yA+0.5*\yC) {$4L$};
+
+  \draw[->, >=Latex] (\W+0.32, 0.5*\yC+0.22) -- (\W+0.32, \yC);
+  \draw[->, >=Latex] (\W+0.32, 0.5*\yC-0.22) -- (\W+0.32, 0);
+  \node at (\W+0.32, 0.5*\yC) {$L$};
+\end{tikzpicture}

@@ -1,0 +1,42 @@
+% fig_071_1: 10 small blocks on rough horizontal table pushed by force F
+\begin{tikzpicture}[>=Latex]
+  % Ground
+  \draw[thick] (-0.9, 0) -- (6.3, 0);
+  \fill[ground] (-0.9, -0.22) rectangle (6.3, 0);
+
+  % Block size: width 0.55, height 0.45
+  \def\bw{0.55}
+  \def\bh{0.45}
+
+  % Blocks 1, 2, 9, 10
+  \draw[thick] (0, 0) rectangle (\bw, \bh);
+  \node at (0.5*\bw, 0.5*\bh) {$1$};
+
+  \draw[thick] (1.45, 0) rectangle (1.45+\bw, \bh);
+  \node at (1.45+0.5*\bw, 0.5*\bh) {$2$};
+
+  \node at (2.85, 0.22) {$\cdots$};
+
+  \draw[thick] (3.65, 0) rectangle (3.65+\bw, \bh);
+  \node at (3.65+0.5*\bw, 0.5*\bh) {$9$};
+
+  \draw[thick] (5.10, 0) rectangle (5.10+\bw, \bh);
+  \node at (5.10+0.5*\bw, 0.5*\bh) {$10$};
+
+  % Force F pushing block 1
+  \draw[->, >=Latex, thick] (-0.75, 0.225) -- (-0.04, 0.225);
+  \node[above] at (-0.42, 0.24) {$F$};
+
+  % Spacing labels l between 1-2 and 9-10
+  \draw[thin] (\bw, \bh+0.06) -- (\bw, \bh+0.42);
+  \draw[thin] (1.45, \bh+0.06) -- (1.45, \bh+0.42);
+  \draw[->, >=Latex] (0.88, \bh+0.24) -- (\bw, \bh+0.24);
+  \draw[->, >=Latex] (1.12, \bh+0.24) -- (1.45, \bh+0.24);
+  \node at (1.00, \bh+0.24) {$l$};
+
+  \draw[thin] (3.65+\bw, \bh+0.06) -- (3.65+\bw, \bh+0.42);
+  \draw[thin] (5.10, \bh+0.06) -- (5.10, \bh+0.42);
+  \draw[->, >=Latex] (4.53, \bh+0.24) -- (3.65+\bw, \bh+0.24);
+  \draw[->, >=Latex] (4.77, \bh+0.24) -- (5.10, \bh+0.24);
+  \node at (4.65, \bh+0.24) {$l$};
+\end{tikzpicture}

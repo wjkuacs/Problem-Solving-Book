@@ -1,0 +1,31 @@
+% 【题14】流管中的流体与光源 A、接收器 B
+\begin{tikzpicture}[scale=1.0]
+  % 流管左右侧壁
+  \draw[thick] (0, 0) -- (0, 5.4);
+  \draw[thick] (3.0, 0) -- (3.0, 5.4);
+
+  % 光源 A 与接收器 B
+  \node[dot_node] (A) at (0, 1.3) {};
+  \node[left=2pt] at (A) {$A$};
+
+  \node[dot_node] (B) at (3.04, 4.3) {};
+  \node[above right=2pt] at (B) {$B$};
+
+  % 管宽标注 L_0
+  \draw[<->, >=Latex] (0.04, 1.3) -- (2.96, 1.3)
+    node[midway, fill=white, inner sep=2pt] {$L_0$};
+
+  % 沿管壁距离标注 L_0
+  \draw[thin] (3.0, 4.3) -- (3.52, 4.3);
+  \draw[thin] (3.18, 1.3) -- (3.52, 1.3);
+  \draw[<->, >=Latex] (3.35, 1.3) -- (3.35, 4.3)
+    node[midway, fill=white, inner sep=2pt] {$L_0$};
+
+  % 流体流速箭头与文字
+  \draw[vec] (0.75, 0.15) -- (0.75, 0.95);
+  \draw[vec] (2.25, 0.15) -- (2.25, 0.95);
+  \node at (1.5, 2.55) {流体};
+  \draw[vec] (0.75, 3.65) -- (0.75, 5.05);
+  \draw[vec] (2.25, 3.65) -- (2.25, 5.05);
+  \node at (1.5, 5.15) {$\boldsymbol{v}$};
+\end{tikzpicture}

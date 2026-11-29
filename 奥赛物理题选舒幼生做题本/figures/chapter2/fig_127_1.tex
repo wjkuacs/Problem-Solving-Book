@@ -1,0 +1,9 @@
+% 【题10】a-h 坐标网格图
+\begin{tikzpicture}[x=0.45cm, y=0.45cm]
+  % 网格：横向 16 格，纵向正负各 6 格
+  \draw[thin, black!85] (0,-6) grid[step=1] (16,6);
+
+  % 坐标轴
+  \draw[axis, semithick] (-0.5, 0) -- (17.0, 0) node[below, inner sep=3pt] {$h/\mathrm{m}$};
+  \draw[axis, semithick] (0, -6) -- (0, 6.8) node[left, inner sep=3pt] {$a/(\mathrm{m}\cdot\mathrm{s}^{-2})$};
+\end{tikzpicture}

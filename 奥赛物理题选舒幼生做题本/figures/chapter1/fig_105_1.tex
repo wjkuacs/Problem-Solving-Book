@@ -1,0 +1,36 @@
+\begin{tikzpicture}[>=Latex]
+  \coordinate (O) at (0, 0);
+  \def\A{2.0}
+  \def\phiang{30}
+
+  % Horizontal line MN
+  \draw[thick] (-2.85, 0) -- (2.85, 0);
+  \node[left=2pt] at (-2.85, 0) {$M$};
+  \node[right=2pt] at (2.85, 0) {$N$};
+
+  % Charges Q and origin O
+  \node[dot_node] (Q1) at (-\A, 0) {};
+  \node[dot_node] (Q2) at (\A, 0) {};
+  \node[dot_node] at (O) {};
+
+  \node[above=3pt] at (Q1) {$Q$};
+  \node[above=3pt] at (Q2) {$Q$};
+  \node[below=3pt] at (O) {$O$};
+
+  % Distance labels A
+  \node[above=2pt] at (-0.5*\A, 0) {$A$};
+  \node[below=2pt] at (0.5*\A, 0) {$A$};
+
+  % Thin insulating tube (double line) at angle phi through O
+  \def\tubeLen{2.15}
+  \def\tubeHalf{0.045}
+  \draw[thick] ($(\phiang:-\tubeLen)+(\phiang+90:\tubeHalf)$) -- ($(\phiang:\tubeLen)+(\phiang+90:\tubeHalf)$);
+  \draw[thick] ($(\phiang:-\tubeLen)+(\phiang-90:\tubeHalf)$) -- ($(\phiang:\tubeLen)+(\phiang-90:\tubeHalf)$);
+
+  % Angle phi arc
+  \draw (0.72, 0) arc (0:\phiang:0.72);
+  \node at (\phiang/2:0.98) {$\phi$};
+
+  % Particle label m, q above the tube
+  \node[above left=2pt] at (\phiang:0.65) {$m,\,q$};
+\end{tikzpicture}

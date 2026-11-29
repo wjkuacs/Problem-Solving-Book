@@ -1,0 +1,20 @@
+\begin{tikzpicture}[scale=1]
+  \node at (0, 0) {$\cdots$};
+
+  \foreach \i/\x/\sgn/\chg in {
+    1/1.0/+/e,
+    2/2.3/-/-e,
+    3/3.6/+/e,
+    4/4.9/-/-e
+  } {
+    \draw[thick] (\x, 0) circle (0.36);
+    \node at (\x, 0) {$\sgn$};
+    \node[below=2pt] at (\x, -0.36) {$\chg$};
+  }
+
+  \foreach \x in {1.65, 2.95, 4.25} {
+    \node[above=2pt] at (\x, 0.36) {$a$};
+  }
+
+  \node at (5.9, 0) {$\cdots$};
+\end{tikzpicture}

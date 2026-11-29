@@ -1,0 +1,37 @@
+% fig_356_1: Illuminated spherical cap of height h on sphere of radius R
+\begin{tikzpicture}[>=Latex]
+  \def\R{1.9}
+  \def\alphaAng{24} % latitude angle of cap rim
+  \pgfmathsetmacro{\rx}{\R*cos(\alphaAng)}
+  \pgfmathsetmacro{\cy}{\R*sin(\alphaAng)}
+  \pgfmathsetmacro{\ry}{0.32}
+
+  \coordinate (O) at (0, 0);
+  \coordinate (CapCenter) at (0, \cy);
+  \coordinate (RimRight) at (\rx, \cy);
+  \coordinate (RimLeft) at (-\rx, \cy);
+  \coordinate (TopPole) at (0, \R);
+
+  % Sphere outline
+  \draw[thick] (O) circle (\R);
+  \node[left] at (-\R, 0) {$B$};
+  \node[right] at (\R, 0) {$A$};
+
+  % Center O
+  \node[dot_node] at (O) {};
+  \node[below] at (0, -0.08) {$O$};
+
+  % Spherical cap rim ellipse (front solid, back dashed)
+  \draw[thick] (RimLeft) arc (180:360:{\rx} and {\ry});
+  \draw[dashed, thick] (RimLeft) arc (180:0:{\rx} and {\ry});
+
+  % Vertical dashed axis and horizontal dashed radius of cap
+  \draw[dashed, thick] (O) -- (TopPole);
+  \draw[dashed, thick] (CapCenter) -- (RimRight);
+
+  % Cap height label h
+  \node[fill=white, inner sep=1pt] at (0.18, {(\cy+\R)/2 + 0.04}) {$h$};
+
+  % Radius R arrow to rim
+  \draw[->, thick] (O) -- (RimRight) node[midway, below right=-2pt] {$R$};
+\end{tikzpicture}

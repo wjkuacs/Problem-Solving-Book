@@ -1,0 +1,62 @@
+\begin{tikzpicture}[scale=1.0]
+  % 3D prism geometry:
+  % Flat base in yz-plane: height 2h along y, thickness w along z.
+  \coordinate (BT) at (0, 3.05);
+  \coordinate (BB) at (0, 0.15);
+  \coordinate (BA) at (-0.68, 1.32);
+
+  \coordinate (FT) at (2.25, 2.25);
+  \coordinate (FB) at (2.25, -0.65);
+  \coordinate (FA) at (1.57, 0.52);
+
+  % Hidden back vertical edge
+  \draw[dashed, thick] (BT) -- (BB);
+
+  % Visible prism edges
+  \draw[thick] (BT) -- (BA) -- (BB);
+  \draw[thick] (FT) -- (FA) -- (FB) -- (FT);
+  \draw[thick] (BT) -- (FT);
+  \draw[thick] (BA) -- (FA);
+  \draw[thick] (BB) -- (FB);
+
+  % Coordinate axes
+  % y-axis vertical from top face midpoint
+  \coordinate (Y0) at (1.125, 2.65);
+  \draw[vec] (Y0) -- ++(0, 0.95) node[right=1pt] {$y$};
+
+  % x-axis passing from back-left through prism and emerging up-right
+  \draw[thick] (-1.15, 0.20) -- (0.45, 0.90);
+  \draw[vec] (1.92, 1.54) -- (3.35, 2.16) node[below right=1pt] {$x$};
+
+  % z-axis passing from upper-left through prism and emerging down-right
+  \draw[thick] (-1.15, 1.80) -- (-0.42, 1.53);
+  \draw[vec] (2.25, 0.80) -- (3.45, 0.35) node[below right=1pt] {$z$};
+
+  % Angles A and alpha on front triangular face
+  \pgfmathsetmacro{\angFAT}{atan2(2.25-0.52, 2.25-1.57)}
+  \pgfmathsetmacro{\angFAB}{atan2(-0.65-0.52, 2.25-1.57)}
+  \draw (FA) ++(\angFAB:0.26) arc (\angFAB:\angFAT:0.26);
+  \node at ($(FA)+(0.44, 0.04)$) {$A$};
+
+  % Top alpha at FT
+  \pgfmathsetmacro{\angFTA}{atan2(0.52-2.25, 1.57-2.25)}
+  \draw (FT) ++(-90:0.46) arc (-90:\angFTA:0.46);
+  \node at ($(FT)+(-0.22, -0.78)$) {$\alpha$};
+
+  % Bottom alpha at FB
+  \pgfmathsetmacro{\angFBA}{atan2(0.52+0.65, 1.57-2.25)}
+  \draw (FB) ++(90:0.46) arc (90:\angFBA:0.46);
+  \node at ($(FB)+(-0.22, 0.78)$) {$\alpha$};
+
+  % Dimension 2h on the right
+  \draw (FT) -- ++(0.68, 0);
+  \draw (FB) -- ++(0.68, 0);
+  \draw[<->, >=Latex] ($(FT)+(0.50,0)$) -- ($(FB)+(0.50,0)$)
+    node[midway, fill=white, inner sep=2pt] {$2h$};
+
+  % Dimension w at the bottom
+  \draw (BB) -- ++(0, -0.58);
+  \draw (FB) -- ++(0, -0.58);
+  \draw[<->, >=Latex] ($(BB)+(0,-0.42)$) -- ($(FB)+(0,-0.42)$)
+    node[midway, fill=white, inner sep=2pt] {$w$};
+\end{tikzpicture}

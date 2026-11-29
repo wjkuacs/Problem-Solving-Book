@@ -1,0 +1,19 @@
+\begin{tikzpicture}[scale=1.0]
+  % Ceiling
+  \fill[ground] (-2.2, 3.0) rectangle (2.2, 3.25);
+  \draw[thick] (-2.2, 3.0) -- (2.2, 3.0);
+
+  % Two vertical suspension rods of length l
+  \draw[thick] (-1.45, 3.0) -- (-1.45, 0.14) node[midway, left] {$l$};
+  \draw[thick] (1.45, 3.0) -- (1.45, 0.14) node[midway, right] {$l$};
+
+  % Horizontal uniform plate of mass M
+  \draw[thick, fill=white] (-1.70, 0.04) rectangle (1.70, 0.14);
+  \node[below] at (0, 0.02) {$M$};
+
+  % Small ball of mass m at center of plate
+  \node[dot_node, label=above:$m$] at (0, 0.19) {};
+
+  % Initial horizontal velocity v_0
+  \draw[vec] (1.85, 0.09) -- (2.60, 0.09) node[right] {$v_0$};
+\end{tikzpicture}

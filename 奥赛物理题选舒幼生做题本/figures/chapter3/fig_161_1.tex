@@ -1,0 +1,18 @@
+\begin{tikzpicture}[scale=1]
+  \def\w{0.18}
+  \def\h{3.4}
+
+  \foreach \x/\qlab/\nlab in {
+    0.0/Q_1/1,
+    1.1/Q_2/2,
+    2.2/Q_3/3,
+    4.0/Q_{N-1}/N-1,
+    5.1/Q_N/N
+  } {
+    \draw[thick] (\x - \w/2, 0) rectangle (\x + \w/2, \h);
+    \node[above=3pt] at (\x, \h) {$\qlab$};
+    \node[below=3pt] at (\x, 0) {$\nlab$};
+  }
+
+  \node at (3.1, \h/2) {$\cdots$};
+\end{tikzpicture}

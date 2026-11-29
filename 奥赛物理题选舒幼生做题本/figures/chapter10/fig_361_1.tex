@@ -1,0 +1,28 @@
+\begin{tikzpicture}[scale=1.0]
+  % Smooth horizontal ground with hatching
+  \fill[ground] (-2.85, -0.22) rectangle (2.85, 0);
+  \draw[thick] (-2.85, 0) -- (2.85, 0);
+
+  % Left and right 45-degree triangular wedges
+  \draw[thick] (0, 0) -- (-2.25, 0) -- (-2.25, 2.25) -- cycle;
+  \draw[thick] (0, 0) -- (2.25, 0) -- (2.25, 2.25) -- cycle;
+
+  % Wedge mass labels
+  \node at (-1.75, 0.85) {$m$};
+  \node at (1.75, 0.85) {$m$};
+
+  % Angle arcs and labels
+  \draw (180:0.42) arc (180:135:0.42);
+  \node at (158:0.65) {$\theta$};
+  \draw (0:0.42) arc (0:45:0.42);
+  \node at (22:0.65) {$\theta$};
+  \node at (0, 1.05) {$\theta = 45^\circ$};
+
+  % Top spheres and connecting elastic rod
+  \draw[very thick] (-2.14, 2.25) -- (2.14, 2.25)
+    node[midway, above=2pt] {$k$};
+  \fill[black] (-2.14, 2.25) circle (2.8pt);
+  \fill[black] (2.14, 2.25) circle (2.8pt);
+  \node[above=2pt] at (-2.14, 2.28) {$m$};
+  \node[above=2pt] at (2.14, 2.28) {$m$};
+\end{tikzpicture}

@@ -1,0 +1,53 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\R{2.55}
+  \def\ang{42}
+  \def\r{0.52}
+
+  % Arc center O and tangency points
+  \coordinate (O) at (0, \R);
+  \coordinate (G) at (0, 0);
+  \coordinate (T) at ({-\R*sin(\ang)}, {\R*(1-cos(\ang))});
+
+  % Horizontal ground
+  \draw[thick] (0, 0) -- (2.9, 0);
+  \fill[ground] (0, -0.22) rectangle (2.9, 0);
+  \node[below=8pt] at (1.45, 0) {\text{水平地面}};
+
+  % Circular arc
+  \draw[thick] (G) arc[start angle=270, end angle={270-\ang}, radius=\R];
+
+  % Slope line going up-left from T
+  \coordinate (TopSlope) at ($(T) + ({180-\ang}:3.25)$);
+  \draw[thick] (T) -- (TopSlope);
+
+  % Ball resting on slope at distance 2.35 from T
+  \coordinate (K) at ($(T) + ({180-\ang}:2.35)$);
+  \coordinate (C) at ($(K) + ({90-\ang}:\r)$);
+  \draw[thick] (C) circle (\r);
+  \node[dot_node] at (C) {};
+  \draw[vec] (C) -- (K) node[midway, right=2pt] {$r$};
+
+  % Dashed lines from O
+  \draw[dashed] (O) -- (G) node[midway, right=2pt] {$R$};
+  \draw[dashed] (O) -- (T);
+
+  % Angle theta at O
+  \draw ($(O)+(270:0.65)$) arc[start angle=270, end angle={270-\ang}, radius=0.65];
+  \node at ($(O)+({270-0.5*\ang}:0.88)$) {$\theta$};
+
+  % Horizontal dashed line at T and angle theta at T
+  \draw[dashed] (T) -- (-4.15, {\R*(1-cos(\ang))});
+  \draw ($(T)+(180:0.65)$) arc[start angle=180, end angle={180-\ang}, radius=0.65];
+  \node at ($(T)+({180-0.45*\ang}:0.92)$) {$\theta$};
+
+  % Horizontal dashed line at K and vertical height h
+  \path let \p1=(K), \p2=(T) in
+    coordinate (Kleft) at (-4.15, \y1)
+    coordinate (Tleft) at (-4.15, \y2)
+    coordinate (Htop) at (-3.92, \y1)
+    coordinate (Hbot) at (-3.92, \y2);
+  \draw[dashed] (K) -- (Kleft);
+  \draw[vec] ($(Htop)!0.5!(Hbot) + (0, 0.25)$) -- (Htop);
+  \draw[vec] ($(Htop)!0.5!(Hbot) - (0, 0.25)$) -- (Hbot);
+  \node at ($(Htop)!0.5!(Hbot)$) {$h$};
+\end{tikzpicture}

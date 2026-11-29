@@ -1,0 +1,51 @@
+\begin{tikzpicture}[scale=1.0]
+  % Ladder x positions:
+  % Source at x = 0
+  % Nodes: V1 at 1.65, V2 at 3.30, Vn at 5.15, V_{n+1} at 6.80, V_{N-1} at 8.65, V_N at 10.30
+  \def\yTop{2.0}
+  \def\yBot{0.0}
+
+  % Voltage source V0 on left
+  \draw (0, \yTop) -- (0, 1.07);
+  \draw (-0.20, 1.07) -- (0.20, 1.07);
+  \draw[very thick] (-0.11, 0.93) -- (0.11, 0.93);
+  \draw (0, 0.93) -- (0, \yBot);
+  \node[left=4pt] at (0, 1.0) {$V_0$};
+
+  % Horizontal resistors R_A
+  \foreach \xstart/\xend in {0/1.65, 1.65/3.30, 5.15/6.80, 8.65/10.30} {
+    \pgfmathsetmacro{\xmid}{0.5*(\xstart+\xend)}
+    \draw (\xstart, \yTop) -- (\xmid-0.33, \yTop);
+    \draw[thick] (\xmid-0.33, \yTop-0.11) rectangle (\xmid+0.33, \yTop+0.11);
+    \node[above=2pt] at (\xmid, \yTop+0.11) {$R_A$};
+    \draw (\xmid+0.33, \yTop) -- (\xend, \yTop);
+  }
+
+  % Dashed gaps on top rail
+  \draw (3.30, \yTop) -- (3.70, \yTop);
+  \draw[dashed] (3.70, \yTop) -- (4.75, \yTop);
+  \draw (4.75, \yTop) -- (5.15, \yTop);
+
+  \draw (6.80, \yTop) -- (7.20, \yTop);
+  \draw[dashed] (7.20, \yTop) -- (8.25, \yTop);
+  \draw (8.25, \yTop) -- (8.65, \yTop);
+
+  % Bottom rail
+  \draw (0, \yBot) -- (3.70, \yBot);
+  \draw[dashed] (3.70, \yBot) -- (4.75, \yBot);
+  \draw (4.75, \yBot) -- (7.20, \yBot);
+  \draw[dashed] (7.20, \yBot) -- (8.25, \yBot);
+  \draw (8.25, \yBot) -- (10.30, \yBot);
+
+  % Vertical shunt resistors R_B and node labels
+  \foreach \x/\lbl/\hasdot in {1.65/$V_1$/1, 3.30/$V_2$/1, 5.15/$V_n$/1, 6.80/$V_{n+1}$/1, 8.65/$V_{N-1}$/0, 10.30/$V_N$/1} {
+    \draw (\x, \yTop) -- (\x, 1.33);
+    \draw[thick] (\x-0.11, 0.67) rectangle (\x+0.11, 1.33);
+    \node[right=2pt] at (\x+0.11, 1.0) {$R_B$};
+    \draw (\x, 0.67) -- (\x, \yBot);
+    \ifnum\hasdot=1
+      \fill (\x, \yTop) circle (1.6pt);
+    \fi
+    \node[above=3pt] at (\x, \yTop) {\lbl};
+  }
+\end{tikzpicture}

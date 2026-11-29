@@ -1,0 +1,52 @@
+% fig_064_2: Three-body symmetric spiral trajectories
+\begin{tikzpicture}[>=Latex]
+  \def\rZero{1.05}
+  \def\rOut{2.25}
+
+  % Coordinate axes
+  \draw[axis] (0, 0) -- (2.8, 0);
+  \draw[axis] (0, 0) -- (0, 2.7);
+  \node[below=2pt] at (0.04, -0.02) {$O$};
+
+  % Three 3-fold symmetric clockwise inward spirals:
+  % Parameter t in [0, 1] maps from outer point P_k (t=1) to inner radius r_0 (t=0)
+  % Plotting from t=1 down to t=0 draws clockwise inward with arrow near start
+  \foreach \ang/\pname in {0/P_1, 120/P_2, 240/P_3} {
+    \draw[thick, postaction={decorate},
+      decoration={markings, mark=at position 0.08 with {\arrow{Latex}}}]
+      plot[domain=0:1, samples=48, variable=\t]
+      ({(\rZero + (\rOut - \rZero)*(0.45*(1-\t) + 0.55*(1-\t)*(1-\t)))*cos(\ang + 360*(1-\t))},
+       {(\rZero + (\rOut - \rZero)*(0.45*(1-\t) + 0.55*(1-\t)*(1-\t)))*sin(\ang + 360*(1-\t))});
+
+    % Inner radius vector r_0
+    \draw[->, >=Latex] (0, 0) -- (\ang:\rZero);
+    % Outer particle dot
+    \node[dot_node] (P\ang) at (\ang:\rOut) {};
+  }
+
+  % Outer particle labels matching reference positions
+  \node[above=2pt] at (P0) {$m$};
+  \node[below right=1pt] at (P0) {$P_1$};
+  \node[below left=2pt] at (P120) {$m$};
+  \node[above=2pt] at (P120) {$P_2$};
+  \node[below right=1pt] at (P240) {$m$};
+  \node[below left=2pt] at (P240) {$P_3$};
+
+  % Inner dots at 120 deg and 240 deg (matching reference)
+  \node[dot_node] at (120:\rZero) {};
+  \node[dot_node] at (240:\rZero) {};
+
+  % Labels for r_0 vectors
+  \node[below] at (0:{0.55*\rZero}) {$r_0$};
+  \node[left] at (120:{0.55*\rZero}) {$r_0$};
+  \node[left=2pt] at (240:{0.68*\rZero}) {$r_0$};
+
+  % Radius vector r and angle theta in first quadrant
+  \def\angR{54}
+  \pgfmathsetmacro\tR{\angR/360}
+  \pgfmathsetmacro\radR{\rZero + (\rOut - \rZero)*(0.45*\tR + 0.55*\tR*\tR)}
+  \draw[->, >=Latex] (0, 0) -- (\angR:\radR);
+  \node[above left] at (\angR:{0.62*\radR}) {$r$};
+  \draw (0.48, 0) arc (0:\angR:0.48);
+  \node at ({0.5*\angR}:0.68) {$\theta$};
+\end{tikzpicture}

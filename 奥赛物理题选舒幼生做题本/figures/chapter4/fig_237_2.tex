@@ -1,0 +1,38 @@
+\begin{tikzpicture}
+  % Vertical z-axis (no arrowhead)
+  \draw (0,-1.95) -- (0,2.45);
+
+  % Horizontal dashed x-axis
+  \draw[dashed, ->] (0,0) -- (5.3,0) node[right] {$x$};
+
+  % Upper dashed boundary z_s and lower tick -z_b
+  \draw[dashed] (0,1.9) -- (4.7,1.9);
+  \node[left] at (0,1.9) {$z_{\mathrm{s}}$};
+  \draw (0,-1.55) -- (0.08,-1.55);
+  \node[left] at (0,-1.55) {$-z_{\mathrm{b}}$};
+
+  % Origin O (S) and point X (H)
+  \node[dot_node] at (0,0) {};
+  \node[left=2pt] at (0,0) {$O$};
+  \node[below right=2pt] at (0,0) {$S$};
+
+  \node[dot_node] at (4.4,0) {};
+  \node[above=4pt] at (4.4,0) {$X$};
+  \node[below=4pt] at (4.4,0) {$H$};
+
+  % Sound ray curve: y = 1.45 * (1 - exp(-1.15 * x))
+  \draw[thick, ->, domain=0:3.1, samples=80]
+    plot (\x, {1.45*(1 - exp(-1.15*\x))});
+
+  % Tangent at O: angle from x-axis is 59.05 deg (theta_0 = 30.95 deg from vertical)
+  \draw[dashed] (0,0) -- (59.05:1.25);
+  \draw (0,0.68) arc[start angle=90, end angle=59.05, radius=0.68];
+  \node at (74.5:0.95) {$\theta_0$};
+
+  % Intermediate point at x = 1.8: y = 1.267, tangent slope = 0.210 (11.86 deg from x-axis)
+  \coordinate (Q) at (1.8, 1.267);
+  \draw[dashed] (1.8, 0.72) -- (1.8, 1.76);
+  \draw[dashed] (Q) -- ++(11.86:0.95);
+  \draw (1.8, 1.62) arc[start angle=90, end angle=11.86, radius=0.353];
+  \node at ($(Q) + (50:0.55)$) {$\theta$};
+\end{tikzpicture}

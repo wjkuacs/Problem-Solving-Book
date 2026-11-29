@@ -1,0 +1,41 @@
+% fig_120_1: 大气压强随下落时间变化曲线
+\begin{tikzpicture}[scale=1.0]
+  % 坐标网格：x 对应 0~5000 s (每格 500 s = 0.55 cm)，y 对应 0~70 (每格 10 = 0.55 cm)
+  \draw[thin, gray!65, step=0.55] (0, 0) grid (5.5, 3.85);
+  \draw[thick] (0, 0) rectangle (5.5, 3.85);
+
+  % 坐标轴箭头
+  \draw[axis, thick] (0, 0) -- (0, 4.35);
+  \draw[axis, thick] (0, 0) -- (6.05, 0);
+
+  % 坐标轴标签与刻度
+  \node[above right=1pt and -18pt] at (0, 4.35) {$p\text{（约定单位）}$};
+  \node[below=3pt] at (5.9, 0) {$t/\mathrm{s}$};
+  \node[below left=2pt] at (0, 0) {$0$};
+
+  \foreach \x/\lbl in {1.1/1000, 2.2/2000, 3.3/3000, 4.4/4000} {
+    \node[below=3pt] at (\x, 0) {$\lbl$};
+  }
+  \foreach \y/\lbl in {1.1/20, 2.2/40, 3.3/60} {
+    \node[left=3pt] at (0, \y) {$\lbl$};
+  }
+
+  % 压强曲线 p(t)（在 t = 3750 s 即 x = 4.125 cm 处到达 S，p = 55 即 y = 3.025 cm）
+  \draw[very thick, smooth] plot coordinates {
+    (0.0,   0.02)
+    (0.55,  0.04)
+    (1.10,  0.08)
+    (1.65,  0.16)
+    (2.20,  0.30)
+    (2.75,  0.55)
+    (3.30,  1.00)
+    (3.65,  1.48)
+    (3.92,  2.15)
+    (4.125, 3.025)
+  };
+
+  % 终点 S 处的竖直虚线与切线虚线（切线交 t 轴于 t = 3250 s 即 x = 3.575 cm）
+  \draw[dashed, thick] (4.125, 0) -- (4.125, 3.025);
+  \draw[dashed, thick] (3.575, 0) -- (4.125, 3.025);
+  \node[above=4pt] at (4.125, 3.15) {$S$};
+\end{tikzpicture}

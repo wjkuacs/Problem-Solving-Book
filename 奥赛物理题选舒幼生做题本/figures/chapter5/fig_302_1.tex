@@ -1,0 +1,31 @@
+% 【题15】运动正方形框架 ABCD 与质点 P
+\begin{tikzpicture}[scale=1.0]
+  % 坐标轴
+  \draw[axis] (-0.8, 0) -- (4.8, 0) node[below right] {$x$};
+  \draw[axis] (0, -0.5) -- (0, 3.5) node[left] {$y$};
+  \node[below left] at (0, 0) {$O$};
+
+  % 正方形框架 ABCD（略离坐标轴以清晰显示）
+  \coordinate (A) at (0.12, 0.12);
+  \coordinate (B) at (1.92, 0.12);
+  \coordinate (C) at (1.92, 1.92);
+  \coordinate (D) at (0.12, 1.92);
+  \draw[thick] (A) rectangle (C);
+
+  % 顶点标签
+  \node[below] at (0.20, 0) {$A$};
+  \node[below] at (1.92, 0) {$B$};
+  \node[above] at (C) {$C$};
+  \node[above] at (0.24, 1.92) {$D$};
+
+  % 质点 P 及其速度箭头 u
+  \node[dot_node] (P) at (0.28, 0.28) {};
+  \node[above=4pt] at (0.30, 0.35) {$P$};
+  \draw[vec] (P) -- (1.10, 0.28) node[above right, inner sep=2pt] {$u$};
+
+  % 内部逆时针循环箭头
+  \draw[vec] (1.04, 1.16) ++(-55:0.38) arc (-55:200:0.38);
+
+  % 框架整体向右运动箭头
+  \draw[vec] (2.30, 1.02) -- (3.35, 1.02);
+\end{tikzpicture}

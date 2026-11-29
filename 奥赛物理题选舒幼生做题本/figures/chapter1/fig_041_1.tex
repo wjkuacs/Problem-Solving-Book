@@ -1,0 +1,28 @@
+% fig_041_1: Rod with ends A in vertical track and B on horizontal track
+\begin{tikzpicture}
+  % Horizontal track and vertical track walls
+  \draw[thick] (-1.6, 3.6) -- (1.9, 3.6);
+  \draw[thick, name path=lwall] (-0.45, 3.6) -- (-0.45, 0);
+  \draw[thick, name path=rwall] (0.05, 3.6) -- (0.05, 0);
+
+  % Endpoints A and B
+  \coordinate (A) at (-0.20, 0.55);
+  \coordinate (B) at (1.15, 3.82);
+  \coordinate (TopWall) at (0.05, 3.6);
+
+  % Rod
+  \draw[thick, name path=rod] (A) -- (B) node[pos=0.56, right=3pt] {$2l$};
+
+  % Intersection of rod with right vertical wall
+  \path[name intersections={of=rod and rwall, by=I}];
+
+  % Angle theta_0 between right vertical wall and rod
+  \pic[draw, angle radius=20pt] {angle = B--I--TopWall};
+  \node at ($(I) + (78:1.12)$) {$\theta_0$};
+
+  % Point masses A and B
+  \node[dot_node] at (A) {};
+  \node[dot_node] at (B) {};
+  \node[below left=0pt and 8pt] at (A) {$A$};
+  \node[above right=1pt and 2pt] at (B) {$B$};
+\end{tikzpicture}

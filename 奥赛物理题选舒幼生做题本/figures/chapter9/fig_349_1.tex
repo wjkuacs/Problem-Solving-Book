@@ -1,0 +1,31 @@
+% fig_349_1: Four parallel conducting plates A, B, C, D
+\begin{tikzpicture}[>=Latex]
+  % Plate dimensions and vertical positions
+  \def\pw{3.2}
+  \def\ph{0.18}
+  \def\yA{3.6}
+  \def\yB{2.4}
+  \def\yC{1.0}
+  \def\yD{0.0}
+
+  % Draw four horizontal plates
+  \foreach \y/\lbl in {\yA/A, \yB/B, \yC/C, \yD/D} {
+    \draw[thick] (-\pw/2, \y-\ph/2) rectangle (\pw/2, \y+\ph/2);
+    \node[left] at (-\pw/2 - 0.15, \y) {$\lbl$};
+  }
+
+  % Charge q on plate B
+  \node[right] at (\pw/2 + 0.12, \yB) {$q$};
+
+  % Distance d1 between A and B
+  \draw[<->, thin] (0, \yB+\ph/2) -- (0, \yA-\ph/2)
+    node[midway, fill=white, inner sep=1.5pt] {$d_1$};
+
+  % Dashed connecting wire / spacing d0 between B and C
+  \draw[dashed, thick] (0, \yC+\ph/2) -- (0, \yB-\ph/2);
+  \node[right] at (0.15, {(\yB+\yC)/2}) {$d_0$};
+
+  % Distance d2 between C and D
+  \draw[<->, thin] (0, \yD+\ph/2) -- (0, \yC-\ph/2)
+    node[midway, fill=white, inner sep=1.5pt] {$d_2$};
+\end{tikzpicture}

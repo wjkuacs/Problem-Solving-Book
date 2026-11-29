@@ -1,0 +1,20 @@
+% fig_241_2: 球冠几何关系 (球心 O, 半径 R, 球冠高 h)
+\begin{tikzpicture}
+  \def\R{1.85}
+  \def\ycut{0.78}
+  \pgfmathsetmacro{\acut}{sqrt(\R*\R - \ycut*\ycut)}
+  \def\bcut{0.26}
+  % 球外轮廓
+  \draw[thick] (0,0) circle (\R);
+  % 水平截面椭圆（后半虚线，前半实线）
+  \draw[dashed, thick] (\acut,\ycut) arc[start angle=0, end angle=180, x radius=\acut, y radius=\bcut];
+  \draw[thick] (-\acut,\ycut) arc[start angle=180, end angle=360, x radius=\acut, y radius=\bcut];
+  % 竖直轴线与水平半径（虚线）
+  \draw[dashed, thick] (0,0) -- (0,\R);
+  \draw[dashed, thick] (0,\ycut) -- (\acut,\ycut);
+  % 半径 R 实线
+  \draw[thick] (0,0) -- (\acut,\ycut) node[midway, below right=0pt] {$R$};
+  % 球心 O 与高度 h 标注
+  \node[below left=1pt] at (0,0) {$O$};
+  \node[fill=white, inner sep=1.5pt] at (0,{0.5*(\ycut+\R)}) {$h$};
+\end{tikzpicture}

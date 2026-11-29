@@ -1,0 +1,54 @@
+% fig_251_1: 折射（球面折射、透镜折射）成像光路和相关参量
+\begin{tikzpicture}[scale=1.0]
+  % 主光轴与光具主面
+  \draw[thick] (-3.1, 0) -- (4.1, 0);
+  \draw[dashed, thick] (0, -1.30) -- (0, 1.55);
+  \node[above=2pt] at (0, 1.55) {光具};
+
+  % 物 h 与像 h'
+  \draw[->, thick] (-2.65, 0) -- (-2.65, 0.90);
+  \node[left=2pt] at (-2.65, 0.45) {$h$};
+
+  \draw[->, thick] (3.50, 0) -- (3.50, -0.80);
+  \node[right=2pt] at (3.50, -0.40) {$h'$};
+
+  % 焦点 Fu 与 Fv
+  \node[dot_node] (Fu) at (-1.25, 0) {};
+  \node[below=3pt] at (Fu) {$F_u$};
+
+  \node[dot_node] (Fv) at (1.85, 0) {};
+  \node[above right=2pt] at (Fv) {$F_v$};
+
+  % 两条特征光线（带方向箭头）
+  \begin{scope}[
+    decoration={markings, mark=at position 0.52 with {\arrow{Latex}}}
+  ]
+    % 光线 1：平行主光轴入射，过像方焦点 Fv
+    \draw[thick, postaction={decorate}] (-2.65, 0.90) -- (0, 0.90);
+    \draw[thick, postaction={decorate}] (0, 0.90) -- (1.85, 0);
+    \draw[thick] (1.85, 0) -- (3.50, -0.80);
+
+    % 光线 2：过物方焦点 Fu 入射，平行主光轴出射
+    \draw[thick, postaction={decorate}] (-2.65, 0.90) -- (-1.25, 0);
+    \draw[thick] (-1.25, 0) -- (0, -0.80);
+    \draw[thick, postaction={decorate}] (0, -0.80) -- (3.50, -0.80);
+  \end{scope}
+
+  % 折射率与焦距标注
+  \node[above=2pt] at (-1.35, 0.90) {$n_u$};
+  \node[above right=1pt] at (0.80, 0.45) {$n_v$};
+  \node[above=2pt] at (-0.62, 0) {$f_u$};
+  \node[below=2pt] at (0.92, 0) {$f_v$};
+
+  % 下方物距 u 与像距 v 标注
+  \draw[thin] (-2.65, -0.95) -- (-2.65, -1.40);
+  \draw[thin] (3.50, -0.95) -- (3.50, -1.40);
+
+  \draw[->] (-1.55, -1.18) -- (-2.65, -1.18);
+  \draw[->] (-1.10, -1.18) -- (0, -1.18);
+  \node at (-1.325, -1.18) {$u$};
+
+  \draw[->] (1.52, -1.18) -- (0, -1.18);
+  \draw[->] (1.98, -1.18) -- (3.50, -1.18);
+  \node at (1.75, -1.18) {$v$};
+\end{tikzpicture}

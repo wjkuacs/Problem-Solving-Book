@@ -1,0 +1,35 @@
+% 【题1】图1：直线段 AB 与圆弧段 A'B' 电荷分布比较
+\begin{tikzpicture}[scale=1.0]
+  % 圆心 O 与半径 R
+  \def\R{2.45}
+  \def\angL{222} % O 到 A 的方向角
+  \def\angR{292} % O 到 B 的方向角
+
+  \coordinate (O) at (0, \R);
+  \coordinate (T) at (0, 0);
+  \coordinate (Ap) at ($(O) + (\angL:\R)$);
+  \coordinate (Bp) at ($(O) + (\angR:\R)$);
+  % A、B 位于直线 y=0 上，与 O 共线
+  \coordinate (A) at ({\R / tan(\angL - 180) * (-1)}, 0);
+  \coordinate (B) at ({\R / tan(360 - \angR)}, 0);
+
+  % 虚线半径与延长线
+  \draw[dashed, semithick] (O) -- (A);
+  \draw[dashed, semithick] (O) -- (B);
+  \draw[dashed, semithick] (O) -- (T) node[midway, left, inner sep=2pt] {$R$};
+
+  % 直线段 AB 与圆弧段 A'B'
+  \draw[thick] (A) -- (B);
+  \draw[thick] (Ap) arc (\angL:\angR:\R);
+
+  % 夹角 theta
+  \draw[semithick] (O) ++(\angL:0.55) arc (\angL:\angR:0.55);
+  \node at ($(O) + (254:0.78)$) {$\theta$};
+
+  % 顶点标签
+  \node[above, inner sep=2pt] at (O) {$O$};
+  \node[above left, inner sep=1.5pt] at (Ap) {$A'$};
+  \node[above right, inner sep=1.5pt] at (Bp) {$B'$};
+  \node[below, inner sep=3pt] at (A) {$A$};
+  \node[below, inner sep=3pt] at (B) {$B$};
+\end{tikzpicture}

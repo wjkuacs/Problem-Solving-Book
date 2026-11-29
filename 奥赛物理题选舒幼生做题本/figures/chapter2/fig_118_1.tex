@@ -1,0 +1,42 @@
+% fig_118_1: 悬挂在氯气容器中的镀金属玻璃板及其俯视图
+\begin{tikzpicture}[scale=1.0]
+  % 外容器矩形框
+  \draw[thick] (0, 0) rectangle (5.4, 6.2);
+
+  % 中心对称虚线
+  \draw[dashed] (2.7, 6.2) -- (2.7, 2.65);
+
+  % 两根等长细线
+  \draw[thin] (1.3, 6.2) -- (1.3, 4.3);
+  \draw[thin] (4.1, 6.2) -- (4.1, 4.3);
+  \node[left=3pt]  at (1.3, 5.25) {$2a$};
+  \node[right=3pt] at (4.1, 5.25) {$2a$};
+
+  % 玻璃板正视图（左半部分涂有金属薄膜）
+  \fill[pattern=dots, pattern color=black!80] (0.95, 3.6) rectangle (2.7, 4.3);
+  \draw[thick] (0.95, 3.6) rectangle (4.45, 4.3);
+  \draw[dashed] (2.7, 3.6) -- (2.7, 4.3);
+
+  % 正视图尺寸标注
+  \node[above=2pt] at (1.95, 4.3) {$a$};
+  \node[above=2pt] at (3.45, 4.3) {$a$};
+  \node[below=2pt] at (1.825, 3.6) {$b$};
+  \node[below=2pt] at (3.575, 3.6) {$b$};
+  \node[left=2pt]  at (0.95, 3.95) {$c$};
+  \node[right=2pt] at (4.45, 3.95) {$c$};
+
+  % 玻璃板俯视图（带左右括号）
+  \draw[thick] (0.95, 2.22) rectangle (4.45, 2.38);
+  \filldraw[thick, fill=white, pattern=north east lines, pattern color=black!75]
+    (0.95, 2.06) rectangle (2.7, 2.22);
+  \filldraw[thick, fill=white, pattern=north east lines, pattern color=black!75]
+    (2.7, 2.38) rectangle (4.45, 2.54);
+  \node at (2.7, 1.48) {玻璃板俯视图};
+
+  % 俯视图两侧大括号弧线
+  \draw[thick] (0.65, 2.65) .. controls (0.4, 2.2) and (0.4, 1.7) .. (0.65, 1.25);
+  \draw[thick] (4.75, 2.65) .. controls (5.0, 2.2) and (5.0, 1.7) .. (4.75, 1.25);
+
+  % 容器底部气体标注
+  \node at (2.7, 0.55) {$\mathrm{Cl}_2\text{气},\ p$};
+\end{tikzpicture}

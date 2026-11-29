@@ -1,0 +1,23 @@
+% 【题21】运动点光源与 S 系观察者 P
+\begin{tikzpicture}[scale=1.0]
+  % S 系坐标轴
+  \draw[axis] (0, 0) -- (4.6, 0) node[right] {$x$};
+  \draw[axis] (0, 0) -- (0, 2.3) node[left] {$y$};
+  \node[below left] at (0, 0) {$O$};
+  \node at (0.65, 0.85) {$S\text{ 系}$};
+
+  % 点光源及其速度 v
+  \node[dot_node] (src) at (0.75, 1.75) {};
+  \node[above=4pt] at (0.85, 1.78) {点光源};
+  \draw[vec] (src) -- (2.25, 1.75) node[right] {$\boldsymbol{v}$};
+
+  % 观察者 P
+  \node[dot_node] (P) at (3.15, 0.45) {};
+  \node[below right=1pt] at (P) {$P$};
+  \node[above right=2pt] at (3.00, 0.52) {观察者};
+
+  % 视线连线与夹角 theta
+  \draw[dashed] (src) -- (P);
+  \draw (src) ++(0:0.70) arc (0:-28.4:0.70);
+  \node at (1.66, 1.54) {$\theta$};
+\end{tikzpicture}

@@ -1,0 +1,28 @@
+\begin{tikzpicture}[scale=1.0]
+  % Slender isosceles triangular prism
+  \def\xbase{0.70}
+  \coordinate (Top) at (\xbase, 2.0);
+  \coordinate (Bot) at (\xbase, -2.0);
+  \coordinate (Apex) at (0, 0);
+
+  \draw[thick] (Top) -- (Apex) -- (Bot) -- cycle;
+
+  % Top angle alpha
+  \pgfmathsetmacro{\angTA}{atan2(-2.0, -\xbase)}
+  \draw (Top) ++(-90:0.68) arc (-90:\angTA:0.68);
+  \node at ($(Top)+(-0.22, -1.02)$) {$\alpha$};
+
+  % Incident horizontal ray hitting upper slanted face at y = 0.75
+  % Face equation: x = \xbase * y / 2.0
+  \pgfmathsetmacro{\xhit}{\xbase * 0.75 / 2.0}
+  \draw[thick] (-1.65, 0.75) -- (\xhit, 0.75);
+
+  % Refracted ray emerging from vertical right face slightly lower (at y = 0.55)
+  \coordinate (Exit) at (\xbase, 0.55);
+  \draw[dashed, thick] (Exit) -- (2.40, 0.55);
+  \draw[thick] (Exit) -- ($(Exit)+(-23:1.80)$);
+
+  % Deviation angle theta
+  \draw (Exit) ++(0:0.68) arc (0:-23:0.68);
+  \node at ($(Exit)+(-11.5:0.95)$) {$\theta$};
+\end{tikzpicture}

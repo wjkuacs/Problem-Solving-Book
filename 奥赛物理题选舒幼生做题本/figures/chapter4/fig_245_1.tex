@@ -1,0 +1,25 @@
+% fig_245_1: 平凸薄透镜与平面镜组合 (点光源 S, 距离 l)
+\begin{tikzpicture}
+  % 主光轴
+  \draw[thick] (-3.1,0) -- (2.9,0);
+
+  % 物点 S
+  \node[dot_node] (S) at (-2.55,0) {};
+  \node[above=3pt] at (S) {$S$};
+
+  % 平凸透镜 (左平面位于 x = 0.25)
+  \draw[thick] (0.25,1.35) arc[start angle=30, end angle=-30, radius=2.7] -- cycle;
+
+  % 右侧垂直平面镜及阴影线
+  \def\xm{2.15}
+  \draw[thick] (\xm,-1.5) -- (\xm,1.5);
+  \foreach \y in {-1.42, -1.24, ..., 1.38} {
+    \draw (\xm,\y) -- (\xm+0.14,\y+0.16);
+  }
+
+  % 距离 l 标注
+  \draw[thick] (-2.55,-0.35) -- (-2.55,-0.95);
+  \draw[->, >=Latex, thick] (-1.45,-0.65) -- (-2.55,-0.65);
+  \draw[->, >=Latex, thick] (-0.85,-0.65) -- (0.25,-0.65);
+  \node at (-1.15,-0.65) {$l$};
+\end{tikzpicture}

@@ -1,0 +1,26 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\ang{21}
+  \def\R{4.4}
+  \coordinate (Q) at (0,0);
+
+  % Horizontal reference line and velocity vector
+  \draw[dashed] (Q) -- (5.0,0);
+  \draw[vec] (Q) -- (1.45,0);
+  \node[above] at (1.85, 0.08) {$\boldsymbol{v}$};
+
+  % Position vectors r(t)
+  \draw[vec] (Q) -- (\ang:\R);
+  \draw[vec] (Q) -- (-\ang:\R);
+  \node[above left=2pt] at (\ang:0.75*\R) {$\boldsymbol{r}(t)$};
+  \node[below left=2pt] at (-\ang:0.75*\R) {$\boldsymbol{r}(t)$};
+
+  % Angle arcs and labels
+  \draw (0.78,0) arc (0:\ang:0.78);
+  \draw (0.78,0) arc (0:-\ang:0.78);
+  \node at (0.52*\ang:1.35) {$\phi$};
+  \node at (-0.52*\ang:1.35) {$\phi$};
+
+  % Charge Q and time label
+  \node[dot_node, label=left:$Q$] at (Q) {};
+  \node[below=6pt] at (-0.25, -0.15) {（$t$\text{时刻位置}）};
+\end{tikzpicture}

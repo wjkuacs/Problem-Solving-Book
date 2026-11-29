@@ -1,0 +1,42 @@
+% 【题9】四杆铰链菱形 ABCD 运动学分析
+\begin{tikzpicture}[scale=1.0]
+  \def\r{1.85}
+  \coordinate (A) at (-\r,0);
+  \coordinate (B) at (0,\r);
+  \coordinate (C) at (\r,0);
+  \coordinate (D) at (0,-\r);
+
+  % 菱形四边
+  \draw[thick] (A) -- (B) -- (C) -- (D) -- cycle;
+
+  % 对角线 AC 虚线
+  \draw[dashed] (A) -- (C);
+
+  % 铰链节点
+  \foreach \pt in {A,B,C,D} {
+    \node[dot_node] at (\pt) {};
+  }
+
+  % 顶点标注
+  \node[left] at (A) {$A$};
+  \node[below left] at ($(A) + (0.10,-0.18)$) {（不动）};
+  \node[above] at (B) {$B$};
+  \node[above=2pt] at (C) {$C$};
+  \node[below] at (D) {$D$};
+
+  % 杆长标注
+  \path (A) -- (B) node[midway, above left, inner sep=2pt] {$l$};
+  \path (B) -- (C) node[midway, above right, inner sep=2pt] {$l$};
+  \path (A) -- (D) node[midway, below left, inner sep=2pt] {$l$};
+  \path (C) -- (D) node[midway, below right, inner sep=2pt] {$l$};
+
+  % 角度标注 45°
+  \draw (A) ++(0:0.48) arc (0:45:0.48);
+  \node at ($(A) + (21:0.78)$) {$45^\circ$};
+  \draw (C) ++(180:0.48) arc (180:135:0.48);
+  \node at ($(C) + (159:0.78)$) {$45^\circ$};
+
+  % C 端速度与加速度矢量
+  \draw[vec] ($(C) + (0.16, 0.08)$) -- ($(C) + (1.12, 0.08)$) node[midway, above] {$v$};
+  \draw[vec] ($(C) + (0.16, -0.08)$) -- ($(C) + (1.12, -0.08)$) node[midway, below] {$a$};
+\end{tikzpicture}

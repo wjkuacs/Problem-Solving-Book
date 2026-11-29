@@ -1,0 +1,17 @@
+% 【题3】图2 隧道佯谬（S2系）
+\begin{tikzpicture}
+  % Tunnel walls (closed left end, hinged door at bottom right)
+  \draw[very thick] (3.9,1.15) -- (0,1.15) -- (0,0) -- (3.9,0) -- (4.55,-0.72);
+  \node[above=2pt] at (0,1.15) {$A_1$};
+  \node[above=2pt] at (3.9,1.15) {$B_1$};
+  \node[right=2pt] at (4.55,-0.70) {门};
+
+  % Train inside tunnel extending past B1
+  \draw[very thick] (0.22,0.22) rectangle (4.55,0.93);
+  \node at (0.62,0.575) {$A_2$};
+  \node[right=2pt] at (4.55,0.575) {$B_2$};
+
+  % Velocity arrow below tunnel
+  \draw[vec] (1.35,-0.32) -- (2.15,-0.32);
+  \node[below=1pt] at (1.75,-0.32) {$v$};
+\end{tikzpicture}

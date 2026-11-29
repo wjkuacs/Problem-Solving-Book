@@ -1,0 +1,27 @@
+\begin{tikzpicture}[scale=1.0]
+  % Magnetic field into the page (crosses)
+  \foreach \x in {0, 1.0, 3.0, 4.0} {
+    \node at (\x, 1.1) {$\times$};
+    \node at (\x, -1.3) {$\times$};
+  }
+  \node at (2.0, 1.1) {$\boldsymbol{B}$};
+  \node at (2.0, -1.3) {$\boldsymbol{B}$};
+
+  % Points a and b on horizontal line
+  \node[dot_node, label=left:$a$, label=above:$P$] (a) at (0.2, 0) {};
+  \node[dot_node, label=right:$b$] (b) at (3.8, 0) {};
+
+  % Initial velocity arrow and dashed trajectory line
+  \draw[vec] (a) -- (1.4, 0) node[midway, above] {$v$};
+  \draw[dashed, thick] (1.4, 0) -- (b);
+
+  % Dimension l between a and b
+  \draw[thin] (0.2, -0.3) -- (0.2, -0.8);
+  \draw[thin] (3.8, -0.3) -- (3.8, -0.8);
+  \node (l_lbl) at (2.0, -0.55) {$l$};
+  \draw[->] (l_lbl) -- (0.2, -0.55);
+  \draw[->] (l_lbl) -- (3.8, -0.55);
+
+  % Gravity vector g
+  \draw[vec] (4.8, 0.5) -- (4.8, -0.6) node[midway, right] {$\boldsymbol{g}$};
+\end{tikzpicture}

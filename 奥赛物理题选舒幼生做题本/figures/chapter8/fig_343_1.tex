@@ -1,0 +1,44 @@
+\begin{tikzpicture}[scale=1.0]
+  % Large cylindrical region of radius R centered at O
+  \def\R{2.35}
+  \def\r{1.175}
+  \coordinate (O) at (0, 0);
+  \coordinate (Op) at (\r, 0);
+  \coordinate (N) at (\R, 0);
+
+  \draw[thick] (O) circle (\R);
+  \draw[thick] (Op) circle (\r);
+
+  % Label B ~ t at top
+  \node[above] at (0, \R + 0.05) {$\boldsymbol{B}\sim t$};
+
+  % Center O, point P, center O', point N, top M of small circle
+  \node[dot_node, label=left:$O$] at (O) {};
+  \coordinate (P) at (0.08, 0);
+  \node[dot_node] at (P) {};
+  \node[below right, inner sep=1.5pt] at (P) {$P$};
+  \node[dot_node, label=below:$O'$] at (Op) {};
+  \node[right] at (N) {$N$};
+  \node[above] at (\r, \r + 0.05) {$M$};
+
+  % Radius R arrow
+  \draw[-{Latex[length=2.2mm]}, thick] (O) -- (215:\R) node[midway, above left] {$R$};
+
+  % Horizontal dashed line P - O' - N
+  \draw[dashed, thick] (P) -- (N);
+
+  % Initial velocity v_0 at angle theta
+  \draw[vec] (P) -- ++(28:1.15) node[above right, inner sep=1.5pt] {$v_0$};
+  \draw (P) ++(0:0.45) arc[start angle=0, end angle=28, radius=0.45];
+  \node at ($(P) + (14:0.68)$) {$\theta$};
+
+  % Magnetic field B out of page (dots) in the remaining region outside the small circle
+  \foreach \x/\y in {
+    0/1.90, -1.20/1.55, 1.25/1.82, 1.90/1.05,
+    -1.95/0.65, -1.05/0.0, 0/1.00,
+    -1.95/-0.70, 0/-1.05,
+    -1.25/-1.60, 0/-1.95, 1.25/-1.70, 1.90/-1.05
+  } {
+    \fill (\x, \y) circle (1.5pt);
+  }
+\end{tikzpicture}

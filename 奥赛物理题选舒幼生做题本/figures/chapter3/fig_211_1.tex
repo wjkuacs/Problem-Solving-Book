@@ -1,0 +1,19 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\R{1.85}
+  \coordinate (O) at (0, 0);
+
+  % Circular magnetic field boundary
+  \draw[thick] (O) circle (\R);
+  \node[dot_node] at (O) {};
+  \node[above=2pt] at (O) {$O$};
+
+  % Radial vector r
+  \draw[thick, ->] (O) -- (-38:0.65*\R) node[midway, below left=1pt] {$\boldsymbol{r}$};
+
+  % Magnetic field crosses (into page)
+  \node at (0, 0.72*\R) {$\times$};
+  \node at (-0.75*\R, 0) {$\times$};
+  \node at (0.72*\R, 0) {$\times$};
+  \node at (0.05*\R, -0.72*\R) {$\times$};
+  \node[left=4pt] at (0.05*\R, -0.72*\R) {$\boldsymbol{B}$};
+\end{tikzpicture}

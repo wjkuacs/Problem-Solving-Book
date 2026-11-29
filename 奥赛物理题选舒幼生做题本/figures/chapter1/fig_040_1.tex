@@ -1,0 +1,34 @@
+% fig_040_1: Equilateral triangle kinetic energy diagram
+\begin{tikzpicture}
+  \coordinate (A2) at (0, 0);
+  \coordinate (A3) at (6.4, 0);
+  \coordinate (A1) at (3.2, 5.5426);
+  \coordinate (M1) at (3.2, 0);
+  \coordinate (P)  at (3.68, 3.25);
+
+  % Triangle
+  \draw[thick] (A1) -- (A2) -- (A3) -- cycle;
+
+  % Vertex labels
+  \node[above=2pt] at (A1) {$A_1$};
+  \node[below left=1pt and 1pt] at (A2) {$A_2$};
+  \node[below right=1pt and 1pt] at (A3) {$A_3$};
+
+  % Vertical dashed altitude
+  \draw[dashed, semithick] (A1) -- (M1) node[pos=0.62, left=2pt] {$E_{\mathrm{k}}$};
+
+  % Orthogonal projections from P to sides
+  \coordinate (P1) at ($(A2)!(P)!(A3)$);
+  \coordinate (P2) at ($(A1)!(P)!(A3)$);
+  \coordinate (P3) at ($(A1)!(P)!(A2)$);
+
+  \draw[semithick] (P) -- (P1) node[pos=0.65, right=2pt] {$E_{\mathrm{k}1}$};
+  \draw[semithick] (P) -- (P2);
+  \node[above=2pt] at ($(P)!0.28!(P2)$) {$E_{\mathrm{k}2}$};
+  \draw[semithick] (P) -- (P3);
+  \node[above=2pt] at ($(P)!0.65!(P3)$) {$E_{\mathrm{k}3}$};
+
+  % Point P
+  \node[dot_node] at (P) {};
+  \node[below right=0pt and 2pt] at (P) {$P$};
+\end{tikzpicture}

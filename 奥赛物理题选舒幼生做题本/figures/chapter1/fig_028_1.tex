@@ -1,0 +1,36 @@
+% fig_028_1: Conical pendulum inside an accelerating carriage
+\begin{tikzpicture}
+  % Ground
+  \fill[ground] (-2.6, -0.28) rectangle (2.6, 0);
+  \draw[thick] (-2.6, 0) -- (2.6, 0);
+
+  % Carriage frame
+  \draw[thick] (-2.0, 0) rectangle (2.0, 3.6);
+
+  % Pivot and vertical axis
+  \coordinate (O) at (0, 3.15);
+  \coordinate (C) at (0, 1.05);
+  \coordinate (B) at ({-1.15*cos(12)}, {1.05 - 0.36*sin(12)});
+  \coordinate (R) at (1.15, 1.05);
+
+  \draw[dashed, semithick] (O) -- (C);
+  \draw[dashed, semithick] (O) -- (R);
+  \draw[semithick] (O) -- (B);
+
+  % Circular orbit in perspective
+  \draw[dashed, semithick] (C) ellipse [x radius=1.15, y radius=0.36];
+
+  % Rotation direction arrow below ellipse
+  \draw[->, >=Latex, semithick] (-0.42, 0.48) arc[start angle=248, end angle=292, x radius=1.15, y radius=0.38];
+
+  % Angle theta
+  \pic[draw, angle radius=22pt] {angle = B--O--C};
+  \node at ($(O) + (-103:1.08)$) {$\theta$};
+
+  % Nodes
+  \node[dot_node] at (O) {};
+  \node[dot_node] at (B) {};
+
+  % Carriage acceleration arrow
+  \draw[vec] (2.25, 1.8) -- (3.1, 1.8) node[midway, above=2pt] {$a$};
+\end{tikzpicture}

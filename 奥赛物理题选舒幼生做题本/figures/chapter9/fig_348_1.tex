@@ -1,0 +1,29 @@
+\begin{tikzpicture}[scale=1.0]
+  % Right triangle 3-4-5: outer vertices (0,0), (0,3), (4,0), incenter (1,1)
+  % Scaling around (1,1) by k=0.84 gives exact uniform tube width 0.16 cm
+  \coordinate (Bo) at (0,0);
+  \coordinate (Ao) at (0,3.0);
+  \coordinate (Co) at (4.0,0);
+  \coordinate (Bi) at (0.16,0.16);
+  \coordinate (Ai) at (0.16,2.68);
+  \coordinate (Ci) at (3.52,0.16);
+
+  % Outer and inner triangle walls
+  \draw[thick] (Ao) -- (Bo) -- (Co) -- cycle;
+  \draw[thick] (Ai) -- (Bi) -- (Ci) -- cycle;
+
+  % Labels A, B, C
+  \node[above left=1pt] at (Ao) {$A$};
+  \node[below left=1pt] at (Bo) {$B$};
+  \node[below right=1pt] at (Co) {$C$};
+
+  % Balls 1 and 2 inside the tube near A
+  \fill (0.08, 2.66) circle (1.2pt);
+  \node[left=3pt] at (0, 2.58) {$1$};
+  \fill (0.22, 2.74) circle (1.2pt);
+  \node[above right=2pt] at (0.28, 2.78) {$2$};
+
+  % Gravity vector g
+  \draw[vec] (1.15, 1.72) -- (1.15, 1.02);
+  \node[right=2pt] at (1.15, 1.37) {$\boldsymbol{g}$};
+\end{tikzpicture}

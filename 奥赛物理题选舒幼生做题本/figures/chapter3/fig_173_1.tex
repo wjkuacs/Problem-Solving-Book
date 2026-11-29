@@ -1,0 +1,33 @@
+\begin{tikzpicture}[>=Latex, font=\small]
+  % Concentric conducting spherical shell
+  \draw[thick] (0,0) circle (1.25);
+  \draw[thick] (0,0) circle (1.90);
+
+  % Labels inside shell wall
+  \node at (0, 1.56) {$\text{导体}$};
+  \node at (0, -1.56) {$\text{球壳}$};
+
+  % Center point
+  \node[dot_node] (O) at (0,0) {};
+
+  % Radii R_1 and R_2
+  \draw[->, thick] (O) -- (146:1.90);
+  \node[below left] at (150:1.28) {$R_2$};
+  \draw[->, thick] (O) -- (-132:1.25);
+  \node[right] at (-126:0.75) {$R_1$};
+
+  % Induced charges -Q_1 (inner) and Q_1 (outer)
+  \node at (-0.68, 0) {$-Q_1$};
+  \node[below right] at (-45:1.90) {$Q_1$};
+
+  % Dashed axis and point charges Q_1 and Q_2
+  \draw[dashed, thick] (0,0) -- (3.3, 0);
+  \node[dot_node] (q1) at (0.65, 0) {};
+  \node[dot_node] (q2) at (3.3, 0) {};
+
+  \node[above] at (0.33, 0.04) {$r_1$};
+  \node[below] at (0.65, -0.06) {$Q_1$};
+
+  \node[above] at (2.45, 0.04) {$r_2$};
+  \node[below] at (3.3, -0.06) {$Q_2$};
+\end{tikzpicture}

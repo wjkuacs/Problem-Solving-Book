@@ -1,0 +1,50 @@
+% fig_018_3: Huygens cycloidal pendulum with evolute baffles
+\begin{tikzpicture}[scale=1]
+  \def\R{0.85}
+  \def\phitan{100} % wrapping angle for string tangent in degrees
+  \pgfmathsetmacro{\xtan}{\R*(rad(\phitan) - sin(\phitan))}
+  \pgfmathsetmacro{\ytan}{4*\R - \R*(1 - cos(\phitan))}
+  \pgfmathsetmacro{\xP}{\R*(rad(\phitan) + sin(\phitan))}
+  \pgfmathsetmacro{\yP}{\R*(1 - cos(\phitan))}
+
+  % Axes
+  \draw[axis] (-2.6, 0) -- (3.6, 0) node[right] {$x$};
+  \draw[dashed] (0, 0) -- (0, 4*\R);
+  \draw[axis] (0, 4*\R) -- (0, 4*\R + 0.8) node[left] {$y$};
+  \node[below] at (0, 0) {$O$};
+  \node[left] at (0, 2*\R) {$l$};
+
+  % Top line MN at y = 4R
+  \draw[thick] (-3.3, 4*\R) node[left] {$M$} -- (3.3, 4*\R) node[right] {$N$};
+  \node[dot_node, label=above left:{$B$}] at (0, 4*\R) {};
+  \node[dot_node, label=above:{$-\pi R$}] at ({-\R*pi}, 4*\R) {};
+  \node[dot_node, label=above:{$\pi R$}] at ({\R*pi}, 4*\R) {};
+
+  % Vertical dashed lines down to A_left and A_right at y = 2R
+  \draw[dashed] ({-\R*pi}, 4*\R) -- ({-\R*pi}, 2*\R);
+  \draw[dashed] ({\R*pi}, 4*\R) -- ({\R*pi}, 2*\R);
+
+  % Lower cycloid path of P: x = R(t + sin t), y = R(1 - cos t), t in [-pi, pi]
+  \draw[thick] plot[domain=-180:180, samples=120, smooth]
+    ({\R*(rad(\x) + sin(\x))}, {\R*(1 - cos(\x))});
+
+  % Right baffle (evolute): x = R(phi - sin phi), y = 4R - R(1 - cos phi)
+  \draw[thick] plot[domain=0:205, samples=100, smooth]
+    ({\R*(rad(\x) - sin(\x))}, {4*\R - \R*(1 - cos(\x))});
+  % Left baffle (evolute)
+  \draw[thick] plot[domain=0:205, samples=100, smooth]
+    ({-\R*(rad(\x) - sin(\x))}, {4*\R - \R*(1 - cos(\x))});
+
+  % Baffle labels
+  \node[above left=2pt] at ({-\R*(rad(95) - sin(95))}, {4*\R - \R*(1 - cos(95))}) {挡板};
+  \node[above right=2pt] at (\xtan, \ytan) {挡板};
+
+  % Points A_left and A_right
+  \node[dot_node, label=below left:{$A_{\text{左}}$}] at ({-\R*pi}, 2*\R) {};
+  \node[dot_node, label=below right:{$A_{\text{右}}$}] at ({\R*pi}, 2*\R) {};
+
+  % String wrapped tangent to right baffle down to P
+  \node[dot_node] (TanPt) at (\xtan, \ytan) {};
+  \node[dot_node, label={[label distance=1pt]left:{$P$}}] (Ppt) at (\xP, \yP) {};
+  \draw[thin] (TanPt) -- (Ppt);
+\end{tikzpicture}

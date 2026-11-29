@@ -1,0 +1,58 @@
+% fig_065_1: Particle launched inside a uniform spherical planet
+\begin{tikzpicture}[>=Latex]
+  \def\R{1.45}
+  \def\rA{0.62*\R}
+  \def\angB{118}
+  \def\angBp{-62}
+
+  % Sphere outline and labels
+  \draw[very thick] (0, 0) circle (\R);
+  \node at (0.15*\R, 0.58*\R) {$\rho$};
+  \draw[->, >=Latex, thick] (0, 0) -- (28:\R);
+  \node at (0.82*\R, -0.20*\R) {$R$};
+
+  % Horizontal dashed axis
+  \draw[dashed, thick] (-1.35*\R, 0) -- (1.05*\R, 0);
+
+  % Dashed diameter B--O--B'
+  \coordinate (B) at (\angB:\R);
+  \coordinate (Bp) at (\angBp:\R);
+  \draw[dashed, thick] (B) -- (Bp);
+
+  % Center O and starting point A
+  \node[dot_node, label={below left:$O$}] (O) at (0, 0) {};
+  \node[dot_node, label={below:$A$}] (A) at (-\rA, 0) {};
+
+  % Small arc between OA and OB and distance label r
+  \draw (-0.30*\R, 0) arc (180:\angB:0.30*\R);
+  \node[above left=1pt] at (-0.28*\R, 0.04*\R) {$r$};
+
+  % Initial velocity arrow v at A (vertical)
+  \draw[->, >=Latex, thick] (A) -- ++(0, 0.52*\R);
+  \node[left] at (-1.12*\R, 0.48*\R) {$v$};
+
+  % Internal trajectory A -> B
+  \draw[thick, postaction={decorate},
+    decoration={markings, mark=at position 0.82 with {\arrow{Latex}}}]
+    (A) to[out=90, in=-128] (B);
+
+  % External Keplerian orbit B -> P -> ... -> B'
+  \draw[thick, postaction={decorate},
+    decoration={markings,
+      mark=at position 0.14 with {\arrow{Latex}},
+      mark=at position 0.37 with {\arrow{Latex}},
+      mark=at position 0.60 with {\arrow{Latex}},
+      mark=at position 0.85 with {\arrow{Latex}}
+    }]
+    (B) .. controls (0.05*\R, 2.15*\R) and (2.65*\R, 2.25*\R) .. (2.65*\R, 0.45*\R)
+    .. controls (2.65*\R, -0.75*\R) and (1.45*\R, -1.10*\R) .. (Bp);
+
+  % Points B, B', and P on outer orbit
+  \node[dot_node, label={above left:$B$}] at (B) {};
+  \node[dot_node, label={below right:$B'$}] at (Bp) {};
+  \coordinate (P) at (-0.18*\R, 1.38*\R);
+  % Place P accurately on the curve by using a slightly adjusted point or postaction
+  \path (B) .. controls (0.05*\R, 2.15*\R) and (2.65*\R, 2.25*\R) .. (2.65*\R, 0.45*\R)
+    coordinate[pos=0.075] (Ppos);
+  \node[dot_node, label={above left:$P$}] at (Ppos) {};
+\end{tikzpicture}

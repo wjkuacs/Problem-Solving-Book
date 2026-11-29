@@ -1,0 +1,54 @@
+\begin{tikzpicture}[scale=0.82]
+  % Grid lines clipped inside circle of radius 4
+  \begin{scope}
+    \clip (0,0) circle (4);
+    \foreach \k in {-3,-2,-1,1,2,3} {
+      \draw[thin] (\k, -4.1) -- (\k, 4.1);
+      \draw[thin] (-4.1, \k) -- (4.1, \k);
+    }
+  \end{scope}
+
+  % Dashed boundary circle
+  \draw[dashed, thick] (0,0) circle (4);
+
+  % Coordinate axes
+  \draw[axis] (-4.45, 0) -- (4.55, 0) node[below right=-1pt] {$x$};
+  \draw[axis] (0, -4.45) -- (0, 4.55) node[left=1pt] {$y$};
+
+  % Short tangent segments at the 4 endpoints
+  \draw[thin] (-0.95, 4) -- (0.95, 4);
+  \draw[thin] (-0.95, -4) -- (0.95, -4);
+  \draw[thin] (4, -0.95) -- (4, 0.95);
+  \draw[thin] (-4, -0.95) -- (-4, 0.95);
+
+  % Dots on y-axis and circle endpoints
+  \foreach \y in {-4,-3,-2,-1,0,1,2,3,4} {
+    \node[dot_node] at (0, \y) {};
+  }
+  \node[dot_node] at (4, 0) {};
+  \node[dot_node] at (-4, 0) {};
+
+  % Origin and endpoint labels
+  \node[below left=1pt] at (0, 0) {$O$};
+  \node[above right=1pt] at (0, 0) {$C$};
+  \node[above left=1pt] at (4, 0) {$1$};
+  \node[below right=1pt] at (0, 4) {$2$};
+  \node[above right=1pt] at (-4, 0) {$3$};
+  \node[above right=1pt] at (0, -4) {$4$};
+
+  % y-axis tick labels
+  \node[above left=0pt and 1pt, font=\small] at (0, 1) {$d$};
+  \node[above left=0pt and 1pt, font=\small] at (0, 2) {$2d$};
+  \node[above left=0pt and 1pt, font=\small] at (0, 3) {$3d$};
+  \node[below left=0pt and 1pt, font=\small] at (0, -1) {$-d$};
+  \node[below left=0pt and 1pt, font=\small] at (0, -2) {$-2d$};
+  \node[below left=0pt and 1pt, font=\small] at (0, -3) {$-3d$};
+
+  % x-axis tick labels
+  \node[below=2pt, font=\small] at (-3.45, 0) {$-3d$};
+  \node[below=2pt, font=\small] at (-2.48, 0) {$-2d$};
+  \node[below=2pt, font=\small] at (-1.45, 0) {$-d$};
+  \node[below=2pt, font=\small] at (0.55, 0) {$d$};
+  \node[below=2pt, font=\small] at (1.52, 0) {$2d$};
+  \node[below=2pt, font=\small] at (2.52, 0) {$3d$};
+\end{tikzpicture}

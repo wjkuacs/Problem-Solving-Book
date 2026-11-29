@@ -1,0 +1,36 @@
+% fig_123_2: 旋转后的密封正方形导热细管（图2）
+\begin{tikzpicture}[scale=1.0]
+  % 水平地面
+  \fill[ground] (-0.7, -0.22) rectangle (4.1, 0);
+  \draw[thick] (-0.7, 0) -- (4.1, 0);
+
+  % 正方形细管内外框
+  \draw[thick] (0, 0) rectangle (3.4, 3.4);
+  \draw[thick] (0.32, 0.32) rectangle (3.08, 3.08);
+
+  % 顶点字母（逆时针旋转90度后）
+  \node[above left=1pt]  at (0, 3.4)   {$D$};
+  \node[above right=1pt] at (3.4, 3.4) {$C$};
+  \node[below right=1pt] at (3.4, 0)   {$B$};
+  \node[below left=1pt]  at (0, 0)     {$A$};
+
+  % 两侧竖直管（下部至约 3/4 高度）的水银黑点
+  \foreach \y in {0.16, 0.36, ..., 2.45} {
+    \fill (0.16, \y) circle (1.35pt);
+    \fill (3.24, \y) circle (1.35pt);
+  }
+
+  % 底部 AB 管左右两端的水银黑点
+  \foreach \x in {0.36, 0.56, 0.76} {
+    \fill (\x, 0.16) circle (1.35pt);
+  }
+  \foreach \x in {2.64, 2.84, 3.04} {
+    \fill (\x, 0.16) circle (1.35pt);
+  }
+
+  % 底部空气柱长度 l_{AB} 标注
+  \draw[thin] (0.88, 0.42) -- (0.88, 0.98);
+  \draw[thin] (2.52, 0.42) -- (2.52, 0.98);
+  \draw[<->, thick] (0.88, 0.70) -- (2.52, 0.70);
+  \node[above=2pt] at (1.70, 0.70) {$l_{AB}$};
+\end{tikzpicture}

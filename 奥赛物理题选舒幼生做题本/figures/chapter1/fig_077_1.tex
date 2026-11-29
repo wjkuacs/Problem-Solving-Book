@@ -1,0 +1,22 @@
+\begin{tikzpicture}[scale=1.0]
+  % Vertical string of length 2L
+  \coordinate (Top) at (0, 1.5);
+  \coordinate (Mid) at (0, 0);
+  \coordinate (Bot) at (0, -1.5);
+
+  \draw[thick] (Top) -- (Bot);
+
+  % Balls and midpoint
+  \node[dot_node] at (Top) {};
+  \node[above=2pt] at (Top) {$m$};
+  \node[dot_node] at (Mid) {};
+  \node[dot_node] at (Bot) {};
+  \node[below=2pt] at (Bot) {$m$};
+
+  % Length labels L
+  \node[left=3pt] at ($(Top)!0.5!(Mid)$) {$L$};
+  \node[left=3pt] at ($(Mid)!0.5!(Bot)$) {$L$};
+
+  % Force F
+  \draw[vec] (Mid) -- ++(1.25, 0) node[right=2pt] {$\boldsymbol{F}$};
+\end{tikzpicture}

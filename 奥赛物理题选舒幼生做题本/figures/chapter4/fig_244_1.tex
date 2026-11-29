@@ -1,0 +1,46 @@
+% fig_244_1: 薄透镜两球面折射光路 (物 S, 像 S', 曲率半径 R_1, R_2)
+\begin{tikzpicture}[
+  ray/.style={thick, postaction={decorate}, decoration={markings, mark=at position 0.52 with {\arrow{Latex}}}}
+]
+  % 主光轴
+  \draw[thick] (-2.9,0) -- (2.9,0);
+
+  % 透镜左右两球面轮廓
+  \path[name path=leftsurf] (0.15,1.35) to[bend right=15] (0.15,-1.35);
+  \path[name path=rightsurf] (0.70,1.35) to[bend right=18] (0.78,-1.52);
+
+  \draw[thick] (0.15,1.35) to[bend right=15] (0.15,-1.35)
+    -- (0.78,-1.52) to[bend left=18] (0.70,1.35) -- cycle;
+
+  % 物点 S 与像点 S'
+  \coordinate (S) at (-2.35,0);
+  \coordinate (Sp) at (2.25,0);
+  \node[dot_node] at (S) {};
+  \node[dot_node] at (Sp) {};
+  \node[below left=1pt] at (S) {$S$};
+  \node[below right=1pt] at (Sp) {$S'$};
+
+  % 求光线与透镜表面的交点
+  \path[name path=uprayL] (S) -- (0.3,0.92);
+  \path[name path=dnrayL] (S) -- (0.3,-0.92);
+  \path[name path=uprayR] (0.3,0.92) -- (Sp);
+  \path[name path=dnrayR] (0.3,-0.92) -- (Sp);
+
+  \path[name intersections={of=leftsurf and uprayL, by=IL1}];
+  \path[name intersections={of=leftsurf and dnrayL, by=IL2}];
+  \path[name intersections={of=rightsurf and uprayR, by=IR1}];
+  \path[name intersections={of=rightsurf and dnrayR, by=IR2}];
+
+  % 绘制光线
+  \draw[ray] (S) -- (IL1) node[midway, above left=1pt] {$n_u$};
+  \draw[ray] (S) -- (IL2);
+  \draw[ray] (IR1) -- (Sp) node[midway, above right=1pt] {$n_v$};
+  \draw[ray] (IR2) -- (Sp);
+
+  % 标注
+  \node at (0.30,0.92) {$n$};
+  \node[below=1pt] at (-0.80,0) {$u$};
+  \node[below=1pt] at (1.10,0) {$v$};
+  \node[below left=1pt] at (0.15,-1.35) {$R_1$};
+  \node[below right=1pt] at (0.78,-1.52) {$R_2$};
+\end{tikzpicture}

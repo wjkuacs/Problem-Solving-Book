@@ -1,0 +1,46 @@
+\begin{tikzpicture}[scale=1]
+  % Left and right capacitor plates
+  \draw[thick] (-0.14, -0.1) rectangle (-0.04, 4.1);
+  \draw[thick] (4.24, -0.1) rectangle (4.34, 4.1);
+
+  % Dielectric blocks
+  \draw[thick] (0.04, 2.04) rectangle (2.06, 4.0);
+  \draw[thick] (0.04, 0.0) rectangle (2.06, 1.96);
+  \draw[thick] (2.14, 0.0) rectangle (4.16, 4.0);
+
+  % Dielectric labels
+  \node at (1.05, 3.05) {$\varepsilon_{\mathrm{r1}}$};
+  \node at (1.05, 0.95) {$\varepsilon_{\mathrm{r2}}$};
+  \node at (3.15, 2.0) {$\varepsilon_{\mathrm{r3}}$};
+
+  % Width and area labels
+  \node[above=2pt] at (1.05, 4.0) {$d$};
+  \node[above=2pt] at (3.15, 4.0) {$d$};
+  \node[left=4pt] at (-0.14, 3.02) {$\dfrac{S}{2}$};
+  \node[left=4pt] at (-0.14, 0.98) {$\dfrac{S}{2}$};
+
+  % Rectangular integration loop ABCD (clockwise)
+  \coordinate (A) at (0.48, 2.28);
+  \coordinate (B) at (1.62, 2.28);
+  \coordinate (C) at (1.62, 1.72);
+  \coordinate (D) at (0.48, 1.72);
+
+  \draw[dashed, thick, postaction={decorate}, decoration={markings,
+    mark=at position 0.55 with {\arrow{Latex}}}] (A) -- (B);
+  \draw[dashed, thick, postaction={decorate}, decoration={markings,
+    mark=at position 0.55 with {\arrow{Latex}}}] (B) -- (C);
+  \draw[dashed, thick, postaction={decorate}, decoration={markings,
+    mark=at position 0.55 with {\arrow{Latex}}}] (C) -- (D);
+  \draw[dashed, thick, postaction={decorate}, decoration={markings,
+    mark=at position 0.55 with {\arrow{Latex}}}] (D) -- (A);
+
+  \node[above left=-1pt] at (A) {$A$};
+  \node[above right=-1pt] at (B) {$B$};
+  \node[below right=-1pt] at (C) {$C$};
+  \node[below left=-1pt] at (D) {$D$};
+
+  % Voltage U dimension line
+  \draw[thin] (-0.04, -0.25) -- (-0.04, -0.75);
+  \draw[thin] (4.24, -0.25) -- (4.24, -0.75);
+  \draw[<->, >=Latex] (-0.04, -0.5) -- (4.24, -0.5) node[midway, fill=white, inner sep=2pt] {$U$};
+\end{tikzpicture}

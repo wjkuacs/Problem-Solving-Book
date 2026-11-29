@@ -1,0 +1,70 @@
+\begin{tikzpicture}[scale=0.95]
+  % Toy octopus ("Paul the Octopus") standing on its eight legs
+  % Back-right short leg (8)
+  \fill[black!82, draw=black!90, line width=0.5pt]
+    (0.35, 0.86) .. controls (0.72, 0.86) and (0.95, 0.92) .. (1.12, 1.02)
+    .. controls (1.16, 0.92) and (1.02, 0.72) .. (0.72, 0.65)
+    .. controls (0.50, 0.62) and (0.35, 0.68) .. (0.35, 0.86) -- cycle;
+
+  % Back-left shoulder leg stub (7)
+  \fill[black!82, draw=black!90, line width=0.5pt]
+    (-0.42, 0.84) .. controls (-0.65, 0.92) and (-0.78, 0.88) .. (-0.84, 0.78)
+    .. controls (-0.75, 0.66) and (-0.52, 0.66) .. (-0.42, 0.84) -- cycle;
+
+  % Upper-left leg (1)
+  \fill[black!82, draw=black!90, line width=0.5pt]
+    (-0.48, 0.72) .. controls (-0.90, 0.74) and (-1.25, 0.68) .. (-1.50, 0.56)
+    .. controls (-1.62, 0.50) and (-1.60, 0.36) .. (-1.42, 0.38)
+    .. controls (-1.15, 0.44) and (-0.82, 0.52) .. (-0.52, 0.48) -- cycle;
+
+  % Mid-left leg (2)
+  \fill[black!82, draw=black!90, line width=0.5pt]
+    (-0.56, 0.52) .. controls (-1.05, 0.30) and (-1.52, -0.02) .. (-1.92, -0.25)
+    .. controls (-2.04, -0.32) and (-2.05, -0.45) .. (-1.92, -0.52)
+    .. controls (-1.82, -0.56) and (-1.66, -0.44) .. (-1.45, -0.30)
+    .. controls (-1.08, -0.04) and (-0.72, 0.16) .. (-0.44, 0.30) -- cycle;
+
+  % Mid-right leg (6)
+  \fill[black!82, draw=black!90, line width=0.5pt]
+    (0.45, 0.68) .. controls (0.98, 0.50) and (1.42, 0.24) .. (1.82, 0.08)
+    .. controls (1.98, 0.02) and (2.02, -0.10) .. (1.86, -0.12)
+    .. controls (1.68, -0.14) and (1.52, -0.04) .. (1.35, 0.04)
+    .. controls (1.02, 0.18) and (0.70, 0.32) .. (0.36, 0.42) -- cycle;
+
+  % Central collar / mantle base
+  \fill[black!84, draw=black!90, line width=0.6pt]
+    (0, 0.56) ellipse (0.76 and 0.42);
+
+  % Lower-left leg (3)
+  \fill[black!82, draw=black!90, line width=0.5pt]
+    (-0.42, 0.32) .. controls (-0.78, -0.35) and (-1.15, -0.95) .. (-1.45, -1.42)
+    .. controls (-1.52, -1.55) and (-1.36, -1.66) .. (-1.16, -1.62)
+    .. controls (-1.02, -1.58) and (-0.95, -1.40) .. (-0.82, -1.10)
+    .. controls (-0.58, -0.55) and (-0.32, -0.05) .. (-0.18, 0.28) -- cycle;
+
+  % Front-center leg (4)
+  \fill[black!82, draw=black!90, line width=0.5pt]
+    (-0.14, 0.28) .. controls (-0.06, -0.45) and (0.04, -1.15) .. (0.14, -1.78)
+    .. controls (0.18, -1.92) and (0.36, -1.94) .. (0.48, -1.84)
+    .. controls (0.54, -1.78) and (0.46, -1.56) .. (0.40, -1.24)
+    .. controls (0.30, -0.68) and (0.24, -0.10) .. (0.16, 0.28) -- cycle;
+
+  % Lower-right leg (5)
+  \fill[black!82, draw=black!90, line width=0.5pt]
+    (0.24, 0.38) .. controls (0.68, -0.15) and (1.12, -0.68) .. (1.50, -1.16)
+    .. controls (1.60, -1.28) and (1.78, -1.24) .. (1.82, -1.10)
+    .. controls (1.84, -0.98) and (1.66, -0.80) .. (1.42, -0.54)
+    .. controls (1.02, -0.12) and (0.68, 0.20) .. (0.44, 0.46) -- cycle;
+
+  % Bulbous head
+  \fill[black!86, draw=black!92, line width=0.6pt]
+    (-0.32, 0.88) .. controls (-0.58, 1.15) and (-0.56, 1.72) .. (-0.28, 1.98)
+    .. controls (-0.08, 2.16) and (0.28, 2.14) .. (0.44, 1.92)
+    .. controls (0.62, 1.66) and (0.58, 1.15) .. (0.32, 0.88) -- cycle;
+
+  % Subtle specular highlights matching reference photo
+  \fill[white!90!gray, rotate around={22:(-0.24, 1.66)}]
+    (-0.24, 1.66) ellipse (0.09 and 0.16);
+  \draw[white!70!gray, line width=1.1pt, line cap=round]
+    (-0.34, 1.25) .. controls (-0.36, 1.15) and (-0.32, 1.08) .. (-0.24, 1.04);
+\end{tikzpicture}

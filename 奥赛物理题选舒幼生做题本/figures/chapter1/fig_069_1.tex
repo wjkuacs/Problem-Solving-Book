@@ -1,0 +1,23 @@
+% fig_069_1: Sun, Earth-Moon barycenter C, and Moon
+\begin{tikzpicture}[>=Latex]
+  % Sun (left)
+  \draw[thick] (0, 0) circle (0.38);
+  \node at (0, -0.82) {太阳};
+
+  % Earth (middle) with barycenter dot C inside right side
+  \draw[thick] (3.0, 0) circle (0.24);
+  \node[dot_node] (C) at (3.10, 0) {};
+  \node at (3.0, -0.45) {$C$};
+  \node at (3.0, -0.82) {地球};
+
+  % Upward motion arrow above Earth
+  \draw[->, >=Latex, thick] (3.0, 0.36) -- (3.0, 0.98);
+
+  % Moon (right)
+  \draw[thick] (5.5, 0) circle (0.11);
+  \node at (5.5, -0.82) {月球};
+
+  % Connecting lines
+  \draw[dashed, thick] (0.38, 0) -- (2.76, 0);
+  \draw[thick] (C) -- (5.39, 0);
+\end{tikzpicture}

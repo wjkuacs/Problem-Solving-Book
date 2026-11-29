@@ -1,0 +1,39 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\Lx{2.0}
+  \def\Ly{2.25}
+  \coordinate (O) at (0,0);
+  \coordinate (T) at (0,\Ly);
+  \coordinate (B) at (0,-\Ly);
+  \coordinate (L) at (-\Lx,0);
+  \coordinate (R) at (\Lx,0);
+
+  % Rhombus frame
+  \draw[thick] (T) -- (R) -- (B) -- (L) -- cycle;
+
+  % Dashed diagonals
+  \draw[dashed] (L) -- (R);
+  \draw[dashed] (B) -- (T);
+
+  % Charges
+  \node[dot_node, label=above:$q$] at (T) {};
+  \node[dot_node, label=below:$q$] at (B) {};
+  \node[dot_node, label=left:$q$] at (L) {};
+  \node[dot_node, label=above right:{\hspace{-2pt}$q$}] at (R) {};
+  \node[dot_node] at (O) {};
+  \node[below left=1pt] at (O) {$-Q$};
+
+  % Half-diagonal length labels
+  \node[right=1pt] at (0, 0.52*\Ly) {$l_0$};
+  \node[right=1pt] at (0, -0.52*\Ly) {$l_0$};
+  \node[above=1pt] at (-0.5*\Lx, 0) {$rl_0$};
+  \node[above=1pt] at (0.5*\Lx, 0) {$rl_0$};
+
+  % Velocity vectors
+  \draw[vec] (0.15, \Ly) -- (0.95, \Ly) node[right] {$\boldsymbol{v}$};
+  \draw[vec] (0.15, -\Ly) -- (0.95, -\Ly) node[right] {$\boldsymbol{v}$};
+  \draw[vec] (-1.85, -0.14) -- (-1.05, -0.14);
+  \node[below=1pt] at (-1.45, -0.14) {$\boldsymbol{v}$};
+  \draw[vec] (0.15, -0.14) -- (0.95, -0.14);
+  \node[below=1pt] at (0.55, -0.14) {$\boldsymbol{v}$};
+  \draw[vec] (\Lx+0.15, 0) -- (\Lx+0.95, 0) node[below] {$\boldsymbol{v}$};
+\end{tikzpicture}

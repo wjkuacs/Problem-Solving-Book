@@ -1,0 +1,37 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\r{1.65}
+  \def\l{1.08}
+  \def\rpeg{0.065}
+
+  % Ground
+  \draw[thick] (-2.9, 0) -- (2.9, 0);
+  \fill[ground] (-2.9, -0.22) rectangle (2.9, 0);
+
+  % Four small horizontal bars (pegs) on the ground
+  \foreach \x in {-1.5*\l, -0.5*\l, 0.5*\l, 1.5*\l} {
+    \draw[thick, fill=white] (\x, \rpeg) circle (\rpeg);
+  }
+
+  % Large circular plate resting on the middle two bars
+  \pgfmathsetmacro{\yc}{\rpeg + sqrt((\r+\rpeg)^2 - (0.5*\l)^2)}
+  \coordinate (C) at (0, \yc);
+  \draw[thick] (C) circle (\r);
+  \node[dot_node] at (C) {};
+  \node[below left=1pt] at (C) {$C$};
+
+  % Radius arrow r
+  \draw[vec] (C) -- ++(142:\r) node[midway, above right=1pt] {$r$};
+
+  % String and tension T
+  \coordinate (P) at (2.35, \yc);
+  \draw[vec] (C) -- (3.15, \yc) node[below=2pt, pos=0.92] {$T$};
+  \node[dot_node] at (P) {};
+  \node[above=2pt] at (P) {$P$};
+
+  % Spacing l dimension between the middle two bars
+  \draw[thin] (-0.5*\l, 0) -- (-0.5*\l, -0.55);
+  \draw[thin] (0.5*\l, 0) -- (0.5*\l, -0.55);
+  \draw[vec] (-0.18, -0.38) -- (-0.5*\l, -0.38);
+  \draw[vec] (0.18, -0.38) -- (0.5*\l, -0.38);
+  \node at (0, -0.38) {$l$};
+\end{tikzpicture}

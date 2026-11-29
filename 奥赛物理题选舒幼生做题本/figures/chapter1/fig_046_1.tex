@@ -1,0 +1,12 @@
+\begin{tikzpicture}
+  % Ring
+  \draw[thick] (0, 0) circle (1.6);
+  \node[dot_node, label=below left:$O$] (O) at (0, 0) {};
+  \node[dot_node, label=right:$P_0$] (P0) at (1.6, 0) {};
+  % Dashed radius and velocity vector
+  \draw[dashed] (O) -- (P0);
+  \draw[vec] (P0) -- ++(135:1.15);
+  % Angle phi
+  \draw (1.6, 0) ++(180:0.42) arc (180:135:0.42);
+  \node at ($(1.6, 0)+(158:0.70)$) {$\phi$};
+\end{tikzpicture}

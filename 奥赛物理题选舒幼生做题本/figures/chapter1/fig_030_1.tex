@@ -1,0 +1,35 @@
+% fig_030_1: Rod passing through a hole in a tall table above a candle/fuse
+\begin{tikzpicture}
+  % Ground
+  \fill[ground] (-2.2, -0.26) rectangle (2.2, 0);
+  \draw[thick] (-2.2, 0) -- (2.2, 0);
+
+  % Table with hole
+  \draw[semithick] (-2.0, 3.5) -- (-0.25, 3.5);
+  \draw[semithick] (0.25, 3.5) -- (2.0, 3.5);
+  \draw[semithick] (-1.4, 3.5) -- (-1.4, 0);
+  \draw[semithick] (1.4, 3.5) -- (1.4, 0);
+
+  % Vertical rod (half above, half below)
+  \draw[thick] (0.06, 5.0) -- (0.06, 2.02)
+    .. controls (0.06, 1.95) and (-0.02, 1.95) .. (-0.08, 2.0);
+  \node[dot_node] at (-0.10, 2.0) {};
+
+  % Rod labels
+  \node[left=4pt] at (-0.08, 4.25) {$M$};
+  \node[right=4pt] at (0.14, 4.25) {$\dfrac{L}{2}$};
+  \node[right=4pt] at (0.14, 2.75) {$\dfrac{L}{2}$};
+  \node[left=4pt] at (-0.12, 2.0) {$m$};
+
+  % Cylindrical base / candle on ground
+  \draw[semithick] (-0.28, 0) rectangle (0.28, 0.85);
+  \draw[semithick] (-0.28, 0.25) -- (-0.03, 0.50);
+  \draw[semithick] (-0.12, 0) -- (0.28, 0.40);
+  \draw[semithick] (-0.28, 0.58) -- (0.0, 0.85);
+  \draw[semithick] (0.06, 0.18) -- (0.28, 0.40);
+  % Flame
+  \draw[semithick] (0.02, 0.85)
+    .. controls (-0.12, 0.94) and (-0.20, 1.08) .. (-0.24, 1.18)
+    .. controls (-0.08, 1.14) and (0.04, 1.00) .. (0.02, 0.85);
+  \draw[thin] (0.0, 0.85) -- (-0.07, 0.96);
+\end{tikzpicture}

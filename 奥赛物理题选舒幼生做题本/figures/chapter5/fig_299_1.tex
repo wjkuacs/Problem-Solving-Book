@@ -1,0 +1,26 @@
+% 【题12】两艘相同飞船
+\begin{tikzpicture}
+  % x-axis with origin dot
+  \draw[axis, thick] (0,0) -- (7.8,0);
+  \node[dot_node] at (0,0) {};
+  \node[above=2pt] at (0.15,0.08) {$S\text{ 系}$};
+
+  % Spaceship 2 (left) and Spaceship 1 (right)
+  \draw[very thick] (1.1,0.03) rectangle (2.5,0.33);
+  \node[above=1pt] at (1.1,0.33) {$B_2$};
+  \node[above=1pt] at (2.5,0.33) {$A_2$};
+
+  \draw[very thick] (4.7,0.03) rectangle (6.1,0.33);
+  \node[above=1pt] at (4.7,0.33) {$B_1$};
+  \node[above=1pt] at (6.1,0.33) {$A_1$};
+
+  % Dimension ticks
+  \foreach \x in {1.1, 2.5, 4.7, 6.1} {
+    \draw[thin] (\x,-0.12) -- (\x,-0.62);
+  }
+
+  % Dimension arrows
+  \draw[<->, >=Latex, thin] (1.1,-0.40) -- (2.5,-0.40) node[midway, fill=white, inner sep=1.5pt] {$l_0$};
+  \draw[<->, >=Latex, thin] (2.5,-0.40) -- (4.7,-0.40) node[midway, fill=white, inner sep=1.5pt] {$L_0$};
+  \draw[<->, >=Latex, thin] (4.7,-0.40) -- (6.1,-0.40) node[midway, fill=white, inner sep=1.5pt] {$l_0$};
+\end{tikzpicture}

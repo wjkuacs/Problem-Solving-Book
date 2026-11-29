@@ -1,0 +1,58 @@
+% fig_368_2: Instantaneous position, rotation omega, and velocity decomposition of center C
+\begin{tikzpicture}[scale=1.0]
+  % Center of mass C at origin of diagram
+  \coordinate (C) at (0, 0);
+  % Tilted rod at angle phi = 45 deg from vertical (i.e. 45 deg from +x)
+  \coordinate (Ptop) at (1.60, 1.60);
+  \coordinate (Pbot) at (-1.65, -1.65);
+
+  % Magnetic field B and unit vector k (out of page)
+  \node at (-1.85, 1.95) {$\boldsymbol{B}$};
+  \draw[thick] (-1.45, 1.95) circle (0.14);
+  \fill (-1.45, 1.95) circle (0.04);
+
+  \draw[thick] (3.30, 1.95) circle (0.14);
+  \fill (3.30, 1.95) circle (0.04);
+  \node at (3.65, 1.95) {$\boldsymbol{k}$};
+
+  % Coordinate frame Oxy shifted to upper right
+  \coordinate (O) at (1.15, 0.80);
+  \draw[axis] (O) -- ++(2.15, 0) node[right] {$x$};
+  \draw[axis] (O) -- ++(0, 1.45) node[left, pos=0.93] {$y$};
+  \node[below] at (O) {$O$};
+
+  % Vertical dashed line through C
+  \draw[dashed] (0, -2.05) -- (0, 1.35);
+
+  % Rod connecting (m, -q) and (m, q)
+  \draw[semithick] (Pbot) -- (Ptop);
+  \fill (Ptop) circle (0.055) node[above right=-1pt] {$m,\, q$};
+  \fill (Pbot) circle (0.055) node[below=-2pt] {$m,\, -q$};
+  \fill (C) circle (0.055) node[above left] {$C$};
+
+  % Angle phi from vertical dashed line to upper rod segment
+  \draw[->, >=Latex] (0, 0.82) arc[start angle=90, end angle=45, radius=0.82];
+  \node at (0.36, 0.98) {$\phi$};
+
+  % Angular velocity arrows omega (clockwise)
+  \draw[->, >=Latex, thick] (1.98, 1.42) arc[start angle=40, end angle=-4, radius=0.80];
+  \node[below] at (2.32, 0.68) {$\omega$};
+
+  \draw[->, >=Latex, thick] (-2.02, -1.45) arc[start angle=205, end angle=145, radius=0.78];
+  \node[above left] at (-2.00, -0.98) {$\omega$};
+
+  % Velocity decomposition at C
+  % v_{C//} along rod toward bottom-left
+  \coordinate (Vpar) at (-0.95, -0.95);
+  % v_{C\perp} perpendicular to rod toward bottom-right
+  \coordinate (Vperp) at (0.55, -0.55);
+  % v_C = v_{C//} + v_{C\perp}
+  \coordinate (Vc) at ($(Vpar) + (Vperp)$);
+
+  \draw[vec] (C) -- (Vpar) node[midway, above left=-1pt] {$\boldsymbol{v}_{C/\!/}$};
+  \draw[vec] (C) -- (Vperp) node[right] {$\boldsymbol{v}_{C\perp}$};
+  \draw[vec] (C) -- (Vc) node[below] {$\boldsymbol{v}_C$};
+
+  % Dashed rectangle for vector decomposition
+  \draw[dashed] (Vpar) -- (Vc) -- (Vperp);
+\end{tikzpicture}

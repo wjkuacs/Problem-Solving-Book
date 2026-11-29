@@ -1,0 +1,47 @@
+% 【题7】p-V 图上的两个顺时针循环 ADCA 和 ACBA（AC 为绝热线）
+\begin{tikzpicture}[scale=1.0]
+  % 坐标轴
+  \draw[axis, semithick] (0,0) -- (5.6,0) node[right] {$V$};
+  \draw[axis, semithick] (0,0) -- (0,3.8) node[left] {$p$};
+  \node[below left] at (0,0) {$O$};
+
+  % 状态坐标：V1=1.15, V2=4.05, p1=0.65, p2=2.75
+  \def\Va{1.15}
+  \def\Vb{4.05}
+  \def\pa{0.65}
+  \def\pb{2.75}
+  % 指数 alpha = ln(pb/pa) / ln(Vb/Va) = ln(4.2308) / ln(3.5217) = 1.1455
+  \def\alp{1.1455}
+
+  \coordinate (A) at (\Va, \pb);
+  \coordinate (B) at (\Va, \pa);
+  \coordinate (C) at (\Vb, \pa);
+  \coordinate (D) at (\Vb, \pb);
+
+  % 坐标轴虚线与刻度标签
+  \draw[dashed] (0, \pb) -- (A);
+  \draw[dashed] (0, \pa) -- (B);
+  \draw[dashed] (\Va, 0) -- (B);
+  \draw[dashed] (\Vb, 0) -- (C);
+
+  \node[left] at (0, \pb) {$p_2$};
+  \node[left] at (0, \pa) {$p_1$};
+  \node[below] at (\Va, 0) {$V_1$};
+  \node[below] at (\Vb, 0) {$V_2$};
+
+  % 矩形边界与绝热线 AC
+  \draw[thick] (A) -- (D) -- (C) -- (B) -- cycle;
+  \draw[thick, domain=\Va:\Vb, samples=60, smooth] plot (\x, {\pb * (\Va/\x)^\alp});
+
+  % 顶点标签
+  \node[above left, inner sep=2pt] at (A) {$A$};
+  \node[below left, inner sep=2pt] at (B) {$B$};
+  \node[below right, inner sep=2pt] at (C) {$C$};
+  \node[above right, inner sep=2pt] at (D) {$D$};
+
+  % 顺时针循环指示箭头
+  % 右上方 ADCA 循环
+  \draw[->, semithick] (3.12, 2.02) ++(145:0.32) arc (145:-145:0.32);
+  % 左下方 ACBA 循环
+  \draw[->, semithick] (1.95, 1.15) ++(115:0.28) arc (115:-185:0.28);
+\end{tikzpicture}

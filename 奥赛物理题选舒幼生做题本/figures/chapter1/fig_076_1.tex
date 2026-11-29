@@ -1,0 +1,31 @@
+\begin{tikzpicture}[scale=1.0]
+  % Concentric circles for thin ring
+  \def\Rinner{1.62}
+  \def\Router{1.80}
+  \draw[thick] (0, 0) circle (\Rinner);
+  \draw[thick] (0, 0) circle (\Router);
+
+  % Center O
+  \node[dot_node] (O) at (0, 0) {};
+  \node[below left=1pt] at (O) {$O$};
+
+  % Radius arrow R
+  \draw[vec] (O) -- (142:\Rinner) node[midway, above right=1pt] {$R$};
+
+  % Ring mass label M
+  \node at (220:1.1) {$M$};
+
+  % Dashed horizontal line from O to the right inner wall
+  \draw[dashed] (O) -- (\Rinner, 0);
+
+  % Two small masses m inside the ring near P
+  \node[dot_node] at (8:{\Rinner-0.07}) {};
+  \node[dot_node] at (-8:{\Rinner-0.07}) {};
+  \node[above right=0pt and 1pt] at (18:\Router) {$m$};
+  \node[below right=0pt and 1pt] at (-18:\Router) {$m$};
+
+  % Point P and force F
+  \node[dot_node] (P) at (\Router, 0) {};
+  \node[above right=2pt and 3pt] at (P) {$P$};
+  \draw[vec] (P) -- ++(1.30, 0) node[pos=0.72, above=2pt] {$\boldsymbol{F}$};
+\end{tikzpicture}

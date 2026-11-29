@@ -1,0 +1,36 @@
+% fig_286_1: Gravitational wave detector with two perpendicular rods
+\begin{tikzpicture}[scale=1.0]
+  % Horizontal rod and fixed left wall
+  \fill[wall] (0.15,1.8) rectangle (0.35,2.55);
+  \draw[thick] (0.35,1.8) -- (0.35,2.55);
+  \draw[thick] (0.35,2.0) rectangle (2.15,2.35);
+  \node[above=2pt] at (1.25,2.35) {棒};
+
+  % Vertical rod and fixed bottom ground
+  \fill[ground] (2.4,-0.75) rectangle (3.15,-0.55);
+  \draw[thick] (2.4,-0.55) -- (3.15,-0.55);
+  \draw[thick] (2.6,-0.55) rectangle (2.95,1.25);
+  \node[left=2pt] at (2.6,0.35) {棒};
+
+  % Two beam splitters (half-silvered mirrors)
+  \draw[thick] (2.525,1.925) -- (3.025,2.425);
+  \draw[thick] (4.3,2.425) -- (4.8,1.925);
+
+  % Labels and curved pointers for beam splitters
+  \node (BS) at (3.66,3.25) {半透镜};
+  \draw[thick, ->] (BS.south west) .. controls (3.0,3.0) and (2.88,2.8) .. (2.88,2.48);
+  \draw[thick, ->] (BS.south east) .. controls (4.32,3.0) and (4.44,2.8) .. (4.44,2.48);
+
+  % Laser source
+  \draw[thick] (5.45,2.0) rectangle (6.95,2.35);
+  \node[above=2pt] at (6.2,2.35) {激光器};
+
+  % Phototube detector
+  \draw[thick] (4.375,0.6) rectangle (4.725,1.35);
+  \node[right=2pt] at (4.725,0.975) {光电管};
+
+  % Light rays
+  \draw[thin] (2.25,2.175) -- (5.45,2.175);
+  \draw[thin] (2.775,2.175) -- (2.775,1.25);
+  \draw[thin] (4.55,2.175) -- (4.55,1.35);
+\end{tikzpicture}

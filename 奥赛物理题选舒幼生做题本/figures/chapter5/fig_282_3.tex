@@ -1,0 +1,30 @@
+% fig_282_3: Spontaneous photon emission by Na-23 atom
+\begin{tikzpicture}[scale=1.0]
+  % Initial and interaction open circles
+  \node[circle, draw, thick, fill=white, inner sep=1.5pt] (A1) at (0,0) {};
+  \node[circle, draw, thick, fill=white, inner sep=1.5pt] (A2) at (2.8,0) {};
+
+  \node[below right=2pt] at (A1) {$\mathrm{Na}^{23}$};
+
+  % Incoming velocity
+  \draw[thick, ->] (A1) -- (1.45,0) node[above=2pt] {$\boldsymbol{v}_1$};
+  \draw[thick] (1.45,0) -- (A2);
+
+  % Reference dashed line
+  \draw[thick, dashed] (A2) -- (5.1,0);
+
+  % Scattered atom velocity
+  \draw[thick, ->] (A2) -- (4.85,1.18) node[right] {$\boldsymbol{v}_1'$};
+
+  % Emitted photon ray (straight-wavy-straight arrow)
+  \draw[thick, ->, decorate, decoration={snake, amplitude=0.6mm, segment length=3.2mm, pre=lineto, pre length=9mm, post=lineto, post length=8mm}]
+    (A2) -- (4.95,-1.55);
+  \node[below right=1pt] at (4.6,-1.45) {光子$\nu'$};
+
+  % Angles
+  \draw (3.7,0) arc (0:30:0.9);
+  \node at (3.95,0.28) {$\phi$};
+
+  \draw (3.65,0) arc (0:-36:0.85);
+  \node at (3.9,-0.32) {$\theta$};
+\end{tikzpicture}

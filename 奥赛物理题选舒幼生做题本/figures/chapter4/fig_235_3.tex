@@ -1,0 +1,27 @@
+\begin{tikzpicture}
+  % Horizontal boundary line y
+  \draw[thick] (-1.9,0) -- (2.7,0) node[right] {$y$};
+  \node at (-0.55,-0.55) {$P$};
+
+  % Dashed wavefront lines
+  \draw[dashed] (0,-1.15) -- (0,1.05);
+  \draw[dashed] (1.15,0) -- (1.15,1.05);
+  \draw[dashed] (1.15,0) -- (0.68,-1.15);
+
+  % Uniform velocity arrows above y-line
+  \foreach \y in {0.26, 0.55, 0.84} {
+    \draw[->, thick] (0.04,\y) -- (1.13,\y);
+  }
+
+  % Decreasing velocity arrows below y-line
+  \foreach \y in {-0.26, -0.53, -0.80, -1.07} {
+    \pgfmathsetmacro{\xend}{1.15 + 0.47*\y/1.15 - 0.02}
+    \draw[->, thick] (0.04,\y) -- (\xend,\y);
+  }
+
+  % Straight arrow on upper right
+  \draw[->, thick] (1.55,0.55) -- (2.65,0.55);
+
+  % Curved downward arrow on lower right
+  \draw[->, thick] (1.1,-0.75) .. controls (1.58,-0.82) and (1.88,-1.08) .. (2.1,-1.45);
+\end{tikzpicture}

@@ -1,0 +1,25 @@
+\begin{tikzpicture}[scale=1.0]
+  % Magnetic field into the page (crosses)
+  \node at (-2.5, 1.5) {$\boldsymbol{B}$};
+  \foreach \x in {-1.9, 0.1, 2.1} {
+    \node at (\x, 1.5) {$\times$};
+    \node at (\x, -1.5) {$\times$};
+  }
+
+  % Tilted rod (30 degrees)
+  \begin{scope}[rotate=30]
+    \draw[thick] (-1.8, -0.05) rectangle (2.1, 0.05);
+    % Pivot / fixed axis
+    \node[dot_node] (axis_pt) at (0, 0) {};
+    % Ring / sleeve of mass m, charge q
+    \draw[thick] (0.95, 0) ellipse (0.06 and 0.16);
+    \node[below right=3pt and 2pt] at (0.95, 0) {$m,\ q$};
+
+    % Angular velocity arrows at both ends (concentric with pivot)
+    \draw[vec] (6:2.25) arc (6:24:2.25) node[above left=-2pt] {$\omega$};
+    \draw[vec] (186:1.95) arc (186:206:1.95) node[below right=-2pt] {$\omega$};
+  \end{scope}
+
+  % Label for fixed axis (horizontal text)
+  \node[below right=4pt and 2pt] at (0, 0) {固定轴};
+\end{tikzpicture}

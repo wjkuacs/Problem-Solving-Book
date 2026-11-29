@@ -1,0 +1,21 @@
+% fig_126_2: 温度随加热时间变化曲线（图2）
+\begin{tikzpicture}[scale=1.0]
+  % 坐标轴
+  \draw[axis, thick] (0, 0) -- (0, 4.25) node[left=3pt] {$t$};
+  \draw[axis, thick] (0, 0) -- (5.5, 0)  node[below=3pt] {$\tau$};
+  \node[below left=2pt] at (0, 0) {$O$};
+
+  % 温度-时间折线
+  \draw[very thick] (0, 0) -- (1.2, 2.15) -- (3.5, 2.15) -- (4.2, 3.65) -- (5.25, 3.65);
+
+  % 辅助虚线与刻度标注
+  \draw[dashed, thick] (0, 2.15) -- (1.2, 2.15);
+  \node[left=3pt] at (0, 2.15) {$t_1$};
+
+  \draw[dashed, thick] (0, 3.65) -- (4.2, 3.65);
+  \node[left=3pt] at (0, 3.65) {$t_2$};
+
+  % 第二段升温斜线上的 \tau_1 虚线
+  \draw[dashed, thick] (3.85, 0) -- (3.85, 2.90);
+  \node[below=3pt] at (3.85, 0) {$\tau_1$};
+\end{tikzpicture}

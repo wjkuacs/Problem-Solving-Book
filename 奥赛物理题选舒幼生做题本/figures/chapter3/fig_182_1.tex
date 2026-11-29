@@ -1,0 +1,35 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\R{1.4}
+
+  % Ground line with gap in hatching for mu
+  \draw[thick] (-2.4, -\R) -- (2.4, -\R);
+  \foreach \x in {-2.2, -1.9, ..., -0.4} {
+    \draw[thin] (\x, -\R) -- (\x - 0.18, -\R - 0.22);
+  }
+  \foreach \x in {0.5, 0.8, ..., 2.3} {
+    \draw[thin] (\x, -\R) -- (\x - 0.18, -\R - 0.22);
+  }
+  \node[below=1pt] at (0, -\R) {$\mu$};
+
+  % West and East labels
+  \node[above=2pt] at (-2.1, -\R) {西};
+  \node[above=2pt] at (2.1, -\R) {东};
+
+  % Circle of radius R
+  \draw[thick] (0,0) circle (\R);
+  \node[dot_node, label=below right:$O$] (O) at (0,0) {};
+  \node[above=2pt] at (0, \R) {$m,\ Q$};
+
+  % Radius arrow R
+  \draw[vec] (O) -- (-135:\R) node[midway, above left=-1pt] {$R$};
+
+  % Initial velocity v_0
+  \draw[vec] (\R + 0.15, 0) -- (\R + 1.1, 0) node[midway, above] {$\boldsymbol{v}_0$};
+
+  % Magnetic field into the page (crosses)
+  \node at (-2.1, 0.9) {$\times$};
+  \node at (-2.1, 0) {$\boldsymbol{B}$};
+  \node at (-2.1, -0.7) {$\times$};
+  \node at (2.1, 0.9) {$\times$};
+  \node at (2.1, -0.7) {$\times$};
+\end{tikzpicture}

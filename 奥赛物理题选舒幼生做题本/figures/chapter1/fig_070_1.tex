@@ -1,0 +1,22 @@
+% fig_070_1: Earth tide geometry toward Moon and plane P
+\begin{tikzpicture}[>=Latex]
+  \def\R{1.25}
+  \def\phiAng{44}
+
+  % Earth circle
+  \draw[thick] (0, 0) circle (\R);
+  \node at (0, -0.42) {地球};
+
+  % Axis pointing toward Moon
+  \draw[->, >=Latex, thick] (0, 0) -- (4.2, 0);
+  \node[above=2pt] at (2.85, 0) {到月球};
+  \node[below=2pt] at (2.85, 0) {$P\text{ 平面}$};
+
+  % Radial vector r at angle phi
+  \draw[->, >=Latex, thick] (0, 0) -- (\phiAng:\R);
+  \node[above left=1pt] at (\phiAng:{0.56*\R}) {$r$};
+
+  % Angle arc phi
+  \draw (0.48, 0) arc (0:\phiAng:0.48);
+  \node at ({0.5*\phiAng}:0.68) {$\phi$};
+\end{tikzpicture}

@@ -1,0 +1,13 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\a{1.2}
+
+  % Outer rectangle and internal vertical segments (4 adjacent squares)
+  \draw[thick] (0, 0) rectangle ({4*\a}, \a);
+  \foreach \i in {1, 2, 3} {
+    \draw[thick] ({\i*\a}, 0) -- ({\i*\a}, \a);
+  }
+
+  % Vertex labels A and B
+  \node[left=2pt] at (0, \a) {$A$};
+  \node[left=2pt] at (0, 0) {$B$};
+\end{tikzpicture}

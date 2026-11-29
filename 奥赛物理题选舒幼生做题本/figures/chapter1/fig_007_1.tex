@@ -1,0 +1,34 @@
+% 【题7】光滑直角三角形管道 ABC 与三个小球
+\begin{tikzpicture}[scale=1.0]
+  % 外壁坐标与管道宽度
+  \coordinate (B) at (0,0);
+  \coordinate (A) at (0,2.2);
+  \coordinate (C) at (3.4,0);
+
+  % 管道外壁（A、C 端留有开口）
+  \draw[thick] (B) -- (A);
+  \draw[thick] (B) -- (3.35,0);
+  \draw[thick] (0.16,2.10) -- (3.42,0.12);
+
+  % 管道内壁闭合直角三角形
+  \draw[thick] (0.22,0.22) -- (0.22,1.80) -- (2.66,0.22) -- cycle;
+
+  % 水平参考虚线
+  \draw[dashed] (0.16,2.10) -- (2.95,2.10) node[right] {水平线};
+
+  % 顶点标签
+  \node[left] at (-0.05, 2.15) {$A$};
+  \node[below left] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+
+  % 小球 1、2、3
+  \node[dot_node] (b1) at (0.11, 1.88) {};
+  \node[left] at (-0.02, 1.80) {$1$};
+
+  \node[dot_node] (b2) at (0.23, 1.93) {};
+  \node at (0.76, 1.88) {$2$};
+
+  \node[dot_node] (b3) at (0.04, 2.26) {};
+  \node[above] at (0.04, 2.38) {$3$};
+  \draw[vec] (b3) -- (0.78, 3.20);
+\end{tikzpicture}

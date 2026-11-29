@@ -1,0 +1,39 @@
+\begin{tikzpicture}
+  % Two horizontal parallel rails
+  \draw[thick] (-2.9,1.05) -- (3.1,1.05);
+  \draw[thick] (-2.9,-1.05) -- (3.1,-1.05);
+
+  % Rail spacing dimension l
+  \draw[{Latex[length=2.0mm]}-{Latex[length=2.0mm]}, thick] (-2.35,-1.05) -- (-2.35,1.05);
+  \node[fill=white, inner sep=2pt] at (-2.35,0) {$l$};
+
+  % Magnetic field B into the page (crosses and B labels matching layout)
+  \foreach \x in {-1.5, 0.7, 2.7} {
+    \node at (\x,1.42) {$\times$};
+    \node at (\x,-1.42) {$\times$};
+  }
+  \foreach \x in {-0.4, 1.8} {
+    \node at (\x,1.42) {$\boldsymbol{B}$};
+    \node at (\x,-1.42) {$\boldsymbol{B}$};
+  }
+  \node at (-1.5,0) {$\times$};
+  \node at (0.7,0) {$\times$};
+
+  % Left rod with capacitor C at x = -0.4
+  \draw[thick] (-0.4,1.05) -- (-0.4,0.10);
+  \draw[thick] (-0.4,-1.05) -- (-0.4,-0.10);
+  \draw[very thick] (-0.62,0.10) -- (-0.18,0.10);
+  \draw[very thick] (-0.62,-0.10) -- (-0.18,-0.10);
+  \node[above left] at (-0.52,0.10) {$C$};
+
+  % Right rod with capacitor C at x = 1.8
+  \draw[thick] (1.8,1.05) -- (1.8,0.10);
+  \draw[thick] (1.8,-1.05) -- (1.8,-0.10);
+  \draw[very thick] (1.58,0.10) -- (2.02,0.10);
+  \draw[very thick] (1.58,-0.10) -- (2.02,-0.10);
+  \node[above left] at (1.68,0.10) {$C$};
+
+  % Velocity arrow v0
+  \draw[-{Latex[length=2.4mm]}, thick] (2.25,0) -- (3.15,0);
+  \node[above] at (2.72,0.03) {$\boldsymbol{v}_0$};
+\end{tikzpicture}

@@ -1,0 +1,22 @@
+\begin{tikzpicture}[scale=1.0]
+  % Axes
+  \draw[axis] (0,0) -- (5.2,0) node[right] {$V$};
+  \draw[axis] (0,0) -- (0,3.8) node[left] {$p$};
+  \node[below left] at (0,0) {$O$};
+
+  % Process A -> B
+  \draw[thick,
+    postaction={decorate},
+    decoration={markings, mark=at position 0.52 with {\arrow{Latex}}}]
+    (0.8, 3.25) .. controls (1.55, 2.95) and (2.1, 2.93) .. (2.6, 2.93);
+  \node[left=2pt] at (0.8, 3.25) {$A$};
+  \node[right=2pt] at (2.6, 2.93) {$B$};
+
+  % Process C -> D
+  \draw[thick,
+    postaction={decorate},
+    decoration={markings, mark=at position 0.52 with {\arrow{Latex}}}]
+    (4.2, 0.72) .. controls (3.55, 0.62) and (3.05, 0.72) .. (2.5, 0.88);
+  \node[right=2pt] at (4.2, 0.72) {$C$};
+  \node[left=2pt] at (2.5, 0.88) {$D$};
+\end{tikzpicture}

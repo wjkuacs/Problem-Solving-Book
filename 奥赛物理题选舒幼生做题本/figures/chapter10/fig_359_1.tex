@@ -1,0 +1,38 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\R{2.2}
+  % Outer circular ring
+  \draw[very thick] (0,0) circle (\R);
+
+  % Dashed perpendicular diameters
+  \draw[dashed] (-\R, 0) -- (\R, 0);
+  \draw[dashed] (0, -\R) -- (0, \R);
+
+  % Four small blocks inside the ring
+  \fill[black] (\R-0.14, -0.16) rectangle (\R, 0.16);
+  \node[right=3pt] at (\R, 0) {$1$};
+
+  \fill[black] (-0.16, \R-0.14) rectangle (0.16, \R);
+  \node[above=3pt] at (0, \R) {$2$};
+
+  \fill[black] (-\R, -0.16) rectangle (-\R+0.14, 0.16);
+  \node[left=3pt] at (-\R, 0) {$3$};
+
+  \fill[black] (-0.16, -\R) rectangle (0.16, -\R+0.14);
+  \node[below=3pt] at (0, -\R) {$4$};
+
+  % Vertical radius dimension 4d
+  \draw[thin] (-0.85, \R) -- (0, \R);
+  \draw[->, >=Latex] (-0.52, 1.38) -- (-0.52, \R);
+  \draw[->, >=Latex] (-0.52, 0.82) -- (-0.52, 0);
+  \node at (-0.52, 1.1) {$4d$};
+
+  % Horizontal radius dimension 4d
+  \draw[thin] (-\R, 0) -- (-\R, -0.75);
+  \draw[->, >=Latex] (-1.45, -0.46) -- (-\R, -0.46);
+  \draw[->, >=Latex] (-0.75, -0.46) -- (0, -0.46);
+  \node at (-1.10, -0.46) {$4d$};
+
+  % Tangential force F on block 1
+  \draw[->, >=Latex, thick] (\R-0.06, -1.15) -- (\R-0.06, -0.16);
+  \node[right=2pt] at (\R-0.02, -0.65) {$\boldsymbol{F}$};
+\end{tikzpicture}

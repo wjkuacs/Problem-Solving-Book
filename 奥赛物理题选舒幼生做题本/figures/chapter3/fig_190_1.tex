@@ -1,0 +1,36 @@
+\begin{tikzpicture}[scale=1.0]
+  % Top magnet pole (open top)
+  \draw[thick] (0.1, 2.2) -- (0.1, 1.1) -- (4.2, 1.1) -- (4.2, 2.2);
+  \node at (2.15, 1.65) {磁铁};
+
+  % Bottom magnet pole (open bottom)
+  \draw[thick] (0.1, -2.2) -- (0.1, -1.1) -- (4.2, -1.1) -- (4.2, -2.2);
+  \node at (2.15, -1.65) {磁铁};
+
+  % Coordinate axes at origin O
+  \coordinate (O) at (0, 0);
+  \node[below=2pt] at (O) {$O$};
+  \draw[axis] (O) -- (0, 1.6) node[left] {$x$};
+  \draw[axis] (O) -- (-0.8, -0.8) node[below left=-1pt] {$y$};
+  \draw[axis] (O) -- (1.1, 0) node[below] {$z$};
+
+  % Particle at x0 with momentum p0
+  \node[dot_node, label=left:$x_0$] (x0) at (0, 0.5) {};
+  \draw[vec] (x0) -- (0.85, 0.5) node[right] {$\boldsymbol{p}_0$};
+
+  % Uniform magnetic field B0 inside gap
+  \draw[vec] (2.1, -0.55) -- (2.1, 0.65);
+  \node at (2.7, 0.05) {$\boldsymbol{B}_0$};
+  \draw[vec] (3.65, -0.55) -- (3.65, 0.65);
+
+  % Curved fringing field lines at right edge
+  \begin{scope}[decoration={markings, mark=at position 0.55 with {\arrow{Latex}}}]
+    \draw[thick, postaction={decorate}] (4.25, -0.55) .. controls (4.42, -0.15) and (4.42, 0.25) .. (4.25, 0.65);
+    \draw[thick, postaction={decorate}] (4.55, -0.55) .. controls (4.78, -0.15) and (4.78, 0.25) .. (4.55, 0.65);
+  \end{scope}
+
+  % Length L below magnets
+  \node (L_lbl) at (2.15, -2.45) {$L$};
+  \draw[->] (1.6, -2.45) -- (0.1, -2.45);
+  \draw[->] (2.7, -2.45) -- (4.2, -2.45);
+\end{tikzpicture}

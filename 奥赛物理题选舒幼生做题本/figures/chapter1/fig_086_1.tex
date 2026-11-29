@@ -1,0 +1,40 @@
+\begin{tikzpicture}[scale=1.0]
+  % Irregular planar rigid body with horizontal tangent at P(1.2, 0)
+  \draw[thick]
+    (1.2, 0) .. controls (2.4, 0) and (3.5, 0.55) .. (3.5, 1.55)
+             .. controls (3.5, 2.55) and (1.8, 3.3) .. (0.0, 3.4)
+             .. controls (-0.8, 3.45) and (-1.05, 3.0) .. (-1.45, 2.85)
+             .. controls (-2.15, 2.65) and (-2.5, 1.9) .. (-2.4, 1.25)
+             .. controls (-2.3, 0.45) and (-0.25, 0) .. (1.2, 0);
+
+  % Center of mass C and velocity v_C
+  \node[dot_node, label=left:$C$] (C) at (0, 2.1) {};
+  \draw[vec, dashed] (C) -- (0, 3.05) node[left, pos=0.85] {$\boldsymbol{v}_C$};
+
+  % Mass label M
+  \node at (-0.8, 0.95) {$M$};
+
+  % Right-angle construction lines l_1 and l_2
+  \coordinate (corner) at (1.2, 2.1);
+  \draw[dashed] (C) -- node[above] {$l_1$} (corner);
+  \draw[dashed] (corner) -- (1.2, -1.65);
+  \node[left] at (1.2, 1.05) {$l_2$};
+
+  % 90 degree mark
+  \draw (1.0, 2.1) arc[start angle=180, end angle=270, radius=0.2];
+  \node at (0.8, 1.75) {$90^\circ$};
+
+  % Rotation arrows (counterclockwise)
+  \draw[vec, dashed] (-1.55, 2.35) arc[start angle=155, end angle=205, radius=1.5] node[below] {$\omega$};
+  \draw[vec, dashed] (2.45, 1.35) arc[start angle=-15, end angle=35, radius=1.45];
+  \node at (2.88, 2.78) {$\omega$};
+
+  % Boundary point P, tangent unit vector, and v_m
+  \node[above left] at (1.05, 0.05) {$P$};
+  \draw[vec] (1.2, 0) -- (2.35, 0) node[right] {$\boldsymbol{e}_{\text{切}}$};
+  \draw[vec, dashed] (1.42, -0.55) -- (1.42, 0.42) node[right, pos=0.92] {$\boldsymbol{v}_m$};
+
+  % Incoming particle m with velocity v_0
+  \node[dot_node, label=below:$m$] (m) at (1.2, -2.55) {};
+  \draw[vec] (m) -- (1.2, -1.75) node[left, pos=0.85] {$\boldsymbol{v}_0$};
+\end{tikzpicture}

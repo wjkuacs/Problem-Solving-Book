@@ -1,0 +1,20 @@
+% fig_241_1: 琥珀球内的点光源 P (直径 AOB, 球心 O, 半径 R, 距 r, 折射率 n)
+\begin{tikzpicture}
+  \def\R{1.8}
+  % 透明球外轮廓
+  \draw[thick] (0,0) circle (\R);
+  % 直径 AOB (虚线)
+  \draw[dashed, thick] (-\R,0) -- (\R,0);
+  % 球心 O 与点光源 P
+  \node[dot_node] (O) at (0,0) {};
+  \node[dot_node] (P) at (-0.95,0) {};
+  \node[above=2pt] at (O) {$O$};
+  \node[above=2pt] at (P) {$P$};
+  \node[left=2pt] at (-\R,0) {$B$};
+  \node[right=2pt] at (\R,0) {$A$};
+  \node[below=2pt] at (-0.48,0) {$r$};
+  % 半径 R 箭头
+  \draw[->, >=Latex, thick] (0,0) -- (42:\R) node[midway, above left=1pt] {$R$};
+  % 折射率 n
+  \node at (0,-1.25) {$n$};
+\end{tikzpicture}

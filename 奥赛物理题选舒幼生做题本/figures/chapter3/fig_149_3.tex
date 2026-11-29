@@ -1,0 +1,50 @@
+% 【题1】图3：同心带电双扇形薄板与圆弧微元带
+\begin{tikzpicture}[scale=1.0]
+  \def\al{18}
+  \def\Rtwo{3.15}
+  \def\Rone{2.10}
+  \def\rtwo{1.90}
+  \def\drtwo{0.42}
+  \def\rone{1.26}
+  \def\drone{0.28}
+
+  \coordinate (O) at (0,0);
+  \node[dot_node] at (O) {};
+  \node[below, inner sep=3pt] at (O) {$O$};
+
+  % 左侧扇形（半径 R2）
+  \draw[thick, ->] (O) -- ({180-\al}:\Rtwo);
+  \draw[thick] (O) -- ({180+\al}:\Rtwo);
+  \draw[thick] ({180-\al}:\Rtwo) arc ({180-\al}:{180+\al}:\Rtwo);
+
+  % 左侧圆弧带 r2 ~ r2 + dr2
+  \draw[dashed, semithick] ({180-\al}:\rtwo) arc ({180-\al}:{180+\al}:\rtwo);
+  \draw[dashed, semithick] ({180-\al}:{\rtwo+\drtwo}) arc ({180-\al}:{180+\al}:{\rtwo+\drtwo});
+  \draw[->, semithick] (O) -- ({180+\al}:\rtwo);
+
+  % 左侧标签
+  \node[above, inner sep=3pt] at ({180-\al}:0.56*\Rtwo) {$R_2$};
+  \node[below, inner sep=3pt] at ({180+\al}:0.48*\rtwo) {$r_2$};
+  \node[below, inner sep=4.5pt] at ({180+\al}:{\rtwo + 0.5*\drtwo}) {$\mathrm{d}r_2$};
+  \node at (180:{\rtwo + \drtwo + 0.36}) {$\sigma$};
+  \draw[semithick] ({180-\al}:0.55) arc ({180-\al}:{180+\al}:0.55);
+  \node at (180:0.86) {$\theta$};
+
+  % 右侧扇形（半径 R1）
+  \draw[thick, ->] (O) -- (\al:\Rone);
+  \draw[thick, ->] (O) -- (-\al:\Rone);
+  \draw[thick] (\al:\Rone) arc (\al:-\al:\Rone);
+
+  % 右侧圆弧带 r1 ~ r1 + dr1
+  \draw[dashed, semithick] (\al:\rone) arc (\al:-\al:\rone);
+  \draw[dashed, semithick] (\al:{\rone+\drone}) arc (\al:-\al:{\rone+\drone});
+  \draw[->, semithick] (O) -- (\al:\rone);
+
+  % 右侧标签
+  \node[above, inner sep=3pt] at (\al:0.46*\rone) {$r_1$};
+  \node[above, inner sep=3pt] at (\al:{\rone + 0.7*\drone}) {$\mathrm{d}r_1$};
+  \node[below, inner sep=3pt] at (-\al:0.54*\Rone) {$R_1$};
+  \node at (0:{\rone + \drone + 0.28}) {$\sigma$};
+  \draw[semithick] (\al:0.48) arc (\al:-\al:0.48);
+  \node at (0:0.78) {$\theta$};
+\end{tikzpicture}

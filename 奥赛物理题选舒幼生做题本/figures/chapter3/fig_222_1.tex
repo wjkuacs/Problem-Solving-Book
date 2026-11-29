@@ -1,0 +1,132 @@
+% fig_222_1: 三端电阻网络 △—Y 变换及电流方向（图1）
+\begin{tikzpicture}[
+  scale=0.61,
+  every node/.append style={transform shape},
+  dot_small/.style={circle, fill=black, inner sep=1.2pt},
+  rbox/.style={draw, thick, rectangle, minimum width=5.4mm, minimum height=2.1mm, fill=white, inner sep=0pt},
+  iarr/.style={postaction={decorate}, decoration={markings, mark=at position #1 with {\arrow{Latex[length=3.8pt, width=2.6pt]}}}},
+  iarr/.default=0.5
+]
+  \def\triR{0.92}
+  \def\lead{0.34}
+  \def\yR{1.02}
+
+  % ---------- 1. 左侧 △ 网络 ----------
+  \begin{scope}[shift={(1.15, 1.35)}]
+    \coordinate (VA) at (150:\triR);
+    \coordinate (VB) at (30:\triR);
+    \coordinate (VC) at (-90:\triR);
+    \coordinate (A)  at (150:\triR+\lead);
+    \coordinate (B)  at (30:\triR+\lead);
+    \coordinate (C)  at (-90:\triR+\lead);
+
+    \draw[thick] (VA) -- (VB) -- (VC) -- cycle;
+    \draw[thick] (VA) -- (A) (VB) -- (B) (VC) -- (C);
+    \node[dot_small] at (A) {};
+    \node[dot_small] at (B) {};
+    \node[dot_small] at (C) {};
+
+    \node[rbox] at ($(VA)!0.5!(VB)$) {};
+    \node[rbox, rotate=-60] at ($(VA)!0.5!(VC)$) {};
+    \node[rbox, rotate=60]  at ($(VB)!0.5!(VC)$) {};
+
+    \node[above left=1pt]  at (A) {$A$};
+    \node[above right=1pt] at (B) {$B$};
+    \node[below=2pt]       at (C) {$C$};
+    \node[above=4pt]       at ($(VA)!0.5!(VB)$) {$R_{AB}$};
+    \node[below left=3pt]  at ($(VA)!0.5!(VC)$) {$R_{CA}$};
+    \node[below right=3pt] at ($(VB)!0.5!(VC)$) {$R_{BC}$};
+  \end{scope}
+
+  % ---------- 2. 左中 Y 网络 ----------
+  \begin{scope}[shift={(4.10, 1.35)}]
+    \coordinate (O) at (0, 0);
+    \coordinate (a) at (150:\yR);
+    \coordinate (b) at (30:\yR);
+    \coordinate (c) at (-90:\yR);
+
+    \draw[thick] (O) -- (a) (O) -- (b) (O) -- (c);
+    \node[dot_small] at (a) {};
+    \node[dot_small] at (b) {};
+    \node[dot_small] at (c) {};
+
+    \node[rbox, rotate=-30] at ($(O)!0.48!(a)$) {};
+    \node[rbox, rotate=30]  at ($(O)!0.48!(b)$) {};
+    \node[rbox, rotate=90]  at ($(O)!0.48!(c)$) {};
+
+    \node[above left=1pt]  at (a) {$a$};
+    \node[above right=1pt] at (b) {$b$};
+    \node[below=2pt]       at (c) {$c$};
+    \node[below left=3pt]  at ($(O)!0.48!(a)$) {$R_a$};
+    \node[below right=3pt] at ($(O)!0.48!(b)$) {$R_b$};
+    \node[right=4pt]       at ($(O)!0.48!(c)$) {$R_c$};
+  \end{scope}
+
+  % ---------- 3. 右中 △ 网络（含电流箭头） ----------
+  \begin{scope}[shift={(7.15, 1.35)}]
+    \coordinate (VA) at (150:\triR);
+    \coordinate (VB) at (30:\triR);
+    \coordinate (VC) at (-90:\triR);
+    \coordinate (A)  at (150:\triR+\lead);
+    \coordinate (B)  at (30:\triR+\lead);
+    \coordinate (C)  at (-90:\triR+\lead);
+
+    \draw[thick, iarr=0.18] (VA) -- (VB);
+    \draw[thick, iarr=0.18] (VB) -- (VC);
+    \draw[thick, iarr=0.18] (VC) -- (VA);
+    \draw[thick, iarr=0.55] (A) -- (VA);
+    \draw[thick, iarr=0.55] (B) -- (VB);
+    \draw[thick, iarr=0.55] (C) -- (VC);
+    \node[dot_small] at (A) {};
+    \node[dot_small] at (B) {};
+    \node[dot_small] at (C) {};
+
+    \node[rbox] at ($(VA)!0.60!(VB)$) {};
+    \node[rbox, rotate=-60] at ($(VC)!0.60!(VA)$) {};
+    \node[rbox, rotate=60]  at ($(VB)!0.60!(VC)$) {};
+
+    \node[above=2pt]            at (A) {$A$};
+    \node[above=2pt]            at (B) {$B$};
+    \node[below=2pt]            at (C) {$C$};
+    \node[below left=0pt, font=\footnotesize]  at ($(A)!0.40!(VA)$) {$I_A$};
+    \node[below right=0pt, font=\footnotesize] at ($(B)!0.40!(VB)$) {$I_B$};
+    \node[right=2pt, font=\footnotesize]       at ($(C)!0.45!(VC)$) {$I_C$};
+
+    \node[above=4pt]            at ($(VA)!0.62!(VB)$) {$R_{AB}$};
+    \node[below=3pt, font=\tiny]               at ($(VA)!0.15!(VB)$) {$I_{AB}$};
+    \node[left=4pt]             at ($(VC)!0.62!(VA)$) {$R_{CA}$};
+    \node[below left=0pt, font=\tiny]          at ($(VC)!0.18!(VA)$) {$I_{CA}$};
+    \node[right=4pt]            at ($(VB)!0.62!(VC)$) {$R_{BC}$};
+    \node[below right=0pt, font=\tiny]         at ($(VB)!0.18!(VC)$) {$I_{BC}$};
+  \end{scope}
+
+  % ---------- 4. 右侧 Y 网络（含电流箭头） ----------
+  \begin{scope}[shift={(10.35, 1.35)}]
+    \coordinate (O) at (0, 0);
+    \coordinate (a) at (150:\yR);
+    \coordinate (b) at (30:\yR);
+    \coordinate (c) at (-90:\yR);
+
+    \draw[thick, iarr=0.22] (a) -- (O);
+    \draw[thick, iarr=0.22] (b) -- (O);
+    \draw[thick, iarr=0.22] (c) -- (O);
+    \node[dot_small] at (a) {};
+    \node[dot_small] at (b) {};
+    \node[dot_small] at (c) {};
+
+    \node[rbox, rotate=-30] at ($(O)!0.42!(a)$) {};
+    \node[rbox, rotate=30]  at ($(O)!0.42!(b)$) {};
+    \node[rbox, rotate=90]  at ($(O)!0.42!(c)$) {};
+
+    \node[above left=1pt]  at (a) {$a$};
+    \node[above right=1pt] at (b) {$b$};
+    \node[below=2pt]       at (c) {$c$};
+    \node[above right=0pt, font=\footnotesize] at ($(a)!0.20!(O)$) {$I_a$};
+    \node[above left=0pt, font=\footnotesize]  at ($(b)!0.20!(O)$) {$I_b$};
+    \node[right=2pt, font=\footnotesize]       at ($(c)!0.20!(O)$) {$I_c$};
+
+    \node[below left=3pt]  at ($(O)!0.42!(a)$) {$R_a$};
+    \node[below right=3pt] at ($(O)!0.42!(b)$) {$R_b$};
+    \node[right=4pt]       at ($(O)!0.42!(c)$) {$R_c$};
+  \end{scope}
+\end{tikzpicture}

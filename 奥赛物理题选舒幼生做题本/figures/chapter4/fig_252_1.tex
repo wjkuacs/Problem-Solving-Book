@@ -1,0 +1,25 @@
+% fig_252_1: 半径为 R 的透明球，除 A、B 附近外球面涂黑不透光
+\begin{tikzpicture}[scale=1.0]
+  \def\R{1.9}
+
+  % 球轮廓
+  \draw[thick] (0, 0) circle (\R);
+
+  % 外表面涂黑短线（在 A=180° 和 B=0° 附近留出透光小孔）
+  \foreach \ang in {6, 12, ..., 174} {
+    \draw (\ang:\R) -- (\ang:{\R+0.12});
+  }
+  \foreach \ang in {186, 192, ..., 354} {
+    \draw (\ang:\R) -- (\ang:{\R+0.12});
+  }
+
+  % 直径 AB（虚线）及球心、A、B 端点
+  \draw[dashed, thick] (-\R, 0) -- (\R, 0);
+  \node[dot_node] at (0, 0) {};
+  \node[dot_node] (A) at (-\R, 0) {};
+  \node[dot_node] (B) at (\R, 0) {};
+
+  \node[left=3pt] at (A) {$A$};
+  \node[right=3pt] at (B) {$B$};
+  \node[above=3pt] at ({-0.5*\R}, 0) {$R$};
+\end{tikzpicture}

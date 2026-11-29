@@ -1,0 +1,29 @@
+\begin{tikzpicture}
+  % Left open path l from P to Q
+  \draw[thick] (0,-1.5) node[below] {$P$} .. controls (0.15,-0.2) and (0.55,0.9) .. (1.2,1.8) node[above] {$Q$};
+  \node[left] at (0.15,0.65) {$l$};
+
+  % Element dl and non-electrostatic field K on path l
+  \coordinate (P1) at (0.14,-0.55);
+  \coordinate (P2) at (0.24,-0.15);
+  \draw[thin] ($(P1)+(-15:0.12)$) -- ($(P1)+(165:0.12)$);
+  \draw[thin] ($(P2)+(-15:0.12)$) -- ($(P2)+(165:0.12)$);
+  \draw[-{Latex[length=2.2mm]}, thick] (P1) -- (P2);
+  \node[right=2pt] at (P2) {$\mathrm{d}\boldsymbol{l}$};
+  \draw[-{Latex[length=2.2mm]}, thick] (P1) -- ++(10:1.15) node[right] {$\boldsymbol{K}$};
+
+  % Right closed loop (tilted ellipse)
+  \begin{scope}[shift={(3.5,-0.1)}, rotate=-22]
+    \draw[thick] (0,0) ellipse (1.25 and 1.75);
+    % Inner CCW orientation arrow
+    \draw[-{Latex[length=2.2mm]}, thick] (-0.38,0.35) arc (145:375:0.55 and 0.78);
+    % Element dl on lower-right side of loop
+    \coordinate (L1) at (1.06,-0.92);
+    \coordinate (L2) at (1.21,-0.45);
+    \draw[thin] ($(L1)+(-15:0.12)$) -- ($(L1)+(165:0.12)$);
+    \draw[thin] ($(L2)+(-15:0.12)$) -- ($(L2)+(165:0.12)$);
+    \draw[-{Latex[length=2.2mm]}, thick] (L1) -- (L2);
+  \end{scope}
+  \node at (4.26,-0.74) {$\mathrm{d}\boldsymbol{l}$};
+  \draw[-{Latex[length=2.2mm]}, thick] (4.16,-1.35) -- ++(2:1.25) node[right] {$\boldsymbol{K}$};
+\end{tikzpicture}

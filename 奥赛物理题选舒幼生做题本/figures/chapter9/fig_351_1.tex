@@ -1,0 +1,38 @@
+% fig_351_1: Two antennas S1, S2 and towns A, B, C with angles alpha and phi
+\begin{tikzpicture}[>=Latex]
+  \coordinate (A) at (0, 0);
+  \coordinate (S1) at (-1.5, 0);
+  \coordinate (S2) at (1.1, 0);
+  \coordinate (C) at (32:3.6);
+  \coordinate (B) at (-52:3.9);
+
+  % Dashed line S1-A-S2
+  \draw[dashed, thick] (S1) -- (S2);
+
+  % Solid rays AC and AB
+  \draw[thick] (A) -- (C);
+  \draw[thick] (A) -- (B);
+
+  % Points
+  \node[dot_node] at (S1) {};
+  \node[dot_node] at (A) {};
+  \node[dot_node] at (S2) {};
+  \node[dot_node] at (C) {};
+  \node[dot_node] at (B) {};
+
+  % Point and distance labels
+  \node[above] at (S1) {$S_1$};
+  \node[below left] at (A) {$A$};
+  \node[above right] at (S2) {$S_2$};
+  \node[above right] at (C) {$C$};
+  \node[below right] at (B) {$B$};
+  \node[above] at (-0.75, 0.02) {$r$};
+
+  % Angle alpha (from ray AB up to AS2)
+  \draw[->, thin] (-52:0.75) arc (-52:0:0.75);
+  \node[right] at (-24:0.8) {$\alpha$};
+
+  % Angle phi (from ray AB up to ray AC)
+  \draw[->, thin] (-52:1.95) arc (-52:32:1.95);
+  \node[right] at (-10:2.05) {$\phi$};
+\end{tikzpicture}

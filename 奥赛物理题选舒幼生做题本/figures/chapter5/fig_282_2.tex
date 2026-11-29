@@ -1,0 +1,27 @@
+% fig_282_2: Na atom energy level diagram
+\begin{tikzpicture}[scale=1.0]
+  % Vertical energy axis
+  \draw[thick, ->] (1.2,0.2) -- (1.2,3.4);
+
+  % Ground state
+  \draw[thick] (1.2,0.2) -- (5.2,0.2) node[right] {Na基态};
+
+  % Excited state band with hatching
+  \fill[pattern=north east lines] (1.2,2.35) rectangle (3.4,2.75);
+  \fill[pattern=north west lines] (1.2,1.95) rectangle (3.4,2.35);
+
+  \draw[thick] (1.2,2.75) -- (3.4,2.75);
+  \draw[thick] (1.2,2.35) -- (3.4,2.35) node[right] {Na激发态};
+  \draw[thick] (1.2,1.95) -- (3.4,1.95);
+
+  \node[left] at (1.2,2.75) {$E+\Gamma/2$};
+  \node[left] at (1.2,1.95) {$E-\Gamma/2$};
+
+  % Transition energy double arrow
+  \draw[thick, <->] (2.4,0.2) -- (2.4,2.35) node[pos=0.45, right=2pt] {$E$};
+
+  % Incident photon wavy arrow
+  \draw[thick, ->, decorate, decoration={snake, amplitude=0.7mm, segment length=4.5mm, post length=2.5mm}]
+    (1.15,1.15) -- (2.35,1.15);
+  \node[left=2pt] at (1.15,1.15) {$h\nu$};
+\end{tikzpicture}

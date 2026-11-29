@@ -1,0 +1,22 @@
+% 【题6】抛体运动轨迹族与包络线
+\begin{tikzpicture}[scale=1.0]
+  % 坐标轴
+  \draw[axis] (-3.1,0) -- (3.5,0) node[right] {$x$};
+  \draw[axis] (0,-1.8) -- (0,2.2) node[above left] {$y$};
+  \node[below left] at (0,0) {$O$};
+
+  % 包络线 y = 1.2 - x^2 / 4.8
+  \draw[dashed, thick, domain=-3.05:3.05, samples=80]
+    plot (\x, {1.2 - \x*\x/4.8});
+  \node[above right] at (1.15, 1.25) {包络线};
+
+  % 几条抛体轨迹 y = x tan(theta) - x^2 / (4.8 cos^2(theta))
+  \draw[thick, domain=0:1.30, samples=60]
+    plot (\x, {\x*tan(76) - \x*\x/(4.8*cos(76)*cos(76))});
+  \draw[thick, domain=0:2.15, samples=60]
+    plot (\x, {\x*tan(58) - \x*\x/(4.8*cos(58)*cos(58))});
+  \draw[thick, domain=0:2.85, samples=60]
+    plot (\x, {\x*tan(20) - \x*\x/(4.8*cos(20)*cos(20))});
+  \draw[thick, domain=0:2.45, samples=60]
+    plot (\x, {\x*tan(-22) - \x*\x/(4.8*cos(-22)*cos(-22))});
+\end{tikzpicture}

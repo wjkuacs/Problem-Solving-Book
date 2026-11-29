@@ -1,0 +1,22 @@
+% fig_123_1: 密封均匀正方形导热细管（图1）
+\begin{tikzpicture}[scale=1.0]
+  % 水平地面
+  \fill[ground] (-0.7, -0.22) rectangle (4.1, 0);
+  \draw[thick] (-0.7, 0) -- (4.1, 0);
+
+  % 正方形细管内外框（外边长 3.4 cm，内边长 2.76 cm）
+  \draw[thick] (0, 0) rectangle (3.4, 3.4);
+  \draw[thick] (0.32, 0.32) rectangle (3.08, 3.08);
+
+  % 顶点字母
+  \node[above left=1pt]  at (0, 3.4)   {$A$};
+  \node[above right=1pt] at (3.4, 3.4) {$B$};
+  \node[below right=1pt] at (3.4, 0)   {$C$};
+  \node[below left=1pt]  at (0, 0)     {$D$};
+
+  % 两侧竖直管 AD 与 BC 内的水银（黑点表示）
+  \foreach \y in {0.22, 0.44, ..., 3.15} {
+    \fill (0.16, \y) circle (1.35pt);
+    \fill (3.24, \y) circle (1.35pt);
+  }
+\end{tikzpicture}

@@ -1,0 +1,24 @@
+\begin{tikzpicture}
+  % Axes
+  \draw[axis] (0,0) -- (6.0,0) node[below] {$t$};
+  \draw[axis] (0,0) -- (0,2.8) node[above] {$\varepsilon$};
+  \node[below left] at (0,0) {$O$};
+
+  % Horizontal dashed line for epsilon_0
+  \draw[dashed] (0,2.0) -- (5.7,2.0);
+  \node[left] at (0,2.0) {$\varepsilon_0$};
+
+  % Sawtooth waveform
+  \foreach \i [evaluate=\i as \xstart using {(\i-1)*1.2}, evaluate=\i as \xend using {\i*1.2}] in {1,2,3,4} {
+    \draw[thick] (\xstart,0) -- (\xend,2.0);
+    \draw[dashed] (\xend,2.0) -- (\xend,0);
+  }
+  % Initial segment of the 5th period
+  \draw[thick] (4.8,0) -- (5.16,0.6);
+
+  % Time axis labels
+  \node[below] at (1.2,0) {$T$};
+  \node[below] at (2.4,0) {$2T$};
+  \node[below] at (3.6,0) {$3T$};
+  \node[below] at (4.8,0) {$4T$};
+\end{tikzpicture}

@@ -1,0 +1,51 @@
+% fig_357_1: Frames S and S' with ring of radius R and particle P
+\begin{tikzpicture}[>=Latex]
+  \def\R{1.45}
+  \coordinate (O) at (0, 0);
+  \coordinate (Op) at (1.75, 0);
+
+  % Axes for S and S'
+  \draw[axis, thick] (-1.1, 0) -- (4.3, 0) node[below] {$x$};
+  \draw[axis, thick] (4.3, 0) -- (5.5, 0) node[below] {$x'$};
+  \draw[axis, thick] (0, -2.1) -- (0, 2.75);
+  \node[left] at (-0.05, 2.6) {$y$};
+  \draw[axis, thick] (1.75, -2.1) -- (1.75, 2.75);
+  \node[left] at (1.7, 2.6) {$y'$};
+
+  % Origin labels and frame labels
+  \node[below left] at (O) {$O$};
+  \node[below left] at (Op) {$O'$};
+  \node at (-1.1, 1.1) {$S\text{系}$};
+  \node at (3.9, 2.2) {$S'\text{系}$};
+
+  % Relative velocity arrow v
+  \draw[->, thick] (4.3, 1.0) -- (5.2, 1.0);
+  \node[above] at (4.75, 1.05) {$v$};
+
+  % Circle centered at O' with clockwise direction arrows on arcs BC and CA
+  \draw[thick,
+    postaction={decorate},
+    decoration={markings,
+      mark=at position 0.125 with {\arrow{Latex}},
+      mark=at position 0.375 with {\arrow{Latex}}
+    }] ($(Op) + (0, \R)$) arc (90:-270:\R);
+
+  % Points A, B, C on the circle
+  \node[below right] at ($(Op) + (0, -\R)$) {$A$};
+  \node[above right] at ($(Op) + (0, \R)$) {$B$};
+  \node[above right] at ($(Op) + (\R, 0.05)$) {$C$};
+
+  % Particle P near A and velocity u along diameter AO'B
+  \coordinate (P) at ($(Op) + (0, -\R + 0.12)$);
+  \node[dot_node] at (P) {};
+  \node[above left] at ($(P) + (-0.08, 0.08)$) {$P$};
+  \draw[->, thick] (P) -- ($(Op) + (0, -0.35)$);
+  \node[right] at ($(Op) + (0.05, -0.7)$) {$u$};
+
+  % Upward motion arrow along O'B
+  \draw[->, thick] ($(Op) + (0, 0.25)$) -- ($(Op) + (0, 0.95)$);
+
+  % Radius R arrow to upper-left
+  \draw[->, thick] (Op) -- ($(Op) + (145:\R)$);
+  \node at ($(Op) + (132:0.82)$) {$R$};
+\end{tikzpicture}

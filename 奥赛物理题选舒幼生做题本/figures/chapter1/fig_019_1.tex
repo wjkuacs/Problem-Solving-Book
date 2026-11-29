@@ -1,0 +1,46 @@
+% fig_019_1: Earth sphere with poles N, S, equator A, B, C, D, center, and geostationary satellite radius
+\begin{tikzpicture}[scale=1]
+  \def\R{2.15}
+  \def\ey{0.58} % minor semi-axis of equator ellipse
+
+  % Outer sphere silhouette
+  \draw[thick] (0, 0) circle (\R);
+
+  % Equator: front solid, back dashed
+  \draw[thick] (-\R, 0) arc[start angle=180, end angle=360, x radius=\R, y radius=\ey];
+  \draw[dashed, thick] (\R, 0) arc[start angle=0, end angle=180, x radius=\R, y radius=\ey];
+
+  % Coordinates on equator: B (front-left at -105 deg), D (back-right at 75 deg)
+  \pgfmathsetmacro{\xB}{\R*cos(-105)}
+  \pgfmathsetmacro{\yB}{\ey*sin(-105)}
+  \pgfmathsetmacro{\xD}{\R*cos(75)}
+  \pgfmathsetmacro{\yD}{\ey*sin(75)}
+
+  \coordinate (N) at (0, \R);
+  \coordinate (S) at (0, -\R);
+  \coordinate (A) at (\R, 0);
+  \coordinate (C) at (-\R, 0);
+  \coordinate (B) at (\xB, \yB);
+  \coordinate (D) at (\xD, \yD);
+
+  % Meridian: front solid (N -> B -> S), back dashed (N -> D -> S)
+  \draw[thick] (N) to[out=205, in=90] (B) to[out=-90, in=155] (S);
+  \draw[dashed, thick] (N) to[out=-25, in=90] (D) to[out=-90, in=25] (S);
+
+  % Center and geostationary radius arrow to A
+  \node[dot_node, label={[label distance=1pt]below:{地心}}] (O) at (0, 0) {};
+  \draw[->, >=Latex, thick] (O) -- (A);
+  \node[above=0pt] at (0.52*\R, 0.01) {$R_{\text{同步}}$};
+
+  % Dots and labels
+  \node[dot_node, label=above left:{$N$}] at (N) {};
+  \node[below=2pt] at (S) {$S$};
+  \node[dot_node, label=right:{$A$}] at (A) {};
+  \node[dot_node, label=left:{$C$}] at (C) {};
+  \node[dot_node, label=below left:{$B$}] at (B) {};
+  \node[dot_node, label=above right:{$D$}] at (D) {};
+
+  % Satellite direction arrow near N
+  \draw[->, >=Latex, thick] (0.12, \R + 0.16) -- (0.85, \R + 0.16)
+    node[midway, above=2pt] {卫星};
+\end{tikzpicture}

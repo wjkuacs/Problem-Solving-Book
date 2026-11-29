@@ -1,0 +1,41 @@
+% fig_259_1: 双凸薄透镜组光路图（f1, u, v, d）
+\begin{tikzpicture}[scale=1.0]
+  % 主光轴
+  \draw[thick] (-1.8, 0) -- (5.0, 0);
+
+  % 两块双凸透镜（分别位于 x = 0 和 x = 2.45）
+  \draw[thick] (0, -1.35) -- (0, 1.35);
+  \draw[thick] (-0.10, 1.20) -- (0, 1.35) -- (0.10, 1.20);
+  \draw[thick] (-0.10, -1.20) -- (0, -1.35) -- (0.10, -1.20);
+
+  \draw[thick] (2.45, -1.35) -- (2.45, 1.35);
+  \draw[thick] (2.35, 1.20) -- (2.45, 1.35) -- (2.55, 1.20);
+  \draw[thick] (2.35, -1.20) -- (2.45, -1.35) -- (2.55, -1.20);
+
+  % 光路：平行入射 -> 交于中间点 (1.20, 0) -> 射向第二透镜 -> 交于像点 (4.55, 0)
+  \begin{scope}[
+    decoration={markings, mark=at position 0.52 with {\arrow{Latex}}}
+  ]
+    % 上方入射光线及折射光线
+    \draw[thick, postaction={decorate}] (-1.75, 0.85) -- (0, 0.85);
+    \draw[thick] (0, 0.85) -- (1.20, 0) -- (2.45, -0.885);
+    \draw[thick, postaction={decorate}] (2.45, -0.885) -- (4.55, 0);
+    \draw[thick] (4.55, 0) -- (4.95, 0.169);
+
+    % 下方入射光线及折射光线
+    \draw[thick, postaction={decorate}] (-1.75, -0.85) -- (0, -0.85);
+    \draw[thick] (0, -0.85) -- (1.20, 0) -- (2.45, 0.885);
+    \draw[thick, postaction={decorate}] (2.45, 0.885) -- (4.55, 0);
+    \draw[thick] (4.55, 0) -- (4.95, -0.169);
+  \end{scope}
+
+  % 参量标注 f1, u, v
+  \node[above=1pt] at (0.30, 0) {$f_1$};
+  \node[above=1pt] at (2.00, 0) {$u$};
+  \node[above=1pt] at (3.15, 0) {$v$};
+
+  % 透镜间距 d 标注
+  \draw[->] (0.98, -1.12) -- (0, -1.12);
+  \draw[->] (1.47, -1.12) -- (2.45, -1.12);
+  \node at (1.225, -1.12) {$d$};
+\end{tikzpicture}

@@ -1,0 +1,22 @@
+% fig_072_1: 5 blocks equally spaced on 30 degree incline
+\begin{tikzpicture}[>=Latex]
+  \def\ang{30}
+  \def\Lbase{6.0}
+  \def\Lslope{6.2}
+
+  % Horizontal base and inclined plane
+  \draw[thick] (0, 0) -- (\Lbase, 0);
+  \draw[thick] (\Lbase, 0) -- ++(180-\ang:\Lslope);
+
+  % Angle arc theta = 30 deg at bottom right vertex
+  \draw (\Lbase-1.05, 0) arc (180:180-\ang:1.05);
+  \node[left] at (\Lbase-1.08, 0.26) {$\theta = 30^\circ$};
+
+  % 5 blocks placed along the incline from top (1) to bottom (5)
+  \foreach \k/\s in {1/5.0, 2/4.0, 3/3.0, 4/2.0, 5/1.0} {
+    \begin{scope}[shift={(\Lbase,0)}, rotate=-\ang]
+      \draw[thick, fill=white] (-\s, 0.06) rectangle ++(0.46, 0.42);
+      \node at (-\s+0.23, 0.72) {$\k$};
+    \end{scope}
+  }
+\end{tikzpicture}

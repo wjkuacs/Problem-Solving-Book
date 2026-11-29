@@ -1,0 +1,23 @@
+% 【题22】图1：惯性系 S 与 S' 的相对运动关系
+% 注：原书底轴误印为 S' 系，依题意及原点 O 与 x 轴修正为 S 系
+\begin{tikzpicture}[scale=1.0]
+  % S' 系（上方 x' 轴）
+  \node[left] at (-0.75, 1.3) {$S'\text{ 系}$};
+  \draw[axis] (-0.7, 1.3) -- (3.8, 1.3) node[right] {$x'$};
+  \node[dot_node] (Op) at (0.2, 1.3) {};
+  \node[above=2pt] at (Op) {$Q$};
+  \node[below=2pt] at (Op) {$O'$};
+
+  \node[dot_node] (P) at (2.2, 1.3) {};
+  \node[above=2pt] at (P) {$P$};
+  \node[below=2pt] at (P) {$l_0$};
+
+  % 速度箭头 v
+  \draw[vec] (2.8, 1.85) -- (3.9, 1.85) node[midway, above] {$\boldsymbol{v}$};
+
+  % S 系（下方 x 轴）
+  \node[left] at (-0.75, 0) {$S\text{ 系}$};
+  \draw[axis] (-0.7, 0) -- (3.4, 0) node[right] {$x$};
+  \node[dot_node] (O) at (0.2, 0) {};
+  \node[below=2pt] at (O) {$O$};
+\end{tikzpicture}

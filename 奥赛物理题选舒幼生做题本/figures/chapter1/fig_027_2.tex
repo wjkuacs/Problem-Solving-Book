@@ -1,0 +1,29 @@
+% fig_027_2: Static elastic rope with linear mass density \lambda_0 and element dx
+\begin{tikzpicture}
+  % Rope strip (unstretched)
+  \draw[semithick] (0, 0.95) rectangle (4.0, 1.09);
+  % Element dx with hatching
+  \fill[pattern=north east lines, pattern color=black!75] (1.65, 0.95) rectangle (1.98, 1.09);
+  \draw[semithick] (1.65, 0.95) -- (1.65, 1.09);
+  \draw[semithick] (1.98, 0.95) -- (1.98, 1.09);
+
+  % Labels on rope
+  \node[left=4pt] at (0, 1.02) {静绳};
+  \node[above=3pt] at (1.815, 1.09) {$\lambda_0$};
+
+  % Vertical dashed projection lines
+  \draw[dashed] (0, 0.95) -- (0, 0);
+  \draw[dashed] (1.65, 0.95) -- (1.65, 0);
+  \draw[dashed] (1.98, 0.95) -- (1.98, 0);
+  \draw[dashed] (4.0, 0.95) -- (4.0, 0);
+
+  % x-axis
+  \draw[axis, semithick] (0, 0) -- (5.0, 0);
+
+  % x-axis labels
+  \node[below=3pt] at (0, 0) {$O$};
+  \node[below=3pt] at (1.60, 0) {$x$};
+  \node[anchor=north west, inner sep=0pt] at (1.92, -0.11) {$x+\mathrm{d}x$};
+  \node[below=3pt] at (4.0, 0) {$L_0$};
+  \node[below=3pt] at (4.85, 0) {$x$};
+\end{tikzpicture}

@@ -1,0 +1,19 @@
+\begin{tikzpicture}[scale=1.0]
+  % Upper glass plate
+  \draw[thick] (0, 1.55) rectangle (3.6, 2.40);
+
+  % Lower glass block (open at bottom as in reference)
+  \draw[thick] (0, -0.5) -- (0, 0.90) -- (3.6, 0.90) -- (3.6, -0.5);
+
+  % Air gap thickness label d
+  \node[right=3pt] at (3.6, 1.225) {$d$};
+
+  % Incident ray going straight down into lower block
+  \draw[vec] (0.90, 3.25) -- (0.90, 0.05);
+
+  % Reflected ray from lower surface of upper plate
+  \draw[vec] (1.80, 1.55) -- (1.80, 3.25);
+
+  % Reflected ray from top surface of lower block
+  \draw[vec] (2.65, 0.90) -- (2.65, 3.25);
+\end{tikzpicture}

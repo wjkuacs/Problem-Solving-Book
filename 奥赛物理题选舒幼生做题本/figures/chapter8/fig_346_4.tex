@@ -1,0 +1,50 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\L{1.65}
+  \coordinate (O) at (0,0);
+  \coordinate (Op) at (3.0,0);
+  \coordinate (T) at (3.0,\L);
+  \coordinate (B) at (3.0,-\L);
+  \coordinate (L) at (3.0-\L,0);
+  \coordinate (R) at (3.0+\L,0);
+
+  % S frame axes
+  \draw[axis] (0,-2.1) -- (0,2.4) node[left] {$y$};
+  \node[below left=1pt] at (O) {$O$};
+  \node at (0.55, 2.05) {$S\text{系}$};
+
+  % Horizontal x and x' axes (solid outside diamond, dashed inside)
+  \draw (-0.6,0) -- (L);
+  \draw[dashed] (L) -- (R);
+  \draw[axis] (R) -- (5.3,0);
+  \draw[axis] (5.2,0) -- (5.9,0);
+  \node[below=2pt] at (5.2,0) {$x$};
+  \node[below=2pt] at (5.9,0) {$x'$};
+
+  % S' frame y' axis (solid outside diamond, dashed inside)
+  \draw (3.0,-2.1) -- (B);
+  \draw[dashed] (B) -- (T);
+  \draw[axis] (T) -- (3.0,2.4) node[left] {$y'$};
+  \node at (4.1, 2.05) {$S'\text{系}$};
+
+  % Square frame in S'
+  \draw[thick] (T) -- (R) -- (B) -- (L) -- cycle;
+
+  % Charges and origin O'
+  \node[dot_node, label=above right:{\hspace{-2pt}$q$}] at (T) {};
+  \node[dot_node, label=below right:{\hspace{-2pt}$q$}] at (B) {};
+  \node[dot_node, label=below:$q$] at (L) {};
+  \node[dot_node, label=below:$q$] at (R) {};
+  \node[dot_node] at (Op) {};
+  \node[below left=1pt] at (Op) {$O'$};
+  \node[below right=1pt] at (Op) {$-Q$};
+
+  % Half-diagonal length labels
+  \node[right=1pt] at (3.0, 0.5*\L) {$l_0$};
+  \node[right=1pt] at (3.0, -0.5*\L) {$l_0$};
+  \node[above=1pt] at (3.0-0.5*\L, 0) {$l_0$};
+  \node[above=1pt] at (3.0+0.5*\L, 0) {$l_0$};
+
+  % Velocity arrow
+  \draw[vec] (4.85, 1.2) -- (5.55, 1.2);
+  \node[above=1pt] at (5.2, 1.2) {$\boldsymbol{v}$};
+\end{tikzpicture}

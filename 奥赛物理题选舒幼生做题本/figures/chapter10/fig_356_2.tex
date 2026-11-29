@@ -1,0 +1,38 @@
+% fig_356_2: Two vertical cylinders with pistons connected by a tube with valve K
+\begin{tikzpicture}[>=Latex]
+  % Ground hatching
+  \fill[ground] (-0.3, -0.22) rectangle (4.9, 0);
+  \draw[thick] (-0.3, 0) -- (4.9, 0);
+
+  % Left cylinder (x: 0.2 to 2.0), right cylinder (x: 2.8 to 4.6)
+  % Connecting tube at y = 0.65 to 1.0
+  \draw[thick] (0.2, 3.2) -- (0.2, 0.05) -- (2.0, 0.05) -- (2.0, 0.65)
+               -- (2.8, 0.65) -- (2.8, 0.05) -- (4.6, 0.05) -- (4.6, 3.2);
+  \draw[thick] (2.0, 3.2) -- (2.0, 1.0) -- (2.8, 1.0) -- (2.8, 3.2);
+
+  % Pistons (hatched slabs)
+  % Left piston at y = 1.9 to 2.2
+  \fill[wall] (0.2, 1.9) rectangle (2.0, 2.2);
+  \draw[thick] (0.2, 1.9) rectangle (2.0, 2.2);
+
+  % Right piston at y = 1.6 to 1.9
+  \fill[wall] (2.8, 1.6) rectangle (4.6, 1.9);
+  \draw[thick] (2.8, 1.6) rectangle (4.6, 1.9);
+
+  % Valve K in connecting tube
+  \draw[very thick] (2.4, 0.5) -- (2.4, 1.3);
+  \draw[very thick] (2.2, 1.3) -- (2.6, 1.3);
+  \node[above] at (2.4, 1.32) {$\mathrm{K}$};
+
+  % External pressure p0 above pistons
+  \node at (1.1, 2.75) {$p_0$};
+  \node at (3.7, 2.75) {$p_0$};
+
+  % Labels inside left cylinder
+  \node at (1.1, 1.35) {$C_{V_1}$};
+  \node at (1.1, 0.55) {$T_1\;\; V_1$};
+
+  % Labels inside right cylinder
+  \node at (3.7, 1.18) {$C_{V_2}$};
+  \node at (3.7, 0.52) {$T_2\;\; V_2$};
+\end{tikzpicture}

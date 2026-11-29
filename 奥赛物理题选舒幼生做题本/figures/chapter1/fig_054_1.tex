@@ -1,0 +1,30 @@
+% fig_054_1: Light rod of length l with ball m at initial angle theta_0 and horizontal velocity v_0
+\begin{tikzpicture}[>=Latex]
+  % Coordinate axes
+  \draw[axis, thick] (0, 0) -- (0, 3.2) node[left] {$z$};
+  \draw[axis, thick] (0, 0) -- (3.3, 0) node[right] {$y$};
+  \draw[axis, thick] (0, 0) -- (-1.4, -1.25) node[below left] {$x$};
+  \node[below right, inner sep=2pt] at (0, -0.05) {$O$};
+
+  % Gravity vector on the left
+  \draw[->, thick] (-0.95, 2.05) -- (-0.95, 0.95) node[midway, left] {$\boldsymbol{g}$};
+
+  % Light rod at angle theta_0 = 46 deg from z-axis
+  \def\rodlen{2.25}
+  \def\thetaZ{46}
+  \coordinate (M) at ({ \rodlen * sin(\thetaZ) }, { \rodlen * cos(\thetaZ) });
+  \draw[thick] (0, 0) -- (M) node[midway, below right, inner sep=2pt] {$l$};
+  \node[dot_node] at (M) {};
+  \node[below right, inner sep=2pt] at (M) {$m$};
+
+  % Angle arc theta_0
+  \draw[->, thin] (0, 0.72) arc[start angle=90, end angle=90-\thetaZ, radius=0.72];
+  \node at (0.36, 0.88) {$\theta_0$};
+
+  % Velocity into page symbol and label v_0
+  \coordinate (Vpos) at ($(M) + (0.28, 0.45)$);
+  \draw[thick] (Vpos) circle[radius=0.14];
+  \draw[thick] ($(Vpos) + (-0.10, -0.10)$) -- ($(Vpos) + (0.10, 0.10)$);
+  \draw[thick] ($(Vpos) + (-0.10, 0.10)$) -- ($(Vpos) + (0.10, -0.10)$);
+  \node[right=4pt of Vpos] {$\boldsymbol{v}_0$};
+\end{tikzpicture}

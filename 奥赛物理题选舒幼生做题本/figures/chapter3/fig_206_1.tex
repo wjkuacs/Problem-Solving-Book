@@ -1,0 +1,71 @@
+\begin{tikzpicture}
+  % Inclined rail parameters: angle theta = 22 deg, rail depth vector d_rail = (-0.75, 0.90)
+  \def\ang{22}
+  \def\dx{-0.75}
+  \def\dy{0.90}
+  \def\H{1.55} % Magnet vertical height
+
+  % Key rail coordinates along front rail (origin at left end)
+  % Length of magnet along rail = 1.6; crossbar spacing = 1.6
+  \coordinate (F0) at (0,0);
+  \coordinate (F1) at (\ang:0.55);   % First crossbar (left of magnet)
+  \coordinate (F2) at (\ang:2.15);   % Magnet front-bottom-left corner
+  \coordinate (F3) at (\ang:3.75);   % Magnet front-bottom-right corner
+  \coordinate (F4) at (\ang:5.35);   % Crossbar right of magnet
+  \coordinate (F5) at (\ang:6.95);   % Next crossbar right
+  \coordinate (Fend) at (\ang:7.55); % Right end of front rail
+
+  % Corresponding back rail coordinates (shifted by (\dx, \dy))
+  \coordinate (B0) at ($(F0)+(\dx,\dy)$);
+  \coordinate (B1) at ($(F1)+(\dx,\dy)$);
+  \coordinate (B2) at ($(F2)+(\dx,\dy)$);
+  \coordinate (B3) at ($(F3)+(\dx,\dy)$);
+  \coordinate (B4) at ($(F4)+(\dx,\dy)$);
+  \coordinate (B5) at ($(F5)+(\dx,\dy)$);
+  \coordinate (Bend) at ($(Fend)+(\dx,\dy)$);
+
+  % Top face of magnet (vertical shift by \H)
+  \coordinate (TF2) at ($(F2)+(0,\H)$);
+  \coordinate (TF3) at ($(F3)+(0,\H)$);
+  \coordinate (TB2) at ($(B2)+(0,\H)$);
+  \coordinate (TB3) at ($(B3)+(0,\H)$);
+
+  % Horizontal reference line and angle theta
+  \draw[thick, dashed] (F0) -- (5.0,0) node[right] {$\text{水平面}$};
+  \draw[thick] (1.35,0) arc (0:\ang:1.35);
+  \node at (1.58,0.32) {$\theta$};
+
+  % Front rail (continuous solid)
+  \draw[very thick] (F0) -- (Fend);
+
+  % Back rail (solid outside magnet, dashed behind magnet)
+  \draw[very thick] (B0) -- (B2);
+  \draw[thick, dashed] (B2) -- (B3);
+  \draw[very thick] (B3) -- (Bend);
+
+  % Visible metal crossbars between rails
+  \draw[thick] (F1) -- (B1);
+  \draw[thick] (F4) -- (B4);
+  \draw[thick] (F5) -- (B5);
+
+  % Magnet bottom edges (front-left and front-right solid; back-right dashed)
+  \draw[very thick] (F2) -- (B2);
+  \draw[very thick] (F2) -- (F3);
+  \draw[thick, dashed] (F3) -- (B3);
+
+  % Magnet vertical edges (three front/side solid; back-top dashed)
+  \draw[very thick] (F2) -- (TF2);
+  \draw[very thick] (B2) -- (TB2);
+  \draw[very thick] (F3) -- (TF3);
+  \draw[thick, dashed] (B3) -- (TB3);
+
+  % Magnet top face (all solid)
+  \draw[very thick] (TF2) -- (TF3) -- (TB3) -- (TB2) -- cycle;
+
+  % Labels N (on front-right vertical face near bottom) and S (on top face)
+  \node at ($(F2)!0.5!(F3) + (0,0.35)$) {N};
+  \node at ($(TF2)!0.5!(TB3)$) {S};
+
+  % Motion arrow pointing down-left parallel to rails
+  \draw[-{Latex[length=2.4mm]}, thick] ($(B2)+(-0.15,0.52)$) -- ++(\ang+180:0.95);
+\end{tikzpicture}

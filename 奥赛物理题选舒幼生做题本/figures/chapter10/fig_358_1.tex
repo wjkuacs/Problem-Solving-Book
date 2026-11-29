@@ -1,0 +1,47 @@
+\begin{tikzpicture}[scale=1.0]
+  % Voltage source on the left
+  \draw[thick] (0, 1.86) -- (0, 3.8) -- (3.6, 3.8) -- (3.6, 2.7);
+  \draw[thick] (0, 1.74) -- (0, 0) -- (3.6, 0) -- (3.6, 0.4);
+  % Battery plates (long thin top, short thick bottom)
+  \draw[thick] (-0.28, 1.86) -- (0.28, 1.86);
+  \draw[line width=1.8pt] (-0.15, 1.74) -- (0.15, 1.74);
+  \node[left=3pt] at (-0.22, 1.80) {$\varepsilon$};
+
+  % Resistor R1
+  \node[resistor_box, thick] (R1) at (1.8, 3.8) {};
+  \node[above=2pt] at (R1.north) {$R_1$};
+  \draw[->, >=Latex, dashed, thick] (1.35, 3.45) -- (2.25, 3.45)
+    node[midway, below=2pt] {$I_1$};
+
+  % Nodes A and B
+  \node[dot_node] (A) at (3.6, 2.7) {};
+  \node[above right=1pt and 2pt] at (A) {$A$};
+  \node[dot_node] (B) at (3.6, 0.4) {};
+  \node[below right=1pt and 2pt] at (B) {$B$};
+
+  % Left parallel branch: R2
+  \draw[thick] (A.center) -- (1.9, 2.7) -- (1.9, 0.4) -- (B.center);
+  \node[resistor_box, thick, rotate=90] (R2) at (1.9, 1.15) {};
+  \node[left=2pt] at (1.74, 1.15) {$R_2$};
+  \draw[->, >=Latex, dashed, thick] (1.55, 2.45) -- (1.55, 1.75)
+    node[midway, left=2pt] {$I_2$};
+
+  % Middle parallel branch: C
+  \draw[thick] (A.center) -- (3.6, 1.24);
+  \draw[thick] (3.6, 1.08) -- (B.center);
+  \draw[thick] (3.35, 1.24) -- (3.85, 1.24);
+  \draw[thick] (3.35, 1.08) -- (3.85, 1.08);
+  \node[left=3pt] at (3.35, 1.16) {$C$};
+  \draw[->, >=Latex, dashed, thick] (3.25, 2.45) -- (3.25, 1.75)
+    node[midway, left=2pt] {$I_C$};
+
+  % Right parallel branch: K and R3
+  \draw[thick] (A.center) -- (5.3, 2.7) -- (5.3, 2.38);
+  \draw[thick] (5.3, 2.38) -- (5.58, 1.92);
+  \node[right=3pt] at (5.45, 2.15) {$\mathrm{K}$};
+  \draw[thick] (5.3, 1.86) -- (5.3, 0.4) -- (B.center);
+  \node[resistor_box, thick, rotate=90] (R3) at (5.3, 1.15) {};
+  \node[right=2pt] at (5.46, 1.15) {$R_3$};
+  \draw[->, >=Latex, dashed, thick] (4.95, 2.45) -- (4.95, 1.75)
+    node[midway, left=2pt] {$I_3$};
+\end{tikzpicture}

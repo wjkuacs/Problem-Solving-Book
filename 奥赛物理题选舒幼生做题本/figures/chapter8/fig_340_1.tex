@@ -1,0 +1,19 @@
+\begin{tikzpicture}[scale=1.0]
+  % Thin circular ring of mass M (inner and outer circles)
+  \def\R{1.45}
+  \def\dr{0.10}
+  \draw[thick] (0, 0) circle (\R - \dr);
+  \draw[thick] (0, 0) circle (\R + \dr);
+  \node[left] at (-\R - \dr - 0.05, 0) {$M$};
+
+  % Vertical dashed diameter and two small balls of mass m
+  \draw[dashed, thick] (0, \R) -- (0, -\R);
+  \node[dot_node] at (0, \R) {};
+  \node[above] at (0, \R + \dr + 0.03) {$m$};
+  \node[dot_node] at (0, -\R) {};
+  \node[below] at (0, -\R - \dr - 0.03) {$m$};
+
+  % Horizontal dashed radius from center and pulling force F
+  \draw[dashed, thick] (0, 0) -- (\R + \dr, 0);
+  \draw[vec] (\R + \dr, 0) -- (\R + \dr + 1.05, 0) node[right] {$F$};
+\end{tikzpicture}

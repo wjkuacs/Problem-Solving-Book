@@ -1,0 +1,28 @@
+% fig_218_2: 含斜向电阻丝的4格矩形电阻网络（图2）
+\begin{tikzpicture}[scale=1.0]
+  \def\w{1.45}
+  \def\h{1.25}
+  \def\rarc{0.13}
+  % 斜线与水平夹角 atan(h / (2*w)) ≈ 23.3 deg
+  \pgfmathsetmacro{\ang}{atan2(\h, 2*\w)}
+
+  % 上下水平边与5条竖直边
+  \draw[thick] (0, 0) -- (4*\w, 0);
+  \draw[thick] (0, \h) -- (4*\w, \h);
+  \foreach \k in {0, 1, 2, 3, 4} {
+    \draw[thick] (\k*\w, 0) -- (\k*\w, \h);
+  }
+
+  % 3段跨两格的斜向电阻丝（在中间竖线处用半圆跨接弧绕过）
+  \foreach \k in {0, 1, 2} {
+    \pgfmathsetmacro{\xc}{(\k+1)*\w}
+    \pgfmathsetmacro{\yc}{0.5*\h}
+    \draw[thick] (\k*\w, 0) -- ($(\xc, \yc) + (\ang-180:\rarc)$)
+      arc[start angle=\ang-180, end angle=\ang, radius=\rarc]
+      -- ({(\k+2)*\w}, \h);
+  }
+
+  % 端点标注
+  \node[left=3pt] at (0, \h) {$A$};
+  \node[left=3pt] at (0, 0)  {$B$};
+\end{tikzpicture}

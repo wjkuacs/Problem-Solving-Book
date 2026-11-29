@@ -1,0 +1,36 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\T{4.8}
+  \def\A{1.6}
+  \def\tz{0.48}
+
+  % Axes
+  \draw[thick, ->] (0, -2.2) -- (0, 2.35);
+  \draw[thick, ->] (-0.35, 0) -- (5.45, 0) node[below right=1pt] {$t$};
+  \node[below left=1pt] at (0, 0) {$O$};
+
+  % Sinusoidal curve B_0(t) = B_{0m} sin(2*pi*t/T)
+  \draw[thick, domain=0:\T, samples=120, smooth]
+    plot (\x, {\A * sin(360 * \x / \T)});
+
+  % Key points and dashed projections
+  % t_0
+  \pgfmathsetmacro{\ytz}{\A * sin(360 * \tz / \T)}
+  \draw[dashed] (\tz, 0) -- (\tz, \ytz);
+  \node[below=2pt] at (\tz, 0) {$t_0$};
+
+  % T/4 and B_{0m}
+  \draw[dashed] (0, \A) -- ({\T/4}, \A) -- ({\T/4}, 0);
+  \node[left=2pt] at (0, \A) {$B_{0\mathrm{m}}$};
+  \node[below=2pt] at ({\T/4}, 0) {$\dfrac{T}{4}$};
+
+  % T/2
+  \node[below left=1pt] at ({\T/2}, 0) {$\dfrac{T}{2}$};
+
+  % 3T/4 and -B_{0m}
+  \draw[dashed] (0, -\A) -- ({3*\T/4}, -\A) -- ({3*\T/4}, 0);
+  \node[left=2pt] at (0, -\A) {$-B_{0\mathrm{m}}$};
+  \node[above=2pt] at ({3*\T/4}, 0) {$\dfrac{3}{4}T$};
+
+  % T
+  \node[above=2pt] at (\T, 0) {$T$};
+\end{tikzpicture}

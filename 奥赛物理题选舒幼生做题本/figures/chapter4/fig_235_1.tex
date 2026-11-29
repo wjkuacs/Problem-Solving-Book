@@ -1,0 +1,31 @@
+\begin{tikzpicture}
+  % Axes
+  \draw[axis] (-2.3,0) -- (3.5,0) node[below] {$x$};
+  \draw[axis] (0,-2.05) -- (0,2.2) node[left] {$y$};
+  \node[below left] at (0,0) {$O$};
+
+  % Dashed coordinate guidelines
+  \draw[dashed] (-1.5,0) -- (-1.5,-1.6) -- (0,-1.6);
+  \draw[dashed] (0,1.6) -- (1.5,1.6) -- (1.5,0);
+
+  % Axis labels
+  \node[above] at (-1.5,0) {$-\dfrac{\pi}{2}x_0$};
+  \node[below] at (1.5,0) {$\dfrac{\pi}{2}x_0$};
+  \node[below] at (3.0,0) {$\pi x_0$};
+  \node[left] at (0,1.6) {$A$};
+  \node[below left=1pt] at (0,-1.6) {$-A$};
+  \node[above] at (1.5,1.6) {$P$};
+
+  % Grazing incoming ray arrow
+  \draw[->, thick] (-2.25,-1.6) -- (-1.53,-1.6);
+
+  % Sinusoidal ray trajectory y = A sin(x/x_0)
+  \draw[thick, domain=-1.5:3.0, samples=100,
+    postaction={decorate},
+    decoration={markings,
+      mark=at position 0.19 with {\arrow{Latex}},
+      mark=at position 0.50 with {\arrow{Latex}},
+      mark=at position 0.83 with {\arrow{Latex}}
+    }]
+    plot (\x, {1.6*sin(\x*60)});
+\end{tikzpicture}

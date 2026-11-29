@@ -1,0 +1,23 @@
+\begin{tikzpicture}[scale=1.0]
+  % Coordinate axes
+  \draw[axis] (-1.4, 0) -- (3.8, 0) node[below=2pt] {$x$};
+  \draw[axis] (0, -0.7) -- (0, 2.4) node[left] {$y$};
+  \node[dot_node, label=below left:$O$] (O) at (0,0) {};
+
+  % Particle label
+  \node[above left=2pt and 4pt] at (0, 0) {$m,\ q$};
+
+  % Velocity vector at angle theta
+  \draw[vec] (O) -- (45:1.35) node[above right=-1pt] {$v$};
+  \draw (0.5, 0) arc (0:45:0.5);
+  \node at (22.5:0.75) {$\theta$};
+
+  % Parallel beam arrows on the right separated by D
+  \draw[vec] (2.1, 0.25) -- (3.8, 0.25);
+  \draw[vec] (2.1, 1.65) -- (3.8, 1.65);
+
+  % Dimension D
+  \node (D_lbl) at (2.8, 0.95) {$D$};
+  \draw[->] (D_lbl) -- (2.8, 1.65);
+  \draw[->] (D_lbl) -- (2.8, 0.25);
+\end{tikzpicture}

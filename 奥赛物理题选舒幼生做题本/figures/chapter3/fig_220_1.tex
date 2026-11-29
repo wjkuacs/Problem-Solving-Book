@@ -1,0 +1,71 @@
+% fig_220_1: 5个相继中分内接正三角形电阻网络
+\begin{tikzpicture}[scale=1.0]
+  % 最外层正三角形边长 L = 8.0 cm
+  \def\L{8.0}
+  \pgfmathsetmacro{\H}{\L * sqrt(3) / 2}
+
+  % 第1层（最外层，顶点向上）
+  \coordinate (A1) at (0.5*\L, \H);
+  \coordinate (B1) at (0, 0);
+  \coordinate (C1) at (\L, 0);
+
+  % 第2~5层中分顶点
+  \coordinate (A2) at ($(B1)!0.5!(C1)$);
+  \coordinate (B2) at ($(A1)!0.5!(C1)$);
+  \coordinate (C2) at ($(A1)!0.5!(B1)$);
+
+  \coordinate (A3) at ($(B2)!0.5!(C2)$);
+  \coordinate (B3) at ($(A2)!0.5!(C2)$);
+  \coordinate (C3) at ($(A2)!0.5!(B2)$);
+
+  \coordinate (A4) at ($(B3)!0.5!(C3)$);
+  \coordinate (B4) at ($(A3)!0.5!(C3)$);
+  \coordinate (C4) at ($(A3)!0.5!(B3)$);
+
+  \coordinate (A5) at ($(B4)!0.5!(C4)$);
+  \coordinate (B5) at ($(A4)!0.5!(C4)$);
+  \coordinate (C5) at ($(A4)!0.5!(B4)$);
+
+  % 绘制5个嵌套三角形
+  \draw[thick] (A1) -- (B1) -- (C1) -- cycle;
+  \draw[thick] (A2) -- (B2) -- (C2) -- cycle;
+  \draw[thick] (A3) -- (B3) -- (C3) -- cycle;
+  \draw[thick] (A4) -- (B4) -- (C4) -- cycle;
+  \draw[thick] (A5) -- (B5) -- (C5) -- cycle;
+
+  % 端点 A, B
+  \node[below left=1pt]  at (B1) {$A$};
+  \node[below right=1pt] at (C1) {$B$};
+
+  % 第1层各半边电阻 R
+  \node[above left=1pt, font=\small]  at ($(A1)!0.5!(C2)$) {$R$};
+  \node[above left=1pt, font=\small]  at ($(C2)!0.5!(B1)$) {$R$};
+  \node[above right=1pt, font=\small] at ($(A1)!0.5!(B2)$) {$R$};
+  \node[above right=1pt, font=\small] at ($(B2)!0.5!(C1)$) {$R$};
+  \node[above=1.5pt, font=\small]     at ($(B1)!0.5!(A2)$) {$R$};
+  \node[above=1.5pt, font=\small]     at ($(A2)!0.5!(C1)$) {$R$};
+
+  % 第2层各半边电阻 R
+  \node[above=1.5pt, font=\small]     at ($(C2)!0.5!(A3)$) {$R$};
+  \node[above=1.5pt, font=\small]     at ($(A3)!0.5!(B2)$) {$R$};
+  \node[below left=0.5pt, font=\small]  at ($(C2)!0.5!(B3)$) {$R$};
+  \node[below left=0.5pt, font=\small]  at ($(B3)!0.5!(A2)$) {$R$};
+  \node[below right=0.5pt, font=\small] at ($(B2)!0.5!(C3)$) {$R$};
+  \node[below right=0.5pt, font=\small] at ($(C3)!0.5!(A2)$) {$R$};
+
+  % 第3层各半边电阻 R
+  \node[above left=0.5pt, font=\scriptsize]  at ($(A3)!0.5!(C4)$) {$R$};
+  \node[above left=0.5pt, font=\scriptsize]  at ($(C4)!0.5!(B3)$) {$R$};
+  \node[above right=0.5pt, font=\scriptsize] at ($(A3)!0.5!(B4)$) {$R$};
+  \node[above right=0.5pt, font=\scriptsize] at ($(B4)!0.5!(C3)$) {$R$};
+  \node[below=1.5pt, font=\scriptsize]       at ($(B3)!0.5!(A4)$) {$R$};
+  \node[below=1.5pt, font=\scriptsize]       at ($(A4)!0.5!(C3)$) {$R$};
+
+  % 第4层各半边电阻 R
+  \node[above=2pt, font=\tiny]        at ($(C4)!0.5!(A5)$) {$R$};
+  \node[above=2pt, font=\tiny]        at ($(A5)!0.5!(B4)$) {$R$};
+  \node[below left=1pt, font=\tiny]   at ($(C4)!0.5!(B5)$) {$R$};
+  \node[below left=1pt, font=\tiny]   at ($(B5)!0.5!(A4)$) {$R$};
+  \node[below right=1pt, font=\tiny]  at ($(B4)!0.5!(C5)$) {$R$};
+  \node[below right=1pt, font=\tiny]  at ($(C5)!0.5!(A4)$) {$R$};
+\end{tikzpicture}

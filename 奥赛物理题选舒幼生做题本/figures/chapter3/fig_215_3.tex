@@ -1,0 +1,44 @@
+\begin{tikzpicture}[scale=1.0]
+  % Left parallel block: x in [0, 2.2], y in [1.4, 2.6]
+  \draw[thick] (0, 2.6) -- (2.2, 2.6) -- (2.2, 1.4) -- (0, 1.4) -- cycle;
+  \node[resistor_box, thick] at (1.1, 2.6) {};
+  \node[above=3pt] at (1.1, 2.6) {$R_1$};
+  \node[resistor_box, thick] at (1.1, 1.4) {};
+  \node[below=3pt] at (1.1, 1.4) {$R_3$};
+
+  % Connecting wire between parallel blocks
+  \draw[thick] (2.2, 2.0) -- (3.2, 2.0);
+
+  % Right parallel block: x in [3.2, 5.4], y in [1.4, 2.6]
+  \draw[thick] (3.2, 2.6) -- (5.4, 2.6) -- (5.4, 1.4) -- (3.2, 1.4) -- cycle;
+  \node[resistor_box, thick] at (4.3, 2.6) {};
+  \node[above=3pt] at (4.3, 2.6) {$R_2$};
+  \node[resistor_box, thick] at (4.3, 1.4) {};
+  \node[below=3pt] at (4.3, 1.4) {$R_4$};
+
+  % Bottom loop
+  \draw[thick,
+    postaction={decorate},
+    decoration={
+      markings,
+      mark=at position 0.08 with {\arrow{Latex}},
+      mark=at position 0.25 with {\arrow{Latex}},
+      mark=at position 0.45 with {\arrow{Latex}},
+      mark=at position 0.72 with {\arrow{Latex}},
+      mark=at position 0.90 with {\arrow{Latex}}
+    }]
+    (5.4, 2.0) -- (5.4, 0) -- (0, 0) -- (0, 2.0);
+
+  % Bottom battery epsilon' at x = 3.95 (left long +, right short -)
+  \fill[white] (3.88, -0.25) rectangle (4.02, 0.25);
+  \draw[thick] (3.88, -0.22) -- (3.88, 0.22);
+  \draw[line width=1.6pt] (4.02, -0.12) -- (4.02, 0.12);
+  \node[below=7pt] at (3.95, 0) {$\varepsilon'$};
+
+  % Current label I'_G
+  \node[below=4pt] at (3.17, 0) {$I'_{\mathrm{G}}$};
+
+  % Galvanometer G at x = 1.65
+  \node[draw, thick, circle, fill=white, inner sep=1.5pt] (G) at (1.65, 0) {$G$};
+  \node[below=3pt] at (G.south) {$R_{\mathrm{G}}$};
+\end{tikzpicture}

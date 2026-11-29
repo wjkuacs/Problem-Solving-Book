@@ -1,0 +1,28 @@
+\begin{tikzpicture}[scale=1.0]
+  % Horizontal dashed reference line
+  \draw[dashed, thick] (-0.7, 0) -- (2.9, 0);
+
+  % Target electron m0 at origin
+  \node[dot_node] (O) at (0,0) {};
+  \node[below left=2pt] at (O) {$m_0$};
+
+  % Scattered photon at angle theta = 50 deg (straight + wavy + straight arrow)
+  \def\angtheta{50}
+  \draw[thick] (0,0) -- (\angtheta:0.85);
+  \draw[thick, decorate, decoration={snake, amplitude=1.1mm, segment length=3.2mm}]
+    (\angtheta:0.85) -- (\angtheta:1.50);
+  \draw[vec] (\angtheta:1.50) -- (\angtheta:2.80);
+  \node[above left=1pt] at (\angtheta:2.55) {$\dfrac{h\nu}{c}\boldsymbol{n}$};
+
+  % Recoil electron at angle phi = -28 deg
+  \def\angphi{-28}
+  \draw[vec] (0,0) -- (\angphi:2.75);
+  \node[below=2pt] at (\angphi:2.75) {$m\boldsymbol{v}$};
+
+  % Angle arcs
+  \draw (0.65, 0) arc (0:\angtheta:0.65);
+  \node at ({0.5*\angtheta}:0.92) {$\theta$};
+
+  \draw (0.78, 0) arc (0:\angphi:0.78);
+  \node at ({0.5*\angphi}:1.05) {$\phi$};
+\end{tikzpicture}

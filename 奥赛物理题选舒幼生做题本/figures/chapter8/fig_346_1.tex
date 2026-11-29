@@ -1,0 +1,29 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\L{2.1}
+  \coordinate (O) at (0,0);
+  \coordinate (T) at (0,\L);
+  \coordinate (B) at (0,-\L);
+  \coordinate (L) at (-\L,0);
+  \coordinate (R) at (\L,0);
+
+  % Square frame
+  \draw[thick] (T) -- (R) -- (B) -- (L) -- cycle;
+
+  % Dashed diagonals
+  \draw[dashed] (L) -- (R);
+  \draw[dashed] (B) -- (T);
+
+  % Charges
+  \node[dot_node, label=above:$q$] at (T) {};
+  \node[dot_node, label=below:$q$] at (B) {};
+  \node[dot_node, label=left:$q$] at (L) {};
+  \node[dot_node, label=right:$q$] at (R) {};
+  \node[dot_node] at (O) {};
+  \node[below left=1pt] at (O) {$-Q$};
+
+  % Half-diagonal length labels
+  \node[right=1pt] at (0, 0.5*\L) {$l_0$};
+  \node[right=1pt] at (0, -0.5*\L) {$l_0$};
+  \node[above=1pt] at (-0.5*\L, 0) {$l_0$};
+  \node[above=1pt] at (0.5*\L, 0) {$l_0$};
+\end{tikzpicture}

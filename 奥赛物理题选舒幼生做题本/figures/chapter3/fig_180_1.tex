@@ -1,0 +1,24 @@
+\begin{tikzpicture}[scale=1.0]
+  % Circle of radius R centered at origin
+  \def\R{1.6}
+  \draw[thick] (0,0) circle (\R);
+  \node[dot_node] at (0,0) {};
+
+  % Vertical dashed diameter
+  \draw[dashed, thick] (0,-\R) -- (0,\R);
+  \node[left] at (0, 0.5*\R) {$R$};
+  \node[below right=1pt and 2pt] at (0,\R) {$A$};
+
+  % Particle P at top
+  \node[dot_node] (P) at (0, \R + 0.18) {};
+  \node[above=2pt] at (P) {$P:\ m,\ q>0$};
+
+  % Left and right direction arrows
+  \draw[vec] (-0.45, \R + 0.18) -- (-1.35, \R + 0.18) node[left] {左};
+  \draw[vec] (0.45, \R + 0.18) -- (1.35, \R + 0.18) node[right] {右};
+
+  % Outward magnetic field B (dots)
+  \foreach \x/\y in {-2.3/2.65, 0/2.65, 2.3/2.65, -2.3/0, 2.3/0} {
+    \fill (\x, \y) circle (1.6pt);
+  }
+\end{tikzpicture}

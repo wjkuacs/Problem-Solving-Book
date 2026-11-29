@@ -1,0 +1,22 @@
+% fig_038_1: Two point masses A(m) and B(M) separated by l_0 with v_0 and force F
+\begin{tikzpicture}
+  \coordinate (A) at (0, 0);
+  \coordinate (B) at (3.2, 0);
+
+  % Dashed connecting line
+  \draw[dashed, thick] (A) -- (B) node[midway, above=2pt] {$l_0$};
+
+  % Point masses
+  \node[dot_node] at (A) {};
+  \node[dot_node] at (B) {};
+
+  % Labels for A and B
+  \node[above=3pt] at (A) {$A$};
+  \node[below=4pt] at (A) {$m$};
+  \node[above=3pt] at (B) {$B$};
+  \node[below=4pt] at (B) {$M$};
+
+  % Velocity and force arrows
+  \draw[vec] (3.38, 0) -- (4.35, 0) node[right=3pt] {$\boldsymbol{v}_0$};
+  \draw[vec] (3.38, -0.38) -- (4.35, -0.38) node[right=3pt] {$F$};
+\end{tikzpicture}

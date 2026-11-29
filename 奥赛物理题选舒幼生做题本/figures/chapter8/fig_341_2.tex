@@ -1,0 +1,41 @@
+\begin{tikzpicture}[scale=1.0]
+  % Inner prism ABC
+  \coordinate (B) at (0, 3.6);
+  \coordinate (C) at (0, 0);
+  \coordinate (A) at (1.8, 1.8);
+
+  % Outer parallel layer of perpendicular thickness d (sqrt(2)*d offset along axes)
+  \def\d{0.38}
+  \pgfmathsetmacro{\dsqrt}{1.41421356 * \d}
+  \coordinate (Bp) at (0, 3.6 + \dsqrt);
+  \coordinate (Cp) at (0, -\dsqrt);
+  \coordinate (Ap) at (1.8 + \dsqrt, 1.8);
+
+  \draw[thick] (B) -- (A) -- (C);
+  \draw[thick] (Bp) -- (Ap) -- (Cp) -- cycle;
+
+  % Labels on BC and A
+  \node[left] at (B) {$B$};
+  \node[left] at (C) {$C$};
+  \node[left=3pt] at (A) {$A$};
+
+  \coordinate (D) at (0, 2.7);
+  \coordinate (E) at (0, 0.9);
+  \node[below left] at (D) {$D$};
+  \node[left] at (E) {$E$};
+
+  % Normal incident ray at D
+  \draw[thick, decoration={markings, mark=at position 0.55 with {\arrow{Latex[length=2.2mm]}}}, postaction={decorate}]
+    (-1.35, 2.7) -- (D);
+
+  % Refractive indices n and n'
+  \node at (0.55, 1.8) {$n$};
+  \node at (1.08, 0.78) {$n'$};
+
+  % Thickness d arrows perpendicular to AB
+  \coordinate (Pin) at (0.72, 2.88);
+  \coordinate (Pout) at ($(Pin) + (45:\d)$);
+  \draw[-{Latex[length=1.9mm]}, thin] ($(Pin) + (225:0.42)$) -- (Pin);
+  \draw[-{Latex[length=1.9mm]}, thin] ($(Pout) + (45:0.42)$) -- (Pout);
+  \node[fill=white, inner sep=0.8pt] at ($(Pin)!0.5!(Pout)$) {$d$};
+\end{tikzpicture}

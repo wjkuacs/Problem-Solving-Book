@@ -1,0 +1,40 @@
+\begin{tikzpicture}[thick]
+  % Voltage dimension lines at top
+  \draw[thin] (0,2.65) -- (0,3.15);
+  \draw[thin] (2.8,2.65) -- (2.8,3.15);
+  \draw[thin] (5.6,2.65) -- (5.6,3.15);
+  \draw[<->, thin] (0,2.9) -- (2.8,2.9) node[midway, fill=white, inner sep=2pt] {$U_1$};
+  \draw[<->, thin] (2.8,2.9) -- (5.6,2.9) node[midway, fill=white, inner sep=2pt] {$U_2$};
+
+  % Top branch: R1 and R2
+  \draw (0,2.3) -- (0.95,2.3);
+  \draw (0.95,2.16) rectangle (1.85,2.44);
+  \node[below=3pt] at (1.4,2.16) {$R_1$};
+  \draw (1.85,2.3) -- (3.75,2.3);
+  \draw (3.75,2.16) rectangle (4.65,2.44);
+  \node[below=3pt] at (4.2,2.16) {$R_2$};
+  \draw (4.65,2.3) -- (5.6,2.3);
+
+  % Dashed vertical connections between R and C branches
+  \draw[dashed] (0,1.15) -- (0,2.3);
+  \draw[dashed] (2.8,1.15) -- (2.8,2.3);
+  \draw[dashed] (5.6,1.15) -- (5.6,2.3);
+
+  % Middle branch: C1 and C2
+  \draw (0,1.15) -- (1.3,1.15);
+  \draw (1.3,0.87) -- (1.3,1.43);
+  \draw (1.5,0.87) -- (1.5,1.43);
+  \node[below=3pt] at (1.4,0.87) {$C_1$};
+  \draw (1.5,1.15) -- (4.1,1.15);
+  \draw (4.1,0.87) -- (4.1,1.43);
+  \draw (4.3,0.87) -- (4.3,1.43);
+  \node[below=3pt] at (4.2,0.87) {$C_2$};
+  \draw (4.3,1.15) -- (5.6,1.15);
+
+  % Bottom branch: DC source epsilon
+  \draw (0,1.15) -- (0,0) -- (2.7,0);
+  \draw (2.7,-0.32) -- (2.7,0.32);
+  \draw[line width=1.6pt] (2.9,-0.16) -- (2.9,0.16);
+  \node[below=2pt] at (2.8,-0.32) {$\varepsilon$};
+  \draw (2.9,0) -- (5.6,0) -- (5.6,1.15);
+\end{tikzpicture}

@@ -1,0 +1,20 @@
+\begin{tikzpicture}
+  % Optical axis
+  \draw[thick] (-0.55,0) -- (5.5,0);
+  \node[below] at (4.95,-0.22) {主轴};
+
+  % Centers of curvature C1 and C2
+  \draw (0,0) -- (0,0.08);
+  \node[below=3pt] at (0,0) {$C_1$};
+  \draw (1.1,0) -- (1.1,0.08);
+  \node[below=3pt] at (1.1,0) {$C_2$};
+
+  % Meniscus lens surfaces S1 (R1=3.80, center C1=(0,0)) and S2 (R2=3.15, center C2=(1.1,0))
+  % Intersection at (2.6035, +/- 2.7680)
+  \draw[thick] (2.6035,2.7680) arc[start angle=46.753, end angle=-46.753, radius=3.80];
+  \draw[thick] (2.6035,2.7680) arc[start angle=61.491, end angle=-61.491, radius=3.15];
+
+  % Surface labels
+  \node at (2.75,-2.0) {$S_1$};
+  \node at (4.15,-2.15) {$S_2$};
+\end{tikzpicture}

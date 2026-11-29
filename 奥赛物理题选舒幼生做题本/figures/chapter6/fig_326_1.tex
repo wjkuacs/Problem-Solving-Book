@@ -1,0 +1,35 @@
+\begin{tikzpicture}[scale=1.0, >=Latex]
+  % Bank and vertical wall
+  \draw[thick] (0, 2.6) -- (1.6, 2.6) -- (1.6, 0);
+  % Water surface
+  \draw[thick] (1.6, 0) -- (6.2, 0);
+  \node[below=3pt] at (3.8, 0) {水面};
+
+  % Height label h
+  \node[left=3pt] at (1.6, 1.3) {$h$};
+
+  % Pulley at the edge of the bank
+  \coordinate (Pulley) at (1.6, 2.6);
+  \draw[thick] (1.42, 2.40) -- (Pulley);
+  \draw[thick, fill=white] (Pulley) circle (3pt);
+
+  % Person on the bank (simple stick figure)
+  \draw[thick] (0.85, 2.6) -- (0.85, 3.02);
+  \draw[thick] (0.95, 2.6) -- (0.95, 3.02);
+  \draw[thick] (0.90, 3.16) circle (2.6pt);
+  \draw[thick] (0.95, 3.00) -- (1.12, 2.72) -- (1.6, 2.69);
+
+  % Velocity and acceleration arrow for person
+  \draw[->] (0.65, 3.08) -- (0.0, 3.08) node[midway, above=2pt] {$v,\,a$};
+
+  % Boat on water surface and rope
+  \coordinate (Boat) at (5.5, 0);
+  \coordinate (RopeStart) at ($(Pulley) + (30:3pt)$);
+  \draw[thick] (RopeStart) -- (Boat);
+  \fill (Boat) circle (2pt);
+  \node[above right=2pt] at (Boat) {船};
+
+  % Angle phi
+  \coordinate (WaterLeft) at (4.5, 0);
+  \pic[draw, angle radius=7mm, angle eccentricity=1.38, "$\phi$"] {angle = RopeStart--Boat--WaterLeft};
+\end{tikzpicture}

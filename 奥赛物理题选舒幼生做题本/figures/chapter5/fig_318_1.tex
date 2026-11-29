@@ -1,0 +1,59 @@
+\begin{tikzpicture}[scale=1.0, >=Latex]
+  % Parallelogram frame ABCD (tilted square in perspective)
+  \coordinate (D) at (0, 0);
+  \coordinate (C) at (4.0, 0);
+  \coordinate (A) at (1.0, 3.6);
+  \coordinate (B) at (5.0, 3.6);
+
+  % Frame sides
+  \draw[thick] (D) -- (C) -- (B) -- (A) -- cycle;
+
+  % Midline dashed
+  \coordinate (Mtop) at ($ (A)!0.5!(B) $);
+  \coordinate (Mbot) at ($ (D)!0.5!(C) $);
+  \coordinate (Center) at ($ (Mtop)!0.5!(Mbot) $);
+  \draw[dashed] (Mtop) -- (Mbot);
+
+  % Charged beads (4 on each side, evenly spaced at 0.2, 0.4, 0.6, 0.8)
+  \foreach \t in {0.2, 0.4, 0.6, 0.8} {
+    \filldraw[fill=white, draw=black, thick] ($ (A)!\t!(B) $) circle (2.2pt);
+    \filldraw[fill=white, draw=black, thick] ($ (B)!\t!(C) $) circle (2.2pt);
+    \filldraw[fill=white, draw=black, thick] ($ (C)!\t!(D) $) circle (2.2pt);
+    \filldraw[fill=white, draw=black, thick] ($ (D)!\t!(A) $) circle (2.2pt);
+  }
+
+  % Vertex labels
+  \node[left=2pt] at (A) {$A$};
+  \node[right=2pt] at (B) {$B$};
+  \node[right=2pt] at (C) {$C$};
+  \node[left=2pt] at (D) {$D$};
+
+  % Velocity arrows u on each side
+  % Top side AB (rightward)
+  \draw[->] ($(A)!0.22!(B) + (0, 0.28)$) -- ($(A)!0.40!(B) + (0, 0.28)$) node[midway, above=1pt] {$u$};
+  % Right side BC (downward along BC)
+  \draw[->] ($(B)!0.24!(C) + (0.28, 0)$) -- ($(B)!0.46!(C) + (0.28, 0)$) node[midway, right=2pt] {$u$};
+  % Bottom side DC (leftward)
+  \draw[->] ($(D)!0.72!(C) + (0, -0.28)$) -- ($(D)!0.54!(C) + (0, -0.28)$) node[midway, below=1pt] {$u$};
+  % Left side AD (upward along DA)
+  \draw[->] ($(D)!0.24!(A) + (-0.28, 0)$) -- ($(D)!0.46!(A) + (-0.28, 0)$) node[midway, left=2pt] {$u$};
+
+  % Electric field vector E and angle theta
+  \coordinate (Etip) at ($(Center) + (-1.15, -0.95)$);
+  \draw[->, thick] (Center) -- (Etip) node[midway, above left=2pt] {$\boldsymbol{E}$};
+  \pic[draw, angle radius=6.5mm, angle eccentricity=1.35, "$\theta$"] {angle = Etip--Center--Mbot};
+
+  % Dimension a (between 1st and 2nd bead on DC)
+  \coordinate (B1) at ($(D)!0.2!(C)$);
+  \coordinate (B2) at ($(D)!0.4!(C)$);
+  \draw[thin] ($(B1) + (0, -0.25)$) -- ($(B1) + (0, -0.65)$);
+  \draw[thin] ($(B2) + (0, -0.25)$) -- ($(B2) + (0, -0.65)$);
+  \draw[->] ($(B1) + (-0.42, -0.50)$) -- ($(B1) + (0, -0.50)$);
+  \draw[->] ($(B2) + (0.42, -0.50)$) -- ($(B2) + (0, -0.50)$);
+  \node at ($($(B1)!0.5!(B2)$) + (0, -0.50)$) {$a$};
+
+  % Dimension L (full bottom side DC)
+  \draw[thin] ($(D) + (0, -0.25)$) -- ($(D) + (0, -1.15)$);
+  \draw[thin] ($(C) + (0, -0.25)$) -- ($(C) + (0, -1.15)$);
+  \draw[<->] ($(D) + (0, -0.95)$) -- ($(C) + (0, -0.95)$) node[midway, fill=white, inner sep=2pt] {$L$};
+\end{tikzpicture}

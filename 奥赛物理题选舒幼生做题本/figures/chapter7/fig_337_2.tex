@@ -1,0 +1,20 @@
+\begin{tikzpicture}[scale=1.0]
+  % Coordinate axes
+  \draw[axis, thick] (-2.2, 0) -- (3.2, 0) node[below left] {$x$};
+  \draw[axis, thick] (0, -1.6) -- (0, 2.6) node[left] {$y$};
+  \node[below left] at (-0.05, -0.05) {$O$};
+
+  % Uniform magnetic field B into the page (crosses in four quadrants)
+  \foreach \x/\y in {-1.6/1.7, 1.8/1.7, -1.6/-1.1, 1.8/-1.1} {
+    \draw[thick] (\x-0.13, \y-0.13) -- (\x+0.13, \y+0.13);
+    \draw[thick] (\x-0.13, \y+0.13) -- (\x+0.13, \y-0.13);
+  }
+  \node[above] at (-1.6, 1.95) {$\boldsymbol{B}$};
+
+  % Charged particle at x = R with force F
+  \coordinate (Q) at (1.25, 0.16);
+  \node[dot_node] at (Q) {};
+  \node[below] at (1.25, -0.05) {$R$};
+  \draw[vec] (Q) -- ++(1.10, 0) node[above] {$\boldsymbol{F}$};
+  \node[above] at (1.15, 0.25) {$m,\ q>0$};
+\end{tikzpicture}

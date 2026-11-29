@@ -1,0 +1,26 @@
+\begin{tikzpicture}[scale=1.0, >=Latex]
+  % Wall and floor hatching
+  \fill[wall] (-0.22, 0) rectangle (0, 3.2);
+  \fill[ground] (-0.22, -0.22) rectangle (4.8, 0);
+  \draw[thick] (0, 3.2) -- (0, 0) -- (4.8, 0);
+
+  % Origin O
+  \node[below left=2pt] at (0, 0) {$O$};
+
+  % Rod AB of length l
+  \coordinate (A) at (0, 2.45);
+  \coordinate (B) at (3.0, 0);
+  \draw[very thick] (A) -- (B) node[midway, above right=2pt] {$l$};
+  \node[above right=1pt] at (A) {$A$};
+  \node[above=4pt] at (B) {$B$};
+
+  % Velocity vectors v_A and v_B
+  \draw[->] (-0.48, 2.25) -- (-0.48, 1.40) node[midway, left=2pt] {$v_A$};
+  \draw[->] (3.35, 0.25) -- (4.15, 0.25) node[midway, above=2pt] {$v_B$};
+
+  % Magnetic field symbol B (out of page)
+  \coordinate (Bpos) at (2.8, 2.65);
+  \draw[thick] (Bpos) circle (4.5pt);
+  \fill (Bpos) circle (1.3pt);
+  \node[right=4pt] at (Bpos) {$\boldsymbol{B}$};
+\end{tikzpicture}

@@ -1,0 +1,63 @@
+% fig_354_1: Rectangular cylinder with heat reservoir, water/vapor, piston, and heater
+\begin{tikzpicture}[>=Latex]
+  % Outer hatching for the left reservoir
+  \fill[wall] (-1.7, 3.0) rectangle (0, 3.18);
+  \fill[wall] (-1.88, -0.18) rectangle (-1.7, 3.18);
+  \fill[wall] (-1.7, -0.18) rectangle (0, 0);
+
+  % Reservoir outline and label
+  \draw[thick] (-1.7, 0) -- (-1.7, 3.0) -- (5.7, 3.0) -- (5.7, 0) -- cycle;
+  \draw[thick] (0, 0) -- (0, 3.0);
+  \node[align=center] at (-0.9, 1.5) {$T_0$\\[-1pt]大\\[-1pt]热\\[-1pt]源};
+  \node[left] at (-0.02, 1.5) {$S$};
+
+  % Middle chamber: vapor (top) and water (bottom)
+  \draw[thick] (0, 1.5) -- (2.7, 1.5);
+  \node at (1.15, 2.45) {汽};
+  \node at (0.65, 1.78) {$p_0$};
+  \node at (1.65, 1.78) {$T_0$};
+
+  % Water dashed lines and label
+  \draw[dashed, thick] (0.25, 1.15) -- (2.05, 1.15);
+  \draw[dashed, thick] (0.25, 0.75) -- (0.9, 0.75);
+  \draw[dashed, thick] (1.4, 0.75) -- (2.05, 0.75);
+  \node at (1.15, 0.75) {水};
+  \draw[dashed, thick] (0.25, 0.35) -- (2.05, 0.35);
+
+  % Vertical H dimensions inside middle chamber
+  \draw[<->, thin] (2.35, 1.5) -- (2.35, 3.0)
+    node[midway, fill=white, inner sep=1pt] {$H$};
+  \draw[<->, thin] (2.35, 0.0) -- (2.35, 1.5)
+    node[midway, fill=white, inner sep=1pt] {$H$};
+
+  % Adiabatic piston (width l)
+  \fill[wall] (2.7, 0) rectangle (3.0, 3.0);
+  \draw[thick] (2.7, 0) rectangle (3.0, 3.0);
+  \node[right] at (3.02, 1.5) {$S$};
+
+  % Thickness l dimension at bottom
+  \draw[thin] (2.7, 0) -- (2.7, -0.45);
+  \draw[thin] (3.0, 0) -- (3.0, -0.45);
+  \draw[->, thin] (2.25, -0.3) -- (2.7, -0.3);
+  \draw[->, thin] (3.45, -0.3) -- (3.0, -0.3);
+  \node at (2.85, -0.32) {$l$};
+
+  % Right chamber labels
+  \node at (4.35, 2.25) {$p_{\mathrm{i}}$};
+  \node at (4.35, 0.75) {$T_{\mathrm{i}}$};
+
+  % Heating coil on the right wall
+  \draw[thick] (5.95, 1.75) -- (5.35, 1.75);
+  \draw[thick] (5.95, 1.2) -- (5.35, 1.2);
+  \draw[thick, decorate, decoration={coil, aspect=0.55, segment length=1.8mm, amplitude=1.1mm}]
+    (5.35, 1.75) -- (5.35, 1.2);
+
+  % Top L dimensions
+  \foreach \x in {0, 2.7, 3.0, 5.7} {
+    \draw[thin] (\x, 3.0) -- (\x, 3.55);
+  }
+  \draw[<->, thin] (0, 3.35) -- (2.7, 3.35)
+    node[midway, fill=white, inner sep=1.5pt] {$L$};
+  \draw[<->, thin] (3.0, 3.35) -- (5.7, 3.35)
+    node[midway, fill=white, inner sep=1.5pt] {$L$};
+\end{tikzpicture}

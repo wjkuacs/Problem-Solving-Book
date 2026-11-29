@@ -1,0 +1,61 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\R{0.68}
+  \def\ang{42}
+
+  % Ground
+  \draw[thick] (-4.15, 0) -- (0, 0);
+  \fill[ground] (-4.15, -0.22) rectangle (0, 0);
+  \node[below=8pt] at (-2.05, 0) {\text{水平地面}};
+
+  % Vertical baffle P on the left
+  \draw[thick, wall] (-3.55, 0) rectangle (-3.37, 1.85);
+  \node[above=2pt] at (-3.46, 1.85) {$P$};
+
+  % Circular arc and slope
+  \coordinate (O) at (0, \R);
+  \coordinate (G) at (0, 0);
+  \coordinate (T) at ({\R*sin(\ang)}, {\R*(1-cos(\ang))});
+  \draw[thick] (G) arc[start angle=270, end angle={270+\ang}, radius=\R];
+  \coordinate (TopSlope) at ($(T) + (\ang:4.35)$);
+  \draw[thick] (T) -- (TopSlope);
+  \node[below right=4pt] at ($(T) + (\ang:2.35)$) {\text{斜面}};
+
+  % Horizontal dashed line MN at y = R
+  \draw[dashed] (-3.37, \R) -- (4.25, \R);
+  \node[above right=1pt and 1pt] at (-3.37, \R) {$M$};
+  \node[above left=1pt and 1pt] at (3.90, \R) {$N$};
+
+  % Angle theta where slope crosses MN
+  \coordinate (Cross) at ({\R/sin(\ang)}, \R);
+  \draw ($(Cross)+(0:0.55)$) arc[start angle=0, end angle=\ang, radius=0.55];
+  \node at ($(Cross)+({0.5*\ang}:0.78)$) {$\theta$};
+
+  % Dimension L + R between P and O
+  \draw[thin] (-3.37, 1.25) -- (-3.37, 1.62);
+  \draw[thin] (0, 1.25) -- (0, 1.62);
+  \draw[vec] (-2.25, 1.43) -- (-3.37, 1.43);
+  \draw[vec] (-1.12, 1.43) -- (0, 1.43);
+  \node at (-1.685, 1.43) {$L+R$};
+
+  % Radius arrows R at O
+  \draw[vec] (O) -- (G) node[midway, left=1pt] {$R$};
+  \draw[vec] (O) -- (T) node[midway, above right=0pt and 1pt] {$R$};
+
+  % Ball of radius R on the upper slope
+  \coordinate (C) at ($(O) + (\ang:3.6)$);
+  \draw[thick] (C) circle (\R);
+  \draw[dashed] (O) -- (C);
+
+  % Small arrow above the ball
+  \draw[vec] ($(C) + (55:\R+0.25)$) -- ++(135:0.45);
+
+  % Height H from MN to ball center C
+  \path let \p1=(C) in
+    coordinate (Cright) at (4.25, \y1)
+    coordinate (Htop) at (4.05, \y1)
+    coordinate (Hbot) at (4.05, \R);
+  \draw[dashed] (C) -- (Cright);
+  \draw[vec] ($(Htop)!0.5!(Hbot) + (0, 0.25)$) -- (Htop);
+  \draw[vec] ($(Htop)!0.5!(Hbot) - (0, 0.25)$) -- (Hbot);
+  \node at ($(Htop)!0.5!(Hbot)$) {$H$};
+\end{tikzpicture}

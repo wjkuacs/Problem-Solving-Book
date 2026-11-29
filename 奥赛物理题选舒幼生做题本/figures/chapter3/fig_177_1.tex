@@ -1,0 +1,35 @@
+\begin{tikzpicture}[>=Latex, font=\small]
+  % Left and right conducting plates A and B
+  \draw[thick] (-1.65, -2.1) rectangle (-1.45, 2.1);
+  \draw[thick] (1.45, -2.1) rectangle (1.65, 2.1);
+  \node[left] at (-1.75, 1.0) {$A$};
+  \node[right] at (1.75, 1.0) {$B$};
+
+  % Ceiling support and pendulum
+  \draw[thick] (-0.42, 2.1) -- (0.42, 2.1);
+  \foreach \x in {-0.32, -0.16, 0.0, 0.16, 0.32} {
+    \draw (\x, 2.1) -- (\x + 0.14, 2.28);
+  }
+  \draw[thick] (0, 2.1) -- (0, 0.15);
+  \node[dot_node] (bob) at (0, 0.15) {};
+  \node[left] at (-0.06, 1.15) {$l$};
+  \node[below] at (0, 0.02) {$m,\;q$};
+
+  % Midpoint tick and d dimensions near bottom
+  \draw[thick] (0, -1.78) -- (0, -1.52);
+  \draw[<->, thick] (-1.43, -1.65) -- (-0.02, -1.65);
+  \node[fill=white, inner sep=1.5pt] at (-0.725, -1.65) {$d$};
+  \draw[<->, thick] (0.02, -1.65) -- (1.43, -1.65);
+  \node[fill=white, inner sep=1.5pt] at (0.725, -1.65) {$d$};
+
+  % Ground symbols at bottom of plates A and B
+  \draw[thick] (-1.65, -2.02) -- (-2.25, -2.02) -- (-2.25, -2.35);
+  \draw[thick] (-2.50, -2.35) -- (-2.00, -2.35);
+  \draw[thick] (-2.40, -2.45) -- (-2.10, -2.45);
+  \draw[thick] (-2.31, -2.55) -- (-2.19, -2.55);
+
+  \draw[thick] (1.65, -2.02) -- (2.25, -2.02) -- (2.25, -2.35);
+  \draw[thick] (2.00, -2.35) -- (2.50, -2.35);
+  \draw[thick] (2.10, -2.45) -- (2.40, -2.45);
+  \draw[thick] (2.19, -2.55) -- (2.31, -2.55);
+\end{tikzpicture}

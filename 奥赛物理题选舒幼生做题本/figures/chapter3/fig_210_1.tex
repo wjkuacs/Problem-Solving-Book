@@ -1,0 +1,38 @@
+\begin{tikzpicture}[scale=1.0]
+  \coordinate (O) at (0, 0);
+  \coordinate (Op) at (0, -1.05);
+  \def\R{2.35}
+
+  % Magnetic field circle centered at O'
+  \draw[thick] (Op) circle (\R);
+
+  % Magnetic field crosses (into page)
+  \foreach \p in {(-0.95, 0.72), (-1.75, -0.95), (1.75, -0.95), (-0.85, -2.55), (0.85, -2.55)} {
+    \node at \p {$\times$};
+  }
+  \node at (0, -2.62) {$\boldsymbol{B}$};
+
+  % Hollow tube MN symmetric about y-axis
+  \draw[thick] (-1.3, 0.14) -- (1.3, 0.14);
+  \draw[thick] (-1.3, -0.14) -- (1.3, -0.14);
+  \node[below=2pt] at (-1.3, -0.14) {$N$};
+  \node[below=2pt] at (1.15, -0.14) {$M$};
+
+  % Axes Oxy
+  \draw[thick, ->] (O) -- (0, 2.05) node[left=2pt] {$y$};
+  \draw[thick, ->] (O) -- (3.05, 0) node[right=2pt] {$x$};
+  \node[below left=2pt] at (0, -0.14) {$O$};
+
+  % Particle inside tube near M
+  \coordinate (Mdot) at (1.08, 0);
+  \node[dot_node] at (Mdot) {};
+  \node[above=4pt] at (0.65, 0.14) {$m,\; q$};
+
+  % Dashed lines OO' and O'M and angle theta_0
+  \coordinate (Mbot) at (1.08, -0.14);
+  \draw[dashed, thick] (0, -0.14) -- (Op);
+  \draw[dashed, thick] (Op) -- (Mbot);
+  \node[below left=1pt] at (Op) {$O'$};
+
+  \pic[draw, angle radius=0.48cm, angle eccentricity=1.5, "$\theta_0$"] {angle = Mbot--Op--O};
+\end{tikzpicture}

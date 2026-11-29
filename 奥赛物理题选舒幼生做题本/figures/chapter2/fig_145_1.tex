@@ -1,0 +1,16 @@
+% 【题5】连体膜交界处表面张力受力示意图
+\begin{tikzpicture}[scale=1.0]
+  \coordinate (O) at (0,0);
+  \coordinate (L) at (-1.55, -0.72);
+  \coordinate (R) at (1.55, -0.72);
+
+  % 三个大小均为 f 的力箭头
+  \draw[->, thick] (O) -- (-0.95, 1.40) node[left, inner sep=3pt] {$f$};
+  \draw[->, thick] (O) -- (0.95, 1.40) node[right, inner sep=3pt] {$f$};
+  \draw[->, thick] (O) -- (0, -1.65) node[below, inner sep=3pt] {$f$};
+
+  % 辅助虚线三角形与角 alpha
+  \draw[dashed, semithick] (O) -- (L) -- (R) -- cycle;
+  \pic[draw, angle radius=0.55cm] {angle = R--L--O};
+  \node at (-1.12, -0.98) {$\alpha$};
+\end{tikzpicture}

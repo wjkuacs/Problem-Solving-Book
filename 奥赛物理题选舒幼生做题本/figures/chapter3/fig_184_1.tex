@@ -1,0 +1,21 @@
+\begin{tikzpicture}[scale=1.0]
+  % Coordinate axes
+  \draw[axis] (-1.8, 0) -- (3.0, 0) node[below left=2pt and 0pt] {$x$};
+  \draw[axis] (0, -1.4) -- (0, 2.0) node[left] {$y$};
+  \node[below left=1pt] at (0,0) {$O$};
+
+  % Magnetic field into the page (crosses)
+  \node at (-1.5, 1.4) {$\boldsymbol{B}$};
+  \node at (-1.1, 1.4) {$\times$};
+  \node at (1.8, 1.4) {$\times$};
+  \node at (-1.1, -1.0) {$\times$};
+  \node at (1.8, -1.0) {$\times$};
+
+  % Point R on x-axis and particle above it
+  \node[dot_node, label=below:$R$] at (1.3, 0) {};
+  \node[dot_node] (p) at (1.3, 0.22) {};
+
+  % Force / arrow to the right
+  \draw[vec] (1.5, 0.22) -- (2.3, 0.22) node[midway, above] {$m,\ q>0$};
+  \node[below=2pt] at (1.9, 0) {$\boldsymbol{F}$};
+\end{tikzpicture}

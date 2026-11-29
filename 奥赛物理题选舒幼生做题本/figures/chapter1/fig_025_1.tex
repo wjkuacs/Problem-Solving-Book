@@ -1,0 +1,31 @@
+% fig_025_1: Archimedean spiral tube r = r_0 * theta / pi with ball m and initial velocity v_0
+\begin{tikzpicture}[scale=1]
+  \def\rzero{1.05}
+  \def\a{\rzero/pi}
+  \def\dtube{0.105}
+
+  % Inner wall (offset +dtube along unit normal) - solid part 0..385 deg, dashed 385..405 deg
+  \draw[thick] plot[domain=0:385, samples=160, smooth]
+    ({\a*rad(\x)*cos(\x) + \dtube*(-sin(\x) - rad(\x)*cos(\x))/sqrt(1 + rad(\x)^2)},
+     {\a*rad(\x)*sin(\x) + \dtube*( cos(\x) - rad(\x)*sin(\x))/sqrt(1 + rad(\x)^2)});
+  \draw[thick, dashed] plot[domain=385:405, samples=16, smooth]
+    ({\a*rad(\x)*cos(\x) + \dtube*(-sin(\x) - rad(\x)*cos(\x))/sqrt(1 + rad(\x)^2)},
+     {\a*rad(\x)*sin(\x) + \dtube*( cos(\x) - rad(\x)*sin(\x))/sqrt(1 + rad(\x)^2)});
+
+  % Outer wall (offset -dtube along unit normal) - solid part 0..385 deg, dashed 385..405 deg
+  \draw[thick] plot[domain=0:385, samples=160, smooth]
+    ({\a*rad(\x)*cos(\x) - \dtube*(-sin(\x) - rad(\x)*cos(\x))/sqrt(1 + rad(\x)^2)},
+     {\a*rad(\x)*sin(\x) - \dtube*( cos(\x) - rad(\x)*sin(\x))/sqrt(1 + rad(\x)^2)});
+  \draw[thick, dashed] plot[domain=385:405, samples=16, smooth]
+    ({\a*rad(\x)*cos(\x) - \dtube*(-sin(\x) - rad(\x)*cos(\x))/sqrt(1 + rad(\x)^2)},
+     {\a*rad(\x)*sin(\x) - \dtube*( cos(\x) - rad(\x)*sin(\x))/sqrt(1 + rad(\x)^2)});
+
+  % Ball m at origin
+  \fill (0, 0) circle (2pt);
+  \node[below left=1pt and 3pt] at (0, 0) {$m$};
+
+  % Velocity arrow v_0 and polar axis ray (with clean gap crossing the spiral at x = 2*r_0)
+  \draw[->, >=Latex, thin] (0, 0) -- (0.88, 0) node[midway, below=2pt] {$v_0$};
+  \draw[thin] (0.94, 0) -- ({2*\rzero - \dtube - 0.08}, 0);
+  \draw[->, >=Latex, thin] ({2*\rzero + \dtube + 0.08}, 0) -- ({2*\rzero + 1.15}, 0);
+\end{tikzpicture}

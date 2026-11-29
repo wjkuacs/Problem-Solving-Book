@@ -1,0 +1,18 @@
+% 【题23】惯性系 S 与 S' 的相对关系
+\begin{tikzpicture}[scale=1.0]
+  % 共线坐标轴 x 与 x'
+  \draw[axis] (0, 0) -- (3.5, 0) node[below] {$x$};
+  \draw[axis] (3.5, 0) -- (4.6, 0) node[below] {$x'$};
+
+  % 原点 O 与 O'
+  \node[dot_node] (O) at (0, 0) {};
+  \node[below=2pt] at (O) {$O$};
+  \node[above=4pt] at (O) {$S\text{ 系}$};
+
+  \node[dot_node] (Op) at (1.15, 0) {};
+  \node[below=2pt] at (Op) {$O'$};
+  \node[above=4pt] at (Op) {$S'\text{ 系}$};
+
+  % 相对速度箭头 v
+  \draw[vec] (3.5, 0.65) -- (4.6, 0.65) node[midway, above] {$v$};
+\end{tikzpicture}

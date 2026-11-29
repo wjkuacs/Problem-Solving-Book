@@ -1,0 +1,20 @@
+\begin{tikzpicture}[scale=1.0]
+  % Horizontal ground
+  \fill[ground] (-1.6, -0.25) rectangle (2.6, 0);
+  \draw[thick] (-1.6, 0) -- (2.6, 0);
+
+  % Tilted rod touching ground
+  \coordinate (A) at (-0.3, 0);
+  \coordinate (B) at ($(A) + (55:3.2)$);
+  \coordinate (C) at ($(A)!0.5!(B)$);
+  \draw[thick] (A) -- (B);
+
+  % Center of mass C and vertical velocities
+  \node[dot_node, label=right:$C$] (Cnode) at (C) {};
+  \draw[vec] (Cnode) -- ++(0, 1.05) node[left, pos=0.7] {$v$};
+  \draw[vec, dashed] (Cnode) -- (Cnode |- 0, 0) node[right, pos=0.55] {$v_0$};
+
+  % Clockwise rotation arrows
+  \draw[vec] ($(C) + (43:1.8)$) arc[start angle=43, end angle=5, radius=1.8] node[pos=0.45, right] {$\omega$};
+  \draw[vec] ($(C) + (222:1.45)$) arc[start angle=222, end angle=185, radius=1.45] node[pos=0.55, left] {$\omega$};
+\end{tikzpicture}

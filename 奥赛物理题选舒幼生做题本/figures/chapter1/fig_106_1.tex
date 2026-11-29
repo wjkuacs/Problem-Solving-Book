@@ -1,0 +1,33 @@
+\begin{tikzpicture}[>=Latex]
+  % Horizontal plane in perspective
+  \coordinate (BL) at (-2.7, -1.10);
+  \coordinate (BR) at (1.8, -1.10);
+  \coordinate (TR) at (3.3, 1.50);
+  \coordinate (TL) at (-1.2, 1.50);
+  \draw[thick] (BL) -- (BR) -- (TR) -- (TL) -- cycle;
+
+  % Hole at center
+  \coordinate (H) at (0, 0.12);
+  \node[dot_node] at (H) {};
+
+  % Circular orbit in perspective (dashed ellipse)
+  \draw[dashed, thick] (H) ellipse [x radius=1.55, y radius=0.65];
+
+  % Mass m1 on orbit at ~32 deg
+  \coordinate (M1) at ($(H)+({1.55*cos(32)}, {0.65*sin(32)})$);
+  \draw[thick] (H) -- (M1) node[midway, below right=0pt] {$r_0$};
+  \node[dot_node] at (M1) {};
+  \node[below right=3pt] at (M1) {$m_1$};
+
+  % Angular velocity curved arrow
+  \draw[->, thick] ($(H)+({1.72*cos(22)}, {0.78*sin(22)})$)
+    arc (22:76:1.72 and 0.78) node[above left=-1pt and 2pt] {$\omega_0$};
+
+  % Vertical string through hole: dashed above/behind front edge, solid below
+  \coordinate (Edge) at (0, -1.10);
+  \coordinate (M2) at (0, -2.55);
+  \draw[dashed, thick] (H) -- (Edge);
+  \draw[thick] (Edge) -- (M2);
+  \node[dot_node] at (M2) {};
+  \node[right=3pt] at (M2) {$m_2$};
+\end{tikzpicture}

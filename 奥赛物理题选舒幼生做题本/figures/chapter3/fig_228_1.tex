@@ -1,0 +1,31 @@
+\begin{tikzpicture}[thick]
+  % Circuit loop
+  \draw (0,0) -- (0,2.6) -- (1.25,2.6);
+  % Capacitor C
+  \draw (1.25,2.32) -- (1.25,2.88);
+  \draw (1.45,2.32) -- (1.45,2.88);
+  \node[above=4pt] at (1.35,2.88) {$C$};
+
+  \draw (1.45,2.6) -- (3.0,2.6);
+  % Resistor R
+  \draw (3.0,2.46) rectangle (3.9,2.74);
+  \node[above=3pt] at (3.45,2.74) {$R$};
+
+  \draw (3.9,2.6) -- (5.2,2.6) -- (5.2,0) -- (4.25,0);
+
+  % Switch K (open)
+  \draw (4.25,0) circle (2pt);
+  \draw (3.45,0) -- (4.15,0.45);
+  \draw[fill=white] (4.25,0) circle (2pt);
+  \draw[fill=white] (3.45,0) circle (2pt);
+  \node[above=4pt] at (3.85,0.42) {$\mathrm{K}$};
+
+  \draw (3.38,0) -- (1.92,0);
+
+  % Source terminals epsilon
+  \draw[fill=white] (1.85,0) circle (2pt);
+  \draw[fill=white] (1.05,0) circle (2pt);
+  \node at (1.45,0) {$\varepsilon$};
+
+  \draw (0.98,0) -- (0,0);
+\end{tikzpicture}

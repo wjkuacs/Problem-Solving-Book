@@ -1,0 +1,36 @@
+\begin{tikzpicture}[>=Latex]
+  \def\Rone{1.65}
+  \coordinate (M) at (0, 0);
+
+  % Dashed average circular orbit of radius R1
+  \draw[dashed, thick] (M) circle (\Rone);
+
+  % Axes
+  \draw[->, thick] (M) -- (2.7, 0) node[right] {$x$};
+  \draw[->, thick] (M) -- (0, 2.35) node[above] {$y$};
+
+  % Actual orbit arc crossing the dashed circle
+  % r(phi) = R1 * (1 + 0.13 * cos(2*(phi - 15)))
+  \draw[thick, domain=-52:62, samples=60, smooth]
+    plot (\x:{\Rone * (1 + 0.13 * cos(2*(\x - 15)))});
+
+  % Satellite m at phi = 34 deg
+  \def\phiM{34}
+  \pgfmathsetmacro{\rM}{\Rone * (1 + 0.13 * cos(2*(\phiM - 15)))}
+  \coordinate (m_pos) at (\phiM:\rM);
+
+  % Position vector r and angle theta
+  \draw[->, thick] (M) -- (m_pos) node[midway, above left=0pt] {$r$};
+  \draw (0.55, 0) arc (0:\phiM:0.55);
+  \node at (\phiM/2:0.82) {$\theta$};
+
+  % Dots and labels
+  \node[dot_node] at (M) {};
+  \node[below left=1pt] at (M) {$M$};
+  \node[dot_node] at (m_pos) {};
+  \node[right=3pt] at (m_pos) {$m$};
+
+  % Chinese annotation pointing to the dashed circle
+  \draw[->, thick] (-2.25, 0) -- (-\Rone-0.06, 0);
+  \node[left=2pt, align=center] at (-2.25, 0) {平均轨道\\半径 $R_1$};
+\end{tikzpicture}

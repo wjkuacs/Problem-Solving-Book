@@ -1,0 +1,24 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\R{0.88}
+
+  % Ground
+  \draw[thick] (-2.4, 0) -- (2.4, 0);
+  \fill[ground] (-2.4, -0.22) rectangle (2.4, 0);
+
+  % Concentric ring and inner disk resting on ground
+  \coordinate (O) at (0, 2*\R);
+  \draw[thick] (O) circle (2*\R);
+  \draw[thick] (O) circle (\R);
+
+  % Radius arrows 2R and R
+  \draw[vec] (O) -- ++(140:2*\R) node[pos=0.68, below left=0pt and 1pt] {$2R$};
+  \draw[vec] (O) -- ++(36:\R);
+  \node[above right=0pt and 1pt] at ($(O) + (36:\R)$) {$R$};
+
+  % Labels inside disk and ring
+  \node at (0, 1.52*\R) {\text{小圆盘}};
+  \node at (0, 0.48*\R) {\text{圆环}};
+
+  % Velocity arrow v_0
+  \draw[vec] (2.05, 2*\R) -- (2.95, 2*\R) node[midway, above=2pt] {$v_0$};
+\end{tikzpicture}

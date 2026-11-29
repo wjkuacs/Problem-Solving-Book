@@ -1,0 +1,20 @@
+% fig_243_2: 水面上的薄凸透镜 (空气、透镜、水)
+\begin{tikzpicture}
+  % 容器侧壁与底面
+  \draw[thick] (-0.95,0) -- (-0.95,3.0)
+               (-0.95,0) -- (0.95,0) -- (0.95,3.0);
+
+  % 顶部双凸透镜
+  \draw[thick] (-0.95,3.0) to[bend left=18] (0.95,3.0);
+  \draw[thick] (-0.95,3.0) to[bend right=18] (0.95,3.0);
+
+  % 水面下虚线
+  \foreach \y in {0.35, 0.72, 1.09, 1.46, 1.83, 2.20, 2.57} {
+    \draw[dashed, thick] (-0.95,\y) -- (0.95,\y);
+  }
+
+  % 文字标注
+  \node[fill=white, inner sep=3pt] at (0,1.46) {\text{水}};
+  \node at (0,3.6) {\text{空气}};
+  \node[left=3pt] at (-0.95,3.0) {\text{透镜}};
+\end{tikzpicture}

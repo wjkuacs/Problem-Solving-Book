@@ -1,0 +1,79 @@
+\begin{tikzpicture}[scale=1.0]
+  % Cube vertices
+  \coordinate (Ap) at (0, 0);
+  \coordinate (Bp) at (3.6, 0);
+  \coordinate (x1) at (0, 3.0);
+  \coordinate (y1) at (3.6, 3.0);
+  \coordinate (x2) at (1.15, 1.15);
+  \coordinate (y2) at (4.75, 1.15);
+  \coordinate (A) at (1.15, 4.15);
+  \coordinate (B) at (4.75, 4.15);
+
+  % Vertex labels
+  \node[above=2pt] at (A) {$A$};
+  \node[above=2pt] at (B) {$B$};
+  \node[left=3pt] at (x1) {$x_1$};
+  \node[right=3pt] at (y1) {$y_1$};
+  \node[below left=1pt] at (Ap) {$A'$};
+  \node[below right=1pt] at (Bp) {$B'$};
+  \node[above left=2pt] at (x2) {$x_2$};
+  \node[right=3pt] at (y2) {$y_2$};
+  \node[dot_node] at (x2) {};
+
+  % Dashed back edges from x2
+  \draw[thick, dashed] (x2) -- (A);
+  \draw[thick, dashed] (x2) -- (Ap);
+  \draw[thick, dashed] (x2) -- (y2);
+
+  % Solid visible edges
+  \draw[thick] (A) -- (B) -- (y1) -- (x1) -- cycle;
+  \draw[thick] (B) -- (y2) -- (Bp) -- (Ap) -- (x1);
+  \draw[thick] (y1) -- (Bp);
+
+  % Helper macro-like inline placements for capacitors and batteries
+  % Battery epsilon_1 on top-front edge x1--y1 at x=1.8, y=3.0 (left long +, right short -)
+  \fill[white] (1.73, 2.8) rectangle (1.87, 3.2);
+  \draw[thick] (1.73, 2.8) -- (1.73, 3.2);
+  \draw[line width=1.6pt] (1.87, 2.88) -- (1.87, 3.12);
+  \node[above=5pt] at (1.8, 3.0) {$\varepsilon_1$};
+
+  % Battery epsilon_2 on bottom-back dashed edge x2--y2 at x=2.65, y=1.15 (left long +, right short -)
+  \fill[white] (2.58, 0.95) rectangle (2.72, 1.35);
+  \draw[thick] (2.58, 0.95) -- (2.58, 1.35);
+  \draw[line width=1.6pt] (2.72, 1.03) -- (2.72, 1.27);
+  \node[above=5pt] at (2.65, 1.15) {$\varepsilon_2$};
+
+  % Capacitor on front-left vertical edge x1--A' at (0, 1.55)
+  \fill[white] (-0.22, 1.48) rectangle (0.22, 1.62);
+  \draw[thick] (-0.20, 1.62) -- (0.20, 1.62);
+  \draw[thick] (-0.20, 1.48) -- (0.20, 1.48);
+  \node[left=4pt] at (-0.18, 1.55) {$C$};
+
+  % Capacitor on front-right vertical edge y1--B' at (3.6, 1.55)
+  \fill[white] (3.38, 1.48) rectangle (3.82, 1.62);
+  \draw[thick] (3.40, 1.62) -- (3.80, 1.62);
+  \draw[thick] (3.40, 1.48) -- (3.80, 1.48);
+  \node[right=4pt] at (3.78, 1.55) {$C$};
+
+  % Capacitor on bottom-front edge A'--B' at (1.8, 0)
+  \fill[white] (1.73, -0.22) rectangle (1.87, 0.22);
+  \draw[thick] (1.73, -0.20) -- (1.73, 0.20);
+  \draw[thick] (1.87, -0.20) -- (1.87, 0.20);
+  \node[below=5pt] at (1.8, 0) {$C$};
+
+  % Capacitor on bottom-left dashed edge A'--x2 at midpoint (0.575, 0.575)
+  \begin{scope}[shift={(0.575, 0.575)}, rotate=45]
+    \fill[white] (-0.07, -0.22) rectangle (0.07, 0.22);
+    \draw[thick, dashed] (-0.07, -0.20) -- (-0.07, 0.20);
+    \draw[thick, dashed] (0.07, -0.20) -- (0.07, 0.20);
+    \node[above=4pt] at (0, 0.15) {$C$};
+  \end{scope}
+
+  % Capacitor on bottom-right edge B'--y2 at midpoint (4.175, 0.575)
+  \begin{scope}[shift={(4.175, 0.575)}, rotate=45]
+    \fill[white] (-0.07, -0.22) rectangle (0.07, 0.22);
+    \draw[thick] (-0.07, -0.20) -- (-0.07, 0.20);
+    \draw[thick] (0.07, -0.20) -- (0.07, 0.20);
+    \node[below=4pt] at (0, -0.15) {$C$};
+  \end{scope}
+\end{tikzpicture}

@@ -1,0 +1,35 @@
+% fig_367_3: Rod AB of mass m, length l leaning against a block of mass m on a vertical wall
+\begin{tikzpicture}[scale=1.0]
+  % Coordinates
+  \coordinate (O) at (3.2, 0);
+  \coordinate (A) at (0.8, 0);
+  \coordinate (B) at (2.98, 2.7);
+  \coordinate (WallTop) at (3.2, 4.0);
+
+  % Horizontal floor line and diagonal hatching ticks
+  \draw[thick] (-0.2, 0) -- (3.8, 0);
+  \foreach \x in {0.0, 0.35, ..., 3.5} {
+    \draw[thin] (\x, 0) -- (\x - 0.18, -0.18);
+  }
+
+  % Vertical wall line and diagonal hatching ticks
+  \draw[thick] (3.2, 0) -- (WallTop);
+  \foreach \y in {0.25, 0.60, ..., 3.85} {
+    \draw[thin] (3.2, \y) -- (3.38, \y + 0.18);
+  }
+
+  % Sliding block on the wall (mass m)
+  \draw[thick, pattern=north east lines] (2.98, 2.25) rectangle (3.2, 3.15);
+  \node[above left] at (3.18, 3.45) {$m$};
+
+  % Rod AB
+  \draw[thick] (A) -- (B);
+  \node[above left] at (A) {$A$};
+  \node[left] at (2.93, 2.78) {$B$};
+  \node[left] at ($(A)!0.52!(B) + (-0.12, 0.08)$) {$m,\, l$};
+
+  % Angle theta between extended rod AB line and vertical wall
+  \coordinate (WallMeet) at (3.2, 2.9725);
+  \coordinate (WallDown) at (3.2, 0);
+  \pic[draw, thin, angle radius=1.05cm, angle eccentricity=1.22, "$\theta$"] {angle = A--WallMeet--WallDown};
+\end{tikzpicture}

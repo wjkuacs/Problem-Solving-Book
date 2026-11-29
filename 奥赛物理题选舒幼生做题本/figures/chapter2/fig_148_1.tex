@@ -1,0 +1,59 @@
+% 【题8】两块水平玻璃板间的水银及接触角示意图
+\begin{tikzpicture}[scale=1.0]
+  % 几何参数：板间距 d，水银半月面曲率半径 R2 = d / sqrt(2)
+  \def\d{1.40}
+  \pgfmathsetmacro{\R}{ \d / sqrt(2) }
+  \pgfmathsetmacro{\dx}{ \R / sqrt(2) } % R2 * cos(45) = d/2
+  \def\xL{1.10} % 左液面曲率中心 x 坐标
+  \def\xR{4.45} % 右液面曲率中心 x 坐标
+
+  % 上方玻璃板（质量 m）与下方玻璃板（带阴影）
+  \draw[thick] (0, \d) -- (5.7, \d);
+  \draw[thick] (0, \d + 0.22) -- (5.7, \d + 0.22);
+  \node[above, inner sep=2pt] at (0.72, \d + 0.24) {$m$};
+
+  \fill[ground] (0, -0.44) rectangle (5.7, -0.22);
+  \draw[thick] (0, 0) -- (5.7, 0);
+  \draw[thick] (0, -0.22) -- (5.7, -0.22);
+
+  % 左侧间距 d 标注
+  \draw[semithick] (-0.55, \d) -- (-0.12, \d);
+  \draw[semithick] (-0.55, 0) -- (-0.12, 0);
+  \draw[->, semithick] (-0.34, \d + 0.50) -- (-0.34, \d);
+  \draw[->, semithick] (-0.34, -0.50) -- (-0.34, 0);
+  \node[left, inner sep=2pt] at (-0.36, \d/2) {$d$};
+
+  % 水银区域（左圆弧中心在 xL，角 135~225；右圆弧中心在 xR，角 45~-45）
+  \coordinate (CL) at (\xL, \d/2);
+  \coordinate (CR) at (\xR, \d/2);
+  \coordinate (TL) at ({\xL - \dx}, \d);
+  \coordinate (BL) at ({\xL - \dx}, 0);
+  \coordinate (TR) at ({\xR + \dx}, \d);
+  \coordinate (BR) at ({\xR + \dx}, 0);
+
+  % 内部斜线剖面（避开左侧 R2 与右侧 A、圆心黑点区域）
+  \foreach \x in {1.85, 2.30, 2.75, 3.20} {
+    \draw[semithick] (\x, 0.20) -- (\x + 0.45, \d - 0.20);
+  }
+  \node at (3.75, 0.30) {$A$};
+
+  % 水银边界轮廓
+  \draw[thick] (TL) arc (135:225:\R) -- (BR) arc (-45:45:\R) -- cycle;
+
+  % 左侧曲率半径 R2
+  \draw[dashed, semithick] (CL) -- (TL);
+  \draw[dashed, semithick] (CL) -- (BL);
+  \draw[dashed, ->, semithick] (CL) -- ({\xL - \R}, \d/2);
+  \node[below right, inner sep=1.5pt] at (\xL, \d/2) {$R_2$};
+
+  % 右侧曲率中心黑点及切线接触角 theta（真切线方向 ±45 度）
+  \node[dot_node] at (CR) {};
+  \draw[semithick] (TR) -- ++(-45:0.88);
+  \draw[semithick] (BR) -- ++(45:0.88);
+  \draw[semithick] (TR) ++(180:0.26) arc (180:315:0.26);
+  \draw[semithick] (BR) ++(180:0.26) arc (180:45:0.26);
+  \node at ({\xR + \R + 0.16}, \d/2) {$\theta$};
+
+  % 底部接触角数值标注
+  \node at (2.85, -0.82) {$\theta = 135^\circ$};
+\end{tikzpicture}

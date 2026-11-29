@@ -1,0 +1,45 @@
+\begin{tikzpicture}[scale=1.0]
+  % Coordinates
+  \coordinate (TL) at (0, 2.7);
+  \coordinate (TM) at (2.7, 2.7);
+  \coordinate (TR) at (5.4, 2.7);
+  \coordinate (ML) at (0, 0.9);
+  \coordinate (MM) at (2.7, 0.9);
+  \coordinate (MR) at (5.4, 0.9);
+  \coordinate (BL) at (0, 0);
+  \coordinate (BR) at (5.4, 0);
+
+  % Outer frame and middle horizontal wire
+  \draw[thick] (TL) -- (TR) -- (BR) -- (BL) -- cycle;
+  \draw[thick] (ML) -- (MR);
+
+  % Top resistors R1, R3
+  \node[resistor_box, thick] at (1.35, 2.7) {};
+  \node[above=3pt] at (1.35, 2.7) {$R_1$};
+  \node[resistor_box, thick] at (4.05, 2.7) {};
+  \node[above=3pt] at (4.05, 2.7) {$R_3$};
+
+  % Middle resistors R2, R4
+  \node[resistor_box, thick] at (1.35, 0.9) {};
+  \node[below=3pt] at (1.35, 0.9) {$R_2$};
+  \node[resistor_box, thick] at (4.05, 0.9) {};
+  \node[below=3pt] at (4.05, 0.9) {$R_4$};
+
+  % Center vertical branch: battery epsilon' (top long +, bottom short -) and G
+  \draw[thick, postaction={decorate},
+    decoration={markings, mark=at position 0.50 with {\arrow{Latex}}}]
+    (MM) -- (TM);
+
+  % Battery epsilon' at y = 1.40
+  \fill[white] (2.45, 1.33) rectangle (2.95, 1.47);
+  \draw[thick] (2.48, 1.47) -- (2.92, 1.47);
+  \draw[line width=1.6pt] (2.58, 1.33) -- (2.82, 1.33);
+  \node[left=5pt] at (2.52, 1.40) {$\varepsilon'$};
+
+  % Current label I'_G
+  \node[right=4pt] at (2.7, 1.80) {$I'_{\mathrm{G}}$};
+
+  % Galvanometer G at y = 2.22
+  \node[draw, thick, circle, fill=white, inner sep=1.5pt] (G) at (2.7, 2.22) {$G$};
+  \node[left=4pt] at (G.west) {$R_{\mathrm{G}}$};
+\end{tikzpicture}

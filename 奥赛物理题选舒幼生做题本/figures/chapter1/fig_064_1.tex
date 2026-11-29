@@ -1,0 +1,43 @@
+% fig_064_1: Elliptical orbit with M at focus and m at x1, x2
+\begin{tikzpicture}[>=Latex]
+  \def\A{2.4}
+  \def\B{1.5}
+  \def\angOne{128}
+  \def\angTwo{52}
+
+  % Axes
+  \draw[axis] (-3.1, 0) -- (3.2, 0) node[below right] {$x$};
+  \draw[axis] (0, -2.0) -- (0, 2.1) node[left] {$y$};
+  \node[below left] at (0, 0) {$O$};
+
+  % Ellipse with clockwise direction arrows
+  \draw[thick, postaction={decorate},
+    decoration={markings,
+      mark=at position 0.14 with {\arrow{Latex}},
+      mark=at position 0.36 with {\arrow{Latex}},
+      mark=at position 0.64 with {\arrow{Latex}},
+      mark=at position 0.86 with {\arrow{Latex}}
+    }]
+    (0, \B) arc (90:-270:{\A} and {\B});
+
+  % Intercept labels
+  \node[below left] at (-\A, 0) {$-A$};
+  \node[below right] at (\A, 0) {$A$};
+  \node[above left] at (0, \B) {$B$};
+  \node[below left] at (0, -\B) {$-B$};
+
+  % Fixed mass M on positive x-axis
+  \node[dot_node, label={below:$M$}] (M) at (0.75, 0) {};
+
+  % Particle positions at x1 and x2
+  \coordinate (P1) at ({\A*cos(\angOne)}, {\B*sin(\angOne)});
+  \coordinate (P2) at ({\A*cos(\angTwo)}, {\B*sin(\angTwo)});
+  \coordinate (X1) at ({\A*cos(\angOne)}, 0);
+  \coordinate (X2) at ({\A*cos(\angTwo)}, 0);
+
+  \draw[dashed_line, thick, black] (P1) -- (X1) node[below] {$x_1$};
+  \draw[dashed_line, thick, black] (P2) -- (X2) node[below] {$x_2$};
+
+  \node[dot_node, label={above:$m$}] at (P1) {};
+  \node[dot_node] at (P2) {};
+\end{tikzpicture}

@@ -1,0 +1,33 @@
+% 【题1】图2：内外半径为 R1、R2，圆心角为 theta 的均匀带电圆弧形薄板
+\begin{tikzpicture}[scale=1.0]
+  \def\Rin{1.55}
+  \def\Rout{2.65}
+  \def\angA{136}
+  \def\angB{224}
+
+  \coordinate (O) at (0,0);
+  \coordinate (inA) at (\angA:\Rin);
+  \coordinate (inB) at (\angB:\Rin);
+  \coordinate (outA) at (\angA:\Rout);
+  \coordinate (outB) at (\angB:\Rout);
+
+  % 圆弧形薄板轮廓（外弧较粗，内弧较细）
+  \draw[thick] (inA) -- (outA) arc (\angA:\angB:\Rout) -- (inB);
+  \draw[semithick] (inA) arc (\angA:\angB:\Rin);
+
+  % 半径指示线 R1、R2（带箭头）
+  \draw[dashed, ->, semithick] (O) -- (inA);
+  \node[above right, inner sep=2pt] at (136:{0.5*\Rin + 0.08}) {$R_1$};
+
+  \draw[dashed, semithick] (O) -- (inB);
+  \draw[->, semithick] (inB) -- (outB);
+  \node[below right, inner sep=2pt] at (224:{0.52*\Rin + 0.12}) {$R_2$};
+
+  % 圆心角 theta 与圆心 O
+  \draw[semithick] (\angA:0.48) arc (\angA:\angB:0.48);
+  \node at (180:0.78) {$\theta$};
+  \node[below right, inner sep=1.5pt] at (O) {$O$};
+
+  % 面电荷密度 sigma
+  \node at (180:{0.5*(\Rin+\Rout)}) {$\sigma$};
+\end{tikzpicture}

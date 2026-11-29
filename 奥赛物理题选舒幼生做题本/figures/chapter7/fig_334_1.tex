@@ -1,0 +1,28 @@
+\begin{tikzpicture}[scale=1.0]
+  % Ground on the left and horizontal dashed reference line
+  \fill[ground] (-2.0, -0.18) rectangle (0, 0);
+  \draw[thick] (-2.0, 0) -- (0, 0);
+  \draw[dashed, thick] (0, 0) -- (4.0, 0);
+
+  % Inclined plane at angle theta (30 degrees)
+  \def\ang{30}
+  \coordinate (O) at (0, 0);
+  \coordinate (Top) at (\ang:4.2);
+  \draw[thick] (O) -- (Top);
+
+  % Angle arc for theta
+  \draw (0.85, 0) arc[start angle=0, end angle=\ang, radius=0.85];
+  \node at (15:1.18) {$\theta$};
+
+  % Ping-pong ball resting/tangent on the incline
+  \def\r{0.55}
+  \def\s{3.25}
+  \coordinate (Contact) at (\ang:\s);
+  \coordinate (Center) at ($(Contact) + (\ang+90:\r)$);
+  \draw[thick, fill=white] (Center) circle (\r);
+
+  % Height h dimension arrow between contact point on incline and dashed horizontal line
+  \coordinate (Foot) at (Contact |- 0,0);
+  \draw[{Latex[length=2.2mm]}-{Latex[length=2.2mm]}, thin]
+    (Foot) -- (Contact) node[midway, fill=white, inner sep=2pt] {$h$};
+\end{tikzpicture}

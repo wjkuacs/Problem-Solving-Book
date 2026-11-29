@@ -1,0 +1,23 @@
+% fig_284_2: Ion speed distribution
+\begin{tikzpicture}[scale=1.0]
+  % Axes
+  \draw[thick, ->] (0,0) -- (0,2.5) node[right=2pt] {单位速率间隔内的离子数};
+  \draw[thick, ->] (0,0) -- (4.8,0);
+
+  % Axis ticks
+  \foreach \x in {0.5, 1.0, 1.5, 2.0, 3.0, 3.5, 4.0} {
+    \draw[thick] (\x,0) -- (\x,0.1);
+  }
+
+  % Step distribution
+  \draw[thick] (0,1.75) -- (2.5,1.75) -- (2.5,0);
+
+  % Width arrow
+  \draw[thick, <->] (0,0.95) -- (2.5,0.95) node[midway, fill=white, inner sep=2pt] {$\Delta v_0$};
+
+  % Labels
+  \node[below left=1pt] at (0,0) {$O$};
+  \node[below=2pt] at (2.5,0) {$5000$};
+  \node[below=2pt] at (4.4,0) {$v/(\mathrm{m/s})$};
+  \node[above=3pt] at (3.6,0) {离子速率};
+\end{tikzpicture}

@@ -1,0 +1,25 @@
+% 【题5】动态平行的相对性
+\begin{tikzpicture}
+  % S frame
+  \draw[axis, thick] (0,0) -- (0,2.5) node[left] {$y$};
+  \draw[axis, thick] (0,0) -- (4.8,0) node[below] {$x$};
+  \node[below left=1pt and 1pt] at (0,0) {$O$};
+  \node at (0.85,0.65) {$S\text{ 系}$};
+
+  % S' frame (x' overlaps x)
+  \draw[axis, thick] (4.8,0) -- (6.0,0) node[right] {$x'$};
+  \draw[axis, thick] (1.9,0) -- (1.9,2.85) node[left] {$y'$};
+  \node[below=2pt] at (1.9,0) {$O'$};
+  \node at (2.75,0.65) {$S'\text{ 系}$};
+
+  % S'' frame
+  \draw[axis, thick] (1.9,1.35) -- (6.0,1.35) node[right] {$x''$};
+  \draw[axis, thick] (1.9,2.85) -- (1.9,4.35) node[left] {$y''$};
+  \node[left=2pt] at (1.9,1.35) {$O''$};
+  \node at (2.75,1.95) {$S''\text{ 系}$};
+
+  % Velocity vectors
+  \draw[vec] (4.95,0.48) -- (5.75,0.48) node[right] {$v$};
+  \draw[vec] (2.35,3.45) -- (2.35,4.25);
+  \node[right=2pt] at (2.35,3.85) {$v$};
+\end{tikzpicture}

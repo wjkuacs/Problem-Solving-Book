@@ -1,0 +1,30 @@
+\begin{tikzpicture}[scale=1.0]
+  % Horizontal ground
+  \fill[ground] (-2.7, -0.25) rectangle (2.7, 0);
+  \draw[thick] (-2.7, 0) -- (2.7, 0);
+  \node[below, font=\small] at (0, -0.28) {水平地面};
+
+  % Equilateral triangular rail frame ABC
+  \coordinate (B) at (-2.0, 0);
+  \coordinate (C) at (2.0, 0);
+  \coordinate (A) at (0, 3.464);
+  \draw[thick] (B) -- (A) -- (C);
+
+  \node[above] at (A) {$A$};
+  \node[above left] at (B) {$B$};
+  \node[above right] at (C) {$C$};
+  \node[left] at ($(A)!0.5!(B)$) {$2l$};
+  \node[right] at ($(A)!0.5!(C)$) {$2l$};
+  \node[above] at ($(B)!0.5!(C)$) {$2l$};
+
+  % Two small balls connected by elastic cord near apex A
+  \coordinate (ballL) at ($(A)!0.075!(B)$);
+  \coordinate (ballR) at ($(A)!0.075!(C)$);
+  \node[dot_node] at (ballL) {};
+  \node[dot_node] at (ballR) {};
+  \draw[thick] (ballL) .. controls (-0.05, 3.05) and (0.05, 3.05) .. (ballR);
+
+  \node[left=3pt, font=\small] at (ballL) {小球};
+  \node[right=3pt, font=\small] at (ballR) {小球};
+  \node[below=3pt, font=\small] at (0, 3.05) {绳};
+\end{tikzpicture}

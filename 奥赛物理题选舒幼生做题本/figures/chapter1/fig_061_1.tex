@@ -1,0 +1,46 @@
+% fig_061_1: Attractive hyperbolic scattering trajectory of m around M
+\begin{tikzpicture}[>=Latex]
+  \def\a{1.25}
+  \def\b{1.02}
+  \pgfmathsetmacro{\c}{sqrt(\a*\a + \b*\b)}
+  \pgfmathsetmacro{\alphaang}{atan(\b/\a)}
+
+  \coordinate (C) at (-\c, 0);
+  \coordinate (M) at (0, 0);
+
+  % Horizontal symmetry axis through asymptote intersection C and focus M
+  \draw[dashed, thick] (-2.4, 0) -- (1.1, 0);
+
+  % Asymptotes intersecting at C
+  \draw[dashed, thick] ($(C) + (180+\alphaang:0.75)$) -- ($(C) + (\alphaang:3.7)$);
+  \draw[dashed, thick, ->] ($(C) + (180-\alphaang:0.65)$) -- ($(C) + (-\alphaang:4.25)$);
+
+  % Parallel dashed line through M (impact parameter reference)
+  \draw[dashed, thick] (M) -- ++(\alphaang:3.2);
+
+  % Hyperbola (attractive branch around M)
+  \draw[thick, samples=60, smooth, domain=-1.65:1.55]
+    plot ({-\c + \a * cosh(\x)}, {\b * sinh(\x)});
+
+  % Focus M
+  \node[dot_node] at (M) {};
+  \node[below=2pt] at (M) {$M$};
+
+  % Particle m on incoming branch and velocity v_0
+  \def\tm{1.55}
+  \coordinate (mp) at ({-\c + \a * cosh(\tm)}, {\b * sinh(\tm)});
+  \node[dot_node] at (mp) {};
+  \node[above=2pt] at (mp) {$m$};
+  \draw[->, thick] ($(mp) + (180+\alphaang:0.18)$) -- ($(mp) + (180+\alphaang:0.92)$);
+  \node[above left=2pt] at ($(mp) + (180+\alphaang:0.58) + (-0.06, 0.06)$) {$\boldsymbol{v}_0$};
+
+  % Impact parameter b between upper asymptote (at mp) and parallel line from M
+  \coordinate (mpProj) at ($(M)!(mp)!($(M) + (\alphaang:1)$)$);
+  \draw[<->, thin] ($(mp) + (\alphaang+90:0.06)$) -- ($(mpProj) + (\alphaang+90:0.06)$)
+    node[midway, fill=white, inner sep=1.5pt] {$b$};
+
+  % Scattering angle theta at asymptote intersection C
+  \draw[->, thin] ($(C) + (180+\alphaang:0.50)$)
+    arc[start angle=180+\alphaang, end angle=360-\alphaang, radius=0.50];
+  \node[below] at ($(C) + (270:0.55)$) {$\theta$};
+\end{tikzpicture}

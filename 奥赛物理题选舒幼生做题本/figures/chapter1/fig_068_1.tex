@@ -1,0 +1,46 @@
+% fig_068_1: Three states of falling uniform flexible rope
+\begin{tikzpicture}[>=Latex]
+  % Panel 1: Initial U-shape hanging from ceiling
+  \begin{scope}[xshift=0cm]
+    \draw[thick] (-0.55, 0) -- (0.75, 0);
+    \foreach \x in {-0.45, -0.30, -0.15, 0.0, 0.15, 0.30, 0.45, 0.60} {
+      \draw[thin] (\x, 0) -- (\x+0.12, 0.16);
+    }
+
+    \draw[thick] (-0.10, 0) -- (-0.10, -1.75) arc (180:360:0.18) -- (0.26, 0);
+    \node[below left=1pt] at (-0.10, 0) {$A$};
+    \node[below right=1pt] at (0.26, 0) {$B$};
+    \node[left] at (-0.14, -0.95) {$\dfrac{L}{2}$};
+    \node[right] at (0.30, -0.95) {$\dfrac{L}{2}$};
+    \node at (0.08, -2.55) {图1};
+  \end{scope}
+
+  % Panel 2: Intermediate state after B drops by L/2
+  \begin{scope}[xshift=2.7cm]
+    \draw[thick] (-0.55, 0) -- (1.20, 0);
+    \foreach \x in {-0.45, -0.30, -0.15, 0.0, 0.15, 0.30, 0.45, 0.60, 0.75, 0.90, 1.05} {
+      \draw[thin] (\x, 0) -- (\x+0.12, 0.16);
+    }
+
+    \draw[thick] (0, 0) -- (0, -2.75) arc (180:360:0.18) -- (0.36, -1.75);
+    \node[below left=1pt] at (0, 0) {$A$};
+    \node[above right=1pt] at (0.32, -1.75) {$B$};
+
+    % Dimension indicator L/2
+    \draw[thin] (0.82, -1.75) -- (1.10, -1.75);
+    \draw[->, >=Latex] (0.96, -0.45) -- (0.96, 0);
+    \draw[->, >=Latex] (0.96, -1.30) -- (0.96, -1.75);
+    \node at (0.96, -0.875) {$\dfrac{L}{2}$};
+
+    % Downward motion arrow
+    \draw[->, >=Latex, thick] (0.64, -2.10) -- (0.64, -2.65);
+
+    \node at (0.25, -3.55) {图2};
+  \end{scope}
+
+  % Panel 3: Fully stretched falling rope
+  \begin{scope}[xshift=5.3cm]
+    \draw[thick] (0, -0.15) -- (0, -3.85);
+    \draw[->, >=Latex, thick] (0.42, -1.85) -- (0.42, -2.40);
+  \end{scope}
+\end{tikzpicture}

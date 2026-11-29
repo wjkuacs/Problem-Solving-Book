@@ -1,0 +1,64 @@
+% fig_053_2: Force analysis on the ball in an inverted cone
+\begin{tikzpicture}[>=Latex]
+  \def\phiang{23}
+  \def\Hzero{2.1}
+  \def\Hone{3.45}
+  \def\Htop{4.1}
+  \pgfmathsetmacro{\rzero}{\Hzero * tan(\phiang)}
+  \pgfmathsetmacro{\rone}{\Hone * tan(\phiang)}
+  \pgfmathsetmacro{\rtop}{\Htop * tan(\phiang)}
+  % Vertical drop for mg so that (0, Hzero) -> (rzero, Hzero - dmg) is parallel to normal
+  \pgfmathsetmacro{\dmg}{\rzero * tan(\phiang)}
+  \def\xleft{0.76}
+  \pgfmathsetmacro{\yN}{\Hzero + (\rzero + \xleft) * tan(\phiang)}
+
+  % Horizontal reference plane
+  \draw[dashed, thick] (-1.8, 0) -- (2.1, 0);
+  \node[below] at (0.45, -0.05) {$O\text{（参考点）}$};
+
+  % Vertical axis
+  \draw[dashed, thick] (0, 0) -- (0, \Htop + 0.15);
+
+  % Cone walls
+  \draw[thick] (-\rtop, \Htop) -- (0, 0) -- (\rtop, \Htop);
+
+  % Half-angle phi
+  \draw[->, thin] (0, 0.85) arc[start angle=90, end angle=90-\phiang, radius=0.85];
+  \node at (0.24, 1.08) {$\phi$};
+
+  % Dots on cone wall and on axis at height H_0
+  \node[dot_node] (ball) at (\rzero, \Hzero) {};
+  \node[dot_node] (axispt) at (0, \Hzero) {};
+
+  % Right-angle mark at (0, H_0)
+  \draw[thin] (0, \Hzero + 0.12) -- (-0.12, \Hzero + 0.12) -- (-0.12, \Hzero);
+
+  % Horizontal dashed line and leftward resultant/component arrow
+  \draw[dashed, thick, ->] (\rzero, \Hzero) -- (-\xleft, \Hzero);
+
+  % Gravity mg downward from ball
+  \draw[->, thick] (ball) -- (\rzero, \Hzero - \dmg) node[right=2pt, pos=0.68] {$mg$};
+
+  % Dashed line from axispt to tip of mg
+  \draw[dashed, thin] (axispt) -- (\rzero, \Hzero - \dmg);
+
+  % Normal force N along perpendicular to cone wall
+  \draw[dashed, thick, ->] (ball) -- (-\xleft, \yN) node[above left, inner sep=1pt] {$N$};
+  \node[above] at (0.36, \Hzero + 0.25) {$N_0$};
+
+  % Vertical dashed drop from tip of N to horizontal arrow tip
+  \draw[dashed, thin] (-\xleft, \yN) -- (-\xleft, \Hzero);
+
+  % Label v near height H on the right wall
+  \node[left] at (\rone + 0.05, \Hone + 0.25) {$v$};
+
+  % Height dimension H_0 on the left
+  \draw[thin] (-1.55, \Hzero) -- (-1.10, \Hzero);
+  \draw[<->, thin] (-1.33, 0) -- (-1.33, \Hzero)
+    node[midway, fill=white, inner sep=1.5pt] {$H_0$};
+
+  % Height dimension H on the right
+  \draw[thin] (\rone + 0.15, \Hone) -- (\rone + 0.60, \Hone);
+  \draw[<->, thin] (\rone + 0.38, 0) -- (\rone + 0.38, \Hone)
+    node[midway, fill=white, inner sep=1.5pt] {$H$};
+\end{tikzpicture}

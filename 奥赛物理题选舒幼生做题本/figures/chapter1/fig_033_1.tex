@@ -1,0 +1,36 @@
+% fig_033_1: Smooth cosine track y = A cos x in vertical plane
+\begin{tikzpicture}[xscale=0.68, yscale=1.35]
+  % Axes
+  \draw[axis, semithick] (-2.2, 0) -- (7.5, 0);
+  \node[above=2pt] at (7.05, 0) {$x$};
+  \node[right=2pt] at (7.5, 0) {（水平）};
+
+  \draw[axis, semithick] (0, -1.35) -- (0, 1.65);
+  \node[left=2pt] at (0, 1.52) {$y$};
+  \node[right=2pt] at (0.1, 1.52) {（竖直）};
+
+  % Cosine curve y = A cos x from -pi/2 to 2pi
+  \draw[thick, smooth] plot[domain=-0.5*pi:2*pi, samples=120] (\x, {cos(\x r)});
+
+  % Point at (0, A)
+  \node[dot_node] at (0, 1) {};
+
+  % Horizontal dashed reference lines
+  \draw[dashed] (0, 1) -- (2*pi, 1);
+  \draw[dashed] (0, -1) -- (2.1*pi, -1);
+
+  % Ticks on x-axis
+  \draw (pi, 0) -- (pi, 0.06);
+  \draw (1.5*pi, 0) -- (1.5*pi, 0.06);
+  \draw (2*pi, 0) -- (2*pi, 0.06);
+
+  % Axis labels
+  \node[below left=2pt and 1pt] at (0, 0) {$O$};
+  \node[below=3pt] at (-0.5*pi, 0) {$-\dfrac{\pi}{2}$};
+  \node[below left=3pt and -1pt] at (0.5*pi, 0) {$\dfrac{\pi}{2}$};
+  \node[below=3pt] at (pi, 0) {$\pi$};
+  \node[below=3pt] at (2*pi, 0) {$2\pi$};
+
+  \node[above left=-1pt and 2pt] at (0, 1) {$A$};
+  \node[left=2pt] at (0, -1) {$-A$};
+\end{tikzpicture}

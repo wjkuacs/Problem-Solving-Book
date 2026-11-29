@@ -1,0 +1,40 @@
+% 【题17】S 系中沿 x 轴运动的细杆 AB 与质点 P, Q
+\begin{tikzpicture}[scale=1.0]
+  % 坐标轴
+  \draw[axis] (-2.6, 0) -- (3.0, 0) node[right] {$x$};
+  \draw[axis] (0, -1.9) -- (0, 2.2) node[left] {$y$};
+  \node[below left] at (0, 0) {$O$};
+  \node at (1.35, 1.55) {$S\text{ 系}$};
+
+  % 细杆 AB（过原点，与 -x 轴成 45 度）
+  \coordinate (A) at (135:2.25);
+  \coordinate (B) at (-45:2.25);
+  \draw[thick] (A) -- (B);
+
+  \node[left] at (A) {$A$};
+  \node[below right] at (B) {$B$};
+
+  % 半长标注 l
+  \node[below left=1pt] at (135:1.50) {$l$};
+  \node[below left=1pt] at (-45:1.35) {$l$};
+
+  % 45度角标记
+  \draw (180:0.55) arc (180:135:0.55);
+  \node at (157:0.84) {$45^\circ$};
+
+  % 细杆整体速度 v
+  \draw[vec] (-1.25, 1.60) -- (-0.65, 1.60) node[right] {$v$};
+  \draw[vec] (1.65, -1.35) -- (2.25, -1.35) node[right] {$v$};
+
+  % 质点 P, Q 及沿杆运动箭头
+  \node[dot_node] at (0, 0) {};
+  \node[dot_node] (P) at (135:0.22) {};
+  \node[dot_node] (Q) at (-45:0.22) {};
+  \node[above right=2pt] at (0.08, 0.22) {$P\;\; Q$};
+
+  \draw[vec] (-0.12, 0.28) -- (-0.72, 0.88);
+  \node[above] at (-0.58, 0.84) {$\sqrt{2}v$};
+
+  \draw[vec] (0.28, -0.12) -- (0.84, -0.68);
+  \node[above right] at (0.65, -0.58) {$\sqrt{2}v$};
+\end{tikzpicture}

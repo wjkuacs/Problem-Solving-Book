@@ -1,0 +1,287 @@
+% fig_223_2: 第223题求解步骤 (ii) 后半部分、(iii) 与 (iv)
+\begin{tikzpicture}[
+  scale=0.43,
+  every node/.append style={transform shape},
+  vdot/.style={circle, fill=black, inner sep=1.1pt},
+  darr/.style={double, double distance=2.2pt, -{Implies[length=4.5pt, width=5.5pt]}},
+  sarr/.style={-{Latex[length=4.5pt, width=3pt]}, thick}
+]
+  \def\cw{1.35}
+  \def\ch{1.45}
+  \def\rarc{0.14}
+  \pgfmathsetmacro{\ang}{atan2(\ch, 2*\cw)}
+
+  % ===== 第1行：(ii) 并联化简为单边 36831/13562 Ω =====
+  \draw[darr] (0.25, 16.4) -- (1.0, 16.4);
+
+  % 并联双弧三角形 C'-C-B'
+  \begin{scope}[shift={(2.1, 15.05)}]
+    \coordinate (Cp) at (0, 2.3);
+    \coordinate (C)  at (2.65, 2.6);
+    \coordinate (Bp) at (0.3, 0);
+    \draw[thick] (Cp) to[bend left=18]  (C);
+    \draw[thick] (Cp) to[bend right=16] (C);
+    \draw[thick] (Cp) to[bend right=18] (Bp);
+    \draw[thick] (Cp) to[bend left=16]  (Bp);
+    \draw[thick] (C)  to[bend left=14]  (Bp);
+    \foreach \p in {Cp, C, Bp} \node[vdot] at (\p) {};
+    \node[above=2pt] at (Cp) {$C'$};
+    \node[above=2pt] at (C)  {$C$};
+    \node[below=2pt] at (Bp) {$B'$};
+    \node[above=6pt, font=\small]      at ($(Cp)!0.5!(C)$)  {$3\Omega$};
+    \node[below=6pt, font=\scriptsize] at ($(Cp)!0.62!(C)$) {$\dfrac{1997}{191}\Omega$};
+    \node[left=6pt, font=\small]       at ($(Cp)!0.5!(Bp)$) {$2\Omega$};
+    \node[right=5pt, font=\scriptsize] at ($(Cp)!0.68!(Bp)$){$\dfrac{1997}{191}\Omega$};
+    \node[right=11pt, font=\scriptsize]at ($(C)!0.5!(Bp)$)  {$\dfrac{5991}{712}\Omega$};
+  \end{scope}
+
+  \draw[darr] (6.45, 16.4) -- (7.2, 16.4);
+
+  % 合并后的三角形 C'-C-B'
+  \begin{scope}[shift={(8.8, 15.05)}]
+    \coordinate (Cp) at (0, 2.3);
+    \coordinate (C)  at (2.35, 2.6);
+    \coordinate (Bp) at (0.3, 0);
+    \draw[thick] (Cp) -- (C) -- (Bp) -- cycle;
+    \foreach \p in {Cp, C, Bp} \node[vdot] at (\p) {};
+    \node[above=2pt] at (Cp) {$C'$};
+    \node[above=2pt] at (C)  {$C$};
+    \node[below=2pt] at (Bp) {$B'$};
+    \node[above=3pt, font=\small] at ($(Cp)!0.5!(C)$)  {$\dfrac{5991}{2570}\Omega$};
+    \node[left=3pt, font=\small]  at ($(Cp)!0.5!(Bp)$) {$\dfrac{3994}{2379}\Omega$};
+    \node[right=3pt, font=\small] at ($(C)!0.5!(Bp)$)  {$\dfrac{5991}{712}\Omega$};
+  \end{scope}
+
+  \draw[darr] (12.6, 16.4) -- (13.35, 16.4);
+
+  % 单段 B'-C
+  \begin{scope}[shift={(14.1, 15.05)}]
+    \coordinate (C)  at (1.55, 2.3);
+    \coordinate (Bp) at (0.0, 0);
+    \draw[thick] (Bp) -- (C);
+    \node[vdot] at (C)  {};
+    \node[vdot] at (Bp) {};
+    \node[above=2pt]       at (C)  {$C$};
+    \node[below=2pt]       at (Bp) {$B'$};
+    \node[below right=1pt, font=\small] at ($(Bp)!0.5!(C)$) {$\dfrac{36831}{13562}\Omega$};
+  \end{scope}
+
+  % ===== 第2行：(iii) 阶段 =====
+  \node[anchor=west] at (0.0, 13.45) {(\text{iii})};
+  \draw[sarr] (0.55, 12.4) -- (1.25, 12.4);
+  \node[right=1pt] at (1.2, 12.4) {$1\Omega$};
+
+  \begin{scope}[shift={(2.1, 11.65)}]
+    \draw[thick] (0, 0) -- (\cw, 0);
+    \draw[thick] (0, \ch) -- (2*\cw, \ch);
+    \draw[thick] (0, 0) -- (0, \ch);
+    \draw[thick] (\cw, 0) -- (\cw, \ch);
+    \draw[thick] (2*\cw, \ch) -- (2*\cw, 0.35) to[out=-90, in=0] (2*\cw-0.35, 0) -- (\cw, 0);
+    \pgfmathsetmacro{\xc}{\cw}
+    \pgfmathsetmacro{\yc}{0.5*\ch}
+    \draw[thick] (0, 0) -- ($(\xc, \yc) + (\ang-180:\rarc)$)
+      arc[start angle=\ang-180, end angle=\ang, radius=\rarc]
+      -- (2*\cw, \ch);
+    \node[above=2pt] at (0, \ch)     {$A$};
+    \node[above=2pt] at (\cw, \ch)   {$B$};
+    \node[above=2pt] at (2*\cw, \ch) {$C$};
+    \node[below=2pt] at (0, 0)       {$A'$};
+    \node[below=2pt] at (\cw, 0)     {$B'$};
+    \node[above=2pt] at (0.5*\cw, \ch) {$1\Omega$};
+    \node[above=2pt] at (1.5*\cw, \ch) {$2\Omega$};
+    \node[below=2pt] at (0.5*\cw, 0)   {$1\Omega$};
+    \node[left=1pt, font=\small]       at (\cw,   0.72*\ch) {$2\Omega$};
+    \node[right=1pt, font=\scriptsize] at (2*\cw, 0.45*\ch) {$\dfrac{36831}{13562}\Omega$};
+    \node[above left=-1pt, font=\small]at (0.55*\cw, 0.25*\ch) {$2\Omega$};
+  \end{scope}
+
+  \draw[sarr] (6.3, 12.4) -- (7.0, 12.4);
+  \node[right=1pt] at (6.95, 12.4) {$1\Omega$};
+
+  \begin{scope}[shift={(7.8, 11.65)}]
+    \draw[thick] (0, 0) -- (0, \ch) -- (\cw, \ch);
+    \node[above=2pt] at (0, \ch)   {$A$};
+    \node[above=2pt] at (\cw, \ch) {$B$};
+    \node[below=2pt] at (0, 0)     {$A'$};
+    \node[above=2pt] at (0.5*\cw, \ch) {$1\Omega$};
+  \end{scope}
+
+  \node at (9.85, 12.4) {$+$};
+
+  \begin{scope}[shift={(10.6, 11.65)}]
+    \draw[thick] (0, 0) -- (\cw, 0);
+    \draw[thick] (\cw, \ch) -- (2*\cw, \ch);
+    \draw[thick] (\cw, 0) -- (\cw, \ch);
+    \draw[thick] (2*\cw, \ch) -- (2*\cw, 0.35) to[out=-90, in=0] (2*\cw-0.35, 0) -- (\cw, 0);
+    \pgfmathsetmacro{\xc}{\cw}
+    \pgfmathsetmacro{\yc}{0.5*\ch}
+    \draw[thick] (0, 0) -- ($(\xc, \yc) + (\ang-180:\rarc)$)
+      arc[start angle=\ang-180, end angle=\ang, radius=\rarc]
+      -- (2*\cw, \ch);
+    \node[above=2pt] at (\cw, \ch)   {$B$};
+    \node[above=2pt] at (2*\cw, \ch) {$C$};
+    \node[below=2pt] at (0, 0)       {$A'$};
+    \node[below=2pt] at (\cw, 0)     {$B'$};
+    \node[left=1pt, font=\small]       at (\cw,   0.72*\ch) {$2\Omega$};
+    \node[above=2pt]                   at (1.5*\cw, \ch)    {$2\Omega$};
+    \node[below=2pt]                   at (0.5*\cw, 0)      {$1\Omega$};
+    \node[right=1pt, font=\scriptsize] at (2*\cw, 0.45*\ch) {$\dfrac{36831}{13562}\Omega$};
+    \node[above left=-1pt, font=\small]at (0.55*\cw, 0.25*\ch) {$2\Omega$};
+
+    \draw[darr] (\cw, -0.72) -- (\cw, -1.25) -- (-10.35, -1.25) -- (-10.35, -3.5) -- (-9.65, -3.5);
+  \end{scope}
+
+  % ===== 第3行：(iii) 四边形拆分与 Y-△ 变换 =====
+  \begin{scope}[shift={(1.9, 7.1)}]
+    \coordinate (Bp) at (0, 1.9);
+    \coordinate (B)  at (2.1, 2.15);
+    \coordinate (C)  at (2.35, 0.45);
+    \coordinate (Ap) at (0.2, 0);
+    \draw[thick] (Bp) -- (B) -- (C) -- (Ap) -- cycle;
+    \draw[thick] (Bp) -- (C);
+    \foreach \p in {Bp, B, C, Ap} \node[vdot] at (\p) {};
+    \node[above=2pt]        at (Bp) {$B'$};
+    \node[above=2pt]        at (B)  {$B$};
+    \node[right=2pt]        at (C)  {$C$};
+    \node[below=2pt]        at (Ap) {$A'$};
+    \node[above=2pt]        at ($(Bp)!0.5!(B)$)  {$2\Omega$};
+    \node[right=2pt]        at ($(B)!0.5!(C)$)   {$2\Omega$};
+    \node[below=2pt]        at ($(Ap)!0.5!(C)$)  {$2\Omega$};
+    \node[left=2pt]         at ($(Bp)!0.5!(Ap)$) {$1\Omega$};
+    \node[above right=-2pt, font=\scriptsize] at ($(Bp)!0.48!(C)$) {$\dfrac{36831}{13562}\Omega$};
+  \end{scope}
+
+  \draw[darr] (4.9, 8.2) -- (5.6, 8.2);
+
+  \begin{scope}[shift={(6.4, 7.1)}]
+    \coordinate (Bp) at (0, 1.9);
+    \coordinate (B)  at (1.95, 2.15);
+    \coordinate (Ap) at (0.2, 0);
+    \draw[thick] (B) -- (Bp) -- (Ap);
+    \foreach \p in {Bp, B, Ap} \node[vdot] at (\p) {};
+    \node[above=2pt] at (Bp) {$B'$};
+    \node[above=2pt] at (B)  {$B$};
+    \node[below=2pt] at (Ap) {$A'$};
+    \node[above=2pt] at ($(Bp)!0.5!(B)$)  {$2\Omega$};
+    \node[left=2pt]  at ($(Bp)!0.5!(Ap)$) {$1\Omega$};
+  \end{scope}
+
+  \node at (8.8, 8.2) {$+$};
+
+  \begin{scope}[shift={(9.3, 7.1)}]
+    \coordinate (Bp) at (0, 1.9);
+    \coordinate (B)  at (2.05, 2.15);
+    \coordinate (C)  at (2.3, 0.45);
+    \coordinate (Ap) at (0.2, 0);
+    \draw[thick] (C) -- (Bp) (C) -- (B) (C) -- (Ap);
+    \foreach \p in {Bp, B, C, Ap} \node[vdot] at (\p) {};
+    \node[above=2pt]        at (Bp) {$B'$};
+    \node[above=2pt]        at (B)  {$B$};
+    \node[right=2pt]        at (C)  {$C$};
+    \node[below=2pt]        at (Ap) {$A'$};
+    \node[above right=-2pt, font=\scriptsize] at ($(Bp)!0.48!(C)$) {$\dfrac{36831}{13562}\Omega$};
+    \node[right=2pt]        at ($(B)!0.5!(C)$)   {$2\Omega$};
+    \node[below=2pt]        at ($(Ap)!0.5!(C)$)  {$2\Omega$};
+  \end{scope}
+
+  \draw[darr] (12.2, 8.2) -- (13.3, 8.2)
+    node[midway, above=2pt, font=\small] {$\mathrm{Y}-\triangle$}
+    node[midway, below=2pt, font=\small] {\text{变换}};
+
+  \begin{scope}[shift={(14.85, 7.1)}]
+    \coordinate (Bp) at (0, 1.9);
+    \coordinate (B)  at (2.1, 2.15);
+    \coordinate (Ap) at (0.2, 0);
+    \draw[thick] (Bp) -- (B) -- (Ap) -- cycle;
+    \foreach \p in {Bp, B, Ap} \node[vdot] at (\p) {};
+    \node[above=2pt]       at (Bp) {$B'$};
+    \node[above=2pt]       at (B)  {$B$};
+    \node[below=2pt]       at (Ap) {$A'$};
+    \node[above=3pt, font=\scriptsize]       at ($(Bp)!0.5!(B)$)  {$\dfrac{50393}{6781}\Omega$};
+    \node[left=2pt, font=\scriptsize]        at ($(Bp)!0.5!(Ap)$) {$\dfrac{50393}{6781}\Omega$};
+    \node[below right=1pt, font=\scriptsize] at ($(Ap)!0.5!(B)$)  {$\dfrac{201572}{36831}\Omega$};
+  \end{scope}
+
+  % ===== 第4行：(iii) 并联化简为单边 713212/420561 Ω =====
+  \draw[darr] (0.25, 4.4) -- (1.0, 4.4);
+
+  % 并联双弧三角形 B'-B-A'
+  \begin{scope}[shift={(2.1, 3.05)}]
+    \coordinate (Bp) at (0, 2.3);
+    \coordinate (B)  at (2.65, 2.6);
+    \coordinate (Ap) at (0.3, 0);
+    \draw[thick] (Bp) to[bend left=18]  (B);
+    \draw[thick] (Bp) to[bend right=16] (B);
+    \draw[thick] (Bp) to[bend right=18] (Ap);
+    \draw[thick] (Bp) to[bend left=16]  (Ap);
+    \draw[thick] (B)  to[bend left=14]  (Ap);
+    \foreach \p in {Bp, B, Ap} \node[vdot] at (\p) {};
+    \node[above=2pt] at (Bp) {$B'$};
+    \node[above=2pt] at (B)  {$B$};
+    \node[below=2pt] at (Ap) {$A'$};
+    \node[above=6pt, font=\small]      at ($(Bp)!0.5!(B)$)  {$2\Omega$};
+    \node[below=6pt, font=\scriptsize] at ($(Bp)!0.62!(B)$) {$\dfrac{50393}{6781}\Omega$};
+    \node[left=6pt, font=\small]       at ($(Bp)!0.5!(Ap)$) {$1\Omega$};
+    \node[right=5pt, font=\scriptsize] at ($(Bp)!0.68!(Ap)$){$\dfrac{50393}{6781}\Omega$};
+    \node[right=11pt, font=\scriptsize]at ($(B)!0.5!(Ap)$)  {$\dfrac{201572}{36831}\Omega$};
+  \end{scope}
+
+  \draw[darr] (6.45, 4.4) -- (7.2, 4.4);
+
+  % 合并后的三角形 B'-B-A'
+  \begin{scope}[shift={(8.8, 3.05)}]
+    \coordinate (Bp) at (0, 2.3);
+    \coordinate (B)  at (2.35, 2.6);
+    \coordinate (Ap) at (0.3, 0);
+    \draw[thick] (Bp) -- (B) -- (Ap) -- cycle;
+    \foreach \p in {Bp, B, Ap} \node[vdot] at (\p) {};
+    \node[above=2pt] at (Bp) {$B'$};
+    \node[above=2pt] at (B)  {$B$};
+    \node[below=2pt] at (Ap) {$A'$};
+    \node[above=3pt, font=\small] at ($(Bp)!0.5!(B)$)  {$\dfrac{100786}{63955}\Omega$};
+    \node[left=3pt, font=\small]  at ($(Bp)!0.5!(Ap)$) {$\dfrac{50393}{57174}\Omega$};
+    \node[right=3pt, font=\small] at ($(B)!0.5!(Ap)$)  {$\dfrac{201572}{36831}\Omega$};
+  \end{scope}
+
+  \draw[darr] (12.6, 4.4) -- (13.35, 4.4);
+
+  % 单段 A'-B
+  \begin{scope}[shift={(14.1, 3.05)}]
+    \coordinate (B)  at (1.55, 2.3);
+    \coordinate (Ap) at (0.0, 0);
+    \draw[thick] (Ap) -- (B);
+    \node[vdot] at (B)  {};
+    \node[vdot] at (Ap) {};
+    \node[above=2pt]       at (B)  {$B$};
+    \node[below=2pt]       at (Ap) {$A'$};
+    \node[below right=1pt, font=\small] at ($(Ap)!0.5!(B)$) {$\dfrac{713212}{420561}\Omega$};
+  \end{scope}
+
+  % ===== 第5行：(iv) 最终等效电阻 =====
+  \node[anchor=west] at (0.0, 1.8) {(\text{iv})};
+  \draw[sarr] (0.55, 0.8) -- (1.25, 0.8);
+  \node[right=1pt] at (1.2, 0.8) {$1\Omega$};
+
+  \begin{scope}[shift={(2.1, 0.0)}]
+    \draw[thick] (0, 0) -- (0, 1.6) -- (1.6, 1.6) -- (1.6, 0.35) to[out=-90, in=0] (1.25, 0) -- (0, 0);
+    \node[above=2pt] at (0, 1.6)   {$A$};
+    \node[above=2pt] at (1.6, 1.6) {$B$};
+    \node[below=2pt] at (0, 0)     {$A'$};
+    \node[above=2pt] at (0.8, 1.6) {$1\Omega$};
+    \node[right=2pt, font=\scriptsize] at (1.6, 0.8) {$\dfrac{713212}{420561}\Omega$};
+  \end{scope}
+
+  \draw[sarr] (5.5, 0.8) -- (6.2, 0.8);
+  \node[right=1pt] at (6.15, 0.8) {$1\Omega$};
+
+  \begin{scope}[shift={(7.0, 0.0)}]
+    \draw[thick] (0, 0) -- (0, 1.6);
+    \draw[thick] (0, 1.6) arc[start angle=90, end angle=-90, radius=0.8];
+    \node[above=2pt] at (0, 1.6) {$A$};
+    \node[below=2pt] at (0, 0)   {$A'$};
+    \node[right=2pt, font=\small] at (0.8, 0.8) {$\dfrac{1133773}{420561}\Omega$};
+  \end{scope}
+
+  \draw[sarr] (9.7, 0.8) -- (10.4, 0.8);
+  \node[anchor=west, font=\small] at (10.5, 0.8) {$R_{AA'} = \dfrac{1133773}{1554334}\Omega = 0.7294\cdots\Omega$};
+\end{tikzpicture}

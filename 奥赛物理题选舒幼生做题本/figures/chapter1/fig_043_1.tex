@@ -1,0 +1,14 @@
+\begin{tikzpicture}
+  % Ground
+  \fill[ground] (-1.2, -0.25) rectangle (2.3, 0);
+  \draw[thick] (-1.2, 0) -- (2.3, 0);
+  % Vertical trajectory line and balls A, B
+  \draw[dashed] (0, 0) -- (0, 3.6);
+  \node[dot_node, label=left:$B$] (B) at (0, 1.7) {};
+  \node[dot_node, label=left:$A$] (A) at (0, 3.6) {};
+  % Height indicators
+  \draw (0.38, 1.7) -- (0.72, 1.7);
+  \draw[<->, >=Latex] (0.55, 0) -- (0.55, 1.7) node[midway, fill=white, inner sep=1.5pt] {$H_B$};
+  \draw (1.18, 3.6) -- (1.52, 3.6);
+  \draw[<->, >=Latex] (1.35, 0) -- (1.35, 3.6) node[midway, fill=white, inner sep=1.5pt] {$H_A$};
+\end{tikzpicture}

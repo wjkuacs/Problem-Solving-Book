@@ -1,0 +1,34 @@
+\begin{tikzpicture}[scale=1.0]
+  % Horizontal dashed reference line
+  \draw[dashed, thick] (-2.5, 0) -- (2.5, 0);
+
+  % Pivot O and tilted straw of mass m
+  \node[dot_node, label=above:$O$] (O) at (0, 0) {};
+  \draw[thick] (152:2.5) -- (-28:2.5);
+  \node[above right] at (152:1.75) {$m$};
+
+  % Falling beetle of mass m at l/4 from right end
+  \node[dot_node, label=left:$m$] (beetle) at (1.25, 1.35) {};
+  \draw[vec] (beetle) -- (1.25, 0.48);
+  \node[dot_node] at (1.25, 0) {};
+
+  % l/4 dimension on horizontal line
+  \draw (1.25, 0.14) -- (1.25, 0.50);
+  \draw (2.5, 0.14) -- (2.5, 0.50);
+  \draw[{Latex}-{Latex}] (1.25, 0.32) -- (2.5, 0.32) node[midway, fill=white, inner sep=1.5pt] {$\dfrac{l}{4}$};
+
+  % Beetle position r on tilted straw and motion arrow
+  \coordinate (Bpos) at (-28:1.65);
+  \node[dot_node] at (Bpos) {};
+  \draw[vec] ($(Bpos) + (62:0.18) + (152:0.1)$) -- ++(-28:0.55);
+
+  % r dimension parallel to straw
+  \coordinate (r1) at ($(O) + (-118:0.45)$);
+  \coordinate (r2) at ($(Bpos) + (-118:0.45)$);
+  \draw ($(O) + (-118:0.30)$) -- ($(O) + (-118:0.60)$);
+  \draw ($(Bpos) + (-118:0.30)$) -- ($(Bpos) + (-118:0.60)$);
+  \draw[{Latex}-{Latex}] (r1) -- (r2) node[midway, fill=white, inner sep=1.5pt] {$r$};
+
+  % Clockwise rotation arrow near right end of straw
+  \draw[vec] (-18:2.75) arc[start angle=-18, end angle=-42, radius=2.75];
+\end{tikzpicture}

@@ -1,0 +1,24 @@
+\begin{tikzpicture}[>=Latex, font=\small]
+  % Conducting plane S
+  \draw[thick] (0, -1.8) -- (0, 1.8);
+  \foreach \y in {-1.5, -1.0, -0.5, 0.5, 1.0, 1.5} {
+    \draw (0, \y) -- (-0.22, \y);
+  }
+  \node[left] at (-0.08, 1.72) {$\sigma$};
+  \node[right] at (0.05, -1.70) {$S$};
+  \node at (-1.2, -1.55) {$\text{导体}$};
+
+  % Image charge Q' and real charge Q
+  \draw[dashed, thick] (-1.6, 0) -- (1.6, 0);
+  \node[dot_node] (Qp) at (-1.6, 0) {};
+  \node[dot_node] (Q)  at (1.6, 0) {};
+
+  \node[above] at (-1.6, 0.08) {$Q'$};
+  \node[above] at (1.6, 0.08) {$Q$};
+  \node[below] at (-0.8, -0.08) {$a$};
+  \node[below] at (0.8, -0.08) {$a$};
+
+  % Force arrow F
+  \draw[->, thick] (Q) -- (2.55, 0);
+  \node[above] at (2.35, 0.06) {$\boldsymbol{F}$};
+\end{tikzpicture}

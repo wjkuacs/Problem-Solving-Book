@@ -1,0 +1,36 @@
+\begin{tikzpicture}
+  % Fixed orthogonal cross of conductor rods
+  \draw[thick] (-2.6,0) -- (3.8,0);
+  \draw[thick] (0,-2.1) -- (0,2.1);
+  \node[above] at (0,2.1) {$N$};
+  \node[below] at (0,-2.1) {$M$};
+
+  % Uniform magnetic field B out of the page
+  \foreach \x in {-1.8, 2.9} {
+    \foreach \y in {-1.7, 1.7} {
+      \fill (\x,\y) circle (1.6pt);
+    }
+  }
+  \node[below right] at (-1.8,1.7) {$\boldsymbol{B}$};
+
+  % Half-diagonal d = a / sqrt(2)
+  \def\d{1.35}
+
+  % Dashed square frame (displaced position centered at origin)
+  \draw[thick, dashed] (-\d,0) -- (0,\d) -- (\d,0) -- (0,-\d) -- cycle;
+
+  % Solid square frame (initial position with left corner at origin)
+  \draw[very thick] (0,0) -- (\d,\d) -- (2*\d,0) -- (\d,-\d) -- cycle;
+
+  % Side length labels a
+  \node at (0.35,0.72) {$a$};
+  \node at (0.35,-0.72) {$a$};
+  \node[above right] at (1.5*\d,0.5*\d) {$a$};
+  \node[below right] at (1.5*\d,-0.5*\d) {$a$};
+
+  % Velocity arrows v
+  \draw[-{Latex[length=2.4mm]}, thick] (1.85,0.48) -- (1.15,0.48);
+  \node[below] at (1.55,0.46) {$v$};
+  \draw[-{Latex[length=2.4mm]}, thick] (1.85,-0.45) -- (1.15,-0.45);
+  \node[below] at (1.55,-0.47) {$v$};
+\end{tikzpicture}

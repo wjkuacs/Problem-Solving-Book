@@ -1,0 +1,13 @@
+% fig_054_3: Coordinate axes theta vs t for sketching theta(t)
+\begin{tikzpicture}[>=Latex]
+  % Axes
+  \draw[axis, thick] (0, 0) -- (5.8, 0) node[below left] {$t$};
+  \draw[axis, thick] (0, 0) -- (0, 3.6) node[left] {$\theta$};
+  \node[below left, inner sep=2pt] at (0, 0) {$O$};
+
+  % Ticks on theta axis
+  \foreach \y/\lbl in {0.75/45^\circ, 1.50/90^\circ, 2.25/135^\circ, 3.00/180^\circ} {
+    \draw[thin] (-0.08, \y) -- (0.08, \y);
+    \node[left] at (-0.08, \y) {$\lbl$};
+  }
+\end{tikzpicture}

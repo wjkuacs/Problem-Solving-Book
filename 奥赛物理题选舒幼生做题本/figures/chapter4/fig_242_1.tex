@@ -1,0 +1,36 @@
+% fig_242_1: 等半径双球面薄玻璃板折射 (物 S, 像 S', 折射率 n_u, n, n_v)
+\begin{tikzpicture}
+  \def\Rarc{2.8}
+  \def\ang{26}
+  % 两个相同半径 R 的球面，分别以 (2.8,0) 和 (3.04,0) 为球心
+  \coordinate (C1) at (\Rarc, 0);
+  \coordinate (C2) at (\Rarc+0.24, 0);
+  \path (C1) ++(180-\ang:\Rarc) coordinate (TL);
+  \path (C1) ++(180+\ang:\Rarc) coordinate (BL);
+  \path (C2) ++(180-\ang:\Rarc) coordinate (TR);
+  \path (C2) ++(180+\ang:\Rarc) coordinate (BR);
+
+  % 主光轴
+  \draw[thick] (-2.5,0) -- (2.7,0);
+
+  % 薄玻璃板轮廓
+  \draw[thick] (TL) arc[start angle=180-\ang, end angle=180+\ang, radius=\Rarc]
+    -- (BR) arc[start angle=180+\ang, end angle=180-\ang, radius=\Rarc] -- cycle;
+
+  % 物点 S 与像点 S'
+  \node[dot_node] (S) at (-2.0,0) {};
+  \node[dot_node] (Sp) at (2.15,0) {};
+  \node[below=3pt] at (S) {$S$};
+  \node[below=3pt] at (Sp) {$S'$};
+
+  % 物距 u、像距 v 与折射率标注
+  \node[below=4pt] at (-1.05,0) {$u$};
+  \node[below=4pt] at (1.2,0) {$v$};
+  \node at (-1.05,1.1) {$n_u$};
+  \node[above=2pt] at (0.42,1.25) {$n$};
+  \node at (1.35,1.1) {$n_v$};
+
+  % 曲率半径标注
+  \node[below=2pt, xshift=-3pt] at (BL) {$R$};
+  \node[below=2pt, xshift=4pt] at (BR) {$R$};
+\end{tikzpicture}

@@ -1,0 +1,21 @@
+% 【题12】余弦曲线 y = A cos x
+\begin{tikzpicture}[scale=1.0]
+  % x 轴缩放：pi 对应 2.0 cm，振幅 A 对应 1.15 cm
+  \draw[axis] (-1.2,0) -- (4.7,0) node[right] {$x$};
+  \draw[axis] (0,-1.55) -- (0,1.85) node[above left] {$y$};
+  \node[below left] at (0,0) {$0$};
+
+  % 曲线 y = 1.15 cos(pi * x / 2.0)，从 -pi/2 到 2pi
+  \draw[thick, domain=-1.0:4.0, samples=100]
+    plot (\x, {1.15*cos(deg(pi*\x/2.0))});
+
+  % 关键点与标注
+  \node[dot_node] at (0, 1.15) {};
+  \node[above left] at (0, 1.15) {$A$};
+
+  \node[dot_node] at (2.0, 0) {};
+  \node[below] at (2.0, -0.06) {$\pi$};
+
+  \node[dot_node] at (4.0, 0) {};
+  \node[below] at (4.0, -0.06) {$2\pi$};
+\end{tikzpicture}

@@ -1,0 +1,49 @@
+% fig_282_1: Laser cooling atomic beam apparatus
+\begin{tikzpicture}[scale=1.0]
+  % Vacuum chamber
+  \draw[thick] (5.8,0.85) -- (5.8,0) -- (0,0) -- (0,2.8) -- (5.8,2.8) -- (5.8,1.95);
+
+  % Focusing lens at right wall
+  \draw[thick] (5.8,1.4) ellipse (0.14 and 0.55);
+
+  % Incoming laser rays from outside right
+  \draw[thick] (6.5,1.72) -- (5.8,1.72);
+  \draw[thick] (6.5,1.08) -- (5.8,1.08);
+
+  % Laser wavy arrows inside chamber pointing left
+  \draw[thick, ->, decorate, decoration={snake, amplitude=0.7mm, segment length=4.5mm, post length=2.5mm}]
+    (5.68,1.72) -- (3.55,1.72);
+  \draw[thick, ->, decorate, decoration={snake, amplitude=0.7mm, segment length=4.5mm, post length=2.5mm}]
+    (5.68,1.08) -- (3.55,1.08);
+  \node[above=2pt] at (4.7,1.82) {激光};
+
+  % Na oven / source
+  \draw[thick] (0.95,1.4) ellipse (0.14 and 0.42);
+  % Source nozzle / oven lines
+  \draw[thick] (0.9,1.78) -- (1.22,2.08);
+  \draw[thick] (0.98,1.72) -- (1.30,2.02);
+  \draw[thick] (0.9,1.02) -- (1.22,0.72);
+  \draw[thick] (0.98,1.08) -- (1.30,0.78);
+
+  % Atomic beam horizontal lines
+  \draw[thick] (0.95,1.76) -- (3.15,1.76);
+  \draw[thick] (0.95,1.40) -- (3.15,1.40);
+  \draw[thick] (0.95,1.04) -- (3.15,1.04);
+
+  % Collimating slits (top and bottom pairs with hatching)
+  \foreach \x in {1.62, 1.90} {
+    \draw[thick] (\x, 1.92) -- (\x, 2.38);
+    \foreach \y in {1.98, 2.13, 2.28} {
+      \draw[thin] (\x, \y) -- (\x+0.11, \y+0.11);
+    }
+    \draw[thick] (\x, 0.88) -- (\x, 0.42);
+    \foreach \y in {0.46, 0.61, 0.76} {
+      \draw[thin] (\x, \y) -- (\x+0.11, \y+0.11);
+    }
+  }
+
+  % Labels
+  \node[above] at (0.88,2.08) {$10^3\text{K}$};
+  \node[below] at (0.82,0.68) {Na};
+  \node[above] at (2.75,1.92) {原子束};
+\end{tikzpicture}

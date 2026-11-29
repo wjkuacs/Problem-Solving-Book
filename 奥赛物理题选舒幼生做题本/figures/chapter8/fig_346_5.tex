@@ -1,0 +1,30 @@
+\begin{tikzpicture}[scale=1.0]
+  \coordinate (O) at (0,0);
+  \coordinate (Op) at (1.55,0);
+  \coordinate (P) at (3.6,1.45);
+
+  % Horizontal x and x' axes
+  \draw[axis] (-0.8,0) -- (4.7,0);
+  \draw[axis] (4.6,0) -- (5.55,0);
+  \node[below=2pt] at (4.65,0) {$x$};
+  \node[below=2pt] at (5.55,0) {$x'$};
+
+  % S frame
+  \draw[axis] (O) -- (0,2.2) node[left] {$y$};
+  \draw (O) -- (-138:1.45);
+  \node[dot_node, label=below right:{\hspace{-3pt}$O$}] at (O) {};
+  \node[right=2pt] at (0, 1.75) {$S\text{系}$};
+
+  % S' frame
+  \draw[axis] (Op) -- (1.55,2.2) node[left] {$y'$};
+  \draw (Op) -- ++(-138:1.45);
+  \node[dot_node] at (Op) {};
+  \node[above left=1pt] at (Op) {$Q$};
+  \node[below right=1pt] at (Op) {$O'$};
+  \node[right=2pt] at (1.55, 1.75) {$S'\text{系}$};
+
+  % Point P and velocity vector v
+  \node[dot_node, label=above right:{\hspace{-2pt}$P$}] at (P) {};
+  \draw[vec] (4.55, 1.05) -- (5.45, 1.05);
+  \node[above=1pt] at (5.0, 1.05) {$\boldsymbol{v}$};
+\end{tikzpicture}

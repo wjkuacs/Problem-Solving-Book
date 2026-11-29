@@ -1,0 +1,28 @@
+\begin{tikzpicture}[scale=1]
+  % Axes
+  \draw[axis] (-2.9, 0) -- (3.1, 0) node[right] {$x$};
+  \draw[axis] (0, -0.95) -- (0, 3.3) node[left] {$y$};
+  \node[below left] at (0,0) {$O$};
+
+  % Points P1 and P2
+  \coordinate (P1) at (-2.2, 0);
+  \coordinate (P2) at (2.2, 0);
+  \node[dot_node] at (P1) {};
+  \node[dot_node] at (P2) {};
+  \node[below left=2pt] at (P1) {$P_1$};
+  \node[below right=2pt] at (P2) {$P_2$};
+
+  % Velocity vector and angle
+  \coordinate (Vtip) at ($(P1) + (48:1.45)$);
+  \draw[vec] (P1) -- (Vtip) node[above right=-1pt] {$v_0$};
+  \node[left=4pt] at ($(P1) + (0, 0.65)$) {$m,\; q>0$};
+
+  \coordinate (Xright) at (-1.2, 0);
+  \pic[draw, angle radius=5.5mm, angle eccentricity=1.45, "$\phi$"] {angle = Xright--P1--Vtip};
+
+  % Dimension lines for R
+  \draw[thin] (-2.2, -0.55) -- (-2.2, -1.05);
+  \draw[thin] (2.2, -0.55) -- (2.2, -1.05);
+  \draw[<->, >=Latex] (-2.2, -0.8) -- (0, -0.8) node[midway, fill=white, inner sep=2pt] {$R$};
+  \draw[<->, >=Latex] (0, -0.8) -- (2.2, -0.8) node[midway, fill=white, inner sep=2pt] {$R$};
+\end{tikzpicture}
