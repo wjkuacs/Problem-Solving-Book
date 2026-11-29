@@ -1,0 +1,25 @@
+\begin{tikzpicture}[>=Stealth]
+  % Ceiling
+  \fill[ground] (-0.75,2.65) rectangle (0.75,2.9);
+  \draw[thick] (-0.75,2.65) -- (0.75,2.65);
+
+  % Spring
+  \draw[spring] (0,2.65) -- (0,1.35);
+
+  % Liquid container lines
+  \draw[thick] (-1.55,0.95) -- (1.55,0.95);
+  \draw[thick] (-1.55,-0.45) -- (1.55,-0.45);
+
+  % Liquid ripples
+  \foreach \y in {0.75,0.50,0.25,0.00,-0.25} {
+    \draw[thin,dashed] (-1.5,\y) -- (1.5,\y);
+  }
+
+  % Immersed perspective plate S
+  \fill[black!22] (-0.45,0.82) -- (0.45,0.38) -- (0.45,-0.32) -- (-0.45,0.12) -- cycle;
+  \draw[thick] (-0.45,0.82) -- (0.45,0.38) -- (0.45,-0.32) -- (-0.45,0.12) -- cycle;
+  \node[font=\small] at (0,0.25) {$S$};
+
+  % Suspension wire from spring to plate
+  \draw[thin] (0,1.35) -- (0,0.60);
+\end{tikzpicture}

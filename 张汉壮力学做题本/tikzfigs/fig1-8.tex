@@ -1,0 +1,35 @@
+\begin{tikzpicture}[scale=1.0]
+  % Shore and wall
+  \draw[thick] (-1.6,2.2) -- (0,2.2);
+  \draw[axis] (-0.5,0) -- (4.8,0) node[below] {\small $x$};
+  \draw[axis] (0,-0.8) -- (0,3.2) node[left] {\small $y$};
+  \node[below left] at (0,0) {\small $O$};
+
+  % Water waves
+  \foreach \y in {-0.2,-0.4,-0.6} {
+    \draw[thin, densely dashed] (0.15,\y) -- (4.6,\y);
+  }
+
+  % Pulley at (0.15, 2.55)
+  \draw[thin] (0,2.2) -- (-0.25,2.2);
+  \draw[thin] (-0.2,2.2) -- (0.15,2.55) -- (0,2.0);
+  \filldraw[fill=white, thick] (0.15,2.55) circle (0.18);
+  \draw[thin] (0.15,2.55) circle (0.06);
+
+  % Velocity v0
+  \draw[vec] (0.15,2.73) -- (-1.3,2.73) node[midway, above] {\small $\boldsymbol{v}_0$};
+
+  % Rope to boat
+  \draw[thin] (0.31,2.48) -- (3.0,0.12) node[midway, above right] {\small $l$};
+
+  % Boat
+  \begin{scope}[shift={(3.4,0)}]
+    \draw[thick, fill=white] (-0.42,0.12) .. controls (-0.3,0.0) and (0.3,0.0) .. (0.42,0.12)
+      .. controls (0.25,0.08) and (-0.25,0.08) .. (-0.42,0.12) -- cycle;
+    \draw[thick] (-0.12,0.11) -- (-0.12,0.65) -- (0.15,0.15) -- cycle;
+    \node[above right] at (0.1,0.4) {\small $s$};
+  \end{scope}
+
+  % Height h dimension
+  \draw[<->, thin] (-0.3,0) -- (-0.3,2.2) node[midway, fill=white, inner sep=1pt] {\small $h$};
+\end{tikzpicture}

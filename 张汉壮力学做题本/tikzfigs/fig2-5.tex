@@ -1,0 +1,40 @@
+\begin{tikzpicture}[scale=1]
+  \def\ang{21}
+  % Inclined plane
+  \fill[black!15] (0,0) -- (5.2,0) -- (5.2,{5.2*tan(\ang)}) -- cycle;
+  \draw[thick] (0,0) -- (5.2,0) -- (5.2,{5.2*tan(\ang)}) -- cycle;
+
+  % Angle theta
+  \draw[thin] (0.85,0) arc (0:\ang:0.85);
+  \node[font=\small] at (1.05,0.2) {$\theta$};
+
+  % Wall at top right (perpendicular to incline)
+  \begin{scope}[shift={(4.7,{4.7*tan(\ang)})},rotate=\ang]
+    \fill[ground] (0,0) rectangle (0.22,1.25);
+    \draw[thick] (0,0) -- (0,1.25);
+    % Pulley bracket & pulley
+    \draw[thick] (0,0.6) -- (-0.42,0.5) -- (0,0.35);
+    \fill[white] (-0.42,0.5) circle (0.2);
+    \draw[thick] (-0.42,0.5) circle (0.2);
+  \end{scope}
+
+  % Blocks A and B and ropes in rotated frame
+  \begin{scope}[rotate=\ang]
+    % Block A
+    \fill[white] (1.9,0) rectangle (2.9,0.55);
+    \draw[thick] (1.9,0) rectangle (2.9,0.55);
+    \node[font=\small] at (2.4,0.275) {A};
+
+    % Block B
+    \fill[white] (2.0,0.55) rectangle (2.7,1.0);
+    \draw[thick] (2.0,0.55) rectangle (2.7,1.0);
+    \node[font=\small] at (2.35,0.775) {B};
+
+    % Ropes
+    \draw[thin] (2.7,0.70) -- (4.28,0.70);
+    \draw[thin] (2.9,0.30) -- (4.28,0.30);
+
+    % Force F
+    \draw[vec] (1.9,0.28) -- (0.95,0.28) node[above,font=\small] {$F$};
+  \end{scope}
+\end{tikzpicture}

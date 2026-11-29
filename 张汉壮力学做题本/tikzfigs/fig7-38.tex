@@ -1,0 +1,36 @@
+\begin{tikzpicture}[scale=0.95]
+  % Left wall
+  \fill[ground] (-0.18,-1.1) rectangle (0,2.7);
+  \draw[thick] (0,-1.1) -- (0,2.7);
+
+  % Geometry: side a = 1.35, alpha = 25 deg
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (0,2.45);
+  \coordinate (P1) at (65:1.35);
+  \coordinate (P2) at ($(P1)+(-25:1.35)$);
+  \coordinate (P3) at (-25:1.35);
+  \coordinate (C) at ($(A)!0.5!(P2)$);
+
+  \fill (A) circle (1.5pt) node[left=2pt] {\small $A$};
+  \fill (B) circle (1.5pt) node[left=2pt] {\small $B$};
+
+  % Rope and square
+  \draw[thick] (B) -- (P1) node[midway,right=2pt] {\small $a$};
+  \draw[thick] (A) -- (P1) -- (P2) -- (P3) -- cycle;
+  \draw[dashedaux] (A) -- (P2) (P1) -- (P3);
+
+  % Side labels a
+  \node[above right,inner sep=1pt] at ($(P1)!0.5!(P2)$) {\small $a$};
+  \node[below right,inner sep=1pt] at ($(P2)!0.5!(P3)$) {\small $a$};
+
+  % Angles alpha
+  \draw (0,1.75) arc (-90:-65:0.7);
+  \node at (0.16,1.6) {\small $\alpha$};
+  \draw (0,0.65) arc (90:65:0.65);
+  \node at (0.15,0.82) {\small $\alpha$};
+
+  % Forces
+  \draw[vec] (P1) -- ($(P1)!0.55!(B)$) node[right,midway] {\small $\boldsymbol{F}_{\mathrm{T}}$};
+  \fill (C) circle (1.5pt);
+  \draw[vec] (C) -- ++(0,-1.25) node[right] {\small $m\boldsymbol{g}$};
+\end{tikzpicture}

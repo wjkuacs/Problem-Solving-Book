@@ -1,0 +1,31 @@
+\begin{tikzpicture}[>=Stealth]
+  \def\R{1.6}
+  % Ring
+  \draw[thick] (0,0) circle (\R);
+
+  % Vertical axis
+  \draw[thin] (0,0) -- (0,2.2);
+  \draw[dashedaux] (0,0) -- (0,-1.8);
+  \fill (0,0) circle (1.8pt);
+
+  % Rotation arrow omega
+  \draw[->,thin] (-0.25,2.0) arc (160:380:0.25 and 0.09) node[right,font=\small] {$\omega$};
+
+  % Bead position
+  \coordinate (O) at (0,0);
+  \coordinate (B) at (-58:\R);
+  \coordinate (V) at (0,-1.2);
+  \draw[thin] (O) -- (B);
+  \draw[->,thin] (O) -- (135:\R) node[midway,above right=-1pt,font=\small] {$R$};
+
+  % Angle theta_0
+  \pic[draw,thin,angle radius=0.55cm,angle eccentricity=1.35,font=\footnotesize,"$\theta_0$"] {angle=V--O--B};
+
+  % Force vectors
+  \draw[vec] (B) -- ($(B)+(122:0.95)$) node[above right=-1pt,font=\small] {$\boldsymbol{F}_{\mathrm{N}}$};
+  \draw[vec] (B) -- ++(1.05,0) node[above,font=\small] {$m\omega^2 R$};
+  \draw[vec] (B) -- ++(0,-0.95) node[right,font=\small] {$m\boldsymbol{g}$};
+
+  % Bead
+  \filldraw[fill=white,draw=black,thick] (B) circle (0.15);
+\end{tikzpicture}

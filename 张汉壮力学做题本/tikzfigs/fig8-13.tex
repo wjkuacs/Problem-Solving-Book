@@ -1,0 +1,35 @@
+\begin{tikzpicture}
+  % Water region
+  \fill[black!8] (-3.2,0) rectangle (0,2.2);
+  \foreach \y in {0.25,0.55,0.85,1.15,1.45,1.75,2.02} {
+    \draw[very thin,dash pattern=on 5pt off 3.5pt] (-3.15,\y) -- (-0.02,\y);
+  }
+  \draw[thin] (-3.2,2.2) -- (0,2.2);
+
+  % Pool floor
+  \draw[very thick] (-3.2,0) -- (0.14,0);
+
+  % Gate / door
+  \draw[thick,rounded corners=2pt] (0,0) rectangle (0.14,2.2);
+  % Hinge circle near bottom
+  \draw[thin,fill=white] (0.07,0.16) circle (2pt);
+
+  % Infinitesimal strip dx
+  \fill[black!75] (0,0.85) rectangle (0.14,1.03);
+
+  % Coordinate axis x
+  \draw[axis] (0.14,2.5) -- (0.14,-0.45) node[right,font=\small] {$x$};
+  \node[above right,font=\small] at (0.14,2.22) {$O$};
+
+  % Depth x dimension
+  \draw[thin] (0.14,2.2) -- (0.85,2.2);
+  \draw[thin] (0.14,0.94) -- (0.85,0.94);
+  \draw[<->,thin] (0.68,0.94) -- (0.68,2.2) node[midway,right,font=\small] {$x$};
+
+  % Strip thickness dx
+  \draw[thin] (0.14,1.03) -- (0.48,1.03);
+  \draw[thin] (0.14,0.85) -- (0.48,0.85);
+  \draw[->,thin] (0.36,1.32) -- (0.36,1.03);
+  \draw[->,thin] (0.36,0.56) -- (0.36,0.85);
+  \node[right,font=\small] at (0.38,0.66) {$\mathrm{d}x$};
+\end{tikzpicture}

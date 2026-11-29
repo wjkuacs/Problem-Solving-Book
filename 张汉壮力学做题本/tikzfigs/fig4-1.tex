@@ -1,0 +1,19 @@
+\begin{tikzpicture}
+  % Earth
+  \shade[ball color=black!35] (0,0) circle (0.82);
+  \node[above=2pt] at (0,0.82) {\small 地球};
+
+  % x-axis from Earth center through Moon
+  \draw[axis] (0,0) -- (6.0,0) node[below=2pt] {\small $x$};
+  \fill (0,0) circle (1.2pt);
+  \node[below left=1pt] at (0,0) {\small $O$};
+
+  % Center of mass C
+  \fill (2.3,0) circle (1.6pt);
+  \node[above=2pt] at (2.3,0) {\small $C$};
+  \node[below=3pt] at (2.3,0) {\small $r_C$};
+
+  % Moon
+  \shade[ball color=black!35] (4.4,0) circle (0.30);
+  \node[above=2pt] at (4.4,0.32) {\small 月球};
+\end{tikzpicture}

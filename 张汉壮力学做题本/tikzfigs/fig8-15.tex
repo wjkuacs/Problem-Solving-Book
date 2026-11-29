@@ -1,0 +1,47 @@
+\begin{tikzpicture}[scale=0.88]
+  % Pipe liquid fill
+  \begin{scope}
+    \clip (-2.5,0.80) -- (-1.3,0.80) .. controls (-0.90,0.80) and (-0.80,0.28) .. (-0.4,0.28) -- (0.9,0.28) .. controls (1.30,0.28) and (1.40,0.80) .. (1.8,0.80) -- (2.9,0.80) -- (2.9,-0.80) -- (1.8,-0.80) .. controls (1.40,-0.80) and (1.30,-0.28) .. (0.9,-0.28) -- (-0.4,-0.28) .. controls (-0.80,-0.28) and (-0.90,-0.80) .. (-1.3,-0.80) -- (-2.5,-0.80) -- cycle;
+    \fill[black!8] (-2.6,-0.85) rectangle (3.0,0.85);
+    \foreach \y in {-0.55,-0.28,0,0.28,0.55} {
+      \draw[very thin,dash pattern=on 4pt off 3pt] (-2.5,\y) -- (2.9,\y);
+    }
+  \end{scope}
+
+  % Suction tube liquid fill
+  \fill[black!8] (-0.18,-2.35) rectangle (0.04,-0.28);
+  \foreach \y in {-2.15,-1.85,-1.55,-1.25,-0.95,-0.65,-0.40} {
+    \draw[very thin] (-0.15,\y) -- (0.01,\y);
+  }
+
+  % Beaker liquid fill
+  \fill[black!8] (-1.25,-2.95) rectangle (1.35,-1.85);
+  \foreach \y in {-2.75,-2.50,-2.25,-2.02} {
+    \draw[very thin,dash pattern=on 4pt off 3pt] (-1.20,\y) -- (1.30,\y);
+  }
+  \draw[thin] (-1.25,-1.85) -- (1.35,-1.85);
+
+  % Pipe walls
+  \draw[thick] (-2.5,0.80) -- (-1.3,0.80) .. controls (-0.90,0.80) and (-0.80,0.28) .. (-0.4,0.28) -- (0.9,0.28) .. controls (1.30,0.28) and (1.40,0.80) .. (1.8,0.80) -- (2.9,0.80);
+  \draw[thick] (-2.5,-0.80) -- (-1.3,-0.80) .. controls (-0.90,-0.80) and (-0.80,-0.28) .. (-0.4,-0.28) -- (-0.18,-0.28) -- (-0.18,-2.35);
+  \draw[thick] (0.04,-2.35) -- (0.04,-0.28) -- (0.9,-0.28) .. controls (1.30,-0.28) and (1.40,-0.80) .. (1.8,-0.80) -- (2.9,-0.80);
+
+  % Cross-sections A and B
+  \draw[thick] (0.45,0) ellipse (0.09 and 0.28);
+  \node[above,font=\small] at (0.45,0.34) {$A$};
+  \node[below,font=\small] at (0.45,-0.34) {$S_A$};
+
+  \draw[thick] (2.25,0.80) arc (90:-90:0.20 and 0.80);
+  \draw[thin,dashed] (2.25,0.80) arc (90:270:0.20 and 0.80);
+  \node[above,font=\small] at (2.25,0.86) {$B$};
+  \node[below,font=\small] at (2.25,-0.86) {$S_B$};
+
+  % Beaker walls
+  \draw[thick] (-1.25,-1.25) -- (-1.25,-2.75) arc (180:270:0.20) -- (1.15,-2.95) arc (270:360:0.20) -- (1.35,-1.25);
+
+  % Pressure p0
+  \node[above,font=\small] at (0.72,-1.83) {$p_0$};
+
+  % Height h dimension
+  \draw[<->,thin] (-0.65,-1.85) -- (-0.65,-0.28) node[midway,left,font=\small] {$h$};
+\end{tikzpicture}

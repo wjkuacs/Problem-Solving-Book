@@ -1,0 +1,50 @@
+\begin{tikzpicture}[scale=1.0]
+  % Top bank (x-axis) and y-axis
+  \draw[axis] (-0.5,0) -- (4.8,0) node[below] {\small $x$};
+  \draw[axis] (0,-2.8) -- (0,0.9) node[left] {\small $y$};
+  \node[below left] at (0,0) {\small $O$};
+
+  % Bottom bank
+  \draw[thin] (-0.5,-2.3) -- (4.8,-2.3);
+
+  % Width l dimension
+  \draw[<->, thin] (-0.35,0) -- (-0.35,-2.3) node[midway, fill=white, inner sep=1pt] {\small $l$};
+
+  % Line connecting boats (0,0) and (2.8,-2.3)
+  \draw[thin] (0,0) -- (2.8,-2.3);
+  \draw[thin] (2.35,-2.3) arc (180:140:0.45);
+  \node at (2.15,-2.05) {\small $\alpha$};
+
+  % Boat 1 at (0,0)
+  \begin{scope}[shift={(0.2,0.06)}]
+    \draw[thick, fill=white] (-0.34,0.07) .. controls (-0.22,-0.05) and (0.22,-0.05) .. (0.34,0.07)
+      .. controls (0.16,0.02) and (-0.16,0.02) .. (-0.34,0.07) -- cycle;
+    \draw[thick] (-0.07,0.05) -- (-0.07,0.48) -- (0.14,0.09) -- cycle;
+  \end{scope}
+
+  % Boat 2 at (2.8,-2.3)
+  \begin{scope}[shift={(3.0,-2.24)}]
+    \draw[thick, fill=white] (-0.34,0.07) .. controls (-0.22,-0.05) and (0.22,-0.05) .. (0.34,0.07)
+      .. controls (0.16,0.02) and (-0.16,0.02) .. (-0.34,0.07) -- cycle;
+    \draw[thick] (-0.07,0.05) -- (-0.07,0.48) -- (0.14,0.09) -- cycle;
+  \end{scope}
+
+  % Meeting point on dashed line: (4.4, -1.6)
+  \coordinate (M) at (4.4,-1.6);
+  \draw[dashedaux] (0,0) -- (M) -- (2.8,-2.3);
+
+  % Velocity vectors for Boat 1: u1 + v along (0,0)->(M)
+  \draw[vec] (0,0) -- (0.95,-0.55) node[midway, below left] {\small $\boldsymbol{u}_1$};
+  \draw[vec] (0.95,-0.55) -- (1.51,-0.55) node[above right] {\small $\boldsymbol{v}$};
+
+  % Velocity vectors for Boat 2: u2 + v along (2.8,-2.3)->(M)
+  \draw[vec] (3.0,-2.3) -- (3.45,-1.6) node[midway, left] {\small $\boldsymbol{u}_2$};
+  \draw[vec] (3.45,-1.6) -- (M) node[right] {\small $\boldsymbol{v}$};
+
+  % Angles theta1 and theta2
+  \draw[thin] (0.75,0) arc (0:-20:0.75);
+  \node at (0.98,-0.18) {\small $\theta_1$};
+
+  \draw[thin] (3.45,-2.3) arc (0:24:0.65);
+  \node at (3.72,-2.1) {\small $\theta_2$};
+\end{tikzpicture}

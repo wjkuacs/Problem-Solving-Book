@@ -1,0 +1,37 @@
+\begin{tikzpicture}[scale=0.88]
+  % Beaker liquid fill
+  \fill[black!8] (-1.3,0) rectangle (1.3,1.25);
+  \foreach \y in {0.22,0.48,0.74,1.00} {
+    \draw[very thin,dash pattern=on 4pt off 3pt] (-1.24,\y) -- (1.24,\y);
+  }
+  \draw[thin] (-1.3,1.25) -- (1.3,1.25);
+
+  % Liquid risen inside vertical tube
+  \fill[black!12] (-0.12,0.40) rectangle (0.12,2.15);
+  \foreach \y in {0.55,0.80,1.05,1.30,1.55,1.80,2.02} {
+    \draw[very thin] (-0.10,\y) -- (0.10,\y);
+  }
+  \draw[thin] (-0.12,2.15) -- (0.12,2.15);
+
+  % Vertical + horizontal tube walls
+  \draw[thick] (-0.12,0.40) -- (-0.12,3.45) -- (2.55,3.45) -- (2.55,2.62) -- (0.12,2.62) -- (0.12,0.40);
+
+  % Beaker walls
+  \draw[thick] (-1.3,1.75) -- (-1.3,0.20) arc (180:270:0.20) -- (1.1,0) arc (270:360:0.20) -- (1.3,1.75);
+
+  % Rotation axis and omega arrow
+  \draw[axis] (-0.12,3.45) -- (-0.12,4.25);
+  \draw[vec] (-0.42,3.78) arc (200:340:0.32 and 0.12) node[right,font=\small] {$\boldsymbol{\omega}$};
+
+  % Density labels
+  \node[font=\small,fill=black!8,inner sep=1.5pt] at (0.72,0.68) {$\rho_{\mathrm{f}}$};
+  \node[font=\small] at (0.85,2.95) {$\rho_{\mathrm{a}}$};
+
+  % Height h dimension
+  \draw[thin] (-0.12,2.15) -- (-0.85,2.15);
+  \draw[<->,thin] (-0.65,1.25) -- (-0.65,2.15) node[midway,left,font=\small] {$h$};
+
+  % Length L dimension
+  \draw[thin] (2.55,2.62) -- (2.55,2.15);
+  \draw[<->,thin] (0.12,2.30) -- (2.55,2.30) node[midway,below,font=\small] {$L$};
+\end{tikzpicture}

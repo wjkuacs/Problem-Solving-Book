@@ -1,0 +1,34 @@
+\begin{tikzpicture}
+  \def\R{1.65}
+  \def\dr{0.1}
+  \def\ang{142}
+  % Axes
+  \draw[axis] (-2.2,0) -- (2.6,0) node[below] {\small $z$};
+  \draw[axis] (0,-0.6) -- (0,2.4) node[left] {\small $y$};
+  \node[below left=1pt] at (0,0) {\small $O$};
+
+  % Semicircular tube
+  \draw[thick] ({\R-\dr},0) arc (0:180:{\R-\dr});
+  \draw[thick] ({\R+\dr},0) arc (0:180:{\R+\dr});
+  \draw[thick] ({-\R-\dr},0) -- ({-\R+\dr},0);
+  \draw[thick] ({\R-\dr},0) -- ({\R+\dr},0);
+
+  % Chain inside tube from angle 0 to \ang, and hanging down to y = -1.45
+  \foreach \a in {4,11,...,137} {
+    \draw[thick,fill=white] (\a:\R) circle (2pt);
+    \fill (\a:\R) circle (0.6pt);
+  }
+  \foreach \y in {-0.08,-0.25,...,-1.44} {
+    \draw[thick,fill=white] (\R,\y) circle (2pt);
+    \fill (\R,\y) circle (0.6pt);
+  }
+
+  % Radius arrow to end of chain and angle theta
+  \draw[->] (0,0) -- ({\ang}:{\R-\dr});
+  \draw (0.45,0) arc (0:\ang:0.45);
+  \node at (0.28,0.48) {\small $\theta$};
+
+  % Dimension x on the right
+  \draw[thin] (\R,-1.44) -- (\R+0.5,-1.44);
+  \draw[<->] (\R+0.35,0) -- (\R+0.35,-1.44) node[midway,right=1pt] {\small $x$};
+\end{tikzpicture}

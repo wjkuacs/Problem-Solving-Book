@@ -1,0 +1,32 @@
+\begin{tikzpicture}[scale=1]
+  % Ground
+  \fill[ground] (-2.3,-0.22) rectangle (2.3,0);
+  \draw[thick] (-2.3,0) -- (2.3,0);
+
+  % Left mountain peak
+  \fill[black!25] (-2.05,0) .. controls (-1.85,0.6) and (-1.75,1.2) .. (-1.6,1.75)
+                 .. controls (-1.45,1.2) and (-1.35,0.6) .. (-1.15,0) -- cycle;
+  \draw[thick] (-2.05,0) .. controls (-1.85,0.6) and (-1.75,1.2) .. (-1.6,1.75)
+               .. controls (-1.45,1.2) and (-1.35,0.6) .. (-1.15,0);
+
+  % Right mountain peak
+  \fill[black!25] (1.15,0) .. controls (1.35,0.6) and (1.45,1.2) .. (1.6,1.75)
+                 .. controls (1.75,1.2) and (1.85,0.6) .. (2.05,0) -- cycle;
+  \draw[thick] (1.15,0) .. controls (1.35,0.6) and (1.45,1.2) .. (1.6,1.75)
+               .. controls (1.75,1.2) and (1.85,0.6) .. (2.05,0);
+
+  % Hanging rope
+  \draw[thick] (-1.6,1.75) .. controls (-0.7,1.25) and (0.7,1.25) .. (1.6,1.75);
+  \node[above,font=\small] at (0,1.4) {$m$};
+
+  % Vertical dashed lines and tangent extensions with angle theta
+  \draw[dashedaux] (-1.6,1.75) -- (-1.6,2.4);
+  \draw[dashedaux] (-1.6,1.75) -- (-2.25,2.22);
+  \draw[thin] (-1.6,1.75) ++(90:0.42) arc (90:144:0.42);
+  \node[font=\small] at (-1.84,2.28) {$\theta$};
+
+  \draw[dashedaux] (1.6,1.75) -- (1.6,2.4);
+  \draw[dashedaux] (1.6,1.75) -- (2.25,2.22);
+  \draw[thin] (1.6,1.75) ++(90:0.42) arc (90:36:0.42);
+  \node[font=\small] at (1.84,2.28) {$\theta$};
+\end{tikzpicture}

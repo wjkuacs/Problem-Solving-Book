@@ -1,0 +1,20 @@
+\begin{tikzpicture}
+  % Wall and floor
+  \fill[ground] (-0.28,-0.28) rectangle (0,2.1);
+  \fill[ground] (0,-0.28) rectangle (5.8,0);
+  \draw[thick] (0,2.1) -- (0,0) -- (5.8,0);
+
+  % Block m1
+  \draw[thick] (0.02,0) rectangle (0.98,0.92);
+  \node at (0.50,0.46) {\small $m_1$};
+
+  % Spring
+  \draw[thick] (0.98,0.46) -- (1.28,0.46);
+  \draw[thick,spring] (1.28,0.46) -- (3.42,0.46);
+  \draw[thick] (3.42,0.46) -- (3.72,0.46);
+  \node[above=5pt] at (2.35,0.55) {\small $k$};
+
+  % Block m2
+  \draw[thick] (3.72,0) rectangle (4.88,1.02);
+  \node at (4.30,0.51) {\small $m_2$};
+\end{tikzpicture}

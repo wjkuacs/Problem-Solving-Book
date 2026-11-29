@@ -1,0 +1,26 @@
+\begin{tikzpicture}[scale=0.9]
+  \def\th{30}
+  % Ground
+  \draw[thick] (-0.8,0) -- (4.8,0);
+  \fill[ground] (-0.8,-0.25) rectangle (4.8,0);
+
+  % Wedge m0
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (4.0,0);
+  \coordinate (C) at (0,{4.0*tan(\th)});
+  \draw[thick, fill=white] (A) -- (B) -- (C) -- cycle;
+  \node[font=\small] at (1.45,0.65) {$m_0$};
+
+  % Angle theta
+  \draw (3.2,0) arc (180:{180-\th}:0.8);
+  \node[font=\footnotesize] at (2.95,0.24) {$\theta$};
+
+  % Block m on slope
+  \begin{scope}[shift={(1.9,{2.1*tan(\th)})}, rotate=-\th]
+    \draw[thick, fill=white] (-0.5,0) rectangle (0.5,0.55);
+    \node[font=\small] at (0,0.275) {$m$};
+  \end{scope}
+
+  % Horizontal force F
+  \draw[vec] (-1.2,1.15) -- (0,1.15) node[midway, above, font=\small] {$\boldsymbol{F}$};
+\end{tikzpicture}

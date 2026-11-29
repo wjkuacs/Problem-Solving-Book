@@ -1,0 +1,19 @@
+\begin{tikzpicture}[scale=1]
+  % Vertical hollow cylinder
+  \draw[thick] (-0.25,-1.5) -- (-0.25,1.5);
+  \draw[thick] (0.25,-1.5) -- (0.25,1.5);
+  \draw[thick] (-0.25,-1.5) arc (180:360:0.25 and 0.08);
+  \draw[thick] (0,1.5) ellipse (0.25 and 0.08);
+  \draw[thin] (0,1.5) ellipse (0.16 and 0.05);
+
+  % Coiled rope turns (front arcs)
+  \foreach \y in {-0.8,-0.6,-0.4,-0.2,0.0,0.2,0.4,0.6,0.8} {
+    \draw[thin] (-0.30,\y+0.04) .. controls (-0.30,\y-0.06) and (0.30,\y-0.06) .. (0.30,\y+0.04);
+    \draw[thin] (-0.25,\y+0.08) .. controls (-0.31,\y+0.06) and (-0.31,\y+0.05) .. (-0.30,\y+0.04);
+    \draw[thin] (0.25,\y+0.08) .. controls (0.31,\y+0.06) and (0.31,\y+0.05) .. (0.30,\y+0.04);
+  }
+
+  % Pulling forces F and F_T
+  \draw[vec] (-0.15,0.82) -- (1.45,0.82) node[above left,font=\small] {$F$};
+  \draw[vec] (0.15,-0.83) -- (-1.45,-0.83) node[above right,font=\small] {$F_{\mathrm{T}}$};
+\end{tikzpicture}

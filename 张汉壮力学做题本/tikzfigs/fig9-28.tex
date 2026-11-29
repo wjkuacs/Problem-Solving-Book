@@ -1,0 +1,32 @@
+\begin{tikzpicture}[>=Stealth]
+  % x-axis
+  \draw[axis] (-0.95,2.5) -- (1.85,2.5) node[below,font=\small] {$x$};
+
+  % Origin O and suspension point x2
+  \fill (-0.45,2.5) circle (1.5pt) node[above=2pt,font=\small] {$O$};
+  \coordinate (P) at (0.35,2.5);
+  \node[above=2pt,font=\small] at (P) {$x_2$};
+
+  % Vertical dashed line
+  \draw[dashedaux] (P) -- (0.35,-0.15);
+
+  % String and bob
+  \coordinate (B) at (-0.75,0.15);
+  \draw[thin] (P) -- (B);
+
+  % Angle theta
+  \coordinate (V) at (0.35,1.2);
+  \pic[draw,thin,angle radius=0.7cm,angle eccentricity=1.35,font=\footnotesize,"$\theta$"] {angle=B--P--V};
+
+  % Force F decomposition dashed box
+  \coordinate (Ftip) at ($(P)!0.42!(B)$);
+  \draw[dashedaux] (B) -| (Ftip) -| (B);
+  \node[above=1pt,font=\small] at ($(B |- Ftip)!0.5!(Ftip)$) {$x_1$};
+
+  % Force vectors
+  \draw[vec] (B) -- (Ftip) node[right=1pt,font=\small] {$\boldsymbol{F}$};
+  \draw[vec] (B) -- ++(0,-0.95) node[right,font=\small] {$m_1\boldsymbol{g}$};
+
+  % Bob
+  \filldraw[fill=white,draw=black,thick] (B) circle (0.15);
+\end{tikzpicture}

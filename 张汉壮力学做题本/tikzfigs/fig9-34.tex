@@ -1,0 +1,28 @@
+\begin{tikzpicture}[>=Stealth]
+  % Axes: omega in [32, 48] -> x = (w - 32)*0.28; P in [0, 115] -> y = P*0.022
+  \draw[axis] (0,0) -- (4.8,0) node[above left,font=\small] {$\omega/(\mathrm{rad\cdot s^{-1}})$};
+  \draw[axis] (0,0) -- (0,2.75) node[left,font=\small] {$\bar{P}/\mathrm{W}$};
+
+  % Y-axis ticks
+  \node[below left,font=\footnotesize] at (0,0) {$0$};
+  \foreach \p in {20,40,60,80,100} {
+    \draw[thin] (0,{\p*0.022}) -- (0.08,{\p*0.022});
+    \node[left,font=\footnotesize] at (0,{\p*0.022}) {$\p$};
+  }
+
+  % X-axis ticks
+  \foreach \w in {36,38,40,42,44} {
+    \draw[thin] ({(\w-32)*0.28},0) -- ({(\w-32)*0.28},0.08);
+    \node[below,font=\footnotesize] at ({(\w-32)*0.28},0) {$\w$};
+  }
+
+  % Resonance curve: P(w) = 100 / (1 + ((w-40)/2.35)^2)
+  \draw[thick,smooth,samples=120,domain=33.5:46.5]
+    plot ({(\x-32)*0.28}, {2.2 / (1 + ((\x-40)/2.35)^2)});
+
+  % Dashed lines for peak (40, 100) and half-power points (37.65, 50) & (42.35, 50)
+  \draw[dashedaux] (0,2.2) -- ({(40-32)*0.28},2.2) -- ({(40-32)*0.28},0);
+  \draw[dashedaux] (0,1.1) -- ({(42.35-32)*0.28},1.1);
+  \draw[dashedaux] ({(37.65-32)*0.28},1.1) -- ({(37.65-32)*0.28},0);
+  \draw[dashedaux] ({(42.35-32)*0.28},1.1) -- ({(42.35-32)*0.28},0);
+\end{tikzpicture}

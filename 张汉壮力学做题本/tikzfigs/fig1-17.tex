@@ -1,0 +1,21 @@
+\begin{tikzpicture}[scale=1.0]
+  % Base and vertical wall
+  \draw[thick] (0,0) -- (3.2,0) -- (3.2,3.4);
+
+  % Lowest incline
+  \draw[thick] (0,0) -- (3.2,1.25);
+
+  % Higher dashed inclines
+  \draw[dashedaux, thick] (0,0) -- (3.2,2.4);
+  \draw[dashedaux, thick] (0,0) -- (3.2,3.25);
+
+  % Angle theta
+  \draw[thin] (0.75,0) arc (0:21.3:0.75);
+  \node at (0.98,0.22) {\small $\theta$};
+
+  % Block on lowest incline
+  \begin{scope}[shift={(2.1,0.82)}, rotate=21.3]
+    \filldraw[fill=black!20, thick] (0,0) rectangle (0.65,0.52);
+    \draw[vec] (-0.05,0.26) -- (-0.65,0.26);
+  \end{scope}
+\end{tikzpicture}

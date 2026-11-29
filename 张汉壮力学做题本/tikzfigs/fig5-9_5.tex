@@ -1,0 +1,25 @@
+\begin{tikzpicture}
+  \def\a{1.05}
+  % Axes
+  \draw[axis] (-2.1,0) -- (2.2,0) node[below] {\small $x$};
+  \draw[axis] (0,-0.7) -- (0,3.8) node[left] {\small $y$};
+
+  % Fixed masses m0 at A and B
+  \draw[thick,fill=white] (-\a,0) circle (5pt);
+  \node[above=6pt] at (-\a,0) {\small $m_0$};
+  \node[below=6pt] at (-\a,0) {\small $A(-a,0)$};
+
+  \draw[thick,fill=white] (\a,0) circle (5pt);
+  \node[above=6pt] at (\a,0) {\small $m_0$};
+  \node[below=6pt] at (\a,0) {\small $B(a,0)$};
+
+  % Particle m at O
+  \fill (0,0) circle (4pt);
+  \node[above right=2pt] at (0,0) {\small $O$};
+  \node[below right=2pt] at (0,0) {\small $m$};
+
+  % Initial position at y = 3a
+  \draw[dashedaux,fill=white] (0,3*\a) circle (4pt);
+  \node[right=4pt] at (0,3*\a) {\small $3a$};
+  \draw[->] (0.28,2.85) -- (0.28,2.0);
+\end{tikzpicture}

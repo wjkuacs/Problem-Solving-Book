@@ -1,0 +1,47 @@
+\begin{tikzpicture}[scale=0.9]
+  % Left: initial state
+  \draw[thick] (-0.11,1.1) -- (-0.11,-2.2) (0.11,1.1) -- (0.11,-2.2);
+  \draw[thick,fill=white] (0,1.2) circle (0.15);
+  \draw[thick,fill=white] (0,-1.2) circle (0.15);
+  \draw[thick,fill=white] (0,-2.4) circle (0.15);
+  \fill (0,0) circle (1.5pt) node[left=3pt] {\small $O$};
+  \node[above=2pt] at (0,1.35) {\small $m_0$};
+  \node[above right,inner sep=1pt] at (0.12,-1.08) {\small $m_0$};
+  \node[above right,inner sep=1pt] at (0.12,-2.28) {\small $m_0$};
+
+  % Bullet m and v0
+  \draw[thick] (-1.35,-1.2) circle (0.1);
+  \node[left=2pt] at (-1.45,-1.2) {\small $m$};
+  \draw[vec] (-1.15,-1.2) -- (-0.4,-1.2) node[midway,above] {\small $\boldsymbol{v}_0$};
+
+  % Dimensions l
+  \draw[thin] (0.15,1.2) -- (0.95,1.2);
+  \draw[thin] (0.15,0) -- (0.95,0);
+  \draw[thin] (0.15,-1.2) -- (0.95,-1.2);
+  \draw[thin] (0.15,-2.4) -- (0.95,-2.4);
+  \draw[<->] (0.75,1.2) -- (0.75,0) node[midway,right] {\small $l$};
+  \draw[<->] (0.75,0) -- (0.75,-1.2) node[midway,right] {\small $l$};
+  \draw[<->] (0.75,-1.2) -- (0.75,-2.4) node[midway,right] {\small $l$};
+
+  % Right: swinging state
+  \begin{scope}[shift={(2.6,0)}]
+    \draw[dashed,thick] (-0.11,1.1) -- (-0.11,-2.2) (0.11,1.1) -- (0.11,-2.2);
+    \draw[dashed,thick,fill=white] (0,1.2) circle (0.15);
+    \draw[dashed,thick,fill=white] (0,-1.2) circle (0.15);
+    \draw[dashed,thick,fill=white] (0,-2.4) circle (0.15);
+    \node[above=2pt] at (0,1.35) {\small $m_0$};
+    \draw[axis] (0,-2.55) -- (0,-3.1) node[right] {\small $x$};
+
+    \begin{scope}[rotate=30]
+      \draw[thick,fill=white] (-0.11,1.1) -- (-0.11,-2.2) (0.11,1.1) -- (0.11,-2.2);
+      \draw[thick,fill=white] (0,1.2) circle (0.15);
+      \draw[thick,fill=white] (0,-1.2) circle (0.15);
+      \draw[thick,fill=white] (0,-2.4) circle (0.15);
+      \fill (0,0) circle (1.5pt);
+      \fill (0,-0.6) circle (1.5pt) node[above right,inner sep=1pt] {\small $x_C$};
+    \end{scope}
+    \node[left=3pt] at (-0.1,0) {\small $O$};
+    \draw (0,-0.95) arc (-90:-60:0.95);
+    \node at (0.3,-1.15) {\small $\theta$};
+  \end{scope}
+\end{tikzpicture}

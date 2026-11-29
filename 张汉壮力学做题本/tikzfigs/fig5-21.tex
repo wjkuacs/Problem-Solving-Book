@@ -1,0 +1,32 @@
+\begin{tikzpicture}
+  \def\R{1.15}
+  % Base line and inclined ramp
+  \draw[thick] (-0.2,0) -- (5.8,0);
+  \draw[thick] (0,0) -- (0,1.65) -- (4.3,0);
+
+  % Height h dimension
+  \draw[thin] (-0.38,1.65) -- (0,1.65);
+  \draw[thin] (-0.38,0) -- (0,0);
+  \draw[<->] (-0.24,0) -- (-0.24,1.65) node[midway,left=1pt] {\small $h$};
+  \node[above=2pt] at (0,1.65) {\small $A$};
+
+  % Ball m near top of ramp
+  \draw[thick,fill=white] (0.48,1.66) circle (4.5pt);
+  \node[above=5pt] at (0.48,1.66) {\small $m$};
+
+  % Circular loop centered at (4.5, R)
+  \coordinate (O) at (4.5,\R);
+  \draw[thick] (O) circle (\R);
+  \fill (O) circle (1.4pt);
+
+  % Ball m0 at bottom B
+  \draw[thick,fill=white] (4.5,0.16) circle (4.5pt);
+  \node[above=5pt] at (4.5,0.16) {\small $m_0$};
+  \node[below=2pt] at (4.5,0) {\small $B$};
+
+  % Radius R and height h0 on the right
+  \coordinate (P) at ($(O)+(32:\R)$);
+  \draw[thick] (O) -- (P) node[midway,above left=-1pt] {\small $R$};
+  \draw[thin] (P) -- (5.95,{ \R + \R*sin(32) });
+  \draw[<->] (5.8,0) -- (5.8,{ \R + \R*sin(32) }) node[midway,right=1pt] {\small $h_0$};
+\end{tikzpicture}

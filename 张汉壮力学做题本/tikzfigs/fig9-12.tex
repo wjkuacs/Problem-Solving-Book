@@ -1,0 +1,19 @@
+\begin{tikzpicture}[>=Stealth]
+  \def\S{0.58}
+  % Frame
+  \draw[thick] (-3*\S,-3*\S) rectangle (3*\S,3*\S);
+
+  % Ticks and labels
+  \foreach \k in {-3,-2,-1,0,1,2,3} {
+    \draw[thin] (\k*\S,-3*\S) -- (\k*\S,-3*\S+0.09);
+    \draw[thin] (\k*\S,3*\S) -- (\k*\S,3*\S-0.09);
+    \draw[thin] (-3*\S,\k*\S) -- (-3*\S+0.09,\k*\S);
+    \draw[thin] (3*\S,\k*\S) -- (3*\S-0.09,\k*\S);
+    \node[below,font=\footnotesize] at (\k*\S,-3*\S) {$\k$};
+    \node[left,font=\footnotesize] at (-3*\S,\k*\S) {$\k$};
+  }
+
+  % Lissajous curve: x = 3 cos(2pi t), y = 3 cos(4pi t + pi/3)
+  \draw[thick,smooth,samples=160,domain=0:360]
+    plot ({3*\S*cos(\x)}, {3*\S*cos(2*\x+60)});
+\end{tikzpicture}

@@ -1,0 +1,22 @@
+\begin{tikzpicture}[scale=0.9]
+  % Liquid waves (dashed wavy lines)
+  \foreach \y in {-0.4, -0.2, 0.0, 0.2, ..., 3.2} {
+    \draw[dashed, thin, decorate, decoration={snake, amplitude=0.7pt, segment length=7pt}] (-1.2,\y) -- (3.8,\y);
+  }
+
+  % Iron box (white background to mask waves inside)
+  \draw[thick, fill=white] (0,0) rectangle (2.6,2.8);
+
+  % Pulley and mount
+  \draw[thick] (1.3,2.8) -- (1.3,2.2);
+  \draw[thick, fill=white] (1.3,2.2) circle (0.38);
+  \draw[thick] (1.3,2.2) -- (1.3,2.58);
+
+  % Strings and masses
+  \draw[thick] (0.92,2.2) -- (0.92,0.75);
+  \draw[thick] (1.68,2.2) -- (1.68,1.25);
+  \draw[thick, fill=white] (0.60,0.25) rectangle (1.24,0.75);
+  \node[font=\footnotesize] at (0.92,0.50) {$m_1$};
+  \draw[thick, fill=white] (1.36,0.75) rectangle (2.00,1.25);
+  \node[font=\footnotesize] at (1.68,1.00) {$m_2$};
+\end{tikzpicture}

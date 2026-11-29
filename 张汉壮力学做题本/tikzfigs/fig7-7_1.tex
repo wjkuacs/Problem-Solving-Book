@@ -1,0 +1,17 @@
+\begin{tikzpicture}[scale=1.0]
+  % Disk
+  \draw[thick] (1.8,0) circle (1.1);
+  \fill (1.8,0) circle (1.5pt);
+  \node at (1.8,-0.55) {\small $m_0$};
+  \draw[->] (1.8,0) -- ++(38:1.1) node[midway,above left,inner sep=1pt] {\small $R$};
+
+  % Trajectory line
+  \draw[thin] (-1.2,1.1) -- (1.8,1.1);
+
+  % Bullet
+  \draw[thick,fill=white] (-1.9,1.03) -- (-1.45,1.03) .. controls (-1.3,1.05) and (-1.22,1.1) .. (-1.22,1.1) .. controls (-1.22,1.1) and (-1.3,1.15) .. (-1.45,1.17) -- (-1.9,1.17) -- cycle;
+  \node[above=2pt] at (-1.55,1.17) {\small $m$};
+
+  % Velocity v0
+  \draw[vec] (-1.2,1.1) -- (-0.45,1.1) node[midway,above] {\small $\boldsymbol{v}_0$};
+\end{tikzpicture}

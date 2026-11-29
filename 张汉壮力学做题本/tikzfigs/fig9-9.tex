@@ -1,0 +1,27 @@
+\begin{tikzpicture}[>=Stealth]
+  \def\R{1.55}
+  \def\h{0.14}
+
+  % Shaded sphere
+  \fill[black!22] (0,0) circle (\R);
+
+  % Tunnel (clipped to circle)
+  \begin{scope}
+    \clip (0,0) circle (\R);
+    \fill[white] (-\R,-\h) rectangle (\R,\h);
+    \draw[thick] (-\R,\h) -- (\R,\h);
+    \draw[thick] (-\R,-\h) -- (\R,-\h);
+  \end{scope}
+
+  % Outer circle boundary
+  \draw[thick] (0,0) circle (\R);
+
+  % Inner dashed circle
+  \def\r{0.9}
+  \draw[thick,dashed] (0,0) circle (\r);
+
+  % Particle and r vector
+  \fill (\r,0) circle (2pt);
+  \draw[->,thin] (0,0) -- (\r-0.05,0);
+  \node[below=2pt,font=\small] at (0.55*\r,-\h) {$r$};
+\end{tikzpicture}

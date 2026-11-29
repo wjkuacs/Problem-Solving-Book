@@ -1,0 +1,17 @@
+\begin{tikzpicture}
+  % Ground
+  \fill[ground] (0,-0.25) rectangle (5.6,0);
+  \draw[thick] (0,0) -- (5.6,0);
+
+  % Block m1
+  \draw[thick,fill=white] (0.35,0) rectangle (1.3,0.9);
+  \node at (0.825,0.45) {\small $m_1$};
+
+  % Plate and spring attached to m2
+  \draw[thick] (2.65,0) -- (2.65,0.95);
+  \draw[spring] (2.65,0.45) -- (4.15,0.45);
+
+  % Block m2
+  \draw[thick,fill=white] (4.15,0) rectangle (5.2,0.95);
+  \node at (4.675,0.475) {\small $m_2$};
+\end{tikzpicture}

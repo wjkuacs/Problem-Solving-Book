@@ -1,0 +1,25 @@
+\begin{tikzpicture}[scale=0.95]
+  % Left wheel
+  \draw[thick] (0,0) circle (0.95);
+  \fill (0,0) circle (1.5pt);
+  \node at (0,-0.48) {\small $m_1$};
+  \draw[->] (0,0) -- ++(35:0.95) node[midway,above left,inner sep=1pt] {\small $R_1$};
+  \draw[->,thick] (1.15,0.45) arc (20:-25:1.2);
+  \node[right] at (1.22,0) {\small $M$};
+
+  % Right wheel
+  \draw[thick] (3.8,0) circle (0.58);
+  \fill (3.8,0) circle (1.5pt);
+  \node at (3.8,-0.32) {\small $m_2$};
+  \draw[->] (3.8,0) -- ++(32:0.58) node[midway,above left,inner sep=1pt] {\small $R_2$};
+
+  % Belt tangents (angle ~ asin((0.95-0.58)/3.8) = 5.6 deg)
+  \draw[thick] (84.4:0.95) -- ($(3.8,0)+(84.4:0.58)$);
+  \draw[thick] (-84.4:0.95) -- ($(3.8,0)+(-84.4:0.58)$);
+
+  % Belt tension arrows
+  \draw[->,thick] (0.9,0.86) -- (1.5,0.80) node[above,midway] {\small $F_1$};
+  \draw[->,thick] (3.1,0.65) -- (2.5,0.71) node[above,midway] {\small $F_1$};
+  \draw[->,thick] (0.9,-0.86) -- (1.5,-0.80) node[below,midway] {\small $F_2$};
+  \draw[->,thick] (3.1,-0.65) -- (2.5,-0.71) node[below,midway] {\small $F_2$};
+\end{tikzpicture}

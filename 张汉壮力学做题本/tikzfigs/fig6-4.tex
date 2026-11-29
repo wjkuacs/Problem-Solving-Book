@@ -1,0 +1,46 @@
+\begin{tikzpicture}[scale=1.0]
+  % Ceiling
+  \fill[ground] (-1.6,1.6) rectangle (1.6,1.85);
+  \draw[thick] (-1.6,1.6) -- (1.6,1.6);
+
+  % Support bracket
+  \draw[thick] (-0.9,1.6) -- (-0.25,0.05) arc[start angle=180,end angle=360,radius=0.25] -- (0.9,1.6);
+
+  % Pulley
+  \draw[thick] (0,0) circle (0.75);
+  \draw[thick,fill=white] (0,0) circle (0.1);
+  \node[above] at (0,0.14) {\small $O$};
+
+  % Horizontal dashed line through O
+  \draw[dashedaux] (-1.45,0) -- (1.45,0);
+
+  % Ropes
+  \draw[thick] (-0.75,0) -- (-0.75,-3.0);
+  \draw[thick] (0.75,0) -- (0.75,-2.2);
+
+  % Left climber (m1)
+  \begin{scope}[shift={(-0.75,-2.25)}]
+    \draw[thick,fill=white] (-0.22,0.22) circle (0.08); % head
+    \draw[thick] (-0.18,0.14) .. controls (-0.32,0.0) and (-0.32,-0.12) .. (-0.22,-0.25); % torso
+    \draw[thick] (-0.20,0.08) -- (0,0.22); % upper arm
+    \draw[thick] (-0.23,0.0) -- (0,0.12); % lower arm
+    \draw[thick] (-0.22,-0.25) -- (-0.08,-0.32) -- (0,-0.48); % leg 1
+    \draw[thick] (-0.22,-0.25) -- (-0.32,-0.35) -- (-0.26,-0.52); % leg 2
+    \node[left] at (-0.35,-0.15) {\small $m_1$};
+  \end{scope}
+
+  % Right climber (m2)
+  \begin{scope}[shift={(0.75,-1.45)}]
+    \draw[thick,fill=white] (-0.22,0.22) circle (0.08); % head
+    \draw[thick] (-0.18,0.14) .. controls (-0.32,0.0) and (-0.32,-0.12) .. (-0.22,-0.25); % torso
+    \draw[thick] (-0.20,0.08) -- (0,0.22); % upper arm
+    \draw[thick] (-0.23,0.0) -- (0,0.12); % lower arm
+    \draw[thick] (-0.22,-0.25) -- (-0.08,-0.32) -- (0,-0.48); % leg 1
+    \draw[thick] (-0.22,-0.25) -- (-0.32,-0.35) -- (-0.26,-0.52); % leg 2
+    \node[left] at (-0.35,-0.15) {\small $m_2$};
+  \end{scope}
+
+  % Height labels
+  \node[left] at (-0.82,-1.05) {\small $h_1$};
+  \node[right] at (0.82,-0.75) {\small $h_2$};
+\end{tikzpicture}

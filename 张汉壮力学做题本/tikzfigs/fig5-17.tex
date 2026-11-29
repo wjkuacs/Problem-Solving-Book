@@ -1,0 +1,33 @@
+\begin{tikzpicture}
+  % Incline and horizontal ground
+  \draw[thick] (0,2.2) -- (3.5,0) -- (6.0,0);
+  \draw[thin] (0,0) -- (3.5,0);
+  \draw[thin] (0,0) -- (0,2.2);
+
+  % Hatching under incline and ground
+  \fill[ground] (0,2.2) -- (3.5,0) -- (3.3,-0.15) -- (-0.1,2.05) -- cycle;
+  \fill[ground] (3.3,-0.22) rectangle (6.0,0);
+
+  % Angle theta
+  \draw (2.75,0) arc (180:147.8:0.75) node[midway,left=1pt] {\small $\theta$};
+
+  % Block m at top of incline
+  \begin{scope}[shift={(0.22,2.06)},rotate=-32.15]
+    \draw[thick,fill=white] (0,0) rectangle (0.65,0.55);
+    \node at (0.325,0.275) {\small $m$};
+  \end{scope}
+
+  % Block m at rest on ground
+  \draw[thick,fill=white] (4.9,0) rectangle (5.55,0.55);
+  \node at (5.225,0.275) {\small $m$};
+
+  % Height h dimension
+  \draw[dashedaux] (-0.35,2.2) -- (0,2.2);
+  \draw[dashedaux] (-0.35,0) -- (0,0);
+  \draw[<->] (-0.22,0) -- (-0.22,2.2) node[midway,left=1pt] {\small $h$};
+
+  % Distance s dimension
+  \draw[thin] (0,0) -- (0,-0.45);
+  \draw[thin] (4.9,0) -- (4.9,-0.45);
+  \draw[<->] (0,-0.32) -- (4.9,-0.32) node[midway,below=1pt] {\small $s$};
+\end{tikzpicture}

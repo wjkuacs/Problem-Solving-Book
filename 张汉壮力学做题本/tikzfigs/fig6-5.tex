@@ -1,0 +1,22 @@
+\begin{tikzpicture}[scale=1.0]
+  % Vertical string and x-axis
+  \draw[thick] (0,2.8) -- (0,0.5);
+  \draw[axis] (0,0.5) -- (0,0) node[right] {\small $x$};
+
+  % m1 at O
+  \fill (0,2.8) circle (2.5pt);
+  \node[left=3pt] at (0,2.8) {\small $m_1$};
+  \node[below right=1pt] at (0.04,2.78) {\small $O$};
+  \draw[vec] (0,2.8) -- (1.35,2.8);
+  \node[above] at (0.85,2.82) {\small $\boldsymbol{v}_1$};
+
+  % Center of mass x_C
+  \fill (0,1.95) circle (1.6pt);
+  \node[left=3pt] at (0,1.95) {\small $x_C$};
+
+  % m2
+  \fill (0,0.5) circle (2.5pt);
+  \node[left=3pt] at (0,0.5) {\small $m_2$};
+  \draw[vec] (0,0.5) -- (1.05,0.5);
+  \node[above] at (0.75,0.52) {\small $\boldsymbol{v}_2$};
+\end{tikzpicture}

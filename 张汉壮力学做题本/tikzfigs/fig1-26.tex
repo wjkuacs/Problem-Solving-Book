@@ -1,0 +1,30 @@
+\begin{tikzpicture}[scale=1.0]
+  % Compass axes
+  \draw[thin] (0,-0.5) -- (0,2.8) node[below left] {\small 北};
+  \draw[thin] (-0.7,0) -- (4.2,0) node[below left] {\small 东};
+
+  % Velocity vectors
+  \draw[vec] (0,0) -- (0,2.1) node[midway, left] {\small $\boldsymbol{v}_{\mathrm{B}}$};
+  \draw[vec] (0,0) -- (3.0,0) node[pos=0.75, below] {\small $\boldsymbol{v}_{\mathrm{A}}$};
+  \draw[vec] (3.0,0) -- (0,2.1) node[midway, above right] {\small $\boldsymbol{v}_{\mathrm{B-A}}$};
+
+  % Angle theta
+  \draw[thin] (2.35,0) arc (180:145:0.65);
+  \node at (2.1,0.28) {\small $\theta$};
+
+  % Boat A at (3.1, 0)
+  \begin{scope}[shift={(3.15,0.06)}]
+    \draw[thick, fill=white] (-0.36,0.08) .. controls (-0.24,-0.06) and (0.24,-0.06) .. (0.36,0.08)
+      .. controls (0.18,0.03) and (-0.18,0.03) .. (-0.36,0.08) -- cycle;
+    \draw[thick] (-0.08,0.06) -- (-0.08,0.52) -- (0.15,0.10) -- cycle;
+    \node[right] at (0.15,0.38) {\small A};
+  \end{scope}
+
+  % Boat B at (0, 2.15)
+  \begin{scope}[shift={(0,2.18)}]
+    \draw[thick, fill=white] (-0.36,0.08) .. controls (-0.24,-0.06) and (0.24,-0.06) .. (0.36,0.08)
+      .. controls (0.18,0.03) and (-0.18,0.03) .. (-0.36,0.08) -- cycle;
+    \draw[thick] (-0.08,0.06) -- (-0.08,0.52) -- (0.15,0.10) -- cycle;
+    \node[right] at (0.15,0.38) {\small B};
+  \end{scope}
+\end{tikzpicture}

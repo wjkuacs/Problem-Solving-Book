@@ -1,0 +1,30 @@
+\begin{tikzpicture}[scale=1.0]
+  % Compass axes
+  \draw[thin] (0,-0.5) -- (0,2.8) node[below right] {\small 北};
+  \draw[thin] (-0.8,0) -- (4.6,0);
+  \node[below left] at (-0.2,0) {\small 西};
+
+  % Vectors
+  \draw[vec] (0,0) -- (0,1.9) node[midway, left] {\small $\boldsymbol{v}_{\text{船1}}$};
+  \draw[vec] (0,1.9) -- (1.9,1.9) node[midway, above] {\small $\boldsymbol{v}_{\text{风对船1}}$};
+  \draw[vec] (0,0) -- (1.9,1.9) node[midway, below right] {\small $\boldsymbol{v}_{\text{风}}$};
+  \draw[vec] (0,0) -- (3.8,0) node[pos=0.75, below] {\small $\boldsymbol{v}_{\text{船2}}$};
+  \draw[vec] (3.8,0) -- (1.9,1.9) node[midway, above right] {\small $\boldsymbol{v}_{\text{风对船2}}$};
+
+  % Dashed vertical projection
+  \draw[dashedaux] (1.9,1.9) -- (1.9,0);
+
+  % Angles
+  \draw[thin] (0,0.65) arc (90:45:0.65);
+  \node at (0.28,0.85) {\small $\theta$};
+
+  \draw[thin] (3.2,0) arc (180:135:0.6);
+  \node at (2.9,0.28) {\small $45^\circ$};
+
+  % Boat at (3.8,0)
+  \begin{scope}[shift={(3.95,0.08)}]
+    \draw[thick, fill=white] (-0.38,0.08) .. controls (-0.25,-0.06) and (0.25,-0.06) .. (0.38,0.08)
+      .. controls (0.2,0.03) and (-0.2,0.03) .. (-0.38,0.08) -- cycle;
+    \draw[thick] (-0.1,0.06) -- (-0.1,0.55) -- (0.14,0.10) -- cycle;
+  \end{scope}
+\end{tikzpicture}

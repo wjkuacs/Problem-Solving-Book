@@ -1,0 +1,22 @@
+\begin{tikzpicture}[scale=1]
+  % Tilted horizontal bar (perspective)
+  \draw[thick,fill=white] (-1.45,-0.35) -- (1.55,1.65)
+    arc (130:-50:0.08 and 0.12) -- (-1.35,-0.52) -- cycle;
+  \draw[thick,fill=white] (-1.40,-0.435) ellipse (0.07 and 0.11);
+
+  % Rope wrapped 1.25 turns around bar near (0, 0.55)
+  \draw[thick] (-0.20,0.46) .. controls (-0.24,0.66) and (-0.05,0.74) .. (0.04,0.64);
+  \draw[thick] (-0.06,0.56) .. controls (-0.10,0.76) and (0.10,0.82) .. (0.18,0.70);
+  \draw[thick] (0.06,0.40) .. controls (0.18,0.34) and (0.24,0.48) .. (0.14,0.58);
+
+  % Hanging vertical rope to mass m
+  \draw[thick,decorate,decoration={coil,amplitude=1.5pt,segment length=4pt,aspect=0.6}]
+    (-0.18,0.46) -- (-0.18,-0.85);
+  \draw[thick] (-0.48,-0.85) rectangle (0.12,-1.35);
+  \node[font=\small] at (-0.18,-1.1) {$m$};
+
+  % Pulling rope to F
+  \draw[thick,decorate,decoration={coil,amplitude=1.5pt,segment length=4pt,aspect=0.6}]
+    (0.14,0.58) -- (1.55,0.05);
+  \draw[vec] (1.55,0.05) -- (2.25,-0.22) node[below,font=\small] {$F$};
+\end{tikzpicture}

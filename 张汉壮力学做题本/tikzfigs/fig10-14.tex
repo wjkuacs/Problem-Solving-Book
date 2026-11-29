@@ -1,0 +1,25 @@
+\begin{tikzpicture}
+  % Tuning fork (horizontal, handle on the left, prongs pointing right)
+  \draw[line width=2.2pt, line cap=round, line join=round]
+    (-1.8,0) -- (-1.0,0);
+  \draw[line width=2pt, line cap=butt]
+    (-1.0,0) .. controls (-0.8,0.28) and (-0.5,0.28) .. (0,0.28)
+    (-1.0,0) .. controls (-0.8,-0.28) and (-0.5,-0.28) .. (0,-0.28);
+
+  % Pulley
+  \coordinate (P) at (4.0,-0.12);
+  \draw[thick] (P) circle (0.40);
+
+  % String
+  \draw[thin] (0,0.28) -- (4.0,0.28);
+  \draw[thin] (4.40,-0.12) -- (4.40,-1.40);
+
+  % Hanging mass m
+  \draw[thick] (4.0,-1.40) rectangle (4.8,-2.00);
+  \node at (4.40,-1.70) {\small $m$};
+
+  % Dimension l
+  \draw[thin] (0,0.28) -- (0,0.85);
+  \draw[thin] (4.0,-0.12) -- (4.0,0.85);
+  \draw[<->,thin] (0,0.72) -- (4.0,0.72) node[midway,above] {\small $l$};
+\end{tikzpicture}

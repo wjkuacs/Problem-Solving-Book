@@ -1,0 +1,27 @@
+\begin{tikzpicture}[scale=1]
+  % Table top and legs
+  \draw[thick] (0,1.0) rectangle (3.6,1.25);
+  \draw[thick] (0.9,1.0) -- (0.9,0);
+  \draw[thick] (2.8,1.0) -- (2.8,0);
+
+  % Wooden board m0
+  \draw[thick,fill=white] (0,1.25) rectangle (4.5,1.45);
+  \node[above,font=\small] at (3.95,1.45) {$m_0$};
+
+  % Vase / ball m
+  \draw[thick,fill=white] (2.05,1.72) circle (0.27);
+  \node[font=\small] at (2.05,1.72) {$m$};
+
+  % Force F
+  \draw[vec] (4.5,1.35) -- (5.2,1.35) node[above,font=\small] {$F$};
+
+  % Dimension l
+  \draw[dashedaux] (0,1.45) -- (0,2.35);
+  \draw[dashedaux] (2.05,1.99) -- (2.05,2.35);
+  \draw[<->,thin] (0,2.22) -- (2.05,2.22) node[midway,above,font=\small] {$l$};
+
+  % Dimension L
+  \draw[dashedaux] (0,1.0) -- (0,0.45);
+  \draw[dashedaux] (3.6,1.0) -- (3.6,0.45);
+  \draw[<->,thin] (0,0.6) -- (3.6,0.6) node[midway,below,font=\small] {$L$};
+\end{tikzpicture}

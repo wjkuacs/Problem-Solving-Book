@@ -1,0 +1,45 @@
+\begin{tikzpicture}
+  % Conveyor belt roller on the right
+  \draw[thick] (4.4,0.55) circle (0.55);
+  \draw[thick] (4.4,0.55) circle (0.18);
+
+  % Top and bottom belt bands
+  \draw[thick] (0,1.10) -- (4.4,1.10);
+  \draw[thick] (0,0.98) -- (4.4,0.98);
+  \draw[thick] (0,0.12) -- (4.4,0.12);
+  \draw[thick] (0,0.00) -- (4.4,0.00);
+
+  % Belt cleats/dots
+  \foreach \x in {0.2,0.6,...,4.2} {
+    \fill (\x,0.98) arc (180:0:0.06) -- cycle;
+    \fill (\x,0.00) arc (180:0:0.06) -- cycle;
+  }
+
+  % Funnel
+  \draw[thick] (0.75,3.0) -- (2.95,3.0) -- (1.94,1.22);
+  \draw[thick] (0.75,3.0) -- (1.76,1.22);
+
+  % Coal particles inside funnel (trapped inside trapezoid)
+  \foreach \y/\xmin/\n in {
+    2.50/1.10/8,
+    2.32/1.20/7,
+    2.14/1.30/6,
+    1.96/1.40/5,
+    1.78/1.50/4,
+    1.60/1.60/3,
+    1.42/1.70/2
+  } {
+    \foreach \i in {0,...,\n} {
+      \fill ({\xmin+0.18*\i},\y) circle (1.6pt);
+    }
+  }
+  % Falling particles and pile on belt
+  \fill (1.80,1.25) circle (1.5pt);
+  \fill (1.92,1.25) circle (1.5pt);
+  \foreach \x in {1.85,2.03,2.21,2.39,2.57,2.75,2.93,3.11} {
+    \fill (\x,1.15) circle (1.5pt);
+  }
+  \foreach \x in {2.12,2.30,2.48,2.66,2.84} {
+    \fill (\x,1.28) circle (1.5pt);
+  }
+\end{tikzpicture}

@@ -1,0 +1,26 @@
+\begin{tikzpicture}[scale=1.0]
+  % Axes
+  \draw[axis] (-2.2,0) -- (2.5,0) node[below] {\small $x$};
+  \draw[axis] (0,-1.15) -- (0,2.0) node[left] {\small $y$};
+  \node[below left,inner sep=2pt] at (0,0) {\small $O$};
+
+  % Incoming ball m and v0
+  \draw[thick,fill=white] (-1.75,0) circle (0.15);
+  \node[above=2pt] at (-1.75,0.15) {\small $m$};
+  \draw[vec] (-1.45,0.12) -- (-0.65,0.12) node[midway,above] {\small $\boldsymbol{v}_0$};
+
+  % Rod at angle theta
+  \draw[thick] (36:0.15) -- (36:1.85);
+  \draw[thick] (36:0.15) ++(-54:0.08) -- ++(36:1.7);
+  \draw[thick,fill=white] (0,0) circle (0.15);
+  \node[above left,inner sep=2pt] at (-0.05,0.12) {\small $m$};
+  \draw[thick,fill=white] (36:1.95) circle (0.15);
+  \node[above right,inner sep=1pt] at (36:2.05) {\small $m$};
+
+  % Angle theta
+  \draw (0.75,0) arc (0:36:0.75);
+  \node at (18:0.95) {\small $\theta$};
+
+  % Post-collision velocity vf
+  \draw[vec] (0,-0.15) -- (0,-1.05) node[left,midway] {\small $\boldsymbol{v}_{\mathrm{f}}$};
+\end{tikzpicture}

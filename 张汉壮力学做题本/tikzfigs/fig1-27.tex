@@ -1,0 +1,24 @@
+\begin{tikzpicture}[scale=1.0]
+  % Dashed circle
+  \draw[dashedaux, thick] (0,0) circle (1.7);
+  \fill (0,0) circle (1.5pt);
+
+  % Radius R
+  \draw[thin] (0,0) -- ({1.7*cos(22)},{1.7*sin(22)}) node[midway, above] {\small $R$};
+
+  % Skater at top (0, 1.7)
+  \coordinate (P) at (0,1.7);
+  \fill (P) circle (2.2pt);
+
+  % Velocity vectors
+  \draw[vec] (P) -- (-1.45,1.7) node[above] {\small $\boldsymbol{v}_0$};
+  \draw[vec] (P) -- (0,0.6) node[below] {\small $\boldsymbol{v}$};
+  \draw[vec] (P) -- (1.45,0.6) node[above right] {\small $\boldsymbol{v}_{\text{相}}$};
+
+  % Dashed parallelogram
+  \draw[dashedaux] (-1.45,1.7) -- (0,0.6) -- (1.45,0.6);
+
+  % Angle theta between v0 and v_rel
+  \draw[thin] (-0.45,1.7) arc (180:323:0.45);
+  \node at (-0.35,1.2) {\small $\theta$};
+\end{tikzpicture}

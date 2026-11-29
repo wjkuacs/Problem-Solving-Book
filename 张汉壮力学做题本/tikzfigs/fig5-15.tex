@@ -1,0 +1,24 @@
+\begin{tikzpicture}
+  % Axes
+  \draw[axis] (-2.1,0) -- (3.3,0) node[below] {\small $x$};
+  \draw[axis] (0,-0.6) -- (0,2.2) node[left] {\small $E_{\mathrm{p}}$};
+  \node[below left=1pt] at (0,0) {\small $O$};
+
+  % Dashed parabola a x^2
+  \draw[dashed,domain=-1.75:1.85,samples=60] plot (\x,{0.42*\x*\x});
+  \draw[<-] (1.42,0.85) -- (1.65,1.45) node[above] {\small $ax^2$};
+
+  % Dashed line b - x
+  \draw[dashed,domain=-1.9:2.85,samples=2] plot (\x,{0.42*(2.4-\x)});
+  \draw[<-] (-1.0,1.43) -- (-0.85,1.72) node[above] {\small $b-x$};
+
+  % Solid curve Ep = a x^2 (b - x)
+  \draw[thick,domain=-1.38:2.62,samples=80] plot (\x,{0.42*\x*\x*(2.4-\x)});
+
+  % E_max dashed line and label
+  \draw[dashedaux] (0,0.86) -- (1.6,0.86);
+  \node[left=1pt] at (0,0.86) {\small $E_{\max}$};
+
+  % Root b
+  \node[above right=1pt] at (2.4,0) {\small $b$};
+\end{tikzpicture}

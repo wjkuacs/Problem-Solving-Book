@@ -1,0 +1,26 @@
+\begin{tikzpicture}
+  % Ground
+  \fill[ground] (-0.2,-0.25) rectangle (6.2,0);
+  \draw[thick] (-0.2,0) -- (6.2,0);
+
+  % Blocks m1 and m2
+  \draw[thick] (2.3,0) rectangle (3.9,1.35);
+  \draw[thick] (3.9,0) rectangle (5.5,1.35);
+  \node at (3.1,0.68) {\small $m_1$};
+  \node at (4.7,0.68) {\small $m_2$};
+
+  % Bullet tunnel (dashed)
+  \draw[dashedaux] (2.3,0.45) -- (5.5,0.45);
+  \draw[dashedaux] (2.3,0.90) -- (5.5,0.90);
+
+  % Bullet
+  \draw[thick] (0.35,0.57) -- (0.78,0.57)
+    .. controls (0.92,0.57) and (1.02,0.63) .. (1.06,0.68)
+    .. controls (1.02,0.73) and (0.92,0.79) .. (0.78,0.79)
+    -- (0.35,0.79) -- cycle;
+  \draw[thick] (0.44,0.57) -- (0.44,0.79);
+  \node[below=2pt] at (0.68,0.55) {\small $m$};
+
+  % Velocity arrow
+  \draw[vec] (0.05,1.58) -- (0.95,1.58) node[right=2pt] {\small $v_0$};
+\end{tikzpicture}

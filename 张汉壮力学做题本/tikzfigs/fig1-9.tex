@@ -1,0 +1,36 @@
+\begin{tikzpicture}[scale=1.0]
+  % Ground
+  \draw[thick] (-0.5,-1.6) -- (5.0,-1.6);
+  \fill[ground] (-0.5,-1.6) rectangle (5.0,-1.85);
+
+  % Table top and legs
+  \draw[thick] (0,0) rectangle (3.5,-0.22);
+  \draw[thick] (0.35,-0.22) -- (0.45,-1.6) -- (0.58,-1.6) -- (0.62,-0.22);
+  \draw[thick] (2.88,-0.22) -- (2.92,-1.6) -- (3.05,-1.6) -- (3.15,-0.22);
+
+  % Axes
+  \draw[axis] (-0.4,0) -- (4.1,0) node[below] {\small $x$};
+  \draw[axis] (0,-0.4) -- (0,2.2) node[left] {\small $y$};
+  \node[below left] at (0,0) {\small $O$};
+
+  % Initial ball (dashed) and v0
+  \draw[dashedaux, thick] (0,0.15) circle (0.15);
+  \draw[vec] (0.1,0.22) -- (0.75,1.05) node[above left] {\small $\boldsymbol{v}_0$};
+  \draw[thin] (0.45,0) arc (0:52:0.45);
+  \node at (0.62,0.25) {\small $\theta$};
+
+  % Parabolic trajectory: passes through (0, 0.15), (3.5, 0), (4.5, -1.6)
+  \draw[dashedaux, thick] (0,0.15) .. controls (1.4,2.0) and (2.6,1.6) .. (3.5,0)
+    .. controls (3.85,-0.6) and (4.15,-1.1) .. (4.45,-1.45);
+
+  % Final ball on ground
+  \filldraw[fill=white, thick] (4.5,-1.44) circle (0.16);
+
+  % Dimension lines
+  \draw[thin] (0,-0.22) -- (0,-2.35);
+  \draw[thin] (3.5,-0.22) -- (3.5,-2.35);
+  \draw[thin] (4.5,-1.44) -- (4.5,-2.35);
+  \draw[<->, thin] (0,-2.2) -- (3.5,-2.2) node[midway, fill=white, inner sep=2pt] {\small $a$};
+  \draw[<->, thin] (3.5,-2.2) -- (4.5,-2.2) node[midway, fill=white, inner sep=2pt] {\small $b$};
+  \draw[<->, thin] (3.35,-0.22) -- (3.35,-1.6) node[midway, fill=white, inner sep=1pt] {\small $h$};
+\end{tikzpicture}

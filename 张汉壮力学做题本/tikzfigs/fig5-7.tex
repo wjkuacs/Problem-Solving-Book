@@ -1,0 +1,22 @@
+\begin{tikzpicture}
+  % Ground and right wall
+  \draw[thick] (0,0) -- (5.5,0);
+  \fill[ground] (5.5,0) rectangle (5.75,2.2);
+  \draw[thick] (5.5,0) -- (5.5,2.2);
+
+  % Block m
+  \draw[thick,fill=white] (0.5,0) rectangle (1.45,0.95);
+  \fill (1.08,0.475) circle (1.4pt);
+  \node[left=1pt] at (1.08,0.475) {\small $m$};
+  \draw[vec] (1.08,0.475) -- (2.15,0.475) node[above=2pt,pos=0.75] {\small $\boldsymbol{v}_0$};
+
+  % Spring and plate at O
+  \draw[thick] (3.0,0) -- (3.0,1.25);
+  \draw[spring] (3.0,0.52) -- (5.5,0.52);
+  \node[above=5pt] at (4.25,0.52) {\small $k$};
+
+  % x-axis below
+  \draw[dashedaux] (3.0,0) -- (3.0,-0.6);
+  \draw[axis] (2.6,-0.45) -- (5.5,-0.45) node[below] {\small $x$};
+  \node[below] at (3.0,-0.45) {\small $O$};
+\end{tikzpicture}

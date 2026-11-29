@@ -1,0 +1,20 @@
+\begin{tikzpicture}
+  % Left and right walls
+  \fill[ground] (-0.35,-0.9) rectangle (0,0.9);
+  \draw[thick] (-0.35,-0.9) rectangle (0,0.9);
+
+  \fill[ground] (4.4,-0.9) rectangle (4.75,0.9);
+  \draw[thick] (4.4,-0.9) rectangle (4.75,0.9);
+
+  % Axes
+  \draw[axis] (-0.6,0) -- (5.2,0) node[below] {\small $x$};
+  \draw[axis] (0,-1.2) -- (0,1.6) node[left] {\small $y$};
+  \node[below right=1pt] at (0,0) {\small $O$};
+
+  % Two identical springs and ball at midpoint
+  \draw[spring] (0.25,0) -- (2.2,0);
+  \draw[spring] (2.2,0) -- (4.15,0);
+  \draw[thick] (0,0) -- (0.25,0);
+  \draw[thick] (4.15,0) -- (4.4,0);
+  \fill (2.2,0) circle (2.2pt);
+\end{tikzpicture}

@@ -1,0 +1,55 @@
+\begin{tikzpicture}
+  % Ground
+  \fill[ground] (-0.2,-0.25) rectangle (7.3,0);
+  \draw[thick] (-0.2,0) -- (7.3,0);
+
+  % Truck A (facing left)
+  % Cab
+  \draw[thick] (0.15,0.38) -- (0.15,0.85) -- (0.35,0.92) -- (0.55,1.35) -- (1.05,1.35) -- (1.05,0.38) -- cycle;
+  \draw[thick] (0.43,0.92) -- (0.60,1.26) -- (0.96,1.26) -- (0.96,0.92) -- cycle;
+  \draw[thick] (1.05,1.35) rectangle (1.13,1.58);
+  % Tank A
+  \draw[thick] (1.13,0.45) -- (2.55,0.45) -- (2.55,1.12);
+  \draw[thick] (1.13,1.42) -- (2.55,1.42) -- (2.55,1.26);
+  \node[above=1pt] at (1.84,1.42) {\small A};
+  % Water waves in A
+  \foreach \y in {0.62,0.82,1.02,1.22} {
+    \draw[thin] (1.15,\y) sin (1.40,\y+0.04) cos (1.65,\y) sin (1.90,\y-0.04) cos (2.15,\y) sin (2.35,\y+0.04) cos (2.53,\y);
+  }
+  % Wheels of A
+  \foreach \x in {0.68,1.98} {
+    \draw[thick,fill=white] (\x,0.34) circle (0.34);
+    \draw[thick] (\x,0.34) circle (0.18);
+  }
+
+  % Rope between A and B
+  \draw[thick] (2.55,0.52) -- (3.85,0.52);
+  \draw[thick] (2.55,0.60) -- (3.85,0.60);
+
+  % Water stream from A to B
+  \draw[thin] (2.55,1.25) -- (3.85,1.25);
+  \draw[thin] (2.55,1.14) -- (3.85,1.14);
+  \draw[thin] (2.55,1.20) sin (2.85,1.22) cos (3.15,1.18) sin (3.45,1.22) cos (3.85,1.19);
+
+  % Truck B (facing right)
+  % Tank B
+  \draw[thick] (3.85,1.12) -- (3.85,0.45) -- (5.27,0.45);
+  \draw[thick] (3.85,1.26) -- (3.85,1.42) -- (5.27,1.42);
+  \node[above=1pt] at (4.56,1.42) {\small B};
+  % Water waves in B
+  \foreach \y in {0.62,0.80,0.98} {
+    \draw[thin] (3.87,\y) sin (4.12,\y+0.04) cos (4.37,\y) sin (4.62,\y-0.04) cos (4.87,\y) sin (5.07,\y+0.03) cos (5.25,\y);
+  }
+  % Cab B
+  \draw[thick] (5.27,1.35) rectangle (5.35,1.58);
+  \draw[thick] (5.35,0.38) -- (5.35,1.35) -- (5.85,1.35) -- (6.05,0.92) -- (6.25,0.85) -- (6.25,0.38) -- cycle;
+  \draw[thick] (5.44,0.92) -- (5.44,1.26) -- (5.80,1.26) -- (5.97,0.92) -- cycle;
+  % Wheels of B
+  \foreach \x in {4.42,5.72} {
+    \draw[thick,fill=white] (\x,0.34) circle (0.34);
+    \draw[thick] (\x,0.34) circle (0.18);
+  }
+
+  % Force F
+  \draw[vec] (6.25,0.52) -- (7.25,0.52) node[midway,above=2pt] {\small $\boldsymbol{F}$};
+\end{tikzpicture}

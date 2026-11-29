@@ -1,0 +1,42 @@
+\begin{tikzpicture}
+  % Ceiling
+  \fill[ground] (-1.2,3.2) rectangle (1.2,3.45);
+  \draw[thick] (-1.2,3.2) -- (1.2,3.2);
+
+  % Coordinates
+  \coordinate (P) at (0,3.2);
+  \coordinate (O) at (0,0);
+  \coordinate (A) at (-1.55,0);
+  \coordinate (B) at (1.55,0);
+
+  % z-axis
+  \draw[dashedaux] (O) -- (P);
+  \draw[axis] (P) -- (0,3.95) node[right=2pt] {\small $z$};
+
+  % y-axis
+  \draw[dashedaux] (A) -- (B);
+  \draw[axis] (B) -- (2.65,0) node[below=2pt] {\small $y$};
+
+  % x-axis
+  \draw[axis] (O) -- (-1.65,-1.15) node[right=2pt] {\small $x$};
+
+  % Cone strings (dashed)
+  \draw[dashedaux] (P) -- (A);
+  \draw[dashedaux] (P) -- (B);
+
+  % Circular orbit (ellipse in perspective) with direction arrows
+  \draw[dashedaux,
+    postaction={decorate},
+    decoration={markings,
+      mark=at position 0.22 with {\arrow{Stealth}},
+      mark=at position 0.72 with {\arrow{Stealth}}
+    }] (O) ellipse (1.55 and 0.42);
+
+  % Angle alpha
+  \pic[draw,thin,angle radius=0.85cm,angle eccentricity=1.28,"\small $\alpha$"] {angle = A--P--O};
+
+  % Labels
+  \node[left=2pt] at (A) {\small $A$};
+  \node[above right=1pt] at (B) {\small $B$};
+  \node[below right=1pt] at (O) {\small $O$};
+\end{tikzpicture}

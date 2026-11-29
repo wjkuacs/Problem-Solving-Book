@@ -1,0 +1,25 @@
+\begin{tikzpicture}[scale=0.9]
+  % Disk (bottom rim + top ellipse)
+  \draw[thick] (-2.3,0) arc (180:360:2.3 and 0.72);
+  \draw[thick] (-2.3,-0.12) arc (180:360:2.3 and 0.72);
+  \draw[thick] (-2.3,0) -- (-2.3,-0.12);
+  \draw[thick] (2.3,0) -- (2.3,-0.12);
+  \draw[thick] (0,0) ellipse (2.3 and 0.72);
+
+  % Radial slot along +y
+  \draw[thick, fill=white] (0,0.06) -- (2.3,0.06) -- (2.3,-0.06) -- (0,-0.06) -- cycle;
+  % Mass m in slot
+  \fill (1.05,-0.06) rectangle (1.22,0.06);
+  \node[below, font=\footnotesize] at (1.13,-0.06) {$m$};
+
+  % Axes
+  \draw[axis] (0,0) -- (0,2.1) node[left, font=\footnotesize] {$z$};
+  \draw[axis] (2.3,0) -- (3.1,0) node[right, font=\footnotesize] {$y$};
+  \draw[dashedaux] (0,0) -- (-0.98,-0.64);
+  \draw[axis] (-0.98,-0.64) -- (-1.65,-1.08) node[right, font=\footnotesize] {$x$};
+  \node[above left, font=\footnotesize] at (0,0) {$O$};
+
+  % Rotation arrow omega
+  \draw[->, thin] (-0.28,1.58) arc (140:390:0.32 and 0.11);
+  \node[right, font=\footnotesize] at (0.35,1.50) {$\omega$};
+\end{tikzpicture}

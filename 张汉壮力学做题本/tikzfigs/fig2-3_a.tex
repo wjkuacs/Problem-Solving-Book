@@ -1,0 +1,19 @@
+\begin{tikzpicture}[scale=1]
+  % Cone apex and base
+  \coordinate (A) at (0,2.6);
+  \coordinate (BL) at (-1.4,0);
+  \coordinate (BR) at (1.4,0);
+
+  \draw[thick] (BL) -- (A) -- (BR);
+  % Base ellipse: front solid, back dashed
+  \draw[thick] (-1.4,0) arc (180:360:1.4 and 0.42);
+  \draw[thick,dashed] (1.4,0) arc (0:180:1.4 and 0.42);
+
+  % Chain loop at y = 1.45 (radius = 1.4 * (2.6-1.45)/2.6 = 0.62)
+  \draw[thick] (-0.62,1.45) arc (180:360:0.62 and 0.19);
+  \draw[thick,dashed] (0.62,1.45) arc (0:180:0.62 and 0.19);
+
+  % Apex angle alpha
+  \draw[thin] (A) ++(-118:0.55) arc (-118:-62:0.55);
+  \node[font=\small] at (0,1.82) {$\alpha$};
+\end{tikzpicture}

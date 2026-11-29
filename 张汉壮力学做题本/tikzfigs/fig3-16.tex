@@ -1,0 +1,44 @@
+\begin{tikzpicture}[scale=0.9]
+  \def\R{1.6}
+  \def\angO{215} % O at bottom-left, so OC is at 35 deg
+  \coordinate (C) at (0,0);
+  \coordinate (O) at (\angO:\R);
+  \coordinate (Opp) at ({\angO-180}:\R); % opposite point on circle (35 deg)
+  \coordinate (Ext) at ({\angO-180}:{\R+0.45});
+  \coordinate (Bead) at (90:\R);
+
+  % Circle
+  \draw[thick] (C) circle (\R);
+  \fill (C) circle (1.8pt) node[below right, font=\footnotesize] {$C$};
+  \fill (O) circle (1.8pt) node[below left, font=\footnotesize] {$O$};
+
+  % Line O-C extended
+  \draw[thin] (O) -- (Ext);
+  \node[below right, font=\footnotesize] at ($(O)!0.5!(C)$) {$a$};
+
+  % Rotation arrow omega around O
+  \draw[->, thin] ($(O)+(0.42,-0.12)$) arc (-20:160:0.42 and 0.25);
+  \node[left, font=\footnotesize] at ($(O)+(-0.38,0.22)$) {$\omega$};
+
+  % Line C-Bead and O-Bead
+  \draw[thin] (C) -- (Bead);
+  \draw[thin] (O) -- (Bead) node[midway, left, font=\footnotesize] {$r'$};
+  \draw[dashedaux] (Bead) -- (Opp);
+
+  % Angle phi
+  \draw (0,0.42) arc (90:35:0.42);
+  \node[font=\footnotesize] at (0.28,0.48) {$\varphi$};
+
+  % Bead (small vertical oval)
+  \draw[thick, fill=black!30] (Bead) ellipse (0.06 and 0.11);
+
+  % Force vectors at Bead: direction O->Bead is 62.5 deg (since (90+35)/2 = 62.5)
+  \coordinate (Ftip) at ($(Bead) + (62.5:1.15)$);
+  \coordinate (Fvtip) at ($(Bead)!(Ftip)!($(Bead)+(0,1)$)$);
+  \coordinate (Fhtip) at ($(Bead)!(Ftip)!($(Bead)+(1,0)$)$);
+
+  \draw[vec] (Bead) -- (Ftip) node[right, font=\footnotesize] {$m\omega^2 r'$};
+  \draw[vec] (Bead) -- (Fvtip);
+  \draw[vec] (Bead) -- (Fhtip) node[right, font=\footnotesize] {$m\omega^2 r'\sin\dfrac{\varphi}{2}$};
+  \draw[dashedaux] (Fvtip) -- (Ftip) -- (Fhtip);
+\end{tikzpicture}

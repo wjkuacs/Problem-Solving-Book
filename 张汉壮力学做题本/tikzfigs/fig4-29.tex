@@ -1,0 +1,28 @@
+\begin{tikzpicture}
+  % Inclined plane with top platform
+  \coordinate (O) at (0,0);
+  \coordinate (T) at (4.1,2.25);
+  \coordinate (R) at (5.9,2.25);
+  \coordinate (B) at (5.9,0);
+  \draw[thick] (O) -- (T) -- (R) -- (B) -- cycle;
+
+  % Angle theta
+  \pic[draw,thin,angle radius=0.80cm,angle eccentricity=1.30,"\small $\theta$"] {angle = B--O--T};
+
+  % Block m on incline (slope angle atan(2.25/4.1) = 28.76 deg)
+  \pgfmathsetmacro{\ang}{atan2(2.25,4.1)}
+  \begin{scope}[shift={(1.85,1.015)},rotate=\ang]
+    \draw[thick,fill=white] (0,0) rectangle (0.95,0.62);
+    \node at (0.475,0.31) {\small $m$};
+    \coordinate (Attach) at (0.95,0.31);
+  \end{scope}
+
+  % Coiled rope on top platform
+  \foreach \y in {2.31,2.38,2.45} {
+    \draw[thick] (4.85,\y) ellipse (0.52 and 0.07);
+  }
+
+  % Rope along the incline from block to coil
+  \draw[thick] (Attach) -- (4.35,2.31);
+  \draw[thin,decorate,decoration={coil,amplitude=1.8pt,segment length=6pt,aspect=0.35}] (Attach) -- (4.35,2.31);
+\end{tikzpicture}

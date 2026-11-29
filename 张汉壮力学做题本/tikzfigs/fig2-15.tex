@@ -1,0 +1,38 @@
+\begin{tikzpicture}[scale=1]
+  % Prism vertices: (-2.5,0), (2.2,0), (0.15,1.65)
+  \coordinate (L) at (-2.5,0);
+  \coordinate (R) at (2.2,0);
+  \coordinate (T) at (0.15,1.65);
+
+  \fill[black!20] (L) -- (R) -- (T) -- cycle;
+  \draw[thick] (L) -- (R) -- (T) -- cycle;
+
+  % Angles alpha and beta
+  % alpha = atan2(1.65, 2.65) = 31.9 deg, beta = atan2(1.65, 2.05) = 38.8 deg
+  \draw[thin] (-2.5,0) ++(0:0.55) arc (0:31.9:0.55);
+  \node[font=\small] at (-1.8,0.18) {$\alpha$};
+  \draw[thin] (2.2,0) ++(180:0.52) arc (180:141.2:0.52);
+  \node[font=\small] at (1.55,0.2) {$\beta$};
+
+  % Pulley at top
+  \draw[thick] (0.07,1.6) -- (0.15,1.88) -- (0.23,1.6);
+  \fill[white] (0.15,1.88) circle (0.14);
+  \draw[thick] (0.15,1.88) circle (0.14);
+  \fill (0.15,1.88) circle (1.2pt);
+
+  % Block m1 on left slope
+  \begin{scope}[shift={(-1.55,{1.55*0 + (0.95/2.65)*1.65})},rotate=31.9]
+    \fill[white] (-0.45,0) rectangle (0.45,0.6);
+    \draw[thick] (-0.45,0) rectangle (0.45,0.6);
+    \node[font=\small] at (0,0.3) {$m_1$};
+    \draw[thin] (0.45,0.3) -- (2.06,0.3);
+  \end{scope}
+
+  % Block m2 on right slope
+  \begin{scope}[shift={(1.52,{(2.2-1.52)/2.05*1.65})},rotate=-38.8]
+    \fill[white] (-0.42,0) rectangle (0.42,0.58);
+    \draw[thick] (-0.42,0) rectangle (0.42,0.58);
+    \node[font=\small] at (0,0.29) {$m_2$};
+    \draw[thin] (-0.42,0.29) -- (-1.78,0.29);
+  \end{scope}
+\end{tikzpicture}

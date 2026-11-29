@@ -1,0 +1,30 @@
+\begin{tikzpicture}[scale=1.0]
+  % Smooth horizontal tabletop (parallelogram)
+  \fill[black!15] (0,0) -- (4.8,0) -- (5.9,2.1) -- (1.1,2.1) -- cycle;
+  \draw[thick] (0,0) -- (4.8,0) -- (5.9,2.1) -- (1.1,2.1) -- cycle;
+
+  % String and peg
+  \draw[thick] (1.8,1.35) -- (4.4,1.35);
+  \fill (2.45,1.35) circle (1.6pt);
+
+  % Ball 1
+  \filldraw[fill=white,draw=black,thick] (1.8,1.35) circle (0.14);
+  \node[above=2pt] at (1.8,1.45) {\small $m$};
+  \node[below=2pt] at (1.8,1.25) {\small $1$};
+
+  % Ball 2
+  \filldraw[fill=white,draw=black,thick] (4.4,1.35) circle (0.14);
+  \node[above=2pt] at (4.4,1.45) {\small $m$};
+  \node[below=2pt] at (4.4,1.25) {\small $2$};
+
+  % Segment length labels
+  \node[below=1pt] at (2.12,1.35) {\small $a$};
+  \node[below=1pt] at (3.42,1.35) {\small $3a$};
+
+  % Velocity vectors (parallel to tabletop slanted edges)
+  \draw[vec] (1.72,1.24) -- (1.22,0.42);
+  \node[right=1pt] at (1.42,0.72) {\small $\boldsymbol{v}$};
+
+  \draw[vec] (4.32,1.24) -- (3.82,0.42);
+  \node[right=1pt] at (4.02,0.72) {\small $\boldsymbol{v}$};
+\end{tikzpicture}

@@ -1,0 +1,32 @@
+\begin{tikzpicture}
+  \def\L{1.5}
+  % Ceiling at O
+  \fill[ground] (-0.8,0) rectangle (0.8,0.22);
+  \draw[thick] (-0.8,0) -- (0.8,0);
+  \node[above=6pt] at (0,0) {\small $O$};
+
+  % Vertical line OP
+  \draw[thick] (0,0) -- (0,-\L) node[midway,right=1pt] {\small $l$};
+  \fill (0,-\L) circle (1.5pt) node[right=2pt] {\small $P$};
+  \draw[dashedaux] (0,-\L) -- (0,-2*\L);
+
+  % Horizontal string 2l
+  \draw[thick] (0,0) -- (2*\L,0) node[midway,above=1pt] {\small $2l$};
+
+  % Trajectory arcs
+  \draw (2*\L,0) arc (0:-90:2*\L);
+  \draw (0,-2*\L) arc (-90:-198:\L);
+  \draw[dashedaux] ({-\L*sin(72)},{-\L+\L*cos(72)}) arc (162:90:\L);
+
+  % String Pm and ball m
+  \draw[thick] (0,-\L) -- ({-\L*sin(72)},{-\L+\L*cos(72)}) node[midway,below=1pt] {\small $l$};
+  \fill ({-\L*sin(72)},{-\L+\L*cos(72)}) circle (2.8pt) node[above left=1pt] {\small $m$};
+
+  % Angle theta
+  \draw (0,{-\L+0.42}) arc (90:162:0.42);
+  \node at (-0.28,{-\L+0.34}) {\small $\theta$};
+
+  % Open circles at initial and bottom positions
+  \draw[thick,fill=white] (2*\L,0) circle (2.8pt);
+  \draw[thick,fill=white] (0,-2*\L) circle (2.8pt);
+\end{tikzpicture}

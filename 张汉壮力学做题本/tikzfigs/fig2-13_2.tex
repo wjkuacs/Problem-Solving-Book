@@ -1,0 +1,43 @@
+\begin{tikzpicture}[scale=1]
+  % Ceiling
+  \fill[ground] (-0.85,3.25) rectangle (0.85,3.5);
+  \draw[thick] (-0.85,3.25) -- (0.85,3.25);
+
+  % Top fixed pulley
+  \draw[thick] (-0.35,3.25) -- (0,2.45) -- (0.35,3.25);
+  \fill[white] (0,2.45) circle (0.52);
+  \draw[thick] (0,2.45) circle (0.52);
+  \draw[thick,fill=white] (0,2.45) circle (0.11);
+
+  % Middle movable pulley
+  \draw[thin] (0.52,2.45) -- (0.52,1.38);
+  \fill[white] (0.52,1.38) circle (0.52);
+  \draw[thick] (0.52,1.38) circle (0.52);
+  \draw[thick,fill=white] (0.52,1.38) circle (0.05);
+
+  % Bottom movable pulley
+  \draw[thin] (1.04,1.38) -- (1.04,0.32);
+  \fill[white] (1.04,0.32) circle (0.52);
+  \draw[thick] (1.04,0.32) circle (0.52);
+  \draw[thick,fill=white] (1.04,0.32) circle (0.05);
+
+  % Ropes to platform and person
+  \draw[thin] (-0.52,2.45) -- (-0.52,-1.1);
+  \draw[thin] (0,1.38) -- (0,-1.1);
+  \draw[thin] (1.56,0.32) -- (1.56,-1.1);
+  \draw[thin] (0.52,0.32) -- (0.52,-0.65);
+
+  % Platform
+  \draw[thick] (-0.95,-1.1) rectangle (1.95,-1.23);
+  \node[left,font=\small] at (-0.95,-1.16) {$m_2$};
+
+  % Person
+  \fill[black] (0.28,-0.52) circle (0.09);
+  \draw[line width=2.4pt,line cap=round,line join=round]
+    (0.28,-0.62) -- (0.26,-0.87) -- (0.14,-1.1)
+    (0.26,-0.87) -- (0.42,-1.1);
+  \draw[line width=2pt,line cap=round]
+    (0.27,-0.67) -- (0.52,-0.67)
+    (0.27,-0.74) -- (0.52,-0.72);
+  \node[right,font=\small] at (0.55,-0.92) {$m_1$};
+\end{tikzpicture}

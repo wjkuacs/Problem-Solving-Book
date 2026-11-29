@@ -1,0 +1,34 @@
+\begin{tikzpicture}[scale=1]
+  % Ground
+  \fill[ground] (-0.25,-0.25) rectangle (4.85,0);
+  \draw[thick] (-0.25,0) -- (4.85,0);
+
+  % Large block m0
+  \draw[thick] (0.15,0) -- (4.5,0) -- (2.7,1.8) -- (0.15,1.8) -- cycle;
+  \node[font=\small] at (1.85,0.75) {$m_0$};
+
+  % Angle theta (45 deg)
+  \draw[thin] (4.5,0) ++(180:0.45) arc (180:135:0.45);
+  \node[font=\small] at (3.92,0.18) {$\theta$};
+
+  % Block m1 on top
+  \draw[thick] (0.6,1.8) rectangle (1.5,2.45);
+  \node[font=\small] at (1.05,2.125) {$m_1$};
+
+  % Pulley at corner
+  \draw[thick] (2.6,1.8) -- (2.85,2.0) -- (2.82,1.68);
+  \fill[white] (2.85,2.0) circle (0.17);
+  \draw[thick] (2.85,2.0) circle (0.17);
+  \fill (2.85,2.0) circle (1.2pt);
+
+  % Horizontal rope from m1 to pulley
+  \draw[thin] (1.5,2.17) -- (2.85,2.17);
+
+  % Block m2 on 45 deg incline
+  \begin{scope}[shift={(3.72,0.78)},rotate=-45]
+    \fill[white] (-0.42,0) rectangle (0.42,0.62);
+    \draw[thick] (-0.42,0) rectangle (0.42,0.62);
+    \node[font=\small] at (0,0.31) {$m_2$};
+    \draw[thin] (-0.42,0.31) -- (-1.22,0.31);
+  \end{scope}
+\end{tikzpicture}

@@ -1,0 +1,38 @@
+\begin{tikzpicture}[scale=0.9]
+  % Lower shaft
+  \draw[thick,fill=white] (-0.06,-1.85) rectangle (0.06,0);
+
+  % Bearings A and B
+  \draw[thick,fill=black!20] (-0.3,1.52) rectangle (-0.06,1.72);
+  \draw[thick,fill=black!20] (0.06,1.52) rectangle (0.3,1.72);
+  \node[left=2pt] at (-0.3,1.62) {\small $A$};
+
+  \draw[thick,fill=black!20] (-0.3,-1.72) rectangle (-0.06,-1.52);
+  \draw[thick,fill=black!20] (0.06,-1.72) rectangle (0.3,-1.52);
+  \node[left=2pt] at (-0.3,-1.62) {\small $B$};
+
+  % Tilted disk at O=(0,0)
+  \begin{scope}[rotate=-24]
+    \draw[thick,fill=white] (-1.45,0) -- (-1.45,-0.14) arc (180:360:1.45 and 0.42) -- (1.45,0);
+    \draw[thick,fill=white] (0,0) ellipse (1.45 and 0.42);
+    % Axis 1 and R
+    \draw[axis] (0,0) -- (-1.85,0) node[above left,inner sep=1pt] {\small $1$};
+    \draw[axis] (0,0) -- (1.45,0) node[midway,above,inner sep=1pt] {\small $R$};
+    % Axis 2 (normal)
+    \draw[axis] (0,0) -- (0,1.25) node[right] {\small $2$};
+  \end{scope}
+
+  % Upper shaft
+  \draw[thick,fill=white] (-0.06,0) rectangle (0.06,1.85);
+  \node[below left,inner sep=2pt] at (0,-0.08) {\small $O$};
+
+  % Rotation omega
+  \draw[->,thick] (-0.35,1.2) arc (200:340:0.4 and 0.13);
+  \node[right] at (0.38,1.18) {\small $\omega$};
+
+  % Labels l and angle alpha
+  \node[left=2pt] at (-0.06,0.75) {\small $l$};
+  \node[left=2pt] at (-0.06,-0.95) {\small $l$};
+  \draw (0,0.72) arc (90:66:0.72);
+  \node at (0.16,0.88) {\small $\alpha$};
+\end{tikzpicture}

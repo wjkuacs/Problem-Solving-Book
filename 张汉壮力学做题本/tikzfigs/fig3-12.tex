@@ -1,0 +1,44 @@
+\begin{tikzpicture}[scale=0.9]
+  % Turntable (ellipse + thin rim)
+  \draw[thick] (-2.6,0) arc (180:360:2.6 and 0.85);
+  \draw[thick] (-2.6,-0.12) arc (180:360:2.6 and 0.85);
+  \draw[thick] (-2.6,0) -- (-2.6,-0.12);
+  \draw[thick] (2.6,0) -- (2.6,-0.12);
+  \draw[thick, fill=white] (0,0) ellipse (2.6 and 0.85);
+
+  % Rotation axis
+  \draw[thin] (0,0) -- (0,1.85);
+  \draw[thin] (0,-0.97) -- (0,-1.65);
+
+  % Rotation arrow omega
+  \draw[->, thin] (-0.75,-0.52) arc (-135:-45:1.05 and 0.35);
+  \node[right, font=\footnotesize] at (0.35,-0.58) {$\omega$};
+
+  % 3-4-5 Wedge on left side of turntable
+  \coordinate (W1) at (-2.25, 0.25);
+  \coordinate (W2) at (-1.45, 0.25);
+  \coordinate (W3) at (-2.25, 0.85);
+  \coordinate (W1b) at ($(W1)+(0.28,0.18)$);
+  \coordinate (W2b) at ($(W2)+(0.28,0.18)$);
+  \coordinate (W3b) at ($(W3)+(0.28,0.18)$);
+
+  \draw[thick, fill=white] (W1) -- (W2) -- (W3) -- cycle;
+  \draw[thick, fill=white] (W2) -- (W2b) -- (W3b) -- (W3) -- cycle;
+  \draw[thin] (W3) -- (W3b);
+
+  % Wedge dimension labels 3, 4, 5
+  \node[left, font=\footnotesize] at (-2.25,0.55) {$3$};
+  \node[below, font=\footnotesize] at (-1.85,0.25) {$4$};
+  \node[above right, font=\footnotesize] at (-1.88,0.56) {$5$};
+
+  % Small block on the inclined face
+  \coordinate (Blk) at (-1.78, 0.68);
+  \draw[thick, fill=white] ($(Blk)+(-0.10,-0.06)$) -- ($(Blk)+(0.08,-0.09)$) -- ($(Blk)+(0.14,0.01)$) -- ($(Blk)+(-0.04,0.04)$) -- cycle;
+  \draw[thick, fill=white] ($(Blk)+(-0.10,-0.06)$) -- ($(Blk)+(-0.10,0.05)$) -- ($(Blk)+(0.08,0.02)$) -- ($(Blk)+(0.08,-0.09)$) -- cycle;
+  \draw[thick, fill=white] ($(Blk)+(0.08,-0.09)$) -- ($(Blk)+(0.08,0.02)$) -- ($(Blk)+(0.14,0.12)$) -- ($(Blk)+(0.14,0.01)$) -- cycle;
+  \draw[thick, fill=white] ($(Blk)+(-0.10,0.05)$) -- ($(Blk)+(0.08,0.02)$) -- ($(Blk)+(0.14,0.12)$) -- ($(Blk)+(-0.04,0.15)$) -- cycle;
+
+  % 40 cm dimension
+  \draw[thin] (Blk) -- (-1.78,1.75);
+  \draw[thin,<->] (-1.78,1.55) -- (0,1.55) node[midway, fill=white, inner sep=2pt, font=\footnotesize] {$40\text{ cm}$};
+\end{tikzpicture}

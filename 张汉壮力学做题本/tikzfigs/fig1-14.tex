@@ -1,0 +1,23 @@
+\begin{tikzpicture}[scale=1.0]
+  % Ground
+  \draw[thick] (-0.3,0) -- (3.0,0);
+  \fill[ground] (-0.3,0) rectangle (3.0,-0.22);
+  \node[below left] at (-0.1,-0.15) {\small $O$};
+
+  % Ball at bottom
+  \filldraw[fill=white, thick] (0.6,0.22) circle (0.22);
+
+  % Vertical x-axis
+  \draw[axis] (0.6,0.44) -- (0.6,3.4) node[left] {\small $x$};
+
+  % Trajectory up and down
+  \draw[thin, postaction={decorate}, decoration={markings, mark=at position 0.35 with {\arrow{Stealth}}, mark=at position 0.85 with {\arrow{Stealth}}}]
+    (0.6,0.44) -- (0.6,2.85) .. controls (0.6,3.15) and (1.05,3.15) .. (1.05,2.85) -- (1.05,0.85);
+
+  % Vertical hatched post with points A and B
+  \filldraw[fill=white, ground, thick] (2.0,0) rectangle (2.3,3.1);
+  \fill (2.15,2.45) circle (1.8pt);
+  \node[right] at (2.3,2.45) {\small $A$};
+  \fill (2.15,1.35) circle (1.8pt);
+  \node[right] at (2.3,1.35) {\small $B$};
+\end{tikzpicture}

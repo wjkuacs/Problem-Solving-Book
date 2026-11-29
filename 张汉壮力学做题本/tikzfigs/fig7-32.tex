@@ -1,0 +1,21 @@
+\begin{tikzpicture}[scale=0.95]
+  % Vertical axis line
+  \draw[thin] (0,-2.1) -- (0,0.65);
+
+  % Right-angle ruler
+  \draw[thick,fill=white] (0,0.16) -- (-1.65,-1.49) -- (-1.53,-1.61) -- (0,-0.08) -- (1.3,-1.38) -- (1.42,-1.26) -- cycle;
+
+  % Dimension a
+  \draw[thin] (0,0.16) -- (-0.25,0.41);
+  \draw[thin] (-1.65,-1.49) -- (-1.9,-1.24);
+  \draw[<->] (-0.18,0.34) -- (-1.83,-1.31) node[midway,above left,inner sep=1pt] {\small $a$};
+
+  % Dimension b
+  \draw[thin] (0,0.16) -- (0.25,0.41);
+  \draw[thin] (1.42,-1.26) -- (1.67,-1.01);
+  \draw[<->] (0.18,0.34) -- (1.60,-1.08) node[midway,above right,inner sep=1pt] {\small $b$};
+
+  % Angle alpha
+  \draw (0,-0.62) arc (-90:-135:0.62);
+  \node at (-0.25,-0.8) {\small $\alpha$};
+\end{tikzpicture}

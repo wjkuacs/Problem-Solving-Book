@@ -1,0 +1,45 @@
+\begin{tikzpicture}[scale=0.9]
+  % Axes
+  \draw[axis] (-1.8,0) -- (2.1,0) node[right, font=\footnotesize] {$x$};
+  \draw[axis] (0,-0.2) -- (0,3.5) node[left, font=\footnotesize] {$y$};
+  \node[below, font=\footnotesize] at (0,0) {$O$};
+
+  % Rotation arrow omega
+  \draw[->, thin] (-0.28,3.02) arc (140:390:0.32 and 0.11);
+  \node[right, font=\footnotesize] at (0.35,2.95) {$\omega$};
+
+  % Parabolic wire y = 0.9 x^2
+  \draw[thick, domain=-1.6:1.6, samples=60] plot (\x, {0.9*\x*\x});
+  % Dashed ellipse at top
+  \draw[dashedaux] (0,{0.9*1.6*1.6}) ellipse (1.6 and 0.36);
+
+  % Bead at x0 = 1.2 -> y0 = 1.296, slope dy/dx = 1.8*1.2 = 2.16 (angle ~ 65.16 deg)
+  \coordinate (P) at (1.2, 1.296);
+  \fill (P) circle (2.2pt);
+
+  % Vertical and horizontal reference lines through P
+  \draw[thin] ($(P)+(0,-1.05)$) -- ($(P)+(0,1.0)$);
+  \draw[thin] ($(P)+(-1.0,0)$) -- ($(P)+(1.45,0)$);
+
+  % Normal force FN (perpendicular to tangent, angle 180 - (90 - 65.16) = 155.16 deg)
+  \def\angN{155.16}
+  \coordinate (FNtip) at ($(P)+(\angN:1.15)$);
+  \draw[vec] (P) -- (FNtip) node[above left, font=\footnotesize] {$\boldsymbol{F}_{\mathrm{N}}$};
+  % Dashed projections of FN
+  \draw[dashedaux] (FNtip) -- ($(P)!(FNtip)!($(P)+(0,1)$)$);
+  \draw[dashedaux] (FNtip) -- ($(P)!(FNtip)!($(P)+(-1,0)$)$);
+
+  % Angle alpha between FN and horizontal
+  \draw ($(P)+(-0.55,0)$) arc (180:\angN:0.55);
+  \node[font=\footnotesize] at ($(P)+(-0.68,0.16)$) {$\alpha$};
+
+  % Angle alpha between downward vertical and curve tangent
+  \draw ($(P)+(0,-0.52)$) arc (-90:{-90-(90-65.16)}:0.52);
+  \node[font=\footnotesize] at ($(P)+(-0.14,-0.66)$) {$\alpha$};
+
+  % Centrifugal force m omega^2 x
+  \draw[vec] (P) -- ++(1.15,0) node[above, font=\footnotesize] {$m\omega^2 x$};
+
+  % Gravity mg
+  \draw[vec] (P) -- ++(0,-0.95) node[right, font=\footnotesize] {$m\boldsymbol{g}$};
+\end{tikzpicture}

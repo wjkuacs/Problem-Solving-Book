@@ -1,0 +1,24 @@
+\begin{tikzpicture}[>=Stealth]
+  % Ceiling
+  \fill[ground] (-2.0,2.7) rectangle (2.1,2.95);
+  \draw[thick] (-2.0,2.7) -- (2.1,2.7);
+
+  % Left spring-mass (k1, m1)
+  \draw[spring] (-1.05,2.7) -- (-1.05,1.05) node[midway,left=4pt,font=\small] {$k_1$};
+  \coordinate (M1) at (-1.05,0.85);
+  \filldraw[fill=white,draw=black,thick] (M1) circle (0.18);
+  \node[below=5pt,font=\small] at (M1) {$m_1$};
+
+  % Right spring-screen (k2, m2)
+  \draw[spring] (1.05,2.7) -- (1.05,1.42) node[midway,left=4pt,font=\small] {$k_2$};
+  % Perspective screen
+  \fill[black!20] (0.55,1.42) -- (1.55,0.95) -- (1.55,0.12) -- (0.55,0.59) -- cycle;
+  \draw[thick] (0.55,1.42) -- (1.55,0.95) -- (1.55,0.12) -- (0.55,0.59) -- cycle;
+  \node[below=2pt,font=\small] at (1.05,0.22) {$m_2$};
+
+  % Shadow on screen and projection dashed lines
+  \coordinate (Sh) at (1.05,0.85);
+  \filldraw[pattern=north east lines,pattern color=black!70,draw=black,dashed] (Sh) circle (0.17);
+  \draw[dashedaux] (-1.05,1.03) -- (1.05,1.02);
+  \draw[dashedaux] (-1.05,0.67) -- (1.05,0.68);
+\end{tikzpicture}

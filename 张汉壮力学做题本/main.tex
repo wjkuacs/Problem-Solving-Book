@@ -1,42 +1,80 @@
-\documentclass[a4paper,11pt]{book}
+\documentclass[UTF8,a4paper,11pt,oneside,openany,fontset=fandol]{ctexbook}
 
-\usepackage[UTF8]{ctex}
 \usepackage{amsmath,amssymb,amsfonts}
 \usepackage{graphicx}
-\usepackage[margin=2.5cm,top=3cm,bottom=2.5cm]{geometry}
+\usepackage[left=22mm,right=22mm,top=20mm,bottom=20mm,headheight=16pt]{geometry}
 \usepackage{float}
 \usepackage{enumitem}
 \usepackage{fancyhdr}
-\usepackage{titlesec}
 \usepackage{setspace}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,patterns,decorations.markings,decorations.pathmorphing,angles,quotes}
+\tikzset{
+  >=Stealth,
+  axis/.style={thin,->},
+  vec/.style={thick,->},
+  dashedaux/.style={thin,dashed},
+  spring/.style={decorate,decoration={coil,amplitude=3.5pt,segment length=5pt,aspect=0.5}},
+  ground/.style={pattern=north east lines,pattern color=black!60}
+}
+\newsavebox{\figbox}
+\newlength{\maxfigheight}
+\newcommand{\drawfig}[2]{%
+  \begingroup
+  \setlength{\maxfigheight}{45mm}%
+  \sbox{\figbox}{\input{tikzfigs/#2.tex}}%
+  \ifdim\wd\figbox>#1\textwidth
+    \sbox{\figbox}{\resizebox{#1\textwidth}{!}{\usebox{\figbox}}}%
+  \fi
+  \ifdim\dimexpr\ht\figbox+\dp\figbox\relax>\maxfigheight
+    \resizebox{!}{\maxfigheight}{\usebox{\figbox}}%
+  \else
+    \usebox{\figbox}%
+  \fi
+  \endgroup
+}
+\usepackage[unicode,hidelinks]{hyperref}
 
 % Page style
 \pagestyle{fancy}
 \fancyhf{}
-\fancyhead[LE]{\leftmark}
-\fancyhead[RO]{\rightmark}
+\fancyhead[L]{\small 张汉壮力学做题本}
+\fancyhead[R]{\small\nouppercase{\leftmark}}
 \fancyfoot[C]{\thepage}
+\renewcommand{\chaptermark}[1]{\markboth{第\thechapter 章\quad #1}{}}
 \renewcommand{\headrulewidth}{0.4pt}
 
-% Paragraph spacing
+% Paragraph spacing and chapter style
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{6pt}
+\ctexset{chapter={beforeskip=8pt,afterskip=16pt}}
+
+% Problem bookmark macro
+\newcommand{\prob}[1]{%
+  \par\phantomsection\pdfbookmark[1]{题 #1}{problem-#1}%
+  \noindent\textbf{#1.}%
+}
 
 \begin{document}
 
 \begin{titlepage}
-\centering
-\vspace*{3cm}
-{\Huge\bfseries 力学（第二版）\par}
-\vspace{1cm}
-{\LARGE 习题做题本\par}
-\vspace{0.5cm}
-{\Large 张汉壮 编著\par}
-\vfill
-{\large \today\par}
+  \centering
+  \vspace*{.24\textheight}
+  {\Huge\bfseries 张汉壮《力学》\\[0.6em]做题本\par}
+  \vspace{1.8cm}
+  {\Large 习题整理与作答空间\par}
+  \vspace{0.8cm}
+  {\large 第一至十一章\quad 共 307 题\quad 每页两题\par}
+  \vfill
+  {\large 姓名：\underline{\hspace{4cm}}\quad 日期：\underline{\hspace{3cm}}\par}
 \end{titlepage}
 
-\newpage
+\frontmatter
+\tableofcontents
+\clearpage
+
+\mainmatter
+\everymath{\displaystyle}
 
 % Part 1
 \input{chapters/chapter1_质点运动学}

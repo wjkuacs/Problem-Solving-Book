@@ -1,0 +1,13 @@
+\begin{tikzpicture}[scale=1.0]
+  % Pulley
+  \draw[thick] (0,0) circle (1.2);
+  \filldraw[fill=white, thick] (0,0) circle (0.08);
+
+  % Radius R to A
+  \draw[->, thin] (0.07,0.04) -- ({1.2*cos(32)},{1.2*sin(32)}) node[midway, above left] {\small $R$};
+  \node[above right] at ({1.2*cos(32)},{1.2*sin(32)}) {\small $A$};
+
+  % Rope and hanging block
+  \draw[thin] (1.2,0) -- (1.2,-2.2);
+  \filldraw[fill=white, ground, thick] (0.85,-2.2) rectangle (1.55,-2.95);
+\end{tikzpicture}

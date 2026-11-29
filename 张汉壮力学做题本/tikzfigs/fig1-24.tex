@@ -1,0 +1,24 @@
+\begin{tikzpicture}[scale=1.0]
+  % Dashed circle
+  \draw[dashedaux, thick] (0,0) circle (1.7);
+
+  % Point on circle at 35 deg
+  \coordinate (P) at ({1.7*cos(35)},{1.7*sin(35)});
+  \fill (P) circle (2.2pt);
+
+  % Acceleration vectors: a_n inward (-145 deg), a_tau tangent (-55 deg), a straight down (-90 deg)
+  \coordinate (An) at ($(P)+({-0.85*cos(35)},{-0.85*sin(35)})$);
+  \coordinate (At) at ($(P)+({1.05*sin(35)},{-1.05*cos(35)})$);
+  \coordinate (A) at ($(An)+(At)-(P)$);
+
+  \draw[vec] (P) -- (An) node[above left] {\small $\boldsymbol{a}_{\mathrm{n}}$};
+  \draw[vec] (P) -- (At) node[below right] {\small $\boldsymbol{a}_\tau$};
+  \draw[vec] (P) -- (A) node[below] {\small $\boldsymbol{a}$};
+
+  % Dashed rectangle
+  \draw[dashedaux] (An) -- (A) -- (At);
+
+  % Angle theta between a and a_tau
+  \draw[thin] ($(P)+(0,-0.45)$) arc (-90:-55:0.45);
+  \node at ($(P)+(0.16,-0.58)$) {\small $\theta$};
+\end{tikzpicture}

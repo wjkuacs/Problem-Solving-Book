@@ -1,0 +1,37 @@
+\begin{tikzpicture}[>=Stealth]
+  % Ground
+  \fill[ground] (-2.6,-0.45) rectangle (2.6,-0.25);
+  \draw[thick] (-2.6,-0.25) -- (2.6,-0.25);
+
+  % Wheels
+  \draw[thick] (-1.65,0) arc (180:360:0.25);
+  \draw[thick] (1.15,0) arc (180:360:0.25);
+
+  % Train car body
+  \draw[thick,rounded corners=8pt] (-2.2,0) rectangle (2.2,2.9);
+
+  % Pivot O and vertical dashed line
+  \coordinate (O) at (0.65,2.9);
+  \node[above right=-1pt,font=\small] at (O) {$O$};
+  \draw[dashedaux] (O) -- (0.65,0.65);
+
+  % Pendulum bob
+  \coordinate (B) at ($(O)+(-112:1.95)$);
+  \draw[thin] (O) -- (B);
+
+  % Angle theta_0
+  \coordinate (V) at (0.65,1.5);
+  \pic[draw,thin,angle radius=0.65cm,angle eccentricity=1.35,font=\footnotesize,"$\theta_0$"] {angle=B--O--V};
+
+  % Force decomposition dashed box
+  \coordinate (Ttip) at ($(B)+(68:1.15)$);
+  \draw[dashedaux] (B) -| (Ttip) -| (B);
+
+  % Force vectors
+  \draw[vec] (B) -- (Ttip) node[above left=-1pt,font=\small] {$\boldsymbol{F}_{\mathrm{T}}$};
+  \draw[vec] (B) -- ++(-0.95,0) node[above,font=\small] {$m\boldsymbol{a}_0$};
+  \draw[vec] (B) -- ++(0,-1.0) node[right,font=\small] {$m\boldsymbol{g}$};
+
+  % Bob
+  \filldraw[fill=white,draw=black,thick] (B) circle (0.16);
+\end{tikzpicture}

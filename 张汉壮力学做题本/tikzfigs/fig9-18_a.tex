@@ -1,0 +1,21 @@
+\begin{tikzpicture}[>=Stealth]
+  \def\S{1.7}
+  % Frame
+  \draw[thick] (-\S,-\S) rectangle (\S,\S);
+
+  % Ticks and labels every 0.2
+  \foreach \k in {-1.0,-0.8,-0.6,-0.4,-0.2,0,0.2,0.4,0.6,0.8,1.0} {
+    \draw[thin] (\k*\S,-\S) -- (\k*\S,-\S+0.08);
+    \draw[thin] (\k*\S,\S) -- (\k*\S,\S-0.08);
+    \draw[thin] (-\S,\k*\S) -- (-\S+0.08,\k*\S);
+    \draw[thin] (\S,\k*\S) -- (\S-0.08,\k*\S);
+  }
+  \foreach \lbl/\pos in {-1.0/-1.0, -0.8/-0.8, -0.6/-0.6, -0.4/-0.4, -0.2/-0.2, 0/0, 0.2/0.2, 0.4/0.4, 0.6/0.6, 0.8/0.8, 1.0/1.0} {
+    \node[below,font=\scriptsize] at (\pos*\S,-\S) {$\lbl$};
+    \node[left,font=\scriptsize] at (-\S,\pos*\S) {$\lbl$};
+  }
+
+  % Lissajous curve: x = cos(wt), y = cos(2wt) = 2x^2 - 1
+  \draw[thick,smooth,samples=100,domain=-1:1]
+    plot ({\S*\x}, {\S*(2*\x*\x - 1)});
+\end{tikzpicture}

@@ -1,0 +1,42 @@
+\begin{tikzpicture}[scale=1.0]
+  % Compass axes
+  \draw[thin] (0,-2.0) -- (0,2.3);
+  \node[above] at (0,2.3) {\small 北};
+  \node[below] at (0,-2.0) {\small 南};
+  \draw[thin] (-2.6,0) -- (2.8,0);
+  \node[left] at (-2.6,0) {\small 西};
+  \node[right] at (2.8,0) {\small 东};
+
+  % Wind vector u_风 at alpha = 20 deg from North (70 deg polar)
+  \coordinate (U) at ({1.5*sin(20)},{1.5*cos(20)});
+  \draw[vec] (0,0) -- (U) node[above] {\small $\boldsymbol{u}_{\text{风}}$};
+
+  % Outbound resultant v_出 at beta = 56 deg from North (34 deg polar)
+  \coordinate (Vout) at ({2.5*sin(56)},{2.5*cos(56)});
+  \draw[vec] (0,0) -- (Vout) node[below right] {\small $\boldsymbol{v}_{\text{出}}$};
+
+  % Outbound relative v_相出 from U to Vout
+  \draw[vec] (U) -- (Vout) node[midway, above] {\small $\boldsymbol{v}_{\text{相出}}$};
+
+  % Return resultant v_回 along opposite direction (-146 deg polar)
+  \coordinate (Vret) at ({-1.7*sin(56)},{-1.7*cos(56)});
+  \draw[vec] (0,0) -- (Vret) node[below right] {\small $\boldsymbol{v}_{\text{回}}$};
+
+  % Return relative v_相回 (dashed) from U to Vret
+  \draw[dashedaux, vec] (U) -- (Vret) node[pos=0.82, left] {\small $\boldsymbol{v}_{\text{相回}}$};
+
+  % Angles alpha and beta
+  \draw[thin] (0,0.65) arc (90:70:0.65);
+  \node at (0.14,0.82) {\small $\alpha$};
+  \draw[thin] (0,0.45) arc (90:34:0.45);
+  \node at (0.35,0.62) {\small $\beta$};
+
+  % Simple airplane silhouette at origin facing 34 deg
+  \begin{scope}[rotate=34]
+    \fill[black!85] (-0.42,0) ellipse (0.42 and 0.08);
+    \fill[black!85] (0.05,0.04) -- (-0.12,0.48) -- (-0.22,0.48) -- (-0.12,0.04) -- cycle;
+    \fill[black!85] (0.05,-0.04) -- (-0.12,-0.48) -- (-0.22,-0.48) -- (-0.12,-0.04) -- cycle;
+    \fill[black!85] (-0.32,0.03) -- (-0.44,0.20) -- (-0.48,0.20) -- (-0.40,0.03) -- cycle;
+    \fill[black!85] (-0.32,-0.03) -- (-0.44,-0.20) -- (-0.48,-0.20) -- (-0.40,-0.03) -- cycle;
+  \end{scope}
+\end{tikzpicture}

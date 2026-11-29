@@ -1,0 +1,22 @@
+\begin{tikzpicture}[scale=1.0]
+  % Inclined plane (angle 28 deg)
+  \draw[thick] (0,0) -- (3.6,0) -- (0,1.91) -- cycle;
+  \draw (3.0,0) arc (180:152:0.6);
+  \node at (2.82,0.2) {\small $\theta$};
+
+  % Axes at top O
+  \draw[axis] (0,1.91) -- (4.1,-0.27) node[below right] {\small $x$};
+  \draw[axis] (0,1.91) -- ++(62:0.95) node[right] {\small $y$};
+  \node[left] at (0,1.91) {\small $O$};
+
+  % Cylinder on incline at P
+  \coordinate (P) at (1.55,1.09);
+  \coordinate (C) at ($(P)+(62:0.56)$);
+  \draw[thick] (C) circle (0.56);
+  \node[below] at (P) {\small $P$};
+
+  % Forces
+  \draw[vec] (P) -- ++(152:0.85) node[below left,inner sep=1pt] {\small $\boldsymbol{F}_{\mathrm{f}}$};
+  \draw[vec] (P) -- ++(62:0.95) node[right] {\small $\boldsymbol{F}_{\mathrm{N}}$};
+  \draw[vec] (C) -- ++(0,-1.05) node[below] {\small $mg$};
+\end{tikzpicture}

@@ -1,0 +1,25 @@
+\begin{tikzpicture}[scale=1]
+  % Coordinate axes
+  \draw[axis] (-0.3,0) -- (4.7,0) node[below,font=\small] {$x$};
+  \draw[axis] (0,-0.3) -- (0,2.2) node[left,font=\small] {$y$};
+  \node[below left,font=\small] at (0,0) {$O$};
+
+  % Trajectory
+  \draw[thick] (0,0) .. controls (1.2,1.15) and (2.5,1.65) .. (3.5,1.1);
+
+  % Initial velocity v0 and angle theta
+  \draw[vec] (0,0) -- (38:1.25) node[above left,font=\small] {$\boldsymbol{v}_0$};
+  \draw[thin] (0.55,0) arc (0:38:0.55);
+  \node[font=\small] at (0.72,0.22) {$\theta$};
+
+  % Final velocity at 45 deg below horizontal
+  \draw[dashedaux] (3.5,1.1) -- (4.25,1.1);
+  \draw[vec] (3.5,1.1) -- ++(-45:1.05);
+  \draw[thin] (3.5,1.1) ++(0:0.42) arc (0:-45:0.42);
+  \node[font=\small] at (4.18,0.88) {$45^\circ$};
+
+  % Horizontal distance s
+  \draw[dashedaux] (3.5,1.1) -- (3.5,-0.45);
+  \draw[dashedaux] (0,0) -- (0,-0.45);
+  \draw[<->,thin] (0,-0.32) -- (3.5,-0.32) node[midway,above,font=\small] {$s$};
+\end{tikzpicture}

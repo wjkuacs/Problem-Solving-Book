@@ -1,0 +1,17 @@
+\begin{tikzpicture}[scale=0.95]
+  % Ground
+  \fill[ground] (-1.6,-0.18) rectangle (3.6,0);
+  \draw[thick] (-1.6,0) -- (3.6,0);
+
+  % Plank m
+  \draw[thick,fill=white] (-1.25,0) rectangle (2.6,0.32);
+  \node at (0.65,0.16) {\small $m$};
+
+  % Force F
+  \draw[vec] (2.6,0.16) -- (3.5,0.16) node[above,midway] {\small $\boldsymbol{F}$};
+
+  % Cylinder m0, R
+  \draw[thick] (-0.35,1.02) circle (0.7);
+  \draw[->] (-0.35,1.02) -- (0.35,1.02) node[midway,above,inner sep=1pt] {\small $R$};
+  \node at (-0.35,0.62) {\small $m_0$};
+\end{tikzpicture}

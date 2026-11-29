@@ -1,0 +1,33 @@
+\begin{tikzpicture}[scale=1]
+  % Rope curve (two symmetric branches meeting at (0,0) with tangent angle alpha to vertical)
+  \draw[thick] (-1.9,2.1) .. controls (-1.35,0.7) and (-0.6,0.12) .. (0,0)
+               .. controls (0.6,0.12) and (1.35,0.7) .. (1.9,2.1);
+
+  % Nails
+  \fill (-1.62,1.48) circle (1.8pt);
+  \fill (1.62,1.48) circle (1.8pt);
+  \node[right,font=\small] at (-1.58,1.45) {钉子};
+  \node[left,font=\small] at (1.58,1.45) {钉子};
+
+  % Vertical dashed lines at nails and angle beta
+  \draw[dashedaux] (-1.62,1.48) -- (-1.62,2.2);
+  \draw[dashedaux] (1.62,1.48) -- (1.62,2.2);
+  \draw[thin] (-1.62,1.48) ++(90:0.48) arc (90:114:0.48);
+  \node[font=\small] at (-1.75,2.08) {$\beta$};
+  \draw[thin] (1.62,1.48) ++(90:0.48) arc (90:66:0.48);
+  \node[font=\small] at (1.75,2.08) {$\beta$};
+
+  % Midpoint vertical dashed line, tangents, and angle alpha
+  \draw[dashedaux] (0,0) -- (0,0.75);
+  \draw[thin] (0,0) -- (-1.05,0.21);
+  \draw[thin] (0,0) -- (1.05,0.21);
+  \draw[thin] (0,0) ++(90:0.32) arc (90:168:0.32);
+  \node[font=\small] at (-0.22,0.38) {$\alpha$};
+  \draw[thin] (0,0) ++(90:0.32) arc (90:12:0.32);
+  \node[font=\small] at (0.22,0.38) {$\alpha$};
+
+  % Hanging mass m
+  \draw[thin] (0,0) -- (0,-0.75);
+  \draw[thick] (-0.55,-0.75) rectangle (0.55,-1.45);
+  \node[font=\small] at (0,-1.1) {$m$};
+\end{tikzpicture}

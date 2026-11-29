@@ -1,0 +1,21 @@
+\begin{tikzpicture}
+  \def\ang{28}
+  % Horizontal base and incline
+  \draw[thick] (0,0) -- (5.2,0);
+  \draw[thick] (0,0) -- (\ang:5.0);
+  \draw (0.85,0) arc (0:\ang:0.85) node[midway,right=1pt] {\small $\theta$};
+
+  % Rotated frame along the incline
+  \begin{scope}[rotate=\ang]
+    % Stopper at x=0.45
+    \draw[thick] (0.45,0) -- (0.45,0.95);
+    % Spring
+    \draw[spring] (0.45,0.45) -- (2.35,0.45);
+    \node[above=4pt] at (1.4,0.45) {\small $k$};
+    % Block m
+    \draw[thick,fill=white] (2.35,0) rectangle (3.35,0.9);
+    \node at (2.85,0.45) {\small $m$};
+    % Force vector F
+    \draw[vec] (3.35,0.45) -- (4.35,0.45) node[above=2pt] {\small $\boldsymbol{F}$};
+  \end{scope}
+\end{tikzpicture}

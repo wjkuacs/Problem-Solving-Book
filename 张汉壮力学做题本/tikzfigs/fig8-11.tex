@@ -1,0 +1,39 @@
+\begin{tikzpicture}[scale=0.88]
+  % Water in main tank and extension tube
+  \fill[black!8] (-1.8,1.0) rectangle (1.3,3.2);
+  \fill[black!8] (0.55,0.22) rectangle (1.3,1.0);
+  \foreach \y in {1.25,1.55,1.85,2.15,2.45,2.75,3.00} {
+    \draw[very thin,dash pattern=on 5pt off 3.5pt] (-1.72,\y) -- (1.22,\y);
+  }
+  \foreach \y in {0.42,0.65,0.88} {
+    \draw[very thin,dash pattern=on 3pt off 2.5pt] (0.62,\y) -- (1.22,\y);
+  }
+  \draw[thin] (-1.8,3.2) -- (1.3,3.2);
+
+  % Cork stopper at C
+  \fill[black!50] (0.58,0.04) rectangle (1.27,0.22);
+  \draw[thin] (0.58,0.04) rectangle (1.27,0.22);
+
+  % Water in pressure gauge U-tube
+  \begin{scope}
+    \clip (1.3,0.78) -- (2.0,0.78) arc (90:0:0.15) -- (2.15,-0.35) arc (180:360:0.30) -- (2.75,3.15) -- (2.98,3.15) -- (2.98,-0.35) arc (360:180:0.53) -- (1.92,0.55) -- (1.3,0.55) -- cycle;
+    \fill[black!10] (1.2,-1.0) rectangle (3.1,3.15);
+    \foreach \y in {-0.5,-0.2,0.1,0.4,0.7,1.0,1.3,1.6,1.9,2.2,2.5,2.8,3.05} {
+      \draw[very thin,dash pattern=on 2pt off 2pt] (1.3,\y) -- (3.0,\y);
+    }
+  \end{scope}
+  \draw[thin] (2.75,3.15) -- (2.98,3.15);
+
+  % Tank and extension tube walls
+  \draw[thick] (-1.8,3.9) -- (-1.8,1.25) arc (180:270:0.25) -- (0.35,1.0) arc (90:0:0.20) -- (0.55,0.15) arc (180:270:0.15) -- (1.15,0) arc (270:360:0.15) -- (1.3,0.55);
+  \draw[thick] (1.3,0.78) -- (1.3,3.9);
+
+  % Pressure gauge tube walls
+  \draw[thick] (1.3,0.78) -- (2.0,0.78) arc (90:0:0.15) -- (2.15,-0.35) arc (180:360:0.30) -- (2.75,3.9);
+  \draw[thick] (1.3,0.55) -- (1.92,0.55) -- (1.92,-0.35) arc (180:360:0.53) -- (2.98,3.9);
+
+  % Labels A, B, C
+  \node[right,font=\small] at (1.35,3.20) {$A$};
+  \node[left,font=\small] at (1.28,0.66) {$B$};
+  \node[right,font=\small] at (1.35,0.13) {$C$};
+\end{tikzpicture}

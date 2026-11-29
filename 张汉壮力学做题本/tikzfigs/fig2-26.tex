@@ -1,0 +1,40 @@
+\begin{tikzpicture}[scale=1]
+  % Table top and leg
+  \draw[thick] (0,1.5) rectangle (3.3,1.72);
+  \draw[thick] (2.7,1.5) -- (2.7,0);
+
+  % Block m1
+  \draw[thick] (0.55,1.72) rectangle (1.75,2.42);
+  \node[font=\small] at (1.15,2.07) {$m_1$};
+
+  % Block m2
+  \draw[thick] (0.8,2.42) rectangle (1.5,2.97);
+  \node[font=\small] at (1.15,2.695) {$m_2$};
+
+  % Pulley bracket at right edge
+  \draw[thick] (3.3,1.72) -- (4.15,2.68);
+
+  % Lower fixed pulley
+  \fill[white] (3.55,2.0) circle (0.17);
+  \draw[thick] (3.55,2.0) circle (0.17);
+  \fill (3.55,2.0) circle (1.1pt);
+
+  % Upper fixed pulley
+  \fill[white] (4.15,2.68) circle (0.17);
+  \draw[thick] (4.15,2.68) circle (0.17);
+  \fill (4.15,2.68) circle (1.1pt);
+
+  % Ropes from m2 and m1
+  \draw[thin] (1.5,2.85) -- (4.15,2.85);
+  \draw[thin] (1.75,2.17) -- (3.55,2.17);
+
+  % Movable pulley and m3
+  \draw[thin] (3.72,2.0) -- (3.72,0.95);
+  \draw[thin] (4.32,2.68) -- (4.32,0.95);
+  \fill[white] (4.02,0.95) circle (0.3);
+  \draw[thick] (4.02,0.95) circle (0.3);
+  \fill (4.02,0.95) circle (1.2pt);
+  \draw[thin] (4.02,0.95) -- (4.02,0.45);
+  \draw[thick] (3.77,0.0) rectangle (4.27,0.45);
+  \node[font=\small] at (4.02,0.225) {$m_3$};
+\end{tikzpicture}

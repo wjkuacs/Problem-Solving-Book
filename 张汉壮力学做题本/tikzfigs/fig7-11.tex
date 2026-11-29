@@ -1,0 +1,31 @@
+\begin{tikzpicture}[scale=1.0]
+  % Right wall and floor
+  \fill[ground] (2.2,-1.15) rectangle (2.38,2.0);
+  \draw[thick] (2.2,-1.15) -- (2.2,2.0);
+  \draw[thick] (-1.5,-1.15) -- (2.2,-1.15);
+
+  % Rod tilted at -18 deg touching wall at (2.2, -0.05)
+  \begin{scope}[shift={(2.2,-0.05)},rotate=-18]
+    \draw[thick,fill=white] (-3.5,0) rectangle (0,0.18);
+  \end{scope}
+
+  % Peg at (0.35, 0.36)
+  \draw[thick] (0.35,0.36) circle (0.12);
+  \draw[thin] (0.27,0.36) -- (0.43,0.36) (0.35,0.28) -- (0.35,0.44);
+
+  % Dashed horizontal line and vertical line B
+  \draw[dashedaux] (-1.5,-0.05) -- (2.2,-0.05);
+  \draw[dashedaux] (0.35,0.6) -- (0.35,1.7);
+  \node[left] at (0.35,1.5) {\small B};
+  \node[left] at (2.2,1.65) {\small A};
+  \draw[<->] (0.35,1.5) -- (2.2,1.5) node[midway,above] {\small $s$};
+
+  % Angle theta
+  \draw (2.2,-0.05) ++(-1.2,0) arc (180:162:1.2);
+  \node at (0.8,0.15) {\small $\theta$};
+
+  % Forces
+  \draw[vec] (2.2,-0.05) -- (1.15,-0.05) node[below,midway] {\small $\boldsymbol{F}_{\mathrm{A}}$};
+  \draw[vec] (0.35,0.58) -- ++(72:0.95) node[right] {\small $\boldsymbol{F}_{\mathrm{B}}$};
+  \draw[vec] (-0.1,0.72) -- (-0.1,-0.65) node[below] {\small $m_0 g$};
+\end{tikzpicture}

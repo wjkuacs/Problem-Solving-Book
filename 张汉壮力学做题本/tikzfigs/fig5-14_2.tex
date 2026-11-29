@@ -1,0 +1,17 @@
+\begin{tikzpicture}
+  % Axes
+  \draw[axis] (-0.5,0) -- (4.2,0) node[below] {\small $x$};
+  \draw[axis] (0,-1.8) -- (0,1.9) node[left] {\small $E_{\mathrm{p}}$};
+  \node[below left=1pt] at (0,0) {\small $O$};
+
+  % Dashed A/x^3
+  \draw[dashed,thick,domain=0.62:3.6,samples=60] plot (\x,{0.48/(\x*\x*\x) + 0.15});
+  \node at (1.85,0.95) {\small $\dfrac{A}{x^3}$};
+
+  % Dashed -B/x
+  \draw[dashed,thick,domain=0.58:3.6,samples=60] plot (\x,{-0.95/\x});
+  \node at (1.95,-1.15) {\small $-\dfrac{B}{x}$};
+
+  % Solid Ep = A/x^3 - B/x
+  \draw[thick,domain=0.44:3.6,samples=80] plot (\x,{0.25/(\x*\x*\x) - 0.88/\x});
+\end{tikzpicture}

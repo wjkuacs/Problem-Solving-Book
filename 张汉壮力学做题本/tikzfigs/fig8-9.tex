@@ -1,0 +1,33 @@
+\begin{tikzpicture}[scale=0.9]
+  % Water inside container
+  \fill[black!8] (-1.8,0) rectangle (1.8,1.55);
+  \foreach \y in {0.25,0.55,0.85,1.15,1.40} {
+    \draw[very thin,dash pattern=on 5pt off 3.5pt] (-1.72,\y) -- (1.72,\y);
+  }
+  \draw[thin] (-1.8,1.55) -- (1.8,1.55);
+
+  % Water inside outlet pipe
+  \draw[black!8,line width=4.5pt] (1.8,0.85) -- (2.75,0.85) arc (-90:0:0.30) -- (3.05,2.65) arc (180:90:0.25) -- (3.65,2.90);
+
+  % Container body (double-line style via thick outer + inner or clean thick wall)
+  \draw[thick,rounded corners=6pt] (-0.45,3.1) -- (-0.45,2.6) -- (-1.8,2.6) -- (-1.8,0) -- (1.8,0) -- (1.8,0.75);
+  \draw[thick,rounded corners=6pt] (0.45,3.1) -- (0.45,2.6) -- (1.8,2.6) -- (1.8,0.95);
+
+  % Outlet pipe walls
+  \draw[thick] (1.8,0.75) -- (2.75,0.75) arc (-90:0:0.40) -- (3.15,2.65) arc (180:90:0.15) -- (3.65,2.80);
+  \draw[thick] (1.8,0.95) -- (2.75,0.95) arc (-90:0:0.20) -- (2.95,2.65) arc (180:90:0.35) -- (3.65,3.00);
+
+  % Compressed air arrow & label
+  \draw[vec] (0,3.55) -- (0,2.75);
+  \node[above,font=\small] at (0,3.55) {压缩空气};
+
+  % Spray at outlet
+  \draw[thin,dash pattern=on 2pt off 2pt] (3.70,2.95) -- (4.05,3.05);
+  \draw[thin,dash pattern=on 2pt off 2pt] (3.70,2.90) -- (4.08,2.90);
+  \draw[thin,dash pattern=on 2pt off 2pt] (3.70,2.85) -- (4.05,2.75);
+
+  % Height h dimension
+  \draw[thin] (1.8,1.55) -- (2.6,1.55);
+  \draw[thin] (3.3,2.90) -- (2.2,2.90);
+  \draw[<->,thin] (2.40,1.55) -- (2.40,2.90) node[midway,left,font=\small] {$h$};
+\end{tikzpicture}

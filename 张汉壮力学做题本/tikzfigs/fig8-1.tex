@@ -1,0 +1,66 @@
+\begin{tikzpicture}[scale=0.85]
+  % Ceiling
+  \fill[ground] (-0.9,5.3) rectangle (0.9,5.55);
+  \draw[thick] (-0.9,5.3) -- (0.9,5.3);
+  \draw[thin] (0,5.3) -- (0,4.95);
+
+  % Spring balance
+  \draw[thick,rounded corners=2pt] (-0.36,3.45) -- (-0.36,4.7) -- (-0.12,4.95) -- (0.12,4.95) -- (0.36,4.7) -- (0.36,3.45) -- (0.12,3.25) -- (-0.12,3.25) -- cycle;
+  \draw[thin] (0,4.82) circle (2pt);
+  \draw[thin] (0,3.35) circle (2pt);
+  % Scale slot & ticks
+  \draw[thin] (-0.06,3.58) rectangle (0.12,4.62);
+  \foreach \y in {3.65,3.75,...,4.55} {
+    \draw[very thin] (-0.26,\y) -- (-0.12,\y);
+  }
+  \foreach \y in {3.70,3.95,4.20,4.45} {
+    \draw[thin] (-0.28,\y) -- (-0.10,\y);
+  }
+  % Pointer
+  \fill (-0.04,4.25) -- (0.08,4.28) -- (0.08,4.22) -- cycle;
+  % Hook & string
+  \draw[thin] (0,3.25) -- (0,3.05) arc (90:-180:0.08);
+  \draw[thin] (0,2.89) -- (0,2.45);
+
+  % Liquid in beaker
+  \fill[black!8] (-1.05,1.68) rectangle (1.05,2.52);
+  \foreach \y in {1.82,2.02,2.22,2.40} {
+    \draw[very thin,dash pattern=on 4pt off 3pt] (-0.98,\y) -- (0.98,\y);
+  }
+  \draw[thin] (-1.05,2.52) -- (1.05,2.52);
+
+  % Submerged cube
+  \fill[white] (-0.42,1.88) rectangle (0.42,2.45);
+  \fill[pattern=north east lines,pattern color=black!55] (-0.42,1.88) rectangle (0.42,2.45);
+  \draw[thick] (-0.42,1.88) rectangle (0.42,2.45);
+
+  % Beaker
+  \draw[thick] (-1.28,2.78) .. controls (-1.12,2.72) and (-1.05,2.55) .. (-1.05,2.35) -- (-1.05,1.82) arc (180:270:0.15) -- (0.90,1.67) arc (270:360:0.15) -- (1.05,2.35) .. controls (1.05,2.55) and (1.12,2.72) .. (1.28,2.78);
+
+  % Scale pan
+  \draw[thick] (-1.65,1.67) -- (-1.50,1.56) -- (1.50,1.56) -- (1.65,1.67);
+  \draw[thin] (-1.50,1.67) -- (1.50,1.67);
+
+  % Scale neck
+  \draw[thick] (-0.52,1.56) -- (-0.52,1.34);
+  \draw[thick] (0.52,1.56) -- (0.52,1.34);
+
+  % Dial
+  \draw[thick] (0,0.68) circle (0.86);
+  \draw[thin] (0,0.68) circle (0.74);
+  \foreach \ang in {0,10,...,350} {
+    \draw[very thin] (0,0.68) ++(\ang:0.74) -- ++(\ang:0.08);
+  }
+  \foreach \ang/\lbl in {90/0, 30/2, -30/4, -90/6, -150/8, 150/10} {
+    \draw[thin] (0,0.68) ++(\ang:0.70) -- ++(\ang:0.12);
+    \node[font=\tiny] at ($(0,0.68)+(\ang:0.53)$) {\lbl};
+  }
+  % Dial pointer
+  \fill (0,0.68) circle (1.4pt);
+  \draw[thin,->] (0,0.68) -- ++(42:0.65);
+
+  % Scale base
+  \draw[thick] (-0.75,-0.32) rectangle (0.75,-0.16);
+  \draw[thick] (-0.60,-0.16) .. controls (-0.48,-0.04) and (-0.45,0.08) .. (-0.45,0.12);
+  \draw[thick] (0.60,-0.16) .. controls (0.48,-0.04) and (0.45,0.08) .. (0.45,0.12);
+\end{tikzpicture}

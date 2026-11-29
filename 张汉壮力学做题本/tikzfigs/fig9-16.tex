@@ -1,0 +1,35 @@
+\begin{tikzpicture}[>=Stealth]
+  % Platform (3D disk)
+  \draw[thick] (-2.1,0) arc (180:360:2.1 and 0.65);
+  \draw[thick] (-2.1,0) -- (-2.1,-0.14) arc (180:360:2.1 and 0.65) -- (2.1,0);
+  \draw[thick] (2.1,0) arc (0:180:2.1 and 0.65);
+
+  % Rotation arrow below platform
+  \draw[->,thin] (-0.8,-0.88) arc (-108:-72:2.6 and 0.7);
+
+  % Two fork brackets
+  \draw[thick] (-1.05,-0.15) -- (-1.05,0.85);
+  \draw[thick] (1.05,0.18) -- (1.05,1.45);
+
+  % Tilted horizontal shaft
+  \draw[thick,fill=black!25] (-1.55,0.68) -- (1.55,1.72) -- (1.55,1.86) -- (-1.55,0.82) -- cycle;
+  \coordinate (O) at (0,1.26);
+  \node[above=2pt,font=\small] at (O) {$O$};
+
+  % Vertical dashed line
+  \draw[dashedaux] (O) -- (0,0.05);
+
+  % Pendulum rod and bob
+  \coordinate (B) at (0.55,0.28);
+  \draw[thick] (O) -- (B);
+  \filldraw[fill=white,draw=black,thick] (B) circle (0.14);
+
+  % Length l dimension
+  \draw[thin] ($(O)+(32:0.12)$) -- ($(O)+(32:0.28)$);
+  \draw[thin] ($(B)+(32:0.12)$) -- ($(B)+(32:0.28)$);
+  \draw[<->,thin] ($(O)+(32:0.2)$) -- ($(B)+(32:0.2)$) node[midway,above right=-2pt,font=\small] {$l$};
+
+  % Labels m and m0
+  \node[left=2pt,font=\small] at ($(O)!0.55!(B)$) {$m$};
+  \node[below right=1pt,font=\small] at (B) {$m_0$};
+\end{tikzpicture}

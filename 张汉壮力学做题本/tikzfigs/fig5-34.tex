@@ -1,0 +1,24 @@
+\begin{tikzpicture}
+  % Axes
+  \draw[axis] (-3.4,0) -- (2.2,0) node[below] {\small $x$};
+  \draw[axis] (0,-1.1) -- (0,1.6) node[left] {\small $y$};
+  \node[below left=1pt] at (0,0) {\small $O$};
+
+  % Incoming particle m
+  \draw[thick,fill=white] (-2.6,0.18) circle (0.22);
+  \node[above=6pt] at (-2.6,0.18) {\small $m$};
+  \draw[vec] (-2.6,0.18) -- (-1.6,0.18) node[above=2pt,midway] {\small $\boldsymbol{v}_{10}$};
+
+  % Target particle at O
+  \draw[thick] (0,0) circle (0.32);
+
+  % Outgoing velocity vectors v1 and v2
+  \draw[vec] (0,0) -- (36:1.45) node[above left=-1pt] {\small $\boldsymbol{v}_1$};
+  \draw[vec] (0,0) -- (-28:1.45) node[below left=-1pt] {\small $\boldsymbol{v}_2$};
+
+  % Angles alpha and beta
+  \draw (0.55,0) arc (0:36:0.55);
+  \node at (18:0.78) {\small $\alpha$};
+  \draw (0.55,0) arc (0:-28:0.55);
+  \node at (-14:0.78) {\small $\beta$};
+\end{tikzpicture}

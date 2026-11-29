@@ -1,0 +1,48 @@
+\begin{tikzpicture}[scale=0.9]
+  % Pipe liquid fill
+  \begin{scope}
+    \clip (-2.8,0.85) -- (-1.3,0.85) .. controls (-0.85,0.85) and (-0.75,0.35) .. (-0.3,0.35) -- (1.1,0.35) .. controls (1.55,0.35) and (1.65,0.85) .. (2.1,0.85) -- (3.2,0.85) -- (3.2,-0.85) -- (2.1,-0.85) .. controls (1.65,-0.85) and (1.55,-0.35) .. (1.1,-0.35) -- (-0.3,-0.35) .. controls (-0.75,-0.35) and (-0.85,-0.85) .. (-1.3,-0.85) -- (-2.8,-0.85) -- cycle;
+    \fill[black!8] (-2.9,-0.9) rectangle (3.3,0.9);
+    \foreach \y in {-0.6,-0.3,0,0.3,0.6} {
+      \draw[very thin,dash pattern=on 5pt off 3.5pt] (-2.8,\y) -- (3.2,\y);
+    }
+  \end{scope}
+
+  % U-tube mercury fill
+  \begin{scope}
+    \clip (-1.52,-0.85) -- (-1.52,-2.2) arc (180:360:1.06 and 0.95) -- (0.60,-0.35) -- (0.30,-0.35) -- (0.30,-2.2) arc (360:180:0.76 and 0.65) -- (-1.22,-0.85) -- cycle;
+    % Mercury level: left at -1.95, right at -1.25
+    \fill[black!25] (-1.6,-3.2) rectangle (-0.4,-1.95);
+    \fill[black!25] (-0.4,-3.2) rectangle (0.7,-1.25);
+    \draw[thin] (-1.55,-1.95) -- (-1.18,-1.95);
+    \draw[thin] (0.28,-1.25) -- (0.65,-1.25);
+  \end{scope}
+
+  % Pipe and U-tube outer walls
+  \draw[thick] (-2.8,0.85) -- (-1.3,0.85) .. controls (-0.85,0.85) and (-0.75,0.35) .. (-0.3,0.35) -- (1.1,0.35) .. controls (1.55,0.35) and (1.65,0.85) .. (2.1,0.85) -- (3.2,0.85);
+  \draw[thick] (-2.8,-0.85) -- (-1.52,-0.85) -- (-1.52,-2.2) arc (180:360:1.06 and 0.95) -- (0.60,-0.35) -- (1.1,-0.35) .. controls (1.55,-0.35) and (1.65,-0.85) .. (2.1,-0.85) -- (3.2,-0.85);
+  \draw[thick] (-1.22,-0.85) .. controls (-0.80,-0.85) and (-0.72,-0.35) .. (-0.3,-0.35) -- (0.30,-0.35) -- (0.30,-2.2) arc (360:180:0.76 and 0.65) -- (-1.22,-0.85);
+
+  % Cross-section ellipses
+  \draw[thick] (-1.37,0.85) arc (90:-90:0.22 and 0.85);
+  \draw[thin,dashed] (-1.37,0.85) arc (90:270:0.22 and 0.85);
+  \draw[thick] (0.45,0) ellipse (0.10 and 0.35);
+
+  % Labels in pipe
+  \node[above,font=\small] at (-1.37,0.92) {$S_A$};
+  \node[above,font=\small] at (0.45,0.42) {$S_B$};
+  \node[font=\small,fill=black!8,inner sep=1pt] at (2.45,0) {$\rho$};
+
+  % Velocity arrow
+  \draw[vec] (-3.15,0) -- (-2.15,0) node[midway,below,font=\small] {$\boldsymbol{v}$};
+
+  % U-tube labels
+  \node[right,font=\small] at (-1.20,-1.10) {$A$};
+  \node[left,font=\small] at (0.28,-0.65) {$B$};
+  \node[right,font=\small] at (0.66,-1.75) {$\rho'$};
+
+  % Height difference h
+  \draw[thin] (-1.22,-1.95) -- (-0.35,-1.95);
+  \draw[thin] (0.30,-1.25) -- (-0.65,-1.25);
+  \draw[<->,thin] (-0.50,-1.95) -- (-0.50,-1.25) node[midway,left,font=\small] {$h$};
+\end{tikzpicture}

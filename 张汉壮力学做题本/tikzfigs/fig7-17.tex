@@ -1,0 +1,21 @@
+\begin{tikzpicture}[scale=0.9]
+  % Bottom disk
+  \draw[thick,fill=white] (-1.35,-0.5) -- (-1.35,-0.62) arc (180:360:1.35 and 0.42) -- (1.35,-0.5);
+  \draw[thick,fill=white] (0,-0.5) ellipse (1.35 and 0.42);
+
+  % Connecting rod
+  \draw[thick,fill=white] (-0.06,-0.5) rectangle (0.06,1.35);
+
+  % Top disk
+  \draw[thick,fill=white] (-1.35,1.5) -- (-1.35,1.38) arc (180:360:1.35 and 0.42) -- (1.35,1.5);
+  \draw[thick,fill=white] (0,1.5) ellipse (1.35 and 0.42);
+
+  % Axis through top disk diameter
+  \draw[thin] (-1.8,1.5) -- (1.8,1.5);
+  \draw[->] (0,1.5) -- ({1.35*cos(48)},{1.5+0.42*sin(48)}) node[midway,above left,inner sep=1pt] {\small $R$};
+
+  % Length l dimension
+  \draw[thin] (1.35,-0.5) -- (2.15,-0.5);
+  \draw[thin] (1.8,1.5) -- (2.15,1.5);
+  \draw[<->] (2.0,-0.5) -- (2.0,1.5) node[midway,right] {\small $l$};
+\end{tikzpicture}

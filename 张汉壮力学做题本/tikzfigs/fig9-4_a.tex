@@ -1,0 +1,39 @@
+\begin{tikzpicture}[>=Stealth]
+  % Wheels
+  \def\R{0.72}
+  \def\L{1.55}
+  \foreach \sx in {-\L, \L} {
+    \draw[thick] (\sx,0) circle (\R);
+    \draw[thin] (\sx,0) circle (0.12);
+    \draw[thin] (\sx-0.12,0) -- (\sx+0.12,0);
+    \draw[thin] (\sx,-0.12) -- (\sx,0.12);
+  }
+  % Wheel rotation arrows
+  \draw[->,thin] (-\L+0.90, 0.35) arc (22:-28:0.95);
+  \draw[->,thin] (\L-0.90, 0.35) arc (158:208:0.95);
+
+  % Dimension 2l
+  \draw[thin] (-\L,0) -- (-\L,-1.15);
+  \draw[thin] (\L,0) -- (\L,-1.15);
+  \draw[<->,thin] (-\L,-1.0) -- (\L,-1.0) node[midway,fill=white,inner sep=2pt,font=\small] {$2l$};
+
+  % Rod
+  \draw[thick] (-2.15,\R) rectangle (2.75,\R+0.28);
+  \draw[dashedaux] (-2.15,\R) -- (-2.55,\R) -- (-2.55,\R+0.28) -- (-2.15,\R+0.28);
+  \draw[dashedaux] (2.35,\R) -- (2.35,\R+0.28);
+
+  % x-axis along rod centerline
+  \draw[axis] (-2.7,\R+0.14) -- (3.3,\R+0.14) node[below,font=\small] {$x$};
+
+  % Centerline O and displaced CM
+  \draw[dashedaux] (0,-0.65) -- (0,\R+0.85);
+  \node[below left,font=\small] at (0,\R) {$O$};
+  \fill (0,\R+0.14) circle (1.5pt);
+
+  \def\xcm{0.48}
+  \fill (\xcm,\R+0.14) circle (1.5pt);
+  \draw[thin] (\xcm,\R+0.14) -- (\xcm,\R+0.85);
+  \draw[->,thin] (-0.38,\R+0.68) -- (0,\R+0.68);
+  \draw[<-,thin] (\xcm,\R+0.68) -- (\xcm+0.38,\R+0.68);
+  \node[font=\small] at (0.5*\xcm,\R+0.68) {$x$};
+\end{tikzpicture}

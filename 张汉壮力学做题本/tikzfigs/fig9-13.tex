@@ -1,0 +1,35 @@
+\begin{tikzpicture}[>=Stealth]
+  % Vertical shaft
+  \draw[thick] (-0.1,-1.4) -- (-0.1,2.0);
+  \draw[thick] (0.1,-1.4) -- (0.1,2.0);
+  \draw[thick] (0,2.0) ellipse (0.1 and 0.04);
+  \draw[thick] (-0.1,-1.4) arc (180:360:0.1 and 0.04);
+  \draw[dashedaux] (0,-1.6) -- (0,2.5);
+
+  % Rotation arrow omega
+  \draw[->,thin] (-0.22,2.32) arc (160:380:0.22 and 0.08) node[right,font=\small] {$\omega$};
+
+  % Tilted rod at angle 14 deg above horizontal
+  \def\ang{14}
+  \coordinate (J) at (0.1,0.2);
+  \begin{scope}[shift={(J)},rotate=\ang]
+    \draw[thick,fill=white] (0,-0.08) -- (2.7,-0.08) arc (-90:90:0.04 and 0.08) -- (0,0.08);
+    \draw[thick] (2.7,0.08) arc (90:270:0.04 and 0.08);
+    % Spring around rod
+    \draw[thin,decorate,decoration={coil,amplitude=4.5pt,segment length=5.5pt,aspect=0.55}]
+      (0.08,0.08) -- (1.85,0.08);
+    % Ring / collar at x = 1.95
+    \coordinate (B) at (1.95,0);
+  \end{scope}
+
+  % Angle theta
+  \draw[thin] (0.1,0.75) arc (90:\ang:0.55);
+  \node[font=\small] at (0.45,0.78) {$\theta$};
+
+  % Force vectors at B
+  \draw[vec] (B) -- ($(B)+(\ang+180:0.85)$) node[above=2pt,font=\small] {$kx$};
+  \draw[vec] (B) -- ($(B)+(\ang+90:1.05)$) node[above right=-2pt,font=\small] {$\boldsymbol{F}_{\mathrm{N}}$};
+  \draw[vec] (B) -- ++(1.15,0) node[above,font=\small] {$m\omega^2 r$};
+  \draw[vec] (B) -- ++(0,-1.05) node[right,font=\small] {$m\boldsymbol{g}$};
+  \fill (B) circle (1.5pt);
+\end{tikzpicture}

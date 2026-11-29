@@ -1,0 +1,32 @@
+\begin{tikzpicture}[scale=1.0]
+  % Outer circular orbit of radius r
+  \draw[thick] (0,0) circle (1.9);
+
+  % Moon
+  \draw[thick] (0,0) circle (0.48);
+  \fill (0,0) circle (1.5pt);
+  \node[below] at (0,-0.65) {\small $m_{\mbox{\scriptsize 月}}$};
+
+  % Radius r and R_月
+  \draw[->,thin] (0,0) -- (28:1.9) node[midway,above left=-1pt] {\small $r$};
+  \draw[->,thin] (0,0) -- (-22:0.48);
+  \node[below=-1pt] at (0.12,-0.16) {\footnotesize $R_{\mbox{\tiny 月}}$};
+
+  % Transfer ellipse: apogee at (0,1.9), perigee at (0,-0.48)
+  % Center at (0, 0.71), semi-major b_y = 1.19, semi-minor a_x = 0.65
+  \draw[thick,postaction={decorate},decoration={markings,mark=at position 0.52 with {\arrow{Stealth}}}]
+    (0,1.9) arc[start angle=90,end angle=270,x radius=0.65,y radius=1.19];
+  \draw[dashedaux]
+    (0,1.9) arc[start angle=90,end angle=-90,x radius=0.65,y radius=1.19];
+
+  % Space station at P
+  \filldraw[fill=white,draw=black,thick] (0,1.9) circle (0.18);
+  \node at (0,1.9) {\small $P$};
+  \node[above] at (0,2.10) {\small $m$};
+
+  % Ejected mass m1
+  \filldraw[fill=white,draw=black,thick] (-1.25,1.9) circle (0.15);
+  \node[above] at (-1.25,2.08) {\small $m_1$};
+  \draw[vec] (-1.40,1.9) -- (-2.15,1.9);
+  \node[above] at (-1.85,1.92) {\small $\boldsymbol{v}_1$};
+\end{tikzpicture}

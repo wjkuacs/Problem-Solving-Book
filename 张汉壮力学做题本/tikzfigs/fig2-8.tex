@@ -1,0 +1,27 @@
+\begin{tikzpicture}[scale=1]
+  % Axes through pulley center
+  \draw[thin] (-1.2,1.5) -- (1.2,1.5);
+  \draw[axis] (0,2.45) -- (0,-1.15);
+  \node[above right,font=\small] at (0,2.15) {$O$};
+
+  % Pulley
+  \draw[thick] (0,1.5) circle (0.72);
+
+  % Left rope & mass m1
+  \draw[thin] (-0.72,1.5) -- (-0.72,-0.85);
+  \fill (-0.72,0.1) circle (2pt);
+  \node[left,font=\small] at (-0.78,0.1) {$m_1$};
+  \draw[vec] (-0.72,0.1) -- (-0.72,0.75);
+  \node[left,font=\small] at (-0.75,0.65) {$F_{\mathrm{f}}$};
+  \draw[vec] (-0.72,0.1) -- (-0.72,-0.65);
+  \node[left,font=\small] at (-0.75,-0.55) {$m_1 g$};
+
+  % Right rope & mass m2
+  \draw[thin] (0.72,1.5) -- (0.72,-0.85);
+  \fill (0.72,0.1) circle (2pt);
+  \node[right,font=\small] at (0.78,0.1) {$m_2$};
+  \draw[vec] (0.72,0.1) -- (0.72,0.75);
+  \node[right,font=\small] at (0.75,0.65) {$F_{\mathrm{f}}$};
+  \draw[vec] (0.72,0.1) -- (0.72,-0.65);
+  \node[right,font=\small] at (0.75,-0.55) {$m_2 g$};
+\end{tikzpicture}

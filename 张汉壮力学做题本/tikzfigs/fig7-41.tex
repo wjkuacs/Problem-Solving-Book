@@ -1,0 +1,32 @@
+\begin{tikzpicture}[scale=0.9]
+  % Base
+  \draw[thick,fill=white] (-1.35,-1.25) -- (-1.35,-1.35) arc (180:360:1.35 and 0.38) -- (1.35,-1.25);
+  \draw[thick,fill=white] (0,-1.25) ellipse (1.35 and 0.38);
+
+  % Stand and cup at O=(0,0)
+  \draw[thick,fill=white] (-0.07,-1.25) rectangle (0.07,-0.15);
+  \draw[thick,fill=white] (-0.18,0.05) arc (180:360:0.18 and 0.2) -- (0.11,0.05) arc (360:180:0.11 and 0.12) -- cycle;
+  \node[above left,inner sep=1pt] at (-0.05,0.12) {\small $O$};
+
+  % Horizontal dashed line & angle theta
+  \draw[dashedaux] (0,0) -- (1.75,0);
+  \draw (0.72,0) arc (0:22:0.72);
+  \node at (0.92,0.16) {\small $\theta$};
+
+  % Tilted shaft and thick flywheel
+  \begin{scope}[rotate=22]
+    \draw[thick,fill=white] (0,-0.04) rectangle (1.65,0.04);
+    \node[above] at (0.95,0.06) {\small $l$};
+    % Thick disk
+    \draw[thick,fill=white] (1.65,-0.72) arc (-90:90:0.24 and 0.72) -- (1.82,0.72) arc (90:-90:0.24 and 0.72) -- cycle;
+    \draw[thick,fill=white] (1.65,0) ellipse (0.24 and 0.72);
+    % Axle tip
+    \draw[thick,fill=white] (1.82,-0.05) rectangle (2.12,0.05);
+    \draw[thick,fill=white] (2.12,0) ellipse (0.02 and 0.05);
+    % Radius R
+    \draw[->] (1.65,0) -- ++(-65:0.24 and 0.72) node[midway,right,inner sep=1pt] {\small $R$};
+    % Spin omega0
+    \draw[->,thick] (1.72,0.92) arc (70:130:0.45 and 0.35);
+    \node[above] at (1.55,1.02) {\small $\omega_0$};
+  \end{scope}
+\end{tikzpicture}

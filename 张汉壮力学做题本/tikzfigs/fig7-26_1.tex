@@ -1,0 +1,34 @@
+\begin{tikzpicture}[scale=0.95]
+  % Outer dashed circle centered at axis (0.9,0), radius 1.8
+  \draw[dashedaux] (0.9,0) circle (1.8);
+
+  % Inner disk circle centered at (0,0), radius 0.9
+  \draw[thick] (0,0) circle (0.9);
+  \fill (0,0) circle (1.5pt);
+  \node[above left,inner sep=1pt] at (-0.25,0) {\small $R$};
+
+  % Horizontal line
+  \draw[thin] (-1.4,0) -- (2.9,0);
+
+  % Four masses on inner circle
+  \fill (-0.9,0) circle (3.5pt);
+  \fill (0.9,0) circle (3.5pt) node[above right,inner sep=2pt] {\small 轴};
+  \fill (0,0.9) circle (3.5pt);
+  \fill (0,-0.9) circle (3.5pt);
+
+  % Dashed lines to axis and center
+  \draw[dashedaux] (0,0.9) -- (0.9,0) -- (0,-0.9) -- (0,0);
+  \node[above left,inner sep=1pt] at (0.55,-0.55) {\small $R_2$};
+
+  % Left mass arrows
+  \draw[vec] (-0.9,0) -- (-0.9,1.35) node[left] {\small $\omega_1 \cdot 2R$};
+  \draw[vec] (-0.9,0) -- (-0.9,-1.35) node[left] {\small $\boldsymbol{v}_0$};
+
+  % Bottom mass arrows
+  \draw[vec] (0,-0.9) -- (1.05,-0.9) node[right] {\small $\boldsymbol{v}_0$};
+  \draw[dashed,->,thick] (0,-0.9) -- ++(135:0.95) node[above left,inner sep=1pt] {\small $\omega_2 \cdot R_2$};
+  \draw[dashedaux] (0,-0.9) -- ++(-45:0.75);
+  \draw[dashedaux] (1.05,-0.9) -- ++(-135:0.74);
+  \draw (0.45,-0.9) arc (0:-45:0.45);
+  \node at (0.62,-1.12) {\small $\theta$};
+\end{tikzpicture}

@@ -1,0 +1,35 @@
+\begin{tikzpicture}
+  \def\R{1.15}
+  \def\alp{32}
+  % Base line and inclined ramp
+  \draw[thick] (0,0) -- (4.5,0);
+  \draw[thick] (0,0) -- (0,1.5) -- (4.2,0);
+
+  % Height h dimension
+  \draw[thin] (-0.35,1.5) -- (0,1.5);
+  \draw[thin] (-0.35,0) -- (0,0);
+  \draw[<->] (-0.22,0) -- (-0.22,1.5) node[midway,left=1pt] {\small $h$};
+
+  % Ball A at top of ramp
+  \draw[thick,fill=white] (0.28,1.58) circle (4.5pt);
+  \node[above=5pt] at (0.28,1.58) {\small $A$};
+
+  % Circular loop centered at (4.5, R) with gap BC at top
+  \coordinate (O) at (4.5,\R);
+  \draw[thick] (O) ++({90-\alp}:\R) arc ({90-\alp}:{-270+\alp}:\R);
+
+  % Radii OB, OC and vertical dashed line
+  \draw[dashedaux] (O) -- ++(0,\R+0.55);
+  \draw[dashedaux] (O) -- ++(0,-0.35);
+  \draw[thick] (O) -- ++({90-\alp}:\R) coordinate (B) node[midway,right=1pt] {\small $R$};
+  \draw[thick] (O) -- ++({90+\alp}:\R) coordinate (C);
+  \fill (O) circle (1.4pt) node[below right=1pt] {\small $O$};
+  \node[above right=1pt] at (B) {\small $B$};
+  \node[above left=1pt] at (C) {\small $C$};
+
+  % Angle arcs alpha
+  \draw (O) ++(90:0.42) arc (90:{90-\alp}:0.42);
+  \node at ($(O)+(74:0.62)$) {\small $\alpha$};
+  \draw (O) ++(90:0.42) arc (90:{90+\alp}:0.42);
+  \node at ($(O)+(106:0.62)$) {\small $\alpha$};
+\end{tikzpicture}

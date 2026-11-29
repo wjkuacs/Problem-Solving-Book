@@ -1,0 +1,30 @@
+\begin{tikzpicture}[>=Stealth]
+  % Ground and walls
+  \fill[ground] (-2.75,-0.22) rectangle (2.75,0);
+  \fill[ground] (-2.75,0) rectangle (-2.55,1.95);
+  \fill[ground] (2.55,0) rectangle (2.75,1.95);
+  \draw[thick] (-2.55,1.95) -- (-2.55,0) -- (2.55,0) -- (2.55,1.95);
+
+  % Top configuration (unstretched springs)
+  \draw[ground,thick] (-0.35,1.12) rectangle (0.35,1.78);
+  \draw[spring] (-1.75,1.45) -- (-0.35,1.45);
+  \draw[spring] (0.35,1.45) -- (1.75,1.45);
+
+  % Dimension lines at top
+  \draw[thin] (-2.55,1.95) -- (-2.55,2.3);
+  \draw[thin] (-1.75,1.35) -- (-1.75,2.3);
+  \draw[thin] (-0.35,1.78) -- (-0.35,2.3);
+  \draw[thin] (0.35,1.78) -- (0.35,2.3);
+  \draw[thin] (1.75,1.35) -- (1.75,2.3);
+  \draw[thin] (2.55,1.95) -- (2.55,2.3);
+
+  \draw[<->,thin] (-2.55,2.15) -- (-1.75,2.15) node[midway,above,font=\footnotesize] {$10\,\mathrm{cm}$};
+  \draw[<->,thin] (-1.75,2.15) -- (-0.35,2.15) node[midway,above,font=\footnotesize] {$20\,\mathrm{cm}$};
+  \draw[<->,thin] (0.35,2.15) -- (1.75,2.15) node[midway,above,font=\footnotesize] {$20\,\mathrm{cm}$};
+  \draw[<->,thin] (1.75,2.15) -- (2.55,2.15) node[midway,above,font=\footnotesize] {$10\,\mathrm{cm}$};
+
+  % Bottom configuration (attached springs)
+  \draw[ground,thick] (-0.35,0) rectangle (0.35,0.66);
+  \draw[spring] (-2.55,0.33) -- (-0.35,0.33) node[midway,above=4pt,font=\small] {$k_1$};
+  \draw[spring] (0.35,0.33) -- (2.55,0.33) node[midway,above=4pt,font=\small] {$k_2$};
+\end{tikzpicture}

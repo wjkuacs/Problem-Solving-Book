@@ -1,0 +1,18 @@
+\begin{tikzpicture}[scale=1.0]
+  % Horizontal plane
+  \draw[thick] (-2.4,-0.85) -- (1.4,-0.85) -- (2.4,0.65) -- (-1.4,0.65) -- cycle;
+
+  % Disk in perspective
+  \draw[thick,fill=white] (-1.05,-0.12) -- (-1.05,-0.22) arc (180:360:1.05 and 0.36) -- (1.05,-0.12);
+  \draw[thick,fill=white] (0,-0.12) ellipse (1.05 and 0.36);
+
+  % Radius R
+  \draw[->] (0,-0.12) -- ({1.05*cos(40)},{-0.12+0.36*sin(40)}) node[midway,below right,inner sep=1pt] {\small $R$};
+
+  % Vertical axis
+  \draw[axis] (0,-0.12) -- (0,1.85);
+
+  % Rotation arrow
+  \draw[->,thick] (-0.25,1.42) arc (150:390:0.32 and 0.11);
+  \node[right] at (0.35,1.42) {\small $\boldsymbol{\omega}_0$};
+\end{tikzpicture}

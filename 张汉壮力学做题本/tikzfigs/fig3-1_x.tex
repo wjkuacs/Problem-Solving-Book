@@ -1,0 +1,42 @@
+\begin{tikzpicture}[scale=0.9]
+  \def\th{25}
+  \def\al{25}
+  % Inclined plane
+  \fill[black!20] (0,0) -- (5.2,0) -- (5.2,{5.2*tan(\th)}) -- cycle;
+  \draw[thick] (0,0) -- (5.2,0) -- (5.2,{5.2*tan(\th)}) -- cycle;
+  \draw (0.9,0) arc (0:\th:0.9);
+  \node[font=\footnotesize] at (1.18,0.25) {$\theta$};
+
+  % Cart in rotated coordinates along the slope
+  \begin{scope}[shift={(2.9,{2.9*tan(\th)})}, rotate=\th]
+    % Wheels
+    \draw[thick, fill=white] (-0.65,0.22) circle (0.22);
+    \draw[thick, fill=white] (0.65,0.22) circle (0.22);
+    % Platform
+    \draw[thick, fill=white] (-1.05,0.44) rectangle (1.05,0.58);
+    % Frame
+    \draw[very thick] (-0.55,0.58) -- (-0.55,1.55) -- (0.55,1.55) -- (0.55,0.58);
+    \coordinate (attach) at (-0.55,1.55);
+  \end{scope}
+
+  % Pendulum bob O
+  \coordinate (O) at ($(attach) + ({sin(\al)*1.1}, {-cos(\al)*1.1})$);
+  \draw[thick] (attach) -- (O);
+  \fill (O) circle (2pt);
+
+  % Vertical dashed line from attachment point
+  \draw[dashedaux] (attach) -- ++(0,-1.55);
+  % Angle alpha
+  \draw ($(attach)+(0,-0.65)$) arc (-90:{-90+\al}:0.65);
+  \draw[thin,->] ($(attach)+(-0.42,-0.88)$) node[left, font=\footnotesize] {$\alpha$}
+    to[out=0,in=220] ($(attach)+({0.5*sin(\al*0.5)*0.75},{-0.75*cos(\al*0.5)})$);
+
+  % Coordinate axes at O
+  \draw[axis] ($(O)+(-1.4,0)$) -- ($(O)+(2.1,0)$) node[right, font=\footnotesize] {$x$};
+  \draw[axis] ($(O)+(0,-1.0)$) -- ($(O)+(0,1.65)$) node[left, font=\footnotesize] {$y$};
+  \node[below right, font=\footnotesize] at (O) {$O$};
+
+  % Force vectors
+  \draw[vec] (O) -- ($(O)!1.35!(attach)$) node[above left, font=\footnotesize] {$F_{\mathrm{T}}$};
+  \draw[vec] (O) -- ++(\th:1.45) node[above right, font=\footnotesize] {$m\boldsymbol{a}$};
+\end{tikzpicture}

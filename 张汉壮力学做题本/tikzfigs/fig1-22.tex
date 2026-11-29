@@ -1,0 +1,36 @@
+\begin{tikzpicture}[scale=1.0]
+  % Horizontal reference line
+  \draw[thin] (0,0) -- (5.2,0);
+
+  % Tilted axes along slope (theta = 24 deg)
+  \draw[axis] (-0.2,-0.09) -- ({4.8*cos(24)},{4.8*sin(24)}) node[right] {\small $x$};
+  \draw[axis] (0.2,-0.45) -- ({-1.8*sin(24)},{1.8*cos(24)}) node[left] {\small $y$};
+  \node[below left] at (0,-0.08) {\small $O$};
+
+  % Dashed ball at O and v0
+  \draw[dashedaux, thick] (0,0.14) circle (0.14);
+  \draw[vec] (0.08,0.2) -- (0.85,1.35) node[above left] {\small $\boldsymbol{v}_0$};
+
+  % Angles theta and phi
+  \draw[thin] (0.95,0) arc (0:24:0.95);
+  \node at (1.15,0.22) {\small $\theta$};
+  \draw[thin] (0.65,0) arc (0:56:0.65);
+  \node at (0.65,0.48) {\small $\phi$};
+
+  % Parabolic trajectory landing on slope at distance s=3.8
+  \draw[dashedaux, thick] (0,0.14) .. controls (1.2,2.1) and (2.6,2.85) .. ({3.8*cos(24)},{3.8*sin(24)});
+
+  % Ball near peak with gravity decomposition
+  \coordinate (P) at (2.25,2.22);
+  \filldraw[fill=white, thick] (P) circle (0.14);
+  \draw[vec] (P) -- ++(0,-0.95);
+  \draw[vec] (P) -- ++({-0.95*sin(24)*cos(24)},{-0.95*sin(24)*sin(24)});
+  \draw[vec] (P) -- ++({0.95*cos(24)*sin(24)},{-0.95*cos(24)*cos(24)});
+  \draw[dashedaux] ($(P)+({-0.95*sin(24)*cos(24)},{-0.95*sin(24)*sin(24)})$) -- ($(P)+(0,-0.95)$) -- ($(P)+({0.95*cos(24)*sin(24)},{-0.95*cos(24)*cos(24)})$);
+  \node at ($(P)+(0.12,-0.55)$) {\small $\theta$};
+
+  % Distance s dimension parallel to slope
+  \draw[thin] ({3.8*cos(24)},{3.8*sin(24)}) -- ({3.8*cos(24)+0.45*sin(24)},{3.8*sin(24)-0.45*cos(24)});
+  \draw[<->, thin] ({0.45*sin(24)},{-0.45*cos(24)}) -- ({3.8*cos(24)+0.45*sin(24)},{3.8*sin(24)-0.45*cos(24)})
+    node[midway, fill=white, inner sep=1pt] {\small $s$};
+\end{tikzpicture}

@@ -1,0 +1,34 @@
+\begin{tikzpicture}
+  \def\R{1.45}
+  \def\ang{34}
+  % Ceiling
+  \fill[ground] (-0.75,2.35) rectangle (0.75,2.6);
+  \draw[thick] (-0.75,2.35) -- (0.75,2.35);
+
+  % String and vertical radius
+  \draw[thick] (0,2.35) -- (0,0);
+
+  % Ring
+  \draw[thick] (0,0) circle (\R);
+
+  % Dashed radii at +-theta
+  \draw[dashedaux] (0,0) -- ({90+\ang}:\R);
+  \draw[dashedaux] (0,0) -- ({90-\ang}:\R);
+
+  % Angle arcs theta
+  \draw (0,0.48) arc (90:{90+\ang}:0.48);
+  \node at (-0.18,0.68) {\small $\theta$};
+  \draw (0,0.48) arc (90:{90-\ang}:0.48);
+  \node at (0.18,0.68) {\small $\theta$};
+
+  % Left bead m
+  \draw[thick,fill=white] ({90+\ang}:\R) circle (4.5pt);
+  \node[above left=3pt] at ({90+\ang}:\R) {\small $m$};
+
+  % Right bead m and force vectors
+  \coordinate (Rbead) at ({90-\ang}:\R);
+  \draw[vec] (Rbead) -- ++({90-\ang}:0.85) node[above right=-1pt] {\small $\boldsymbol{F}_{\mathrm{N}}$};
+  \draw[vec] (Rbead) -- ++(0,-0.95) node[right=1pt] {\small $m\boldsymbol{g}$};
+  \draw[thick,fill=white] (Rbead) circle (4.5pt);
+  \node[above left=2pt] at (Rbead) {\small $m$};
+\end{tikzpicture}

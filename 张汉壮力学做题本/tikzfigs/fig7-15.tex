@@ -1,0 +1,15 @@
+\begin{tikzpicture}[scale=1.0]
+  % Axes
+  \draw[axis] (-0.4,0) -- (2.7,0) node[below] {\small $x$};
+  \draw[axis] (0,-1.45) -- (0,1.45) node[left] {\small $y$};
+  \node[below left,inner sep=2pt] at (0,0) {\small $O$};
+
+  % Vertical line along base
+  \draw[thin] (1.8,-1.4) -- (1.8,1.4);
+
+  % Equilateral triangle
+  \draw[thick] (0,0) -- (1.8,1.04) -- (1.8,-1.04) -- cycle;
+
+  % Infinitesimal strip
+  \fill[black] (0.82,-0.474) -- (0.98,-0.566) -- (0.98,0.566) -- (0.82,0.474) -- cycle;
+\end{tikzpicture}

@@ -1,0 +1,33 @@
+\begin{tikzpicture}
+  % Balloon envelope
+  \draw[thick] (-0.38,1.15) .. controls (-1.1,1.75) and (-1.35,2.75) .. (0,3.25)
+    .. controls (1.35,2.75) and (1.1,1.75) .. (0.38,1.15);
+  \draw[thin] (-0.2,1.12) .. controls (-0.6,1.8) and (-0.7,2.7) .. (0,3.25);
+  \draw[thin] (0.2,1.12) .. controls (0.6,1.8) and (0.7,2.7) .. (0,3.25);
+  \draw[thin] (0,1.12) -- (0,3.25);
+
+  % Mouth ring and burner
+  \draw[thick] (0,1.12) ellipse (0.38 and 0.1);
+  \fill (-0.1,1.04) rectangle (0.1,1.16);
+
+  % Suspension ropes
+  \draw[thin] (-0.38,1.12) -- (-0.38,0.45);
+  \draw[thin] (0.38,1.12) -- (0.38,0.45);
+
+  % Ball m with upward arrow
+  \draw[thick,fill=white] (0.22,0.68) circle (0.09);
+  \node[left=1pt] at (0.13,0.68) {\small $m$};
+  \draw[->] (0.22,0.8) -- (0.22,1.08);
+
+  % Basket
+  \draw[thick] (-0.58,-0.45) rectangle (0.58,0.45);
+  \node at (0.24,-0.12) {\small $m_0$};
+
+  % Person stick figure inside basket
+  \fill (-0.22,0.22) circle (0.075);
+  \draw[very thick] (-0.22,0.14) -- (-0.22,-0.16);
+  \draw[very thick] (-0.22,0.06) -- (-0.35,-0.12);
+  \draw[very thick] (-0.22,0.06) -- (-0.06,0.02);
+  \draw[very thick] (-0.22,-0.16) -- (-0.34,-0.45);
+  \draw[very thick] (-0.22,-0.16) -- (-0.10,-0.45);
+\end{tikzpicture}

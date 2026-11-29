@@ -1,0 +1,21 @@
+\begin{tikzpicture}[scale=0.95]
+  % Disk in perspective
+  \draw[thick,fill=white] (-1.85,0) -- (-1.85,-0.12) arc (180:360:1.85 and 0.62) -- (1.85,0);
+  \draw[thick,fill=white] (0,0) ellipse (1.85 and 0.62);
+  \node[below] at (0,-0.05) {\small $O$};
+
+  % Vertical axis
+  \draw[axis] (0,0) -- (0,1.65);
+
+  % Radius R
+  \draw[->] (0,0) -- ({1.85*cos(145)},{0.62*sin(145)}) node[midway,below left,inner sep=1pt] {\small $R$};
+
+  % Four rim masses
+  \fill (0,0.62) circle (3.5pt) node[above right,inner sep=2pt] {\small $m$};
+  \fill (0,-0.62) circle (3.5pt);
+  \fill (-1.85,0) circle (3.5pt) node[left=2pt] {\small $m$};
+  \fill (1.85,0) circle (3.5pt) node[right=2pt] {\small $m$};
+
+  % Toy car mass inside
+  \fill (-0.95,-0.25) circle (3.5pt) node[above=2pt] {\small $m$};
+\end{tikzpicture}

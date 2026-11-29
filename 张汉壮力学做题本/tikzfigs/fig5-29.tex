@@ -1,0 +1,47 @@
+\begin{tikzpicture}
+  \def\ang{30}
+  % Base and incline
+  \draw[thick] (0,0) -- (4.3,0);
+  \draw[thick] (0,0) -- (\ang:4.8) -- (4.15,0);
+  \draw (0.85,0) arc (0:\ang:0.85) node[midway,right=1pt] {\small $\theta$};
+
+  % Pulley at top right of incline
+  \coordinate (Top) at (\ang:4.8);
+  \coordinate (Pul) at ($(Top)+(0.15,0.42)$);
+  \draw[thick] (Top) -- (Pul);
+  \draw[thick,fill=white] (Pul) circle (0.28);
+  \fill (Pul) circle (1.2pt);
+
+  % Rotated frame for stop, plank m2, block m1
+  \begin{scope}[rotate=\ang]
+    % Stopper at x=0
+    \draw[thick] (0,0) -- (0,0.85);
+    % Plank m2 of length l=1.85
+    \draw[thick,fill=white] (0,0) rectangle (1.85,0.28);
+    \node at (1.15,0.14) {\small $m_2$};
+    % Block m1
+    \draw[thick,fill=black!20] (0.04,0.28) rectangle (0.58,0.72);
+    \node[above=1pt] at (0.31,0.72) {\small $m_1$};
+    % Dimension l
+    \draw[thin] (0,0.85) -- (0,1.25);
+    \draw[thin] (1.85,0.28) -- (1.85,1.25);
+    \draw[<->] (0,1.12) -- (1.85,1.12) node[midway,above=1pt] {\small $l$};
+  \end{scope}
+
+  % Rope from m1 to pulley and down to m
+  \coordinate (M1top) at ({\ang}:0.58);
+  \draw[thin] ($(M1top)+({90+\ang}:0.5)$) -- ($(Pul)+({90+\ang}:0.28)$);
+  \coordinate (RopeDrop) at ($(Pul)+(0.28,0)$);
+  \draw[thin] (RopeDrop) -- ($(RopeDrop)+(0,-1.65)$);
+
+  % Block m (shaded) and lower dashed/unshaded position
+  \draw[thick,fill=black!20] ($(RopeDrop)+(-0.22,-1.65)$) rectangle ($(RopeDrop)+(0.22,-2.05)$);
+  \node[right=2pt] at ($(RopeDrop)+(0.22,-1.85)$) {\small $m$};
+  \draw[thin] ($(RopeDrop)+(0,-2.05)$) -- ($(RopeDrop)+(0,-2.55)$);
+  \draw[thick,fill=white] ($(RopeDrop)+(-0.22,-2.55)$) rectangle ($(RopeDrop)+(0.22,-2.95)$);
+
+  % Height h dimension
+  \draw[thin] ($(RopeDrop)+(0.22,-2.05)$) -- ($(RopeDrop)+(0.7,-2.05)$);
+  \draw[thin] ($(RopeDrop)+(0.22,-2.95)$) -- ($(RopeDrop)+(0.7,-2.95)$);
+  \draw[<->] ($(RopeDrop)+(0.55,-2.05)$) -- ($(RopeDrop)+(0.55,-2.95)$) node[midway,right=1pt] {\small $h$};
+\end{tikzpicture}

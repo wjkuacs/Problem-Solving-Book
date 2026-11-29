@@ -1,0 +1,35 @@
+\begin{tikzpicture}[scale=0.9]
+  % Top ceiling and bottom floor
+  \draw[thick] (-0.9,3.8) -- (0.9,3.8);
+  \fill[ground] (-0.9,3.8) rectangle (0.9,4.05);
+  \draw[thick] (-0.9,0) -- (0.9,0);
+  \fill[ground] (-0.9,-0.25) rectangle (0.9,0);
+
+  % Vertical axis
+  \draw[dashedaux] (0,0) -- (0,3.8);
+
+  % Dimension h
+  \draw[thin] (-0.9,3.8) -- (-1.45,3.8);
+  \draw[thin] (-0.9,0) -- (-1.45,0);
+  \draw[thin,<->] (-1.3,0) -- (-1.3,3.8) node[midway, fill=white, inner sep=2pt, font=\footnotesize] {$h$};
+
+  % Circular orbit (dashed ellipse)
+  \draw[dashedaux] (0,2.2) ellipse (1.1 and 0.32);
+  \fill (0,2.2) circle (1.5pt);
+
+  % Strings
+  \coordinate (Top) at (0,3.8);
+  \coordinate (Bot) at (0,0);
+  \coordinate (Ball) at (1.1,2.2);
+  \draw[thick] (Top) -- (Ball) -- (Bot);
+
+  % Angles theta1 and theta2
+  \draw (0,3.0) arc (-90:{-90+atan2(1.1,1.6)}:0.8);
+  \node[font=\footnotesize] at (0.28,2.82) {$\theta_1$};
+  \draw (0,0.95) arc (90:{90-atan2(1.1,2.2)}:0.95);
+  \node[font=\footnotesize] at (0.22,1.18) {$\theta_2$};
+
+  % Ball m
+  \shade[ball color=black!25] (Ball) circle (0.16);
+  \node[right, font=\footnotesize] at ($(Ball)+(0.16,0)$) {$m$};
+\end{tikzpicture}

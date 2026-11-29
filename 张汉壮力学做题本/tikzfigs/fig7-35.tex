@@ -1,0 +1,20 @@
+\begin{tikzpicture}[scale=0.9]
+  % Ramp
+  \draw[thick,fill=black!15] (0,0) -- (0,2.45) -- (0.42,2.45) .. controls (1.1,1.1) and (1.7,0.18) .. (2.45,0.15) .. controls (3.0,0.14) and (3.3,0.45) .. (3.5,0.65) -- (3.78,0.65) -- (3.78,0) -- cycle;
+
+  % Ball m, r
+  \draw[thick,fill=white] (0.85,2.22) circle (0.24);
+  \draw[->] (0.85,2.22) -- ++(45:0.24);
+  \node[right] at (1.08,2.35) {\small $m$};
+  \node[below right,inner sep=1pt] at (0.95,2.15) {\small $r$};
+
+  % Height h0
+  \draw[thin] (-0.45,2.45) -- (0,2.45);
+  \draw[thin] (-0.45,0) -- (0,0);
+  \draw[<->] (-0.32,0) -- (-0.32,2.45) node[midway,left] {\small $h_0$};
+
+  % Height h
+  \draw[thin] (3.78,0.65) -- (4.22,0.65);
+  \draw[thin] (3.78,0) -- (4.22,0);
+  \draw[<->] (4.08,0) -- (4.08,0.65) node[midway,right] {\small $h$};
+\end{tikzpicture}

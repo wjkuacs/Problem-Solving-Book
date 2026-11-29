@@ -1,0 +1,21 @@
+\begin{tikzpicture}
+  % Balls A and B and taut string
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (3.6,0);
+  \coordinate (X) at (5.1,0);
+  \coordinate (Iend) at ($(B)+(38:1.85)$);
+
+  \draw[thick] (A) -- (B);
+  \draw[dashedaux] (B) -- (X);
+
+  \fill (A) circle (3pt);
+  \fill (B) circle (3pt);
+  \node[below=3pt] at (A) {\small A};
+  \node[below=3pt] at (B) {\small B};
+
+  % Impulse vector I
+  \draw[vec] (B) -- (Iend) node[above right=-1pt] {\small $\boldsymbol{I}$};
+
+  % Angle alpha
+  \pic[draw,thin,angle radius=0.68cm,angle eccentricity=1.32,"\small $\alpha$"] {angle = X--B--Iend};
+\end{tikzpicture}

@@ -1,0 +1,25 @@
+\begin{tikzpicture}[scale=0.95]
+  % Inclined plane (angle 22 deg)
+  \draw[thick] (0,0) -- (4.0,0) -- (4.0,1.62) -- cycle;
+  \draw (0.75,0) arc (0:22:0.75);
+  \node at (0.95,0.18) {\small $\theta$};
+
+  % Pulley at top
+  \coordinate (Q) at (4.35,2.25);
+  \draw[thick] (3.72,1.51) -- (4.26,2.25);
+  \draw[thick] (4.0,1.45) -- (4.44,2.25);
+  \draw[thick,fill=white] (Q) circle (0.52);
+  \draw[thick,fill=white] (Q) circle (0.1);
+  \node[right] at (4.42,2.15) {\small $m_0$};
+  \draw[->] (Q) -- ++(40:0.52) node[midway,above left,inner sep=1pt] {\small $r$};
+
+  % Cylinder on incline
+  \coordinate (P) at (1.45,0.59);
+  \coordinate (C) at ($(P)+(112:0.52)$);
+  \draw[thick,fill=white] (C) circle (0.52);
+  \node[below left,inner sep=1pt] at (C) {\small $m$};
+  \draw[->] (C) -- ++(32:0.52) node[midway,above left,inner sep=1pt] {\small $r$};
+
+  % Rope tangent to both
+  \draw[thin] ($(C)+(112:0.52)$) -- ($(Q)+(112:0.52)$);
+\end{tikzpicture}

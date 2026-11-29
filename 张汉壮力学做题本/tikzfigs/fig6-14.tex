@@ -1,0 +1,38 @@
+\begin{tikzpicture}[scale=1.0]
+  % Tilted coordinate system along the center-of-mass trajectory
+  % y runs from 3.4 down to -3.6; CM is at x = 0.25 * (-y + 3.4)/7.0? Better: rotate by -15 deg!
+  \begin{scope}[rotate=15]
+    % CM dashed trajectory
+    \draw[dashedaux,->] (0,3.5) -- (0,-3.5);
+
+    % Connecting segments for points 1..8
+    % Let x_thick(y) = 0.26 * sin((y - 0.1)*68) + 0.08 * sin((y - 0.1)*34) - 0.04
+    %Wait: let's define clean explicit coordinates along y so crossings and widths match!
+    \def\yth#1{(#1)}
+    % Thick curve (Sirius, smaller amplitude) and Thin curve (Companion, -2.2x amplitude)
+    % Using smooth plot with parametric t from 0 to 9.2
+    \draw[very thick,->,smooth,samples=120,domain=-0.4:9.35]
+      plot ({0.24*cos(\x*48) + 0.07*sin(\x*24)}, {3.2 - \x*0.7});
+    \draw[thin,->,smooth,samples=120,domain=-0.4:9.35]
+      plot ({-2.2*(0.24*cos(\x*48) + 0.07*sin(\x*24))}, {3.2 - \x*0.7});
+
+    % 9 marked epochs (t = 0.2, 1.1, 2.0, 3.2, 4.5, 5.5, 6.5, 7.5, 8.6)
+    \foreach \t/\lbl/\pos in {
+      0.2/1/right,
+      1.1/2/right,
+      2.0/3/right,
+      3.3/4/left,
+      4.5/5/right,
+      5.5/6/right,
+      6.5/7/right,
+      7.5/8/right,
+      8.6/9/left%
+    } {
+      \pgfmathsetmacro{\xt}{0.24*cos(\t*48) + 0.07*sin(\t*24)}
+      \pgfmathsetmacro{\xc}{-2.2*\xt}
+      \pgfmathsetmacro{\yy}{3.2 - \t*0.7}
+      \draw[thin] (\xt,\yy) -- (\xc,\yy);
+      \node[\pos=2pt] at (\xt,\yy) {\footnotesize \lbl};
+    }
+  \end{scope}
+\end{tikzpicture}

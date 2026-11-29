@@ -1,0 +1,39 @@
+\begin{tikzpicture}
+  \def\ang{40}
+  \coordinate (A) at (0,0);
+  \coordinate (N) at (0,2.5);
+  \coordinate (I) at ({-2.4*sin(\ang)}, {2.4*cos(\ang)});
+  \coordinate (C) at (2.4,0);
+  \coordinate (B) at ({2.4*cos(\ang)*cos(\ang)}, {2.4*cos(\ang)*sin(\ang)});
+  \coordinate (BextA) at ({2.6*cos(\ang)}, {2.6*sin(\ang)});
+  \coordinate (BextC) at ({2.4 - 2.3*sin(\ang)}, {2.3*cos(\ang)});
+  \coordinate (Cray) at ({2.4 + 2.2*cos(\ang)}, {2.2*sin(\ang)});
+  \coordinate (M) at (-1.7,0);
+  \coordinate (R) at (4.3,0);
+
+  % Interface MN
+  \draw[thick] (M) -- (R);
+  \node[left] at (M) {\small $MN$};
+
+  % Normal at A
+  \draw[dashedaux] (A) -- (N);
+
+  % Rays and wavefront
+  \draw[thick] (I) -- (A);
+  \draw[thick] (A) -- (BextA);
+  \draw[thick] (C) -- (BextC);
+  \draw[thick] (C) -- (Cray);
+
+  % Angle labels i
+  \pic[draw, thin, angle radius=0.55cm, angle eccentricity=1.35, "\small $i$"] {angle = N--A--I};
+  \pic[draw, thin, angle radius=0.55cm, angle eccentricity=1.35, "\small $i$"] {angle = C--A--B};
+
+  % Right angle symbols at B and C
+  \pic[draw, thin, angle radius=0.22cm] {right angle = A--B--C};
+  \pic[draw, thin, angle radius=0.22cm] {right angle = Cray--C--B};
+
+  % Point labels
+  \node[below] at (A) {\small $A$};
+  \node[above] at ($(B)+(0,0.12)$) {\small $B$};
+  \node[below] at (C) {\small $C$};
+\end{tikzpicture}

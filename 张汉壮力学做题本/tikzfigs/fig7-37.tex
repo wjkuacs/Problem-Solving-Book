@@ -1,0 +1,18 @@
+\begin{tikzpicture}[scale=0.95]
+  % Ground
+  \fill[ground] (-1.8,-0.18) rectangle (3.5,0);
+  \draw[thick] (-1.8,0) -- (3.5,0);
+
+  % Sphere 1
+  \draw[thick] (-0.5,0.75) circle (0.75);
+  \draw[->] (-0.5,0.75) -- ++(42:0.75) node[midway,above left,inner sep=1pt] {\small $r$};
+  \draw[vec] (-0.5,0.75) -- (0.15,0.75) node[below,midway] {\small $\boldsymbol{v}_0$};
+  \node at (-0.65,0.35) {\small $m$};
+  \node at (-0.5,-0.42) {\small $1$};
+
+  % Sphere 2
+  \draw[thick] (2.15,0.75) circle (0.75);
+  \draw[->] (2.15,0.75) -- ++(42:0.75) node[midway,above left,inner sep=1pt] {\small $r$};
+  \node at (2.15,0.35) {\small $m$};
+  \node at (2.15,-0.42) {\small $2$};
+\end{tikzpicture}

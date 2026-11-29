@@ -1,0 +1,14 @@
+\begin{tikzpicture}[scale=1]
+  % Ground
+  \fill[ground] (-0.7,-0.25) rectangle (3.5,0);
+  \draw[thick] (-0.7,0) -- (3.5,0);
+
+  % Three stacked blocks of mass m
+  \foreach \y in {0,0.65,1.30} {
+    \draw[thick] (0.55,\y) rectangle (2.05,\y+0.65);
+    \node[font=\small] at (1.3,\y+0.325) {$m$};
+  }
+
+  % Force F on bottom block
+  \draw[vec] (2.05,0.325) -- (3.25,0.325) node[midway,above,font=\small] {$F$};
+\end{tikzpicture}

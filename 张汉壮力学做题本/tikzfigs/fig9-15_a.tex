@@ -1,0 +1,29 @@
+\begin{tikzpicture}[>=Stealth]
+  \coordinate (O) at (0,2.5);
+  \def\a{2.6}
+  \def\tilt{22}
+  % Vertices of equilateral triangle tilted by \tilt deg clockwise from vertical
+  \coordinate (A) at ($(O)+(-90+\tilt-30:\a)$);
+  \coordinate (B) at ($(O)+(-90+\tilt+30:\a)$);
+  % Centroid C at distance h = a/sqrt(3) along bisector (-90+\tilt)
+  \pgfmathsetmacro{\h}{\a/sqrt(3)}
+  \coordinate (C) at ($(O)+(-90+\tilt:\h)$);
+  \coordinate (D) at ($(O)+(-90+\tilt:{\a*sqrt(3)/2 + 0.35})$);
+
+  % Vertical dashed line
+  \draw[dashedaux] (0,2.9) -- (0,-0.35);
+
+  % Triangle
+  \draw[thick] (O) -- (A) -- (B) -- cycle;
+  \draw[thin] (O) -- (D);
+
+  % Angle theta
+  \coordinate (V) at (0,1.2);
+  \pic[draw,thin,angle radius=0.65cm,angle eccentricity=1.35,font=\footnotesize,"$\theta$"] {angle=V--O--C};
+
+  % Labels and force mg
+  \node[above right=-1pt,font=\small] at (O) {$O$};
+  \node[left=1pt,font=\small] at ($(O)!0.55!(C)$) {$h$};
+  \fill (C) circle (1.5pt) node[right=2pt,font=\small] {$C$};
+  \draw[vec] (C) -- ++(0,-1.25) node[right,font=\small] {$m\boldsymbol{g}$};
+\end{tikzpicture}

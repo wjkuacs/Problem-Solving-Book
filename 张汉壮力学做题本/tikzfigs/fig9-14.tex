@@ -1,0 +1,31 @@
+\begin{tikzpicture}[>=Stealth]
+  % Perspective table
+  \fill[black!10] (-2.1,-0.45) -- (2.1,-0.45) -- (1.45,0.75) -- (-1.45,0.75) -- cycle;
+  \draw[thick] (-2.1,-0.45) -- (2.1,-0.45) -- (1.45,0.75) -- (-1.45,0.75) -- cycle;
+
+  % Hole at center
+  \coordinate (H) at (0,0.15);
+  \fill[black] (H) ellipse (0.08 and 0.035);
+
+  % Circular orbit (dashed ellipse)
+  \draw[dashedaux] (H) ellipse (1.2 and 0.36);
+
+  % Mass m1 on table
+  \coordinate (M1) at (-1.0,0.32);
+  \draw[thin] (H) -- (M1);
+  \filldraw[fill=white,draw=black,thick] (M1) circle (0.15);
+  \node[above=2pt,font=\small] at (M1) {$m_1$};
+
+  % Vertical string below hole
+  \draw[dashedaux] (H) -- (0,-0.45);
+  \draw[thin] (0,-0.45) -- (0,-1.55);
+
+  % Mass m2
+  \coordinate (M2) at (0,-1.55);
+  \draw[vec] (M2) -- ++(0,0.75) node[right,font=\small] {$\boldsymbol{F}_{\mathrm{T}}$};
+  \draw[vec] (M2) -- ++(0,-0.8) node[midway,right,font=\small] {$m_2\boldsymbol{g}$};
+  \draw[axis] (0,-2.15) -- (0,-2.65) node[left,font=\small] {$x$};
+  \filldraw[fill=white,draw=black,thick] (M2) circle (0.13);
+  \node[left=3pt,font=\small] at (M2) {$m_2$};
+  \node[right=3pt,font=\small] at (M2) {$O$};
+\end{tikzpicture}

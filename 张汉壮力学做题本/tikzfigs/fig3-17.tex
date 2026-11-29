@@ -1,0 +1,42 @@
+\begin{tikzpicture}[scale=0.9]
+  \def\R{1.75}
+  \coordinate (O) at (0,0);
+  \coordinate (P) at (0.55,0);
+  \coordinate (M) at (0.78,0.95);
+
+  % Circle centered at O
+  \draw[thick] (O) circle (\R);
+
+  % Horizontal x-axis
+  \draw[axis] (-2.2,0) -- (2.4,0) node[right, font=\footnotesize] {$x$};
+  \fill (O) circle (2pt) node[below, font=\footnotesize] {$O$};
+  \node[below, font=\footnotesize] at (P) {$P$};
+
+  % Rotation arrow omega above circle
+  \draw[->, thin] (0.45,{\R+0.25}) arc (75:115:1.8);
+  \node[above, font=\footnotesize] at (0,{\R+0.32}) {$\omega$};
+
+  % Line O-M (r') and vector m omega^2 r'
+  \pgfmathsetmacro{\angOM}{atan2(0.95,0.78)}
+  \pgfmathsetmacro{\angPM}{atan2(0.95,0.78-0.55)}
+  \draw[thin] (O) -- (M) node[midway, left, font=\footnotesize] {$r'$};
+  \draw[vec] (M) -- ($(M)+(\angOM:1.25)$) node[right, font=\footnotesize] {$m\omega^2 r'$};
+
+  % Dashed line P-M (r) and extension
+  \draw[dashedaux] (P) -- (M) node[midway, left, font=\footnotesize] {$r$};
+  \draw[dashedaux] (M) -- ($(M)+(\angPM:1.25)$);
+
+  % Dashed perpendicular through M
+  \draw[dashedaux] ($(M)+({\angPM+90}:0.95)$) -- ($(M)+({\angPM-90}:0.95)$);
+
+  % Particle M
+  \fill (M) circle (2pt);
+
+  % Angle theta at P
+  \draw ($(P)+(0.32,0)$) arc (0:\angPM:0.32);
+  \node[font=\footnotesize] at ($(P)+(0.44,0.22)$) {$\theta$};
+
+  % Angle alpha between dashed extension and vector
+  \draw ($(M)+(\angOM:0.65)$) arc (\angOM:\angPM:0.65);
+  \node[font=\footnotesize] at ($(M)+({(\angOM+\angPM)/2}:0.86)$) {$\alpha$};
+\end{tikzpicture}

@@ -1,0 +1,29 @@
+\begin{tikzpicture}
+  % Liquid region
+  \fill[black!8] (-2.2,-1.85) rectangle (2.2,0);
+  \foreach \y in {-0.28,-0.60,-0.92,-1.24,-1.56} {
+    \draw[very thin,dash pattern=on 5pt off 3.5pt] (-2.1,\y) -- (2.1,\y);
+  }
+  \draw[thick] (-2.2,0) -- (2.2,0);
+
+  % Bottom anchor
+  \fill[ground] (-1.65,-2.45) rectangle (-0.35,-2.22);
+  \draw[thick] (-1.65,-2.22) -- (-0.35,-2.22);
+
+  % String to bottom
+  \draw[thick] (-1.0,-0.90) -- (-1.0,-2.22);
+  \draw[vec] (-1.0,-0.90) -- (-1.0,-1.70) node[right,font=\small] {$F_{\mathrm{T}}$};
+
+  % Tilted rod
+  \draw[thick,fill=white] (-1.06,-0.84) -- (0.88,0.92) -- (1.00,0.80) -- (-0.94,-0.96) -- cycle;
+
+  % Angle theta
+  \coordinate (O) at (-0.04,0);
+  \coordinate (R) at (1.0,0);
+  \coordinate (U) at (0.88,0.82);
+  \pic[draw,thin,angle radius=0.45cm,angle eccentricity=1.38,"$\theta$"{font=\small}] {angle = R--O--U};
+
+  % Forces on rod
+  \draw[vec] (-0.52,-0.45) -- (-0.52,0.82) node[left,font=\small] {$F_{\text{浮}}$};
+  \draw[vec] (-0.02,-0.02) -- (-0.02,-1.45) node[right,font=\small] {$G$};
+\end{tikzpicture}

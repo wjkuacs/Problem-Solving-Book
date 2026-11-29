@@ -1,0 +1,41 @@
+\begin{tikzpicture}
+  % River bed and water waves
+  \draw[thick] (-3.1,-0.55) -- (3.1,-0.55);
+  \foreach \y in {-0.40,-0.24,-0.08,0.08} {
+    \draw[thin,dashed] (-2.9,\y) sin (-2.4,\y+0.05) cos (-1.9,\y)
+      sin (-1.4,\y-0.05) cos (-0.9,\y) sin (-0.4,\y+0.05) cos (0.1,\y)
+      sin (0.6,\y-0.05) cos (1.1,\y) sin (1.6,\y+0.05) cos (2.1,\y)
+      sin (2.6,\y-0.05) cos (2.95,\y);
+  }
+
+  % Boat hull
+  \draw[thick,fill=white] (-2.75,0.82)
+    .. controls (-1.2,0.62) and (1.2,0.62) .. (2.75,0.82)
+    .. controls (2.45,0.32) and (2.05,0.12) .. (1.65,0.12)
+    -- (-1.65,0.12)
+    .. controls (-2.05,0.12) and (-2.45,0.32) .. (-2.75,0.82) -- cycle;
+  \node at (1.15,0.38) {\small $m_0$};
+
+  % Fixed wooden pile in the middle
+  \draw[thick,fill=white] (-0.08,0.10) rectangle (0.08,0.92);
+
+  % Left person (m2)
+  \begin{scope}[shift={(-2.15,0.77)}]
+    \draw[thick] (-0.12,0) -- (0,0.28) -- (0.12,0);
+    \draw[thick] (0,0.28) -- (0,0.62);
+    \draw[thick] (-0.22,0.45) .. controls (-0.12,0.58) .. (0,0.54)
+      .. controls (0.12,0.50) .. (0.22,0.65);
+    \fill (0,0.72) circle (2pt);
+    \node[above=2pt] at (0,0.80) {\small $m_2$};
+  \end{scope}
+
+  % Right person (m1)
+  \begin{scope}[shift={(2.15,0.77)}]
+    \draw[thick] (-0.12,0) -- (0,0.28) -- (0.12,0);
+    \draw[thick] (0,0.28) -- (0,0.62);
+    \draw[thick] (-0.22,0.65) .. controls (-0.12,0.50) .. (0,0.54)
+      .. controls (0.12,0.58) .. (0.22,0.45);
+    \fill (0,0.72) circle (2pt);
+    \node[above=2pt] at (0,0.80) {\small $m_1$};
+  \end{scope}
+\end{tikzpicture}

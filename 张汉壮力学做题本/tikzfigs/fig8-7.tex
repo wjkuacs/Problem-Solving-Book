@@ -1,0 +1,56 @@
+\begin{tikzpicture}[scale=0.92]
+  % Ground / zero potential line
+  \draw[thick] (-3.2,0) -- (3.8,0);
+
+  % Reservoir water
+  \fill[black!8] (-3.0,0) rectangle (-0.35,1.5);
+  \foreach \y in {0.25,0.50,0.75,1.00,1.25} {
+    \draw[very thin,dash pattern=on 5pt off 3.5pt] (-2.95,\y) -- (-0.38,\y);
+  }
+  \draw[thin] (-3.0,1.5) -- (-0.35,1.5);
+
+  % Dam (brick wall)
+  \begin{scope}
+    \clip (-0.35,0) -- (1.45,0) -- (0.65,2.4) -- (-0.35,2.4) -- cycle;
+    \fill[black!4] (-0.35,0) rectangle (1.45,2.4);
+    \foreach \y in {0.3,0.6,0.9,1.2,1.5,1.8,2.1} {
+      \draw[thin] (-0.35,\y) -- (1.45,\y);
+    }
+    \foreach \y/\off in {0/0, 0.3/0.25, 0.6/0, 0.9/0.25, 1.2/0, 1.5/0.25, 1.8/0, 2.1/0.25} {
+      \foreach \x in {-0.1,0.4,0.9,1.4} {
+        \draw[thin] (\x+\off,\y) -- (\x+\off,\y+0.3);
+      }
+    }
+  \end{scope}
+  \draw[thick] (-0.35,0) -- (1.45,0) -- (0.65,2.4) -- (-0.35,2.4) -- cycle;
+
+  % Siphon tube
+  \draw[thick,double distance=4.5pt,line cap=butt]
+    (-0.75,1.05) -- (-0.75,2.85) arc (180:90:0.25) -- (1.45,3.1) arc (90:0:0.25) -- (1.70,0.65);
+  % Siphon centerline / water dashes
+  \draw[thin,dash pattern=on 4pt off 3pt]
+    (-0.75,1.05) -- (-0.75,2.85) arc (180:90:0.25) -- (1.45,3.1) arc (90:0:0.25) -- (1.70,0.65);
+
+  % Streamline from A to siphon inlet
+  \draw[thin] (-2.1,1.5) .. controls (-1.75,1.05) and (-1.1,0.90) .. (-0.75,1.05);
+  \node[above,font=\small] at (-2.1,1.52) {$A$};
+  \node[above,font=\small] at (0.35,3.20) {$C$};
+  \node[right,font=\small] at (1.82,0.72) {$B$};
+
+  % Water spray at outlet B
+  \draw[thin,dash pattern=on 2pt off 2pt] (1.66,0.62) -- (1.60,0.32);
+  \draw[thin,dash pattern=on 2pt off 2pt] (1.70,0.62) -- (1.70,0.30);
+  \draw[thin,dash pattern=on 2pt off 2pt] (1.74,0.62) -- (1.80,0.32);
+
+  % Height dimensions
+  \draw[thin] (-3.15,1.5) -- (-2.6,1.5);
+  \draw[<->,thin] (-2.85,0) -- (-2.85,1.5) node[midway,left,font=\small] {$h_A$};
+
+  \draw[thin] (1.78,0.65) -- (2.25,0.65);
+  \draw[<->,thin] (2.05,0) -- (2.05,0.65) node[midway,right,font=\small] {$h_B$};
+
+  \draw[thin] (1.6,3.18) -- (3.3,3.18);
+  \draw[<->,thin] (3.1,0) -- (3.1,3.18) node[midway,right,font=\small] {$h_C$};
+
+  \node[above,font=\footnotesize] at (2.8,0.02) {势能零点};
+\end{tikzpicture}

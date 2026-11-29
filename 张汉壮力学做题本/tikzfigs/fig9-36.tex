@@ -1,0 +1,23 @@
+\begin{tikzpicture}[>=Stealth]
+  % Ceiling
+  \fill[ground] (-0.5,2.9) rectangle (0.5,3.12);
+  \draw[thick] (-0.5,2.9) -- (0.5,2.9);
+
+  % Spring 1
+  \draw[spring] (0,2.9) -- (0,1.75)
+    node[midway,left=5pt,font=\small] {$k$}
+    node[midway,right=5pt,font=\small] {$1$};
+
+  % Upper mass m
+  \draw[thick] (-0.35,1.25) rectangle (0.35,1.75);
+  \node[font=\small] at (0,1.5) {$m$};
+
+  % Spring 2
+  \draw[spring] (0,1.25) -- (0,0.10)
+    node[midway,left=5pt,font=\small] {$k$}
+    node[midway,right=5pt,font=\small] {$2$};
+
+  % Lower mass m
+  \draw[thick] (-0.35,-0.40) rectangle (0.35,0.10);
+  \node[font=\small] at (0,-0.15) {$m$};
+\end{tikzpicture}
