@@ -1,0 +1,10 @@
+% Geometric TikZ reconstruction of the question diagram.
+\begin{tikzpicture}[>=Stealth,line width=.65pt,font=\small]
+
+\coordinate(A)at(0,1.8);\coordinate(B)at(.65,2.4);\coordinate(C)at(2.45,2.4);\coordinate(D)at(1.8,1.8);
+\coordinate(E)at(0,0);\coordinate(F)at(.65,.6);\coordinate(G)at(2.45,.6);\coordinate(H)at(1.8,0);
+\draw(A)--(B)--(C)--(D)--cycle (A)--(E)--(H)--(D) (C)--(G)--(H);
+\draw[dashed](B)--(F)--(E) (F)--(G);
+\foreach\p/\pos in{A/left,B/above,C/above,D/right,E/below,F/above right,G/right,H/below}{\fill(\p)circle(.8pt)node[\pos]{$\p$};}
+
+\end{tikzpicture}

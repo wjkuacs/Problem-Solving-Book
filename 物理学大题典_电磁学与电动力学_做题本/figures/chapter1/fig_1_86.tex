@@ -1,0 +1,11 @@
+% Geometric TikZ reconstruction of the question diagram.
+\begin{tikzpicture}[>=Stealth,line width=.65pt,font=\small]
+
+\draw(0,0)circle(1.5);\draw(-.55,0)circle(.48);
+\fill(0,0)circle(1pt)node[below right]{$O'$};\fill(-.55,0)circle(1pt)node[below left]{$O$};
+\draw[<->](-.55,-.15)--node[below]{$c$}(0,-.15);
+\draw[->](-.55,0)--node[above]{$a$}++(130:.48);
+\draw[->](0,0)--node[right]{$b$}(-40:1.5);
+\draw[->](-.55,0)--(2.3,1.5)node[above]{$P$};\node at(.75,1.0){$r$};
+\draw(0,-1.5)--(0,-1.75);\draw(-.18,-1.75)--(.18,-1.75);\draw(-.12,-1.83)--(.12,-1.83);
+\end{tikzpicture}

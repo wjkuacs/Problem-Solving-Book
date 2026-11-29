@@ -1,0 +1,337 @@
+\bookchapter{4}{电磁波的传播}
+
+\begin{problem}{4.1}
+一个在真空中的电磁波的电场为
+
+\[
+E _ {x} = 0
+\]
+
+\[
+E _ {y} = 30 \cos \left(2 \pi \times 10 ^ {8} t - \frac {2 \pi}{3} x\right)
+\]
+
+\[
+E _ {z} = 0
+\]
+
+E 的单位为 V/m, t 的单位为 s, x 的单位为 m. 求: (a) 频率 f. (b) 波长 $\lambda$ . (c) 波的传播方向. (d) 磁场的方向.
+
+\end{problem}
+
+\begin{problem}{4.2}
+考虑自由空间中下列形式的电磁波
+
+\[
+\begin{array}{l} \boldsymbol {E} (x, y, z, t) = \boldsymbol {E} _ {0} (x, y) \mathrm{e} ^ {\mathrm{i} k z - \mathrm{i} \omega t} \\ \boldsymbol {B} (x, y, z, t) = \boldsymbol {B} _ {0} (x, y) \mathrm{e} ^ {\mathrm{i} k z - \mathrm{i} \omega t} \end{array}
+\]
+
+其中， $E_{0}$ 和 $B_{0}$ 在 xy 平面内。(a) 求出 k 和 $\omega$ 之间的关系及 $E_{0}(x,y)$ 和 $B_{0}(x,y)$ 之间的关系。证明 $E_{0}(x,y)$ 和 $B_{0}(x,y)$ 满足自由空间中静电学和静磁学方程。(b) 在理想导体表面处，E 和 B 的边界条件是什么？(c) 考虑如题图 4.2 沿传输线传播的上述形式的平面波。假定中心圆柱和外壳都是理想导体。对某一横截面画出电磁场分布。指出导体中电荷的正负和电流的方向。(d) 用中心导体上单位长度的电荷 $\lambda$ 和电流 I 表示 E 和 B。
+\questionfigure{figures/chapter4/fig_4_2.tex}{4.2}
+\end{problem}
+
+\begin{problem}{4.3}
+考虑麦克斯韦方程组的一个可能解
+
+\[
+\begin{array}{l} \boldsymbol {A} (\boldsymbol {x}, t) = \boldsymbol {A} _ {0} \mathrm{e} ^ {\mathrm{i} (\boldsymbol {k} \cdot \boldsymbol {x} - \omega t)} \\ \phi (\boldsymbol {x}, t) = 0 \end{array}
+\]
+
+其中 A 和 $\phi$ 分别为矢量势和标量势。设 $A_{0}, k, \omega$ 为常数，试给出下面的麦克斯韦方程组 (a) $\nabla \cdot B = 0$ ; (b) $\nabla \times E + \frac{\partial B}{\partial t} = 0$ ; (c) $\nabla \cdot E = 0$ ; (d) $\nabla \times B - \varepsilon_{0} \mu_{0} + \frac{\partial E}{\partial t} = 0$ ，对 $A_{0}, k, \omega$ 的约束。
+
+\end{problem}
+
+\begin{problem}{4.4}
+考虑一个矢势为 $A_{\mu}(x)=a_{\mu}\mathrm{e}^{\mathrm{i}(k\cdot z-\omega t)}$ 的平面波， $a_{\mu}$ 为一四维常矢量。进一步假定 $k=ke_{z}$ ，并且选择一组非正交的 $a_{\mu}$ 的基矢量
+
+\[
+\varepsilon^ {(1) \mu} = (0, 1, 0, 0)
+\]
+
+\[
+\varepsilon^ {(2) \mu} = (0, 0, 1, 0)
+\]
+
+\[
+\varepsilon^ {(L) \mu} = \frac {1}{k} \left(\frac {\omega}{c}, 0, 0, k\right) = \frac {1}{k} k ^ {\mu}
+\]
+
+\[
+\varepsilon^ {(B) \mu} = \frac {1}{k} \left(k, 0, 0, - \frac {\omega}{c}\right)
+\]
+
+其中 $\varepsilon^{\mu} = (\varepsilon^{0},\varepsilon)$ .从而可把 $a_{\mu}$ 写成
+
+\[
+a _ {\mu} = a _ {1} \varepsilon^ {(1) \mu} + a _ {2} \varepsilon^ {(2) \mu} + a _ {L} \varepsilon^ {(L) \mu} + a _ {B} \varepsilon^ {(B) \mu}
+\]
+
+对(a) $\nabla \cdot \pmb{B} = 0$ ; (b) $\nabla \times \pmb{E} + \frac{1}{c} \cdot \frac{\partial \pmb{B}}{\partial t} = 0$ ; (c) $\nabla \times \pmb{B} - \frac{1}{c} \cdot \frac{\partial \pmb{E}}{\partial t} = 0$ ; (d) $\nabla \cdot \pmb{E} = 0$ . 它们是否对 $a_1$ 、 $a_2$ 、 $a_L$ 和 $a_B$ 产生约束？约束是什么？(e) $a_1$ 、 $a_2$ 、 $a_L$ 和 $a_B$ 中哪些是规范不变的？(f) 对(1)~(4) 的条件，用 $a_1$ 、 $a_2$ 、 $a_L$ 和 $a_B$ 来表示平均能量密度.
+
+\end{problem}
+
+\begin{problem}{4.5}
+一角频率为 $\omega$ 、波数为 $|k|$ 的平面波在一中性均匀各向异向 $\mu = \mu_{0}$ 的非导电介质中传播。(a) 证明 H 与 E, D 及 k 都正交，D 与 H 是横向的，而 E 不是横向的。(b) 令 $D_{K} = \sum_{l=1}^{3} \varepsilon_{Kl} E_{l}$ ，其中 $\varepsilon_{Kl}$ 是实对称张量。假设选 $\varepsilon_{Kl}$ 的主轴为坐标轴 ( $D_{K} = \varepsilon_{K} E_{K}$ ; K = 1, 2, 3) 定义 $k = k \hat{S}$ ，单位矢量 $\hat{S}$ 沿主轴的分量是 $S_{1}, S_{2}, S_{3}$ 。如果 $V = \frac{\omega}{k}$ ， $V_{j} = \frac{c}{\sqrt{\varepsilon_{j}}}$ ，证明 E 的分量满足
+
+\[
+S _ {j} \sum_ {i = 1} ^ {3} S _ {i} E _ {i} + \left(\frac {V ^ {2}}{V _ {j} ^ {2}} - 1\right) E _ {j} = 0
+\]
+
+写出相速度 $V$ 依赖于 $\hat{S}$ 和 $V_{j}$ 的表达式. 证明这个方程有两个 $V^{2}$ 的有限根, 分别相应于 $\hat{S}$ 方向传播的两个分立模式.
+
+\end{problem}
+
+\begin{problem}{4.6}
+四个全同单色相干波源，如题图 4.6 所示放置，它们发出具有相同波长 $\lambda$ 的波。两个接收器 $R_{1}$ 、 $R_{2}$ 与波源相距很远，且 $R_{1}$ 、 $R_{2}$ 到 B 点的距离相等。(a) 哪个接收器收到的信号大？(b) 若把源 B 去掉，哪个接收器收取的信号大？(c) 若把源 D 去掉，结果如何？(d) 用哪个接收器可以检验 B、D 源是否存留？
+\questionfigure{figures/chapter4/fig_4_6.tex}{4.6}
+\end{problem}
+
+\begin{problem}{4.7}
+(a) 在无介质的空间中写下麦克斯韦方程，说明你所用的单位制，正确地回答下列问题：(b) 假如所有源的电荷符号同时变化，问 E 和 B 将如何改变？(c) 假如系统的空间坐标反一个号： $x \rightarrow x' = -x$ ，问电荷密度、电流密度和 E、B 将如何变化？(d) 倘若系统的时间反演一下： $t \rightarrow t' = -t$ ，问 $\rho, j, E, B$ 将如何变化？
+
+\end{problem}
+
+\begin{problem}{4.8}
+设 $A_{\omega}$ 、 $\phi_{\omega}$ 、 $J_{\omega}$ 、 $\rho_{\omega}$ 分别表示矢势、标势、电流密度和电荷密度的傅里叶变换.证明
+
+\[
+\phi_ {\omega} (\boldsymbol {r}) = \frac {1}{4 \pi \varepsilon_ {0}} \int \rho_ {\omega} (\boldsymbol {r}) \frac {\mathrm{e} ^ {\mathrm{i} K | \boldsymbol {r} - \boldsymbol {r} ^ {\prime} |}}{| \boldsymbol {r} - \boldsymbol {r} ^ {\prime} |} \mathrm{d} ^ {\prime} \boldsymbol {r} ^ {\prime}
+\]
+
+\[
+\boldsymbol {A} _ {\omega} (\boldsymbol {r}) = \frac {\mu_ {0}}{4 \pi} \int \boldsymbol {J} _ {\omega} (\boldsymbol {r} ^ {\prime}) \frac {\mathrm{e} ^ {\mathrm{i} K | \boldsymbol {r} - \boldsymbol {r} ^ {\prime} |}}{| \boldsymbol {r} - \boldsymbol {r} ^ {\prime} |} \mathrm{d} ^ {3} \boldsymbol {r} ^ {\prime}, \quad K = \frac {| \omega |}{c}
+\]
+
+电荷守恒定律如何根据 $\rho_{\omega}$ 和 $J_{\omega}$ 表达？对远区 $(r\to \infty)$ 求出电磁场 $B_{\omega}(\pmb {r})$ 和 $E_{\omega}(\pmb {r})$ 的表达式，并对电流分布 $J(r) = rf(r)$ 求出该场.
+
+\end{problem}
+
+\begin{problem}{4.9}
+(a) 写出在非导电介质中麦克斯韦方程. 已知介质的介电常数与磁导率为常数. 且 $\rho = j = 0$ . 证明 E 与 B 满足波动方程, 求波速度的表达式, 写出 E、B 的平面波解及 E、
+
+B 间的关系式. (b) 讨论电磁波在电介质分界面上的反射与折射，并且导出入射角、反射角与折射角之间的关系.
+
+\end{problem}
+
+\begin{problem}{4.10}
+一束强度为 I 的平面电磁波射到一块折射率为 n 的玻璃板上，波矢量与表面垂直(正入射). (a) 证明对一个单独表面，光强的反射系为 $R = \frac{(n-1)^{2}}{(n+1)^{2}}$ . (b) 忽略所有的相干效应，计算板所受到的辐射压力依赖于 n 的关系.
+
+\end{problem}
+
+\begin{problem}{4.11}
+(a) 由麦克斯韦方程，考虑到空气与电介质界面上适当的边界条件，证明折射率为 n 的玻璃对正入射的电磁波的反射系数为 $R=\left(\frac{n-1}{n+1}\right)^{2}$ . (b) 如果入射光具有如题图 4.11 所示的偏振性(即电矢量在入射面内)，试证当 $\tan\theta_{1}=n$ 时没有反射光。这里 $\theta_{1}$ 为人射角。你可以将菲涅耳定律当作已知的。
+\questionfigure{figures/chapter4/fig_4_11.tex}{4.11}
+\end{problem}
+
+\begin{problem}{4.12}
+一束在折射率为 n 的介质中传播的平面偏振电磁波正入射到一块导体表面上. 设导体的折射率 $n_{2}=n(1+\mathrm{i}\rho)$ ，求反射波中电矢量的相移.
+
+\end{problem}
+
+\begin{problem}{4.13}
+假设在真空区域里，磁场被描述为
+
+\[
+\boldsymbol {B} = B _ {0} \mathrm{e} ^ {a x} \boldsymbol {e} _ {x} \sin W
+\]
+
+其中 $W = ky - \omega t$ . (a) 计算 $\pmb{E}$ . (b) 求这个场的传播速度 $\nu$ . (c) 这样的场有可能产生吗？如果能，怎样产生？
+
+\end{problem}
+
+\begin{problem}{4.14}
+一频率为 $\nu$ 的谐振平面波垂直射入折射率为 $n_{1}$ 与 $n_{2}$ 的二介质的分界面。其中能量的 $\rho$ 部分发生反射，并和入射波形成驻波。注意，当波从光疏介质射入射到光密介质 $(n_{2} > n_{1})$ 时，反射波的电场的相位有 $\pi$ 的改变。(a) 求总电场作为距分界面距离 z 的函数表达式。确定 $\left\langle E^{2}\right\rangle$ 的极大与极小的位置。(b) 从电场的行为，确定磁场相位的改变。求 $B(z, t)$ 与 $\left\langle B^{2}\right\rangle$ 。(c) 1890 年，O. Wiener 用感光计做了类似的实验，在 z = 0 处发现了一个使感光片变暗的极小值，问此暗条纹是由电场还是磁场所引起的？
+
+\end{problem}
+
+\begin{problem}{4.15}
+电磁辐射的波束(如雷达波束)，光束总会因衍射而发散。通过直径为 D 的圆孔的波束将以衍射角 $\theta_{d}=\frac{1.22}{D}\lambda$ 散开。在强电场中，很多电介质的折射率将增加，可很好地近似为 $n=n_{0}+n_{2}E^{2}$ 。证明：在这样的非线性介质中，波束的衍射可以被波以全反射抵消掉而形成自陷波束。计算存在自陷波束的阈值功率。
+
+\end{problem}
+
+\begin{problem}{4.16}
+考虑介质中平面波的传播，该介质的折射率取决于波的圆偏振状态。(a) 写下右旋和左旋的圆偏振平面波。(b) 假设介质中的折射率公式为
+
+\[
+n _ {\pm} = n \pm \beta
+\]
+
+n、 $\beta$ 为实数，正、负号分别对应右、左旋圆偏振平面波。证明入射到该介质中的线偏振平面波的偏振平面随着波的传播而旋转。求波在介质中行进距离 z 时的转角。(c) 在电子数密度为 $n_{0}$ 的均匀等离子体中，有一均匀稳定的强磁场，磁感应强度 $B_{0}$ 平行于波的传播方向。假设电子运动的振幅很小，碰撞可以忽略，波中的磁场远小于 $B_{0}$ ，求圆偏光的折射率。证明对高频情形，折射率可写成(b)中的形式。指出你对高频的理解。
+
+\end{problem}
+
+\begin{problem}{4.17}
+线偏振光 $E_{z}(z,t)=E_{0}\mathrm{e}^{\mathrm{i}(kz-\omega t)}$ 正入射到一对左、右旋圆偏振光的折射率分别为 $n_{L}$ 、 $n_{R}$ 的物质上。试用麦克斯韦方程组计算反射光的强度和偏振态。
+
+\end{problem}
+
+\begin{problem}{4.18}
+一种右旋糖溶液在光学上是很灵敏的，它的性质可以用极化矢量(每单位体积中的电偶极矩) $P=\gamma\nabla\times E$ 来表征， $\gamma$ 是一个依赖溶液浓度的实常数。溶液不导电 $(j_{f}=0)$ 而且不带磁性(磁化矢量M=0)。考虑一个以实的角频率 $\omega$ 在此溶液中的传播的平面电磁波，为了方便，假定波沿+z方向传播 $\left(\text{\text{还假定}}\frac{\gamma\omega}{c}\ll1,\text{\text{因此有近似}}\sqrt{1+A}\approx1+\frac{1}{2A}\right)$ 。(a) 求这个电磁波在溶液中的两种可能的折射率，并求相应的电场。(b) 假定线性偏振的光射入右旋糖溶液，在溶液中通过了L距离后，光仍然是线性偏振的，但是偏振方向转了一个角度 $\phi$ (法拉第转动)。求 $\phi$ 依赖于L, $\gamma$ , $\omega$ 的关系。
+
+\end{problem}
+
+\begin{problem}{4.19}
+某些各向同性的电介质，在被置于静止的外界磁场中时，将会变成双折射性的。这种偏磁的介质被叫作旋性介质，并且用介电常数 $\varepsilon$ 与一个常“回转矢量” g 来表征。一般地，g 与加到电介质上的静电场成比例。考虑一个单色平面波
+
+\[
+\left\{ \begin{array}{l} \boldsymbol {E} (x, t) \\ \boldsymbol {B} (x, t) \end{array} \right\} = \left\{ \begin{array}{l} \boldsymbol {E} _ {0} \\ \boldsymbol {B} _ {0} \end{array} \right\} \mathrm{e} ^ {\mathrm{i} (\hat {k n} \cdot z - \omega t)}
+\]
+
+穿过一旋性介质. $\omega$ 是波的角频率; $\hat{n}$ 是波的传播方向; $E_0, B_0$ 与 $k$ 是已确定的常数. 对于非导电 $(\sigma = 0)$ 与非铁磁的 $(\mu_{\mathrm{r}} = 1)$ 旋性介质, 电位移矢量 $D$ 与电场 $E$ 之间的关系是
+
+\[
+\boldsymbol {D} = \varepsilon \boldsymbol {E} + \mathrm{i} (\boldsymbol {E} \times \boldsymbol {g})
+\]
+
+其中介电常数 $\varepsilon$ 是一个正实数，回转矢量 $\pmb{g}$ 是一常实矢量。使平面波沿 $\pmb{g}$ 的传播，且 $\pmb{g}$ 沿 $z$ 轴指向
+
+\[
+\boldsymbol {g} = g \boldsymbol {e} _ {z}, \quad \hat {\boldsymbol {n}} = \boldsymbol {e} _ {z}
+\]
+
+(a) 从麦克斯韦方程出发，求折射指数 $N \equiv kc / \omega$ 的可能值。用 $\varepsilon$ 与 $g$ 表示之。(b) 对于每个可能的 $N$ 值，求 $E_0$ 的偏振。(Col)
+
+\end{problem}
+
+\begin{problem}{4.20}
+一个角频率为 $\omega$ 的平面电磁波垂直射入没有吸收的材料板。板的表面取为 xy 平面，材料是各向异性的，它的介电常数为
+
+\[
+\begin{array}{l} \varepsilon_ {x x} = n _ {x} ^ {2} \varepsilon_ {0}, \qquad \varepsilon_ {y y} = n _ {y} ^ {2} \varepsilon_ {0}, \qquad \varepsilon_ {z z} = n _ {z} ^ {2} \varepsilon_ {0} \\ \varepsilon_ {y x} = \varepsilon_ {x z} = \varepsilon_ {y z} = 0, \qquad n _ {x} \neq n _ {y} \end{array}
+\]
+
+(a) 如果入射波是线偏振的，它的电场与 $x$ 轴及 $y$ 轴均成 $45^{\circ}$ 角，当板无限厚时，反射波的偏振状态怎样？(b) 对于厚为 $d$ 的材料板，写出 $x$ 、 $y$ 方向偏振的透射波电场振幅与位相的方程.
+
+\end{problem}
+
+\begin{problem}{4.21}
+一束角频率为 $\omega$ 的电磁波通过自由电子密度为 $n_{e}$ 的介质. (a) 求由电场 E 所引起的电流密度，假设忽略电子之间的相互作用. (b) 写出介质中电磁波的微分方程组. (c) 由 (b) 中的方程组写出电磁波通过无穷介质的充分必要条件.
+
+\end{problem}
+
+\begin{problem}{4.22}
+平面电磁波在良导体内的穿透深度是多少？用电导率 $\sigma$ 、磁导率 $\mu$ 和频率 $\omega$ 表示之.
+
+\end{problem}
+
+\begin{problem}{4.23}
+给定一平面电磁波
+
+\[
+\boldsymbol {E} = \boldsymbol {E} _ {0} \exp \left\{\mathrm{i} \omega \left[ t - \frac {N}{C} (\boldsymbol {K} \cdot \boldsymbol {r}) \right] \right\}
+\]
+
+从麦克斯韦方程推导 E、K 和 H 之间的关系。根据 $\omega$ 、 $\varepsilon$ 、 $\mu$ 、 $\sigma$ (电导率)，写出折射率 n 的表达式。
+
+\end{problem}
+
+\begin{problem}{4.24}
+一束平面偏振的电磁波 $E = E_{y0} e^{i(kz - \omega t)}$ 垂直入射到磁导率为 $\mu$ 、介电常数为 $\varepsilon$ 、电导率为 $\sigma$ 的半无限介质上。(a) 对于 $\sigma$ 为大的金属，从麦克斯韦方程组导出低频时介质内的电场. (b) 对于稀薄等离子体作同样的推导. 这里电导率由惯性所限制,不受电子散射的约束,即 $\sigma=i\frac{ne^{2}}{m\omega}$ .
+
+(c) 从上面结果，在紫外波段讨论金属的光学性质.
+
+\end{problem}
+
+\begin{problem}{4.25}
+已知一个平面电磁波，频率为 $\omega$ ，波数为 k 并且沿 +z 方向传播。z < 0 处为空气 ( $\varepsilon = \varepsilon_{0}, \sigma = 0$ )，假定空气和介质的磁导率相同，即 $\mu = \mu_{0}$ 。(a) 求在耗损介质中的色散关系（即 $\omega$ 与 k 之间的关系）。(b) 求在良导体和不良导体两种情况下 k 的极限值。(c) 求此平面在介质中的穿透深度 $\delta$ 。(d) 在介质中，假定 $\sigma \ll \varepsilon\omega$ ，求从 z < 0 到 z > 0 的透射率 T。(e) 大多数微波炉的工作频率是 2.45GHz。在此频率下，牛肉的 $\varepsilon = 49\varepsilon_{0}, \sigma = 2\Omega/m$ 。试估计牛肉的 T 与 $\delta$ 的近似值。从结果中能否说明用微波炉加热比红外线炉优越？
+
+\end{problem}
+
+\begin{problem}{4.26}
+(a) 当 X 射线以大于临界角的入射角投射到金属表面时, 它被全部反射. 假定金属中单位体积内包含 n 个自由电子, 计算作为 X 射线频率 $\omega$ 函数的临界角. (b) 如果 $\omega$ 与 $\theta$ 使全反射不能发生, 计算有多少入射波被反射. 为计算简单, 可以假设 X 射线的偏振方向垂直入射面.
+
+\end{problem}
+
+\begin{problem}{4.27}
+无限空间中充满不均匀介质, 其极化率和电导率分别由下式描述( $\chi_{\infty}, \lambda, \sigma_{\infty}$ 为常数)
+
+\[
+\chi (z) = \left\{ \begin{array}{l l} 0, & - \infty <   z \leqslant 0 \\ \chi_ {\infty} (1 - e ^ {- \lambda z}), & 0 <   z <   \infty \end{array} \right.
+\]
+
+\[
+\sigma (z) = \left\{ \begin{array}{l l} 0, & - \infty <   z \leqslant 0 \\ \sigma_ {\infty} (1 - e ^ {- \lambda z}), & 0 <   z <   \infty \end{array} \right.
+\]
+
+令空间中 $\mu = 1$ ；一束S偏振的平面波(即 $E$ 垂直于入射面)以入射角 $\theta$ 从 $z < 0$ 的区域入射到 $z > 0$ 的区域。波矢为 $k_0, (k_0 c = \omega)$ 
+
+\[
+\begin{array}{l} \boldsymbol {E} _ {y} (\boldsymbol {r}, t) = A \exp [ \mathrm{i} (k _ {0} \sin \theta x + k _ {0} \cos \theta z - \omega t) ] \boldsymbol {e} _ {y} \\ \boldsymbol {E} _ {y} ^ {\mathrm{R}} (\boldsymbol {r}, t) = R \exp [ \mathrm{i} (k _ {0} \sin \theta x - k _ {0} \cos \theta z - \omega t) ] \boldsymbol {e} _ {y} \\ \boldsymbol {E} _ {y} ^ {\mathrm{T}} (\boldsymbol {r}, t) = E (z) \exp [ \mathrm{i} (k ^ {\prime} \sin \gamma \cdot x - \omega t) ] \boldsymbol {e} _ {y} \end{array}
+\]
+
+A、R 为入射和反射振幅， $E(z)$ 为待定函数. $\gamma$ 为 z=0 的面法向与 $k'$ 的夹角. (a) 用上述参数写下入射波、反射波、透射波的磁场. (b) 写出各分量在 z=0 处的边界条件(提示利用斯涅耳定律). (c) 利用麦克斯韦方程和下述关系
+
+\[
+\boldsymbol {D} (\boldsymbol {r}, t) = \varepsilon (\boldsymbol {r}) E (\boldsymbol {r}, t), \quad \varepsilon (\boldsymbol {r}) = 1 + \chi (\boldsymbol {r}) + \frac {\mathrm{i}}{\varepsilon_ {0} \omega} \sigma (\boldsymbol {r})
+\]
+
+给出 $E_{y}^{\mathrm{T}}(r,t)$ 满足的方程.
+
+\end{problem}
+
+\begin{problem}{4.28}
+写出矩形波导管内磁场 H 满足的方程及边界条件.
+
+\end{problem}
+
+\begin{problem}{4.29}
+论证矩形波导管内不存在 $TM_{m0}$ 和 $TM_{0n}$ 波.
+
+\end{problem}
+
+\begin{problem}{4.30}
+(a) 一个电导率为 $\sigma$ 、半径为 a 的圆柱形直导线，载有均匀的轴向电流密度 J。计算导线表面玻印亭矢量的大小和方向。(b) 一传导薄片(电导率 $\sigma$ )置于峰值为 $E_{0}$ 、 $B_{0}$ 的平面 EM 波中。计算薄片内部的玻印亭矢量，对波的一周期求平均。考虑 $\sigma$ 很大，即 $\sigma \gg \omega \varepsilon_{0}$ 的情形。(c) 在(b)中，如果 $\sigma$ 无限，在空间各处的玻印亭矢量的平均值为多大？
+
+\end{problem}
+
+\begin{problem}{4.31}
+在 z>0 的空间里，充满磁导率为 $\mu$ 、电导率为 $\sigma$ 的物质。一个沿 y 方向缓慢变化的磁场 $B=B_{0}\cos\omega t$ 在该物质中感应产生涡旋电流。试从麦克斯韦方程组出发分析涡旋电流随进入物质深度的衰减情况以及电流和外场的相位关系。
+
+\end{problem}
+
+\begin{problem}{4.32}
+已知一中空铜盒的尺寸如题图4.32所示. (a) 在 $4 / \sqrt{5} \mathrm{~cm} < \lambda < 8 / \sqrt{13} \mathrm{~cm}$ 的波段中有多少个电磁波模式? (b) 求出波长. (c) 求(a)中几个模式的电场. (d) 在 $0.01 \mathrm{~cm} < \lambda < 0.011 \mathrm{~cm}$ 波段中大约有多少波模?
+\questionfigure{figures/chapter4/fig_4_32.tex}{4.32}
+\end{problem}
+
+\begin{problem}{4.33}
+对体积为 $1cm^{3}$ 的空腔，试估计空腔中频率在 $1.1 \times 10^{15} \sim 1.2 \times 10^{15} Hz$ 之间所可能存在的电磁驻波模式的数目.
+
+\end{problem}
+
+\begin{problem}{4.34}
+考虑一个矩形波导，它在 x 方向上为无限长，宽(y 轴方向)2cm、长(z 轴方向)1cm, 管壁是金属的, 如题图 4.34 所示. (a) B、E 分量在管壁处要满足的边界条件是什么? (b) 写出描述最低模式的电场 E 和磁场 B 的波动方程(提示 最低模的电场只有 z 分量). (c) 对可传播的最低模, 写出其相速和群速. (d) 可传播的波分为两种波型. 这两种波型各是什么? 在物理本质上它们有何区别?
+\questionfigure{figures/chapter4/fig_4_34.tex}{4.34}
+\end{problem}
+
+\begin{problem}{4.35}
+已知一个 TE 型电磁波在如题图 4.35 所示的矩形导管中传播. 波导的壁是导电的，内部为真空.(a)这种波型下的截止频率是什么？(b)如果波导内部充满介电常数为 $\varepsilon$ 的介质，截止频率将如何变化？
+\questionfigure{figures/chapter4/fig_4_35.tex}{4.35}
+\end{problem}
+
+\begin{problem}{4.36}
+(a) 写出非导体介质中的麦克斯韦方程组，介质磁化率为 $\mu$ ，介电系数为 $\varepsilon$ .
+
+并推导出电磁场在此介质中传播的波动方程，给出其平面波解。(b) 求出充满上述介质的方形波导(边长 l)的最低 TE 型电磁场。并说明所用边界条件。(b) 中所得结果和唯一能被激发的 TE 型波，(c) 在哪个频率范围内？其他模式的波将会怎样？
+
+\end{problem}
+
+\begin{problem}{4.37}
+一个波导管横截面是一边长为 $a$ 、斜边为 $\sqrt{2} a$ 的直角等腰三角形。管壁是良导体，管中有 $\mu_{r} = \varepsilon_{r} = 1$ 。确定能在波导中传播的 TE、TM 和 TEM 波的模式。对允许存在的模式，求 $E(x, y, z, t)$ 、 $B(x, y, z, t)$ 及截止频率。如果有些模式不能存在，请解释原因(波导管截面图如题图 4.37 所示).
+\questionfigure{figures/chapter4/fig_4_37.tex}{4.37}
+\end{problem}
+
+\begin{problem}{4.38}
+在题图 4.38 中，对一对半径分别为 $r_{1}$ 和 $r_{2}$ 的同轴导体构成的波导 ( $r > r_{1}$ ). 两柱间的 z < 0 部分为真空，z > 0 区域里充满介电常数为 $\varepsilon_{0} \neq 1$ 的电介质. (a) 给出两个区域里的 TEM 波模. (b) 假如一束 TEM 模电磁波从左边入射到界面上，计算其反射系数和透射系数. (c) 有多少能量透过去？有多少能量反射回来？
+\questionfigure{figures/chapter4/fig_4_38.tex}{4.38}
+\end{problem}
+
+\begin{problem}{4.39}
+已知一个波导是由两个同轴的理想圆柱组成，辐射在它们之间传播。证明：存在这样一个模式，它的电磁场都垂直于圆柱轴。这个模有截止频率吗？计算这个模的传播速度和沿轴向的时间平均功率流。
+
+\end{problem}
+
+\begin{problem}{4.40}
+一条传输线由两个互相平行的有任意形状的截面组成。电流从一导体流入，从另一导体流出。导体处于介电常数为 $\varepsilon$ 、磁导率为 $\mu$ 的绝缘介质中。如题图 4.40 所示。(a) 对于沿 z 传播的波，导出介质中 E 和 B 的波动方程。(b) 求波的传播速度。(c) 在什么条件下，可以定义两导体的电压？(注 要定义电压，导体上 z= 常数的平面上各点必须等电位，对另一导体有同样的要求。)
+\questionfigure{figures/chapter4/fig_4_40.tex}{4.40}
+\end{problem}

@@ -1,0 +1,10 @@
+% Geometric TikZ reconstruction of the question diagram.
+\begin{tikzpicture}[>=Stealth,line width=.65pt,font=\small]
+
+\begin{scope}\draw[->](-.3,0)--(2.6,0)node[right]{$x$};
+\foreach\x/\q in{0/1,1.7/2}{\fill(\x,0)circle(1pt)node[above]{$e_\q^+$};\draw[->](\x,.4)--++(.6,0)node[right]{$v$};}
+\draw[<->](0,-.35)--node[below]{$d$}(1.7,-.35);\node at(1,-.95){(a)};\end{scope}
+\begin{scope}[xshift=4.4cm]\draw[->](0,0)--(2.1,0)node[right]{$z$};\draw[->](0,0)--(0,1.8)node[above]{$x$};\draw[->](0,0)--(-.65,-.5)node[left]{$y$};
+\foreach\y/\q in{0/1,1.2/2}{\fill(0,\y)circle(1pt)node[above left]{$e_\q^+$};\draw[->](0,\y)--(.9,\y)node[right]{$v$};}
+\draw[<->](-.4,0)--node[left]{$d$}(-.4,1.2);\node at(.7,-.95){(b)};\end{scope}
+\end{tikzpicture}

@@ -1,0 +1,12 @@
+% Geometric TikZ reconstruction of the question diagram.
+\begin{tikzpicture}[>=Stealth,line width=.65pt,font=\small]
+
+\draw (-.42,0) arc[start angle=180,end angle=360,x radius=.42,y radius=.13];
+\draw (-.42,0)--(-.42,1.7) (.42,0)--(.42,1.7);
+\draw (0,1.7) ellipse (.42 and .13);
+\draw[dashed] (0,0)--(0,1.7);\draw[->](0,1.7)--(0,3.2)node[above]{$z$};
+\fill(0,2.9)circle(1pt);\node[right]at(0,2.9){$P$};
+\draw[<->](-.8,0)--node[left]{$l$}(-.8,1.7);
+\draw[<->](.9,0)--node[right]{$r$}(.9,2.9);
+\draw[<->](-.42,-.35)--node[below]{$d$}(.42,-.35);\node[below right]at(0,0){$O$};
+\end{tikzpicture}

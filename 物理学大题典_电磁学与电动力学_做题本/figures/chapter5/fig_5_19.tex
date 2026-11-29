@@ -1,0 +1,7 @@
+% Geometric TikZ reconstruction of the question diagram.
+\begin{tikzpicture}[>=Stealth,line width=.65pt,font=\small]
+
+\draw(0,0)circle(1.25);\draw[->](-1.55,0)--(1.6,0)node[right]{$e_x$};\draw[->](0,-1.5)--(0,1.6)node[above]{$e_y$};
+\foreach\ang/\charge in{90/{+Q},210/{-Q},330/{-Q}}{\fill(\ang:1.25)circle(1.5pt)node[shift={(\ang:.3)}]{$\charge$};\draw(0,0)--(\ang:1.25);}
+\node at(-.4,.3){$120^\circ$};\draw[->](40:.6)arc(40:75:.6)node[right]{$\omega$};
+\end{tikzpicture}

@@ -1,0 +1,10 @@
+% Geometric TikZ reconstruction of the question diagram.
+\begin{tikzpicture}[>=Stealth,line width=.65pt,font=\small]
+
+\path[pattern=north east lines](0,0)circle(1.25);
+\draw (0,0)circle(1.25);
+\filldraw[fill=white](-.48,.05)circle(.35);\filldraw[fill=white](.45,.05)circle(.35);
+\fill(-.48,.05)circle(1pt)node[above]{$q_b$};\fill(.45,.05)circle(1pt)node[above]{$q_c$};
+\node at(0,.8){$A$};\fill(3,0)circle(1.3pt)node[right]{$q_d$};
+\draw[<->](0,1.65)--node[above]{$r$}(3,1.65);\draw[dashed](0,1.25)--(0,1.7)(3,0)--(3,1.7);
+\end{tikzpicture}

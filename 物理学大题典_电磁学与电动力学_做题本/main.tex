@@ -1,0 +1,50 @@
+\documentclass[a4paper,11pt,oneside,fontset=fandol]{ctexbook}
+\usepackage[top=2.1cm,bottom=1.9cm,left=2cm,right=2cm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,bm,mathtools}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,patterns,decorations.pathmorphing,circuits.ee.IEC,angles,quotes}
+\usepackage{graphicx,adjustbox,fancyhdr,hyperref}
+\hypersetup{colorlinks=true,linkcolor=black,pdftitle={物理学大题典：电磁学与电动力学做题本}}
+\pdfstringdefDisableCommands{\def\quad{ }}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\leftmark}\fancyhead[R]{\small\rightmark}
+\fancyfoot[C]{\small\thepage}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0.45em}
+\setlength{\abovedisplayskip}{7pt}\setlength{\belowdisplayskip}{7pt}
+\newif\ifchapterfirst
+\newcommand{\bookchapter}[2]{%
+  \clearpage\setcounter{chapter}{#1}\markboth{第#1章\quad #2}{}%
+  \phantomsection\addcontentsline{toc}{chapter}{第#1章\quad #2}%
+  \chapterfirsttrue}
+\newsavebox{\problembox}
+\newenvironment{problem}[1]{%
+  \ifchapterfirst\global\chapterfirstfalse\else\clearpage\fi
+  \markright{题 #1}\pdfbookmark[1]{题 #1}{problem.#1}%
+  {\large\bfseries 题 #1}\par\vspace{0.35em}%
+  \begin{lrbox}{\problembox}\begin{minipage}{\linewidth}
+}{%
+  \end{minipage}\end{lrbox}%
+  \noindent\begin{adjustbox}{max totalsize={\linewidth}{0.86\textheight}}\usebox{\problembox}\end{adjustbox}%
+  \par\vfill}
+\newcommand{\questionfigure}[2]{%
+  \par\begingroup\centering
+  \begin{adjustbox}{max totalsize={9cm}{4.1cm}}\input{#1}\end{adjustbox}\par
+  {\footnotesize 题图 #2}\par\endgroup}
+\begin{document}
+\begin{titlepage}\centering
+\vspace*{3.8cm}{\Huge\bfseries 物理学大题典\par}
+\vspace{0.7cm}{\LARGE 电磁学与电动力学\par}
+\vspace{1.2cm}{\LARGE 做题本\par}
+\vspace{1.4cm}{\large 刘金英、陈银华、赵叔平 编著\par}
+{\large 尤峻汉、朱俊杰、胡友秋\par}
+\vfill{\normalsize 一页一题\quad 仅含题干及题干引用的附图\par}
+\end{titlepage}
+\frontmatter\tableofcontents\clearpage\mainmatter
+\input{chapters/chapter1.tex}
+\input{chapters/chapter2.tex}
+\input{chapters/chapter3.tex}
+\input{chapters/chapter4.tex}
+\input{chapters/chapter5.tex}
+\input{chapters/chapter6.tex}
+\input{chapters/chapter7.tex}
+\end{document}

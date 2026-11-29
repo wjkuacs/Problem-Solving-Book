@@ -1,0 +1,8 @@
+% Geometric TikZ reconstruction of the question diagram.
+\begin{tikzpicture}[>=Stealth,line width=.65pt,font=\small]
+
+\draw(-1.4,0)--(1.4,0)(0,0)--(0,1.4);
+\foreach\p/\x/\y in{A/-1.4/0,B/0/0,C/1.4/0,D/0/1.4}{\fill(\x,\y)circle(1.3pt)node[below left]{$\p$};}
+\draw[dashed](1.6,0)--(3.1,0)(0,-.2)--(0,-1.7);
+\draw(3.3,0)circle(.12)node[right]{$R_1$};\draw(0,-1.9)circle(.12)node[right]{$R_2$};
+\end{tikzpicture}
