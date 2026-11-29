@@ -3,7 +3,16 @@
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta,calc,patterns,decorations.markings}
 \tikzset{ray/.style={thin,postaction={decorate},decoration={markings,mark=at position .57 with {\arrow{Stealth}}}},axis/.style={thin,-{Stealth[length=1.5mm]}},glass/.style={draw,fill=gray!7},every node/.style={font=\small}}
-\usepackage[unicode,hidelinks]{hyperref}
+\usepackage[
+  unicode,
+  bookmarks=true,
+  bookmarksnumbered=true,
+  bookmarksopen=true,
+  bookmarksopenlevel=1,
+  hidelinks,
+  pdftitle={钟锡华《现代光学基础》做题本}
+]{hyperref}
+\usepackage{bookmark}
 \geometry{left=24mm,right=24mm,top=23mm,bottom=22mm,headheight=16pt}
 \pagestyle{fancy}
 \fancyhf{}
@@ -15,17 +24,42 @@
 \setlength{\parindent}{2em}
 \setlength{\emergencystretch}{3em}
 \linespread{1.16}
+\ctexset{chapter={beforeskip=8pt,afterskip=16pt}}
 \setlist[enumerate]{label=（\arabic*）,leftmargin=2.6em,itemsep=0.4em,topsep=0.5em}
-\newcommand{\problem}[2]{\clearpage\phantomsection\pdfbookmark[1]{习题 #1}{p#1}\noindent{\large\bfseries 习题 #1}\par\medskip #2}
+\newif\ifafterchapter
+\newcommand{\problem}[2]{%
+  \ifafterchapter\global\afterchapterfalse\else\clearpage\fi
+  \phantomsection\pdfbookmark[1]{习题 #1}{p#1}%
+  \noindent{\large\bfseries 习题 #1}\par\medskip #2%
+}
 \newcommand{\tikzfig}[2]{\begin{center}\input{tikzfigs/#1.tex}\par\smallskip{\small 习题 #2 图}\end{center}}
 \begin{document}
-\input{chapters/chapter1.tex}
-\input{chapters/chapter2.tex}
-\input{chapters/chapter3.tex}
-\input{chapters/chapter4.tex}
-\input{chapters/chapter5.tex}
-\input{chapters/chapter6.tex}
-\input{chapters/chapter7.tex}
-\input{chapters/chapter8.tex}
-\input{chapters/chapter9.tex}
+\begin{titlepage}
+  \centering
+  \vspace*{.24\textheight}
+  {\Huge\bfseries 钟锡华《现代光学基础》\\[0.6em]做题本\par}
+  \vspace{1.8cm}
+  {\Large 习题整理与作答空间\par}
+  \vspace{0.8cm}
+  {\large 第一至九章\quad 共 187 题\quad 每页一题\par}
+  \vfill
+  {\large 姓名：\underline{\hspace{4cm}}\quad 日期：\underline{\hspace{3cm}}\par}
+\end{titlepage}
+
+\frontmatter
+\pdfbookmark[0]{目录}{toc}
+\tableofcontents
+\clearpage
+
+\mainmatter
+\everymath{\displaystyle}
+\global\afterchaptertrue\input{chapters/chapter1.tex}
+\global\afterchaptertrue\input{chapters/chapter2.tex}
+\global\afterchaptertrue\input{chapters/chapter3.tex}
+\global\afterchaptertrue\input{chapters/chapter4.tex}
+\global\afterchaptertrue\input{chapters/chapter5.tex}
+\global\afterchaptertrue\input{chapters/chapter6.tex}
+\global\afterchaptertrue\input{chapters/chapter7.tex}
+\global\afterchaptertrue\input{chapters/chapter8.tex}
+\global\afterchaptertrue\input{chapters/chapter9.tex}
 \end{document}
