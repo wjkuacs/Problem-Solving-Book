@@ -1,0 +1,55 @@
+\begin{tikzpicture}[>=Stealth, font=\small]
+  % Solenoid cylinder outline
+  \draw (0.4,3.4) -- (4.5,3.4);
+  \draw (0.4,1.9) -- (4.5,1.9);
+  \draw (0.4,3.4) arc[start angle=90, end angle=270, x radius=0.25, y radius=0.75];
+  \draw (4.5,2.65) ellipse[x radius=0.25, y radius=0.75];
+
+  % Solenoid windings (back half dashed/hidden or just front arcs)
+  \foreach \x in {0.8, 1.2, 1.6, 2.0, 2.4, 2.8, 3.2, 3.6, 4.0} {
+    \draw[thick] (\x,3.4) arc[start angle=90, end angle=-90, x radius=0.14, y radius=0.75];
+    \draw[thin] (\x,3.4) arc[start angle=90, end angle=145, x radius=0.14, y radius=0.75];
+  }
+  % Leftmost and rightmost coil leads down
+  \draw (0.68,2.3) -- (0.68,1.5) -- (2.15,1.5);
+  \draw (4.14,2.5) -- (4.14,1.5) -- (2.75,1.5);
+
+  % Search coil inside solenoid
+  \draw[fill=white] (2.0,2.52) rectangle (2.6,2.78);
+  \foreach \x in {2.08, 2.18, 2.28, 2.38, 2.48} {
+    \draw (\x,2.52) -- (\x+0.05,2.78);
+  }
+  \draw (2.0,2.78) -- (5.5,2.78) -- (5.5,3.1) -- (5.9,3.1) -- (5.9,2.85);
+  \draw (2.0,2.52) -- (5.5,2.52) -- (5.5,2.2) -- (5.9,2.2) -- (5.9,2.45);
+  % Galvanometer G
+  \draw[fill=white] (5.9,2.65) circle (0.28);
+  \node at (5.9,2.65) {G};
+
+  % Reversing switch K (DPDT)
+  % Top terminals
+  \draw (2.15,1.5) circle (1.5pt);
+  \draw (2.75,1.5) circle (1.5pt);
+  % Middle terminals
+  \draw (2.15,1.05) circle (1.5pt);
+  \draw (2.75,1.05) circle (1.5pt);
+  % Bottom terminals
+  \draw (2.15,0.6) circle (1.5pt);
+  \draw (2.75,0.6) circle (1.5pt);
+
+  % Cross wires
+  \draw (2.15,1.5) -- (2.75,0.6);
+  \draw (2.75,1.5) -- (2.48,1.08);
+  \draw (2.42,1.0) -- (2.15,0.6);
+
+  % Switch blades (closed to top)
+  \draw[thick] (2.15,1.05) -- (2.35,1.38);
+  \draw[thick] (2.75,1.05) -- (2.95,1.38);
+  \draw[double, thick] (2.25,1.22) -- (2.85,1.22);
+  \node[right=4pt] at (2.85,1.22) {K};
+
+  % Battery circuit
+  \draw (2.15,1.05) -- (1.6,1.05) -- (1.6,0.2) -- (2.4,0.2);
+  \draw (2.75,1.05) -- (3.3,1.05) -- (3.3,0.2) -- (2.5,0.2);
+  \draw (2.4,0.05) -- (2.4,0.35);
+  \draw[very thick] (2.5,0.12) -- (2.5,0.28);
+\end{tikzpicture}

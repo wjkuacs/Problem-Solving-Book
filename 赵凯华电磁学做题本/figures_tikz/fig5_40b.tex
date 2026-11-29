@@ -1,0 +1,20 @@
+\begin{circuitikz}[european, >=Stealth]
+  \ctikzset{resistors/scale=0.75, capacitors/scale=0.8}
+  % AC source on the left
+  \draw (0,3.2) -- (0,1.98);
+  \draw (0,1.6) circle (0.38);
+  \draw (-0.2,1.6) sin (-0.1,1.72) cos (0,1.6) sin (0.1,1.48) cos (0.2,1.6);
+  \draw (0,1.22) -- (0,0);
+  % Right network
+  \draw (0,3.2) -- (3.0,3.2) to[R, l=$R_1$] (3.0,1.8) node[circ] {};
+  \draw (3.0,1.8) -- (2.5,1.5) to[C, l_=$C$] (2.5,0.3) -- (3.0,0.3);
+  \draw (3.0,1.8) -- (3.5,1.5) to[R, l=$R_2$] (3.5,0.3) -- (3.0,0.3);
+  \draw (3.0,0.3) -- (3.0,0) -- (0,0);
+  % Voltage dimension arrows
+  \draw[thin] (-1.0,3.2) -- (0,3.2);
+  \draw[thin] (-1.0,0) -- (0,0);
+  \draw[<->] (-0.8,3.2) -- (-0.8,0) node[fill=white, inner sep=1.5pt, midway] {$U$};
+  \draw[thin] (1.0,1.8) -- (3.0,1.8);
+  \draw[<->] (1.2,3.2) -- (1.2,1.8) node[fill=white, inner sep=1.5pt, midway] {$U_1$};
+  \draw[<->] (1.2,1.8) -- (1.2,0) node[fill=white, inner sep=1.5pt, midway] {$U_2$};
+\end{circuitikz}

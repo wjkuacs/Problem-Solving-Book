@@ -1,0 +1,33 @@
+\begin{circuitikz}[>=Stealth]
+  % Top branch: G, R1, R2, R3
+  \draw (0,2.8) -- (0.55,2.8);
+  \node[draw, circle, minimum size=0.7cm, inner sep=0pt] (G) at (0.9,2.8) {\small G};
+  \draw (1.25,2.8) to[R, l={\small $R_1$}] (2.5,2.8)
+                   to[R, l={\small $R_2$}] (3.75,2.8)
+                   to[R, l={\small $R_3$}] (5.0,2.8);
+
+  % Left vertical rail
+  \draw (0,2.8) -- (0,0);
+
+  % Taps and arc
+  \coordinate (T1) at (2.5,1.4);
+  \coordinate (T2) at (3.75,1.85);
+  \coordinate (T3) at (5.0,1.4);
+  \coordinate (P) at (3.75,0.6);
+
+  \draw (2.5,2.8) -- (T1);
+  \draw (3.75,2.8) -- (T2);
+  \draw (5.0,2.8) -- (T3);
+  \draw (T1) to[bend left=36] (T3);
+
+  % Selector arrow and bottom terminals
+  \draw[->] (P) -- (4.9,1.35);
+  \draw (P) -- (3.75,0);
+
+  \filldraw[fill=white] (T1) circle (2pt) node[above left=2pt] {\small $U_1$};
+  \filldraw[fill=white] (T2) circle (2pt) node[above left=2pt] {\small $U_2$};
+  \filldraw[fill=white] (T3) circle (2pt) node[above right=1pt] {\small $U_3$};
+  \filldraw[fill=white] (P) circle (2pt);
+  \filldraw[fill=white] (0,0) circle (2pt);
+  \filldraw[fill=white] (3.75,0) circle (2pt);
+\end{circuitikz}

@@ -1,0 +1,18 @@
+\begin{circuitikz}[>=Stealth]
+  % Top loop
+  \draw (0,1.8) to[R, l={\small $R_1$}] (0,3.6)
+                to[battery1, l={\small $\mathcal{E}_1, r_1$}] (4.8,3.6)
+                to[R, l={\small $R_5$}] (4.8,1.8);
+
+  % Bottom loop
+  \draw (0,1.8) to[R, l_={\small $R_3$}] (0,0)
+                to[battery1, l_={\small $\mathcal{E}_3, r_3$}] (4.8,0)
+                to[R, l_={\small $R_4$}] (4.8,1.8);
+
+  % Middle branch with open terminals a, b
+  \draw (0,1.8) -- (0.8,1.8);
+  \draw (1.5,1.8) to[battery1, l_={\small $\mathcal{E}_2, r_2$}] (3.0,1.8)
+                  to[R, l={\small $R_2$}] (4.8,1.8);
+  \filldraw[fill=white] (0.8,1.8) circle (2pt) node[above=2pt] {\small $a$};
+  \filldraw[fill=white] (1.5,1.8) circle (2pt) node[above=2pt] {\small $b$};
+\end{circuitikz}

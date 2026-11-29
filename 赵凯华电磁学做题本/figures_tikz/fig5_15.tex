@@ -1,0 +1,41 @@
+\begin{circuitikz}[>=Stealth]
+  % Telephone line on the left
+  \draw (0,0.8) -- (0,1.6) -- (5.0,1.6);
+  \draw (0,0.8) -- (5.0,0.8);
+  \node[above] at (0,1.9) {\small 乙};
+  \node[above] at (5.0,1.9) {\small 甲};
+  \node at (2.5,1.2) {\small 电话线};
+
+  % 50 km dimension
+  \draw (0,1.75) -- (0,2.15);
+  \draw (5.0,1.75) -- (5.0,2.15);
+  \draw[<->] (0,1.95) -- (5.0,1.95) node[midway, fill=white, inner sep=2pt] {\small $50\,\mathrm{km}$};
+
+  % Ground fault and x dimension
+  \draw (2.2,0.8) -- (2.2,0.2) node[ground]{};
+  \draw (5.0,0.65) -- (5.0,0.25);
+  \draw[<->] (2.2,0.45) -- (5.0,0.45) node[midway, fill=white, inner sep=2pt] {\small $x$};
+
+  % Bridge on the right
+  \coordinate (T) at (6.2,2.1);
+  \coordinate (B) at (6.2,0.3);
+  \coordinate (Rnode) at (7.8,1.2);
+
+  \fill (5.0,1.6) circle (1.5pt);
+  \fill (5.0,0.8) circle (1.5pt);
+  \fill (T) circle (1.5pt);
+  \fill (B) circle (1.5pt);
+  \fill (Rnode) circle (1.5pt);
+
+  \draw (5.0,1.6) -- (T);
+  \draw (5.0,0.8) to[vR, l_={\small $r$}] (B);
+  \draw (T) -- (6.2,1.52);
+  \node[draw, circle, minimum size=0.64cm, inner sep=0pt] (G) at (6.2,1.2) {\small G};
+  \draw (6.2,0.88) -- (B);
+
+  \draw (T) to[R, l={\small $R$}] (Rnode);
+  \draw (B) to[R, l_={\small $R$}] (Rnode);
+
+  % Battery and ground
+  \draw (Rnode) -- (8.3,1.2) to[battery1] (8.3,0.2) node[ground]{};
+\end{circuitikz}

@@ -1,0 +1,33 @@
+\begin{tikzpicture}[>=Stealth, font=\small]
+  \def\R{0.95}
+  \def\h{0.75}
+
+  % Vertical axis
+  \draw[dash dot] (0,-0.75) -- (0,3.85);
+
+  % 4 turns of a helix using Bezier curves
+  \foreach \k in {0,1,2,3} {
+    \pgfmathsetmacro{\yb}{0.3 + \k*\h}
+    % Front half: from (+R, yb) down-left to (-R, yb + 0.375)
+    \draw[thick, postaction={decorate}, decoration={
+      markings,
+      mark=at position 0.52 with {\arrow{Stealth}}
+    }] (\R,\yb) .. controls (\R,\yb-0.18) and (-\R,\yb+0.12) .. (-\R,\yb+0.375);
+    % Back half: from (-R, yb + 0.375) up-right to (+R, yb + h)
+    \draw[thick, postaction={decorate}, decoration={
+      markings,
+      mark=at position 0.52 with {\arrow{Stealth}}
+    }] (-\R,\yb+0.375) .. controls (-\R,\yb+0.58) and (\R,\yb+0.55) .. (\R,\yb+\h);
+  }
+
+  % Pitch h dimension on the right (between turn 1 and turn 2 at x=+R)
+  \pgfmathsetmacro{\yOne}{0.3 + \h}
+  \pgfmathsetmacro{\yTwo}{0.3 + 2*\h}
+  \draw (\R+0.15,\yOne) -- (\R+0.55,\yOne);
+  \draw (\R+0.15,\yTwo) -- (\R+0.55,\yTwo);
+  \draw[<->] (\R+0.35,\yOne) -- (\R+0.35,\yTwo) node[midway, right] {$h$};
+
+  % Radius R dimension at the bottom
+  \draw[dashed] (\R,0.3) -- (\R,-0.65);
+  \draw[<->] (0,-0.45) -- (\R,-0.45) node[midway, below] {$R$};
+\end{tikzpicture}

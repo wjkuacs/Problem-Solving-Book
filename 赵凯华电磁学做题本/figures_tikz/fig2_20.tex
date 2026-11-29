@@ -1,0 +1,58 @@
+\begin{tikzpicture}[>=Stealth, font=\small]
+  \def\rOne{0.55}
+  \def\rTwo{1.05}
+  \def\xMid{2.1}
+  \def\xEnd{6.5}
+
+  % Left cross-section circles
+  \draw[thick] (0,0) circle (\rTwo);
+  \draw[thick] (0,0) circle (\rOne);
+  \draw (0,0) -- (150:\rTwo) node[midway, above right, inner sep=1pt] {$R_2$};
+  \draw (0,0) -- (225:\rOne) node[midway, below right, inner sep=1pt] {$R_1$};
+
+  % Center axis
+  \draw[dash dot] (0,0) -- (\xEnd+0.5,0);
+
+  % Outer cylinder top & bottom lines with leftward current arrows
+  \draw[thick, postaction={decorate}, decoration={
+    markings,
+    mark=at position 0.55 with {\arrow{Stealth}}
+  }] (0,\rTwo) -- (\xEnd,\rTwo);
+  \node[above] at (3.6,\rTwo+0.05) {$I$};
+
+  \draw[thick, postaction={decorate}, decoration={
+    markings,
+    mark=at position 0.55 with {\arrow{Stealth}}
+  }] (0,-\rTwo) -- (\xEnd,-\rTwo);
+
+  % Inner cylinder top & bottom lines with rightward current arrows
+  \draw[thin, postaction={decorate}, decoration={
+    markings,
+    mark=at position 0.55 with {\arrow{Stealth}}
+  }] (0,\rOne) -- (\xEnd,\rOne);
+  \node[below] at (3.6,\rOne-0.02) {$I$};
+
+  \draw[thin, postaction={decorate}, decoration={
+    markings,
+    mark=at position 0.55 with {\arrow{Stealth}}
+  }] (0,-\rOne) -- (\xEnd,-\rOne);
+
+  % Middle cross-section ellipses
+  \draw[thick] (\xMid,0) ellipse (0.28 and \rTwo);
+  \draw[thick] (\xMid,0) ellipse (0.14 and \rOne);
+
+  % Right end ellipses
+  \draw[thin] (\xEnd,0) ellipse (0.25 and \rTwo);
+  \draw[thin] (\xEnd,0) ellipse (0.12 and \rOne);
+
+  % Shaded patch of length L
+  \fill[gray!30] (4.5,\rOne) rectangle (5.6,\rTwo);
+  \draw (4.5,\rOne) rectangle (5.6,\rTwo);
+
+  % Dimension L
+  \draw (4.5,\rTwo+0.15) -- (4.5,\rTwo+0.55);
+  \draw (5.6,\rTwo+0.15) -- (5.6,\rTwo+0.55);
+  \draw[<-] (4.5,\rTwo+0.35) -- (4.85,\rTwo+0.35);
+  \draw[->] (5.25,\rTwo+0.35) -- (5.6,\rTwo+0.35);
+  \node at (5.05,\rTwo+0.35) {$L$};
+\end{tikzpicture}

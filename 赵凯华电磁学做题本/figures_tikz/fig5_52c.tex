@@ -1,0 +1,39 @@
+\begin{tikzpicture}[>=Stealth]
+  % Main circular loop
+  \draw[thick,
+    postaction={decorate, decoration={markings,
+      mark=at position 0.28 with {\arrow{>}},
+      mark=at position 0.56 with {\arrow{>}}
+    }}] (0,0) circle (1.15);
+
+  % Nodes a, b, c
+  \coordinate (a) at (165:1.15);
+  \coordinate (b) at (45:1.15);
+  \coordinate (c) at (-65:1.15);
+  \fill (a) circle (2pt) node[above left] {$a$};
+  \fill (b) circle (2pt) node[above right] {$b$};
+  \fill (c) circle (2pt) node[below right] {$c$};
+
+  % Current labels on circle
+  \node[above left] at (105:1.2) {$\widetilde{I}_2$};
+  \node[right] at (200:0.95) {$\widetilde{I}_1$};
+
+  % Inner CCW loop arrow
+  \draw[->] (110:0.55) arc[start angle=110, end angle=345, radius=0.55];
+
+  % Outer loop with G
+  \coordinate (G) at (-1.5,-1.85);
+  \draw[postaction={decorate, decoration={markings,
+    mark=at position 0.22 with {\arrow{>}}
+  }}] (a) .. controls (-1.9,-0.8) and (-2.1,-1.5) .. (G);
+  \draw (G) .. controls (-0.8,-2.1) and (-0.1,-1.6) .. (c);
+  \node[left] at (-1.75,-0.9) {$\widetilde{I}$};
+
+  % CCW arrow in outer loop
+  \draw[->] (-1.1,-0.6) .. controls (-1.55,-1.15) and (-1.1,-1.7) .. (-0.5,-1.3);
+
+  % Galvanometer G
+  \fill[white] (G) circle (0.3);
+  \draw[thick] (G) circle (0.3);
+  \node at (G) {$\mathrm{G}$};
+\end{tikzpicture}

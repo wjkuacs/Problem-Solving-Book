@@ -1,0 +1,21 @@
+\begin{tikzpicture}[>=Stealth]
+  \coordinate (O) at (0,0);
+  \coordinate (A) at (0:2.0);
+  \coordinate (C) at (120:2.0);
+  \coordinate (B) at (-120:2.0);
+
+  % Phase voltage vectors from neutral
+  \draw[->, thick] (O) -- (A) node[right] {$A$};
+  \draw[->, thick] (O) -- (C) node[above left] {$C$};
+  \draw[->, thick] (O) -- (B) node[below left] {$B$};
+
+  % Line voltage vectors (CCW: A->C->B->A)
+  \draw[->, thick] (A) -- (C);
+  \draw[->, thick] (C) -- (B);
+  \draw[->, thick] (B) -- (A);
+
+  % Neutral labels x, y, z
+  \node[left, font=\small] at (-0.05,0) {$x$};
+  \node[above right, font=\small] at (0.02,0.03) {$y$};
+  \node[below right, font=\small] at (0.02,-0.03) {$z$};
+\end{tikzpicture}

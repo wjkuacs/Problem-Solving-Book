@@ -1,0 +1,11 @@
+\begin{tikzpicture}[>=Stealth]
+  \draw[->] (0,-1.6) -- (0,1.8) node[left] {$u$};
+  \draw[->] (0,0) -- (6.0,0) node[below] {$t$};
+  \node[left] at (0,0) {$O$};
+  % u1 = cos(x - 120 deg)
+  \draw[thick, domain=0:5.4, samples=120] plot (\x, {1.15*cos(deg(\x*1.85) - 120)});
+  % u2 = cos(x + 120 deg)
+  \draw[thick, domain=0:5.4, samples=120] plot (\x, {1.15*cos(deg(\x*1.85) + 120)});
+  \node[above] at (1.13,1.2) {$u_1$};
+  \node[above] at (2.26,1.2) {$u_2$};
+\end{tikzpicture}

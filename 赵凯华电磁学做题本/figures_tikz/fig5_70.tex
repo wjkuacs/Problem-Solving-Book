@@ -1,0 +1,32 @@
+\begin{tikzpicture}[>=Stealth]
+  % Square transformer core
+  \fill[gray!25, even odd rule] (-1.45,-1.35) rectangle (1.45,1.35) (-0.65,-0.55) rectangle (0.65,0.55);
+  \draw[thick] (-1.45,-1.35) rectangle (1.45,1.35);
+  \draw[thick] (-0.65,-0.55) rectangle (0.65,0.55);
+
+  % Primary coil on left limb (4 turns)
+  \draw[thick] (-2.7,0.75) -- (-0.65,0.75);
+  \draw[thick] (-2.7,-0.65) -- (-1.45,-0.65);
+  \foreach \y in {0.5, 0.15, -0.2, -0.55} {
+    \draw[thick] (-1.45,\y+0.15) .. controls (-1.6,\y+0.05) and (-0.5,\y-0.05) .. (-0.65,\y-0.12);
+  }
+  \filldraw[fill=white] (-2.7,0.75) circle (1.8pt);
+  \filldraw[fill=white] (-2.7,-0.65) circle (1.8pt);
+  \node[left] at (-2.4,0.05) {$100\,\mathrm{V}$};
+
+  % Secondary coil on right limb (6 turns)
+  \draw[thick] (0.65,0.75) -- (2.7,0.75);
+  \draw[thick] (1.45,-0.65) -- (2.7,-0.65);
+  \foreach \y in {0.55, 0.32, 0.09, -0.14, -0.37, -0.6} {
+    \draw[thick] (0.65,\y+0.12) .. controls (0.5,\y+0.05) and (1.6,\y-0.02) .. (1.45,\y-0.08);
+  }
+  \filldraw[fill=white] (2.7,0.75) circle (1.8pt);
+  \filldraw[fill=white] (2.7,-0.65) circle (1.8pt);
+  \node[right] at (2.2,0.05) {$3300\,\mathrm{V}$};
+
+  % Single-turn search coil around bottom limb + voltmeter V
+  \draw[thick] (-0.18,-1.65) .. controls (-0.35,-0.3) and (-0.15,0.2) .. (0,0.2) .. controls (0.15,0.2) and (0.35,-0.3) .. (0.18,-1.65);
+  \fill[white] (0,-1.85) circle (0.3);
+  \draw[thick] (0,-1.85) circle (0.3);
+  \node at (0,-1.85) {$\mathrm{V}$};
+\end{tikzpicture}

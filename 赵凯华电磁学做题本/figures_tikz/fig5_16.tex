@@ -1,0 +1,32 @@
+\begin{circuitikz}[>=Stealth]
+  % Left line loop
+  \draw (0,0.8) -- (0,1.6) -- (6.0,1.6) -- (6.0,2.4) -- (6.5,2.4);
+  \draw (0,0.8) -- (6.0,0.8) -- (6.0,0) -- (6.5,0);
+
+  % 7.8 km dimension
+  \draw (0,1.75) -- (0,2.15);
+  \draw (6.0,1.75) -- (6.0,2.15);
+  \draw[<->] (0,1.95) -- (6.0,1.95) node[midway, fill=white, inner sep=2pt] {\small $7.8\,\mathrm{km}$};
+
+  % Fault ground
+  \draw (2.2,0.8) -- (2.2,0.2) node[ground]{};
+
+  % Slide wire AB
+  \draw[thick] (6.5,0) -- (6.5,2.4);
+  \fill (6.5,2.4) circle (1.5pt) node[above] {\small $A$};
+  \fill (6.5,0) circle (1.5pt) node[below] {\small $B$};
+
+  % Slider S, Galvanometer G, and ground
+  \draw[->] (7.15,1.7) -- (6.5,1.7);
+  \node[left] at (6.5,1.7) {\small $S$};
+  \draw (7.15,1.7) -- (7.15,1.35);
+  \node[draw, circle, minimum size=0.6cm, inner sep=0pt] (G) at (7.15,1.05) {\small G};
+  \draw (7.15,0.75) -- (7.15,0.45) node[ground]{};
+
+  % Outer loop with switch and battery
+  \draw (6.5,2.4) -- (8.1,2.4) -- (8.1,2.1);
+  \filldraw[fill=white] (8.1,2.1) circle (1.8pt);
+  \filldraw[fill=white] (8.1,1.5) circle (1.8pt);
+  \draw (8.1,1.5) -- (7.75,2.05);
+  \draw (8.1,1.5) -- (8.1,1.1) to[battery1] (8.1,0) -- (6.5,0);
+\end{circuitikz}

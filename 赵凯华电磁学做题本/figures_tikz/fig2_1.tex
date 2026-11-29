@@ -1,0 +1,29 @@
+\begin{tikzpicture}[>=Stealth, font=\small]
+  % Center O and radius R
+  \coordinate (O) at (0,0);
+  \def\R{1.4}
+
+  % Straight segments from O (reference lines)
+  \draw[thin] (O) -- (0,\R) node[midway, left] {$R$};
+  \draw[thin] (O) -- (\R,0) node[midway, below] {$R$};
+  \node[below left] at (O) {$O$};
+
+  % Current-carrying wire: vertical down, quarter arc, horizontal right
+  \draw[thick, postaction={decorate}, decoration={
+    markings,
+    mark=at position 0.5 with {\arrow{Stealth}}
+  }] (0,3.6) -- (0,\R);
+  \node[right] at (0,2.5) {$I$};
+
+  \draw[thick, postaction={decorate}, decoration={
+    markings,
+    mark=at position 0.52 with {\arrow{Stealth}}
+  }] (0,\R) arc[start angle=90, end angle=0, radius=\R];
+  \node[above right] at ({0.72*\R},{0.72*\R}) {$I$};
+
+  \draw[thick, postaction={decorate}, decoration={
+    markings,
+    mark=at position 0.35 with {\arrow{Stealth}}
+  }] (\R,0) -- (4.2,0);
+  \node[above] at (2.4,0.05) {$I$};
+\end{tikzpicture}

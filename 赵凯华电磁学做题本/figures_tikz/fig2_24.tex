@@ -1,0 +1,41 @@
+\begin{tikzpicture}[>=Stealth, font=\small]
+  \coordinate (O) at (0,1.3);
+  \coordinate (A) at (1.5,1.3);
+  \coordinate (B) at (1.0,0);
+  \coordinate (C) at (2.2,0);
+  \coordinate (D) at (2.7,1.3);
+  \coordinate (Op) at (4.2,1.3);
+
+  % Wire O-A-B-C-D-O'
+  \draw[thick, postaction={decorate}, decoration={
+    markings,
+    mark=at position 0.45 with {\arrow{Stealth}}
+  }] (O) -- (A);
+  \draw[thick] (A) -- (B);
+  \draw[thick, postaction={decorate}, decoration={
+    markings,
+    mark=at position 0.55 with {\arrow{Stealth}}
+  }] (B) -- (C);
+  \draw[thick] (C) -- (D);
+  \draw[thick, postaction={decorate}, decoration={
+    markings,
+    mark=at position 0.55 with {\arrow{Stealth}}
+  }] (D) -- (Op);
+
+  % Labels
+  \node[above left] at (O) {$O$};
+  \node[above] at (A) {$A$};
+  \node[below] at (B) {$B$};
+  \node[below] at (C) {$C$};
+  \node[above] at (D) {$D$};
+  \node[above right] at (Op) {$O'$};
+  \node[below] at (1.6,-0.05) {$I$};
+
+  % Magnetic field B
+  \draw[thick, ->] (2.0,0.4) -- (2.0,1.95) node[right] {$B$};
+
+  % Vertical reference line at D and angle alpha
+  \draw[thin] (D) -- (2.7,-0.3);
+  \coordinate (Ddown) at (2.7,-0.3);
+  \pic[draw, angle radius=0.55cm, "$\alpha$", angle eccentricity=1.35] {angle = C--D--Ddown};
+\end{tikzpicture}

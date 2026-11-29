@@ -1,0 +1,28 @@
+\begin{tikzpicture}[>=Stealth, font=\small]
+  % Ceiling
+  \fill[pattern=north east lines] (-0.3,2.2) rectangle (4.3,2.45);
+  \draw[thick] (-0.3,2.2) -- (4.3,2.2);
+
+  % Suspension wires
+  \draw[thin] (0.7,2.2) -- (0.7,0.35);
+  \draw[thin] (3.3,2.2) -- (3.3,0.35);
+
+  % Conducting bar
+  \draw[thick, fill=white] (0,0.18) rectangle (4.0,0.35);
+
+  % Current arrow I
+  \draw[thick, ->] (1.3,0.48) -- (2.7,0.48);
+  \node[above] at (2.0,0.48) {$I$};
+
+  % Magnetic field crosses (into page)
+  \foreach \x in {0.2, 1.1, 2.0, 2.9, 3.8} {
+    \foreach \y in {-0.2, 0.75, 1.8} {
+      \node at (\x,\y) {$\times$};
+    }
+  }
+  % Extra row at y=1.25 except near B
+  \foreach \x in {0.2, 1.1, 2.9, 3.8} {
+    \node at (\x,1.25) {$\times$};
+  }
+  \node at (2.25,1.25) {$B$};
+\end{tikzpicture}

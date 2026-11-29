@@ -1,0 +1,19 @@
+\begin{tikzpicture}[>=Stealth]
+  \coordinate (O) at (0,0);
+  \coordinate (I2) at (2.1,0);
+  \coordinate (I1) at (0.75,1.65);
+  \coordinate (I) at (2.85,1.65);
+
+  \draw[->, thick] (0,-0.12) -- (3.3,-0.12) node[right] {$\vec{U}$};
+  \draw[->, thick] (O) -- (I2);
+  \node[below] at (1.5,-0.15) {$\vec{I}_2$};
+  \draw[->, thick] (O) -- (I1) node[above left] {$\vec{I}_1$};
+  \draw[->, thick] (O) -- (I) node[above] {$\vec{I}$};
+
+  % Parallelogram completion
+  \draw[thin, gray] (I1) -- (I) -- (I2);
+
+  % Angle phi
+  \draw (0.55,0) arc[start angle=0, end angle=65.5, radius=0.55];
+  \node at (0.72,0.42) {$\varphi$};
+\end{tikzpicture}

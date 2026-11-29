@@ -1,0 +1,31 @@
+\begin{tikzpicture}[>=Stealth, font=\small]
+  % Semicircular Rogowski coil
+  \draw[thick, fill=gray!20]
+    (0.75, 0.65) arc (180:0:0.95) -- (2.35, 0.65) arc (0:180:0.65) -- cycle;
+
+  % Windings on the semicircular coil
+  \foreach \ang in {10, 22, 34, 46, 58, 70, 82, 94, 106, 118, 130, 142, 154, 166, 174} {
+    \draw[thin] (\ang:0.65) ++(1.7, 0.65) -- ($(\ang+5:0.95) + (1.7, 0.65)$);
+  }
+
+  % Lead wires to ballistic galvanometer
+  \draw[->] (1.95, 1.56) .. controls (2.5, 2.05) and (3.1, 2.15) .. (3.75, 2.18);
+  \draw[->] (2.15, 1.48) .. controls (2.6, 1.90) and (3.1, 1.98) .. (3.75, 2.00);
+  \node[right, align=center] at (3.8, 2.08) {接冲击\\电流计};
+
+  % Hard magnetic bar
+  \draw[thick, fill=gray!20] (0, 0) rectangle (3.4, 0.65);
+  \node at (1.7, 0.18) {硬\, 磁\, 棒};
+
+  % Dimension D
+  \draw (0.9, 0.36) -- (0.9, 0.56);
+  \draw (2.5, 0.36) -- (2.5, 0.56);
+  \draw[<->] (0.9, 0.46) -- (2.5, 0.46) node[midway, fill=gray!20, inner sep=1.5pt] {$D$};
+
+  % N and S magnet poles
+  \draw[thick] (-0.9, 1.05) -- (0, 1.05) -- (0, -0.4) -- (-0.9, -0.4);
+  \node at (-0.45, 0.325) {\textbf{N}};
+
+  \draw[thick] (4.3, 1.05) -- (3.4, 1.05) -- (3.4, -0.4) -- (4.3, -0.4);
+  \node at (3.85, 0.325) {\textbf{S}};
+\end{tikzpicture}

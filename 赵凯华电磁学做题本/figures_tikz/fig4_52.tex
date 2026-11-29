@@ -1,0 +1,58 @@
+\begin{tikzpicture}[>=Stealth, font=\small]
+  % U-shaped core
+  \draw[thick, fill=gray!20]
+    (-1.6, 0) -- (-1.6, 1.8) arc (180:0:1.6) -- (1.6, 0)
+    -- (0.85, 0) -- (0.85, 1.8) arc (0:180:0.85) -- (-0.85, 0) -- cycle;
+
+  % Armature at bottom (touching core)
+  \draw[thick, fill=gray!20] (-1.6, -0.7) rectangle (1.6, 0);
+
+  % Hook below armature
+  \draw[thick] (-0.55, -0.85) rectangle (0.55, -0.7);
+  \draw[thick] (-0.12, -0.85) .. controls (-0.12, -1.02) and (-0.42, -1.12) .. (-0.42, -1.32)
+    .. controls (-0.42, -1.62) and (0.38, -1.67) .. (0.38, -1.32)
+    .. controls (0.38, -1.12) and (0.12, -1.02) .. (0.12, -0.85);
+  \draw[thick] (-0.22, -1.29) .. controls (-0.22, -1.45) and (0.18, -1.45) .. (0.18, -1.29)
+    .. controls (0.18, -1.17) and (-0.05, -1.12) .. (-0.05, -1.22);
+
+  % Left and right coil windings
+  \foreach \y in {0.22, 0.34, ..., 1.54} {
+    \draw[thick] (-1.62, \y) -- (-0.83, \y-0.06);
+    \draw[thick] (0.83, \y) -- (1.62, \y-0.06);
+  }
+
+  % Terminals 1, 2, 3, 4
+  \draw (-1.62, 0.22) -- (-1.82, 0.22);
+  \draw[fill=white] (-1.82, 0.22) circle (1.5pt) node[left] {1};
+  \draw (-0.83, 1.50) -- (-0.65, 1.50);
+  \draw[fill=white] (-0.65, 1.50) circle (1.5pt) node[right] {2};
+  \draw (0.83, 1.50) -- (0.65, 1.50);
+  \draw[fill=white] (0.65, 1.50) circle (1.5pt) node[left] {3};
+  \draw (1.62, 0.16) -- (1.82, 0.16);
+  \draw[fill=white] (1.82, 0.16) circle (1.5pt) node[right] {4};
+
+  % Labels and dimensions
+  \node at (-0.85, 2.6) {$\mu$};
+
+  % R
+  \draw[->] (0, 1.8) -- (50:0.85);
+  \node[left] at (0.3, 2.15) {$R$};
+
+  % a
+  \draw[<-] (0, 1.8) ++(50:0.85) -- ++(50:-0.25);
+  \draw[<-] (0, 1.8) ++(50:1.6) -- ++(50:0.25);
+  \node at (0.78, 2.72) {$a$};
+
+  % d
+  \draw[<->] (-0.85, 0.9) -- (0.85, 0.9) node[midway, fill=white, inner sep=2pt] {$d$};
+
+  % l on left
+  \draw[thin, gray] (-2.35, 1.8) -- (0.85, 1.8);
+  \draw (-2.35, 0) -- (-1.6, 0);
+  \draw[<->] (-2.2, 0) -- (-2.2, 1.8) node[midway, fill=white, inner sep=2pt] {$l$};
+
+  % x inside armature
+  \draw[<-] (-1.2, 0) -- (-1.2, 0.25);
+  \draw[<-] (-1.2, -0.7) -- (-1.2, -0.95);
+  \node at (-1.2, -0.35) {$x$};
+\end{tikzpicture}

@@ -1,0 +1,14 @@
+\begin{circuitikz}[>=Stealth]
+  % Inner parallel branches
+  \draw (0.7,1.8) -- (0.7,2.6)
+                  to[battery1, l={\small $\mathcal{E}_1, r_1$}] (2.4,2.6)
+                  to[R, l={\small $R_1$}] (4.1,2.6) -- (4.1,1.8);
+  \draw (0.7,1.8) -- (0.7,1.0)
+                  to[battery1, l_={\small $\mathcal{E}_2, r_2$}] (4.1,1.0) -- (4.1,1.8);
+
+  % Outer circuit
+  \draw (0.7,1.8) -- (0,1.8) -- (0,0)
+                  to[R, l_={\small $R_2$}] (5.6,0)
+                  -- (5.6,1.8)
+                  to[battery1, invert, l_={\small $\mathcal{E}_3, r_3$}] (4.1,1.8);
+\end{circuitikz}

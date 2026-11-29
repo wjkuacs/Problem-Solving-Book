@@ -1,0 +1,24 @@
+\begin{tikzpicture}[>=Stealth, font=\small]
+  % Disk thickness (bottom rim)
+  \draw[fill=gray!45, thick] (-1.9,0) -- (-1.9,-0.18)
+    arc[start angle=180, end angle=360, x radius=1.9, y radius=0.55] -- (1.9,0)
+    arc[start angle=0, end angle=-180, x radius=1.9, y radius=0.55];
+
+  % Disk top face
+  \draw[fill=gray!20, thick] (0,0) ellipse[x radius=1.9, y radius=0.55];
+  \fill (0,0) circle (1.3pt);
+
+  % Rotation axis (dash-dotted)
+  \draw[dash dot, thick] (0,-0.75) -- (0,-1.35);
+  \draw[dash dot, thick] (0,0) -- (0,2.3);
+
+  % Rotation arrow and omega
+  \draw[->] (-0.15,1.72) arc[start angle=130, end angle=410, x radius=0.35, y radius=0.12];
+  \node[right=3pt] at (0.05,1.95) {$\omega$};
+
+  % Magnetic field arrows B
+  \draw[thick, ->] (-1.05,0.15) -- (-1.05,1.35);
+  \draw[thick, ->] (-0.55,-0.15) -- (-0.55,1.05);
+  \draw[thick, ->] (0.55,0.15) -- (0.55,1.35) node[right=2pt, pos=0.8] {$\bm{B}$};
+  \draw[thick, ->] (1.05,-0.15) -- (1.05,1.05);
+\end{tikzpicture}

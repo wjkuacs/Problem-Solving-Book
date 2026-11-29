@@ -1,0 +1,49 @@
+\begin{tikzpicture}[>=Stealth, font=\small]
+  \def\rOne{0.35}
+  \def\rTwo{0.82}
+  \def\rThree{1.05}
+  \def\xMid{2.1}
+  \def\xEnd{6.5}
+
+  % Left cross-section: shaded inner disk and outer annulus
+  \fill[gray!25] (0,0) circle (\rOne);
+  \fill[gray!25, even odd rule] (0,0) circle (\rThree) (0,0) circle (\rTwo);
+  \draw[thick] (0,0) circle (\rThree);
+  \draw[thick] (0,0) circle (\rTwo);
+  \draw[thick] (0,0) circle (\rOne);
+
+  % Radii r1, r2, r3
+  \draw (0,0) -- (60:\rOne);
+  \node[above right, inner sep=1pt] at (45:0.15) {$r_1$};
+  \draw (0,0) -- (155:\rTwo) node[midway, above right, inner sep=1pt] {$r_2$};
+  \draw (0,0) -- (235:\rThree) node[midway, above left, inner sep=1pt] {$r_3$};
+
+  % Center axis with leftward current arrow I
+  \draw[dash dot] (0,0) -- (\xEnd+0.5,0);
+  \draw[very thick, ->] (4.7,0) -- (3.9,0);
+  \node[right] at (4.75,0) {$I$};
+
+  % Cylinder lines
+  \draw[thick] (0,\rThree) -- (\xEnd,\rThree);
+  \draw[thick] (0,-\rThree) -- (\xEnd,-\rThree);
+  \draw[thin] (0,\rTwo) -- (\xEnd,\rTwo);
+  \draw[thin] (0,-\rTwo) -- (\xEnd,-\rTwo);
+  \draw[thin] (0,\rOne) -- (\xEnd,\rOne);
+  \draw[thin] (0,-\rOne) -- (\xEnd,-\rOne);
+
+  % Rightward current arrows on outer shell
+  \draw[thick, ->] (4.1,0.92) -- (4.9,0.92);
+  \draw[thick, ->] (4.1,-0.92) -- (4.9,-0.92);
+
+  % Middle cross-section
+  \fill[gray!25] (\xMid,0) ellipse (0.10 and \rOne);
+  \fill[gray!25, even odd rule] (\xMid,0) ellipse (0.28 and \rThree) (\xMid,0) ellipse (0.20 and \rTwo);
+  \draw[thick] (\xMid,0) ellipse (0.28 and \rThree);
+  \draw[thick] (\xMid,0) ellipse (0.20 and \rTwo);
+  \draw[thick] (\xMid,0) ellipse (0.10 and \rOne);
+
+  % Right end ellipses
+  \draw[thin] (\xEnd,0) ellipse (0.25 and \rThree);
+  \draw[thin] (\xEnd,0) ellipse (0.18 and \rTwo);
+  \draw[thin] (\xEnd,0) ellipse (0.09 and \rOne);
+\end{tikzpicture}

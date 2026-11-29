@@ -1,0 +1,41 @@
+\begin{tikzpicture}[>=Stealth, font=\small]
+  % Longitudinal section on the right
+  \begin{scope}[xshift=2.2cm]
+    \fill[gray!25] (0, 0.82) rectangle (3.5, 1.55);
+    \fill[gray!25] (0, -1.55) rectangle (3.5, -0.82);
+    \draw (0, 1.55) -- (3.5, 1.55);
+    \draw (0, 0.82) -- (3.5, 0.82);
+    \draw (0, -0.82) -- (3.5, -0.82);
+    \draw (0, -1.55) -- (3.5, -1.55);
+    \draw[thick] (0, -1.55) -- (0, 1.55);
+
+    % Labels
+    \node at (1.75, 1.18) {磁\quad 介\quad 质};
+    \node at (1.75, -1.18) {磁\quad 介\quad 质};
+    \node at (0.55, 0.42) {导};
+    \node at (0.55, -0.42) {体};
+
+    % Current arrows
+    \draw[->] (1.05, 0.42) -- (2.95, 0.42);
+    \draw[->] (1.05, -0.42) -- (2.95, -0.42);
+    \node[fill=white, inner sep=2pt] at (2.45, 0) {$I$};
+  \end{scope}
+
+  % Cross section on the left
+  \draw[fill=gray!25] (0, 0) circle (1.55);
+  \draw[fill=white] (0, 0) circle (0.82);
+
+  % Projection lines
+  \foreach \y in {1.55, 0.82, -0.82, -1.55} {
+    \draw[thin, gray] (0, \y) -- (2.2, \y);
+  }
+
+  % Centerline
+  \draw[dash dot, thick] (0, 0) -- (5.8, 0);
+  \node[fill=white, inner sep=2pt] at (4.65, 0) {$I$};
+
+  % Labels on cross section
+  \node at (-0.55, -1.05) {$\mu$};
+  \draw[->] (0, 0) -- (62:0.82) node[midway, right=-1pt] {$R_1$};
+  \draw[->] (0, 0) -- (112:1.55) node[midway, left=-1pt] {$R_2$};
+\end{tikzpicture}

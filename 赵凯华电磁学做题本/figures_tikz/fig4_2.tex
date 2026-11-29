@@ -1,0 +1,26 @@
+\begin{tikzpicture}[>=Stealth, font=\small]
+  % Top and bottom plates
+  \draw[fill=gray!10] (0, 1.5) rectangle (4.8, 1.65);
+  \draw[fill=gray!10] (0, 0) rectangle (4.8, 0.15);
+
+  % Dielectric layers
+  \draw[fill=gray!40] (0, 0.9) rectangle (4.8, 1.5);
+  \draw[fill=gray!15] (0, 0.15) rectangle (4.8, 0.9);
+
+  % Labels inside dielectrics
+  \node at (2.4, 1.2) {$\varepsilon_1$};
+  \node at (2.4, 0.525) {$\varepsilon_2$};
+
+  % Dimension lines for d1 and d2
+  \draw (4.8, 1.5) -- (5.5, 1.5);
+  \draw (4.8, 0.9) -- (5.5, 0.9);
+  \draw (4.8, 0.15) -- (5.5, 0.15);
+
+  \draw[<-] (5.35, 1.5) -- (5.35, 1.85);
+  \draw[<-] (5.35, 0.9) -- (5.35, 0.55);
+  \node[right] at (5.45, 1.2) {$d_1$};
+
+  \draw[<-] (5.05, 0.9) -- (5.05, 1.2);
+  \draw[<-] (5.05, 0.15) -- (5.05, -0.2);
+  \node[right] at (5.1, 0.525) {$d_2$};
+\end{tikzpicture}

@@ -1,0 +1,42 @@
+\begin{tikzpicture}[>=Stealth]
+  % Back arc of the elliptical loop (behind the toroid)
+  \draw[thick] (2.6,-0.15) arc[start angle=0, end angle=180, x radius=1.55, y radius=0.42];
+
+  % Toroid core
+  \fill[gray!25, even odd rule] (0,0) circle (1.45) (0,0) circle (0.75);
+  \draw[thick] (0,0) circle (1.45);
+  \draw[thick] (0,0) circle (0.75);
+
+  % Front arc of the elliptical loop (in front of the toroid)
+  \draw[thick] (-0.5,-0.15) arc[start angle=180, end angle=360, x radius=1.55, y radius=0.42];
+
+  % Primary coil on left side of toroid (4 turns)
+  \draw[thick] (-2.7,0.45) -- (-1.38,0.45);
+  \draw[thick] (-2.7,-0.45) -- (-1.38,-0.45);
+  \foreach \y in {0.35, 0.12, -0.11, -0.34} {
+    \draw[thick] (-1.45,\y+0.12) .. controls (-1.6,\y+0.05) and (-0.6,\y-0.02) .. (-0.75,\y-0.08);
+  }
+
+  % AC source
+  \draw[thick] (-2.7,0.45) -- (-2.7,0.32);
+  \draw[thick] (-2.7,-0.45) -- (-2.7,-0.32);
+  \draw[thick] (-2.7,0) circle (0.32);
+  \node at (-2.7,0) {\Large $\sim$};
+  \node[left] at (-3.05,0) {$\mathcal{E}$};
+
+  % Points a, b, c on the elliptical loop
+  \coordinate (a) at (-0.5,-0.15);
+  \coordinate (b) at (2.15,0.2);
+  \coordinate (c) at (1.5,-0.53);
+  \fill (a) circle (1.8pt) node[above left] {$a$};
+  \fill (b) circle (1.8pt) node[above] {$b$};
+  \fill (c) circle (1.8pt) node[above] {$c$};
+
+  % Galvanometer G at bottom-left
+  \coordinate (G) at (-1.5,-1.75);
+  \draw (G) -- (a);
+  \draw (G) -- (c);
+  \fill[white] (G) circle (0.3);
+  \draw[thick] (G) circle (0.3);
+  \node at (G) {$\mathrm{G}$};
+\end{tikzpicture}

@@ -1,0 +1,33 @@
+\begin{tikzpicture}[>=Stealth, font=\small]
+  % Cylindrical core
+  \draw[thick] (0,0.45) -- (4.6,0.45);
+  \draw[thick] (0,-0.45) -- (4.6,-0.45);
+  \draw[thick] (0,0.45) arc[start angle=90, end angle=270, x radius=0.18, y radius=0.45];
+  \draw[thick] (4.6,0) ellipse[x radius=0.18, y radius=0.45];
+
+  % Thin coil (back arcs + front arcs)
+  \foreach \x in {0.9, 1.6, 2.3, 3.0, 3.7} {
+    \draw[thin] (\x,0.45) arc[start angle=90, end angle=155, x radius=0.14, y radius=0.45];
+    \draw[thin] (\x,0.45) .. controls (\x-0.25,0.45) and (\x-0.35,-0.45) .. (\x-0.45,-0.45);
+    \draw[thin] (\x-0.45,-0.45) arc[start angle=-90, end angle=-145, x radius=0.12, y radius=0.45];
+  }
+
+  % Thick coil (interleaved)
+  \foreach \x in {1.15, 1.85, 2.55, 3.25} {
+    \draw[line width=1.6pt] (\x,0.45) .. controls (\x-0.25,0.45) and (\x-0.35,-0.45) .. (\x-0.45,-0.45);
+    \draw[line width=1.6pt] (\x-0.45,-0.45) arc[start angle=-90, end angle=-145, x radius=0.12, y radius=0.45];
+    \draw[line width=1.6pt] (\x,0.45) arc[start angle=90, end angle=35, x radius=0.12, y radius=0.45];
+  }
+
+  % Terminals a, a' (top left)
+  \draw[line width=1.6pt] (0.55,0.45) -- (0.35,1.0);
+  \draw[fill=white] (0.35,1.0) circle (1.6pt) node[left=2pt] {$a$};
+  \draw[thin] (0.9,0.45) -- (0.65,1.0);
+  \draw[fill=white] (0.65,1.0) circle (1.6pt) node[above=2pt] {$a'$};
+
+  % Terminals b, b' (bottom right)
+  \draw[line width=1.6pt] (3.75,-0.45) -- (3.95,-1.0);
+  \draw[fill=white] (3.95,-1.0) circle (1.6pt) node[below=2pt] {$b$};
+  \draw[thin] (4.05,-0.45) -- (4.25,-1.0);
+  \draw[fill=white] (4.25,-1.0) circle (1.6pt) node[below=2pt] {$b'$};
+\end{tikzpicture}

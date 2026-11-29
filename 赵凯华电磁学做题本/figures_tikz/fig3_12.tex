@@ -1,0 +1,24 @@
+\begin{tikzpicture}[>=Stealth, font=\small]
+  % Horizontal rod ab
+  \draw[fill=white, thick] (0,1.3) rectangle (4.8,1.42);
+  \node[above=2pt] at (0,1.42) {$a$};
+  \node[above=2pt] at (4.8,1.42) {$b$};
+
+  % Points O'' and a'
+  \fill (1.0,1.36) circle (1.5pt);
+  \node[below=3pt] at (1.0,1.3) {$O''$};
+  \fill (2.0,1.36) circle (1.5pt);
+  \node[above=2pt] at (2.0,1.42) {$a'$};
+
+  % Rotation axis O-O'
+  \draw[thin] (1.0,1.42) -- (1.0,2.7);
+  \draw[thin] (1.0,0.2) -- (1.0,1.0);
+  \node[above] at (1.0,2.7) {$O$};
+  \node[below] at (1.0,0.2) {$O'$};
+
+  % Rotation arrow
+  \draw[->] (0.75,2.2) arc[start angle=120, end angle=420, x radius=0.4, y radius=0.12];
+
+  % Magnetic field B
+  \draw[thick, ->] (2.9,1.55) -- (2.9,2.55) node[above=2pt] {$\bm{B}$};
+\end{tikzpicture}

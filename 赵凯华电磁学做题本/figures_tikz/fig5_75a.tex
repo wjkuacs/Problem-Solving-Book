@@ -1,0 +1,31 @@
+\begin{circuitikz}[>=Stealth]
+  % Top AC source
+  \draw (-1.0,2.2) -- (-1.0,3.1) -- (-0.32,3.1);
+  \draw (0,3.1) circle (0.32);
+  \node at (0,3.1) {\Large $\sim$};
+  \draw (0.32,3.1) -- (1.0,3.1) -- (1.0,2.2);
+
+  % Primary coil
+  \draw (-1.0,2.2) to[L] (1.0,2.2);
+
+  % Transformer core
+  \draw[ultra thick] (-1.05,1.9) -- (1.05,1.9);
+
+  % Secondary coil with center tap
+  \draw (-1.0,1.6) to[L] (0,1.6) to[L] (1.0,1.6);
+  \fill (0,1.6) circle (1.5pt);
+
+  % Left branch: A and variable resistor R
+  \draw (-1.0,1.6) -- (-2.4,1.6) -- (-2.4,0);
+  \fill (-2.4,1.6) circle (1.5pt) node[left] {$A$};
+  \draw (-2.4,1.4) to[vR, l_=$R$] (-2.4,0.2);
+
+  % Right branch: B and capacitor C
+  \draw (1.0,1.6) -- (2.4,1.6) to[C, l=$C$] (2.4,0);
+  \fill (2.4,1.6) circle (1.5pt) node[right] {$B$};
+
+  % Bottom wire and center terminals O, D
+  \draw (-2.4,0) -- (2.4,0);
+  \draw (0,1.6) -- (0,1.0) node[ocirc, label=left:$O$] {};
+  \draw (0,0) -- (0,0.6) node[ocirc, label=left:$D$] {};
+\end{circuitikz}

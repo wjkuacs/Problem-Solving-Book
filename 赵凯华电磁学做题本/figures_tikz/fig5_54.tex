@@ -1,0 +1,33 @@
+\begin{circuitikz}[>=Stealth]
+  % AC source
+  \draw (0,0) -- (0,0.85);
+  \draw (0,1.2) circle (0.35);
+  \node at (0,1.2) {\Large $\sim$};
+  \draw (0,1.55) -- (0,2.4);
+
+  % Top rail with 3 capacitors
+  \draw (0,2.4) -- (1.5,2.4) to[C, l=$C$] (3.1,2.4) to[C, l=$C$] (4.7,2.4) to[C, l=$C$] (6.2,2.4);
+  % Bottom rail
+  \draw (0,0) -- (6.2,0);
+
+  % Three vertical resistors
+  \draw (1.5,2.4) to[R, l=$R$] (1.5,0);
+  \draw (3.1,2.4) to[R, l=$R$] (3.1,0);
+  \draw (4.7,2.4) to[R, l=$R$] (4.7,0);
+
+  % Rightmost vertical wire
+  \draw (6.2,2.4) -- (6.2,0);
+
+  % Current arrows
+  \draw[->] (0.65,2.4) -- (0.85,2.4);
+  \node[above] at (0.75,2.45) {$\widetilde{I}$};
+
+  \draw[->] (2.55,2.4) -- (2.75,2.4);
+  \node[above] at (2.65,2.45) {$\widetilde{I}_1$};
+
+  \draw[->] (4.15,2.4) -- (4.35,2.4);
+  \node[above] at (4.25,2.45) {$\widetilde{I}_2$};
+
+  \draw[->] (6.2,1.3) -- (6.2,1.0);
+  \node[right] at (6.25,1.15) {$\widetilde{I}_3$};
+\end{circuitikz}

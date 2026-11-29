@@ -1,0 +1,17 @@
+\begin{circuitikz}[>=Stealth]
+  % Left and right vertical wires
+  \draw (0,0) -- (0,2.4);
+  \draw (3.8,0) -- (3.8,2.4);
+
+  % Top branch: L and R in series
+  \draw (0,2.4) to[L, l=$L$] (2.1,2.4) to[R, l=$R$] (3.8,2.4);
+
+  % Middle branch: C
+  \draw (0,1.2) to[C, l_=$C$] (3.8,1.2);
+
+  % Bottom branch: AC source
+  \draw (0,0) -- (1.55,0);
+  \draw (1.9,0) circle (0.35);
+  \node at (1.9,0) {\Large $\sim$};
+  \draw (2.25,0) -- (3.8,0);
+\end{circuitikz}

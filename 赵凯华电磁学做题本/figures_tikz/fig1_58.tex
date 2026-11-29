@@ -1,0 +1,30 @@
+\begin{tikzpicture}[>=Stealth]
+  % Bottom horizontal plate
+  \draw[fill=gray!25] (0,-0.16) rectangle (5.2,0);
+
+  % Top tilted plate (angle theta ~ 8 deg)
+  \begin{scope}[shift={(0,0.35)}, rotate=7.5]
+    \draw[fill=gray!25] (0,0) rectangle (5.2,0.16);
+    % Dimension a above top plate
+    \draw (0,0.22) -- (0,0.68);
+    \draw (5.2,0.22) -- (5.2,0.68);
+    \draw[<->] (0,0.48) -- node[fill=white, inner sep=2pt] {$a$} (5.2,0.48);
+  \end{scope}
+
+  % Horizontal dashed reference line and angle theta
+  \draw[dashed] (0,0.35) -- (5.2,0.35);
+  \draw[->] (4.35,0.35) arc[start angle=0, end angle=7.5, radius=4.35];
+  \node[right=2pt] at (4.38,0.62) {$\theta$};
+
+  % Left dimension d
+  \draw (-0.08,0.35) -- (-0.65,0.35);
+  \draw (-0.08,0) -- (-0.65,0);
+  \draw[->] (-0.42, 0.85) -- (-0.42, 0.35);
+  \draw[->] (-0.42,-0.50) -- (-0.42, 0);
+  \node[left=2pt] at (-0.42,0.175) {$d$};
+
+  % Bottom dimension a
+  \draw (0,-0.22) -- (0,-0.68);
+  \draw (5.2,-0.22) -- (5.2,-0.68);
+  \draw[<->] (0,-0.48) -- node[fill=white, inner sep=2pt] {$a$} (5.2,-0.48);
+\end{tikzpicture}

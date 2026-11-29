@@ -1,0 +1,27 @@
+\begin{tikzpicture}[>=Stealth]
+  % Input terminals on the left
+  \draw (0,3.2) -- (1.8,3.2) -- (1.8,2.9);
+  \draw (0,0) -- (4.2,0);
+  \filldraw[fill=white] (0,3.2) circle (2pt);
+  \filldraw[fill=white] (0,0) circle (2pt);
+
+  % Voltage U arrow
+  \draw[<->] (0,0.15) -- (0,3.05) node[midway, left] {\small $U$};
+
+  % Potentiometer resistor R (vertical box)
+  \draw[thick] (1.65,0.3) rectangle (1.95,2.9);
+  \draw (1.8,0) -- (1.8,0.3);
+  \node[left] at (1.62,1.6) {\small $R$};
+  \node[right] at (1.95,2.85) {\small $b$};
+  \node[right] at (1.95,0.35) {\small $a$};
+
+  % Wiper c
+  \draw[->] (2.8,1.6) -- (1.95,1.6);
+  \node[below] at (2.25,1.55) {\small $c$};
+  \draw (2.8,1.6) -- (2.8,3.2) -- (4.2,3.2) -- (4.2,2.15);
+
+  % Load resistor r
+  \draw[thick] (4.05,1.05) rectangle (4.35,2.15);
+  \draw (4.2,0) -- (4.2,1.05);
+  \node[right] at (4.38,1.6) {\small $r$};
+\end{tikzpicture}

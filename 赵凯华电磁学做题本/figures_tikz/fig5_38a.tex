@@ -1,0 +1,12 @@
+\begin{circuitikz}[european, >=Stealth]
+  \ctikzset{resistors/scale=0.8, capacitors/scale=0.8}
+  \draw (0,0) node[circ] {} to[C, l=$C$] (2.5,0) node[circ] {} to[R, l=$R$] (5.5,0) node[circ] {};
+  % Extension lines
+  \draw[thin] (0,-0.95) -- (0,1.25);
+  \draw[thin] (2.5,0) -- (2.5,1.25);
+  \draw[thin] (5.5,-0.95) -- (5.5,1.25);
+  % Dimension arrows
+  \draw[<->] (0,1.08) -- (2.5,1.08) node[fill=white, inner sep=1.5pt, midway] {$U_C$};
+  \draw[<->] (2.5,1.08) -- (5.5,1.08) node[fill=white, inner sep=1.5pt, midway] {$U_R$};
+  \draw[<->] (0,-0.78) -- (5.5,-0.78) node[fill=white, inner sep=1.5pt, midway] {$U$};
+\end{circuitikz}

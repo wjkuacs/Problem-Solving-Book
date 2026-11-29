@@ -1,0 +1,29 @@
+\begin{tikzpicture}[>=Stealth, font=\small]
+  \coordinate (O) at (0,0);
+  \coordinate (P) at (3.2,0);
+
+  % Shaded disk (ellipse in perspective)
+  \fill[gray!25] (O) ellipse (0.38 and 1.25);
+  \draw[thick] (O) ellipse (0.38 and 1.25);
+
+  % Axis
+  \draw[dash dot] (-0.9,0) -- (4.3,0);
+
+  % Labels on disk
+  \node at (0.05,0.48) {$+\sigma_{\mathrm{e}}$};
+  \node[left=1pt] at (0.05,0.05) {$O$};
+
+  % Rotation arrow omega
+  \draw[thick, ->] (-0.55,0.85) arc[start angle=165, end angle=205, x radius=0.45, y radius=2.2];
+  \node[left] at (-0.62,-0.55) {$\omega$};
+
+  % Point P
+  \fill (P) circle (1.5pt) node[above=2pt] {$P$};
+
+  % Dimension x
+  \draw (0,-0.15) -- (0,-0.8);
+  \draw (3.2,-0.15) -- (3.2,-0.8);
+  \draw[<-] (0,-0.55) -- (1.35,-0.55);
+  \draw[->] (1.85,-0.55) -- (3.2,-0.55);
+  \node at (1.6,-0.55) {$x$};
+\end{tikzpicture}

@@ -1,0 +1,35 @@
+\begin{tikzpicture}[>=Stealth, font=\small]
+  % Outer anode cylinder A (shaded ring)
+  \fill[gray!18, even odd rule] (0,0) circle (2.25) (0,0) circle (1.95);
+  \draw[thick] (0,0) circle (1.95);
+  \node[left=4pt] at (-1.55,0) {A};
+
+  % Inner cathode cylinder K
+  \fill[gray!18] (0,0) circle (0.32);
+  \draw[thick] (0,0) circle (0.32);
+  \node[left=3pt] at (-0.32,0) {K};
+
+  % Magnetic field B into page
+  \draw[thick] (0.85,0) circle (0.14);
+  \draw[thick] (0.85-0.1,0-0.1) -- (0.85+0.1,0+0.1);
+  \draw[thick] (0.85-0.1,0+0.1) -- (0.85+0.1,0-0.1);
+  \node[below=3pt] at (0.85,-0.14) {$\bm{B}$};
+
+  % Electron trajectory (tangent to r=b at rightmost point)
+  \draw[thick, postaction={decorate}, decoration={markings,
+    mark=at position 0.25 with {\arrow{>}},
+    mark=at position 0.78 with {\arrow{>}}}]
+    (0,0.32) .. controls (0,1.2) and (1.1,1.35) .. (1.95,0)
+             .. controls (1.1,-1.35) and (0,-1.2) .. (0,-0.32);
+
+  % Dimension lines for a and b
+  \draw[thin] (0,0) -- (0,-2.95);
+  \draw[thin] (0.32,0) -- (0.32,-2.55);
+  \draw[thin] (1.95,0) -- (1.95,-2.95);
+
+  \draw[->] (-0.4,-2.45) -- (0,-2.45);
+  \draw[->] (0.72,-2.45) -- (0.32,-2.45);
+  \node[fill=white, inner sep=1pt] at (0.16,-2.45) {$a$};
+
+  \draw[<->] (0,-2.85) -- (1.95,-2.85) node[midway, fill=white, inner sep=2pt] {$b$};
+\end{tikzpicture}

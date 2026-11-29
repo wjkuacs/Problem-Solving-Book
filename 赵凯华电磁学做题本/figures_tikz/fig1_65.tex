@@ -1,0 +1,35 @@
+\begin{tikzpicture}[>=Stealth]
+  % Grounded conducting plane
+  \fill[pattern=north east lines] (-3.2,-0.22) rectangle (3.2,0);
+  \draw[thick] (-3.2,0) -- (3.2,0);
+
+  % Point charge
+  \coordinate (Q) at (0,1.05);
+
+  % Upper field lines
+  \draw[->] (Q) -- (0,3.2);
+  \draw[->] (Q) .. controls (0.35,2.0) and (0.9,2.7) .. (1.6,3.15);
+  \draw[->] (Q) .. controls (-0.35,2.0) and (-0.9,2.7) .. (-1.6,3.15);
+  \draw[->] (Q) .. controls (0.65,1.7) and (1.4,2.2) .. (2.55,2.25);
+  \draw[->] (Q) .. controls (-0.65,1.7) and (-1.4,2.2) .. (-2.55,2.25);
+
+  % Downward central field line
+  \draw[->] (Q) -- (0,0);
+
+  % Symmetric downward field lines landing perpendicularly on plane
+  \foreach \xend/\cx/\cy/\dx/\dy in {
+    0.26/0.14/0.75/0.26/0.35,
+    0.54/0.32/0.85/0.54/0.40,
+    0.85/0.55/0.98/0.85/0.45,
+    1.22/0.85/1.15/1.22/0.52,
+    1.68/1.20/1.38/1.68/0.62,
+    2.28/1.60/1.75/2.28/0.80,
+    2.98/2.05/2.25/2.98/1.05
+  }{
+    \draw[->] (Q) .. controls ( \cx,\cy) and ( \dx,\dy) .. ( \xend,0);
+    \draw[->] (Q) .. controls (-\cx,\cy) and (-\dx,\dy) .. (-\xend,0);
+  }
+
+  % Draw point charge on top of lines
+  \draw[thick,fill=white] (Q) circle (2.5pt);
+\end{tikzpicture}

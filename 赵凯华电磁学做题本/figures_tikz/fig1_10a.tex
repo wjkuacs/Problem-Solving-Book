@@ -1,0 +1,25 @@
+\begin{tikzpicture}[>=Stealth]
+  \coordinate (L) at (-1.0,0);
+  \coordinate (O) at (0,0);
+  \coordinate (R) at (1.0,0);
+  \coordinate (P) at (4.8,0);
+
+  % Line from R to P
+  \draw (R) -- (P);
+
+  % Arrows -l and l
+  \draw[thick,->] (O) -- node[below=3pt] {$-\bm{l}$} (-0.85,0);
+  \draw[thick,->] (O) -- node[below=3pt] {$\bm{l}$} (0.85,0);
+
+  % Charges
+  \fill (L) circle (2.5pt) node[above=3pt] {$+q$};
+  \draw[thick,fill=white] (O) circle (3pt);
+  \node[above=4pt] at (O) {$-2q$};
+  \fill (R) circle (2.5pt) node[above=3pt] {$+q$};
+  \fill (P) circle (2.5pt) node[above=3pt] {$P$};
+
+  % Distance r dimension
+  \draw (0,-0.15) -- (0,-1.0);
+  \draw (4.8,-0.15) -- (4.8,-1.0);
+  \draw[<->] (0,-0.85) -- node[fill=white, inner sep=2pt] {$r$} (4.8,-0.85);
+\end{tikzpicture}

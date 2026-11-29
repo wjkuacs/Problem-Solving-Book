@@ -1,0 +1,15 @@
+\begin{tikzpicture}[>=Stealth]
+  % Currents
+  \coordinate (Oc) at (0,0.15);
+  \draw[->, thick] (Oc) -- (2.8,0.15) node[above, pos=0.85] {$\vec{I}_2$};
+  \draw[->, thick] (Oc) -- (-1.6,-1.45) node[above left, pos=0.8] {$\vec{I}_1$};
+  % Voltages
+  \coordinate (O) at (0,0);
+  \coordinate (UR) at (2.0,0);
+  \coordinate (UC) at (0,-1.8);
+  \coordinate (U) at (2.0,-1.8);
+  \draw[->, thick] (O) -- (UR) node[below right, pos=0.85] {$\vec{U}_R$};
+  \draw[->, thick] (O) -- (UC) node[below left, pos=0.85] {$\vec{U}_C$};
+  \draw[->, thick] (O) -- (U) node[below right] {$\vec{U}$};
+  \draw[thin] (UR) -- (U) -- (UC);
+\end{tikzpicture}

@@ -1,0 +1,33 @@
+\begin{circuitikz}[>=Stealth]
+  % Inner parallel branches
+  \draw (0.8,1.8) -- (0.8,2.6)
+                  to[battery1, l={\small $\mathcal{E}_1, r_1$}] (2.5,2.6)
+                  to[R, l={\small $R_1$}] (4.2,2.6) -- (4.2,1.8);
+  \draw (0.8,1.8) -- (0.8,1.0)
+                  to[battery1, l_={\small $\mathcal{E}_2, r_2$}] (4.2,1.0) -- (4.2,1.8);
+
+  % Outer circuit
+  \draw (0.8,1.8) -- (0,1.8) -- (0,0)
+                  to[R, l_={\small $R_2$}] (5.7,0)
+                  -- (5.7,1.8)
+                  to[battery1, invert, l_={\small $\mathcal{E}_3, r_3$}] (4.2,1.8);
+
+  % Current arrows
+  \draw[->] (1.35,2.6) -- (0.95,2.6);
+  \node[below] at (1.15,2.6) {\small $I_1$};
+  \draw[->] (1.45,1.0) -- (1.05,1.0);
+  \node[above] at (1.25,1.0) {\small $I_2$};
+  \draw[->] (0.6,1.8) -- (0.2,1.8);
+  \node[above] at (0.4,1.8) {\small $I_3$};
+
+  % Lower-inner loop (counter-clockwise)
+  \draw[->] (1.6,1.4) .. controls (0.3,1.55) and (0.2,0.5) .. (2.6,0.45)
+                      .. controls (5.1,0.45) and (5.3,1.45) .. (4.85,1.5)
+                      .. controls (4.5,1.52) and (4.4,1.35) .. (3.2,1.35);
+
+  % Outer loop (counter-clockwise)
+  \draw[->] (2.2,3.45) .. controls (1.1,3.55) and (-0.7,3.1) .. (-0.65,1.5)
+                       .. controls (-0.6,-0.5) and (0.5,-0.8) .. (2.8,-0.8)
+                       .. controls (5.5,-0.8) and (6.3,0.1) .. (6.3,1.6)
+                       .. controls (6.3,3.1) and (4.6,3.55) .. (2.9,3.45);
+\end{circuitikz}

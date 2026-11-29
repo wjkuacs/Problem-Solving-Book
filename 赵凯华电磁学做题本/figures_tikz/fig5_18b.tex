@@ -1,0 +1,27 @@
+\begin{circuitikz}[>=Stealth]
+  % Top loop
+  \draw (0,1.8) to[R, l={\small $R_1$}] (0,3.6)
+                to[battery1, l={\small $\mathcal{E}_1, r_1$}] (4.8,3.6)
+                to[R, l={\small $R_5$}] (4.8,1.8);
+
+  % Bottom loop
+  \draw (0,1.8) to[R, l_={\small $R_3$}] (0,0)
+                to[battery1, l_={\small $\mathcal{E}_3, r_3$}] (4.8,0)
+                to[R, l_={\small $R_4$}] (4.8,1.8);
+
+  % Middle branch (connected)
+  \draw (0,1.8) to[battery1, l_={\small $\mathcal{E}_2, r_2$}] (3.0,1.8)
+                to[R, l={\small $R_2$}] (4.8,1.8);
+
+  % Branch current arrows
+  \draw[->] (1.2,3.6) -- (0.7,3.6);
+  \node[above] at (0.95,3.6) {\small $I_1$};
+  \draw[->] (1.1,1.8) -- (0.6,1.8);
+  \node[above] at (0.85,1.8) {\small $I_2$};
+  \draw[->] (0.7,0) -- (1.2,0);
+  \node[above] at (0.95,0) {\small $I_3$};
+
+  % Loop arrows (clockwise)
+  \draw[->] (2.7,2.45) arc (-65:250:0.95 and 0.38);
+  \draw[->] (2.6,1.15) arc (65:-245:1.15 and 0.45);
+\end{circuitikz}

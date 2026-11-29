@@ -1,0 +1,13 @@
+\begin{circuitikz}[european, >=Stealth]
+  \ctikzset{resistors/scale=0.75, capacitors/scale=0.8}
+  % Source on left
+  \draw (0,0) node[below left] {$O$} -- (0,0.48);
+  \draw (0,0.85) circle (0.37);
+  \node at (0,0.85) {$\simeq$};
+  \draw (0,1.22) -- (0,1.7) node[above left] {$A$};
+  % Capacitor C to B
+  \draw (0,1.7) to[C, l=$C$] (1.8,1.7) node[circ] {} node[right] {$B$};
+  % R1 and R2
+  \draw (1.8,1.7) to[R, l=$R_1$, a=$50\,\text{k}\Omega$] (1.8,3.6) -- (3.5,3.6) -- (3.5,0) -- (0,0);
+  \draw (1.8,1.7) to[R, l_=$R_2$, a^=$3\,\text{k}\Omega$] (1.8,0);
+\end{circuitikz}

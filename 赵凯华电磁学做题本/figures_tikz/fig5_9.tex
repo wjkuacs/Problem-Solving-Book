@@ -1,0 +1,17 @@
+\begin{circuitikz}[>=Stealth]
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (4.8,0);
+  \coordinate (C) at (2.4,1.6);
+  \coordinate (D) at (2.4,-1.6);
+
+  \draw (A) to[R, l={\small $10\,\Omega$}] (C)
+            to[R, l={\small $5\,\Omega$}] (B)
+            to[R, l={\small $10\,\Omega$}] (D)
+            to[R, l={\small $20\,\Omega$}] (A);
+  \draw (C) to[R, l_={\small $100\,\Omega$}] (D);
+
+  \node[left] at (A) {\small $A$};
+  \node[right] at (B) {\small $B$};
+  \node[above] at (C) {\small $C$};
+  \node[below] at (D) {\small $D$};
+\end{circuitikz}

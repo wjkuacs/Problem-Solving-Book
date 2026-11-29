@@ -1,0 +1,21 @@
+\begin{tikzpicture}[>=Stealth]
+  \coordinate (O) at (0,0);
+
+  % Outer spherical shell
+  \fill[gray!25, even odd rule] (O) circle (1.85) (O) circle (1.35);
+  \draw[thick] (O) circle (1.85);
+  \draw[thick] (O) circle (1.35);
+
+  % Inner solid sphere
+  \fill[gray!25] (O) circle (0.72);
+  \draw[thick] (O) circle (0.72);
+
+  % Charges q and Q
+  \node[above left=1pt] at (135:0.72) {$q$};
+  \node[above left=1pt] at (135:1.85) {$Q$};
+
+  % Radii R1, R2, R3
+  \draw (O) -- (52:0.72) node[midway, right=1pt] {$R_1$};
+  \draw (O) -- (0:1.35) node[pos=0.72, below=1pt] {$R_2$};
+  \draw (O) -- (-35:1.85) node[pos=0.52, below left=1pt] {$R_3$};
+\end{tikzpicture}

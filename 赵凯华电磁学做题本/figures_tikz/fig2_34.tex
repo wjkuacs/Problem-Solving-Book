@@ -1,0 +1,21 @@
+\begin{tikzpicture}[>=Stealth, font=\small]
+  \def\R{1.4}
+  \coordinate (O) at (0,0);
+
+  % Circular orbit
+  \draw[thick] (O) circle (\R);
+
+  % Positive charge at center
+  \draw[fill=white] (O) circle (0.14);
+  \node at (O) {$+$};
+
+  % Electron on bottom-left (around 230 degrees)
+  \coordinate (E) at (228:\R);
+  \draw[fill=white] (E) circle (0.13);
+  \node at (E) {$-$};
+  \node[above=3pt] at (E) {$-e$};
+  \node[left=4pt] at (E) {$m$};
+
+  % Velocity vector v tangent to circle (pointing down-right)
+  \draw[thick, ->] ($(E)+(318:0.13)$) -- ++(318:0.85) node[right] {$v$};
+\end{tikzpicture}

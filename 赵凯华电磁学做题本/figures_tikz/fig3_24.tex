@@ -1,0 +1,22 @@
+\begin{tikzpicture}[>=Stealth, font=\small]
+  % Axes
+  \draw[thick, ->] (0,0) -- (4.2,0) node[below=2pt] {$x$};
+  \draw[thick, ->] (0,0) -- (0,3.2) node[left=2pt] {$y$};
+
+  % Line from origin to negative charge
+  \coordinate (O) at (0,0);
+  \coordinate (Q) at (2.0,2.0);
+  \coordinate (X) at (1.5,0);
+  \draw[thin] (O) -- (Q);
+  \pic[draw, angle radius=0.6cm, angle eccentricity=1.35, "$\theta$"] {angle = X--O--Q};
+
+  % Positive charge at origin with velocity v
+  \draw[thick, ->] (0.16,0) -- (2.1,0) node[below=2pt, pos=0.5] {$\bm{v}$};
+  \draw[fill=white, thick] (O) circle (0.16);
+  \node[font=\scriptsize] at (O) {$+$};
+
+  % Negative charge at Q with velocity v
+  \draw[thick, ->] (2.16,2.0) -- (3.8,2.0) node[below=2pt, pos=0.55] {$\bm{v}$};
+  \draw[fill=white, thick] (Q) circle (0.16);
+  \node[font=\scriptsize] at (Q) {$-$};
+\end{tikzpicture}

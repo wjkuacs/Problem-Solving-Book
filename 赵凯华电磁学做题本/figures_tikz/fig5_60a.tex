@@ -1,0 +1,36 @@
+\begin{circuitikz}[>=Stealth]
+  % Left and right rails
+  \draw (0,-0.45) -- (0,2.2);
+  \draw (4.4,-0.45) -- (4.4,2.2);
+
+  % Top voltmeter V
+  \draw (0,2.2) -- (1.9,2.2);
+  \draw (2.2,2.2) circle (0.3);
+  \node at (2.2,2.2) {$\mathrm{V}$};
+  \draw (2.5,2.2) -- (4.4,2.2);
+
+  % Middle branch: impedance box (Z, phi) and resistor R
+  \draw (0,1.2) -- (0.6,1.2);
+  \fill[gray!25] (0.6,0.95) rectangle (1.8,1.45);
+  \draw[thick] (0.6,0.95) rectangle (1.8,1.45);
+  \node at (1.2,1.2) {$Z,\varphi$};
+  \draw (1.8,1.2) -- (2.5,1.2) to[R, l=$R$] (3.9,1.2) -- (4.4,1.2);
+
+  % Voltmeter V1
+  \draw (0.3,1.2) -- (0.3,0.45) -- (0.9,0.45);
+  \draw (1.2,0.45) circle (0.3);
+  \node at (1.2,0.45) {$\mathrm{V}_1$};
+  \draw (1.5,0.45) -- (2.1,0.45) -- (2.1,1.2);
+
+  % Voltmeter V2
+  \draw (2.4,1.2) -- (2.4,0.45) -- (2.9,0.45);
+  \draw (3.2,0.45) circle (0.3);
+  \node at (3.2,0.45) {$\mathrm{V}_2$};
+  \draw (3.5,0.45) -- (4.05,0.45) -- (4.05,1.2);
+
+  % Bottom AC source
+  \draw (0,-0.45) -- (1.88,-0.45);
+  \draw (2.2,-0.45) circle (0.32);
+  \node at (2.2,-0.45) {\Large $\sim$};
+  \draw (2.52,-0.45) -- (4.4,-0.45);
+\end{circuitikz}

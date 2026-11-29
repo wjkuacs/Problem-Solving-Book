@@ -1,0 +1,19 @@
+\begin{tikzpicture}[>=Stealth]
+  \coordinate (O) at (0,0);
+  \coordinate (U) at (0,2.3);
+  \coordinate (UL) at (-2.3,2.3);
+  \coordinate (UR) at (2.3,0);
+  \draw[->, thick] (O) -- (U) node[above] {$\vec{U}$};
+  \draw[->, thick] (O) -- (UL) node[above left] {$\vec{U}_L$};
+  \draw[->, thick] (O) -- (UR) node[below] {$\vec{U}_R$};
+  \draw[thin] (UL) -- (U) -- (UR);
+  % Angle alpha
+  \draw (0,0.65) arc (90:135:0.65);
+  \node at (-0.28,0.82) {$\alpha$};
+  % Currents
+  \coordinate (Oc) at (0.15,0.12);
+  \draw[->, thick] (Oc) -- (0.15,1.85) node[left, pos=0.78] {$\vec{I}_C$};
+  \draw[->, thick] (Oc) -- (1.85,0.12) node[below, pos=0.65] {$\vec{I}_R$};
+  \draw[->, thick] (Oc) -- (1.85,1.85) node[above] {$\vec{I}$};
+  \draw[thin] (0.15,1.85) -- (1.85,1.85) -- (1.85,0.12);
+\end{tikzpicture}

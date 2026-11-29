@@ -1,0 +1,24 @@
+\begin{circuitikz}[>=Stealth,small/.style={font=\small}]
+  % AC/DC source on left
+  \draw (0,0) -- (0,1.65);
+  \draw (0,2) circle (0.35);
+  \node at (0,2) {$\simeq$};
+  \draw (0,2.35) -- (0,4) -- (2.5,4);
+
+  % R1 = 500 Ohm
+  \draw (2.5,4) to[R] (2.5,2.4);
+  \node[left] at (2.25,3.2) {$R_1$};
+  \node[right] at (2.75,3.2) {$500\,\Omega$};
+
+  % Node A
+  \draw (2.5,2.4) -- (2.5,1.8);
+  \fill (2.5,2.1) circle (1.5pt) node[right] {$A$};
+
+  % Parallel R2 and C
+  \draw (2.5,1.8) -- (1.85,1.8) to[R, l_=$R_2$] (1.85,0.2) -- (2.5,0.2);
+  \draw (2.5,1.8) -- (3.15,1.8) to[C, l=$C$] (3.15,0.2) -- (2.5,0.2);
+
+  % Node B and bottom wire
+  \draw (2.5,0.2) -- (2.5,0) -- (0,0);
+  \fill (2.5,0) circle (1.5pt) node[below right] {$B$};
+\end{circuitikz}

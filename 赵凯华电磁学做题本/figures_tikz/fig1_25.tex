@@ -1,0 +1,14 @@
+\begin{tikzpicture}[>=Stealth]
+  % Ring (two concentric ellipses)
+  \draw[thick] (0,0) ellipse (0.45 and 1.35);
+  \draw[thick] (0,0) ellipse (0.37 and 1.25);
+
+  % Center O and radius R
+  \fill (0,0) circle (1.4pt) node[below left=1pt] {$O$};
+  \draw (0,0) -- (62:0.37 and 1.25) node[midway, left=1pt] {$R$};
+
+  % Axis from O to P
+  \coordinate (P) at (4.5,0);
+  \draw (0,0) -- node[fill=white, inner sep=2pt, pos=0.55] {$x$} (P);
+  \fill (P) circle (2.2pt) node[above=2pt] {$P$};
+\end{tikzpicture}

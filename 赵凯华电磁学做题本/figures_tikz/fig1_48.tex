@@ -1,0 +1,28 @@
+\begin{tikzpicture}[>=Stealth]
+  % Plate a
+  \draw[thick, fill=gray!20] (-1.35,-1.8) rectangle (-0.95,1.8);
+  \node[above=2pt] at (-0.95,1.8) {$Q$};
+  \node[above=2pt] at (-1.15,-1.78) {\small a};
+
+  % Grounding on plate a
+  \draw[thick] (-1.35,-1.8) -- (-1.35,-2.35);
+  \draw[thick] (-1.62,-2.35) -- (-1.08,-2.35);
+  \draw[thick] (-1.52,-2.44) -- (-1.18,-2.44);
+  \draw[thick] (-1.42,-2.53) -- (-1.28,-2.53);
+
+  % Plate b
+  \draw[thick, fill=gray!20] (0.95,-1.8) rectangle (1.35,1.8);
+  \node[above=2pt] at (0.95,1.8) {$-Q$};
+  \node[above=2pt] at (1.15,-1.78) {\small b};
+
+  % + and - signs along inner faces
+  \foreach \y in {-1.68,-1.44,...,1.72} {
+    \node[font=\scriptsize] at (-0.82,\y) {$+$};
+    \node[font=\scriptsize] at ( 0.82,\y) {$-$};
+  }
+
+  % Distance 5.0 mm
+  \draw (-0.95,-1.88) -- (-0.95,-2.32);
+  \draw ( 0.95,-1.88) -- ( 0.95,-2.32);
+  \draw[<->] (-0.95,-2.12) -- node[below=1pt] {\small $5.0\ \mathrm{mm}$} (0.95,-2.12);
+\end{tikzpicture}

@@ -1,0 +1,23 @@
+\begin{tikzpicture}[>=Stealth, font=\small]
+  % Outer dielectric sphere
+  \draw[fill=gray!20] (0, 0) circle (2.0);
+  \node at (0, 1.55) {$\varepsilon$};
+
+  % Inner conducting sphere
+  \draw[thick, fill=white] (0, 0) circle (1.2);
+
+  % Plus charges inside inner sphere
+  \foreach \ang in {15, 45, 75, 105, 135, 165, 195, 225, 255, 285, 315, 345} {
+    \node[scale=0.85] at (\ang:1.0) {$+$};
+  }
+
+  % Label Q
+  \node at (-0.45, 0.65) {$Q$};
+
+  % Radius R
+  \draw[->] (0, 0) -- (1.2, 0) node[midway, above] {$R$};
+
+  % Radius R'
+  \draw[->] (0, 0) -- (-60:2.0);
+  \node[left] at (-60:0.95) {$R'$};
+\end{tikzpicture}

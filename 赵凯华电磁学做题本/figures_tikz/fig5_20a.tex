@@ -1,0 +1,16 @@
+\begin{circuitikz}[>=Stealth]
+  \coordinate (a) at (0,0);
+  \coordinate (L) at (0.9,0);
+  \coordinate (T) at (2.4,1.4);
+  \coordinate (B) at (2.4,-1.4);
+  \coordinate (R) at (3.9,0);
+  \coordinate (b) at (4.8,0);
+
+  \draw (a) node[above=2pt] {\small $a$} to[short, o-] (L)
+            to[R, l={\small $r$}] (T)
+            to[R, l={\small $r$}] (R)
+            to[R, l={\small $r$}] (B)
+            to[R, l={\small $r$}] (L);
+  \draw (T) to[R, l={\small $r$}] (B);
+  \draw (R) to[short, -o] (b) node[above=2pt] {\small $b$};
+\end{circuitikz}

@@ -1,0 +1,49 @@
+\begin{tikzpicture}[>=Stealth, font=\small]
+  \def\rIn{0.85}
+  \def\rOut{1.45}
+
+  % Toroid core circles
+  \draw[thick] (0,0) circle (\rIn);
+  \draw[thick] (0,0) circle (\rOut);
+
+  % Windings around toroid (skipping top gap for leads)
+  \foreach \ang in {100,112,...,440} {
+    \pgfmathsetmacro{\angB}{\ang+6}
+    \draw[thin] (\ang:\rIn) -- (\angB:\rOut);
+  }
+
+  % Current leads at top
+  \draw[thick, ->] (-0.15,2.15) -- (-0.15,\rOut);
+  \node[left] at (-0.15,1.9) {$I$};
+  \draw[thick, ->] (0.15,\rIn) -- (0.15,2.15);
+  \node[right] at (0.15,1.9) {$I$};
+
+  % Projection lines down to cross-section
+  \draw[thin] (-\rOut,0) -- (-\rOut,-2.1);
+  \draw[thin] (\rOut,0) -- (\rOut,-2.1);
+  \draw[thin] (-\rIn,0) -- (-\rIn,-2.1);
+  \draw[thin] (\rIn,0) -- (\rIn,-2.1);
+
+  % Bottom cross-section rectangle
+  \fill[gray!25] (\rIn,-2.1) rectangle (\rOut,-2.7);
+  \draw[thick] (-\rOut,-2.1) rectangle (\rOut,-2.7);
+  \draw[thick] (-\rIn,-2.1) -- (-\rIn,-2.7);
+  \draw[thick] (\rIn,-2.1) -- (\rIn,-2.7);
+
+  % Dimension D2
+  \draw[<-] (-\rIn,-1.75) -- (-0.3,-1.75);
+  \draw[->] (0.3,-1.75) -- (\rIn,-1.75);
+  \node at (0,-1.75) {$D_2$};
+
+  % Dimension D1
+  \draw (-\rOut,-2.7) -- (-\rOut,-3.15);
+  \draw (\rOut,-2.7) -- (\rOut,-3.15);
+  \draw[<-] (-\rOut,-2.95) -- (-0.3,-2.95);
+  \draw[->] (0.3,-2.95) -- (\rOut,-2.95);
+  \node at (0,-2.95) {$D_1$};
+
+  % Dimension h
+  \draw (\rOut,-2.1) -- (\rOut+0.45,-2.1);
+  \draw (\rOut,-2.7) -- (\rOut+0.45,-2.7);
+  \draw[<->] (\rOut+0.25,-2.1) -- (\rOut+0.25,-2.7) node[midway, right] {$h$};
+\end{tikzpicture}

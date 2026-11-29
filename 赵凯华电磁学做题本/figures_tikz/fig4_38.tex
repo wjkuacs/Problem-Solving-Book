@@ -1,0 +1,68 @@
+\begin{tikzpicture}[>=Stealth, font=\small]
+  % Grid: 12 cols x 20 rows
+  % Width: 12 * 0.42 = 5.04 cm, Height: 20 * 0.32 = 6.40 cm
+  \draw[step=1, xscale=0.42, yscale=0.32, thin, black!80] (0, 0) grid (12, 20);
+  \draw[thick] (0, 0) rectangle (5.04, 6.40);
+
+  % Y-axis labels
+  \foreach \j/\val in {0/0, 5/5000, 10/10000, 15/15000, 20/20000} {
+    \node[left] at (-0.05, \j*0.32) {\footnotesize $\val$};
+  }
+  \node[rotate=90] at (-1.2, 2.8) {$B/\mathrm{Gs}$};
+  \draw[->] (-1.2, 3.45) -- (-1.2, 4.05);
+
+  % Bottom X-axis (curve a)
+  \foreach \i/\val in {0/0, 2/0.4, 4/0.8, 6/1.2, 8/1.6, 10/2.0, 12/2.4} {
+    \node[below] at (\i*0.42, -0.05) {\footnotesize $\val$};
+  }
+  \node[below right] at (5.12, -0.05) {\bfseries a};
+  \node[below] at (2.1, -0.55) {$H/(\mathrm{A\cdot cm^{-1}})$};
+  \draw[->] (3.25, -0.72) -- (3.85, -0.72);
+
+  % Top X-axes (curves b and c)
+  \foreach \i/\valb/\valc in {0/0/0, 2/4/40, 4/8/80, 6/12/120, 8/16/160, 10/20/200, 12/24/240} {
+    \node[above] at (\i*0.42, 6.42) {\footnotesize $\valb$};
+    \node[above] at (\i*0.42, 6.80) {\footnotesize $\valc$};
+  }
+  \node[above right] at (5.12, 6.42) {\bfseries b};
+  \node[above right] at (5.12, 6.80) {\bfseries c};
+
+  % Curve a
+  \draw[very thick, smooth] plot coordinates {
+    (0.14, 0)
+    (0.42, 0.54)
+    (0.84, 1.09)
+    (1.26, 1.60)
+    (1.68, 2.02)
+    (2.10, 2.30)
+    (2.52, 2.56)
+    (3.36, 2.91)
+    (4.20, 3.20)
+    (5.04, 3.49)
+  };
+  \node[below right] at (2.6, 2.52) {\bfseries a};
+
+  % Curve b
+  \draw[very thick, smooth] plot coordinates {
+    (0.42, 3.52)
+    (0.84, 3.74)
+    (1.68, 4.10)
+    (2.52, 4.38)
+    (3.36, 4.61)
+    (4.20, 4.77)
+    (5.04, 4.83)
+  };
+  \node[below right] at (2.55, 4.32) {\bfseries b};
+
+  % Curve c
+  \draw[very thick, smooth] plot coordinates {
+    (0.42, 4.80)
+    (0.84, 5.02)
+    (1.68, 5.41)
+    (2.52, 5.73)
+    (3.36, 5.95)
+    (4.20, 6.08)
+    (5.04, 6.13)
+  };
+  \node[below right] at (2.55, 5.68) {\bfseries c};
+\end{tikzpicture}

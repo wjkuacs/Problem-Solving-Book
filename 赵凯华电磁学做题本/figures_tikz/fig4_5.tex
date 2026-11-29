@@ -1,0 +1,41 @@
+\begin{tikzpicture}[>=Stealth, font=\small]
+  % Top plot: E vs x
+  \begin{scope}[yshift=5.2cm]
+    \draw[->] (0, 0) -- (4.2, 0) node[below left] {$x/\mathrm{cm}$};
+    \draw[->] (0, 0) -- (0, 1.8) node[left] {$E/\mathrm{V\cdot m^{-1}}$};
+    \node[below left] at (0, 0) {$0$};
+    \node[left] at (0, 0.7) {$5$};
+    \node[left] at (0, 1.4) {$10$};
+    \draw[thick] (0, 1.4) -- (1, 1.4) -- (1, 0.7) -- (2, 0.7) -- (2, 1.4) -- (3, 1.4);
+  \end{scope}
+
+  % Middle plot: D vs x
+  \begin{scope}[yshift=2.7cm]
+    \draw[->] (0, 0) -- (4.2, 0) node[below left] {$x/\mathrm{cm}$};
+    \draw[->] (0, 0) -- (0, 1.7) node[left] {$D/\mathrm{C\cdot m^{-2}}$};
+    \node[below left] at (0, 0) {$0$};
+    \node[below left] at (1, 0) {$1$};
+    \node[below left] at (2, 0) {$2$};
+    \node[below left] at (3, 0) {$3$};
+    \draw[thick] (0, 0.95) -- (3, 0.95);
+  \end{scope}
+
+  % Bottom plot: U vs x
+  \begin{scope}[yshift=1.4cm]
+    \draw[->] (0, 0) -- (4.2, 0) node[below left] {$x/\mathrm{cm}$};
+    \draw[->] (0, -1.5) -- (0, 0.5) node[left] {$U/\mathrm{V}$};
+    \node[left] at (0, 0) {$0$};
+    \node[left] at (0, -0.52) {$-0.10$};
+    \node[left] at (0, -0.78) {$-0.15$};
+    \node[left] at (0, -1.30) {$-0.25$};
+    \draw[thin, gray] (0, -0.52) -- (1, -0.52);
+    \draw[thin, gray] (0, -0.78) -- (2, -0.78);
+    \draw[thin, gray] (0, -1.30) -- (3, -1.30);
+    \draw[thick] (0, 0) -- (1, -0.52) -- (2, -0.78) -- (3, -1.30);
+  \end{scope}
+
+  % Vertical guide lines across all three plots
+  \draw[thin, gray] (1, 0.88) -- (1, 6.6);
+  \draw[thin, gray] (2, 0.62) -- (2, 6.6);
+  \draw[thin, gray] (3, 0.10) -- (3, 6.6);
+\end{tikzpicture}

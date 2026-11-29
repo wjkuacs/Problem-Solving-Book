@@ -1,0 +1,24 @@
+\begin{tikzpicture}[>=Stealth]
+  \coordinate (O) at (0,0);
+
+  % Concentric circles
+  \draw[thick] (O) circle (1.05);
+  \draw[thick] (O) circle (1.75);
+
+  % Center O
+  \fill (O) circle (1.4pt) node[below left=1pt] {$O$};
+
+  % Radii R1 and R2
+  \draw (O) -- (22:1.05) node[midway, below right=0pt] {$R_1$};
+  \draw (O) -- (62:1.75);
+  \node[fill=white, inner sep=1pt] at (68:1.05) {$R_2$};
+
+  % Charges Q1, Q2
+  \node[right=1pt] at (1.05,-0.2) {$Q_1$};
+  \node[right=1pt] at (1.75,-0.25) {$Q_2$};
+
+  % Regions I, II, III
+  \node at (0.35,-0.62) {$\mathrm{I}$};
+  \node at (0.78,-1.18) {$\mathrm{II}$};
+  \node at (1.45,-1.65) {$\mathrm{III}$};
+\end{tikzpicture}

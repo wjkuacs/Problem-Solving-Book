@@ -1,0 +1,24 @@
+\begin{circuitikz}[>=Stealth]
+  \coordinate (L) at (-2,0);
+  \coordinate (T) at (0,2);
+  \coordinate (R) at (2,0);
+  \coordinate (B) at (0,-2);
+
+  % Bridge arms
+  \draw (L) to[L, l=$L_x$] ($(L)!0.55!(T)$) to[R, l=$r_x$] (T);
+  \draw (T) to[R, l=$R_s$] (R);
+  \draw (L) to[R, l_=$R_1$] (B);
+  \draw (B) to[R, l_=$R_2$] ($(B)!0.55!(R)$) to[C, l_=$C_s$] (R);
+
+  % Null detector N in vertical branch
+  \draw (T) -- (0,0.35);
+  \draw (0,0) circle (0.35);
+  \node at (0,0) {$\mathrm{N}$};
+  \draw (0,-0.35) -- (B);
+
+  % AC source at bottom
+  \draw (L) -- (-2.4,0) -- (-2.4,-3) -- (-0.35,-3);
+  \draw (0,-3) circle (0.35);
+  \node at (0,-3) {\Large $\sim$};
+  \draw (0.35,-3) -- (2.4,-3) -- (2.4,0) -- (R);
+\end{circuitikz}

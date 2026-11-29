@@ -1,0 +1,52 @@
+\begin{tikzpicture}[>=Stealth, font=\small]
+  % 3D Hall bar on x, y, z axes
+  % Origin O at back corner (0,0)
+  % x-axis goes down-left: (-150:1)
+  % y-axis goes down-right: (-30:1)
+  % z-axis goes up: (0,1)
+  \coordinate (O) at (0,0);
+  \coordinate (X) at (-2.0,-1.5);
+  \coordinate (Y) at (1.5,-0.65);
+  \coordinate (XY) at ($(X)+(Y)$);
+  \def\h{0.35}
+
+  % Bottom face (dashed hidden edges)
+  \draw[dashed] (O) -- (X);
+  \draw[dashed] (O) -- (Y);
+  \draw (X) -- (XY) -- (Y);
+
+  % Vertical edges
+  \draw[dashed] (O) -- (0,\h);
+  \draw (X) -- ($(X)+(0,\h)$);
+  \draw (Y) -- ($(Y)+(0,\h)$);
+  \draw (XY) -- ($(XY)+(0,\h)$);
+
+  % Top face
+  \coordinate (Ot) at (0,\h);
+  \coordinate (Xt) at ($(X)+(0,\h)$);
+  \coordinate (Yt) at ($(Y)+(0,\h)$);
+  \coordinate (XYt) at ($(XY)+(0,\h)$);
+  \draw[thick] (Ot) -- (Xt) -- (XYt) -- (Yt) -- cycle;
+
+  % Axes
+  \draw[->] (O) -- (0,2.0) node[left] {$z$};
+  \draw[very thick, ->] (Ot) -- (0,1.45) node[midway, left] {$B$};
+  \draw[->] (X) -- ++(-0.75,-0.56) node[left] {$x$};
+  \draw[->] (Y) -- ++(0.9,-0.39) node[above] {$y$};
+
+  % Current I on top face along +x
+  \draw[very thick, ->] (0.55,-0.1) -- (-0.75,-1.05);
+  \node[above left] at (-0.15,-0.55) {$I$};
+
+  % Labels A and A'
+  \node[above left] at (-1.0,-0.45) {$\mathrm{A}'$};
+  \node[below right] at (0.5,-1.55) {$\mathrm{A}$};
+
+  % Dimensions b, a, c
+  \draw[<->] ($(Ot)+(0.15,0.12)$) -- ($(Yt)+(0.15,0.12)$) node[midway, fill=white, inner sep=1.5pt] {$b$};
+  \draw[->] ($(Yt)+(0.25,0.2)$) -- ($(Yt)+(0.25,0)$);
+  \draw[->] ($(Y)+(0.25,-0.2)$) -- ($(Y)+(0.25,0)$);
+  \node[right] at ($(Y)+(0.28,0.18)$) {$a$};
+
+  \draw[<->] ($(Yt)+(-0.2,-0.15)$) -- ($(XYt)+(-0.2,-0.15)$) node[midway, fill=white, inner sep=1.5pt] {$c$};
+\end{tikzpicture}

@@ -1,0 +1,12 @@
+\begin{circuitikz}[european, >=Stealth]
+  \ctikzset{resistors/scale=0.75, inductors/scale=0.8, capacitors/scale=0.8, inductor=cute}
+  \draw (0,2.2) to[short, o-] (0.6,2.2) to[L, l=$L$] (2.2,2.2) -- (3.0,2.2);
+  \draw[->] (2.2,2.2) -- (2.7,2.2) node[above, midway] {$I$};
+  % Parallel C and R
+  \draw (3.0,2.2) -- (3.0,1.1) to[C, l_=$C$] (3.0,0) -- (0,0) to[short, -o] (0,0);
+  \draw[->] (3.0,1.9) -- (3.0,1.4) node[left, midway] {$I_C$};
+  \draw (3.0,2.2) -- (4.3,2.2) -- (4.3,1.1) to[R, l=$R$] (4.3,0) -- (3.0,0);
+  \draw[->] (4.3,1.9) -- (4.3,1.4) node[right, midway] {$I_R$};
+  % Voltage U
+  \draw[<->] (0,2.05) -- (0,0.15) node[fill=white, inner sep=1.5pt, midway] {$U$};
+\end{circuitikz}

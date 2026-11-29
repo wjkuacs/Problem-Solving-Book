@@ -1,0 +1,32 @@
+\begin{tikzpicture}[>=Stealth, font=\small]
+  % Inner conductor (around r=0, from x=-0.35 to x=0.35)
+  \fill[gray!15] (-0.35,0) rectangle (0.35,3.5);
+  \draw[thick] (-0.35,0) -- (-0.35,3.5);
+  \draw[thick] (0.35,0) -- (0.35,3.5);
+
+  % Outer conductor wall (from x=2.6 to x=3.0)
+  \fill[gray!15] (2.6,0) rectangle (3.0,3.5);
+  \draw[thick] (2.6,0) -- (2.6,3.5);
+
+  % Axes
+  \draw[thick, ->] (-0.4,0) -- (4.0,0) node[below=2pt] {$r$};
+  \draw[thick, ->] (0,0) -- (0,4.2) node[left=2pt] {$z$};
+  \node[below=2pt] at (0,0) {$O$};
+  \node[below=2pt] at (0.35,0) {$a$};
+  \node[below=2pt] at (2.6,0) {$b$};
+
+  % Current arrows I
+  \draw[thick, ->] (-0.18,1.3) -- (-0.18,2.2) node[left=5pt, midway] {$I$};
+  \draw[thick, ->] (0.18,1.3) -- (0.18,2.2);
+  \draw[thick, ->] (2.8,2.2) -- (2.8,1.3) node[right=4pt, midway] {$I$};
+
+  % Magnetic field B into page
+  \draw[thick] (1.45,1.8) circle (0.15);
+  \draw[thick] (1.45-0.105,1.8-0.105) -- (1.45+0.105,1.8+0.105);
+  \draw[thick] (1.45-0.105,1.8+0.105) -- (1.45+0.105,1.8-0.105);
+  \node[below=4pt] at (1.45,1.65) {$\bm{B}$};
+
+  % Initial velocity v0 and trajectory tangent to r=b
+  \draw[thick, ->] (0.35,3.1) -- (1.65,3.1) node[above=2pt, pos=0.75] {$\bm{v}_0$};
+  \draw[thick] (0.35,3.1) -- (0.85,3.1) .. controls (1.7,3.1) and (2.5,2.2) .. (2.6,1.1);
+\end{tikzpicture}

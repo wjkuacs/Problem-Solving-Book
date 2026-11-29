@@ -1,0 +1,36 @@
+\begin{circuitikz}[>=Stealth]
+  % Top branch: Galvanometer G
+  \draw (0,3.4) -- (1.65,3.4);
+  \node[draw, circle, minimum size=0.7cm, inner sep=0pt] (G) at (2.0,3.4) {\small G};
+  \draw (2.35,3.4) -- (4.2,3.4);
+
+  % Middle branch: R3, R2, R1
+  \draw (0,2.3) to[R, l={\small $R_3$}] (1.4,2.3)
+              to[R, l={\small $R_2$}] (2.8,2.3)
+              to[R, l={\small $R_1$}] (4.2,2.3);
+
+  % Vertical rails
+  \draw (0,3.4) -- (0,0);
+  \draw (4.2,3.4) -- (4.2,1.3);
+
+  % Taps and arc
+  \coordinate (T1) at (1.4,1.3);
+  \coordinate (T2) at (2.8,1.75);
+  \coordinate (T3) at (4.2,1.3);
+  \coordinate (P) at (2.8,0.5);
+
+  \draw (1.4,2.3) -- (T1);
+  \draw (2.8,2.3) -- (T2);
+  \draw (T1) to[bend left=38] (T3);
+
+  % Selector arrow and bottom terminals
+  \draw[->] (P) -- (4.1,1.25);
+  \draw (P) -- (2.8,0);
+
+  \filldraw[fill=white] (T1) circle (2pt);
+  \filldraw[fill=white] (T2) circle (2pt);
+  \filldraw[fill=white] (T3) circle (2pt);
+  \filldraw[fill=white] (P) circle (2pt);
+  \filldraw[fill=white] (0,0) circle (2pt);
+  \filldraw[fill=white] (2.8,0) circle (2pt);
+\end{circuitikz}

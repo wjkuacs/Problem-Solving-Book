@@ -1,0 +1,15 @@
+\begin{tikzpicture}[>=Stealth]
+  \coordinate (O) at (0,0);
+
+  % Shaded spherical shell (even odd rule)
+  \fill[gray!25, even odd rule] (O) circle (1.85) (O) circle (1.35);
+  \draw[thick] (O) circle (1.85);
+  \draw[thick] (O) circle (1.35);
+
+  % Charge q at center
+  \node[left=1pt] at (0.05,0) {$q$};
+
+  % Radii R1 and R2
+  \draw (O) -- (1.35,0) node[midway, below=1pt] {$R_1$};
+  \draw (O) -- (45:1.85) node[pos=0.48, above left=0pt] {$R_2$};
+\end{tikzpicture}

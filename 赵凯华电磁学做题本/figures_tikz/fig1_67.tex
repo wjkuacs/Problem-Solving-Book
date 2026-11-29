@@ -1,0 +1,23 @@
+\begin{tikzpicture}[>=Stealth]
+  % Top annulus (shaded)
+  \fill[gray!25, even odd rule] (0,2.6) ellipse (1.5 and 0.45) (0,2.6) ellipse (0.65 and 0.19);
+  \draw[thick] (0,2.6) ellipse (1.5 and 0.45);
+  \draw[thick] (0,2.6) ellipse (0.65 and 0.19);
+
+  % Side walls and bottom arc
+  \draw[thick] (-1.5,2.6) -- (-1.5,0);
+  \draw[thick] ( 1.5,2.6) -- ( 1.5,0);
+  \draw[thick] (-1.5,0) arc[start angle=180, end angle=360, x radius=1.5, y radius=0.45];
+
+  % Radii a and b
+  \draw[->] (0,2.6) -- node[above=1pt] {$a$} (0.65,2.6);
+  \draw[->] (0,2.6) -- node[above left=0pt, pos=0.6] {$b$} (-0.65,2.20);
+
+  % Conductivity sigma
+  \node at (1.0,2.6) {$\sigma$};
+
+  % Length l dimension on right
+  \draw (1.65,2.6) -- (2.15,2.6);
+  \draw (1.65,0) -- (2.15,0);
+  \draw[<->] (1.9,0) -- node[fill=white, inner sep=2pt] {$l$} (1.9,2.6);
+\end{tikzpicture}

@@ -1,0 +1,56 @@
+\begin{tikzpicture}[>=Stealth, font=\small]
+  % x-axis
+  \draw[->] (-0.6,0) -- (6.2,0) node[below] {$x$};
+
+  % Charge q and initial velocity v
+  \draw[fill=white, thick] (-0.6,0) circle (2.2pt);
+  \node[below] at (-0.6,-0.08) {$q$};
+  \draw[thick, ->] (-0.3,0) -- (0.3,0) node[midway, above] {$v$};
+
+  % Magnetic field region (width l = 2.0, from x=0.6 to x=2.6)
+  \fill[gray!18] (0.6,-0.8) rectangle (2.6,1.1);
+  \foreach \x in {0.85, 1.25, 1.65, 2.05, 2.45} {
+    \foreach \y in {-0.6, -0.2, 0.2, 0.6, 0.95} {
+      \fill (\x,\y) circle (1.2pt);
+    }
+  }
+  \node[fill=gray!18, inner sep=1pt] at (1.15,-0.4) {$B$};
+
+  % Particle trajectory: straight, then upward curve, then straight to screen at x=5.3
+  \draw[thick] (-0.52,0) -- (0.6,0);
+  \draw[thick] (0.6,0) .. controls (1.5,0) and (2.0,0.22) .. (2.6,0.45);
+  \draw[thick, ->] (2.6,0.45) -- (5.3,1.52);
+
+  % Vertical screen at x=5.3
+  \draw (5.3,-0.15) -- (5.3,2.0);
+
+  % Dimension l at top
+  \draw (0.6,1.2) -- (0.6,1.65);
+  \draw (2.6,1.2) -- (2.6,1.65);
+  \draw[<-] (0.6,1.45) -- (1.4,1.45);
+  \draw[->] (1.8,1.45) -- (2.6,1.45);
+  \node at (1.6,1.45) {$l$};
+
+  % Horizontal reference at exit height y1=0.45
+  \draw[thin] (2.6,0.45) -- (5.55,0.45);
+  \draw[thin] (5.3,1.52) -- (5.75,1.52);
+
+  % Dimension y1, y2, y
+  \draw[->] (4.8,-0.3) -- (4.8,0);
+  \draw[->] (4.8,0.75) -- (4.8,0.45);
+  \node[right] at (4.8,0.22) {$y_1$};
+
+  \draw[<->] (5.3,0.45) -- (5.3,1.52) node[midway, left] {$y_2$};
+  \draw[<->] (5.65,0) -- (5.65,1.52) node[midway, right] {$y$};
+
+  % Dimension L - l/2 and L
+  \draw[<-] (2.6,-0.45) -- (3.45,-0.45);
+  \draw[->] (4.45,-0.45) -- (5.3,-0.45);
+  \node at (3.95,-0.45) {$L-\dfrac{l}{2}$};
+
+  \draw (1.6,-0.85) -- (1.6,-1.2);
+  \draw (5.3,-0.15) -- (5.3,-1.2);
+  \draw[<-] (1.6,-1.0) -- (3.25,-1.0);
+  \draw[->] (3.65,-1.0) -- (5.3,-1.0);
+  \node at (3.45,-1.0) {$L$};
+\end{tikzpicture}

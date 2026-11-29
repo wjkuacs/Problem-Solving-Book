@@ -1,0 +1,40 @@
+\begin{tikzpicture}[>=Stealth, font=\small]
+  % U-shaped electromagnet
+  \draw[thick, fill=gray!20]
+    (-1.45, 0) -- (-1.45, 2.3) arc (180:0:1.45) -- (1.45, 0)
+    -- (0.72, 0) -- (0.72, 2.3) arc (0:180:0.72) -- (-0.72, 0) -- cycle;
+
+  % Labels on magnet legs
+  \node at (-1.08, 0.25) {磁};
+  \node at (1.08, 0.25) {铁};
+
+  % Coil windings at top arch
+  \foreach \x in {-0.55, -0.35, -0.15, 0.05, 0.25, 0.45} {
+    \draw[thick] (\x, 3.72) -- (\x+0.12, 2.95);
+  }
+  % Leads with current I
+  \draw[->] (-0.55, 3.72) -- (-0.75, 4.35) node[midway, left] {$I$};
+  \draw[fill=white] (-0.75, 4.35) circle (1.8pt);
+  \draw[->] (0.57, 2.95) -- (0.68, 4.35) node[pos=0.75, right] {$I$};
+  \draw[fill=white] (0.68, 4.35) circle (1.8pt);
+
+  % Air gap x
+  \draw[<-] (1.65, 0) -- (1.65, 0.35);
+  \draw[<-] (1.65, -0.22) -- (1.65, -0.57);
+  \node[right] at (1.7, -0.11) {$x$};
+
+  % Armature
+  \draw[thick, fill=gray!20] (-1.45, -0.82) rectangle (1.45, -0.22);
+  \node at (0, -0.52) {衔\, 铁};
+
+  % Hook block and hook
+  \draw[thick] (-0.55, -0.98) rectangle (0.55, -0.82);
+  \draw[thick] (-0.12, -0.98) .. controls (-0.12, -1.15) and (-0.42, -1.25) .. (-0.42, -1.45)
+    .. controls (-0.42, -1.75) and (0.38, -1.8) .. (0.38, -1.45)
+    .. controls (0.38, -1.25) and (0.12, -1.15) .. (0.12, -0.98);
+  \draw[thick] (-0.22, -1.42) .. controls (-0.22, -1.58) and (0.18, -1.58) .. (0.18, -1.42)
+    .. controls (0.18, -1.30) and (-0.05, -1.25) .. (-0.05, -1.35);
+
+  % Force arrow F
+  \draw[->, thick] (0, -1.55) -- (0, -2.35) node[right] {$F$};
+\end{tikzpicture}

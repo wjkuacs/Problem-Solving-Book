@@ -1,0 +1,18 @@
+\begin{circuitikz}[european, >=Stealth]
+  \ctikzset{resistors/scale=0.75}
+  % Battery on the left
+  \draw (0,1.6) -- (0,0.88);
+  \draw (-0.25,0.88) -- (0.25,0.88);
+  \draw[very thick] (-0.15,0.72) -- (0.15,0.72);
+  \node[left] at (-0.2,0.8) {$6\,\text{V}$};
+  \draw (0,0.72) -- (0,0) -- (6.8,0) node[right] {$b$};
+  % Ladder
+  \draw (0,1.6) to[R, l=$10\,\Omega$] (1.7,1.6)
+    to[R, l=$20\,\Omega$] (3.4,1.6)
+    to[R, l=$30\,\Omega$] (5.1,1.6)
+    to[R, l=$40\,\Omega$] (6.8,1.6) node[right] {$a$};
+  \draw (1.7,1.6) to[R, l=$5\,\Omega$] (1.7,0);
+  \draw (3.4,1.6) to[R, l=$15\,\Omega$] (3.4,0);
+  \draw (5.1,1.6) to[R, l=$25\,\Omega$] (5.1,0);
+  \draw (6.8,1.6) to[R, l=$35\,\Omega$] (6.8,0);
+\end{circuitikz}

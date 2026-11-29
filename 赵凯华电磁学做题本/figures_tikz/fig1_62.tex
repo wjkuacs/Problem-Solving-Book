@@ -1,0 +1,18 @@
+\begin{tikzpicture}[>=Stealth]
+  \coordinate (O) at (0,0);
+
+  % Shaded region between R2 and R3
+  \fill[gray!20, even odd rule] (O) circle (1.6) (O) circle (1.2);
+
+  % Four concentric circles
+  \draw[ultra thick] (O) circle (0.85);
+  \draw (O) circle (1.2);
+  \draw (O) circle (1.6);
+  \draw[ultra thick] (O) circle (2.15);
+
+  % Radii R1, R2, R3, R4
+  \draw (O) -- (52:0.85) node[pos=0.62, right=1pt] {$R_1$};
+  \draw (O) -- (12:1.2)  node[pos=0.65, below=1pt] {$R_2$};
+  \draw (O) -- (-12:1.6) node[pos=0.62, below=1pt] {$R_3$};
+  \draw (O) -- (-40:2.15) node[pos=0.62, below left=1pt] {$R_4$};
+\end{tikzpicture}

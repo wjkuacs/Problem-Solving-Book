@@ -1,0 +1,38 @@
+\begin{tikzpicture}[>=Stealth, font=\small]
+  \def\ra{0.58}
+  \def\rb{1.08}
+  \def\xMid{2.1}
+  \def\xEnd{6.5}
+
+  % Left cross-section shaded annulus
+  \fill[gray!25, even odd rule] (0,0) circle (\rb) (0,0) circle (\ra);
+  \draw[thick] (0,0) circle (\rb);
+  \draw[thick] (0,0) circle (\ra);
+
+  % Radii a and b
+  \draw (0,0) -- (150:\ra) node[midway, above right, inner sep=1pt] {$a$};
+  \draw (0,0) -- (220:\rb) node[midway, above left, inner sep=1pt] {$b$};
+
+  % Center axis
+  \draw[dash dot] (0,0) -- (\xEnd+0.5,0);
+
+  % Outer and inner cylinder lines
+  \draw[thick] (0,\rb) -- (\xEnd,\rb);
+  \draw[thick] (0,-\rb) -- (\xEnd,-\rb);
+  \draw[thin] (0,\ra) -- (\xEnd,\ra);
+  \draw[thin] (0,-\ra) -- (\xEnd,-\ra);
+
+  % Middle cross-section shaded annulus
+  \fill[gray!25, even odd rule] (\xMid,0) ellipse (0.28 and \rb) (\xMid,0) ellipse (0.14 and \ra);
+  \draw[thick] (\xMid,0) ellipse (0.28 and \rb);
+  \draw[thick] (\xMid,0) ellipse (0.14 and \ra);
+
+  % Right end ellipses
+  \draw[thin] (\xEnd,0) ellipse (0.24 and \rb);
+  \draw[thin] (\xEnd,0) ellipse (0.12 and \ra);
+
+  % Current arrows
+  \draw[thick, ->] (4.0,0.75) -- (4.8,0.75);
+  \node[left] at (3.95,0.75) {$I$};
+  \draw[thick, ->] (4.0,-0.75) -- (4.8,-0.75);
+\end{tikzpicture}

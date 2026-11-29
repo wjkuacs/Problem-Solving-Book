@@ -1,0 +1,24 @@
+\begin{tikzpicture}[>=Stealth]
+  % Plate A
+  \draw[thick, fill=gray!20] (-1.3,-1.8) rectangle (-0.95,1.8);
+  \node[above=2pt] at (-1.125,1.8) {$+\sigma_{\mathrm{e}}$};
+  \node[above=2pt] at (-1.125,-1.78) {\small A};
+
+  % Plate B
+  \draw[thick, fill=gray!20] (0.95,-1.8) rectangle (1.3,1.8);
+  \node[above=2pt] at (1.125,1.8) {$-\sigma_{\mathrm{e}}$};
+  \node[above=2pt] at (1.125,-1.78) {\small B};
+
+  % + and - signs along inner faces
+  \foreach \y in {-1.65,-1.42,...,-0.25,0.25,0.48,...,1.7} {
+    \node[font=\scriptsize] at (-0.82,\y) {$+$};
+    \node[font=\scriptsize] at ( 0.82,\y) {$-$};
+  }
+  \foreach \y in {-0.02,0.18} {
+    \node[font=\scriptsize] at (-0.82,\y) {$+$};
+    \node[font=\scriptsize] at ( 0.82,\y) {$-$};
+  }
+
+  % Point P
+  \fill (-0.15,0) circle (1.5pt) node[right=2pt] {$P$};
+\end{tikzpicture}

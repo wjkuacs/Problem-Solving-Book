@@ -1,0 +1,47 @@
+\begin{tikzpicture}[>=Stealth, font=\small]
+  % Toroid center at (0, 2.2)
+  \def\Rinn{0.9}
+  \def\Rout{1.65}
+  \begin{scope}[shift={(0,2.2)}]
+    % Outer and inner circles
+    \draw[thick] (0,0) circle (\Rout);
+    \draw[thick] (0,0) circle (\Rinn);
+
+    % Windings around toroid
+    \foreach \a in {0, 13, ..., 70, 110, 123, ..., 347} {
+      \draw[thin] (\a:\Rinn) -- (\a+8:\Rout);
+    }
+
+    % Top leads with current arrows
+    \draw[thick] (98:\Rinn) -- (98:\Rout+0.55);
+    \draw[thick] (82:\Rinn) -- (82:\Rout+0.55);
+    \draw[thick, ->] (-0.23, \Rout+0.5) -- (-0.23, \Rout+0.15);
+    \draw[thick, ->] (0.23, \Rout+0.15) -- (0.23, \Rout+0.5);
+  \end{scope}
+
+  % Projection lines down to cross-section
+  \draw[thin] (-\Rout,2.2) -- (-\Rout,0.2);
+  \draw[thin] (\Rout,2.2) -- (\Rout,0.2);
+  \draw[thin] (-\Rinn,2.2) -- (-\Rinn,0.2);
+  \draw[thin] (\Rinn,2.2) -- (\Rinn,0.2);
+
+  % Cross-section rectangle at bottom
+  \draw[thick] (-\Rout,-0.5) rectangle (\Rout,0.2);
+  \fill[gray!35] (-\Rout,-0.5) rectangle (-\Rinn,0.2);
+  \fill[gray!35] (\Rinn,-0.5) rectangle (\Rout,0.2);
+  \draw[thick] (-\Rout,-0.5) rectangle (-\Rinn,0.2);
+  \draw[thick] (\Rinn,-0.5) rectangle (\Rout,0.2);
+
+  % Dimension D2
+  \draw[<->] (-\Rinn,0.5) -- (\Rinn,0.5) node[midway, fill=white, inner sep=2pt] {$D_2$};
+
+  % Dimension D1
+  \draw[thin] (-\Rout,-0.55) -- (-\Rout,-1.0);
+  \draw[thin] (\Rout,-0.55) -- (\Rout,-1.0);
+  \draw[<->] (-\Rout,-0.85) -- (\Rout,-0.85) node[midway, fill=white, inner sep=2pt] {$D_1$};
+
+  % Dimension h
+  \draw[thin] (\Rout+0.1,0.2) -- (\Rout+0.5,0.2);
+  \draw[thin] (\Rout+0.1,-0.5) -- (\Rout+0.5,-0.5);
+  \draw[<->] (\Rout+0.35,-0.5) -- (\Rout+0.35,0.2) node[midway, fill=white, inner sep=1pt] {$h$};
+\end{tikzpicture}

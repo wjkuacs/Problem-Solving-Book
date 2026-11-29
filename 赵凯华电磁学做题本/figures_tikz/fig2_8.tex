@@ -1,0 +1,39 @@
+\begin{tikzpicture}[>=Stealth, font=\small]
+  \def\R{0.85}
+  \def\L{5.6}
+
+  % Axis
+  \draw (-0.8,0) -- (0.3,0);
+  \draw (\L+0.2,0) -- (\L+0.6,0);
+
+  % Left end circle/ellipse
+  \draw[thick, fill=white] (0,0) ellipse (0.28 and \R);
+
+  % Top and bottom envelope
+  \draw (0,\R) -- (\L,\R);
+  \draw (0,-\R) -- (\L,-\R);
+
+  % Solenoid windings
+  \foreach \i in {0,...,26} {
+    \pgfmathsetmacro{\x}{0.15 + \i*0.205}
+    \draw[postaction={decorate}, decoration={
+      markings,
+      mark=at position 0.85 with {\arrow{Stealth}}
+    }] (\x,\R) arc[start angle=90, end angle=-90, x radius=0.28, y radius=\R];
+  }
+
+  % Radius R dimension at left
+  \draw[dashed] (-0.6,\R) -- (0,\R);
+  \draw[<->] (-0.45,0) -- (-0.45,\R) node[midway, left] {$R$};
+
+  % Angle theta near middle
+  \coordinate (M) at (2.8,0);
+  \coordinate (Mright) at (3.9,0);
+  \coordinate (Mdown) at (2.95,-1.25);
+  \draw[dashed] (M) -- (Mright);
+  \draw[dashed] (M) -- (Mdown);
+  \pic[draw, angle radius=0.45cm, "$\theta$", angle eccentricity=1.45] {angle = Mdown--M--Mright};
+
+  % Current label i at bottom
+  \node[below] at (3.25,-\R-0.08) {$i$};
+\end{tikzpicture}

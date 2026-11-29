@@ -1,0 +1,39 @@
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  % Top and bottom plates with central gaps
+  \draw[thick] (-3.2, 1.55) -- (-0.25, 1.55);
+  \draw[thick] ( 0.25, 1.55) -- ( 3.2, 1.55);
+  \draw[thick] (-3.2,-1.55) -- (-0.25,-1.55);
+  \draw[thick] ( 0.25,-1.55) -- ( 3.2,-1.55);
+
+  % Plate potential labels
+  \node[below] at (-2.1,-1.6) {\small $U_1=0$};
+  \node[below] at ( 2.1,-1.6) {\small $U_2=+1\,\mathrm{V}$};
+
+  % Central axis (dash dot)
+  \draw[dash dot, thin] (-3.5,0) -- (3.5,0);
+  \node[below=3pt] at (3.25,0) {\small 中心轴};
+
+  % Equipotential curves: symmetric about x=0
+  % 0.5 straight vertical line
+  \draw (0,-1.45) -- (0,1.45);
+  \node[rotate=90, above=1pt, font=\scriptsize, fill=white, inner sep=0.5pt] at (-0.12,0.35) {$0.5$};
+
+  % Left curves (0.03, 0.05, 0.1, 0.2, 0.3, 0.4) and Right curves (0.97, 0.95, 0.9, 0.8, 0.7, 0.6)
+  \foreach \xmid/\ctrlx/\lblL/\lblR in {
+    2.45/2.45/0.03/0.97,
+    1.95/1.95/0.05/0.95,
+    1.45/1.45/0.1/0.9,
+    1.00/1.00/0.2/0.8,
+    0.68/0.68/0.3/0.7,
+    0.36/0.36/0.4/0.6
+  }{
+    % Left curve
+    \draw (-0.18,1.48) .. controls (-\ctrlx*0.75, 1.35) and (-\xmid, 0.7) .. (-\xmid,0)
+                       .. controls (-\xmid,-0.7) and (-\ctrlx*0.75,-1.35) .. (-0.18,-1.48);
+    \node[rotate=90, above=1pt, font=\scriptsize] at (-\xmid,0.35) {$\lblL$};
+    % Right curve
+    \draw ( 0.18,1.48) .. controls ( \ctrlx*0.75, 1.35) and ( \xmid, 0.7) .. ( \xmid,0)
+                       .. controls ( \xmid,-0.7) and ( \ctrlx*0.75,-1.35) .. ( 0.18,-1.48);
+    \node[rotate=90, above=1pt, font=\scriptsize] at ( \xmid,0.35) {$\lblR$};
+  }
+\end{tikzpicture}

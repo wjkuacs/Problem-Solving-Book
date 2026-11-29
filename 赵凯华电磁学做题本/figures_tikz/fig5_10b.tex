@@ -1,0 +1,12 @@
+\begin{circuitikz}[>=Stealth]
+  \coordinate (L) at (0,0);
+  \coordinate (R) at (3.6,0);
+  \coordinate (T) at (1.8,1.5);
+  \coordinate (B) at (1.8,-1.5);
+
+  \draw (L) to[R, l={\small $R_1$}] (T)
+            to[R, l={\small $R_2$}] (R)
+            to[R, l={\small $R_4$}] (B)
+            to[R, l={\small $R_3$}] (L);
+  \draw (L) to[battery1] (R);
+\end{circuitikz}

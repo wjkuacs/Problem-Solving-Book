@@ -1,0 +1,40 @@
+\begin{tikzpicture}[>=Stealth, font=\small]
+  % Shaded hollow cylinder cross-section
+  \draw[thick, fill=gray!20] (0, 0) circle (1.6);
+  \draw[thick, fill=white] (0, 0) circle (0.85);
+
+  % Axes A-A' and B'-B
+  \draw (0, -1.95) -- (0, 1.95);
+  \node[right] at (0, 1.85) {$A$};
+  \node[right] at (0, -1.85) {$A'$};
+  \draw (-2.0, 0) -- (2.0, 0);
+  \node[below] at (-1.9, 0) {$B'$};
+  \node[below] at (1.9, 0) {$B$};
+
+  % Angle theta
+  \draw[dashed] (0, 0) -- (45:1.9);
+  \draw (0.55, 0) arc (0:45:0.55);
+  \node at (23:0.74) {$\theta$};
+
+  % Magnetic field lines (left and right symmetric loops)
+  \foreach \s in {1, -1} {
+    % Innermost loop
+    \draw[postaction={decorate}, decoration={markings, mark=at position 0.18 with {\arrow{Stealth}}}]
+      (\s*0.62, 0.55) -- (\s*0.62, -0.55)
+      .. controls (\s*0.62, -0.78) and (\s*0.98, -0.78) .. (\s*0.98, 0)
+      .. controls (\s*0.98, 0.78) and (\s*0.62, 0.78) .. (\s*0.62, 0.55);
+    % Middle loop
+    \draw[postaction={decorate}, decoration={markings, mark=at position 0.16 with {\arrow{Stealth}}}]
+      (\s*0.40, 0.72) -- (\s*0.40, -0.72)
+      .. controls (\s*0.40, -1.18) and (\s*1.22, -1.18) .. (\s*1.22, 0)
+      .. controls (\s*1.22, 1.18) and (\s*0.40, 1.18) .. (\s*0.40, 0.72);
+    % Outer loop
+    \draw[postaction={decorate}, decoration={markings, mark=at position 0.14 with {\arrow{Stealth}}}]
+      (\s*0.18, 0.81) -- (\s*0.18, -0.81)
+      .. controls (\s*0.18, -1.42) and (\s*1.44, -1.42) .. (\s*1.44, 0)
+      .. controls (\s*1.44, 1.42) and (\s*0.18, 1.42) .. (\s*0.18, 0.81);
+  }
+
+  % Label b
+  \node at (-1.35, -1.85) {\bfseries b};
+\end{tikzpicture}

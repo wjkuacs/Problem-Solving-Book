@@ -1,0 +1,16 @@
+\begin{tikzpicture}[>=Stealth]
+  % Plates
+  \draw[very thick] (-0.45,-1.25) -- (-0.45,1.25) node[above=2pt] {$-\sigma_{\mathrm{e}}$};
+  \draw[very thick] ( 0.45,-1.25) -- ( 0.45,1.25) node[above=2pt] {$+\sigma_{\mathrm{e}}$};
+
+  % x-axis and origin O
+  \draw[->] (-1.6,0) -- (1.8,0) node[below=2pt] {$x$};
+  \fill (0,0) circle (1.4pt) node[below=2pt] {$O$};
+
+  % Dimension d
+  \draw (-0.45,-1.35) -- (-0.45,-1.8);
+  \draw ( 0.45,-1.35) -- ( 0.45,-1.8);
+  \draw[->] (-1.0,-1.58) -- (-0.45,-1.58);
+  \draw[->] ( 1.0,-1.58) -- ( 0.45,-1.58);
+  \node at (0,-1.58) {$d$};
+\end{tikzpicture}

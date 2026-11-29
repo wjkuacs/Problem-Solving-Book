@@ -1,0 +1,42 @@
+\begin{tikzpicture}[>=Stealth, font=\small]
+  \def\a{2.2}
+  \coordinate (C) at (0,0);
+
+  % Square loop
+  \draw[thick, postaction={decorate}, decoration={
+    markings,
+    mark=at position 0.5 with {\arrow{Stealth}}
+  }] (-\a/2,\a/2) -- (-\a/2,-\a/2);
+  \draw[thick] (-\a/2,-\a/2) -- (\a/2,-\a/2);
+  \draw[thick, postaction={decorate}, decoration={
+    markings,
+    mark=at position 0.5 with {\arrow{Stealth}}
+  }] (\a/2,-\a/2) -- (\a/2,\a/2);
+  \draw[thick] (\a/2,\a/2) -- (-\a/2,\a/2);
+  \node[right] at (\a/2+0.05,0) {$I$};
+
+  % Tilted plane through O-O'
+  \draw[thin] (-0.5,-1.5) -- (-0.5,0.7) -- (0.7,1.5) -- (0.7,-0.7) -- cycle;
+
+  % Top pivot O
+  \draw[fill=white] (-0.08,1.85) -- (-0.08,1.35) -- (0,\a/2) -- (0.08,1.35) -- (0.08,1.85);
+  \draw[fill=white] (0,1.85) ellipse (0.08 and 0.04);
+  \node[left=3pt] at (-0.05,1.85) {$O$};
+
+  % Bottom pivot O'
+  \draw[fill=white] (-0.08,-1.85) -- (-0.08,-1.35) -- (0,-\a/2) -- (0.08,-1.35) -- (0.08,-1.85);
+  \draw (-0.08,-1.85) -- (0.08,-1.85);
+  \node[left=3pt] at (-0.05,-1.85) {$O'$};
+
+  % Dimension a on left
+  \draw (-\a/2-0.5,\a/2) -- (-\a/2-0.1,\a/2);
+  \draw (-\a/2-0.5,-\a/2) -- (-\a/2-0.1,-\a/2);
+  \draw[->] (-\a/2-0.3,0.25) -- (-\a/2-0.3,\a/2);
+  \draw[->] (-\a/2-0.3,-0.25) -- (-\a/2-0.3,-\a/2);
+  \node at (-\a/2-0.3,0) {$a$};
+
+  % Magnetic field B (out of page)
+  \draw[fill=white, thick] (0,0) circle (0.14);
+  \fill (0,0) circle (1.4pt);
+  \node[below=4pt] at (0,-0.1) {$B$};
+\end{tikzpicture}

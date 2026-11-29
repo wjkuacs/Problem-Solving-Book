@@ -1,0 +1,27 @@
+\begin{tikzpicture}[>=Stealth]
+  \coordinate (TL) at (-0.8, 0.8);
+  \coordinate (TR) at ( 0.8, 0.8);
+  \coordinate (BL) at (-0.8,-0.8);
+  \coordinate (BR) at ( 0.8,-0.8);
+  \coordinate (O)  at (0,0);
+  \coordinate (P)  at (4.5,0);
+
+  % Square
+  \draw (TL) -- node[above=2pt] {$l$} (TR)
+             -- node[right=2pt, pos=0.65] {$l$} (BR)
+             -- node[below=2pt] {$l$} (BL)
+             -- node[left=2pt] {$l$} cycle;
+
+  % Line from O to P
+  \draw (O) -- node[fill=white, inner sep=2pt, pos=0.55] {$x$} (P);
+
+  % Center O and P
+  \fill (O) circle (1.5pt) node[above=2pt] {$O$};
+  \fill (P) circle (2.5pt) node[above=3pt] {$P$};
+
+  % Charges at corners
+  \fill (TL) circle (2.5pt) node[above left=1pt] {$+q$};
+  \draw[thick,fill=white] (TR) circle (2.5pt) node[above=3pt] {$-q$};
+  \draw[thick,fill=white] (BL) circle (2.5pt) node[below=3pt] {$-q$};
+  \fill (BR) circle (2.5pt) node[below=3pt] {$+q$};
+\end{tikzpicture}

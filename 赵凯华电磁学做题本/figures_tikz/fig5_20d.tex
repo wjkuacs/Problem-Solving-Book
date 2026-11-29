@@ -1,0 +1,30 @@
+\begin{circuitikz}[european, >=Stealth]
+  \ctikzset{resistors/scale=0.8}
+  % Outer enclosing loop
+  \draw[thin] plot[smooth cycle, tension=0.7] coordinates {
+    (-0.5,0) (0.2,1.6) (3.2,1.8) (6.2,1.4) (6.9,0) (6.2,-2.35) (3.2,-2.55) (0.2,-2.35)
+  };
+  % Terminals a and b
+  \draw (0.3,0) node[above left] {$a$} to[short, o-] (1.1,0);
+  \draw[->] (0.5,0) -- (0.85,0) node[above, midway] {$I$};
+  \draw (5.3,0) to[short, -o] (6.1,0) node[above right] {$b$};
+  % Bridge
+  \draw (1.1,0) -- (1.1,1.0) to[R, l=$r$] (3.2,1.0) to[R, l=$2r$] (5.3,1.0) -- (5.3,0);
+  \draw (1.1,0) -- (1.1,-1.0) to[R, l_=$2r$] (3.2,-1.0) to[R, l_=$r$] (5.3,-1.0) -- (5.3,0);
+  \draw (3.2,1.0) to[R, l=$r$] (3.2,-1.0);
+  % Branch currents
+  \draw[->] (1.1,0.15) -- (1.1,0.75) node[right, midway] {$I_2$};
+  \draw[->] (1.1,-0.15) -- (1.1,-0.75) node[right, midway] {$I_1$};
+  \draw[->] (3.2,0.95) -- (3.2,0.55) node[right, pos=0.6] {$I_5$};
+  \draw[->] (5.3,0.75) -- (5.3,0.25) node[right, midway] {$I_4$};
+  \draw[->] (5.3,-0.75) -- (5.3,-0.25) node[right, midway] {$I_3$};
+  % Loop current arrows
+  \draw[->] (2.2,-0.5) arc (-120:150:0.45);
+  \draw[->] (4.2,0.5) arc (120:390:0.45);
+  % Bottom battery branch
+  \draw (0.3,0) -- (0.3,-2.0) -- (3.0,-2.0);
+  \draw (3.0,-2.25) -- (3.0,-1.75);
+  \draw[very thick] (3.18,-2.15) -- (3.18,-1.85);
+  \node[above] at (3.09,-1.75) {$\mathcal{E}$};
+  \draw (3.18,-2.0) -- (6.1,-2.0) -- (6.1,0);
+\end{circuitikz}

@@ -1,0 +1,27 @@
+\begin{tikzpicture}[font=\small]
+  % Table outline and dividers
+  \draw (0, 0) rectangle (4.6, 5.2);
+  \draw (0, 4.6) -- (4.6, 4.6);
+  \draw (2.3, 0) -- (2.3, 5.2);
+
+  % Header
+  \node at (1.15, 4.9) {$H/(\mathrm{A\cdot m^{-1}})$};
+  \node at (3.45, 4.9) {$B/(\mathrm{Wb\cdot m^{-2}})$};
+
+  % Rows
+  \foreach \row/\hval/\bval in {
+    1/0/0,
+    2/33/0.2,
+    3/50/0.4,
+    4/61/0.6,
+    5/72/0.8,
+    6/93/1.0,
+    7/155/1.2,
+    8/290/1.4,
+    9/600/1.6
+  } {
+    \pgfmathsetmacro{\ypos}{4.6 - (\row - 0.5)*0.51}
+    \node at (1.15, \ypos) {$\hval$};
+    \node at (3.45, \ypos) {$\bval$};
+  }
+\end{tikzpicture}

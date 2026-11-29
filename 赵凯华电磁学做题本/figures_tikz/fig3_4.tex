@@ -1,0 +1,26 @@
+\begin{tikzpicture}[>=Stealth, font=\small]
+  % Long straight wire
+  \draw[thick] (0,0) -- (0,4.2);
+  \draw[thick, ->] (0,1.8) -- (0,2.6);
+  \node[left=3pt] at (0,2.2) {$I$};
+
+  % Rectangular loop ABCD
+  \draw[thick] (1.6,0.9) rectangle (3.6,3.3);
+  \node[above left=1pt] at (1.6,3.3) {$A$};
+  \node[above right=1pt] at (3.6,3.3) {$B$};
+  \node[below right=1pt] at (3.6,0.9) {$C$};
+  \node[below left=1pt] at (1.6,0.9) {$D$};
+
+  % Velocity v
+  \draw[thick, ->] (3.6,2.1) -- (4.5,2.1) node[above=2pt, pos=0.6] {$\bm{v}$};
+
+  % Dimension a
+  \draw[<->] (0,2.1) -- (1.6,2.1) node[midway, fill=white, inner sep=2pt] {$a$};
+
+  % Dimension l
+  \draw[<->] (3.0,0.9) -- (3.0,3.3) node[midway, fill=white, inner sep=2pt] {$l$};
+
+  % Dimension b
+  \draw[thin] (3.6,0.9) -- (3.6,0.25);
+  \draw[<->] (0,0.4) -- (3.6,0.4) node[midway, fill=white, inner sep=2pt] {$b$};
+\end{tikzpicture}

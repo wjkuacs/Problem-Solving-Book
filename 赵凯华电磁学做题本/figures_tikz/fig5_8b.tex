@@ -1,0 +1,37 @@
+\begin{tikzpicture}
+  \begin{axis}[
+    width=5.6cm,
+    height=5.2cm,
+    axis lines=left,
+    axis line style={-},
+    xmin=0, xmax=1.02,
+    ymin=0, ymax=1.02,
+    xtick={0.1,0.2,0.3,0.4,0.5,0.6,0.7,0.8,0.9,1.0},
+    ytick={0.1,0.2,0.3,0.4,0.5,0.6,0.7,0.8,0.9,1.0},
+    xticklabels={},
+    yticklabels={},
+    tick style={black, thin},
+    clip=false,
+    domain=0:1,
+    samples=100
+  ]
+    % r = 10R: R/r = 0.1
+    \addplot[thick, black] {x / (1 + 0.1 * x * (1 - x))};
+    \addplot[only marks, mark=*, mark size=0.9pt, black] coordinates {
+      (0.1, 0.0991) (0.3, 0.2938) (0.5, 0.4878) (0.7, 0.6856) (0.9, 0.8919) (1.0, 1.0)
+    };
+    \node[rotate=44] at (axis cs:0.42,0.52) {\small $r=10R$};
+
+    % r = 0.1R: R/r = 10
+    \addplot[thick, black] {x / (1 + 10 * x * (1 - x))};
+    \addplot[only marks, mark=*, mark size=0.9pt, black] coordinates {
+      (0.1, 0.0526) (0.3, 0.0968) (0.5, 0.1429) (0.7, 0.2258) (0.8, 0.3077) (0.9, 0.4737) (1.0, 1.0)
+    };
+    \node[rotate=33] at (axis cs:0.68,0.36) {\small $r=0.1R$};
+
+    % Axis labels
+    \node[below left] at (axis cs:0,0) {\small $O$};
+    \node[below] at (axis cs:0.95,-0.03) {\small $x/l$};
+    \node[above] at (axis cs:0.04,1.02) {\small $U_r/U$};
+  \end{axis}
+\end{tikzpicture}

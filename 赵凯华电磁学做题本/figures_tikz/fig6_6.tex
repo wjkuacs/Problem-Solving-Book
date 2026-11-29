@@ -1,0 +1,36 @@
+\begin{tikzpicture}[>=Stealth, font=\small]
+  \coordinate (O) at (0,0);
+
+  % Solar core (R_sun / 4)
+  \draw[thick] (O) circle (0.7);
+  \node at (0,-0.32) {日核};
+
+  % Concentric arcs (from -12 deg to 105 deg)
+  % 0.86 R_sun (Radiative zone outer boundary)
+  \draw[thick] (-12:2.4) arc[start angle=-12, end angle=105, radius=2.4];
+  % 1 R_sun (Convection zone outer boundary / Photosphere)
+  \draw[thick] (-12:3.0) arc[start angle=-12, end angle=105, radius=3.0];
+  \draw[thick] (-12:3.08) arc[start angle=-12, end angle=105, radius=3.08];
+  % Chromosphere outer boundary
+  \draw[thick] (-12:3.45) arc[start angle=-12, end angle=105, radius=3.45];
+
+  % Radius arrows
+  \draw[->] (O) -- (65:0.7);
+  \node[rotate=65, above left=-2pt, font=\footnotesize] at (65:0.4) {$R_\odot/4$};
+
+  \draw[->] (O) -- (42:2.4);
+  \node[rotate=42, above=1pt, font=\footnotesize] at (42:1.45) {$0.86\,R_\odot$};
+
+  \draw[->] (O) -- (22:3.0);
+  \node[rotate=22, above=1pt, font=\footnotesize] at (22:1.95) {$1\,R_\odot$};
+
+  % Zone labels
+  \node[align=center, font=\footnotesize] at (0,1.55) {辐\\[-2pt]射\\[-2pt]转\\[-2pt]移\\[-2pt]区};
+  \node at (0,2.7) {对流层};
+  \node at (0,3.26) {色球};
+  \node at (0,3.75) {日冕};
+
+  % Photosphere pointer
+  \draw[->] (-1.15,2.9) -- (-0.7,2.98);
+  \node[left=1pt, align=center] at (-1.15,2.9) {光\\[-1pt]球};
+\end{tikzpicture}

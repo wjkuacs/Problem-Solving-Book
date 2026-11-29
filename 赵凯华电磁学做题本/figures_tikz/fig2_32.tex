@@ -1,0 +1,57 @@
+\begin{tikzpicture}[>=Stealth, font=\small]
+  % Long vertical wire I1 on the left
+  \draw[thick, postaction={decorate}, decoration={
+    markings,
+    mark=at position 0.55 with {\arrow{Stealth}}
+  }] (0,3.2) -- (0,-1.8);
+  \node[left] at (0,0.8) {$I_1$};
+
+  % Axis O1-O2
+  \coordinate (TopPivot) at (2.8,1.5);
+  \coordinate (BotPivot) at (2.8,-0.7);
+  \draw[dash dot] (2.8,2.6) -- (2.8,-1.8);
+  \node[left] at (2.8,2.55) {$O_1$};
+  \node[left] at (2.8,-1.75) {$O_2$};
+
+  % Top and bottom bearings
+  \draw[fill=white] (2.72,2.2) -- (2.72,1.75) -- (TopPivot) -- (2.88,1.75) -- (2.88,2.2);
+  \draw[fill=white] (2.8,2.2) ellipse (0.08 and 0.04);
+  \draw[fill=white] (2.72,-1.4) -- (2.72,-0.95) -- (BotPivot) -- (2.88,-0.95) -- (2.88,-1.4);
+  \draw (2.72,-1.4) -- (2.88,-1.4);
+
+  % Rectangular loop rotated at angle theta
+  \coordinate (FTop) at (2.1,1.15);
+  \coordinate (FBot) at (2.1,-1.05);
+  \coordinate (BTop) at (3.5,1.85);
+  \coordinate (BBot) at (3.5,-0.35);
+
+  \draw[thick] (FTop) -- (BTop);
+  \draw[thick, postaction={decorate}, decoration={
+    markings,
+    mark=at position 0.55 with {\arrow{Stealth}}
+  }] (FTop) -- (FBot);
+  \node[right] at (2.1,0.05) {$I_2$};
+
+  \draw[thick] (FBot) -- (BBot);
+  \draw[thick, postaction={decorate}, decoration={
+    markings,
+    mark=at position 0.55 with {\arrow{Stealth}}
+  }] (BBot) -- (BTop);
+
+  % Reference lines from wire to loop top
+  \coordinate (WRef) at (0,1.5);
+  \draw[thin] (WRef) -- (TopPivot);
+  \draw[thin] (WRef) -- (FTop);
+  \draw[thin] (WRef) -- (BTop);
+
+  % Angle theta
+  \pic[draw, angle radius=0.45cm, "$\theta$", angle eccentricity=1.45] {angle = WRef--TopPivot--FTop};
+
+  % Dimension b
+  \draw[<->] (0,0.4) -- (2.8,0.4) node[midway, fill=white, inner sep=2pt] {$b$};
+
+  % Dimension 2a on the right
+  \draw (BTop) -- (3.95,1.85);
+  \draw (BBot) -- (3.95,-0.35);
+  \draw[<->] (3.8,1.85) -- (3.8,-0.35) node[midway, right] {$2a$};
+\end{tikzpicture}

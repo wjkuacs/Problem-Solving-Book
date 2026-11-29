@@ -1,0 +1,24 @@
+\begin{tikzpicture}[>=Stealth, font=\small]
+  % Straight wire I1
+  \draw[thick, postaction={decorate}, decoration={
+    markings,
+    mark=at position 0.55 with {\arrow{Stealth}}
+  }] (0,-1.8) -- (0,1.8);
+  \node[left] at (0,0.4) {$I_1$};
+
+  % Circular loop of radius r centered at O
+  \coordinate (O) at (2.3,0);
+  \def\r{1.15}
+  \draw[thick, postaction={decorate}, decoration={
+    markings,
+    mark=at position 0.92 with {\arrow{Stealth}}
+  }] (O) circle (\r);
+  \node[below] at (O) {$O$};
+  \node[right] at (3.25,-0.55) {$I_2$};
+
+  % Radius r
+  \draw[->] (O) -- ($(O)+(22:\r)$) node[midway, above left, inner sep=1pt] {$r$};
+
+  % Distance l
+  \draw[<->] (0,0) -- (O) node[midway, fill=white, inner sep=2pt] {$l$};
+\end{tikzpicture}

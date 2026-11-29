@@ -1,0 +1,25 @@
+\begin{tikzpicture}[>=Stealth]
+  \coordinate (M) at (-0.8,0);
+  \coordinate (Pcharge) at (0.8,0);
+  \coordinate (O) at (0,0);
+  \coordinate (P) at (1.8,3.6);
+
+  % Dipole axis arrow l
+  \draw[thick,->] (M) -- (Pcharge);
+  \node[below=3pt] at (0,-0.02) {$\bm{l}$};
+  \node[above left=1pt] at (0.05,0.02) {$O$};
+
+  % Charges -q and +q
+  \draw[thick,fill=white] (M) circle (4pt) node {\scriptsize $-$};
+  \node[below=5pt] at (M) {$-q$};
+  \draw[thick,fill=white] (Pcharge) circle (4pt) node {\scriptsize $+$};
+  \node[below=5pt] at (Pcharge) {$+q$};
+
+  % Position vector r to P(r,theta)
+  \draw[thick,->] (O) -- node[midway,above left=1pt] {$\bm{r}$} (P);
+  \draw[fill=white] (P) circle (2.5pt);
+  \node[above=3pt] at (P) {$P(r,\theta)$};
+
+  % Angle theta
+  \pic[draw, angle radius=0.55cm, angle eccentricity=1.4, "$\theta$" {font=\small}] {angle = Pcharge--O--P};
+\end{tikzpicture}

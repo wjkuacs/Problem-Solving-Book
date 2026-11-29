@@ -1,0 +1,24 @@
+\begin{tikzpicture}[>=Stealth, font=\small]
+  % Toroidal core
+  % Outer bottom and sides
+  \draw[thick] (-1.65, 0) -- (-1.65, -0.55) arc (180:360:1.65 and 0.68) -- (1.65, 0);
+  % Outer top ellipse
+  \draw[thick] (0, 0) ellipse (1.65 and 0.68);
+  % Inner hole ellipse
+  \draw[thick] (0, 0) ellipse (0.85 and 0.34);
+
+  % Vertical wire carrying current I
+  \draw (0, -0.34) -- (0, 1.75);
+  \draw[->] (0, 0.5) -- (0, 1.15) node[left] {$I$};
+  \draw (0, -1.23) -- (0, -2.05);
+
+  % Curved arrow for original magnetization direction
+  \draw[->] (-0.05, 0.5) arc (90:-28:1.22 and 0.48);
+
+  % Label with leader line
+  \node[right, align=center] (lbl) at (1.55, 1.05) {原\\[-2pt]磁\\[-2pt]化\\[-2pt]方\\[-2pt]向};
+  \draw (lbl.west) -- (0.95, 0.25);
+
+  % Label b
+  \node at (-1.0, -1.95) {\bfseries b};
+\end{tikzpicture}

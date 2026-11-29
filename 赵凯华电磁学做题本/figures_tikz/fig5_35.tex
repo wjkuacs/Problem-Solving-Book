@@ -1,0 +1,11 @@
+\begin{tikzpicture}[>=Stealth]
+  \draw[->] (0,-1.6) -- (0,1.8);
+  \draw[->] (0,0) -- (6.0,0) node[below] {$t$};
+  \node[below left] at (0,0) {$O$};
+  % i2 = 0.85 * sin(x)
+  \draw[thick, domain=0:5.4, samples=120] plot (\x, {0.85*sin(deg(\x*1.75))});
+  % i1 = -1.2 * cos(x)
+  \draw[thick, domain=0:5.4, samples=120] plot (\x, {-1.2*cos(deg(\x*1.75))});
+  \node[above left] at (0.7,0.85) {$i_2$};
+  \node[above] at (1.8,1.22) {$i_1$};
+\end{tikzpicture}

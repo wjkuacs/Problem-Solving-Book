@@ -1,0 +1,26 @@
+\begin{tikzpicture}[>=Stealth]
+  % Ceiling
+  \fill[pattern=north east lines] (-0.9,0) rectangle (0.9,0.22);
+  \draw[thick] (-0.9,0) -- (0.9,0);
+
+  % Suspension point and strings
+  \coordinate (O) at (0,0);
+  \coordinate (L) at (-1.5,-3.2);
+  \coordinate (R) at (1.5,-3.2);
+  \coordinate (B) at (0,-3.3);
+
+  % Vertical dashed/thin reference line
+  \draw[thin,gray!80] (O) -- (B);
+
+  % Strings
+  \draw[thick] (O) -- node[left=2pt] {$l$} (L);
+  \draw[thick] (O) -- node[right=2pt] {$l$} (R);
+
+  % Angles
+  \pic[draw, angle radius=0.85cm, angle eccentricity=1.35, "$\theta$" {font=\small}] {angle = L--O--B};
+  \pic[draw, angle radius=0.85cm, angle eccentricity=1.35, "$\theta$" {font=\small}] {angle = B--O--R};
+
+  % Charged spheres
+  \draw[thick,fill=white] (L) circle (2.8pt) node[below=4pt] {$q$};
+  \draw[thick,fill=white] (R) circle (2.8pt) node[below=4pt] {$q$};
+\end{tikzpicture}

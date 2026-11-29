@@ -1,0 +1,38 @@
+\begin{tikzpicture}[>=Stealth, font=\small]
+  % Slab in perspective with jagged ends
+  % Front face: top-left (0,1.8), top-right (3.6,0.6), bot-right (3.6,-0.4), bot-left (0,0.8)
+  % Thickness vector: (0.2, 0.12)
+  \draw[thick] (0,1.8) -- (3.6,0.6);
+  \draw[thick] (0,0.8) -- (3.6,-0.4);
+  \draw[thick] (0.2,1.92) -- (3.8,0.72);
+  \draw[thick] (0,1.8) -- (0.2,1.92);
+  \draw[thick] (3.6,0.6) -- (3.8,0.72);
+
+  % Jagged left and right edges
+  \draw[thick, decorate, decoration={zigzag, segment length=6pt, amplitude=2pt}] (0,0.8) -- (0,1.8);
+  \draw[thick, decorate, decoration={zigzag, segment length=6pt, amplitude=2pt}] (3.6,-0.4) -- (3.6,0.6);
+  \draw[thick] (3.8,0.72) -- (3.8,-0.28) -- (3.6,-0.4);
+
+  % Current I
+  \draw[thick, ->] (0.6,1.12) -- (2.9,0.35) node[below] {$I$};
+
+  % Labels a and a'
+  \node[above] at (1.5,1.45) {$a$};
+  \node[below] at (1.5,0.2) {$a'$};
+
+  % Width b on left
+  \draw[<->] (0.3,0.72) -- (0.3,1.68) node[midway, right, inner sep=1.5pt] {$b$};
+
+  % Thickness d at top-left
+  \draw (0,1.8) -- (-0.3,2.05);
+  \draw (0.2,1.92) -- (-0.1,2.17);
+  \draw[->] (-0.45,1.85) -- (-0.2,2.0);
+  \draw[->] (0.35,2.25) -- (0.05,2.1);
+  \node[above left, inner sep=1pt] at (-0.2,2.05) {$d$};
+
+  % Magnetic field lines passing through slab
+  \foreach \x/\y in {0.8/0.7, 1.4/0.5, 2.0/0.3} {
+    \draw (\x-1.2,\y-1.0) -- (\x,\y);
+    \draw[thick, ->] (\x+0.95,\y+0.78) -- (\x+1.55,\y+1.28);
+  }
+\end{tikzpicture}

@@ -1,0 +1,24 @@
+\begin{tikzpicture}[>=Stealth, font=\small]
+  % Outer cylinder body extending back-right
+  \draw[thick] (65:1.5) -- ++(25:1.45);
+  \draw[thick] (-65:1.5) -- ++(25:1.45);
+
+  % Radial/longitudinal lines on the right side
+  \foreach \ang in {85, 60, 35, 10, -15, -40, -60} {
+    \draw[thin] (\ang:0.85) -- (\ang:1.5) -- ++(25:1.45);
+  }
+
+  % Outer front face
+  \draw[thick, fill=white] (0, 0) circle (1.5);
+
+  % Inner protruding cylinder
+  \draw[thick, fill=white] (0.28, 0.08) circle (0.85);
+  \draw[thick, fill=white] (0, 0) circle (0.85);
+  \draw[thick] (0, 0) circle (0.62);
+
+  % Axes A-A' and B-B'
+  \draw (0, 0.85) -- (0, 2.05) node[left] {$A$};
+  \draw (0, -0.85) -- (0, -2.05) node[left] {$A'$};
+  \draw (162:0.85) -- (162:2.1) node[below left=-2pt] {$B'$};
+  \draw (-18:0.85) -- (-18:2.25) node[below] {$B$};
+\end{tikzpicture}

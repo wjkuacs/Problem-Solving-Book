@@ -1,0 +1,49 @@
+\begin{circuitikz}[european, >=Stealth]
+  \ctikzset{resistors/scale=0.75}
+  % Subfigure a
+  \begin{scope}[xshift=0cm]
+    \draw (0,0) -- (0,0.78);
+    \draw (0,1.1) circle (0.32);
+    \draw[->] (0,0.88) -- (0,1.32);
+    \node[left] at (-0.32,1.3) {$5\,\text{A}$};
+    \draw (0,1.42) -- (0,2.2);
+    \draw (0.85,2.2) to[R, l=$2\,\Omega$] (0.85,0);
+    \draw (0,2.2) to[short, -o] (1.35,2.2);
+    \draw (0,0) to[short, -o] (1.35,0);
+    \node at (0.68,-0.55) {a};
+  \end{scope}
+  % Subfigure b
+  \begin{scope}[xshift=2.8cm]
+    \draw (0,0) -- (0,0.78);
+    \draw (0,1.1) circle (0.32);
+    \draw[->] (0,1.32) -- (0,0.88);
+    \node[left] at (-0.32,1.3) {$5\,\text{A}$};
+    \draw (0,1.42) -- (0,2.2);
+    \draw (0.85,2.2) to[R, l=$3\,\Omega$] (0.85,0);
+    \draw (0,2.2) to[short, -o] (1.35,2.2);
+    \draw (0,0) to[short, -o] (1.35,0);
+    \node at (0.68,-0.55) {b};
+  \end{scope}
+  % Subfigure c
+  \begin{scope}[xshift=5.6cm]
+    \draw (0,2.2) to[R, l_=$3\,\Omega$] (0,1.12);
+    \draw (0,0.8) circle (0.32);
+    \draw[->] (0,1.02) -- (0,0.58);
+    \node[left] at (-0.28,0.25) {$6\,\text{A}$};
+    \draw (0,0.48) -- (0,0);
+    \draw (0.95,2.2) to[R, l=$2\,\Omega$] (0.95,0);
+    \draw (0,2.2) to[short, -o] (1.45,2.2);
+    \draw (0,0) to[short, -o] (1.45,0);
+    \node at (0.72,-0.55) {c};
+  \end{scope}
+  % Subfigure d
+  \begin{scope}[xshift=8.5cm]
+    \draw (0,0) -- (0,0.78);
+    \draw (0,1.1) circle (0.32);
+    \draw[->] (0,0.88) -- (0,1.32);
+    \node[left] at (-0.32,1.3) {$9\,\text{A}$};
+    \draw (0,1.42) -- (0,2.2) to[R, l_=$2\,\Omega$] (1.4,2.2) to[short, -o] (1.6,2.2);
+    \draw (0,0) to[short, -o] (1.6,0);
+    \node at (0.8,-0.55) {d};
+  \end{scope}
+\end{circuitikz}

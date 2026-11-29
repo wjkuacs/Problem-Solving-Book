@@ -1,0 +1,20 @@
+\begin{tikzpicture}[>=Stealth]
+  % Currents
+  \coordinate (Oc) at (0,0.18);
+  \draw[->, thick] (Oc) -- (0,1.58) node[left, pos=0.8] {$\vec{I}_1$};
+  \draw[->, thick] (Oc) -- (1.2,0.18) node[right] {$\vec{I}_2$};
+  \draw[->, thick] (Oc) -- (1.2,1.58) node[above left, pos=0.95] {$\vec{I}$};
+  \draw[thin] (0,1.58) -- (1.2,1.58) -- (1.2,0.18);
+  % Voltages
+  \coordinate (O) at (0,0);
+  \coordinate (U1) at (1.25,1.8);
+  \coordinate (U2) at (2.3,0);
+  \coordinate (U) at (3.55,1.8);
+  \draw[->, thick] (O) -- (U1) node[above right, pos=0.95] {$\vec{U}_1$};
+  \draw[->, thick] (O) -- (U2) node[below] {$\vec{U}_2$};
+  \draw[->, thick] (O) -- (U) node[above] {$\vec{U}$};
+  \draw[thin] (U1) -- (U) -- (U2);
+  % 60 degree angle
+  \draw (0.55,0) arc (0:55:0.55);
+  \node at (0.8,0.35) {\small $60^\circ$};
+\end{tikzpicture}

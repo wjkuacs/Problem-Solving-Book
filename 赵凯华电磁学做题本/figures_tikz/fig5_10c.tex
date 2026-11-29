@@ -1,0 +1,15 @@
+\begin{circuitikz}[>=Stealth]
+  \coordinate (BL) at (0,0);
+  \coordinate (BM) at (2.2,0);
+  \coordinate (T) at (1.1,1.7);
+  \coordinate (TR) at (3.7,1.7);
+  \coordinate (MR) at (3.7,0);
+  \coordinate (BR) at (3.7,-1.4);
+  \coordinate (BBL) at (0,-1.4);
+
+  \draw (BL) to[R, l={\small $R_1$}] (T)
+             to[R, l={\small $R_2$}] (BM)
+             to[battery1] (BL);
+  \draw (T) -- (TR) to[R, l_={\small $R_3$}] (MR) -- (BM);
+  \draw (MR) to[R, l_={\small $R_4$}] (BR) -- (BBL) -- (BL);
+\end{circuitikz}

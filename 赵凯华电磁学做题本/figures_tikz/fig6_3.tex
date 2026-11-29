@@ -1,0 +1,13 @@
+\begin{tikzpicture}[>=Stealth, font=\small]
+  % Annular ring (shaded)
+  \fill[gray!15, even odd rule] (0,0) circle (2.1) (0,0) circle (1.35);
+  \draw[thick] (0,0) circle (2.1);
+  \draw[thick] (0,0) circle (1.35);
+
+  % 16 radial lines with inward arrows
+  \foreach \a in {0, 22.5, ..., 337.5} {
+    \draw[thin, postaction={decorate}, decoration={markings,
+      mark=at position 0.55 with {\arrow{Stealth[length=4pt]}}}]
+      (\a:2.1) -- (\a:1.35);
+  }
+\end{tikzpicture}

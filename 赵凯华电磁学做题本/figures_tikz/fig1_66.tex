@@ -1,0 +1,26 @@
+\begin{tikzpicture}[>=Stealth]
+  % Slabs
+  \fill[gray!40] (-0.6,0) rectangle (0,2.2);
+  \fill[gray!15] (0,0) rectangle (0.9,2.2);
+
+  % Top and bottom horizontal lines
+  \draw (-1.8,2.2) -- (2.1,2.2);
+  \draw (-1.8,0) -- (2.1,0);
+
+  % Vertical interfaces A, B, C
+  \draw (-0.6,0) -- (-0.6,2.2) node[above=1pt] {$A$};
+  \draw (0,0) -- (0,2.2) node[above=1pt] {$B$};
+  \draw (0.9,0) -- (0.9,2.2) node[above=1pt] {$C$};
+
+  % Labels inside slabs
+  \node at (-0.3,1.1) {$\sigma_1$};
+  \node at (0.45,1.1) {$\sigma_2$};
+
+  % Thickness labels below
+  \node[below=2pt] at (-0.3,0) {$d_1$};
+  \node[below=2pt] at (0.45,0) {$d_2$};
+
+  % Current arrows I
+  \draw[thick,->] (-1.75,1.1) -- node[above=2pt] {$I$} (-0.75,1.1);
+  \draw[thick,->] ( 1.05,1.1) -- node[above=2pt] {$I$} ( 2.05,1.1);
+\end{tikzpicture}

@@ -1,0 +1,19 @@
+\begin{circuitikz}[>=Stealth]
+  % Top branch: Voltmeter
+  \draw (0,2.8) -- (1.7,2.8)
+        node[draw, circle, minimum size=0.75cm, inner sep=0pt, fill=white] (V) {\small V}
+        (2.45,2.8) -- (4.2,2.8);
+  \draw (1.7,2.8) -- (V.west) (V.east) -- (2.45,2.8);
+  \node[above=2pt] at (V.north) {\small $300\,\Omega$};
+
+  % Middle branch: Switch K + 100 Ohm resistor
+  \draw (0,1.4) to[nos, l={\small $\mathrm{K}$}] (2.0,1.4)
+        to[R, l_={\small $100\,\Omega$}] (4.2,1.4);
+
+  % Bottom branch: Battery
+  \draw (0,0) to[battery1, l_={\small $\mathcal{E}, r$}] (4.2,0);
+
+  % Vertical rails
+  \draw (0,0) -- (0,2.8);
+  \draw (4.2,0) -- (4.2,2.8);
+\end{circuitikz}

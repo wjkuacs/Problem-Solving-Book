@@ -1,0 +1,33 @@
+\begin{tikzpicture}[>=Stealth, font=\small]
+  % Back ellipse and shaded rim of the disk
+  \shade[top color=gray!10, bottom color=gray!65, middle color=gray!20]
+    (-0.35, 1.65) arc (90:270:0.55 and 1.65) -- (0, -1.65) arc (270:90:0.55 and 1.65) -- cycle;
+  \draw (-0.35, 1.65) arc (90:270:0.55 and 1.65);
+  \draw (-0.35, 1.65) -- (0, 1.65);
+  \draw (-0.35, -1.65) -- (0, -1.65);
+
+  % Front ellipse
+  \draw[fill=white] (0, 0) ellipse (0.55 and 1.65);
+
+  % Dash-dotted axis
+  \draw[dash dot] (-2.1, 0) -- (3.1, 0);
+
+  % Labels -sigma_m and +sigma_m
+  \node[left] at (-0.8, 0.75) {$-\sigma_{\mathrm{m}}$};
+  \node at (0.05, 0.82) {$+\sigma_{\mathrm{m}}$};
+
+  % Radius R
+  \draw[->] (0, 0) -- (-0.42, -1.08) node[midway, left] {$R$};
+
+  % Distance x
+  \draw (0, -0.15) -- (0, -0.55);
+  \draw (2.3, -0.15) -- (2.3, -0.55);
+  \draw[<->] (0, -0.35) -- (2.3, -0.35) node[midway, fill=white, inner sep=2pt] {$x$};
+
+  % Thickness l at bottom
+  \draw (-0.35, -1.65) -- (-0.35, -2.15);
+  \draw (0, -1.65) -- (0, -2.15);
+  \draw[<-] (-0.35, -1.98) -- (-0.85, -1.98);
+  \draw[<-] (0, -1.98) -- (0.5, -1.98);
+  \node at (-0.175, -1.98) {$l$};
+\end{tikzpicture}

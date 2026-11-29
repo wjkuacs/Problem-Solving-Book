@@ -1,0 +1,35 @@
+\begin{tikzpicture}[>=Stealth, font=\small]
+  % Outer and inner circles of the conducting ring
+  \draw[thick] (0,0) circle (1.6);
+  \draw[thick] (0,0) circle (1.45);
+
+  % Radial spoke on the right
+  \draw[fill=white, thick] (0,-0.06) rectangle (1.45,0.06);
+
+  % Central hub/axle
+  \draw[fill=white, thick] (0,0) circle (0.14);
+
+  % Magnetic field dots (out of page)
+  \foreach \a in {30, 90, 150, 210, 270, 330} {
+    \fill (\a:0.55) circle (1.3pt);
+  }
+  \foreach \a in {20, 60, 100, 140, 180, 220, 260, 300, 340} {
+    \fill (\a:1.05) circle (1.3pt);
+  }
+  \node[fill=white, inner sep=2pt] at (0.55,-0.55) {$\bm{B}$};
+
+  % Rotation arrow outside upper-right rim
+  \draw[->] (15:1.8) arc[start angle=15, end angle=55, radius=1.8];
+
+  % Brush at axle -> terminal a
+  \coordinate (B1) at (-150:0.18);
+  \draw[thick] (-150:0.14) -- (-150:0.28);
+  \draw[thick] ($(B1)+(-0.07,0.08)$) -- ($(B1)+(-0.18,0.02)$) -- ($(B1)+(-0.12,-0.09)$) -- ($(B1)+(-0.01,-0.03)$);
+  \draw[thick] (-150:0.32) -- (-2.1,-1.1) -- (-2.1,-1.45);
+  \draw[fill=white] (-2.1,-1.45) circle (1.8pt) node[left=2pt] {$a$};
+
+  % Brush at bottom rim -> terminal b
+  \draw[thick] (-0.08,-1.6) -- (-0.08,-1.78) -- (0.08,-1.78) -- (0.08,-1.6);
+  \draw[thick] (0,-1.6) -- (0,-2.15) -- (-2.1,-2.15) -- (-2.1,-1.8);
+  \draw[fill=white] (-2.1,-1.8) circle (1.8pt) node[left=2pt] {$b$};
+\end{tikzpicture}

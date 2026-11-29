@@ -1,0 +1,9 @@
+\begin{circuitikz}[>=Stealth]
+  \draw (0,2.2) node[ocirc] {} -- (1.2,2.2) to[L, l=$L$] (3.6,2.2) -- (4.8,2.2) node[ocirc] {};
+  \draw (0,0) node[ocirc] {} -- (4.8,0) node[ocirc] {};
+  \draw (1.2,2.2) to[C, l=$C_1$] (1.2,0);
+  \draw (3.6,2.2) to[C, l=$C_2$] (3.6,0);
+
+  \draw[<->] (0,0.12) -- (0,2.08) node[midway, fill=white, inner sep=1.5pt] {$U_1$};
+  \draw[<->] (4.8,0.12) -- (4.8,2.08) node[midway, fill=white, inner sep=1.5pt] {$U_2$};
+\end{circuitikz}

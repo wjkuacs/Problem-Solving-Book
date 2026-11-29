@@ -1,0 +1,35 @@
+\begin{tikzpicture}[>=Stealth, font=\small]
+  \def\d{2.2}
+  \coordinate (P) at (\d,0);
+  \coordinate (Q) at (\d,\d);
+
+  % Wire I1
+  \draw[thick, postaction={decorate}, decoration={
+    markings,
+    mark=at position 0.55 with {\arrow{Stealth}}
+  }] (0,-1.0) -- (0,3.6);
+  \node[left] at (0,1.2) {$I_1$};
+
+  % Horizontal distance lines d
+  \draw (0,0) -- (P) node[midway, below] {$d$};
+  \draw (0,\d) -- (Q) node[midway, above] {$d$};
+
+  % Vertical line / x-axis from P through Q
+  \draw[->] (P) -- (\d,1.4) node[left] {$x$};
+  \draw (\d,1.4) -- (Q);
+  \node[right] at (\d,1.2) {$d$};
+
+  % z-axis from P
+  \draw[->] (P) -- (\d+1.4,0) node[above] {$z$};
+
+  % Wire I2 (out of page) at Q
+  \draw[fill=white, thick] (Q) circle (0.16);
+  \fill (Q) circle (1.5pt);
+  \node[above right=2pt] at (Q) {$I_2$};
+
+  % Wire at P (out of page)
+  \draw[fill=white, thick] (P) circle (0.13);
+  \fill (P) circle (1.3pt);
+  \node[below right=2pt] at (P) {$P$};
+  \node[below left=2pt] at (P) {$y$};
+\end{tikzpicture}

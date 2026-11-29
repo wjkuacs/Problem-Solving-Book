@@ -1,0 +1,18 @@
+\begin{circuitikz}[>=Stealth]
+  % Bottom branch: battery and variable resistor
+  \draw (0,0) to[battery] (2.4,0) to[vR] (4.8,0);
+
+  % Middle branch: capacitor C
+  \draw (0,0) -- (0,1.6) to[C, l=$C$] (4.8,1.6) -- (4.8,0);
+
+  % Top branch: laser flashlamp and spherical spark gap
+  \draw (0,1.6) -- (0,3.0) -- (0.8,3.0);
+  \node[draw, minimum width=2.5cm, minimum height=0.7cm, anchor=west] (lamp) at (0.8,3.0) {\small 激光闪光灯};
+  \draw (lamp.east) -- (4.8,3.0) -- (4.8,2.45);
+  \draw (4.8,1.6) -- (4.8,2.15);
+
+  % Spherical spark gap
+  \draw[fill=white] (4.8,2.45) circle (2.2pt);
+  \draw[fill=white] (4.8,2.15) circle (2.2pt);
+  \node[right=4pt, align=center] at (4.8,2.3) {\small 球\\[-2pt]\small 形\\[-2pt]\small 火\\[-2pt]\small 花\\[-2pt]\small 间\\[-2pt]\small 隙};
+\end{circuitikz}

@@ -1,0 +1,24 @@
+\begin{tikzpicture}[>=Stealth, font=\small]
+  % Long straight wire
+  \draw[thick] (0,0) -- (0,3.8);
+  \draw[thick, ->] (0,2.0) -- (0,2.7);
+  \node[left=3pt] at (0,2.4) {$I$};
+
+  % Horizontal rod ab
+  \draw[fill=white, thick] (0.7,1.9) rectangle (3.8,2.02);
+  \node[above=2pt] at (0.7,2.02) {$a$};
+  \node[above=2pt] at (3.8,2.02) {$b$};
+
+  % Velocity v
+  \draw[thick, ->] (2.35,2.02) -- (2.35,2.9) node[left=2pt, pos=0.65] {$\bm{v}$};
+
+  % Dimension 10 cm
+  \draw[thin] (0.7,1.9) -- (0.7,1.25);
+  \draw[->] (-0.5,1.5) -- (0,1.5);
+  \draw[->] (1.2,1.5) -- (0.7,1.5);
+  \node[rotate=90, fill=white, inner sep=1pt, font=\footnotesize] at (0.35,1.45) {$10\text{ cm}$};
+
+  % Dimension 100 cm
+  \draw[thin] (3.8,1.9) -- (3.8,0.65);
+  \draw[<->] (0,0.85) -- (3.8,0.85) node[midway, fill=white, inner sep=2pt] {$100\text{ cm}$};
+\end{tikzpicture}

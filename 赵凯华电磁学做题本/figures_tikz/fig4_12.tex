@@ -1,0 +1,20 @@
+\begin{tikzpicture}[>=Stealth, font=\small]
+  % Outer white shell
+  \draw[fill=white] (0, 0) circle (2.0);
+  % Outer dielectric eps2
+  \draw[fill=gray!35] (0, 0) circle (1.82);
+  % Inner dielectric eps1
+  \draw[fill=gray!15] (0, 0) circle (1.35);
+  % Inner conductor
+  \draw[fill=white] (0, 0) circle (0.68);
+  \fill (0, 0) circle (1.2pt);
+
+  % Dielectric labels
+  \node at (-0.1, 0.98) {$\varepsilon_1$};
+  \node at (-0.45, 1.55) {$\varepsilon_2$};
+
+  % Radius arrows
+  \draw[->] (0, 0) -- (30:0.68) node[midway, above left=-1pt] {$R_1$};
+  \draw[->] (0, 0) -- (162:1.35) node[midway, below] {$r$};
+  \draw[->] (0, 0) -- (235:1.82) node[midway, right=1pt] {$R_2$};
+\end{tikzpicture}

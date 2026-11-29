@@ -1,0 +1,28 @@
+\begin{tikzpicture}[>=Stealth, font=\small]
+  % Top and bottom plates
+  \draw[fill=gray!10] (0, 1.15) rectangle (5.0, 1.3);
+  \draw[fill=gray!10] (0, 0) rectangle (5.0, 0.15);
+
+  % Dielectric slab of width S/2 and thickness t
+  \draw[fill=gray!25] (0, 0.38) rectangle (2.5, 0.92);
+
+  % Top brace for S
+  \draw[decorate, decoration={brace, amplitude=4pt}] (0, 1.38) -- (5.0, 1.38) node[midway, above=5pt] {$S$};
+
+  % Bottom brace for S/2
+  \draw[decorate, decoration={brace, mirror, amplitude=4pt}] (0, -0.08) -- (2.5, -0.08) node[midway, below=5pt] {$S/2$};
+
+  % Dimension t on the left
+  \draw (0, 0.92) -- (-0.45, 0.92);
+  \draw (0, 0.38) -- (-0.45, 0.38);
+  \draw[<-] (-0.3, 0.92) -- (-0.3, 1.25);
+  \draw[<-] (-0.3, 0.38) -- (-0.3, 0.05);
+  \node[left] at (-0.35, 0.65) {$t$};
+
+  % Dimension d on the right
+  \draw (5.0, 1.15) -- (5.45, 1.15);
+  \draw (5.0, 0.15) -- (5.45, 0.15);
+  \draw[<-] (5.3, 1.15) -- (5.3, 1.5);
+  \draw[<-] (5.3, 0.15) -- (5.3, -0.2);
+  \node[right] at (5.35, 0.65) {$d$};
+\end{tikzpicture}
