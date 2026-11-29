@@ -1,18 +1,18 @@
-\documentclass[a4paper,12pt]{book}
-\usepackage[UTF8]{ctex}
+\documentclass[UTF8,a4paper,12pt,oneside,openany,fontset=fandol]{ctexbook}
 \usepackage{amsmath,amssymb}
 \usepackage{geometry}
-\geometry{left=2.5cm, right=2.5cm, top=3cm, bottom=3cm}
+\geometry{left=2.5cm, right=2.5cm, top=3cm, bottom=3cm, headheight=16pt}
 \usepackage{fancyhdr}
 \usepackage{enumitem}
 \usepackage{graphicx}
-\usepackage[colorlinks=true,linkcolor=blue]{hyperref}
+\usepackage[unicode,hidelinks]{hyperref}
 
 \pagestyle{fancy}
 \fancyhf{}
-\fancyhead[LE]{\leftmark}
-\fancyhead[RO]{\rightmark}
+\fancyhead[L]{\small 陈鄂生《量子力学》做题本}
+\fancyhead[R]{\small\nouppercase{\leftmark}}
 \fancyfoot[C]{\thepage}
+\renewcommand{\chaptermark}[1]{\markboth{第\thechapter 章\quad #1}{}}
 
 \renewcommand{\headrulewidth}{0.4pt}
 \renewcommand{\footrulewidth}{0.4pt}
@@ -20,15 +20,29 @@
 \setlength{\emergencystretch}{3em}
 
 \linespread{1.12}
+\ctexset{chapter={beforeskip=8pt,afterskip=16pt}}
+
+\newcommand{\probmark}[1]{\par\phantomsection\pdfbookmark[1]{题 #1}{problem-#1}}
 
 \begin{document}
 
-\title{\Huge 量子力学习题集}
-\author{\Large 陈鄂生}
-\date{}
-\maketitle
-\newpage
+\begin{titlepage}
+  \centering
+  \vspace*{.24\textheight}
+  {\Huge\bfseries 陈鄂生《量子力学》\\[0.6em]做题本\par}
+  \vspace{1.8cm}
+  {\Large 习题整理与作答空间\par}
+  \vspace{0.8cm}
+  {\large 第一至七章\quad 共 289 题\quad 每页一题\par}
+  \vfill
+  {\large 姓名：\underline{\hspace{4cm}}\quad 日期：\underline{\hspace{3cm}}\par}
+\end{titlepage}
 
+\frontmatter
+\tableofcontents
+\clearpage
+
+\mainmatter
 \input{chapters/chapter1.tex}
 \input{chapters/chapter2.tex}
 \input{chapters/chapter3.tex}
