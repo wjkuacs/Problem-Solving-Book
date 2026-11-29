@@ -1,4 +1,4 @@
-\documentclass[12pt,a4paper,openany]{ctexbook}
+\documentclass[12pt,a4paper,oneside,openany]{ctexbook}
 \usepackage{amsmath,amssymb,amsthm}
 \usepackage{geometry}
 \geometry{left=2.2cm,right=2.2cm,top=2cm,bottom=2cm}
@@ -17,8 +17,8 @@
 \setlength{\headheight}{15pt}
 \pagestyle{fancy}
 \fancyhf{}
-\fancyhead[LE,RO]{\small\slshape 舒幼生力学做题本}
-\fancyhead[RE,LO]{\small\slshape\leftmark}
+\fancyhead[L]{\small\slshape 舒幼生力学做题本}
+\fancyhead[R]{\small\slshape\leftmark}
 \fancyfoot[C]{\thepage}
 \renewcommand{\headrulewidth}{0.4pt}
 \setlength{\parindent}{0pt}
@@ -31,24 +31,24 @@
 
 \begin{document}
 
-\thispagestyle{empty}
 \begin{titlepage}
-\begin{center}
-\vspace*{2.2cm}
-{\Huge\bfseries 舒幼生力学做题本}\\[1cm]
-{\LARGE 第一章\quad 质点运动学}\\[0.25cm]
-{\LARGE 第二章\quad 牛顿定律\quad 动量定理}\\[0.25cm]
-{\LARGE 第三章\quad 机械能定理}\\[0.25cm]
-{\LARGE 第四章\quad 角动量定理\quad 天体运动}\\[0.25cm]
-{\LARGE 第五章\quad 质心\quad 刚体}\\[0.25cm]
-{\LARGE 第六章\quad 流体}\\[0.25cm]
-{\LARGE 第七章\quad 振动和波}\\[0.25cm]
-{\LARGE 第八章\quad 狭义相对论}\\[0.6cm]
-{\large 习题 1-1 ～ 8-50}\\[0.4cm]
-{\large （一页一题；全部插图按原图以 TikZ 重绘）}
-\vspace{1.6cm}
-\end{center}
+  \centering
+  \vspace*{.24\textheight}
+  {\Huge\bfseries 舒幼生《力学》\\[0.6em]做题本\par}
+  \vspace{1.8cm}
+  {\Large 习题整理与作答空间\par}
+  \vspace{0.8cm}
+  {\large 第一至八章\quad 共 346 题\quad 每页一题\par}
+  \vfill
+  {\large 姓名：\underline{\hspace{4cm}}\quad 日期：\underline{\hspace{3cm}}\par}
 \end{titlepage}
+
+\frontmatter
+\phantomsection\pdfbookmark[0]{目录}{toc}
+\tableofcontents
+\clearpage
+
+\mainmatter
 
 \input{chapters/chapter_1.tex}
 \input{chapters/chapter_2.tex}

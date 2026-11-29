@@ -26,7 +26,7 @@ function compile(job,entry){
 }
 if(selected.includes('all')||selected.includes('main'))compile('main','main.tex');
 for(let c=1;c<=8;c++)if(selected.includes('all')||selected.includes(String(c))){
- const page=2+counts.slice(0,c-1).reduce((a,b)=>a+b,0);
+ const page=1+counts.slice(0,c-1).reduce((a,b)=>a+b,0);
  const entry=`build/chapter_${c}_entry.tex`;
  fs.writeFileSync(entry,`${preamble}\\begin{document}\n\\setcounter{chapter}{${c-1}}\n\\setcounter{page}{${page}}\n\\input{chapters/chapter_${c}.tex}\n\\end{document}\n`);
  compile(`chapter_${c}`,entry);
