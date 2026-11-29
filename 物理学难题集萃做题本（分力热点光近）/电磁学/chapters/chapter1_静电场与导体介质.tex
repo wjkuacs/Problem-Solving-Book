@@ -1,0 +1,837 @@
+% 静电场、导体介质 (PDF printed pages 2-47)
+
+% --- Page 2 ---
+【题1】真空中有两个点电荷 $q_1$ 和 $q_2$，它们的质量分别为 $m_1$ 和 $m_2$，位置矢量分别为 $\boldsymbol{r}_1$ 和 $\boldsymbol{r}_2$，只考虑其间的库仑相互作用．
+\begin{enumerate}
+  \item 引入相对位矢 $\boldsymbol{r} = \boldsymbol{r}_2 - \boldsymbol{r}_1$，试建立 $\boldsymbol{r}(t)$ 的微分方程．
+  \item 设 $t = 0$ 时刻，两点电荷均静止，相互间距为 $r_0$．若两点电荷电量异号，试问：它们何时相碰？
+\end{enumerate}
+\vfill
+\newpage
+
+% --- Page 3 ---
+【题2】如电图1.2.1所示，在边长为 $a$ 的正方形的四个顶点分别有电量均为 $Q$ 的固定的点电荷．在正方形对角线交点上放置一个质量为 $m$、电量为 $q$（$q$ 与 $Q$ 同号）的自由点电荷．今将 $q$ 沿某一对角线移动一个很小的距离．试问：$q$ 是否将做周期性振动？若是，试求出振动周期．
+\begin{center}
+\begin{tikzpicture}[scale=0.95]
+  \coordinate (T) at (0,1.7);
+  \coordinate (B) at (0,-1.7);
+  \coordinate (L) at (-2.2,0);
+  \coordinate (R) at (2.2,0);
+  \draw[thick] (T) -- (R) -- (B) -- (L) -- cycle;
+  \draw[thick, dashed] (T) -- (B);
+  \draw[thick, dashed] (L) -- (R);
+  \coordinate (qpos) at (0.65,0);
+  \draw[thick, dashed] (T) -- (qpos) -- (B);
+  \draw (0.65,0) ++(180:0.35) arc (180:111:0.35);
+  \node at (0.3,0.22) {$\varphi$};
+  \node[above] at (T) {$Q$};
+  \node[below] at (B) {$Q$};
+  \node[left] at (L) {$Q$};
+  \node[right] at (R) {$Q$};
+  \node[above left] at (-1.1,0.85) {$a$};
+  \node[left] at (0,0.85) {$r$};
+  \node[below] at (0,0) {$O$};
+  \node[above right] at (0.62,0.12) {$q$};
+  \node[below] at (0.65,-0.02) {$x$};
+\end{tikzpicture}\\[2pt]
+\textit{电图1.2.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 4 ---
+【题3】如电图1.3.1所示，在 $x$ 轴的 $\pm a$ 处分别有两个固定的点电荷，它们的电量均为 $Q\ (Q > 0)$．在 $x$ 轴的 $\pm 2a$ 处分别有另外两个固定的点电荷，它们的电量均为 $-8Q$．在原点 $O$ 有一个电量为 $q\ (q > 0)$、质量为 $m$ 的带电质点．设带电质点只能在 $x$ 轴上运动．试分析带电质点所在的平衡位置原点 $O$，是否为稳定平衡位置．若原点 $O$ 为稳定平衡位置，将带电质点移到 $x = A$ 处从静止释放 $(0 < A \ll a)$，试求其振动周期．
+\begin{center}
+\begin{tikzpicture}[scale=1.0, >=Stealth]
+  \draw[thick, ->] (-3.2,0) -- (3.4,0);
+  \foreach \x/\lbl/\chg in {-2.4/-2a/-8Q, -1.2/-a/Q, 0/O/{q,m}, 1.2/a/Q, 2.4/2a/-8Q} {
+    \draw[thick] (\x,0) -- (\x,0.12);
+    \node[below] at (\x,-0.04) {$\lbl$};
+    \node[above] at (\x,0.18) {$\chg$};
+  }
+\end{tikzpicture}\\[2pt]
+\textit{电图1.3.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 5 ---
+【题4】电力与距离平方成反比是库仑定律的主要内容．对此，迄今仍有人进行精确的实验检验．试证明：若电力反平方律是精确的，则孤立带电导体球壳达到静电平衡时，其电量将均匀分布在外球面上，球壳内电场强度处处为零．
+\vfill
+\newpage
+
+% --- Page 6 ---
+【题5】在 $xy$ 平面上有一以坐标原点为圆心、以 $R$ 为半径的带电圆环．电荷线密度分布为：$y < 0$，$\lambda = \lambda_0$；$y > 0$，$\lambda = -\lambda_0$．试求 $z$ 轴（通过圆环的圆心，与圆环所在平面垂直的轴）上的场强分布．
+\vfill
+\newpage
+
+% --- Page 7 ---
+【题6】一无限长均匀带电细线弯成如电图1.6.1所示的平面图形，其中 $\widehat{AB}$ 是半圆弧，$AA'$ 和 $BB'$ 是两平行直线，$A'$ 和 $B'$ 向右端无限延伸．试求圆心 $O$ 处的电场强度．
+\begin{center}
+\begin{tikzpicture}[scale=0.95]
+  \draw[thick] (3.2,1.1) -- (0,1.1) arc (90:270:1.1) -- (3.2,-1.1);
+  \draw[thick, dashed] (0,1.1) -- (0,-1.1);
+  \fill (0,0) circle (1.8pt) node[right] {$O$};
+  \node[above] at (0,1.15) {$A$};
+  \node[below] at (0,-1.15) {$B$};
+  \node[above] at (3.2,1.15) {$A'$};
+  \node[below] at (3.2,-1.15) {$B'$};
+\end{tikzpicture}\\[2pt]
+\textit{电图1.6.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 8 ---
+【题7】半径为 $R$ 的半圆环均匀带电，电荷线密度为 $\lambda$，试求圆心处的电场强度．
+\vfill
+\newpage
+
+% --- Page 9 ---
+【题8】在空间 $A$ 点有电量为 $5Q$ 的固定点电荷，在 $B$ 点有电量为 $12Q$ 的固定点电荷．$A$ 点和 $B$ 点相距 $13a$，空间另一点 $C$ 与 $A$ 点和 $B$ 点分别相距 $5a$ 和 $12a$．
+\begin{enumerate}
+  \item 以 $C$ 点为球心、以 $r = a$ 为半径作一球．试求在该球区域内，静电场强度 $\boldsymbol{E}$ 的平均值
+  \[
+    \overline{\boldsymbol{E}} = \frac{\sum_i \boldsymbol{E}_i \Delta V_i}{\sum_i \Delta V_i}
+  \]
+  的大小 $|\overline{\boldsymbol{E}}|$，式中：$\boldsymbol{E}_i$ 是在体积元 $\Delta V_i$ 处的电场强度．
+  \item 以 $C$ 点为球心、以 $r = 10a$ 为半径作一球．试求在该球区域内，静电场强度 $\boldsymbol{E}$ 的平均值大小 $|\overline{\boldsymbol{E}}|$．
+\end{enumerate}
+\vfill
+\newpage
+
+% --- Page 10 ---
+【题9】如电图1.9.1所示，在半径为 $R$、体电荷密度为 $\rho$ 的均匀带电球体内部挖去半径为 $R'$ 的一个小球，小球球心 $O'$ 与大球球心 $O$ 相距为 $a$．试求 $O'$ 的电场强度，并证明空腔内电场均匀．
+\begin{center}
+\begin{tikzpicture}[scale=0.95]
+  \draw[thick] (0,0) circle (1.8);
+  \draw[thick] (1.0,0) circle (0.65);
+  \draw[thick, dashed] (0,0) -- (1.0,0);
+  \draw[thick, dashed] (0,0) -- (-125:1.8) node[midway, left] {$R$};
+  \draw[thick, dashed] (1.0,0) -- ($(1.0,0)+(-125:0.65)$) node[midway, right] {$R'$};
+  \node[left] at (0,0.12) {$O$};
+  \node[right] at (1.0,0.08) {$O'$};
+  \node[above] at (0.5,0) {$a$};
+  \node at (-1.0,1.0) {$\rho$};
+\end{tikzpicture}\\[2pt]
+\textit{电图1.9.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 11 ---
+【题10】如电图1.10.1所示，把半径为 $R$ 的球体切为八等份，取其中一份，使之均匀带电，电荷体密度为 $\rho$．试求此八分之一带电球体在球心 $O$ 处的电场强度大小 $E_0$．
+\begin{center}
+\begin{tikzpicture}[scale=0.95]
+  \draw[thick] (0,0) circle (1.6);
+  \draw[thick] (-1.6,0) arc (180:360:1.6 and 0.48);
+  \draw[thick] (-1.6,0) arc (180:0:1.6 and 0.48);
+  \draw[thick] (0,1.6) .. controls (-0.75,0.6) and (-0.75,-0.6) .. (0,-1.6);
+  \draw[thick, dashed] (0,1.6) .. controls (0.6,0.6) and (0.6,-0.6) .. (0,-1.6);
+  \draw[thick, dashed] (0,0) -- (0,1.6) node[midway, left] {$R$};
+  \node[below] at (0,-0.02) {$O$};
+\end{tikzpicture}\\[2pt]
+\textit{电图1.10.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 12 ---
+【题11】在惯性系 $S$ 中有匀强电场 $\boldsymbol{E}$，其方向如电图1.11.1所示．在电场中与 $\boldsymbol{E}$ 平行的一条几何直线（电图1.11.1中画虚线）上，有两个静止的小球 $A$ 和 $B$．两小球的质量均为 $m$，$A$ 球所带电量 $Q\ (Q > 0)$，$B$ 球不带电，开始时两球相距为 $l$．在电场的作用下，$A$ 球开始沿直线运动，并与 $B$ 球发生弹性正碰撞，从而使 $B$ 球也参与运动．设在各次碰撞过程中，$A$ 球和 $B$ 球之间并无电量的转移．设万有引力可略去不计．试证明：$A$ 球与 $B$ 球两次相邻碰撞之间的时间间隔相同，并求出该时间间隔 $T$．
+\begin{center}
+\begin{tikzpicture}[scale=1.0, >=Stealth]
+  \draw[thick, ->] (-1.8,0.8) -- (2.2,0.8) node[right] {$\boldsymbol{E}$};
+  \draw[thick, ->] (-1.8,-0.8) -- (2.2,-0.8) node[right] {$\boldsymbol{E}$};
+  \draw[thick, dashed] (-1.8,0) -- (2.2,0);
+  \fill (-0.8,0) circle (2pt);
+  \node[above] at (-0.8,0.12) {$m, Q$};
+  \node[below] at (-0.8,-0.12) {$A$};
+  \fill (1.0,0) circle (2pt);
+  \node[above] at (1.0,0.12) {$m$};
+  \node[below] at (1.0,-0.12) {$B$};
+  \draw (-0.8,-0.55) -- (-0.8,-0.95);
+  \draw (1.0,-0.55) -- (1.0,-0.95);
+  \draw[<->] (-0.8,-0.75) -- (1.0,-0.75) node[midway, fill=white, inner sep=2pt] {$l$};
+\end{tikzpicture}\\[2pt]
+\textit{电图1.11.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 13 ---
+【题12】在 $-d \le x \le d$ 的空间区域内，电荷体密度 $\rho > 0$ 为常量．其他区域均为真空．若在 $x = 2d$ 处将质量为 $m$、电量为 $q\ (q < 0)$ 的带电质点自静止释放．试问：经多长时间它能到达 $x = 0$ 位置？设带电质点只受电力，其余引力、阻力等均可忽略．
+\vfill
+\newpage
+
+% --- Page 14 ---
+【题13】在半径为 $R$ 的细圆环上分布着不能移动的正电荷，总电量为 $Q$．
+\begin{enumerate}
+  \item 如果某个点电荷 $Q_1\ (\neq 0)$ 可在环中指定直径 $AOB$ 线段内做匀速直线运动．试确定圆环上电荷线密度 $\lambda$ 的分布．
+  \item 取 $x$ 轴沿直径 $AOB$，原点 $O$ 在环中心，将第1问中的点电荷 $Q_1$ 放在与 $O$ 点相距 $r_1$ 的 $x$ 左半轴上某点．设电量 $Q_1$ 的绝对值为 $Q$ 的 $\nu$ 倍．能否在右半轴上再放一个非零电量的点电荷 $Q_2$，使得这两个点电荷及圆环均可保持不动．设两点电荷都不与环接触，设环的质量分布均匀．试求 $Q_2$ 及其位置．
+  \item 把上述两个点电荷 $Q_1$ 和 $Q_2$ 固定在第2问中确定的位置上，同时改变它们的电荷符号但保持电量大小不变．再使环（所带电量 $Q$ 及分布均不变）沿 $x$ 轴的正方向平移一小量 $\delta$，然后静止地释放．试定量讨论环的运动．设环的质量为 $m$．
+\end{enumerate}
+在求解本题时，只需考虑电荷间的库仑作用，其他相互作用均可略．\\
+【提示：把所求的圆环上电荷分布与球面上均匀电荷分布相联系．】
+\vfill
+\newpage
+
+% --- Page 15 ---
+【题14】如电图1.14.1所示，在半径为 $R$、质量为 $m$ 且均匀分布的细圆环上，均匀地分布着总电量为 $q$ 的正电荷．在通过圆环中心 $O$ 点且垂直于圆环平面的 $x$ 轴上有两个固定的点电荷，它们分别在圆环的两侧，与环心的距离均为 $L$，各带有电量为 $Q$ 的正电荷．设圆环只能沿 $x$ 轴平动．显然，在上述条件下，圆环处于平衡位置．
+\begin{enumerate}
+  \item 试讨论该平衡位置的稳定性（即在什么情况下为稳定平衡位置，在什么情况下为不稳定平衡位置）．
+  \item 若该位置是稳定平衡位置，试求圆环在其附近做微小振动的周期．
+\end{enumerate}
+\begin{center}
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick, ->] (-2.6,0) -- (3.0,0) node[below] {$x$};
+  \draw[thick] (0,0) ellipse (0.55 and 1.35);
+  \node[above] at (0,1.4) {$m, q$};
+  \node[above] at (0.15,0.05) {$O$};
+  \draw[thick, dashed] (0,0) -- (-110:1.35) node[midway, left] {$R$};
+  \fill (-1.9,0) circle (2pt);
+  \node[above] at (-1.9,0.12) {$Q$};
+  \node[below] at (-1.9,-0.12) {$-L$};
+  \fill (1.9,0) circle (2pt);
+  \node[above] at (1.9,0.12) {$Q$};
+  \node[below] at (1.9,-0.12) {$L$};
+\end{tikzpicture}\\[2pt]
+\textit{电图1.14.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 16 ---
+【题15】如电图1.15.1所示，质量均为 $m$、电量均为 $q\ (q > 0)$ 的一簇带电粒子，从 $P_1$ 点以相同速率 $v_0$ 在 $xy$ 平面内向右上方各方向射出，即 $\varphi$ 角在 $(0, \pi/2)$ 范围内．试在 $xy$ 平面内设计一个电场区域，使这些带电粒子能全部会聚于 $P_2$ 点．$P_1$ 和 $P_2$ 在 $x$ 轴的两侧，与原点 $O$ 的距离均为 $R$．设带电粒子间的相互作用以及引力可略．
+\begin{center}
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick, ->] (-2.5,0) -- (2.8,0) node[below] {$x$};
+  \draw[thick, ->] (0,-0.4) -- (0,2.4) node[left] {$y$};
+  \node[below left] at (0,0) {$O$};
+  \node[below] at (-2.0,-0.05) {$P_1$};
+  \node[below] at (2.0,-0.05) {$P_2$};
+  \draw[thick, ->] (-2.0,0) -- (-1.1,1.1) node[above] {$\boldsymbol{v}_0$};
+  \node[left] at (-1.6,0.6) {$m, q$};
+  \draw (-2.0,0) ++(0:0.45) arc (0:50:0.45);
+  \node at (-1.35,0.22) {$\varphi$};
+  \draw (-2.0,-0.45) -- (-2.0,-0.85);
+  \draw (0,-0.45) -- (0,-0.85);
+  \draw (2.0,-0.45) -- (2.0,-0.85);
+  \draw[<->] (-2.0,-0.65) -- (0,-0.65) node[midway, fill=white, inner sep=2pt] {$R$};
+  \draw[<->] (0,-0.65) -- (2.0,-0.65) node[midway, fill=white, inner sep=2pt] {$R$};
+\end{tikzpicture}\\[2pt]
+\textit{电图1.15.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 17 ---
+【题16】如电图1.16.1所示，两个同心的半球面相对放置，半径分别为 $R_1$ 与 $R_2\ (R_1 > R_2)$，都均匀带电，电荷面密度分别为 $\sigma_1$ 与 $\sigma_2$．试求大的半球底面圆直径 $AOB$ 上的电势分布．
+\begin{center}
+\begin{tikzpicture}[scale=0.95]
+  \draw[thick] (0,-1.8) -- (0,1.8);
+  \draw[thick] (0,1.8) arc (90:270:1.8);
+  \draw[thick] (0,1.1) arc (90:-90:1.1);
+  \draw[thick, dashed] (0,0) -- (-120:1.8) node[midway, left] {$R_1$};
+  \draw[thick, dashed] (0,0) -- (-45:1.1) node[midway, above right] {$R_2$};
+  \node[left] at (-0.1,0.15) {$O$};
+  \node[above right] at (0,1.75) {$B$};
+  \node[below right] at (0,-1.75) {$A$};
+  \node[above left] at (135:1.8) {$\sigma_1$};
+  \node[above right] at (45:1.1) {$\sigma_2$};
+\end{tikzpicture}\\[2pt]
+\textit{电图1.16.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 18 ---
+【题17】如电图1.17.1所示，半径为 $R_1$ 的圆环上带有电量 $Q$，在它的右边有半径为 $R_2$ 的不带电的球面，球心与环心的间距为 $L$，球心与环心的连线和圆环平面垂直．试求球面上的平均电势 $U$．
+\begin{center}
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick] (-1.8,0) ellipse (0.28 and 0.9);
+  \node[above] at (-1.8,0.95) {$Q$};
+  \draw[thick, dashed] (-1.8,0) -- (-115:0.95) ++(0,0);
+  \draw[thick, dashed] (-1.8,0) -- (-1.95,-0.72) node[midway, left] {\scriptsize $R_1$};
+  \draw[thick] (1.2,0) circle (1.2);
+  \draw[thick, dashed] (-1.8,0) -- (1.2,0);
+  \draw[thick, dashed] (1.2,0) -- (2.15,-0.72) node[midway, above right] {\scriptsize $R_2$};
+  \draw (-1.8,-1.05) -- (-1.8,-1.55);
+  \draw (1.2,-1.25) -- (1.2,-1.55);
+  \draw[<->] (-1.8,-1.35) -- (1.2,-1.35) node[midway, fill=white, inner sep=2pt] {$L$};
+\end{tikzpicture}\\[2pt]
+\textit{电图1.17.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 19 ---
+【题18】地面上有一固定的点电荷 $A$，在 $A$ 的正上方有一带电小球 $B$，$B$ 在重力和 $A$ 的库仑力的作用下，在 $A$ 上方 $H/2$ 到 $H$ 之间做往返的自由振动．试求 $B$ 运动的最大速率 $v_{\max}$．
+\vfill
+\newpage
+
+% --- Page 20 ---
+【题19】如电图1.19.1所示，两个固定的均匀带电球面 $A$ 和 $B$ 分别带电 $4Q$ 和 $Q\ (Q > 0)$．两球心之间的距离 $d$ 远大于两球的半径，两球心的连线 $MN$ 与两球面的相交处都开有足够小的孔，因小孔而损失的电量可以忽略不计．一带负电的质点静止地放置在 $A$ 球左侧某处 $P$ 点，且在 $MN$ 直线上．设质点从 $P$ 点释放后刚好能穿越三个小孔，并通过 $B$ 球球心．试求质点开始时所在的 $P$ 点与 $A$ 球球心的距离 $x$ 应为多少？
+\begin{center}
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick, dashed] (-3.2,0) -- (3.8,0);
+  \node[below] at (-3.2,-0.05) {$M$};
+  \node[below] at (3.7,-0.05) {$N$};
+  \draw (-2.6,0) -- (-2.6,0.12) node[above] {$P$};
+  \draw[thick] (-0.8,0) circle (1.05);
+  \node[above] at (-1.1,1.08) {$4Q$};
+  \node[below] at (-0.8,-0.25) {$A$};
+  \draw[thick] (2.4,0) circle (0.75);
+  \node[above] at (2.4,0.78) {$Q$};
+  \node[below] at (2.4,-0.25) {$B$};
+  % Small holes
+  \foreach \hx in {-1.85, 0.25, 1.65, 3.15} {
+    \draw[fill=white, thick] (\hx,0) circle (2pt);
+  }
+  \draw (-2.6,-1.1) -- (-2.6,-1.55);
+  \draw (-0.8,-1.1) -- (-0.8,-1.55);
+  \draw (2.4,-1.1) -- (2.4,-1.55);
+  \draw[<->] (-2.6,-1.35) -- (-0.8,-1.35) node[midway, fill=white, inner sep=2pt] {$x$};
+  \draw[<->] (-0.8,-1.35) -- (2.4,-1.35) node[midway, fill=white, inner sep=2pt] {$d$};
+\end{tikzpicture}\\[2pt]
+\textit{电图1.19.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 21 ---
+【题20】半径分别为 $a$ 和 $b$ 两个同轴无限长半圆柱面如电图1.20.1所示．设在这两个半圆柱面之间有静电场，其电势分布为 $k \ln \frac{b}{r}$，其中 $k$ 为某常数，$r$ 是到轴的垂直距离，质量为 $m$、电量为 $-q\ (q > 0)$ 的粒子以初速 $\boldsymbol{v}$ 从电图1.20.1中所示的左方射入，$\boldsymbol{v}$ 既与圆柱面的轴垂直，又与入射处圆柱界面的直径垂直，入射点与轴的距离为 $\rho$．
+\begin{enumerate}
+  \item 试问：在什么条件下，粒子能沿半圆轨道运动？
+  \item 若入射方向与原设计方向有很小的偏向角 $\beta$，如电图1.20.1所示，那么粒子轨道也将偏离原来的半圆轨道，设两个轨道的交点为 $P$．试证明：对于很小的偏向角 $\beta$，$P$ 点的位置与 $\beta$ 无关，并求出 $P$ 点的方位角 $\angle AOP$ 的大小．
+\end{enumerate}
+\begin{center}
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick] (0,1.3) arc (90:-90:1.3);
+  \draw[thick] (0,2.1) arc (90:-90:2.1);
+  \draw[thick, dashed] (0,1.7) arc (90:-90:1.7);
+  \draw[thick, dashed] (-1.2,1.7) -- (0,1.7);
+  \draw[thick, ->] (-1.6,1.7) -- (-0.9,1.7) node[above] {$\boldsymbol{v}$};
+  \node[below left] at (-1.1,1.65) {$m, -q$};
+  \node[above left] at (0,1.75) {$A$};
+  \draw[thick] (-0.9,1.25) -- (0,1.7);
+  \draw[thick, dashed] (0,1.7) .. controls (1.1,1.75) and (1.9,1.0) .. (1.85,0) .. controls (1.8,-0.8) and (1.2,-1.35) .. (0.8,-1.55);
+  \draw (-0.5,1.7) arc (180:206:0.5);
+  \node[below] at (-0.65,1.25) {$\beta$};
+  \node[above right] at (0,0) {$O$};
+  \coordinate (P) at (-45:1.7);
+  \draw[thick, dashed] (0,0) -- (P) node[right] {$P$};
+  % Radii bars on left
+  \draw (-0.2,0) -- (-1.9,0);
+  \draw (-0.2,-1.3) -- (-0.6,-1.3);
+  \draw (-0.2,-1.7) -- (-1.1,-1.7);
+  \draw (-0.2,-2.1) -- (-1.9,-2.1);
+  \draw[<->] (-0.4,0) -- (-0.4,-1.3) node[midway, fill=white, inner sep=1pt] {$a$};
+  \draw[<->] (-0.9,0) -- (-0.9,-1.7) node[midway, fill=white, inner sep=1pt] {$\rho$};
+  \draw[<->] (-1.5,0) -- (-1.5,-2.1) node[midway, fill=white, inner sep=1pt] {$b$};
+\end{tikzpicture}\\[2pt]
+\textit{电图1.20.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 22 ---
+【题21】在平面上有一段长为 $l$ 的均匀带电直线 $AB$，在该平面取直角坐标 $Oxy$，原点 $O$ 为 $AB$ 中点，$AB$ 沿 $x$ 轴，$y$ 轴与 $x$ 轴垂直．
+\begin{enumerate}
+  \item 试证明：该平面上任一点 $P$ 的电场强度方向沿 $\angle APB$ 的角平分线．
+  \item 试求该平面上的电场线方程．
+  \item 试求该平面上的等势线方程．
+\end{enumerate}
+【本题是1994年北京大学物理实验班的学生罗迟雁和倪彬编制的．实验班是为了培训、选拔参加 IPhO（国际中学生物理奥林匹克竞赛）的中国代表队而设立的．】
+\vfill
+\newpage
+
+% --- Page 23 ---
+【题22】如电图1.22.1所示，在 $x$ 轴的 $-a$ 和 $a$ 两点分别放置电量均为 $Q$ 的点电荷．试求：
+\begin{enumerate}
+  \item 在 $xy$ 平面上，电场强度相对坐标原点 $O$ 为径向的点的轨迹．
+  \item 在 $xy$ 平面上，电场强度相对坐标原点 $O$ 为切向的点的轨迹．
+\end{enumerate}
+【注：所谓径向或切向，均指电场强度 $\boldsymbol{E}$ 的方向相对原点 $O$ 沿径向或切向，并非 $\boldsymbol{E}$ 的径向或切向分量．】
+\begin{center}
+\begin{tikzpicture}[scale=1.0, >=Stealth]
+  \draw[thick, ->] (-2.4,0) -- (2.4,0) node[below] {$x$};
+  \draw[thick, ->] (0,-1.5) -- (0,1.6) node[left] {$y$};
+  \node[below left] at (0,0) {$O$};
+  \draw[thick] (-1.3,0) -- (-1.3,0.12) node[above] {$Q$};
+  \node[below] at (-1.3,-0.05) {$-a$};
+  \draw[thick] (1.3,0) -- (1.3,0.12) node[above] {$Q$};
+  \node[below] at (1.3,-0.05) {$a$};
+\end{tikzpicture}\\[2pt]
+\textit{电图1.22.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 24 ---
+【题23】线电荷密度分别为常量 $\lambda > 0$ 和 $-\lambda$ 的两根无限长平行带电直线相距 $2a$，试求等势面和电场线的空间分布．
+\vfill
+\newpage
+
+% --- Page 25 ---
+【题24】已知真空中电场的能量密度为 $w_e = \frac{1}{2}\varepsilon_0 E^2$．试求：
+\begin{enumerate}
+  \item 均匀带电（电量为 $Q$，半径为 $R$）的球面上的电场强度值．
+  \item 带电球面上的表面张力系数 $\sigma$．
+\end{enumerate}
+\vfill
+\newpage
+
+% --- Page 26 ---
+【题25】有1998个半径相同的导体球，各球均带有相同的正电荷，彼此不接触．试证明：在静电平衡时，至少有一个导体球的表面处处无负电荷．
+\vfill
+\newpage
+
+% --- Page 27 ---
+【题26】质子加速器使每个质子得到的动能为 $E$．很细的质子束从加速器射向一个远离加速器的半径为 $r$ 的金属球，并留在球上．球的中心并不处在加速器发射出的质子运动方向的直线上，而与该直线的垂直距离为 $d$，且 $d < r$．试问：加速器工作足够长时间后，球能充电到多高的电势？计算时，可取 $E = 2\text{ keV}$ 和 $d = r/2$．又，若把质子换成电子，将会发生什么变化？
+\vfill
+\newpage
+
+% --- Page 28 ---
+【题27】如电图1.27.1所示，导体球 $A, B$ 和 $C$ 的半径分别为 $2\text{ cm}$，$2\text{ cm}$ 和 $3\text{ cm}$，它们的球心构成边长为 $50\text{ cm}$ 的等边三角形 $ABC$．开始时，$A, B, C$ 三球各带电荷 $12\times 10^{-9}\text{ C}$，$24\times 10^{-9}\text{ C}$，$30\times 10^{-9}\text{ C}$，试求 $B$ 球电势的近似值，并估算所用近似方法产生的误差．
+
+若将三球用导线彼此相连，忽略连接后导线上的电荷分布，试求各球所带电量．
+
+设 $Ox$ 轴通过 $\triangle ABC$ 的中心，并垂直于 $\triangle ABC$ 所在平面．试计算导线将三球连接后，在 $Ox$ 轴上与 $O$ 点的距离等于 $CO$ 的那一点的电场强度．
+\begin{center}
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \coordinate (A) at (1.5,0);
+  \coordinate (B) at (-1.5,0);
+  \coordinate (C) at (0,2.598);
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+  \draw[fill=white, thick] (A) circle (2.2pt) node[below right] {$A$};
+  \draw[fill=white, thick] (B) circle (2.2pt) node[below left] {$B$};
+  \draw[fill=white, thick] (C) circle (2.2pt) node[above] {$C$};
+  \fill (0,0.866) circle (2.2pt) node[below] {$O$};
+  \draw[thick, dashed, ->] (1.3,1.2) -- (-1.9,0.2) node[left] {$x$};
+\end{tikzpicture}\\[2pt]
+\textit{电图1.27.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 29 ---
+【题28】如电图1.28.1所示，在真空中有四个半径均为 $a$ 的不带电的相同导体球，球心分别位于边长为 $r$ 的正方形的四个顶点之上，$r \gg a$．现让球1带 $Q$ 的电荷（$Q > 0$），然后取一细金属丝，它的一端固定在球1上，另一端分别依次与球2, 3, 4接触．设每次接触的时间足够长，使它们达到静电平衡后，再断开．设分布在细金属丝上的电荷可忽略不计．试求四小球最后所带电量 $Q_1, Q_2, Q_3, Q_4$．
+\begin{center}
+\begin{tikzpicture}[scale=0.95]
+  \draw[thick] (-1.3,-1.3) rectangle (1.3,1.3);
+  \draw[fill=white, thick] (-1.3,1.3) circle (2.5pt) node[left=3pt] {$1$};
+  \draw[fill=white, thick] (1.3,1.3) circle (2.5pt) node[right=3pt] {$2$};
+  \draw[fill=white, thick] (1.3,-1.3) circle (2.5pt) node[right=3pt] {$3$};
+  \draw[fill=white, thick] (-1.3,-1.3) circle (2.5pt) node[left=3pt] {$4$};
+  \node[above] at (0,1.3) {$r$};
+  \node[below] at (0,-1.3) {$r$};
+  \node[left] at (-1.3,0) {$r$};
+  \node[right] at (1.3,0) {$r$};
+\end{tikzpicture}\\[2pt]
+\textit{电图1.28.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 30 ---
+【题29】如电图1.29.1所示，三根等长的带电绝缘细棒首尾相接构成三角形，其中电荷的分布如同绝缘棒都换成等长导体棒且已达到静电平衡时的电荷分布．测得电图1.29.1中 $A$ 点和 $B$ 点的电势分别为 $U_A$ 和 $U_B$．假设若将 $ab$ 棒取走，并不影响 $ac$ 及 $bc$ 两棒的电荷分布．试求此时 $A$ 点和 $B$ 点的电势．
+\begin{center}
+\begin{tikzpicture}[scale=0.95]
+  \coordinate (a) at (-1.5,0);
+  \coordinate (b) at (1.5,0);
+  \coordinate (c) at (0,2.598);
+  \coordinate (d) at (3.0,2.598);
+  \draw[thick] (a) -- (b) -- (c) -- cycle;
+  \draw[thick, dashed] (c) -- (d) -- (b);
+  \draw[thick, dashed] (a) -- (d);
+  \draw[thick, dashed] (c) -- (0,0);
+  \draw[thick, dashed] (b) -- (-0.75,1.299);
+  \draw[thick, dashed] (b) -- (1.5,2.598);
+  \draw[thick, dashed] (c) -- (2.25,1.299);
+  \node[below left] at (a) {$a$};
+  \node[below right] at (b) {$b$};
+  \node[above] at (c) {$c$};
+  \node[left] at (-0.1,0.75) {$A$};
+  \node[right] at (1.55,1.35) {$B$};
+\end{tikzpicture}\\[2pt]
+\textit{电图1.29.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 31 ---
+【题30】如电图1.30.1所示，恒温的矩形盒内装有理想气体，当隔板将盒等分为二时，两侧气体压强均为 $p_0$．当隔板平行移动时，无摩擦，不漏气，两侧气体经历准静态过程．隔板是面积为 $A$ 的金属板，带电量为 $Q$，矩形盒上与它平行的两块板也是金属板，面积也为 $A$，相距为 $2L$，固定，并接地．隔板两侧的电场均匀．盒的其余部分是不导电的绝缘板．
+\begin{enumerate}
+  \item 试求隔板的平衡位置．
+  \item 试讨论平衡是否稳定．
+\end{enumerate}
+\begin{center}
+\begin{tikzpicture}[scale=0.9]
+  \draw[thick] (-1.8,-1.3) rectangle (1.8,1.3);
+  \draw[thick] (-1.65,-1.15) rectangle (1.65,1.15);
+  \draw[thick] (0,-1.15) -- (0,1.15);
+  \node[above] at (0,1.35) {绝缘板};
+  \node[left, align=center] at (-1.85,0) {金\\属\\板};
+  \node[right, align=center] at (1.85,0) {金\\属\\板};
+  \node[align=center] at (-0.45,0.65) {金\\属};
+  \node[align=center] at (0.45,0.65) {隔\\板};
+  \node at (-0.45,0.0) {$A$};
+  \node at (0.45,0.0) {$A$};
+  \node at (0.45,-0.45) {$Q$};
+  \node at (-0.9,-0.85) {$p_0$};
+  \node at (0.9,-0.85) {$p_0$};
+  % Grounds
+  \draw[thick] (-1.8,-0.6) -- (-2.15,-0.6) -- (-2.15,-1.4);
+  \draw[thick] (-2.35,-1.4) -- (-1.95,-1.4);
+  \draw[thick] (-2.27,-1.52) -- (-2.03,-1.52);
+  \draw[thick] (-2.2,-1.64) -- (-2.1,-1.64);
+  \draw[thick] (1.8,-0.6) -- (2.15,-0.6) -- (2.15,-1.4);
+  \draw[thick] (1.95,-1.4) -- (2.35,-1.4);
+  \draw[thick] (2.03,-1.52) -- (2.27,-1.52);
+  \draw[thick] (2.1,-1.64) -- (2.2,-1.64);
+  % L dimensions
+  \draw (-1.65,-1.7) -- (-1.65,-2.15);
+  \draw (0,-1.7) -- (0,-2.15);
+  \draw (1.65,-1.7) -- (1.65,-2.15);
+  \draw[<->, >=Stealth] (-1.65,-1.92) -- (0,-1.92) node[midway, fill=white, inner sep=2pt] {$L$};
+  \draw[<->, >=Stealth] (0,-1.92) -- (1.65,-1.92) node[midway, fill=white, inner sep=2pt] {$L$};
+\end{tikzpicture}\\[2pt]
+\textit{电图1.30.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 32 ---
+【题31】如电图1.31.1所示，在半径为 $R$ 的接地金属圆柱面的中央放有一根半径为 $r_0$ 的同轴细长导线，导线处于正的高电势 $U_0$．于是导线外侧附近介质原子被电离成自由电子与正离子，其中自由电子即被导线吸附，正离子则离开导线径向地运动．设正离子的径向迁移率（径向速度与电场强度的比值）为常数 $w$，且迁移过程中正离子始终围绕导线形成均匀的圆柱形薄层．
+\begin{enumerate}
+  \item 试证明：作为时间 $t$（从正离子在导线外侧附近形成的时刻开始计时）的函数，正离子的径向位置 $r$ 可表为
+  \[
+    r^2 = k(t + t_0)
+  \]
+  并求出常量 $k$ 和 $t_0$（略去由于介质电离造成的电场变化）．
+  \item 设全部正离子电量为 $Q$，为了使导线电势保持原来的 $U_0$ 不变，需给导线补充电量 $Q^\circ$．试导出 $Q^\circ$ 与时间 $t$ 的关系．
+\end{enumerate}
+\begin{center}
+\begin{tikzpicture}[scale=0.95]
+  \draw[thick] (0,0) circle (1.6);
+  \draw[thick] (0,0) circle (0.65);
+  \draw[thick, dashed] (0,0) -- (-125:1.6) node[midway, left] {$R$};
+  \draw[thick, dashed] (0,0) -- (-15:0.65);
+  \node[right] at (0.68,-0.2) {$r_0$};
+  \node at (-0.65,0.8) {$U_0$};
+  \draw[thick] (1.42,-0.74) -- (2.4,-0.74) -- (2.4,-1.25);
+  \draw[thick] (2.15,-1.25) -- (2.65,-1.25);
+  \draw[thick] (2.25,-1.38) -- (2.55,-1.38);
+  \draw[thick] (2.33,-1.5) -- (2.47,-1.5);
+\end{tikzpicture}\\[2pt]
+\textit{电图1.31.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 33 ---
+【题32】圆形导体薄板的半径为 $R$，在其中轴线上与圆板中心 $O$ 相距为 $a$ 处有一个静止的点电荷 $Q$．设 $a \ll R$，忽略边缘效应．
+\begin{enumerate}
+  \item 导体板接地，试求导体板上的电荷分布．
+  \item 导体板不接地，带有电量 $Q_0$，试求导体板上的电荷分布．
+\end{enumerate}
+\vfill
+\newpage
+
+% --- Page 34 ---
+【题33】如电图1.33.1所示，两块足够大的接地导体平板 $A$ 和 $B$ 平行竖直放置，相距 $2d$，$d = 10\text{ cm}$．在两板之间的中央位置，用长 $l = 1\text{ m}$ 的绝缘细线悬挂一个质量 $m = 0.1\text{ g}$、电量 $q = 5\times 10^{-9}\text{ C}$ 的小摆球．让小摆球稍稍偏离平衡位置后释放，使之小角度摆动．忽略各种电磁阻尼和空气阻尼．试求小球的摆动周期 $T$．［本题是1994年北京大学物理实验班学生吴编制的．该实验班是为了培训、选拔参加 IPhO（国际中学生物理奥林匹克竞赛）的中国代表队而设立的．］
+\begin{center}
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick] (-0.5,2.2) -- (0.5,2.2);
+  \foreach \x in {-0.4,-0.2,...,0.4} \draw (\x,2.2) -- (\x+0.12,2.35);
+  \draw[thick] (0,2.2) -- (0,0.8);
+  \node[left] at (0,1.5) {$l$};
+  \draw[fill=white, thick] (0,0.7) circle (0.12);
+  \node[below] at (0,0.52) {$m, q$};
+  % Plates A and B
+  \draw[thick] (-1.2,2.1) -- (-1.2,-0.6) -- (-1.8,-0.6) -- (-1.8,-0.95);
+  \draw[thick] (-1.12,2.1) -- (-1.12,-0.6);
+  \node[left] at (-1.25,1.2) {$A$};
+  \draw[thick] (-2.0,-0.95) -- (-1.6,-0.95);
+  \draw[thick] (-1.92,-1.05) -- (-1.68,-1.05);
+  \draw[thick] (-1.85,-1.15) -- (-1.75,-1.15);
+  \draw[thick] (1.2,2.1) -- (1.2,-0.6) -- (1.8,-0.6) -- (1.8,-0.95);
+  \draw[thick] (1.12,2.1) -- (1.12,-0.6);
+  \node[right] at (1.25,1.2) {$B$};
+  \draw[thick] (1.6,-0.95) -- (2.0,-0.95);
+  \draw[thick] (1.68,-1.05) -- (1.92,-1.05);
+  \draw[thick] (1.75,-1.15) -- (1.85,-1.15);
+  % d dimensions
+  \draw (-1.12,-0.75) -- (-1.12,-1.2);
+  \draw (0,-0.75) -- (0,-1.2);
+  \draw (1.12,-0.75) -- (1.12,-1.2);
+  \draw[<->] (-1.12,-0.98) -- (0,-0.98) node[midway, fill=white, inner sep=1pt] {$d$};
+  \draw[<->] (0,-0.98) -- (1.12,-0.98) node[midway, fill=white, inner sep=1pt] {$d$};
+\end{tikzpicture}\\[2pt]
+\textit{电图1.33.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 35 ---
+【题34】半径为 $R$ 的导体球带有电量 $Q\ (Q > 0)$，今在距球心为 $a$ 处 $(a > R)$ 放置一个与 $Q$ 同号的点电荷 $q$．为使导体球在静电平衡时受到 $q$ 的作用力吸引，试确定 $q$ 的取值范围．
+\vfill
+\newpage
+
+% --- Page 36 ---
+【题35】两个半径均为 $R$ 的导体球相互接触形成一孤立导体．试求此孤立导体的电容．［分析］孤立导体的电容为 $C = Q/U_0$，其中 $Q$ 是其电势达到 $U_0$ 时所需充电的电量．
+\vfill
+\newpage
+
+% --- Page 37 ---
+【题36】在空间 $n$ 个点上依次放置 $n$ 个点电荷 $q_1, q_2, \cdots, q_n$，这些电荷在这 $n$ 个点上产生的总电势分别为 $U_1, U_2, \cdots, U_n$．若在这 $n$ 个点上换成另一组点电荷 $q'_1, q'_2, \cdots, q'_n$，则相应的总电势为 $U'_1, U'_2, \cdots, U'_n$，试证明：
+\[
+  \sum_{i=1}^n q_i U'_i = \sum_{i=1}^n q'_i U_i, \qquad n \ge 2
+\]
+由此进一步证明，真空中由一对导体构成的电容器的电容与这两个导体的带电量多少无关．
+\vfill
+\newpage
+
+% --- Page 38 ---
+【题37】如电图1.37.1所示，$A$ 和 $B$ 是两块相同的水平平行金属板，相距为 $d$，构成电容为 $C$ 的平行板电容器．$B$ 板接地，$B$ 板中有一个小孔，开始时 $A$ 和 $B$ 均不带电．在 $B$ 板小孔上方 $h$ 处，不断有带电小液珠从静止开始自由下落（空气阻力可略），每个液珠的电量为 $q$，质量为 $m$，液珠经小孔到达 $A$ 板后被吸收，液珠的下落保持一定的间隙，即在前一液珠被 $A$ 板吸收并达到静电平衡后，后一液珠才继续下落．试问：有多少个液珠能落到 $A$ 板上？
+\begin{center}
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick] (-1.8,0) -- (1.8,0) node[pos=0.1, below] {$A$};
+  \draw[thick] (-1.8,1.2) -- (-0.1,1.2);
+  \draw[thick] (0.1,1.2) -- (1.8,1.2);
+  \draw[thick] (-0.1,1.12) -- (-0.1,1.28);
+  \draw[thick] (0.1,1.12) -- (0.1,1.28);
+  \node[below] at (-1.45,1.15) {$B$};
+  % Ground
+  \draw[thick] (-1.6,1.2) -- (-1.6,1.55) -- (-2.05,1.55) -- (-2.05,1.05);
+  \draw[thick] (-2.25,1.05) -- (-1.85,1.05);
+  \draw[thick] (-2.17,0.95) -- (-1.93,0.95);
+  \draw[thick] (-2.1,0.85) -- (-2.0,0.85);
+  % Droplet
+  \fill (0,2.7) circle (2pt) node[above] {$m, q$};
+  \draw[thick, dashed] (0,2.7) -- (0,0);
+  % h and d dimensions
+  \draw (1.95,2.7) -- (2.35,2.7);
+  \draw (1.95,1.2) -- (2.35,1.2);
+  \draw (1.95,0) -- (2.35,0);
+  \draw[<->] (2.15,1.2) -- (2.15,2.7) node[midway, fill=white, inner sep=1pt] {$h$};
+  \draw[<->] (2.15,0) -- (2.15,1.2) node[midway, fill=white, inner sep=1pt] {$d$};
+\end{tikzpicture}\\[2pt]
+\textit{电图1.37.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 39 ---
+【题38】如电图1.38.1所示，两个相同的水平放置的平板空气电容器连接起来，充电后电容器 $A$ 中的带电微粒 $P$ 刚好静止地悬浮着．撤去电源，将电容器 $B$ 的两板水平地错开，使两板相对的面积减小为原来的一半．试求此时带电微粒 $P$ 在竖直方向运动的加速度．
+\begin{center}
+\begin{tikzpicture}[scale=0.95]
+  % Capacitor A (left)
+  \draw[thick] (0,0.9) -- (1.8,0.9);
+  \draw[thick] (0,0) -- (1.8,0);
+  \node[left] at (-0.1,0.45) {$A$};
+  \fill (0.9,0.45) circle (1.8pt) node[right] {$P$};
+  % Capacitor B (right)
+  \draw[thick] (2.8,0.9) -- (4.6,0.9);
+  \draw[thick] (2.8,0) -- (4.6,0);
+  \node[right] at (4.7,0.45) {$B$};
+  % Connecting wires
+  \draw[thick] (0.9,0.9) -- (0.9,1.7) -- (3.7,1.7) -- (3.7,0.9);
+  \draw[thick] (0.9,0) -- (0.9,-0.7) -- (3.7,-0.7) -- (3.7,0);
+\end{tikzpicture}\\[2pt]
+\textit{电图1.38.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 40 ---
+【题39】如电图1.39.1所示，一个边长为 $L$ 的正方形平板电容器，板面竖直地串联在线路中．线路中的直流电源确保电压稳定，为 $V_0$，$G$ 是电流计．一块矩形金属板，垂直于图面方向的长度为 $L$，高为 $L'\ (L' \ll L)$，厚为 $D/P$（$D$ 为电容器两板的间距，$P \gg 1$ 是一个系数）．开始时，金属板竖直地放在电容器中线（在电图1.39.1中用虚线表示）的正上方，其下端与电容器两板的上端对齐，然后自由落下．忽略各种边缘效应，忽略电磁力对金属板的作用．试求电容器极板上的电量 $Q$ 随时间 $t$ 的变化关系，并画出流过电流计的电流 $I$ 随时间 $t$ 的变化图线（如电图1.39.1所示，设从上到下流过电流计的电流为正，反之为负）．
+\begin{center}
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick] (-0.8,0) -- (-0.8,2.6);
+  \draw[thick] (0.8,0) -- (0.8,2.6);
+  \draw[thick, dashed] (0,0) -- (0,2.6);
+  \draw[thick, fill=gray!60] (-0.18,2.6) rectangle (0.18,3.3);
+  % Left battery V0
+  \draw[thick] (-0.8,1.5) -- (-1.4,1.5) -- (-1.4,1.25);
+  \draw[thick] (-1.6,1.25) -- (-1.2,1.25);
+  \draw[thick] (-1.5,1.12) -- (-1.3,1.12);
+  \draw[thick] (-1.6,1.0) -- (-1.2,1.0);
+  \draw[thick] (-1.5,0.88) -- (-1.3,0.88);
+  \draw[thick] (-1.4,0.88) -- (-1.4,0.3);
+  \node[left] at (-1.6,1.1) {$V_0$};
+  \draw[thick] (-1.65,0.3) -- (-1.15,0.3);
+  \draw[thick] (-1.55,0.2) -- (-1.25,0.2);
+  \draw[thick] (-1.47,0.1) -- (-1.33,0.1);
+  % Right galvanometer G
+  \draw[thick] (0.8,1.5) -- (1.4,1.5) -- (1.4,0.3);
+  \draw[fill=white, thick] (1.4,0.95) circle (0.3);
+  \node at (1.4,0.95) {G};
+  \draw[thick] (1.15,0.3) -- (1.65,0.3);
+  \draw[thick] (1.25,0.2) -- (1.55,0.2);
+  \draw[thick] (1.33,0.1) -- (1.47,0.1);
+  % Dimensions L', L, D
+  \draw (1.9,3.3) -- (2.3,3.3);
+  \draw (1.9,2.6) -- (2.3,2.6);
+  \draw (1.9,0) -- (2.3,0);
+  \draw[<->] (2.1,2.6) -- (2.1,3.3) node[midway, fill=white, inner sep=1pt] {$L'$};
+  \draw[<->] (2.1,0) -- (2.1,2.6) node[midway, fill=white, inner sep=1pt] {$L$};
+  \draw (-0.8,-0.15) -- (-0.8,-0.55);
+  \draw (0.8,-0.15) -- (0.8,-0.55);
+  \draw[<->] (-0.8,-0.35) -- (0.8,-0.35) node[midway, fill=white, inner sep=2pt] {$D$};
+\end{tikzpicture}\\[2pt]
+\textit{电图1.39.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 41 ---
+【题40】由直流电源、电容、电阻和开关 $K$ 构成的网络如电图1.40.1所示，其中电源的电动势为 $\mathscr{E}$，三个电容器 $C_1, C_2, C_3$ 的电容均为 $C$，两个电阻器的电阻分别为 $R_1$ 和 $R_2$．开始时，三个电容器均不带电，先接通 $Oa$，再接通 $Ob$，再换接 $Oa$，再换接 $Ob\cdots\cdots$如此重复换向．设每次换接前都已达到静电平衡．试求：
+\begin{enumerate}
+  \item 第 $n$ 次接通 $Ob$ 并达到静电平衡后，各电容器两端的电压分别是多少？
+  \item 当反复换向无穷多次后，在所有电阻上消耗的总电能是多少？
+\end{enumerate}
+\begin{center}
+\begin{tikzpicture}[scale=0.95]
+  \draw[thick] (0,0) -- (0,2.4) -- (4.8,2.4) -- (4.8,0) -- cycle;
+  \draw[thick] (2.4,0) -- (2.4,1.75);
+  % Capacitors C1, C2, C3
+  \foreach \x/\lbl in {0/C_1, 2.4/C_2, 4.8/C_3} {
+    \fill[white] (\x-0.25,1.05) rectangle (\x+0.25,1.25);
+    \draw[thick] (\x-0.25,1.25) -- (\x+0.25,1.25);
+    \draw[thick] (\x-0.25,1.05) -- (\x+0.25,1.05);
+    \node[right] at (\x+0.28,1.15) {$\lbl$};
+  }
+  % Battery E on bottom left
+  \fill[white] (1.0,-0.25) rectangle (1.3,0.25);
+  \draw[thick] (1.05,-0.22) -- (1.05,0.22);
+  \draw[very thick] (1.22,-0.12) -- (1.22,0.12);
+  \node[below] at (1.13,-0.25) {$\mathscr{E}$};
+  % Resistors R1, R2 on top
+  \draw[fill=white, thick] (0.7,2.28) rectangle (1.4,2.52);
+  \node[above] at (1.05,2.55) {$R_1$};
+  \draw[fill=white, thick] (3.3,2.28) rectangle (4.0,2.52);
+  \node[above] at (3.65,2.55) {$R_2$};
+  % Switch K
+  \fill[white] (1.85,2.25) rectangle (2.95,2.55);
+  \draw[thick] (2.4,1.75) -- (2.05,2.4);
+  \node[below left] at (1.9,2.3) {$a$};
+  \node[below right] at (2.8,2.3) {$b$};
+  \node[right] at (2.5,1.8) {$O$};
+  \node[above] at (2.25,2.55) {$K$};
+\end{tikzpicture}\\[2pt]
+\textit{电图1.40.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 42 ---
+【题41】两块长与宽均分别为 $a$ 与 $b$ 的导体平板在制成平行板电容器时稍有偏斜，使两板一对宽边相距为 $d$，另一对宽边相距为 $d + h$，且 $h \ll d$．若此电容器内充满了相对电容率为 $\varepsilon_r$ 的电介质．试求电容器的电容．
+\vfill
+\newpage
+
+% --- Page 43 ---
+【题42】如电图1.42.1所示，两个同轴导体圆筒，内筒半径为 $R$，两筒间距为 $d$，筒高为 $L$，且 $L \gg R \gg d$．内筒经未知电容 $C_x$ 的电容器与端电压 $V$ 足够大的直流电源的正极连接，外筒与电源的负极连接．圆筒的中央轴在铅垂线上，筒间 $A$ 和 $B$ 两点的连线与中央轴平行，$A$ 点和 $B$ 点的间距为 $h$．一个质量为 $m$、电量为 $-Q\ (Q > 0)$ 的带电粒子从 $A$ 点射出，其速率为 $v_0$，速度的方向垂直于由 $A$ 点和筒中央轴线确定的平面．为了使该带电粒子能经过 $B$ 点，试求所有可供选择的 $v_0$ 和 $C_x$ 值．
+\begin{center}
+\begin{tikzpicture}[scale=0.9, >=Stealth]
+  % Outer cylinder
+  \draw[thick] (-0.9,0) -- (-0.9,3.0);
+  \draw[thick] (0.9,0) -- (0.9,3.0);
+  \draw[thick] (0,3.0) ellipse (0.9 and 0.3);
+  \draw[thick] (-0.9,0) arc (180:360:0.9 and 0.3);
+  % Inner cylinder
+  \draw[thick, dashed] (-0.6,0) -- (-0.6,3.0);
+  \draw[thick, dashed] (0.6,0) -- (0.6,3.0);
+  \draw[thick] (0,3.0) ellipse (0.6 and 0.18);
+  \draw[thick, dashed] (-0.6,0) arc (180:360:0.6 and 0.18);
+  % Radius R
+  \draw[thick, dashed] (0,3.0) -- (-0.45,2.85);
+  \node[above] at (0,3.3) {$R$};
+  % A and B points
+  \fill (-0.75,1.9) circle (1.8pt) node[right] {$A$};
+  \fill (-0.75,0.9) circle (1.8pt) node[right] {$B$};
+  % Dimensions L, h, d
+  \draw (-1.8,3.0) -- (-1.2,3.0);
+  \draw (-1.8,0) -- (-1.2,0);
+  \draw[<->] (-1.5,0) -- (-1.5,3.0) node[midway, fill=white, inner sep=1pt] {$L$};
+  \draw (-1.3,1.9) -- (-0.95,1.9);
+  \draw (-1.3,0.9) -- (-0.95,0.9);
+  \draw[<->] (-1.15,0.9) -- (-1.15,1.9) node[midway, fill=white, inner sep=1pt] {$h$};
+  \draw[->] (0.2,1.2) -- (0.6,1.2);
+  \draw[->] (1.3,1.2) -- (0.9,1.2);
+  \node[below] at (0.75,1.15) {\scriptsize $d$};
+  % Circuit on right: Cx and V
+  \draw[thick] (0.6,3.0) -- (0.75,3.0) arc (180:0:0.15) -- (2.1,3.0);
+  \draw[thick] (2.1,3.2) -- (2.1,2.8);
+  \draw[thick] (2.28,3.2) -- (2.28,2.8);
+  \node[above] at (2.19,3.22) {$C_x$};
+  \draw[thick] (2.28,3.0) -- (3.0,3.0) -- (3.0,1.65);
+  \draw[thick] (2.75,1.65) -- (3.25,1.65);
+  \draw[very thick] (2.88,1.52) -- (3.12,1.52);
+  \draw[thick] (2.75,1.39) -- (3.25,1.39);
+  \draw[very thick] (2.88,1.26) -- (3.12,1.26);
+  \node[left] at (2.7,1.45) {$V$};
+  \draw[thick] (3.0,1.26) -- (3.0,0) -- (0.9,0);
+\end{tikzpicture}\\[2pt]
+\textit{电图1.42.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 44 ---
+【题43】如电图1.43.1所示，金属球壳上方与一个带有两个活栓的细长玻璃管连接，管壁外包着金属箔，金属箔与电池组的接地端连通，管上方槽中的水银则与电池组另一端正极连通．开始时，球内无水银且不带电，玻璃管下端的活栓关闭，上端的活栓打开，管内充满水银，然后，关闭上端活栓，移开金属箔，再打开下端活栓，使管内水银注入球内．不断重复此过程，直至球内充满水银为止．设电池组的端电压为 $V$，玻璃的相对电容率（又称介电常量）为 $\varepsilon$，管半径为 $r$，管壁厚度为 $d$，球半径为 $R$，且有 $R \gg r \gg d$．试近似计算金属球壳充满水银后相对于地的电势．
+\begin{center}
+\begin{tikzpicture}[scale=0.95]
+  % Sphere at bottom
+  \draw[thick] (0,0) circle (1.2);
+  \draw[thick, dashed] (0,0) -- (0.85,-0.85) node[midway, below left] {$R$};
+  % Glass tube
+  \draw[thick, fill=white] (-0.15,1.2) rectangle (0.15,2.5);
+  % Reservoir at top
+  \draw[thick] (-1.3,3.2) -- (-1.3,2.5) -- (1.3,2.5) -- (1.3,3.2);
+  \draw[dashed] (-1.3,2.95) -- (1.3,2.95);
+  \draw[dashed] (-1.3,2.72) -- (1.3,2.72);
+  \node[fill=white, inner sep=1pt] at (-0.65,2.85) {Hg};
+  % Stopcocks
+  \draw[fill=white, thick] (0,2.5) circle (0.14);
+  \draw[thick] (-0.1,2.4) -- (0.1,2.6);
+  \draw[fill=white, thick] (0,1.2) circle (0.14);
+  \draw[thick] (-0.1,1.1) -- (0.1,1.3);
+  % Circuit
+  \draw[thick] (0.9,2.8) -- (0.9,3.5) -- (2.6,3.5) -- (2.6,1.85);
+  \draw[thick] (0.15,1.85) -- (1.9,1.85);
+  % Battery
+  \draw[thick] (1.9,1.65) -- (1.9,2.05);
+  \draw[very thick] (2.08,1.75) -- (2.08,1.95);
+  \draw[thick] (2.26,1.65) -- (2.26,2.05);
+  \draw[very thick] (2.44,1.75) -- (2.44,1.95);
+  \draw[thick] (2.44,1.85) -- (2.6,1.85);
+  % Ground
+  \draw[thick] (1.45,1.85) -- (1.45,1.35);
+  \draw[thick] (1.25,1.35) -- (1.65,1.35);
+  \draw[thick] (1.33,1.25) -- (1.57,1.25);
+  \draw[thick] (1.39,1.15) -- (1.51,1.15);
+\end{tikzpicture}\\[2pt]
+\textit{电图1.43.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 45 ---
+【题44】在 $z \le 0$ 的半空间中充满了相对电容率为 $\varepsilon_r$ 的介质，$z > 0$ 的半空间为真空，其中在 $z = h_1$ 处有一电量为 $q$ 的点电荷．用外力将此点电荷从 $z = h_1$ 处缓慢地移动到 $z = h_2$ 处．试求外力所做的功 $W$．
+\vfill
+\newpage
+
+% --- Page 46 ---
+【题45】平板电容器极板的电荷面密度为常量 $\sigma_0$，两极板间距为 $d$，其中充满了各向同性非均匀电介质．取 $x$ 轴如电图1.45.1所示，介质的电极化率 $\chi_e(x)$ 为
+\[
+  \chi_e = \chi_0(1 + \alpha x)
+\]
+其中 $\chi_0$ 和 $\alpha$ 是两个常量．试求介质极化体电荷密度的分布 $\rho'(x)$ 以及介质两个表面的极化面电荷密度 $\sigma'(0)$ 与 $\sigma'(d)$．
+\vfill
+\newpage
+
+% --- Page 47 ---
+【题46】两个同心导体球壳构成电容器，外球壳的内半径是固定的，其大小为 $5\text{ cm}$，内球壳的外半径可以自由选择，两球壳之间充满了各向同性的均匀介质．已知电介质的击穿电场强度为 $2.0\times 10^7\text{ V/m}$．试求该电容器所能承受的最大电压．
+\vfill
+\newpage

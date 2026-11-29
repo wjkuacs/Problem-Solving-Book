@@ -1,15 +1,19 @@
 % !TeX program = xelatex
-% 物理学难题集萃 力学篇 · 题目部分（一页一题，无封面）
-\documentclass[12pt,a4paper,openany]{book}
+% 物理学难题集萃 力学篇 · 做题本
+\documentclass[12pt,a4paper,openany]{ctexbook}
 
-\usepackage{ctex}
-\usepackage{amsmath,amssymb,amsthm}
+\usepackage{amsmath,amssymb,amsthm,mathrsfs}
 \usepackage{esint}
 \usepackage{geometry}
 \geometry{left=2.2cm,right=2.2cm,top=2.2cm,bottom=2.2cm}
 \usepackage{graphicx}
 \usepackage{array}
 \usepackage{fancyhdr}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,patterns,decorations.pathmorphing,decorations.pathreplacing,decorations.markings,angles,quotes}
+\usepackage[hidelinks,bookmarks=true,bookmarksnumbered=true,bookmarksopen=true]{hyperref}
+
+\everymath{\displaystyle}
 
 \pagestyle{fancy}
 \fancyhf{}
@@ -26,6 +30,32 @@
 \raggedbottom
 
 \begin{document}
+
+% 封面
+\thispagestyle{empty}
+\pdfbookmark[0]{封面}{cover}
+\begin{center}
+  \vspace*{0.22\textheight}
+  {\fontsize{26}{34}\selectfont\heiti 物理学难题集萃《力学》}\\[0.9cm]
+  {\fontsize{22}{28}\selectfont\heiti 做题本}\\[1.8cm]
+  {\Large 习题整理与作答空间}\\[0.9cm]
+  {\normalsize 第一至七章 \quad 共 169 题 \quad 每页一题}
+  \vfill
+  {\normalsize 姓名：\underline{\hspace{3.2cm}} \qquad 日期：\underline{\hspace{3.2cm}}}
+  \vspace*{1.5cm}
+\end{center}
+\clearpage
+
+% 目录
+\pagenumbering{roman}
+\pagestyle{plain}
+\pdfbookmark[0]{目录}{toc}
+\tableofcontents
+\clearpage
+
+\pagenumbering{arabic}
+\setcounter{page}{1}
+\pagestyle{fancy}
 
 \chapter{运动学}
 \input{chapters/chapter1_运动学.tex}

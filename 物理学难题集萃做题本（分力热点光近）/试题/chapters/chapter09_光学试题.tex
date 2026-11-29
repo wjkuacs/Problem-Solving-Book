@@ -1,0 +1,179 @@
+% 光学试题 (PDF printed pages 50-55)
+
+% --- Page 50 ---
+【题1】如光试图1.1所示，物点 $Q$ 位于某凹面反射镜的主光轴上，$Q$ 点与顶点 $O$ 的距离为 $s$．要求从 $Q$ 点发出的所有光线经反射后都能会聚在主光轴上的 $Q'$ 点，$Q'$ 点与顶点 $O$ 的距离为 $s'$．试根据费马原理证明凹面是一个旋转椭球面，即曲面与 $xy$ 平面的截线是一个椭圆，写出椭圆的方程，并求椭圆中心的位置和长、短半轴．
+\begin{center}
+\begin{tikzpicture}[scale=1.0, >=Stealth]
+  \draw[->] (-4.2,0) -- (0.8,0) node[right] {$x$};
+  \draw[->] (0,-1.8) -- (0,2.0) node[above] {$y$};
+  \node[below right] at (0,0) {$O$};
+  % Concave mirror curving left from O
+  \draw[thick] (0,-1.5) .. controls (-0.5,-0.5) and (-0.5,0.5) .. (0,1.5);
+  % Hatch marks on back (right) of mirror
+  \foreach \t in {0.08,0.16,...,0.92} {
+    \pgfmathsetmacro{\yy}{-1.5 + 3.0*\t}
+    \pgfmathsetmacro{\xx}{-0.375*(1 - (2*\t-1)^2)}
+    \draw (\xx,\yy) -- (\xx+0.14,\yy+0.1);
+  }
+  % Q and Q'
+  \draw (-3.6,0) -- (-3.6,0.12) node[above] {$Q$};
+  \draw (-2.0,0) -- (-2.0,0.12) node[above] {$Q'$};
+  % s' and s dimensions
+  \draw (-2.0,-0.45) -- (-2.0,-0.75);
+  \draw[<->] (-2.0,-0.6) -- (0,-0.6) node[midway, fill=white, inner sep=1pt] {$s'$};
+  \draw (-3.6,-0.95) -- (-3.6,-1.25);
+  \draw[<->] (-3.6,-1.1) -- (0,-1.1) node[midway, fill=white, inner sep=1pt] {$s$};
+\end{tikzpicture}\\[2pt]
+\textit{光试图1.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 51 ---
+【题2】在如光试图2.1所示的薄透镜系统中，透镜 $L_1$ 和 $L_2$ 的焦距 $f_1 = f_2 = 10\text{ cm}$，两透镜的间距为 $70\text{ cm}$，物在 $L_1$ 前方 $20\text{ cm}$ 处．
+\begin{enumerate}
+  \item 试求最后像的位置、大小和正倒；
+  \item 为提高光能利用率（增加系统的聚光能力），可增加第三个会聚透镜 $L_3$，为了使最后像的位置仍保持不变，试问 $L_3$ 应放在何处？
+  \item 试借助于特殊光线用作图法解释 $L_3$ 能提高聚光能力的原因．
+\end{enumerate}
+\begin{center}
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  % Principal axis
+  \draw[thick] (-1.8,0) -- (7.4,0);
+  % Object arrow at x=-1.4
+  \draw[thick, ->] (-1.4,0) -- (-1.4,0.65);
+  \node[left] at (-1.4,0.35) {物};
+  % Lens L1 at x=0
+  \draw[thick] (0,-0.95) .. controls (-0.18,-0.3) and (-0.18,0.3) .. (0,0.95) .. controls (0.18,0.3) and (0.18,-0.3) .. (0,-0.95);
+  \node[below] at (0,-0.95) {$L_1$};
+  % F1' at x=0.8
+  \draw (0.8,0) -- (0.8,0.12);
+  \node[below] at (0.8,-0.05) {$F_1'$};
+  \node[below] at (1.8,-0.05) {中间像};
+  % F2 at x=4.4, L2 at x=5.4
+  \draw (4.4,0) -- (4.4,0.12);
+  \node[below] at (4.4,-0.05) {$F_2$};
+  \draw[thick] (5.4,-1.25) .. controls (5.2,-0.4) and (5.2,0.4) .. (5.4,1.25) .. controls (5.6,0.4) and (5.6,-0.4) .. (5.4,-1.25);
+  \node[below right] at (5.5,-0.95) {$L_2$};
+  % Final image at x=6.6
+  \draw[thick, ->] (6.6,0) -- (6.6,0.5);
+  \node[right] at (6.6,0.3) {像};
+  % Top dimension lines
+  \draw (-1.4,0.9) -- (-1.4,1.75);
+  \draw (0,1.0) -- (0,1.75);
+  \draw (5.4,1.3) -- (5.4,1.75);
+  \draw[<->] (-1.4,1.55) -- (0,1.55) node[midway, above] {\scriptsize $20\text{ cm}$};
+  \draw[<->] (0,1.55) -- (5.4,1.55) node[midway, above] {\scriptsize $70\text{ cm}$};
+  \draw[<->] (0,0.55) -- (0.8,0.55) node[midway, above] {\scriptsize $10\text{ cm}$};
+  \draw[<->] (4.4,0.55) -- (5.4,0.55) node[midway, above] {\scriptsize $10\text{ cm}$};
+  % Bottom dimension lines
+  \draw (-1.4,-1.1) -- (-1.4,-1.75);
+  \draw (0,-1.35) -- (0,-1.75);
+  \draw (1.5,-1.1) -- (1.5,-1.75);
+  \draw (5.4,-1.35) -- (5.4,-1.75);
+  \draw (6.6,-1.1) -- (6.6,-1.75);
+  \draw[<->] (-1.4,-1.55) -- (0,-1.55) node[midway, fill=white, inner sep=1pt] {\scriptsize $s_1$};
+  \draw[<->] (0,-1.55) -- (1.5,-1.55) node[midway, fill=white, inner sep=1pt] {\scriptsize $s_1'$};
+  \draw[<->] (1.5,-1.55) -- (5.4,-1.55) node[midway, fill=white, inner sep=1pt] {\scriptsize $s_2$};
+  \draw[<->] (5.4,-1.55) -- (6.6,-1.55) node[midway, fill=white, inner sep=1pt] {\scriptsize $s_2'$};
+\end{tikzpicture}\\[2pt]
+\textit{光试图2.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 52 ---
+【题3】目镜由向场镜 $L_1$ 和接目镜 $L_2$ 构成，$L_1$ 和 $L_2$ 均为会聚透镜，并可看作薄透镜，焦距分别为 $f_1$ 和 $f_2$，两者的间距为 $d$．对于惠更斯目镜，有 $f_1 : f_2 : d = 3 : 1 : 2$．对于冉斯登目镜，有 $f_1 : f_2 : d = 1 : 1 : 2/3$．试确定两种目镜的两个主点和两个焦点的位置．试问哪种目镜可当普通放大镜使用？
+\vfill
+\newpage
+
+% --- Page 53 ---
+【题4】如光试图4.1所示，将焦距 $f = 20\text{ cm}$ 的薄凸透镜从正中切去宽度为 $a$ 的一小部分，再将剩下的两半黏合在一起，构成新的黏合透镜，已知黏合透镜的直径 $D = 2.0\text{ cm}$．如光试图4.2所示，在黏合透镜的中心轴上放置一个波长为 $\lambda = 500\text{ nm}$ 的单色点光源 $S$，$S$ 与透镜的距离为 $20\text{ cm}$．透镜另一侧放置一个与中心轴垂直的幕，测得幕上干涉条纹的间距为 $\Delta x = 0.20\text{ mm}$．试问：
+\begin{enumerate}
+  \item 切去部分的宽度 $a$ 是多少？
+  \item 幕离透镜多远时干涉条纹数最多？
+\end{enumerate}
+\begin{center}
+\begin{minipage}[b]{0.42\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  % Cut lens (left)
+  \draw[thick] (0,-1.0) .. controls (-0.22,-0.35) and (-0.22,0.35) .. (0,1.0) .. controls (0.22,0.35) and (0.22,-0.35) .. (0,-1.0);
+  \draw[thick] (-0.15,0.25) -- (0.15,0.25);
+  \draw[thick] (-0.15,-0.25) -- (0.15,-0.25);
+  \draw (-0.65,0.25) -- (-0.2,0.25);
+  \draw (-0.65,-0.25) -- (-0.2,-0.25);
+  \draw[->] (-0.45,0.65) -- (-0.45,0.25);
+  \draw[->] (-0.45,-0.65) -- (-0.45,-0.25);
+  \node[left] at (-0.5,0) {$a$};
+  % Glued lens (right)
+  \draw[thick] (1.6,-0.75) .. controls (1.38,-0.25) and (1.38,0.25) .. (1.6,0.75) .. controls (1.82,0.25) and (1.82,-0.25) .. (1.6,-0.75);
+  \draw (0.95,0.75) -- (1.4,0.75);
+  \draw (0.95,-0.75) -- (1.4,-0.75);
+  \draw[<->] (1.15,-0.75) -- (1.15,0.75) node[midway, fill=white, inner sep=1pt] {$D$};
+\end{tikzpicture}\\[2pt]
+\textit{光试图4.1}
+\end{minipage}
+\hfill
+\begin{minipage}[b]{0.52\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.95]
+  \draw[thick] (-1.5,0) -- (3.0,0);
+  \draw (-1.2,0) -- (-1.2,0.12);
+  \node[below] at (-1.2,0) {$S$};
+  \draw[thick] (0,-0.75) .. controls (-0.2,-0.25) and (-0.2,0.25) .. (0,0.75) .. controls (0.2,0.25) and (0.2,-0.25) .. (0,-0.75);
+  \draw[thick] (3.0,-1.2) -- (3.0,1.4) node[right] {幕};
+\end{tikzpicture}\\[2pt]
+\textit{光试图4.2}
+\end{minipage}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 54 ---
+【题5】如光试图5.1所示，在玻璃基底上涂两层薄膜，它们的厚度分别用 $t_1$ 和 $t_2$ 表示．空气、两层薄膜以及玻璃的折射率依次为 $n_0, n_1, n_2, n_3$，且满足
+\[
+  n_0 < n_1 < n_2 > n_3
+\]
+波长为 $\lambda$ 的单色光垂直入射，已知在三个界面处反射后所得三束反射光的振幅相等．为了使反射光的总强度为零，必须适当选择所涂薄膜的厚度 $t_1$ 和 $t_2$．试求 $t_1$ 的最小值，以及 $t_1$ 取上述最小值时 $t_2$ 的最小值．
+\begin{center}
+\begin{tikzpicture}[scale=1.0, >=Stealth]
+  \draw[thick] (0,0) -- (0,2.4) -- (3.4,2.4) -- (3.4,0);
+  \draw[thick] (0,1.95) -- (3.4,1.95);
+  \draw[thick] (0,1.5) -- (3.4,1.5);
+  \node[above right] at (0.1,2.42) {$n_0$};
+  \node[right] at (0.1,2.17) {$n_1$};
+  \node[right] at (0.1,1.72) {$n_2$};
+  \node[right] at (0.1,1.25) {$n_3$};
+  \draw (3.55,2.4) -- (3.95,2.4);
+  \draw (3.55,1.95) -- (3.95,1.95);
+  \draw (3.55,1.5) -- (3.95,1.5);
+  \draw[<->] (3.75,1.95) -- (3.75,2.4);
+  \node[right] at (3.8,2.17) {$t_1$};
+  \draw[<->] (3.75,1.5) -- (3.75,1.95);
+  \node[right] at (3.8,1.72) {$t_2$};
+\end{tikzpicture}\\[2pt]
+\textit{光试图5.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 55 ---
+【题6】如光试图6.1所示，棱镜光谱仪中等腰三棱镜 $ABC$ 的底边长 $BC = L$，棱镜材料的色散率为 $\frac{\mathrm{d}n}{\mathrm{d}\lambda}$，棱镜在最小偏向角条件下工作．由于入射光波前受到 $AB$ 面的限制而产生衍射，入射光波阵面宽度记为 $a$，$AB$ 面可以看成是宽度为 $AB = b$ 的单狭缝．试导出棱镜分辨本领 $\frac{\lambda}{\delta\lambda}$ 的表达式，其中 $\delta\lambda$ 是刚能分辨的波长差．
+\begin{center}
+\begin{tikzpicture}[scale=1.0, >=Stealth]
+  \coordinate (A) at (0,2.2);
+  \coordinate (B) at (-1.2,0);
+  \coordinate (C) at (1.2,0);
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+  \node[above] at (A) {$A$};
+  \node[below left] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \draw (-1.2,-0.15) -- (-1.2,-0.55);
+  \draw (1.2,-0.15) -- (1.2,-0.55);
+  \draw[<->] (-1.2,-0.35) -- (1.2,-0.35) node[midway, fill=white, inner sep=1pt] {$L$};
+\end{tikzpicture}\\[2pt]
+\textit{光试图6.1}
+\end{center}
+\vfill
+\newpage

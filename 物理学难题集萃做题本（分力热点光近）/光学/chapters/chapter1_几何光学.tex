@@ -1,0 +1,939 @@
+% 几何光学 (共42题)
+
+% --- 题1 ---
+\textbf{【题1】}半圆柱形玻璃的折射率 $n = \sqrt{2}$，放置在空气中。在垂直于半圆柱体轴的平面内，光线以 $45^\circ$ 角入射在半圆柱体的平表面上。试问：光线从半圆柱体的什么范围内透出（以角度表示）？
+
+【本题是 1968 年第 2 届 IPhO（国际中学生物理奥林匹克竞赛）试题。】
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=1.05]
+  \draw[thick] (-2.2, 0) -- (2.2, 0);
+  \draw[thick] (-2.2, 0) arc (180:360:2.2);
+
+  % 法线与半径辅助线
+  \draw[dashed] (-2.2, 0.5) -- (-2.2, -0.75);
+  \draw[dashed] (-1.9, 0.5) -- (-1.9, -0.45);
+  \draw[dashed] (0, 0.75) -- (0, -0.95);
+  \draw[dashed] (1.85, 0.5) -- (1.85, -0.35);
+
+  % 中心圆心到圆弧边界的半径虚线
+  \draw[dashed] (0,0) -- (-1.1, -1.905);
+  \draw[dashed] (0,0) -- (-0.57, -2.125);
+  \draw[dashed] (0,0) -- (2.11, -0.62);
+
+  % 光线1: 左端入射
+  \draw[thick, decoration={markings, mark=at position 0.5 with {\arrow{Stealth}}}, postaction={decorate}] (-3.0, 0.8) -- (-2.2, 0);
+  \draw[thick, decoration={markings, mark=at position 0.5 with {\arrow{Stealth}}}, postaction={decorate}] (-2.2, 0) -- (-1.1, -1.905);
+
+  % 光线2: 临界角出射
+  \draw[thick, decoration={markings, mark=at position 0.5 with {\arrow{Stealth}}}, postaction={decorate}] (-2.7, 0.8) -- (-1.9, 0);
+  \draw[thick] (-1.9, 0) -- (-0.57, -2.125);
+  \draw[->, thick] (-0.57, -2.125) -- (0.75, -2.35);
+
+  % 光线3: 过圆心
+  \draw[thick, decoration={markings, mark=at position 0.5 with {\arrow{Stealth}}}, postaction={decorate}] (-0.8, 0.8) -- (0, 0);
+  \draw[->, thick] (0, 0) -- (1.45, -2.45);
+  \node[font=\footnotesize] at (-0.28, 0.52) {$45^\circ$};
+  \draw (0,0) ++(90:0.42) arc (90:135:0.42);
+
+  % 光线4: 右侧临界角出射
+  \draw[thick, decoration={markings, mark=at position 0.5 with {\arrow{Stealth}}}, postaction={decorate}] (1.05, 0.8) -- (1.85, 0);
+  \draw[thick] (1.85, 0) -- (2.11, -0.62);
+  \draw[->, thick] (2.11, -0.62) -- (1.92, -1.55);
+
+  % 角度标注
+  \node[font=\footnotesize] at (-2.08, -0.58) {$\theta_2$};
+  \node[font=\footnotesize] at (0.16, -0.62) {$\theta_2$};
+  \node[font=\footnotesize] at (-1.18, -1.45) {$\alpha$};
+  \node[font=\footnotesize] at (-0.65, -1.7) {$\alpha_c$};
+  \node[font=\footnotesize] at (1.78, -0.68) {$\alpha_c$};
+
+  \draw (0,0) ++(180:0.48) arc (180:255:0.48);
+  \node[font=\footnotesize] at (-0.36, -0.26) {$\varphi$};
+  \draw (0,0) ++(180:0.85) arc (180:240:0.85);
+  \node[font=\footnotesize] at (-0.98, -0.32) {$\varphi_{c1}$};
+  \draw (0,0) ++(255:1.15) arc (255:344:1.15);
+  \node[font=\footnotesize] at (0.55, -1.35) {$\varphi_{c2}$};
+\end{tikzpicture}\\[4pt]
+\textit{光图 1.1.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题2 ---
+\textbf{【题2】}如光图 1.2.1 所示，在内半径为 $r$、外半径为 $R$、折射率为 $n_1$ 的玻璃管内充满了折射率为 $n_2$ 的发光液体。试问：从远处正面看，当管的厚度消失时，$r$ 和 $R$ 应满足什么条件？
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  \draw[thick] (0,0) circle (1.35);
+  \draw[thick] (0,0) circle (0.85);
+  \draw[dashed, thick] (0,0) -- (0.85, 0) node[midway, above] {$r$};
+  \draw[dashed, thick] (0,0) -- (1.22, -0.58) node[midway, below] {$R$};
+  \node at (-1.1, 0) {$n_1$};
+  \node at (-0.6, 0) {$n_2$};
+\end{tikzpicture}\\[4pt]
+\textit{光图 1.2.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题3 ---
+\textbf{【题3】}如光图 1.3.1 所示，一条光线射入空气中的球状水滴，在水滴内表面反射后又穿出水滴。入射光线与出射光线之间的夹角 $\delta$ 称为偏向角。已知水滴的折射率为 $n$。试问：
+
+1. 光线在水滴内表面反射时是全反射还是部分反射？
+
+2. 当偏向角为最小偏向角时，入射光线的入射角 $\theta$ 应满足什么条件？
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  \coordinate (O) at (0,0);
+  \draw[thick] (O) circle (1.35);
+  \node[below left] at (O) {$O$};
+  \node[below] at (0.2, -1.0) {$n$};
+
+  % 入射点 P1 (135 deg), 反射点 P2 (0 deg), 出射点 P3 (-135 deg)
+  \coordinate (P1) at (135:1.35);
+  \coordinate (P2) at (0:1.35);
+  \coordinate (P3) at (-135:1.35);
+
+  % 法线与对称轴
+  \draw[dashed, thick] (O) -- (135:2.0);
+  \draw[dashed, thick] (O) -- (3.6, 0);
+
+  % 光线
+  \draw[thick, decoration={markings, mark=at position 0.5 with {\arrow{Stealth}}}, postaction={decorate}] (-2.5, 1.35) -- (P1);
+  \node[below left=-2pt, font=\small] at (-1.5, 1.05) {入射光线};
+  \draw[thick, decoration={markings, mark=at position 0.5 with {\arrow{Stealth}}}, postaction={decorate}] (P1) -- (P2);
+  \draw[thick, decoration={markings, mark=at position 0.5 with {\arrow{Stealth}}}, postaction={decorate}] (P2) -- (P3);
+  \draw[->, thick] (P3) -- (-2.5, -1.35);
+  \node[below right=-2pt, font=\small] at (-2.4, -1.4) {出射光线};
+
+  % 延长线交于轴上
+  \draw[dashed, thick] (P1) -- (3.6, -0.32);
+  \draw[dashed, thick] (P3) -- (3.6, 0.32);
+
+  % 角度标注
+  \draw (P1) ++(135:0.45) arc (135:166:0.45);
+  \node[font=\small] at (-1.35, 1.32) {$\theta$};
+  \draw (P1) ++(-45:0.45) arc (-45:-23:0.45);
+  \node[font=\small] at (-0.42, 0.55) {$\theta'$};
+  \draw (P2) ++(180:0.45) arc (180:157:0.45);
+  \node[font=\small] at (0.65, 0.16) {$\theta'$};
+  \node[font=\small] at (2.15, 0.16) {$\alpha$};
+  \node[font=\small] at (2.8, -0.25) {$\delta$};
+\end{tikzpicture}\\[4pt]
+\textit{光图 1.3.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题4 ---
+\textbf{【题4】}1. 设温度计由圆柱形玻璃管做成，内、外直径分别为 $2r = 1\,\mathrm{mm}$ 和 $2R = 3\,\mathrm{mm}$，玻璃折射率 $n_1 = 1.5$，空气折射率 $n_2 = 1$。试问：当从侧面近处观察时，内直径的表观尺寸是多少？
+
+2. 某温度计的外直径和玻璃的折射率都与上述温度计相同，但内直径 $2r = 0.1\,\mathrm{mm}$。将此温度计垂直悬挂于盛水玻璃烧杯的中心位置，水的折射率为 $n'_1 = 4/3$。试问：当从烧杯外远处观察时，温度计内、外直径的表观尺寸各是多少？
+\vfill
+\newpage
+
+% --- 题5 ---
+\textbf{【题5】}如光图 1.5.1 所示，两平面反射镜 $A$ 和 $B$ 斜交，交棱为 $O$，两镜夹角为 $\theta$，两反射镜的反射面相对。而两反射镜之间有一物点 $P$，从 $P$ 点向交棱作垂线 $OP$，$OP$ 与两镜的夹角分别为 $\alpha$ 和 $\beta$，观察者位于 $A$ 和 $B$ 两镜之间。试问：
+
+1. 一般情形下最多能观察到多少个反射像？
+
+2. 当 $\theta = \pi/5$，$\theta = \pi/3$ 和 $\theta = \pi/2$ 时，能观察到几个反射像？各位于何处？
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=1.0]
+  \coordinate (O) at (0,0);
+  \draw[thick] (O) -- (4.0, 0) node[right] {$A$};
+  \draw[thick] (O) -- (28:3.6) node[above right] {$B$};
+  \foreach \x in {0.1, 0.3, ..., 3.9} {
+    \draw (\x, 0) -- (\x-0.1, -0.14);
+  }
+  \foreach \r in {0.1, 0.3, ..., 3.5} {
+    \draw (28:\r) -- ++(118:0.14);
+  }
+  \node[below left] at (O) {$O$};
+
+  \draw[dashed, thick] (O) -- (12:2.6);
+  \fill (12:2.6) circle (0.045) node[above right=-2pt] {$P$};
+
+  \draw (0.95, 0) arc (0:28:0.95);
+  \node[font=\small] at (1.15, 0.28) {$\theta$};
+  \draw (1.6, 0) arc (0:12:1.6);
+  \node[font=\small] at (1.85, 0.16) {$\alpha$};
+  \draw (1.5, 0) ++(12:0) arc (12:28:1.5);
+  \node[font=\small] at (1.72, 0.56) {$\beta$};
+\end{tikzpicture}\\[4pt]
+\textit{光图 1.5.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题6 ---
+\textbf{【题6】}如光图 1.6.1 所示，等腰玻璃三棱镜的折射率 $n = 1.50$，顶部截去，底部浸在水中，水的折射率 $n_{\text{水}} = 1.33$，入射的平行光与底面平行。试问：
+
+1. 角 $\theta$ 至少应多大，才能使光线在棱镜底面上产生全反射？
+
+2. 透过上述棱镜观察远处的物，并使棱镜以入射光线为轴以角速度 $\omega$ 旋转，将观察到什么现象？
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  \draw[thick] (-2.2, 0) -- (-1.1, 1.35) -- (1.1, 1.35) -- (2.2, 0) -- cycle;
+  \draw[thick] (-2.9, 0) -- (2.9, 0);
+  \foreach \y in {-0.18, -0.36, -0.54, -0.72} {
+    \draw[densely dashed] (-2.85, \y) -- (2.85, \y);
+  }
+  \node at (0, 0.72) {$n$};
+  \node[fill=white, inner sep=1pt, font=\small] at (0, -0.45) {$n_{\text{水}}$};
+  \draw (-2.2, 0) ++(0:0.45) arc (0:50.8:0.45);
+  \node[font=\small] at (-1.55, 0.25) {$\theta$};
+\end{tikzpicture}\\[4pt]
+\textit{光图 1.6.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题7 ---
+\textbf{【题7】}已知飞机场跑道上空空气的折射率随高度 $y$ 变化的规律为
+\[
+n = n_0(1 + \alpha y)
+\]
+式中：$\alpha = 1.5\times 10^{-6}\,\mathrm{m^{-1}}$；$n_0$ 为地面处空气的折射率。某人站在跑道上观看远处的跑道，他的眼睛离地面的高度为 $h = 1.7\,\mathrm{m}$。试求该人能看到的跑道的长度 $d$。
+\vfill
+\newpage
+
+% --- 题8 ---
+\textbf{【题8】}如光图 1.8.1 所示，平板玻璃的折射率 $n$ 随 $x$ 变化的规律为
+\[
+n(x) = \frac{n_0}{1 - \frac{x}{r}}
+\]
+式中：$n_0 = 1.2$；$r = 13\,\mathrm{cm}$。光线从 $x = 0$ 处沿 $y$ 轴入射，经平板玻璃后从 $A$ 点以 $\alpha = 30^\circ$ 角射出。试求：
+
+1. 光线在平板玻璃中的轨迹；
+
+2. $A$ 点处平板的折射率；
+
+3. 平板的厚度 $d$。
+
+【本题是 1974 年第 7 届 IPhO（国际中学生物理奥林匹克竞赛）试题。】
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  \draw[->, thick] (0,0) -- (3.6,0) node[right] {$x$};
+  \draw[->, thick] (0,0) -- (0,2.8) node[left] {$y$};
+  \node[below left] at (0,0) {$O$};
+
+  \draw[thick] (0, 2.2) -- (2.5, 2.2) -- (2.5, 0);
+  \draw[thick] (0,0) .. controls (0.05, 1.1) and (0.4, 1.8) .. (0.9, 2.2);
+  \draw[->, thick] (0.9, 2.2) -- (1.38, 2.95);
+  \draw[dashed, thick] (0.9, 1.55) -- (0.9, 2.95);
+  \draw (0.9, 2.2) ++(90:0.45) arc (90:57:0.45);
+  \node[font=\small] at (1.06, 2.8) {$\alpha$};
+  \node[below right=-1pt, font=\small] at (0.92, 2.2) {$A$};
+  \node at (1.45, 1.1) {$n(x)$};
+
+  \draw (-0.1, 2.2) -- (-0.75, 2.2);
+  \draw (-0.1, 0) -- (-0.75, 0);
+  \draw[<->] (-0.5, 0) -- (-0.5, 2.2) node[midway, fill=white, inner sep=2pt] {$d$};
+
+  \draw[->, thick] (0, -0.85) -- (0, -0.15);
+  \node[below, font=\small] at (0, -0.85) {入射光};
+\end{tikzpicture}\\[4pt]
+\textit{光图 1.8.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题9 ---
+\textbf{【题9】}白天沙漠上空的气温随高度 $y$ 增加而递减，下层空气温度较高，密度和折射率较小，上层空气则相反。这种折射率的不均匀分布造成了所谓海市蜃楼的光学现象。比较符合实际的折射率随高度变化的规律为
+\[
+n^2(y) = n_0^2 + n_p^2(1 - e^{-ay})
+\]
+式中：$n_0$ 为 $y = 0$ 处的折射率；$n_p$ 和 $a$ 是两个常数，由温度分布确定。
+
+今在 $x = 0, y = H$（$x$ 为水平轴）处有一物点，考虑该物点发出的某条与地面法线夹角为 $\theta_1$ 的光线。试求该光线在空气中传播的轨迹方程，作图，并由此解释海市蜃楼现象。
+\vfill
+\newpage
+
+% --- 题10 ---
+\textbf{【题10】}在湿冷的海水上空，空气折射率随高度增加而递减，由于光线向下弯曲，会出现上现蜃景。空气折射率包括一常数项和另一随高度 $y$ 变化的项，为
+\[
+n^2 = n_0^2 + n_p^2 e^{-ay}
+\]
+式中：$n_0$ 为常数；在一定的温度梯度下 $n_p$ 和 $a$ 也是常数。设物体离海平面的高度为 $y_0$。试求光线的轨迹方程，并解释上现蜃景现象。
+\vfill
+\newpage
+
+% --- 题11 ---
+\textbf{【题11】}已知光学纤维的折射率 $n$ 沿径向的分布为
+\[
+n^2 = n_0^2(1 - \alpha^2 r^2)
+\]
+式中：$n_0$ 为中心的折射率；$\alpha$ 为比 $1$ 小得多的正数。试求光线在光学纤维中传播的轨迹。
+\vfill
+\newpage
+
+% --- 题12 ---
+\textbf{【题12】}如光图 1.12.1 所示，在半径为 $r$ 的球面两侧，介质的折射率分别为 $n_1$ 和 $n_2$ ($n_1 < n_2$)，在主光轴上有一点光源 $Q$，它与球面顶点 $O$ 相距为 $s$，另一任意点 $Q'$ 与 $O$ 点相距 $s'$。试问：在傍轴条件下，从 $Q$ 点发出的光线中哪些光线能到达 $Q'$ 点？其光程是极大、极小还是稳定值？$s$ 和 $s'$ 应满足什么条件，$Q'$ 才是 $Q$ 的像点？
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  \draw[thick] (-2.0, 0) -- (4.2, 0);
+  \draw[thick] (0.55, -1.35) arc (-28:28:2.85);
+  \coordinate (O) at (-0.23, 0);
+  \coordinate (C) at (1.55, 0);
+  \coordinate (M) at (0.12, 0.72);
+  \coordinate (Q) at (-1.8, 0);
+  \coordinate (Qp) at (3.9, 0);
+
+  \draw[thick] (Q) -- (M) -- (Qp);
+  \draw[dashed, thick] (C) -- ($(C)!1.45!(M)$);
+  \draw (C) ++(180:0.45) arc (180:157:0.45);
+  \node[font=\small] at (0.95, 0.16) {$\theta$};
+
+  \node[below] at (Q) {$Q$};
+  \node[below left=-2pt] at (O) {$O$};
+  \node[below] at (0.15, 0.58) {$M$};
+  \node[below] at (C) {$C$};
+  \node[below] at (Qp) {$Q'$};
+
+  \node[above] at (0.1, 1.25) {$n_1$};
+  \node[above] at (0.75, 1.15) {$n_2$};
+
+  \draw (-1.8, -0.5) -- (-1.8, -0.95);
+  \draw (-0.23, -0.5) -- (-0.23, -1.45);
+  \draw (1.55, -0.5) -- (1.55, -0.95);
+  \draw (3.9, -0.5) -- (3.9, -1.45);
+
+  \draw[<->] (-1.8, -0.72) -- (-0.23, -0.72) node[midway, fill=white, inner sep=2pt, font=\small] {$s$};
+  \draw[<->] (-0.23, -0.72) -- (1.55, -0.72) node[midway, fill=white, inner sep=2pt, font=\small] {$r$};
+  \draw[<->] (-0.23, -1.25) -- (3.9, -1.25) node[midway, fill=white, inner sep=2pt, font=\small] {$s'$};
+\end{tikzpicture}\\[4pt]
+\textit{光图 1.12.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题13 ---
+\textbf{【题13】}如光图 1.13.1 所示，一平凸透镜的折射率为 $n$，放置在空气中，透镜孔径的半径为 $R$，在透镜外主光轴上取一点 $F$，$OF = f$。当平行光沿主光轴入射时，为使所有光线都会聚在 $F$ 点，试问：透镜凸面应取什么形状？透镜顶点 $A$ 点与 $O$ 点相距多少？对透镜的孔径 $R$ 有何限制？
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  \draw[->, thick] (-0.3, 0) -- (3.8, 0) node[below] {$x$};
+  \draw[->, thick] (0, -1.6) -- (0, 2.0) node[left] {$y$};
+  \node[below left] at (0,0) {$O$};
+
+  % 凸面弧线
+  \draw[thick] (0, 1.4) .. controls (1.1, 0.85) and (1.1, -0.85) .. (0, -1.4);
+  \node[above left=-2pt] at (0, 1.4) {$B$};
+  \node[below right=-2pt] at (0.83, 0) {$A$};
+  \node at (0.4, -0.6) {$n$};
+
+  \coordinate (F) at (3.2, 0);
+  \node[below] at (F) {$F$};
+  \draw[dashed, thick] (0, 1.4) -- (F);
+
+  % 光线
+  \foreach \y in {1.15, 0.0, -0.55, -1.15} {
+    \draw[->, thick] (-1.6, \y) -- (-0.4, \y);
+  }
+  \draw[thick] (-1.6, 0.52) -- (0.72, 0.52);
+  \draw[thick, decoration={markings, mark=at position 0.5 with {\arrow{Stealth}}}, postaction={decorate}] (0.72, 0.52) -- (F);
+  \node[above left=-2pt] at (0, 0.52) {$N$};
+  \node[above right=-2pt, font=\small] at (0.72, 0.52) {$M(x,y)$};
+
+  % R 与 f 标注
+  \draw (-0.3, 1.4) -- (-0.9, 1.4);
+  \draw (-0.3, 0) -- (-0.9, 0);
+  \draw[<->] (-0.65, 0) -- (-0.65, 1.4) node[midway, fill=white, inner sep=1pt, font=\small] {$R$};
+
+  \draw (3.2, -1.2) -- (3.2, -1.7);
+  \draw[<->] (0, -1.5) -- (3.2, -1.5) node[midway, fill=white, inner sep=2pt, font=\small] {$f$};
+\end{tikzpicture}\\[4pt]
+\textit{光图 1.13.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题14 ---
+\textbf{【题14】}大气折射率 $n$ 与空气的密度有关，假设 $n - 1$ 与密度 $\rho$ 成正比。由于大气密度遵从玻尔兹曼分布律，大气折射率将随高度的增加而递减，使得光线在大气中弯曲传播。为使光线能沿着地球表面的圆弧线弯曲传播，试问：地表的空气密度应是实际密度的多少倍？设大气层是等温的，温度 $T = 300\,\mathrm{K}$。地表空气的实测折射率为 $n_0 = 1.0003$，空气的平均分子量 $\mu = 29$，地球半径 $r_0 = 6400\times 10^3\,\mathrm{m}$。
+\vfill
+\newpage
+
+% --- 题15 ---
+\textbf{【题15】}球面透镜一般只对傍轴光线才能近似地成像。对于如光图 1.15.1 所示的弯月形透镜，当物点位于主光轴上的特殊点时，即使是非傍轴光线，经透镜折射后的出射光线均能交于同一点，即能理想成像。
+
+如光图 1.15.1 所示的弯月形透镜，透镜折射率为 $n$，放置在空气中，它的两个球面 $\Sigma_1$ 和 $\Sigma_2$ 的球心分别为 $C_1$ 和 $C_2$，球面 $\Sigma_2$ 的半径为 $R_2$。已知 $C_1C_2 = R_2/n$，物点 $Q$ 位于 $C_1$ 点。试证明从 $Q$ 点发出的任何光线（包括非傍轴光线）经透镜折射后，出射光线都能相交于同一像点 $Q'$。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  \draw[thick] (-3.2, 0) -- (4.2, 0);
+  \coordinate (Qp) at (-2.7, 0);
+  \coordinate (C1) at (-1.5, 0);
+  \coordinate (C2) at (0.6, 0);
+
+  % 弯月形透镜 (左面以C1为圆心半径3.45, 右面以C2为圆心半径1.75)
+  \draw[thick] (1.95, 1.08) arc (24:-24:2.65);
+  \draw[thick] (1.95, 1.08) .. controls (2.5, 0.4) and (2.5, -0.4) .. (1.95, -1.08);
+  \node[below] at (Qp) {$Q'$};
+  \node[below] at (C1) {$C_1(Q)$};
+  \node[below] at (C2) {$C_2$};
+  \node[below] at (2.25, -0.1) {$n$};
+  \node[below left] at (2.05, -0.75) {$\Sigma_1$};
+  \node[below right] at (2.4, -0.75) {$\Sigma_2$};
+
+  % 光线
+  \coordinate (M) at (2.34, 0.58);
+  \draw[thick, decoration={markings, mark=at position 0.5 with {\arrow{Stealth}}}, postaction={decorate}] (C1) -- (M);
+  \draw[->, thick] (M) -- (4.0, 0.72);
+  \draw[dashed, thick] (Qp) -- (M);
+  \draw[dashed, thick] (C2) -- ($(C2)!1.55!(M)$);
+  \node[below right=-2pt, font=\small] at (M) {$M$};
+
+  % 角度标注
+  \draw (C1) ++(0:1.1) arc (0:8.6:1.1);
+  \node[font=\small] at (-0.25, 0.14) {$\varphi$};
+  \draw (Qp) ++(0:0.9) arc (0:6.6:0.9);
+  \node[font=\small] at (-1.95, 0.25) {$\varphi'$};
+  \draw (C2) ++(0:0.85) arc (0:18.4:0.85);
+  \node[font=\small] at (1.25, 0.18) {$i$};
+  \node[font=\small] at (3.25, 0.78) {$r$};
+
+  % R2 标注
+  \draw (0.6, -1.25) -- (0.6, -1.75);
+  \draw (2.35, -1.25) -- (2.35, -1.75);
+  \draw[<->] (0.6, -1.52) -- (2.35, -1.52) node[midway, fill=white, inner sep=2pt, font=\small] {$R_2$};
+\end{tikzpicture}\\[4pt]
+\textit{光图 1.15.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题16 ---
+\textbf{【题16】}如光图 1.16.1 所示，薄壁球形玻璃鱼缸的半径为 $R$，所盛水的折射率 $n = 4/3$。鱼缸左侧与轴线垂直的平面反射镜离球心的距离为 $3R$。一条位于左球面顶点处的小鱼沿缸壁以速度 $v$ 游动。从鱼缸右侧观察鱼的直接像与反射像（先经平面镜反射，再经鱼缸所成的像）。试求两像之间的相对速度。
+
+【本题是 1971 年第 5 届 IPhO（国际中学生物理奥林匹克竞赛）试题。】
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  % 平面镜
+  \draw[thick] (-2.6, -1.0) -- (-2.6, 1.3);
+  \foreach \y in {-0.9, -0.7, ..., 1.2} {
+    \draw (-2.6, \y) -- (-2.75, \y-0.12);
+  }
+  % 主轴
+  \draw[thick] (-2.6, 0) -- (3.2, 0);
+
+  % 球形鱼缸
+  \draw[thick] (0.5, 0.75) arc (130:230:0.98);
+  \draw[thick] (1.65, 0.75) arc (50:-50:0.98);
+  \draw[thick] (0.5, 0.75) -- (0.4, 0.92);
+  \draw[thick] (1.65, 0.75) -- (1.75, 0.92);
+  \draw[thick] (0.48, 0.58) -- (1.67, 0.58);
+  \draw[thick] (0.5, -0.75) -- (1.65, -0.75);
+  \node at (1.35, -0.45) {$n$};
+
+  % 尺寸标注 R, 3R
+  \draw (0.12, -0.8) -- (0.12, -1.25);
+  \draw (1.08, -0.8) -- (1.08, -1.75);
+  \draw (-2.6, -1.1) -- (-2.6, -1.75);
+  \draw[<->] (0.12, -1.05) -- (1.08, -1.05) node[midway, fill=white, inner sep=1pt, font=\small] {$R$};
+  \draw[<->] (-2.6, -1.55) -- (1.08, -1.55) node[midway, fill=white, inner sep=2pt, font=\small] {$3R$};
+
+  % 右侧眼睛示意
+  \draw[thick] (3.65, 0.16) -- (3.4, 0) -- (3.65, -0.16);
+  \draw[thick] (3.58, 0.11) .. controls (3.5, 0) .. (3.58, -0.11);
+  \fill (3.52, 0) circle (0.04);
+\end{tikzpicture}\\[4pt]
+\textit{光图 1.16.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题17 ---
+\textbf{【题17】}如光图 1.17.1 所示，有一半径 $R = 0.128\,\mathrm{m}$ 的玻璃半球，在其主光轴上放一长 $l = 0.20\,\mathrm{m}$ 的条形物 $A_1A_2$。在 $E$ 点附近可同时观察到 $A_1A_2$ 的两个像，它们分别是经玻璃半球的平面和凹球面反射而得。并且，当条形物的 $A_2$ 端与半球平面相距 $0.020\,\mathrm{m}$ 时，两个像恰好连接在一起。试求玻璃半球的折射率 $n$。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  \draw[thick] (-3.2, 0) -- (2.8, 0);
+  \draw[thick] (0, -1.6) -- (0, 1.6) arc (90:-90:1.6);
+  \draw[ultra thick] (-2.2, 0) -- (-1.1, 0);
+  \node[below] at (-2.2, 0) {$A_1$};
+  \node[below] at (-1.1, 0) {$A_2$};
+  \node[below left] at (0, 0) {$O$};
+  \node[left] at (-3.2, 0) {$E$};
+  \node at (0.65, 0.75) {$n$};
+  \node[right] at (0.05, -0.65) {$R$};
+\end{tikzpicture}\\[4pt]
+\textit{光图 1.17.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题18 ---
+\textbf{【题18】}如光图 1.18.1 所示，已知杯高 $h_0 = 15\,\mathrm{cm}$，在杯底放一钱币，其直径 $D = 1.5\,\mathrm{cm}$，杯口放一薄凸透镜，它在空气中的焦距 $f = 10\,\mathrm{cm}$，杯中盛水，高度为 $h$，水的折射率 $n = 4/3$。试求：在傍轴条件下，当 $h = 0.8h_0$ 时，钱币的像的位置和大小。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  \draw[thick] (-1.3, 2.2) -- (-1.3, 0) -- (1.3, 0) -- (1.3, 2.2);
+  % 凸透镜
+  \draw[thick] (-1.3, 2.2) .. controls (-0.4, 2.48) and (0.4, 2.48) .. (1.3, 2.2);
+  \draw[thick] (-1.3, 2.2) .. controls (-0.4, 1.92) and (0.4, 1.92) .. (1.3, 2.2);
+  % 水面
+  \draw[thick] (-1.3, 1.45) -- (1.3, 1.45);
+  % 中轴线
+  \draw[dashed, thick] (0, 0) -- (0, 2.8);
+  % 钱币
+  \draw[ultra thick] (-0.45, 0) -- (0.45, 0);
+
+  % 光线
+  \draw[thick, decoration={markings, mark=at position 0.5 with {\arrow{Stealth}}}, postaction={decorate}] (0, 0) -- (-0.55, 1.45);
+  \draw[thick, decoration={markings, mark=at position 0.6 with {\arrow{Stealth}}}, postaction={decorate}] (-0.55, 1.45) -- (-0.95, 2.09);
+  \draw[dashed, thick] (-0.55, 1.45) -- (0, 0.58);
+  \draw[dashed, thick] (-0.55, 0.75) -- (-0.55, 2.05);
+
+  \node[above right=-1pt, font=\small] at (-0.55, 1.45) {$B$};
+  \node[above right=-1pt, font=\small] at (0, 1.45) {$A$};
+  \node[font=\small] at (-0.3, 0.9) {$\theta_i$};
+  \node[font=\small] at (-0.75, 1.8) {$\theta_r$};
+
+  % h' 标注
+  \draw (0.15, 0.58) -- (0.65, 0.58);
+  \draw[<->] (0.45, 0.58) -- (0.45, 1.45) node[midway, right, font=\small] {$h'$};
+
+  % h, h0, D 标注
+  \draw (-1.4, 1.45) -- (-1.95, 1.45);
+  \draw (-1.4, 0) -- (-1.95, 0);
+  \draw[<->] (-1.7, 0) -- (-1.7, 1.45) node[midway, fill=white, inner sep=1pt, font=\small] {$h$};
+
+  \draw (1.4, 2.2) -- (1.95, 2.2);
+  \draw (1.4, 0) -- (1.95, 0);
+  \draw[<->] (1.7, 0) -- (1.7, 2.2) node[midway, fill=white, inner sep=1pt, font=\small] {$h_0$};
+
+  \draw (-0.45, -0.1) -- (-0.45, -0.6);
+  \draw (0.45, -0.1) -- (0.45, -0.6);
+  \draw[<->] (-0.45, -0.38) -- (0.45, -0.38) node[midway, below=1pt, font=\small] {$D$};
+\end{tikzpicture}\\[4pt]
+\textit{光图 1.18.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题19 ---
+\textbf{【题19】}如光图 1.19.1 所示，已知正的薄透镜的焦距为 $f = 10\,\mathrm{cm}$，在透镜后与它相距 $d = 10\,\mathrm{cm}$ 处垂直主光轴放置一平面反射镜。物在透镜前方，物距 $s_1$ 分别为 $15\,\mathrm{cm}$ 和 $40\,\mathrm{cm}$。试求：在傍轴条件下最后像的位置。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  \draw[thick] (-2.8, 0) -- (3.8, 0);
+  % 凸透镜
+  \draw[thick] (0, -1.2) -- (0, 1.2);
+  \draw[thick] (-0.12, 1.0) -- (0, 1.2) -- (0.12, 1.0);
+  \draw[thick] (-0.12, -1.0) -- (0, -1.2) -- (0.12, -1.0);
+
+  % 平面镜
+  \draw[thick] (1.2, -1.1) -- (1.2, 1.1);
+  \foreach \y in {-1.0, -0.8, ..., 1.0} {
+    \draw (1.2, \y) -- (1.35, \y+0.12);
+  }
+
+  \coordinate (Q) at (-2.0, 0);
+  \coordinate (Q2) at (-1.5, 0);
+  \coordinate (Q2p) at (-0.45, 0);
+  \coordinate (Q1p) at (3.2, 0);
+
+  \draw[thick, decoration={markings, mark=at position 0.5 with {\arrow{Stealth}}}, postaction={decorate}] (Q) -- (0, 0.72);
+  \draw[thick, decoration={markings, mark=at position 0.5 with {\arrow{Stealth}}}, postaction={decorate}] (0, 0.72) -- (1.2, 0.45);
+  \draw[dashed, thick] (1.2, 0.45) -- (Q1p);
+  \draw[thick, decoration={markings, mark=at position 0.5 with {\arrow{Stealth}}}, postaction={decorate}] (1.2, 0.45) -- (0, 0.25);
+  \draw[dashed, thick] (0, 0.25) -- (Q2);
+  \draw[thick, decoration={markings, mark=at position 0.5 with {\arrow{Stealth}}}, postaction={decorate}] (0, 0.25) -- (Q2p);
+
+  \node[below] at (Q) {$Q$};
+  \node[below] at (Q2) {$Q_2$};
+  \node[below] at (Q2p) {$Q'_2$};
+  \node[below] at (Q1p) {$Q'_1$};
+
+  \draw (0, -0.35) -- (0, -1.45);
+  \draw (1.2, -0.35) -- (1.2, -0.95);
+  \draw (3.2, -0.35) -- (3.2, -1.45);
+  \draw[<->] (0, -0.78) -- (1.2, -0.78) node[midway, above, font=\small] {$d$};
+  \draw[<->] (1.2, -0.78) -- (3.2, -0.78) node[midway, above, font=\small] {$s'_1 - d$};
+  \draw[<->] (0, -1.28) -- (3.2, -1.28) node[midway, above, font=\small] {$s'_1$};
+  \draw[<->] (-2.0, -1.28) -- (0, -1.28) node[midway, above, font=\small] {$s_1$};
+  \draw[<->] (-1.5, -0.52) -- (0, -0.52) node[midway, below, font=\small] {$-s_2$};
+\end{tikzpicture}\\[4pt]
+\textit{光图 1.19.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题20 ---
+\textbf{【题20】}如光图 1.20.1 所示，$L_1$ 和 $L_2$ 分别为薄凸透镜和薄凹透镜，前面放一小物，移动屏幕到 $L_2$ 后 $20\,\mathrm{cm}$ 处，即 $M_1$ 处接收到像。现将薄凹透镜 $L_2$ 撤去，将屏幕移动 $5\,\mathrm{cm}$ 至 $M_2$ 处，重新接收到像。试求薄凹透镜 $L_2$ 的焦距 $f_2$。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  \draw[thick] (-2.2, 0) -- (4.2, 0);
+  \draw[->, thick] (-1.7, 0) -- (-1.7, 0.55) node[left, font=\small] {物};
+
+  % L1 凸透镜
+  \draw[thick] (-0.8, -1.1) -- (-0.8, 1.1);
+  \draw[thick] (-0.92, 0.9) -- (-0.8, 1.1) -- (-0.68, 0.9);
+  \draw[thick] (-0.92, -0.9) -- (-0.8, -1.1) -- (-0.68, -0.9);
+  \node[below] at (-0.8, -1.15) {$L_1$};
+
+  % L2 凹透镜
+  \draw[thick] (0.3, -1.0) -- (0.3, 1.0);
+  \draw[thick] (0.18, 1.2) -- (0.3, 1.0) -- (0.42, 1.2);
+  \draw[thick] (0.18, -1.2) -- (0.3, -1.0) -- (0.42, -1.2);
+  \node[below] at (0.3, -1.15) {$L_2$};
+
+  % 屏幕 M2, M1
+  \draw[thick] (2.6, -1.1) -- (2.6, 1.1);
+  \node[below] at (2.6, -1.15) {$M_2$};
+  \draw[thick] (3.4, -1.1) -- (3.4, 1.1);
+  \node[below] at (3.4, -1.15) {$M_1$};
+
+  \draw (-0.8, -1.35) -- (-0.8, -1.85);
+  \draw (0.3, -1.35) -- (0.3, -1.85);
+  \draw (3.4, -1.35) -- (3.4, -1.85);
+  \draw[<->] (-0.8, -1.65) -- (0.3, -1.65) node[midway, fill=white, inner sep=2pt, font=\small] {$l$};
+  \draw[<->] (0.3, -1.65) -- (3.4, -1.65) node[midway, fill=white, inner sep=2pt, font=\small] {$20\,\mathrm{cm}$};
+  \draw[<->] (2.6, -0.45) -- (3.4, -0.45) node[midway, above, font=\small] {$5\,\mathrm{cm}$};
+\end{tikzpicture}\\[4pt]
+\textit{光图 1.20.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题21 ---
+\textbf{【题21】}如光图 1.21.1 所示是由一个棱镜和两个薄透镜组成的光学系统。棱镜是等腰直角棱镜，腰长 $d = 6\,\mathrm{cm}$，折射率 $n = 1.5$。物高 $y = 1\,\mathrm{cm}$，先经棱镜斜面反射，再入射到由 $L_1$ 和 $L_2$ 组成的薄透镜系统，两薄透镜的焦距分别为 $f_1 = 20\,\mathrm{cm}$ 和 $f_2 = -10\,\mathrm{cm}$，它们的间距为 $5\,\mathrm{cm}$，$L_1$ 与直角棱镜的距离为 $10\,\mathrm{cm}$。试求最后像的位置、虚实和正倒。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  % 等腰直角棱镜
+  \draw[thick] (-1.6, 0.7) -- (0, 0.7) -- (0, -0.9) -- cycle;
+  \draw[thick] (-0.15, 0.7) -- (-0.15, 0.55) -- (0, 0.55);
+  \draw (-1.2, 0.7) arc (0:-45:0.4);
+  \node[font=\footnotesize] at (-0.95, 0.5) {$45^\circ$};
+  \draw (0, -0.5) arc (90:135:0.4);
+  \node[font=\footnotesize] at (-0.25, -0.35) {$45^\circ$};
+  \node[font=\small] at (-0.25, 0.25) {$n$};
+
+  % 光轴与物
+  \draw[->, thick] (-0.8, 2.0) -- (-0.35, 2.0) node[right, font=\small] {$y = 1\,\mathrm{cm}$};
+  \draw[thick] (-0.8, 2.2) -- (-0.8, -0.1) -- (4.2, -0.1);
+  \draw[dashed] (-0.8, -0.1) -- (-0.35, 0.35);
+  \draw (-0.8, 0.22) arc (90:45:0.32);
+  \node[font=\footnotesize] at (-0.65, 0.42) {$\theta_i$};
+
+  % L1, L2
+  \draw[thick] (2.4, -1.0) -- (2.4, 0.8);
+  \draw[thick] (2.3, 0.62) -- (2.4, 0.8) -- (2.5, 0.62);
+  \draw[thick] (2.3, -0.82) -- (2.4, -1.0) -- (2.5, -0.82);
+  \node[above] at (2.4, 0.82) {$L_1$};
+
+  \draw[thick] (3.8, -0.9) -- (3.8, 0.7);
+  \draw[thick] (3.7, 0.88) -- (3.8, 0.7) -- (3.9, 0.88);
+  \draw[thick] (3.7, -1.08) -- (3.8, -0.9) -- (3.9, -1.08);
+  \node[above] at (3.8, 0.85) {$L_2$};
+
+  % 尺寸标注
+  \draw (-1.65, 2.0) -- (-2.15, 2.0);
+  \draw (-1.65, 0.7) -- (-2.15, 0.7);
+  \draw (-1.65, -0.9) -- (-2.15, -0.9);
+  \draw[<->] (-1.9, 0.7) -- (-1.9, 2.0) node[midway, fill=white, inner sep=1pt, font=\small] {$6\,\mathrm{cm}$};
+  \draw[<->] (-1.9, -0.9) -- (-1.9, 0.7) node[midway, fill=white, inner sep=1pt, font=\small] {$d=6\,\mathrm{cm}$};
+
+  \draw (0, -1.05) -- (0, -1.55);
+  \draw (2.4, -1.05) -- (2.4, -1.55);
+  \draw (3.8, -1.05) -- (3.8, -1.55);
+  \draw[<->] (0, -1.35) -- (2.4, -1.35) node[midway, fill=white, inner sep=2pt, font=\small] {$10\,\mathrm{cm}$};
+  \draw[<->] (2.4, -1.35) -- (3.8, -1.35) node[midway, fill=white, inner sep=2pt, font=\small] {$5\,\mathrm{cm}$};
+\end{tikzpicture}\\[4pt]
+\textit{光图 1.21.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题22 ---
+\textbf{【题22】}如光图 1.22.1 所示，双凸薄透镜两个球面的曲率半径相同，平放在平面反射镜上，其间充满了水，水的折射率为 $n_w$，试导出测定透镜折射率的公式，并简述测量方法。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  % 平面镜
+  \draw[thick] (-2.3, -0.35) rectangle (2.3, -0.1);
+  % 水面虚线
+  \foreach \y in {-0.02, 0.08, 0.18, 0.28} {
+    \draw[densely dashed] (-2.25, \y) -- (2.25, \y);
+  }
+  % 双凸透镜
+  \draw[thick, fill=white] (-1.7, 0.32) .. controls (-0.7, 0.85) and (0.7, 0.85) .. (1.7, 0.32)
+    .. controls (0.7, -0.22) and (-0.7, -0.22) .. (-1.7, 0.32);
+  \node at (0.95, 0.32) {$n$};
+\end{tikzpicture}\\[4pt]
+\textit{光图 1.22.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题23 ---
+\textbf{【题23】}如光图 1.23.1 所示，两个完全相同的球面薄表壳玻璃合在一起，中空，其中一块涂银成为球面反射镜。屏上小孔 $Q$ 为点光源，它发出的光经反射后成像于 $Q'$ 点。调整屏与表壳玻璃之间的距离 $L$，当 $L = 20\,\mathrm{cm}$ 时，像点 $Q'$ 正好落在屏上。然后在表壳玻璃间注满折射率 $n = 4/3$ 的水。试问，当 $L$ 为何值时，像点 $Q'$ 仍落在屏上？
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  \draw[thick] (-2.2, -1.2) -- (-2.2, 1.2);
+  \draw[thick] (-2.2, 0) -- (3.0, 0);
+
+  % 表壳玻璃
+  \draw[thick] (0.85, 1.0) arc (145:215:1.74);
+  \draw[thick] (0.85, 1.0) arc (35:-35:1.74);
+  \foreach \ang in {35, 25, ..., -35} {
+    \draw (0.85, 1.0) ++(\ang:0) ;
+  }
+  \foreach \y in {-0.9, -0.7, ..., 0.9} {
+    \draw ({0.85 + sqrt(1.74*1.74 - \y*\y) - 1.425}, \y) -- ++(0.14, 0.08);
+  }
+
+  \coordinate (Q) at (-2.2, -0.55);
+  \coordinate (Qp) at (-2.2, 0.55);
+  \draw[thick, decoration={markings, mark=at position 0.5 with {\arrow{Stealth}}}, postaction={decorate}] (Q) -- (1.12, 0.38);
+  \draw[thick, decoration={markings, mark=at position 0.5 with {\arrow{Stealth}}}, postaction={decorate}] (1.12, 0.38) -- (Qp);
+  \draw[thick, decoration={markings, mark=at position 0.5 with {\arrow{Stealth}}}, postaction={decorate}] (Q) -- (1.12, -0.38);
+  \draw[thick, decoration={markings, mark=at position 0.5 with {\arrow{Stealth}}}, postaction={decorate}] (1.12, -0.38) -- (Qp);
+
+  \node[left] at (Q) {$Q$};
+  \node[left] at (Qp) {$Q'$};
+
+  \draw (0.55, -0.8) -- (0.55, -1.3);
+  \draw[<->] (-2.2, -1.05) -- (0.55, -1.05) node[midway, fill=white, inner sep=2pt, font=\small] {$L$};
+\end{tikzpicture}\\[4pt]
+\textit{光图 1.23.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题24 ---
+\textbf{【题24】}如光图 1.24.1 所示，一个双凸薄透镜的两个球面的曲率半径均为 $r$，透镜的折射率为 $n$，考察由透镜后表面反射所形成的实像。试问：物放于何处，可使反射像与物位于同一平面内（不考虑多重反射）？
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  \draw[thick] (-2.6, 0) -- (2.4, 0);
+  \draw[thick] (-1.5, -0.85) -- (-1.5, 0.85);
+  \draw[thick] (-1.62, 0.65) -- (-1.5, 0.85) -- (-1.38, 0.65);
+  \draw[thick] (-1.62, -0.65) -- (-1.5, -0.85) -- (-1.38, -0.65);
+  \node[above, font=\small] at (-1.5, 0.88) {物};
+  \node[below, font=\small] at (-1.5, -0.88) {像};
+
+  \draw[thick] (0.9, 1.15) arc (145:215:2.0);
+  \draw[thick] (0.9, 1.15) arc (35:-35:2.0);
+  \node at (0.9, 0.45) {$n$};
+\end{tikzpicture}\\[4pt]
+\textit{光图 1.24.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题25 ---
+\textbf{【题25】}如光图 1.25.1 所示，在薄壁玻璃水槽的外壁贴着由同种玻璃制成的平凸薄透镜，透镜在空气中的焦距为 $f_0$。已知水、玻璃、空气的折射率分别为 $n_1 = 4/3$，$n = 3/2$，$n_2 = 1$。在透镜光轴上距内壁 $s = f_0$ 处有一物点 $Q$。试求：
+
+1. 像的位置和横向放大率；
+
+2. 若将透镜贴在水槽内壁，结果如何？
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  \draw[thick] (-2.2, 1.35) -- (-2.2, -0.85) -- (2.0, -0.85) -- (2.0, 1.35);
+  \draw[thick] (-2.05, 1.35) -- (-2.05, -0.7) -- (1.85, -0.7) -- (1.85, 1.35);
+  \draw[thick] (-2.05, 1.05) -- (1.85, 1.05);
+  \foreach \y in {-0.55, -0.4, ..., 0.95} {
+    \draw[densely dashed] (-2.0, \y) -- (1.8, \y);
+  }
+
+  % 平凸透镜贴在外壁
+  \draw[thick] (2.0, 0.85) .. controls (2.4, 0.45) and (2.4, -0.15) .. (2.0, -0.55);
+  \draw[thick] (-0.2, 0.15) -- (2.75, 0.15);
+  \fill (-0.2, 0.15) circle (0.045) node[above] {$Q$};
+
+  \draw (-0.2, -1.05) -- (-0.2, -1.55);
+  \draw (1.85, -1.05) -- (1.85, -1.55);
+  \draw[<->] (-0.2, -1.3) -- (1.85, -1.3) node[midway, fill=white, inner sep=2pt] {$s$};
+\end{tikzpicture}\\[4pt]
+\textit{光图 1.25.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题26 ---
+\textbf{【题26】}已知一薄凸透镜的焦距为 $f$。设物是一个半径为 $R$ 的球面，球心在光轴上，试分析像仍为一球面的可能性及条件。
+\vfill
+\newpage
+
+% --- 题27 ---
+\textbf{【题27】}厚度为 $d$ 的厚透镜放置在空气中，对于波长分别为 $\lambda_a$ 和 $\lambda_b$ 的光，该透镜的折射率分别为 $n_a$ 和 $n_b$。试求：
+
+1. 该厚透镜主面的位置及有效焦距；
+
+2. 为使波长分别为 $\lambda_a$ 和 $\lambda_b$ 的两种光有相同的有效焦距，厚透镜两个球面的曲率半径 $r_1$ 和 $r_2$ 应满足什么关系？
+\vfill
+\newpage
+
+% --- 题28 ---
+\textbf{【题28】}玻璃球的半径为 $r = 2.00\,\mathrm{cm}$，折射率为 $n = 1.50$，放置在空气中。
+
+1. 试求焦距以及主点和焦点的位置；
+
+2. 在球面上有一小物，从另一侧观察，试求像的位置和横向放大率，并作图验证之。
+\vfill
+\newpage
+
+% --- 题29 ---
+\textbf{【题29】}如光图 1.29.1 所示，两薄透镜共轴，一为会聚透镜，其焦距为 $f_1 = 10\,\mathrm{cm}$，另一为发散透镜，其焦距为 $f_2 = -15\,\mathrm{cm}$，发散透镜位于会聚透镜后 $5\,\mathrm{cm}$ 处。一物放置在会聚透镜前方 $10\,\mathrm{cm}$ 处。
+
+试求：透镜组的焦点和主点位置，并求最后像的位置、大小、虚实和正倒。
+\vfill
+\newpage
+
+% --- 题30 ---
+\textbf{【题30】}为了说明照相机远摄镜（长焦距镜头）的工作原理，讨论以下问题：
+
+1. 在物距比焦距大得多的条件下，试证明对于一定距离外的物体，相机镜头的横向放大率与焦距成正比；
+
+2. 远摄镜由前方的会聚透镜和后方的发散透镜组成，其主要作用除成像外，还可在不改变机身大小的情况下增加焦距，以增加横向放大率。试用作图法解释增加焦距的原理；
+
+3. 已知两透镜间距 $d = 60\,\mathrm{mm}$，$f_1 = 76\,\mathrm{mm}$，$f_2 = -25\,\mathrm{mm}$。试求有效焦距。
+\vfill
+\newpage
+
+% --- 题31 ---
+\textbf{【题31】}已知照相机镜头的焦距为 $f'$，通光孔径为 $D$，物离照相机镜头的距离为 $s$，物点在感光片上形成的弥散圆直径不得大于 $l$，试导出“景深”$\Delta s$ 的公式，并分析“景深”与各量的关系。
+\vfill
+\newpage
+
+% --- 题32 ---
+\textbf{【题32】}如光图 1.32.1 所示为一简单望远镜。物镜 $L_1$ 的焦距 $f_1 = 10\,\mathrm{cm}$，孔径 $D_1 = 4\,\mathrm{cm}$；在物镜 $L_1$ 的像方焦点处放置凸透镜 $L_2$，其焦距 $f_2 = 2\,\mathrm{cm}$，孔径 $D_2 = 1.2\,\mathrm{cm}$；目镜 $L_3$ 放置在 $L_2$ 后 $2\,\mathrm{cm}$ 处，其焦距 $f_3 = 2\,\mathrm{cm}$，孔径 $D_3 = 1.2\,\mathrm{cm}$。
+
+1. 试求该望远镜出射光瞳的位置和大小；
+
+2. 试简述透镜 $L_2$ 的作用；
+
+3. 试讨论该望远镜是否与眼睛相匹配。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  \draw[thick] (-3.0, 0) -- (3.0, 0);
+
+  % L1
+  \draw[thick] (-2.1, 1.1) .. controls (-1.92, 0.4) and (-1.92, -0.4) .. (-2.1, -1.1);
+  \draw[thick] (-2.1, 1.1) .. controls (-2.28, 0.4) and (-2.28, -0.4) .. (-2.1, -1.1);
+  \node[above] at (-2.1, 1.12) {$L_1$};
+
+  % L2
+  \draw[thick] (1.3, 0.55) .. controls (1.42, 0.2) and (1.42, -0.2) .. (1.3, -0.55);
+  \draw[thick] (1.3, 0.55) .. controls (1.18, 0.2) and (1.18, -0.2) .. (1.3, -0.55);
+  \node[above] at (1.3, 0.58) {$L_2$};
+
+  % L3
+  \draw[thick] (2.4, 0.55) .. controls (2.52, 0.2) and (2.52, -0.2) .. (2.4, -0.55);
+  \draw[thick] (2.4, 0.55) .. controls (2.28, 0.2) and (2.28, -0.2) .. (2.4, -0.55);
+  \node[above] at (2.4, 0.58) {$L_3$};
+
+  % 尺寸标注
+  \draw (-2.3, 1.1) -- (-2.85, 1.1);
+  \draw (-2.3, -1.1) -- (-2.85, -1.1);
+  \draw[<->] (-2.6, -1.1) -- (-2.6, 1.1) node[midway, fill=white, inner sep=1pt, font=\small] {$D_1$};
+
+  \draw (2.6, 0.55) -- (3.15, 0.55);
+  \draw (2.6, -0.55) -- (3.15, -0.55);
+  \draw[<->] (2.9, -0.55) -- (2.9, 0.55) node[midway, right, font=\small] {$D_2, D_3$};
+
+  \draw (-2.1, -1.15) -- (-2.1, -1.65);
+  \draw (1.3, -0.65) -- (1.3, -1.65);
+  \draw (2.4, -0.65) -- (2.4, -1.65);
+  \draw[<->] (-2.1, -1.42) -- (1.3, -1.42) node[midway, fill=white, inner sep=2pt, font=\small] {$10\,\mathrm{cm}$};
+  \draw[<->] (1.3, -1.42) -- (2.4, -1.42) node[midway, fill=white, inner sep=1pt, font=\small] {$2\,\mathrm{cm}$};
+\end{tikzpicture}\\[4pt]
+\textit{光图 1.32.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题33 ---
+\textbf{【题33】}已知显微镜物镜的焦距为 $f_1 = 2\,\mathrm{mm}$，目镜的焦距为 $f_2 = 20\,\mathrm{mm}$，光学筒长 $\Delta = 153\,\mathrm{mm}$，最后像离目镜的距离为明视距离 $s_0 = 250\,\mathrm{mm}$。试求：
+
+1. 物离物镜的距离；
+
+2. 显微镜的视角放大率；
+
+3. 显微镜的焦深。
+\vfill
+\newpage
+
+% --- 题34 ---
+\textbf{【题34】}惠更斯目镜由向场镜 $L_1$ 和接目镜 $L_2$ 组合而成，$L_1$ 和 $L_2$ 的焦距 $f_1$ 和 $f_2$ 以及两透镜的间隔 $d$ 满足 $f_1 : f_2 : d = 3 : 1 : 2$。光阑 $AA$ 位于两透镜之间的正中央处。$L_1$ 和 $L_2$ 以及光阑的孔径直径依次为 $D_1$ 和 $D_2$ 以及 $D$。试问：
+
+1. 为使 $L_1$ 成为孔径光阑，$AA$ 成为视场光阑，有关孔径的大小应满足什么条件？
+
+2. 在上述条件下，计算出射光瞳的位置和大小。
+\vfill
+\newpage
+
+% --- 题35 ---
+\textbf{【题35】}试证明，在傍轴条件下，显微镜数值孔径一定时，其出射光瞳的直径与显微镜的视角放大率成反比。
+\vfill
+\newpage
+
+% --- 题36 ---
+\textbf{【题36】}已知冕牌玻璃对可见光波段的平均折射率为 $n_c = 1.499$，在 $\Delta\lambda = 170.0\,\mathrm{nm}$ 范围内的平均色散率为 $\frac{\mathrm{d}n_c}{\mathrm{d}\lambda} = -4.74\times 10^{-5}\,\mathrm{nm^{-1}}$。火石玻璃的相应数据为 $n_f = 1.610$，$\frac{\mathrm{d}n_f}{\mathrm{d}\lambda} = -9.76\times 10^{-5}\,\mathrm{nm^{-1}}$。今用这两种玻璃制成透镜，胶合起来做成消色差透镜。试证明：
+
+1. 两种透镜的焦距必须满足
+\[
+\frac{\Delta_c}{f_c} + \frac{\Delta_f}{f_f} = 0
+\]
+式中：$f_c$ 为冕牌玻璃透镜的焦距；$f_f$ 为火石玻璃透镜的焦距；$\Delta$ 为
+\[
+\Delta = \frac{1}{n - 1}\frac{\mathrm{d}n}{\mathrm{d}\lambda}\Delta\lambda
+\]
+即
+\[
+\Delta_c = \frac{1}{n_c - 1}\frac{\mathrm{d}n_c}{\mathrm{d}\lambda}\Delta\lambda,\qquad \Delta_f = \frac{1}{n_f - 1}\frac{\mathrm{d}n_f}{\mathrm{d}\lambda}\Delta\lambda
+\]
+
+2. 只有用冕牌玻璃做成会聚透镜，用火石玻璃做成发散透镜，才有可能得到会聚的消色差镜头。
+\vfill
+\newpage
+
+% --- 题37 ---
+\textbf{【题37】}两个分离的薄透镜组合成透镜组，它们的焦距分别为 $f_1$ 和 $f_2$，在所使用的光波波段内的平均折射率分别为 $n_1$ 和 $n_2$，平均色散率分别为 $D_1$ 和 $D_2$。试问：为使透镜组具有最小的色差，两透镜的间隔应为多大？
+\vfill
+\newpage
+
+% --- 题38 ---
+\textbf{【题38】}用两个薄会聚透镜组装成一架简易开普勒望远镜，要求该望远镜能分辨 $100\,\mathrm{m}$ 远物面上 $1\,\mathrm{mm}$ 间隔的两条刻线。已知镜筒长度（两薄透镜之间的距离）为 $62\,\mathrm{cm}$，人眼的最小分辨角为 $3\times 10^{-4}\,\mathrm{rad}$。试问：
+
+1. 物镜直径应选多大？
+
+2. 物镜和目镜的焦距各为多少？
+
+3. 当目镜直径选用 $2\,\mathrm{cm}$ 时，望远镜的视场角是多少？
+\vfill
+\newpage
+
+% --- 题39 ---
+\textbf{【题39】}均匀发光圆盘的半径为 $R$，亮度为 $B$。试计算其中垂轴上与盘心相距为 $z$、与轴垂直的面上的照度，设圆盘为朗伯体。
+\vfill
+\newpage
+
+% --- 题40 ---
+\textbf{【题40】}透镜主光轴上一发光小物的亮度为 $B$，透镜物方折射率为 $n$，像方折射率为 $n'$，透镜的透光系数（出射光通量与入射光通量之比）为 $k$。试求像的亮度。设发光小物为朗伯体。
+\vfill
+\newpage
+
+% --- 题41 ---
+\textbf{【题41】}试证明，用照相机拍摄远物时，感光片上像的照度与物的远近基本无关，而与镜头的相对孔径的平方成正比。
+\vfill
+\newpage
+
+% --- 题42 ---
+\textbf{【题42】}正入射的太阳光照射到一屏幕上，另用一半径为 $r$、焦距为 $f$ 的透镜将太阳光聚焦在屏幕上。试求：上述两种情形下的照度之比。又，对于一定的 $r$，试问：$f$ 为何值时，两种情形的照度相等？设太阳为朗伯体，观察太阳的视角为 $0.01\,\mathrm{rad}$。设透镜的透光系数为 $1$。
+\vfill
+\newpage

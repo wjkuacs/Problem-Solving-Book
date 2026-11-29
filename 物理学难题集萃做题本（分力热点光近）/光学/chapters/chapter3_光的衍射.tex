@@ -1,0 +1,554 @@
+% 光的衍射 (共22题)
+
+% --- 题1 ---
+\textbf{【题1】}如光图 3.1.1 所示，波长 $\lambda = 500\,\mathrm{nm}$ 的单色点光源 $S$ 与光阑的距离 $R_0 = 1\,\mathrm{m}$，光阑上有一个通光的圆环，内半径 $a_1 = 0.5\,\mathrm{mm}$，外半径 $a_2 = 1\,\mathrm{mm}$，光轴上 $P$ 点与光阑的距离 $r_0 = 1\,\mathrm{m}$。试求 $P$ 点的光强与没有光阑时 $P$ 点的光强之比。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  % 倾斜遮光板
+  \path[pattern=north east lines] (-0.9, -1.6) -- (0.9, -0.7) -- (0.9, 1.8) -- (-0.9, 0.9) -- cycle;
+  \draw[thick] (-0.9, -1.6) -- (0.9, -0.7) -- (0.9, 1.8) -- (-0.9, 0.9) -- cycle;
+
+  % 通光圆环 (白底填充再在中心加阴影圆)
+  \fill[white] (0, 0.1) ellipse (0.58 and 0.82);
+  \draw[thick] (0, 0.1) ellipse (0.58 and 0.82);
+  \fill[pattern=north east lines, fill=white] (0, 0.1) ellipse (0.35 and 0.5);
+  \draw[thick] (0, 0.1) ellipse (0.35 and 0.5);
+
+  % 光轴 S - O - P
+  \fill (-2.8, 0.75) circle (0.045) node[below] {$S$};
+  \draw[thick] (-2.8, 0.75) -- (-0.58, 0.23);
+  \draw[thick] (0, 0.1) -- (2.8, -0.55);
+  \fill (2.8, -0.55) circle (0.045) node[below] {$P$};
+
+  \node[below] at (-1.5, 0.4) {$R_0$};
+  \node[below] at (1.5, -0.3) {$r_0$};
+
+  \draw[thick] (0, 0.1) -- (-0.34, 0.02) node[midway, above=-1pt, font=\small] {$a_1$};
+  \draw[thick] (0, 0.1) -- (-0.42, -0.46) node[midway, right=-1pt, font=\small] {$a_2$};
+\end{tikzpicture}\\[4pt]
+\textit{光图 3.1.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题2 ---
+\textbf{【题2】}如光图 3.2.1 所示，在菲涅耳圆孔衍射实验中，圆孔半径 $\rho = 2.0\,\mathrm{mm}$，点光源与圆孔的距离为 $R = 2.0\,\mathrm{m}$，光波波长 $\lambda = 500\,\mathrm{nm}$。当观察幕从很远处向圆孔移近时，试求：
+
+1. 前三次出现中心亮斑（强度为极大）时幕的位置；
+
+2. 前三次出现中心暗斑（强度为极小）时幕的位置；
+
+3. 当幕离圆孔的距离为 $b = 5.0\,\mathrm{m}$ 时，固定其位置，逐渐扩大圆孔半径，试求最先出现中心暗斑和亮斑时圆孔的半径。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  \fill (-2.2, 0) circle (0.045) node[above, font=\small] {点光源};
+  \draw[thick] (-2.2, 0) -- (2.6, 0);
+
+  % 圆孔屏
+  \draw[thick] (0, 1.3) -- (0, 0.45);
+  \draw[thick] (0, -0.45) -- (0, -1.3);
+  \node[right, align=center, font=\small] at (0.05, 1.05) {圆\\孔};
+
+  % 幕
+  \draw[thick] (2.6, -1.3) -- (2.6, 1.3);
+  \node[right, font=\small] at (2.65, -0.95) {幕};
+
+  \draw (-0.1, 0.45) -- (-0.55, 0.45);
+  \draw (-0.1, -0.45) -- (-0.55, -0.45);
+  \draw[<->] (-0.32, -0.45) -- (-0.32, 0.45) node[midway, left, font=\small] {$2\rho$};
+
+  \draw (-2.2, -0.8) -- (-2.2, -1.3);
+  \draw[<->] (-2.2, -1.05) -- (0, -1.05) node[midway, fill=white, inner sep=2pt, font=\small] {$R$};
+  \draw[<->] (0, -1.05) -- (2.6, -1.05) node[midway, fill=white, inner sep=2pt, font=\small] {$b$};
+\end{tikzpicture}\\[4pt]
+\textit{光图 3.2.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题3 ---
+\textbf{【题3】}波长 $\lambda = 550\,\mathrm{nm}$ 的平行单色光，光强为 $I_0$，垂直入射到直径 $d = 1.1\,\mathrm{mm}$ 的圆孔上，轴上一点 $P$ 与圆孔的距离 $r_0 = 33\,\mathrm{cm}$。
+
+1. 试求 $P$ 点的光强；
+
+2. 若在圆孔处放置一个焦距为 $33\,\mathrm{cm}$ 的会聚薄透镜，试求 $P$ 点的光强。
+\vfill
+\newpage
+
+% --- 题4 ---
+\textbf{【题4】}一菲涅耳波带片包含偶数个波带，其中奇数波带是透明的，偶数波带不透明。第一个透明波带的直径 $d = 1\,\mathrm{mm}$，单色点光源波长 $\lambda = 500\,\mathrm{nm}$。
+
+1. 已知轴上点光源位于波带片前方 $1\,\mathrm{m}$ 处。试求像点位置。
+
+2. 若用相同孔径的透镜代替波带片，其焦距等于波带片的主焦距。试问其像点的光强是波带片主像点光强的多少倍？
+\vfill
+\newpage
+
+% --- 题5 ---
+\textbf{【题5】}单缝缝宽为 $a$，波长为 $\lambda$ 的单色平行光垂直入射。缝宽的一半覆盖一相位型掩膜，使入射光经掩膜后相对狭缝的另一半产生 $\pi$ 的相移。
+
+1. 试求夫琅和费衍射的强度分布公式；
+
+2. 设缝宽 $a = 10\lambda$，试画出强度分布曲线。
+\vfill
+\newpage
+
+% --- 题6 ---
+\textbf{【题6】}单缝缝宽为 $a$，覆盖一振幅型掩膜。若以缝中心为原点，与缝垂直的方向取为 $x$ 轴。设经掩膜后的振幅透射率为
+\[
+t(x) = \cos\frac{\pi}{a}x
+\]
+波长为 $\lambda$ 的单色平行光垂直入射。
+
+1. 试求夫琅和费衍射的强度分布公式，并确定极小值的位置；
+
+2. 试求相邻两极小中点处的强度与中央极大强度之比。
+\vfill
+\newpage
+
+% --- 题7 ---
+\textbf{【题7】}如光图 3.7.1 所示，两狭缝宽度不等，分别为 $a_1$ 和 $a_2$，双缝中心间距为 $d$，波长为 $\lambda$ 的单色平行光垂直入射。
+
+1. 试求夫琅和费衍射的强度分布公式；
+
+2. 如光图 3.7.1 中，设 $a_1 = 2a_2 = 2a$，$d = 3a$。试讨论强度分布的特点。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  \foreach \y in {1.15, 0.45, -0.45, -1.15} {
+    \draw[->, thick] (-2.2, \y) -- (-1.1, \y);
+  }
+
+  \draw[thick] (0, 1.4) -- (0, 0.8);
+  \draw[thick] (0, 0.2) -- (0, -0.4);
+  \draw[thick] (0, -0.7) -- (0, -1.5);
+
+  \draw (-0.1, 0.8) -- (-0.65, 0.8);
+  \draw (-0.1, 0.2) -- (-0.65, 0.2);
+  \draw[<->] (-0.42, 0.2) -- (-0.42, 0.8) node[midway, left, font=\small] {$a_1$};
+
+  \draw (-0.1, -0.4) -- (-0.65, -0.4);
+  \draw (-0.1, -0.7) -- (-0.65, -0.7);
+  \draw[->] (-0.42, -0.05) -- (-0.42, -0.4);
+  \draw[->] (-0.42, -1.05) -- (-0.42, -0.7);
+  \node[left, font=\small] at (-0.42, -0.55) {$a_2$};
+
+  \draw[dashed] (0, 0.5) -- (2.6, 0.5);
+  \draw[dashed] (0, -0.55) -- (2.6, -0.55);
+  \draw[->, thick] (0, 0.5) -- (2.2, 1.05);
+  \draw[->, thick] (0, -0.55) -- (2.2, 0.0);
+
+  \draw (0.9, 0.5) arc (0:14:0.9);
+  \node[font=\small] at (1.15, 0.62) {$\theta$};
+  \draw (0.9, -0.55) arc (0:14:0.9);
+  \node[font=\small] at (1.15, -0.43) {$\theta$};
+
+  \draw[<->] (2.35, -0.55) -- (2.35, 0.5) node[midway, fill=white, inner sep=1pt, font=\small] {$d$};
+\end{tikzpicture}\\[4pt]
+\textit{光图 3.7.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题8 ---
+\textbf{【题8】}如光图 3.8.1 所示，三平行狭缝的缝宽均为 $a$，相邻两缝的间距均为 $d$，中间狭缝前放置一透明相板，它可使相位改变 $\pi$，波长为 $\lambda$ 的单色平行光正入射时，在透镜后焦面上观察衍射花样。
+
+1. 试导出幕上的强度分布公式；
+
+2. 试求一级衍射极小、一级干涉极大和一级干涉极小的位置。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  \draw[thick] (0, 1.45) -- (0, 0.92);
+  \draw[thick] (0, 0.68) -- (0, 0.12);
+  \draw[thick] (0, -0.12) -- (0, -0.68);
+  \draw[thick] (0, -0.92) -- (0, -1.55);
+  % 中间相板
+  \draw[thick] (-0.12, -0.16) -- (-0.22, -0.16) -- (-0.22, 0.16) -- (-0.12, 0.16);
+  \draw[thick] (-0.12, -0.16) -- (-0.12, 0.16);
+
+  % 透镜
+  \draw[thick] (1.3, -1.25) -- (1.3, 1.35);
+  \draw[thick] (1.18, 1.15) -- (1.3, 1.35) -- (1.42, 1.15);
+  \draw[thick] (1.18, -1.05) -- (1.3, -1.25) -- (1.42, -1.05);
+
+  % 幕
+  \draw[thick] (3.3, -1.45) -- (3.3, 1.45);
+  \node[right, font=\small] at (3.35, -0.8) {幕};
+
+  \coordinate (P) at (3.3, 0.65);
+  \node[right] at (P) {$P$};
+  \node[right] at (3.3, 0) {$O$};
+  \draw[dashed, thick] (0, 0) -- (3.3, 0);
+
+  \draw[thick, decoration={markings, mark=at position 0.5 with {\arrow{Stealth}}}, postaction={decorate}] (0, 0.8) -- (1.3, 1.18);
+  \draw[thick, decoration={markings, mark=at position 0.5 with {\arrow{Stealth}}}, postaction={decorate}] (1.3, 1.18) -- (P);
+  \draw[thick, decoration={markings, mark=at position 0.5 with {\arrow{Stealth}}}, postaction={decorate}] (0, 0) -- (1.3, 0.35);
+  \draw[thick, decoration={markings, mark=at position 0.5 with {\arrow{Stealth}}}, postaction={decorate}] (1.3, 0.35) -- (P);
+  \draw[thick, decoration={markings, mark=at position 0.5 with {\arrow{Stealth}}}, postaction={decorate}] (0, -0.8) -- (1.3, -0.45);
+  \draw[thick, decoration={markings, mark=at position 0.5 with {\arrow{Stealth}}}, postaction={decorate}] (1.3, -0.45) -- (P);
+
+  \node[above, font=\small] at (0.55, 0.98) {$1$};
+  \node[above, font=\small] at (0.55, 0.16) {$2$};
+  \node[above, font=\small] at (0.55, -0.65) {$3$};
+  \draw (0.55, 0) arc (0:15:0.55);
+  \node[font=\small] at (0.78, 0.12) {$\theta$};
+
+  \draw (-0.1, 0.92) -- (-0.65, 0.92);
+  \draw (-0.1, 0.68) -- (-0.65, 0.68);
+  \draw[->] (-0.42, 1.35) -- (-0.42, 0.92);
+  \draw[->] (-0.42, 0.25) -- (-0.42, 0.68);
+  \node[left, font=\small] at (-0.42, 0.8) {$a$};
+
+  \draw (-0.1, 0) -- (-0.65, 0);
+  \draw (-0.1, -0.8) -- (-0.65, -0.8);
+  \draw[<->] (-0.42, -0.8) -- (-0.42, 0) node[midway, left, font=\small] {$d$};
+\end{tikzpicture}\\[4pt]
+\textit{光图 3.8.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题9 ---
+\textbf{【题9】}如光图 3.9.1 所示，在夫琅和费圆孔衍射实验中，单色平行光垂直入射到半径为 $a$ 的圆孔上。观察幕上任一点 $P$ 的强度为
+\[
+I(P) = I_0\left[\frac{2J_1(x)}{x}\right]^2
+\]
+式中：$J_1$ 是一阶贝塞尔函数，而且
+\[
+x = \frac{2\pi}{\lambda}a\sin\theta
+\]
+在小角衍射条件下，有
+\[
+x = \frac{2\pi a}{f\lambda}r
+\]
+式中：$f$ 为透镜焦距，$r$ 是 $P$ 点与衍射环环心 $O$ 的距离，$I_0$ 为环心光强，$I_0$ 与入射光在圆孔面上的振幅 $A_0$ 以及圆孔面积 $\pi a^2$ 等有关，具体表示为
+\[
+I_0 = \frac{A_0^2(\pi a^2)^2}{\lambda^2 f^2}
+\]
+在幕上以 $O$ 为中心、以 $r_0$ 为半径作一圆。试求落到该圆内的能量与入射到圆孔的总能量的比值，并进一步计算爱里斑所占能量的百分数。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  \draw[thick] (-0.2, 1.45) -- (-0.2, 0.45) -- (-0.75, 0.28);
+  \draw[thick] (-0.2, -1.45) -- (-0.2, -0.45) -- (-0.75, -0.62);
+  \draw[dashed, thick] (-0.35, 0) -- (3.3, 0);
+
+  % 透镜
+  \draw[thick] (0.6, 1.1) .. controls (0.78, 0.4) and (0.78, -0.4) .. (0.6, -1.1);
+  \draw[thick] (0.6, 1.1) .. controls (0.42, 0.4) and (0.42, -0.4) .. (0.6, -1.1);
+
+  % 幕
+  \draw[thick] (3.3, -1.45) -- (3.3, 1.45);
+  \node[right, font=\small] at (3.35, -0.85) {幕};
+
+  \coordinate (P) at (3.3, 0.85);
+  \node[right] at (P) {$P$};
+  \node[below right] at (3.3, 0) {$O$};
+
+  \draw[thick, decoration={markings, mark=at position 0.5 with {\arrow{Stealth}}}, postaction={decorate}] (-0.2, 0.45) -- (0.6, 0.68);
+  \draw[thick, decoration={markings, mark=at position 0.5 with {\arrow{Stealth}}}, postaction={decorate}] (0.6, 0.68) -- (P);
+  \draw[thick, decoration={markings, mark=at position 0.5 with {\arrow{Stealth}}}, postaction={decorate}] (-0.2, 0) -- (0.6, 0.22);
+  \draw[thick, decoration={markings, mark=at position 0.5 with {\arrow{Stealth}}}, postaction={decorate}] (0.6, 0.22) -- (P);
+  \draw[thick, decoration={markings, mark=at position 0.5 with {\arrow{Stealth}}}, postaction={decorate}] (-0.2, -0.45) -- (0.6, -0.22);
+  \draw[thick, decoration={markings, mark=at position 0.5 with {\arrow{Stealth}}}, postaction={decorate}] (0.6, -0.22) -- (P);
+
+  \draw (0.25, 0) arc (0:15:0.45);
+  \node[font=\small] at (0.3, -0.2) {$\theta$};
+
+  \draw (-0.3, 0.45) -- (-0.75, 0.45);
+  \draw (-0.3, 0) -- (-0.75, 0);
+  \draw[<->] (-0.52, 0) -- (-0.52, 0.45) node[midway, left, font=\small] {$a$};
+
+  \draw (3.4, 0.85) -- (3.9, 0.85);
+  \draw (3.4, 0) -- (3.9, 0);
+  \draw[<->] (3.65, 0) -- (3.65, 0.85) node[midway, right, font=\small] {$r$};
+
+  \draw (0.6, -1.2) -- (0.6, -1.65);
+  \draw[<->] (0.6, -1.45) -- (3.3, -1.45) node[midway, fill=white, inner sep=2pt, font=\small] {$f$};
+\end{tikzpicture}\\[4pt]
+\textit{光图 3.9.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题10 ---
+\textbf{【题10】}如光图 3.10.1 所示，一通光圆环，其外半径为 $a$，内半径为 $b$，波长为 $\lambda$ 的单色平行光垂直入射。
+
+1. 试求夫琅和费衍射强度分布公式；
+
+2. 若 $a = 2b$，试求环孔衍射和半径为 $a$ 的圆孔衍射的中央极大强度之比；
+
+3. 若 $a = 2b$，试求环孔衍射第一个暗环的角半径。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  \fill[pattern=north east lines] (-1.5, -1.5) rectangle (1.5, 1.5);
+  \fill[white] (0,0) circle (1.1);
+  \draw[thick] (0,0) circle (1.1);
+  \fill[pattern=north east lines, fill=white] (0,0) circle (0.55);
+  \draw[thick] (0,0) circle (0.55);
+  \fill (0,0) circle (0.04);
+
+  \draw[dashed, thick] (0,0) -- (55:1.1) node[midway, above left=-2pt, fill=white, inner sep=1pt, font=\small] {$a$};
+  \draw[dashed, thick] (0,0) -- (0:0.55) node[midway, below=1pt, fill=white, inner sep=1pt, font=\small] {$b$};
+\end{tikzpicture}\\[4pt]
+\textit{光图 3.10.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题11 ---
+\textbf{【题11】}在夫琅和费圆孔衍射实验中，在观察屏前表面放置一带孔遮板，如光图 3.11.1 所示，孔的形态有如下三种：
+
+1. 衍射环中心的小圆孔；
+
+2. 半径足够大的扇形；
+
+3. 沿半径方向的等宽狭缝。
+
+设衍射孔的半径为 $a$，试证明通过上述三孔的光通量依次正比于 $a^4, a^2$ 和 $a^3$。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.9]
+  % (a)
+  \begin{scope}[shift={(-3.5, 0)}]
+    \draw[thick] (-1.1, -1.1) rectangle (1.1, 1.1);
+    \draw[thick] (0, 0) circle (0.28);
+    \node[below, font=\small] at (0, -1.15) {(a)};
+  \end{scope}
+  % (b)
+  \begin{scope}[shift={(0, 0)}]
+    \draw[thick] (-1.1, -1.1) rectangle (1.1, 1.1);
+    \draw[thick] (0, 0) -- (0.85, 0) arc (0:45:0.85) -- cycle;
+    \node[below, font=\small] at (0, -1.15) {(b)};
+  \end{scope}
+  % (c)
+  \begin{scope}[shift={(3.5, 0)}]
+    \draw[thick] (-1.1, -1.1) rectangle (1.1, 1.1);
+    \draw[thick] (0, -0.07) rectangle (0.9, 0.07);
+    \node[below, font=\small] at (0, -1.15) {(c)};
+  \end{scope}
+\end{tikzpicture}\\[4pt]
+\textit{光图 3.11.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题12 ---
+\textbf{【题12】}设计一透射光栅，要求：
+
+1. 使波长 $\lambda = 600\,\mathrm{nm}$ 的第二级谱线的衍射角 $\theta \le 30^\circ$，在此前提下角色散率要尽可能大；
+
+2. 第三级光谱缺级；
+
+3. 该波长的二级谱线附近至少能分辨 $0.02\,\mathrm{nm}$ 的波长差。满足上述要求的光栅的参数设定后，试问能看到几级波长为 $600\,\mathrm{nm}$ 的谱线？
+\vfill
+\newpage
+
+% --- 题13 ---
+\textbf{【题13】}试导出光栅干涉次极大位置的近似公式，并求出最靠近主极大的次极大强度与主极大强度的比值。
+\vfill
+\newpage
+
+% --- 题14 ---
+\textbf{【题14】}一显微镜物镜的数值孔径 $\mathrm{N.A.} = 0.65$，物与物镜之间为空气，对人眼最灵敏的黄绿光的波长为 $\lambda = 550\,\mathrm{nm}$。
+
+1. 试求显微镜的最小分辨距离；
+
+2. 换用油浸物镜，油的折射率 $n = 1.6$，仍用黄绿光，试问最小分辨距离变为多少？
+
+3. 仍用普通物镜，但改用 $\lambda = 420\,\mathrm{nm}$ 的光，试问最小分辨距离变为多少？
+
+4. 为充分利用第 2 问的分辨本领，试问显微镜的放大倍数（视角放大率）应设计为多大？设人眼瞳孔直径为 $2.5\,\mathrm{mm}$。
+\vfill
+\newpage
+
+% --- 题15 ---
+\textbf{【题15】}一光栅共有 $2N$ 条缝宽均为 $a$ 的狭缝，缝间不透明部分的宽度依次按 $a, 3a, a, 3a, \dots$ 周期性地变化。波长为 $\lambda$ 的单色光垂直入射。试求夫琅和费衍射的强度分布。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.9]
+  \fill[pattern=north east lines] (-2.8, 0) rectangle (-2.45, 2.2);
+  \fill[pattern=north east lines] (-2.1, 0) rectangle (-1.75, 2.2);
+  \fill[pattern=north east lines] (-1.4, 0) rectangle (-0.35, 2.2);
+  \fill[pattern=north east lines] (0.0, 0) rectangle (0.35, 2.2);
+  \fill[pattern=north east lines] (0.7, 0) rectangle (1.75, 2.2);
+  \fill[pattern=north east lines] (2.1, 0) rectangle (2.45, 2.2);
+
+  \foreach \x in {-2.45, -2.1, -1.75, -1.4, -0.35, 0.0, 0.35, 0.7, 1.75, 2.1, 2.45} {
+    \draw[thick] (\x, 0) -- (\x, 2.2);
+  }
+
+  \draw (-2.45, -0.1) -- (-2.45, -0.55);
+  \draw (-2.1, -0.1) -- (-2.1, -0.55);
+  \draw (-1.75, -0.1) -- (-1.75, -0.55);
+  \draw (-1.4, -0.1) -- (-1.4, -0.55);
+  \draw (-0.35, -0.1) -- (-0.35, -0.55);
+
+  \draw[<->] (-2.45, -0.35) -- (-2.1, -0.35) node[below=2pt, font=\small] {$a$};
+  \draw[<->] (-2.1, -0.35) -- (-1.75, -0.35) node[below=2pt, font=\small] {$a$};
+  \draw[<->] (-1.75, -0.35) -- (-1.4, -0.35) node[below=2pt, font=\small] {$a$};
+  \draw[<->] (-1.4, -0.35) -- (-0.35, -0.35) node[below=2pt, font=\small] {$3a$};
+\end{tikzpicture}\\[4pt]
+\textit{光图 3.15.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题16 ---
+\textbf{【题16】}一光栅的总缝数为 $2N$，光栅常量为 $d$。由于刻制过程的差错，第 $N$ 条缝和第 $N+1$ 条缝的间距不是 $d$，而是一任意值 $l$。试问此光栅与完善的光栅相比，干涉极大的性质有何异同？
+\vfill
+\newpage
+
+% --- 题17 ---
+\textbf{【题17】}一衍射光栅每毫米有 $300$ 条缝，入射光包含红光和紫光两种成分，垂直入射。发现在 $24.46^\circ$ 角度处的谱线同时含有红光和紫光两种成分。
+
+1. 试问在什么角度处还会出现这种复合谱线？
+
+2. 试问在什么角度处有单一的红光谱线出现？
+\vfill
+\newpage
+
+% --- 题18 ---
+\textbf{【题18】}如光图 3.18.1 所示，一闪耀光栅宽 $200\,\mathrm{mm}$，每毫米有 $500$ 个刻槽，闪耀角 $\theta_B = 43^\circ 26'$，平行光垂直于栅面入射。试求：
+
+1. 对波长 $\lambda = 550\,\mathrm{nm}$ 的光的闪耀级次和色分辨本领；
+
+2. 在闪耀方向的角色散率；
+
+3. 若入射光垂直光栅平面，则三级光谱中强度最大的波长是什么？
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  \draw[thick] (-1.2, -1.6) -- (-1.2, 2.2) -- (0.1, 1.3) -- (-0.4, 0.75)
+    -- (0.1, 0.2) -- (-0.4, -0.35) -- (0.1, -0.9) -- (-0.4, -1.45) -- (0.0, -1.85);
+  \draw[thick] (-0.75, 1.88) -- (-0.25, 2.35);
+  \draw (-1.2, 1.75) arc (-90:-35:0.45);
+  \node[font=\small] at (-0.95, 1.55) {$\theta_B$};
+
+  \draw[dashed, thick] (-0.4, 0.75) -- (2.2, 0.75);
+  \draw[dashed, thick] (-0.4, -0.35) -- (2.2, -0.35);
+
+  % 光线
+  \draw[thick, decoration={markings, mark=at position 0.5 with {\arrow{Stealth}}}, postaction={decorate}] (1.6, 2.15) -- (-0.4, 0.75);
+  \draw[->, thick] (-0.4, 0.75) -- (0.8, 2.25);
+  \draw[->, thick] (-0.4, 0.75) -- (1.15, 2.15);
+
+  \draw[thick, decoration={markings, mark=at position 0.5 with {\arrow{Stealth}}}, postaction={decorate}] (2.0, 1.35) -- (-0.4, -0.35);
+  \draw[->, thick] (-0.4, -0.35) -- (1.15, 1.45);
+
+  \draw (-0.4, 0.75) ++(0:0.65) arc (0:35:0.65);
+  \node[font=\small] at (0.45, 0.92) {$\theta_B$};
+  \draw (-0.4, 0.75) ++(0:1.05) arc (0:51:1.05);
+  \node[font=\small] at (0.78, 1.25) {$\theta$};
+
+  \draw (-0.4, -0.35) ++(0:0.65) arc (0:35:0.65);
+  \node[font=\small] at (0.45, -0.18) {$\theta_B$};
+  \draw (-0.4, -0.35) ++(0:1.05) arc (0:55:1.05);
+  \node[font=\small] at (0.85, 0.08) {$\theta$};
+
+  \draw (-0.5, 0.75) -- (-1.0, 0.75);
+  \draw (-0.5, -0.35) -- (-1.0, -0.35);
+  \draw[<->] (-0.75, -0.35) -- (-0.75, 0.75) node[midway, fill=white, inner sep=1pt, font=\small] {$d$};
+\end{tikzpicture}\\[4pt]
+\textit{光图 3.18.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题19 ---
+\textbf{【题19】}如光图 3.19.1 所示，透射式阶梯光栅由一系列厚度均为 $t$、折射率均为 $n$ 的玻璃板构成，一板要比另一板伸出 $d$ 的距离。平行光垂直入射，用透镜接收衍射光，在透镜后焦面上观察夫琅和费衍射花样。在衍射角 $\theta$ 很小的条件下：
+
+1. 试导出衍射强度分布公式，并求干涉极大的角位置；
+
+2. 对 $n = 1.5$，$t = 0.5\,\mathrm{cm}$，$\lambda = 500\,\mathrm{nm}$，以及 $40$ 阶的光栅，试求 $\theta = 0$ 附近的干涉级次、角色散率公式和色分辨本领；
+
+3. 综述阶梯光栅的特性。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  \foreach \y in {1.6, 0.9, 0.2, -0.5, -1.2} {
+    \draw[->, thick] (-1.6, \y) -- (-0.65, \y);
+  }
+  % 阶梯玻璃板
+  \draw[thick] (-0.4, -1.6) rectangle (0.05, 2.1);
+  \draw[thick] (0.05, -1.6) rectangle (0.50, 1.45);
+  \draw[thick] (0.50, -1.6) rectangle (0.95, 0.80);
+  \draw[thick] (0.95, -1.6) rectangle (1.40, 0.15);
+  \draw[thick] (1.40, -1.6) rectangle (1.85, -0.50);
+
+  \draw[->, thick] (0.05, 1.8) -- (2.8, 2.7);
+  \draw[dashed, thick] (0.05, 1.8) -- (1.8, 1.8);
+  \draw[->, thick] (0.50, 1.15) -- (3.0, 2.0);
+  \draw[dashed, thick] (0.50, 1.15) -- (2.1, 1.15);
+
+  \draw (0.05, 1.8) -- (0.50, 1.15);
+  \draw[thick] (0.05, 0.92) -- (0.50, 1.15);
+  \node[font=\small] at (0.28, 0.72) {$\Delta'$};
+
+  \draw (1.2, 1.8) arc (0:18:1.15);
+  \node[font=\small] at (1.45, 1.98) {$\theta$};
+  \draw (1.6, 1.15) arc (0:18:1.1);
+  \node[font=\small] at (1.85, 1.32) {$\theta$};
+
+  \draw[<->] (1.18, 0.15) -- (1.18, 0.80) node[midway, fill=white, inner sep=1pt, font=\small] {$d$};
+  \draw[<->] (0.95, -0.95) -- (1.40, -0.95) node[midway, fill=white, inner sep=1pt, font=\small] {$t$};
+\end{tikzpicture}\\[4pt]
+\textit{光图 3.19.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题20 ---
+\textbf{【题20】}设制作全息光栅时，两束相干平行光的传播方向与感光片法线所夹的角度分别为 $\theta_1$ 和 $\theta_2$，光波波长为 $\lambda$，曝光后再经显影处理，假设乳胶特性是线性的。
+
+1. 试求所得全息底片的振幅透射率；
+
+2. 以上述全息光栅为衍射器件，并以原来的相干平行光垂直入射，试求夫琅和费衍射的强度分布公式。
+\vfill
+\newpage
+
+% --- 题21 ---
+\textbf{【题21】}制作上题（本章题 20）的全息光栅时，设两束相干光的强度比为 $R = (A/B)^2$。
+
+1. 试求入射到感光片的光强分布的反衬度；
+
+2. 试证明全息光栅的衍射效率与反衬度的平方成正比；
+
+3. 试定性讨论束强比 $R$ 的取值原则。
+\vfill
+\newpage
+
+% --- 题22 ---
+\textbf{【题22】}如光图 3.22.1 所示，全息感光片放置在 $z = 0$ 的 $xy$ 平面上，平行的参考光沿 $xz$ 平面入射，其波矢 $\boldsymbol{k}$ 与 $z$ 轴夹 $\theta$ 角，物点坐标为 $(x_0, y_0, -d_0)$，$d_0$ 是物点到感光片的垂直距离。感光片同时接收参考光和从物点发出的球面波，经显影处理后制成全息片。以原参考光照明全息片。试证明在全息片后的 $\pm 1$ 级衍射光分别形成物点的虚像和实像，并求两像点的位置。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  \draw[->, thick] (-2.8, 0) -- (2.2, 0) node[below] {$z$};
+  \draw[->, thick] (0, -1.6) -- (0, 2.0) node[left] {$x$};
+  \draw[thick] (0.04, -1.4) rectangle (0.14, 1.5);
+  \node[below left] at (0, 0) {$O$};
+
+  % 物点
+  \coordinate (Obj) at (-2.4, -0.9);
+  \fill (Obj) circle (0.045);
+  \node[above, align=center, font=\small] at (-2.4, -0.82) {物点\\$(x_0, y_0, -d_0)$};
+  \draw[thick, decoration={markings, mark=at position 0.5 with {\arrow{Stealth}}}, postaction={decorate}] (Obj) -- (0, 0.72);
+  \draw[thick, decoration={markings, mark=at position 0.5 with {\arrow{Stealth}}}, postaction={decorate}] (Obj) -- (0, -1.1);
+
+  % 参考光
+  \draw[thick, decoration={markings, mark=at position 0.5 with {\arrow{Stealth}}}, postaction={decorate}] (-2.2, 1.45) -- (0, 0.72);
+  \draw[->, thick] (0, 0.72) -- (1.45, 0.24) node[below] {$\boldsymbol{k}$};
+  \draw[dashed, thick] (0, 0.72) -- (1.45, 0.72);
+  \draw (0.75, 0.72) arc (0:-18:0.75);
+  \node[font=\small] at (0.95, 0.56) {$\theta$};
+
+  \draw[thick, decoration={markings, mark=at position 0.5 with {\arrow{Stealth}}}, postaction={decorate}] (-2.2, -0.35) -- (0, -1.1);
+\end{tikzpicture}\\[4pt]
+\textit{光图 3.22.1}
+\end{center}
+\vfill
+\newpage

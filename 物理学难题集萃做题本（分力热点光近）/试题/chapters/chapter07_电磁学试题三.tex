@@ -1,0 +1,241 @@
+% 电磁学试题（三）（电路） (PDF printed pages 38-43)
+
+% --- Page 38 ---
+【题1】若二维曲面上分布着稳恒的或似稳的电场 $\boldsymbol{E}$，即若相应的电场线在该曲面上，则曲面上任意两点1和2之间的电势差为
+\[
+  \Delta U = \int_1^2 \boldsymbol{E} \cdot \mathrm{d}\boldsymbol{l}
+\]
+其中：$\mathrm{d}\boldsymbol{l}$ 为线元矢量，按习惯方式定义．在曲面上引入二维电流密度（实为电流的线密度）$\boldsymbol{j}^*$，并引入法向线元矢量 $\mathrm{d}\boldsymbol{l}^*$，其大小仍为 $\mathrm{d}l$，其方向与 $\mathrm{d}\boldsymbol{l}$ 垂直，则流过曲面上某段曲线 $l$ 的电流强度为
+\[
+  I = \int_l \boldsymbol{j}^* \cdot \mathrm{d}\boldsymbol{l}^*
+\]
+\begin{enumerate}
+  \item 设在二维金属曲面上自由电子数的面密度为 $n^*$，电子质量为 $m$，电子电量为 $-e$，温度为 $T$ 时自由电子的平均自由程为 $\bar{\lambda}^*$，热运动平均速率为 $\bar{v}^*$，不考虑磁场力．试导出金属曲面上欧姆定律的微分形式 $\boldsymbol{j}^* = \sigma^* \boldsymbol{E}$，并给出二维电导率 $\sigma^*$ 与 $n^*$、$e$、$m$、$\bar{\lambda}^*$、$\bar{v}^*$ 之间的关系．
+  \item 在二维曲面上取一段二维流管如电试（三）图1.1所示，端线1和2分别为等势线，因 $\boldsymbol{j}^* = \sigma^* \boldsymbol{E}$，电试（三）图1.1中带箭头的方向线既表示 $\boldsymbol{E}$ 的电场线又表示 $\boldsymbol{j}^*$ 的电流线．若1和2之间的电势差为 $\Delta U$，流过端线1或端线2的电流强度相同，为 $I$，则该段流管的电阻定义为 $R = \Delta U / I$．
+
+  把二维电阻率（二维电导率的倒数）为常数 $\rho^*$ 的金属材料构成如电试（三）图1.2所示的几何面，其侧面是高度为 $H$、半径为 $R_2$ 的圆柱面，上、下两端面都是内半径为 $R_1$、外半径为 $R_2$ 的圆环面．设电流从上端面内圆线均匀流入，从下端面内圆线均匀流出．试求其电阻 $R$．
+\end{enumerate}
+\begin{center}
+\begin{minipage}[b]{0.44\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.9, >=Stealth]
+  \draw[thick] (0,0) to[bend left=18] (0.5,2.2);
+  \draw[thick] (2.4,-0.3) to[bend left=15] (2.8,2.5);
+  \draw[thick, ->] (0,0) to[bend right=12] (1.3,-0.15) to[bend right=12] (2.4,-0.3);
+  \draw[thick, ->] (0.25,1.1) to[bend right=10] (1.5,1.0) to[bend right=10] (2.6,1.1);
+  \draw[thick, ->] (0.5,2.2) to[bend right=8] (1.7,2.35) to[bend right=8] (2.8,2.5);
+  \node[left] at (0.1,1.1) {1};
+  \node[right] at (2.7,1.1) {2};
+\end{tikzpicture}\\[2pt]
+\textit{电试（三）图1.1}
+\end{minipage}
+\hfill
+\begin{minipage}[b]{0.48\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.9, >=Stealth]
+  % Outer cylinder
+  \draw[thick] (-1.6,0) -- (-1.6,2.2);
+  \draw[thick] (1.6,0) -- (1.6,2.2);
+  \draw[thick] (0,2.2) ellipse (1.6 and 0.45);
+  \draw[thick] (0,2.2) ellipse (0.7 and 0.2);
+  \draw[thick] (-1.6,0) arc (180:360:1.6 and 0.45);
+  \draw[dashed] (-1.6,0) arc (180:0:1.6 and 0.45);
+  \draw[dashed] (0,0) ellipse (0.7 and 0.2);
+  % Radii and H
+  \draw[<->] (1.9,0) -- (1.9,2.2) node[midway, right] {$H$};
+  \draw[->] (0,2.2) -- (0.7,2.2) node[midway, above] {\scriptsize $R_1$};
+  \draw[->] (0,2.2) -- (-1.6,2.2) node[midway, above] {\scriptsize $R_2$};
+\end{tikzpicture}\\[2pt]
+\textit{电试（三）图1.2}
+\end{minipage}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 40 ---
+【题2】两端电阻网络等效电阻的计算．
+\begin{enumerate}
+  \item 在如电试（三）图2.1所示的平面电阻丝网络中，每一直线段和每一圆弧段电阻丝的电阻均为 $r$．试求 $A$ 点和 $B$ 点之间的等效电阻 $R_{AB}$．只要求简单叙述解题步骤，写出必要的中间结果和答案．
+  \item 如电试（三）图2.2所示的无限内接正方形金属丝网络是由粗细一致、材料相同的金属丝构成的，其中每一个内接正方形的顶点都在外侧正方形四边的中点．已知最外侧大正方形一边的电阻为 $R_0$．试求：(a) 网络中 $A$ 点和 $C$ 点之间的等效电阻 $R_{AC}$；(b) 网络中 $E$ 点和 $G$ 点之间的等效电阻 $R_{EG}$．
+\end{enumerate}
+\begin{center}
+\begin{minipage}[b]{0.46\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.85]
+  \draw[thick] (0,0) circle (1.6);
+  \draw[thick] (0,0) -- (1.6,0);
+  \draw[thick] (0,0) -- (120:1.6);
+  \draw[thick] (0,0) -- (240:1.6);
+  \draw[thick] (1.6,0) -- (120:1.6) -- (240:1.6) -- cycle;
+  \node[right] at (1.6,0) {$B$};
+  \node[above left] at (120:1.6) {$A$};
+\end{tikzpicture}\\[2pt]
+\textit{电试（三）图2.1}
+\end{minipage}
+\hfill
+\begin{minipage}[b]{0.48\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.85]
+  \coordinate (A) at (-1.6,1.6);
+  \coordinate (B) at (1.6,1.6);
+  \coordinate (C) at (1.6,-1.6);
+  \coordinate (D) at (-1.6,-1.6);
+  \draw[thick] (A) -- (B) -- (C) -- (D) -- cycle;
+  \node[above left] at (A) {$A$};
+  \node[above right] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \node[below left] at (D) {$D$};
+  \coordinate (E) at (0,1.6);
+  \coordinate (F) at (1.6,0);
+  \coordinate (G) at (0,-1.6);
+  \coordinate (H) at (-1.6,0);
+  \draw[thick] (E) -- (F) -- (G) -- (H) -- cycle;
+  \node[above] at (E) {$E$};
+  \node[right] at (F) {$F$};
+  \node[below] at (G) {$G$};
+  \node[left] at (H) {$H$};
+  % nested squares
+  \foreach \k in {1,2,3,4} {
+    \pgfmathsetmacro{\s}{1.6 * (0.5)^(\k/2)}
+    \ifodd\k
+      \draw[thick] (-\s,\s) -- (\s,\s) -- (\s,-\s) -- (-\s,-\s) -- cycle;
+    \else
+      \draw[thick] (0,\s) -- (\s,0) -- (0,-\s) -- (-\s,0) -- cycle;
+    \fi
+  }
+\end{tikzpicture}\\[2pt]
+\textit{电试（三）图2.2}
+\end{minipage}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 41 ---
+【题3】如电试（三）图3.1所示的电路已经达到稳定状态，两个无内阻电源电动势的正方向分别如电试（三）图3.1中箭头所示，其值为
+\[
+  \mathscr{E}_1 = \mathscr{E}_0 \sin^2 \omega t, \qquad \mathscr{E}_2 = \mathscr{E}_0 \cos \omega t
+\]
+电试（三）图3.1中其他参量为 $R_1 = R_2 = R$，$L = R/(2\omega)$，$C = 1/(2\omega R)$．设流过电阻 $R_1$ 的电流 $i_1$ 的正方向如电试（三）图3.1所示．试求 $i_1$ 与 $t$ 的关系，并以 $\omega t$ 为横坐标，$i_1$ 为纵坐标，画出 $i_1 \sim t$ 曲线．
+\begin{center}
+\begin{tikzpicture}[scale=1.0, >=Stealth]
+  % Left loop: E1 (left vertical) -> R1 (top left) -> L (middle vertical)
+  \draw[thick] (0,0) -- (0,2.6);
+  \draw[fill=white, thick] (0,1.3) circle (0.28);
+  \draw[->] (0,1.08) -- (0,1.52);
+  \node[left] at (-0.3,1.3) {$\mathscr{E}_1$};
+  % Top branch: R1 and R2
+  \draw[thick] (0,2.6) -- (0.8,2.6) rectangle (1.6,2.85);
+  \draw[thick] (0,2.6) -- (0.8,2.6);
+  \draw[fill=white, thick] (0.8,2.48) rectangle (1.6,2.72);
+  \node[above] at (1.2,2.75) {$R_1$};
+  \draw[thick, ->] (1.75,2.6) -- (2.15,2.6) node[above] {$i_1$};
+  \draw[thick] (1.6,2.6) -- (2.5,2.6) -- (3.3,2.6);
+  \draw[fill=white, thick] (3.3,2.48) rectangle (4.1,2.72);
+  \node[above] at (3.7,2.75) {$R_2$};
+  \draw[thick] (4.1,2.6) -- (5.0,2.6);
+  % Bottom wire
+  \draw[thick] (0,0) -- (5.0,0);
+  % Middle branch: L
+  \draw[thick] (2.5,2.6) -- (2.5,1.8);
+  \draw[thick, decorate, decoration={coil, aspect=0.5, segment length=3mm, amplitude=1.4mm}] (2.5,1.8) -- (2.5,0.8);
+  \node[right] at (2.7,1.3) {$L$};
+  \draw[thick] (2.5,0.8) -- (2.5,0);
+  % Right branch: C and E2
+  \draw[thick] (5.0,2.6) -- (5.0,2.0);
+  \draw[thick] (4.75,2.0) -- (5.25,2.0);
+  \draw[thick] (4.75,1.82) -- (5.25,1.82);
+  \node[right] at (5.3,1.91) {$C$};
+  \draw[thick] (5.0,1.82) -- (5.0,0);
+  \draw[fill=white, thick] (5.0,0.85) circle (0.28);
+  \draw[->] (5.0,1.07) -- (5.0,0.63);
+  \node[right] at (5.3,0.85) {$\mathscr{E}_2$};
+\end{tikzpicture}\\[2pt]
+\textit{电试（三）图3.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 42 ---
+【题4】几何图形化的 $R, L$ 网络如电试（三）图4.1所示，其中每一根直线段都代表一条相同的 $R, L$ 串联电路，对于所取的交流角频率 $\omega$，有 $\omega L = \sqrt{3} R$．
+\begin{enumerate}
+  \item 试计算 $A, B$ 之间的等效阻抗 $Z_{AB}$（复阻抗 $\tilde{Z}_{AB}$ 的模量），答案仅用 $R$ 表示．
+  \item 以 $A$ 为输入端，$D$ 为输出端，为使 $A, D$ 之间网络总功率的功率因数成为 $\cos\varphi = \sqrt{2}/2$，可在每一支路上串联一个相同的电容 $C_1$．试求最小的 $C_1$ 值，答案仅用 $\omega$ 和 $R$ 表述．
+  \item 每一支路都不串联电容，但在 $D$ 点之外串联一个电容 $C_2$，使网络 $AD$ 与 $C_2$ 构成的串联组总功率的功率因数成为 $\cos\varphi = \sqrt{2}/2$．试求最小的 $C_2$ 值，答案仍用 $\omega$ 和 $R$ 表述．
+\end{enumerate}
+\begin{center}
+\begin{tikzpicture}[scale=1.0]
+  % Regular hexagon with center connected to 6 vertices? Let's check:
+  % A top-left, B top-right, C bottom-right, D bottom-left? Wait: A-F-E-D-C-B?
+  % Looking at 电试（三）图4.1: hexagon vertices top-left A, top-right B, right C, bottom-right D, bottom-left E, left F? No, it's rotated:
+  % Top: B(1, 1.73), A(-1, 1.73)? Let's place 6 vertices:
+  % A(-1.2, 1.8), B(1.2, 1.8), C(2.2, 0), D(1.2, -1.8), E(-1.2, -1.8), F(-2.2, 0), plus center O
+  \coordinate (O) at (0,0);
+  \coordinate (A) at (120:1.9);
+  \coordinate (B) at (60:1.9);
+  \coordinate (C) at (0:1.9);
+  \coordinate (D) at (-60:1.9);
+  \coordinate (E) at (-120:1.9);
+  \coordinate (F) at (180:1.9);
+  \draw[thick] (A) -- (B) -- (C) -- (D) -- (E) -- (F) -- cycle;
+  \foreach \p in {A,B,C,D,E,F} {
+    \draw[thick] (O) -- (\p);
+    \fill (\p) circle (1.5pt);
+  }
+  \fill (O) circle (1.5pt);
+  \node[above left] at (A) {$A$};
+  \node[above right] at (B) {$B$};
+  \node[right] at (C) {$C$};
+  \node[below right] at (D) {$D$};
+  \node[below left] at (E) {$E$};
+  \node[left] at (F) {$F$};
+\end{tikzpicture}\\[2pt]
+\textit{电试（三）图4.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 43 ---
+【题5】锯齿波形电源对应的 $RC$ 串联暂态过程．
+电路如电试（三）图5.1所示，开始时断路，电容器上无电量．$t = 0$ 时合上电键 $K$，设 $\mathscr{E} \sim t$ 的关系如电试（三）图5.2所示，且 $T = RC$，试求 $t = NT\ (N = 1, 2, 3, \cdots)$ 时，电容器正极板上的电量 $Q_N$，并给出 $N \to \infty$ 的 $Q_N$ 极限．
+\begin{center}
+\begin{minipage}[b]{0.42\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.95]
+  \draw[thick] (0,0) -- (0,2.2) -- (1.0,2.2);
+  \draw[thick] (1.0,2.2) -- (1.4,2.45);
+  \node[above] at (1.2,2.45) {$K$};
+  \draw[thick] (1.45,2.2) -- (2.1,2.2);
+  \draw[fill=white, thick] (2.1,2.08) rectangle (2.9,2.32);
+  \node[above] at (2.5,2.35) {$R$};
+  \draw[thick] (2.9,2.2) -- (3.6,2.2) -- (3.6,1.25);
+  \draw[thick] (3.35,1.25) -- (3.85,1.25);
+  \draw[thick] (3.35,1.05) -- (3.85,1.05);
+  \node[right] at (3.9,1.15) {$C$};
+  \draw[thick] (3.6,1.05) -- (3.6,0) -- (0,0);
+  % Battery E on left
+  \draw[fill=white, draw=none] (-0.25,0.9) rectangle (0.25,1.3);
+  \draw[thick] (-0.25,1.25) -- (0.25,1.25);
+  \draw[very thick] (-0.12,1.02) -- (0.12,1.02);
+  \node[left] at (-0.3,1.12) {$\mathscr{E}$};
+\end{tikzpicture}\\[2pt]
+\textit{电试（三）图5.1}
+\end{minipage}
+\hfill
+\begin{minipage}[b]{0.52\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[->] (-0.3,0) -- (4.8,0) node[right] {$t$};
+  \draw[->] (0,-0.2) -- (0,2.0) node[left] {$\mathscr{E}$};
+  \node[below left] at (0,0) {$O$};
+  \draw[thick] (0,0) -- (1.2,1.4) -- (1.2,0) -- (2.4,1.4) -- (2.4,0) -- (3.6,1.4) -- (3.6,0) -- (4.2,0.7);
+  \draw[dashed] (0,1.4) node[left] {$\mathscr{E}_0$} -- (3.6,1.4);
+  \node[below] at (1.2,0) {$T$};
+  \node[below] at (2.4,0) {$2T$};
+  \node[below] at (3.6,0) {$3T$};
+  \node at (4.4,0.4) {$\cdots$};
+\end{tikzpicture}\\[2pt]
+\textit{电试（三）图5.2}
+\end{minipage}
+\end{center}
+\vfill
+\newpage

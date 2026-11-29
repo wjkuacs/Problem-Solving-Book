@@ -1,16 +1,22 @@
-\textbf{1-1} 如力图1-1-1，直角三角形ABC在铅垂平面内，斜边AC与水平边BC的夹角为$\alpha$，一质点从A点由静止出发，在重力作用下到达C点。当所循路径为从A经AB和BC时，从A到B需时 $t_{1}$，从B到C需时 $t_{2}$；当所循路径为AC时需时 $t_{3}$，假定质点拐折时不花费时间，且只改变速度方向而速度大小不变。
+\textbf{1-1} 如力图1-1-1，直角三角形 $ABC$ 在铅垂平面内，斜边 $AC$ 与水平边 $BC$ 的夹角为 $\alpha$，一质点从 $A$ 点由静止出发，在重力作用下到达 $C$ 点。当所循路径为从 $A$ 经 $AB$ 和 $BC$ 时，从 $A$ 到 $B$ 需时 $t_{1}$，从 $B$ 到 $C$ 需时 $t_{2}$；当所循路径为 $AC$ 时需时 $t_{3}$，假定质点拐折时不花费时间，且只改变速度方向而速度大小不变。
 
 1. 为使循上述两条路径由 $A$ 到 $C$ 所需时间相等，即使 $t_1 + t_2 = t_3$，试问角 $\alpha$ 应为多大？
 
 2. 设角 $\alpha$ 取上述值，设质点只能在三角形范围内沿竖直路径和水平路径从 $A$ 点到达 $C$ 点，显然有无穷多种选择。试问什么路径花费的时间最多？什么路径花费的时间最少？所需的最长时间与最短时间之比是多少？
 
-
-
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图1-1-1.png}\\[2pt]
+\begin{tikzpicture}[scale=0.95]
+  \coordinate (A) at (0,2.0);
+  \coordinate (B) at (0,0);
+  \coordinate (C) at (3.6,0);
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+  \node[above left] at (A) {$A$};
+  \node[below left] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \draw (C) ++(180:0.65) arc (180:151:0.65);
+  \node at (2.75,0.22) {$\alpha$};
+\end{tikzpicture}\\[2pt]
 \textit{力图1-1-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -25,13 +31,25 @@
 
 \textbf{1-4} 如力图1-4-1，在倾角为 $\theta$ 的山坡平面上有一门大炮，大炮相对于山坡的仰角为 $\alpha$，发射炮弹的初速为 $v_{0}$。试求炮弹着点的位置，并求能达到最大射程的仰角，忽略空气阻力。
 
-
-
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图1-4-1.png}\\[2pt]
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick, ->] (0,0) -- (4.2,0) node[below] {$x$};
+  \draw[thick, ->] (0,0) -- (0,2.2) node[left] {$y$};
+  \node[below left] at (0,0) {$O$};
+  % Slope
+  \draw[thick] (0,0) -- (3.8,1.38);
+  % Cannon
+  \draw[thick, rotate=52] (-0.3,-0.05) rectangle (0.55,0.05);
+  \draw[fill=white, thick] (0,0) circle (0.16);
+  % Trajectory
+  \draw[thick] (0.25,0.32) .. controls (1.4,1.65) and (2.4,1.5) .. (3.05,1.11);
+  \node[below right] at (2.95,1.05) {$(x_1, y_1)$};
+  \draw (0.95,0) arc (0:20:0.95);
+  \node at (1.15,0.2) {$\theta$};
+  \draw (0.7,0.25) arc (20:52:0.75);
+  \node at (0.65,0.5) {$\alpha$};
+\end{tikzpicture}\\[2pt]
 \textit{力图1-4-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -39,36 +57,88 @@
 \textbf{1-5} 两质点在地面上同一地点以相同速率 $v_{0}$ 从不同抛射角抛出。试证明，当两质点的射程 $R$ 相同时，它们在空中飞行时间的乘积为 $\dfrac{2R}{g}$，忽略空气阻力。
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图1-5-1.png}\\[2pt]
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick, ->] (0,0) -- (4.2,0) node[below] {$x$};
+  \draw[thick, ->] (0,0) -- (0,2.4) node[left] {$y$};
+  \node[below left] at (0,0) {$O$};
+  \draw[thick, dashed] (0,0) -- (2.3,2.3);
+  \draw[thick] (0,0) .. controls (1.1,2.6) and (2.2,2.6) .. (3.3,0);
+  \draw[thick] (0,0) .. controls (1.2,0.85) and (2.2,0.85) .. (3.3,0);
+  \draw[thick, ->] (0,0) -- (0.65,1.15) node[above] {$\boldsymbol{v}_0$};
+  \draw[thick, ->] (0,0) -- (1.15,0.65) node[above] {$\boldsymbol{v}_0$};
+  \draw (0.55,0) arc (0:60:0.55);
+  \node at (0.72,0.25) {$\alpha_2$};
+  \draw (0.95,0) arc (0:29:0.95);
+  \node at (1.15,0.2) {$\alpha_1$};
+  \draw[dashed] (1.75,0) arc (0:45:1.75);
+  \node at (1.95,0.65) {$45^\circ$};
+  \draw (0,-0.15) -- (0,-0.65);
+  \draw (3.3,-0.15) -- (3.3,-0.65);
+  \draw[<->] (0,-0.4) -- (3.3,-0.4) node[midway, fill=white, inner sep=2pt] {$R$};
+\end{tikzpicture}\\[2pt]
 \textit{力图1-5-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
 
 \textbf{1-6} 如力图1-6-1，位于地面的水枪与一竖直墙的垂直距离为 $d = 3.0\,\mathrm{m}$，墙高 $h = 4.0\,\mathrm{m}$。从水枪喷出初速恒定的水流，为使水流刚好能越过墙顶，试问水流从枪口喷出的初速 $v_{0}$ 的最小值以及水枪的仰角 $\alpha$ 各为多少？忽略空气阻力，重力加速度 $g$ 取 $10\,\mathrm{m/s^2}$。
 
-
-
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图1-6-1.png}\\[2pt]
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick, ->] (0,0) -- (3.4,0) node[below] {$x$};
+  \draw[thick, ->] (0,0) -- (0,2.8) node[left] {$y$};
+  \node[below left] at (0,0) {$O$};
+  % Wall
+  \draw[thick, pattern=north east lines] (2.4,0) rectangle (2.55,2.4);
+  % Trajectory & dashed line
+  \draw[thick] (0,0) .. controls (0.8,1.5) and (1.6,2.1) .. (2.4,2.4);
+  \draw[thick, dashed] (0,0) -- (2.4,2.4);
+  \draw[thick, ->] (0,0) -- (0.55,1.25) node[above] {$\boldsymbol{v}_0$};
+  \draw (0.45,0) arc (0:66:0.45);
+  \node at (0.52,0.3) {$\alpha$};
+  \draw (0.95,0) arc (0:45:0.95);
+  \node at (1.12,0.35) {$\theta$};
+  % Dimensions d and h
+  \draw (0,-0.15) -- (0,-0.65);
+  \draw (2.55,-0.15) -- (2.55,-0.65);
+  \draw[<->] (0,-0.4) -- (2.55,-0.4) node[midway, fill=white, inner sep=2pt] {$d$};
+  \draw (2.7,0) -- (3.1,0);
+  \draw (2.7,2.4) -- (3.1,2.4);
+  \draw[<->] (2.9,0) -- (2.9,2.4) node[midway, fill=white, inner sep=1pt] {$h$};
+\end{tikzpicture}\\[2pt]
 \textit{力图1-6-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
 
 \textbf{1-7} 如力图1-7-1，球1和球2均从同一点水平抛出，起抛点离水平地面的高度为 $H$。两球的水平初速分别为 $v_{1}$ 和 $v_{2}$ $(v_{1} > v_{2})$。球1抛出后刚好能越过位于 $x_{P}$ 处的竖直杆的顶端，并落于地面上的 $R$ 点，$R$ 点与 $O$ 点的距离为 $R$。球2抛出后落于地面，与地面作弹性碰撞，反弹后也刚好越过杆顶，并落在同一点 $R$。试求：1. 比值 $\dfrac{v_1}{v_2}$。2. 杆的位置 $x_{P}$。3. 杆的高度 $h$。
 
-
-
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图1-7-1.png}\\[2pt]
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick, ->] (0,0) -- (4.2,0) node[below] {$x$};
+  \draw[thick, ->] (0,0) -- (0,2.5) node[left] {$y$};
+  \node[below] at (0,-0.05) {$O$};
+  % Ball 1 parabola: y = 2.0*(1 - (x/3.6)^2)
+  \draw[thick, domain=0:3.6, samples=40] plot (\x, {2.0*(1 - (\x/3.6)^2)});
+  % Ball 2 bouncing parabola: 0..1.2, 1.2..3.6
+  \draw[thick, domain=0:1.2, samples=25] plot (\x, {2.0*(1 - (\x/1.2)^2)});
+  \draw[thick, domain=1.2:3.6, samples=40] plot (\x, {2.0*(1 - ((\x-2.4)/1.2)^2)});
+  % Pole at x_P = 1.8, y = 1.5
+  \draw[thick, pattern=north east lines] (1.74,0) rectangle (1.86,1.5);
+  \draw[thick, dashed] (2.4,0) -- (2.4,2.0);
+  \node[below] at (1.2,-0.05) {$\frac{1}{3}R$};
+  \node[below] at (1.8,-0.05) {$x_P$};
+  \node[below] at (2.4,-0.05) {$\frac{2}{3}R$};
+  \node[below] at (3.6,-0.05) {$R$};
+  \node[right] at (1.9,0.75) {$h$};
+  % Velocities
+  \draw[thick, ->] (0,2.0) -- (1.0,2.0) node[above] {$\boldsymbol{v}_2$};
+  \draw[thick, ->] (0,2.05) -- (1.55,2.05) node[above] {$\boldsymbol{v}_1$};
+  % H dimension
+  \draw (-0.4,2.0) -- (0,2.0);
+  \draw[<->] (-0.25,0) -- (-0.25,2.0) node[midway, fill=white, inner sep=1pt] {$H$};
+\end{tikzpicture}\\[2pt]
 \textit{力图1-7-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -80,10 +150,25 @@
 2. 试问导弹经多长时间击中飞行物。
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图1-8-1.png}\\[2pt]
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick, ->] (0,0) -- (3.8,0) node[below] {$x$};
+  \draw[thick, ->] (0,0) -- (0,3.2) node[left] {$y$};
+  \node[below left] at (0,0) {$O$};
+  \draw[thick, dashed] (2.8,0) -- (2.8,3.2);
+  \node[below] at (2.8,-0.05) {$L$};
+  % Trajectory
+  \draw[thick] (0,0) .. controls (1.2,0.5) and (1.9,1.35) .. (2.5,2.9);
+  \fill (1.0,0.55) circle (1.5pt) node[above left] {$P(x, y)$};
+  \fill (1.65,1.25) circle (1.5pt);
+  \draw[thick, dashed] (1.0,0.55) -- (2.8,2.05) node[right] {$y_{\mathrm{f}}(t)$};
+  \draw[thick, dashed] (1.65,1.25) -- (2.8,2.65) node[right] {$y_{\mathrm{f}}(t+\mathrm{d}t)$};
+  \draw[thick, dashed] (1.0,0.55) -- (2.8,0.55) node[right] {$y$};
+  \draw[thick, dashed] (1.0,0.55) -- (1.0,0) node[below] {$x$};
+  \draw (1.5,0.55) arc (0:40:0.5);
+  \node at (1.68,0.75) {$\theta$};
+  \draw[decorate, decoration={brace, amplitude=4pt}] (0.95,0.62) -- (1.6,1.32) node[midway, above left] {$\mathrm{d}s$};
+\end{tikzpicture}\\[2pt]
 \textit{力图1-8-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -93,10 +178,31 @@
 试求：1. 小球的加速度。2. 小球的轨迹方程。
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图1-9-1.png}\\[2pt]
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick] (0,0) circle (1.4);
+  \draw[thick, dashed] (0,0) -- (70:1.4) node[midway, left] {$r$};
+  \draw[thick, dashed] (0,0) -- (35:1.4);
+  \draw (70:0.55) arc (70:35:0.55);
+  \node at (52:0.78) {$\mathrm{d}\varphi$};
+  \node[below right] at (35:0.95) {$t$};
+  \node[left] at (70:1.15) {$t+\mathrm{d}t$};
+  % Unwound string at t
+  \draw[thick] (35:1.4) -- (2.5,-0.5);
+  \draw[fill=white, thick] (2.5,-0.5) circle (0.08);
+  \draw[thick, ->] (2.55,-0.45) -- (3.3,0.1) node[right] {$\boldsymbol{v}$};
+  \node[above right] at (1.85,0.2) {$l$};
+  % Unwound string at t+dt
+  \draw[thick] (70:1.4) -- (3.0,0.4);
+  \draw[fill=white, thick] (3.0,0.4) circle (0.08);
+  \node[above] at (2.2,0.75) {$l+\mathrm{d}l$};
+  \draw (1.35,0.85) arc (-25:-55:0.45);
+  \node[right] at (1.45,0.6) {$\mathrm{d}\varphi$};
+  % Velocity triangle inset
+  \draw[thick, ->] (3.0,0.48) -- (3.15,1.25) node[left] {$\boldsymbol{v}$};
+  \draw[thick, ->] (3.08,0.45) -- (3.75,0.88) node[right] {$\boldsymbol{v}$};
+  \draw[thick, ->] (3.75,0.88) -- (3.15,1.25) node[midway, above right] {$\mathrm{d}\boldsymbol{v}$};
+\end{tikzpicture}\\[2pt]
 \textit{力图1-9-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -110,23 +216,41 @@
 3. 试用作图法定性画出小环加速度在自然坐标系中的两个分量（切向加速度和法向加速度）。
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图1-10-1.png}\\[2pt]
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick, dashed] (0,0) -- (3.6,0);
+  \node[below left] at (0,0) {$O$};
+  \node[below] at (2.8,-0.15) {极轴};
+  \draw[thick] (0,0) -- (24:3.6);
+  \fill (24:1.8) circle (2pt);
+  \node[above left] at (24:1.1) {$r$};
+  \draw[thick, ->] (24:1.4) ++(0,0.22) -- ++(24:0.85) node[midway, above] {$\boldsymbol{v}$};
+  \draw (0.75,0) arc (0:24:0.75);
+  \node at (0.95,0.2) {$\varphi$};
+  \draw[thick, ->] (3.85,0.95) arc (0:45:0.65) node[above left] {$\omega$};
+\end{tikzpicture}\\[2pt]
 \textit{力图1-10-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
 
 \textbf{1-11} 如力图1-11-1所示，质点 $A$ 和质点 $B$ 同时从 $A$、$B$ 两点出发，分别以速度 $v_{1}$ 沿 $AB$ 和以速度 $v_{2}$ 沿 $BC$ 作匀速直线运动，$BC$ 和 $AB$ 的夹角为 $\alpha$，开始时质点 $A$ 和质点 $B$ 相距为 $l$，试求两质点之间的最短距离。
 
-
-
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图1-11-1.png}\\[2pt]
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick, dashed] (0,0) -- (3.4,0);
+  \draw[thick, dashed] (3.4,0) -- (0,1.6);
+  \node[below left] at (0,0) {$A$};
+  \node[below right] at (3.4,0) {$B$};
+  \node[above left] at (0,1.6) {$C$};
+  \draw[thick, ->] (0,0) -- (1.0,0) node[below] {$\boldsymbol{v}_1$};
+  \draw[thick, ->] (3.4,0) -- (2.5,0.42) node[above] {$\boldsymbol{v}_2$};
+  \draw (2.6,0) arc (180:155:0.8);
+  \node at (2.4,0.16) {$\alpha$};
+  \draw (0,-0.4) -- (0,-0.85);
+  \draw (3.4,-0.4) -- (3.4,-0.85);
+  \draw[<->] (0,-0.62) -- (3.4,-0.62) node[midway, fill=white, inner sep=2pt] {$l$};
+\end{tikzpicture}\\[2pt]
 \textit{力图1-11-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -136,48 +260,83 @@
 试求：1. 小船的运动轨迹。2. 小船返回本岸时，所到处与原出发点的距离是多少。
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图1-12-1.png}\\[2pt]
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick, ->] (0,0) -- (4.2,0) node[below] {$x$};
+  \draw[thick, ->] (0,0) -- (0,2.2) node[left] {$y$};
+  \node[below left] at (0,0) {$O$};
+  \draw[thick] (0,0) .. controls (0.6,1.35) and (1.4,1.65) .. (2.1,1.6) .. controls (2.8,1.55) and (3.3,0.9) .. (3.6,0);
+  \draw[thick, dashed] (0,1.38) node[left] {$\frac{L}{4}$} -- (1.2,1.38) -- (1.2,0) node[below] {$x_1$};
+  \node[below] at (3.6,-0.02) {$x_2$};
+  \draw[thick, ->] (1.3,1.85) -- (2.1,1.85) node[right] {水流};
+\end{tikzpicture}\\[2pt]
 \textit{力图1-12-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
 
 \textbf{1-13} 如力图1-13-1，一条笔直的河流宽度为 $d$，河水以恒定的速度 $v_{0}$ 流动。小船从河岸的 $A$ 点出发，为了到达对岸的 $O$ 点，相对于河水以恒定的速率 $v^{\prime}$ $(v^{\prime} > v_{0})$ 运动，不论小船驶到何处，它的运动方向总是指向 $O$ 点。已知 $\overline{AO} = r_0$，$\angle AOP = \varphi_0$，试求小船运动的轨迹。若 $O$ 点刚好在 $A$ 点的对面（即 $\overline{AO} = d$），结果又如何？
 
-
-
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图1-13-1.png}\\[2pt]
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick] (-1.8,2.2) -- (3.0,2.2);
+  \draw[thick] (-1.8,0) -- (3.0,0);
+  \node[above] at (-1.1,2.25) {$A$};
+  \node[below] at (0.3,0) {$O$};
+  \node[below] at (2.6,0) {$P$};
+  % Boat trajectory
+  \draw[thick] (-1.1,2.2) .. controls (0.8,1.85) and (1.3,0.75) .. (0.3,0);
+  \draw[thick, dashed] (-1.1,2.2) -- (0.3,0) node[midway, left] {$r_0$};
+  \draw[thick, ->] (-1.1,2.2) -- ++(-57:0.65) node[below left] {$\boldsymbol{v}'$};
+  \draw[thick, dashed] (0.1,1.85) -- (0.3,0);
+  \draw[thick, ->] (0.1,1.85) -- ++(-96:0.65) node[left] {$\boldsymbol{v}'$};
+  \draw[thick, dashed] (0.9,0.95) -- (0.3,0);
+  \draw[thick, ->] (0.9,0.95) -- ++(-122:0.55) node[above left] {$\boldsymbol{v}'$};
+  \draw (0.3,0) ++(0:0.45) arc (0:123:0.45);
+  \node[right] at (0.75,0.28) {$\varphi_0$};
+  \draw[thick, ->] (1.6,1.2) -- (2.5,1.2) node[midway, below] {$\boldsymbol{v}_0$};
+  \draw[<->] (-1.5,0) -- (-1.5,2.2) node[midway, fill=white, inner sep=1pt] {$d$};
+\end{tikzpicture}\\[2pt]
 \textit{力图1-13-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
 
 \textbf{1-14} 如力图1-14-1，轮子在水平面上以角速度 $\omega$ 作纯滚动，已知轮子的质心速度为 $v_{\mathrm{c}}$，试求轮边缘上任一点 $A$ 的绝对速度，$A$ 点的位置用 $\theta$ 角表示。
 
-
-
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图1-14-1.png}\\[2pt]
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick] (0,0) circle (1.4);
+  \draw[thick] (-1.8,-1.4) -- (1.8,-1.4);
+  \node[below] at (0,-1.45) {$M$};
+  \draw[thick, dashed] (0,0) -- (0,-1.4);
+  \draw[thick, dashed] (0,0) -- (150:1.4) node[above left] {$A$};
+  \draw (0,-0.45) arc (-90:-210:0.45);
+  \node[left] at (-0.42,-0.32) {$\theta$};
+  \node[above left] at (0,0) {$O$};
+  \draw[thick, ->] (0,0) -- (0.75,0) node[right] {$\boldsymbol{v}_{\mathrm{c}}$};
+  \draw[thick, ->] (45:1.6) arc (45:10:1.6) node[midway, above right] {$\omega$};
+\end{tikzpicture}\\[2pt]
 \textit{力图1-14-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
 
-\textbf{1-15} 如力图1-15-1，半径为 $R$ 的圆环静止不动，半径为 $r$ 的圆盘沿圆环内侧作无滑动的滚动，圆盘中心 C 点绕环中心 O 点的角速度恒为 $\Omega$。试求圆盘上与圆环相接触的 A 点相对圆环的加速度。
-
-
+\textbf{1-15} 如力图1-15-1，半径为 $R$ 的圆环静止不动，半径为 $r$ 的圆盘沿圆环内侧作无滑动的滚动，圆盘中心 $C$ 点绕环中心 $O$ 点的角速度恒为 $\Omega$。试求圆盘上与圆环相接触的 $A$ 点相对圆环的加速度。
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图1-15-1.png}\\[2pt]
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick] (0,0) circle (1.7);
+  \draw[thick] (1.05,0) circle (0.65);
+  \node[left] at (-0.05,0) {$O$};
+  \draw[thick, dashed] (0,0) -- (0,-1.7);
+  \node[left] at (0,-0.85) {$R$};
+  \node[below left] at (1.05,-0.05) {$C$};
+  \draw[thick, dashed] (1.05,0) -- (1.7,0) node[midway, below] {$r$};
+  \node[right] at (1.72,0) {$A$};
+  \draw[thick, ->] (1.05,0) -- (1.05,0.95) node[left] {$\boldsymbol{v}_C$};
+  \draw[thick, ->] (1.7,0) -- (1.7,-0.95) node[below] {$\boldsymbol{\omega}\times\boldsymbol{r}$};
+\end{tikzpicture}\\[2pt]
 \textit{力图1-15-1}
-\end{tabular}
 \end{center}
 \vfill
+\newpage

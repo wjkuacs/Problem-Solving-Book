@@ -1,0 +1,178 @@
+% 综合试题（三） (PDF printed pages 80-89)
+
+% --- Page 80 ---
+【题1】试解以下各题．
+\begin{enumerate}
+  \item 半径为 $R$ 的圆环在水平地面上向前做纯滚动，设前进的速度为常量 $v_0$．试求圆环上任意一点 $P$ 在运动过程中加速度的最大值 $a_{\max}$ 与最小值 $a_{\min}$ 之差．
+  \item 只要圆环（半径为 $R$）在水平面上始终向前做纯滚动，无论是匀速前进还是变速前进，圆环上任意点 $P$ 的轨道都是相同的曲线，称为滚轮线．试求滚轮线最低处的曲率半径 $\rho_1$ 和最高处的曲率半径 $\rho_2$．
+  \item 如综试（三）图1.1所示，在竖直平面内取沿水平方向为 $x$ 轴，半径为 $R$ 的圆环在 $x$ 轴下方贴着 $x$ 轴做纯滚动，圆环上任意一点的运动轨迹当然也是滚轮线，又称摆线．如综试（三）图1.1所示，在一光滑摆线轨道内侧的任意一个非最低位置上放一个光滑小球．小球自静止释放后，将在摆线轨道上往返运动．已经证明，小球在摆线上往返运动的周期 $T$ 与小球质量及小球的初始位置均无关，即 $T$ 是仅由摆线参量 $R$ 及重力加速度 $g$ 确定的恒量．试求 $T$ 的大小．
+\end{enumerate}
+\begin{center}
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick, ->] (-1.2,0) -- (6.2,0) node[below] {$x$};
+  \draw[thick, ->] (0,0.4) -- (0,-2.0) node[left] {$g$};
+  % Rolling circle at x=0, center (0,-0.8), radius 0.8
+  \draw[thick] (0,-0.8) circle (0.8);
+  \draw[dashed] (0,-0.8) -- (-0.6,-1.3) node[midway, above left] {$R$};
+  \draw[->] (-0.95,-0.55) arc (160:195:1.0);
+  % Cycloid: x = 0.8*(t - sin t), y = -0.8*(1 - cos t), t from 0 to 2pi
+  \draw[thick, domain=0:6.283, samples=60] plot ({0.8*(\x - sin(\x r))}, {-0.8*(1 - cos(\x r))});
+  \draw[dashed] (0,-1.6) -- (2.51,-1.6);
+  % Small ball on cycloid at t=1.6
+  \fill ({0.8*(1.6 - sin(1.6 r))}, {-0.8*(1 - cos(1.6 r))}) circle (2pt) node[right] {小球};
+  \node at (4.1,-0.9) {摆线};
+\end{tikzpicture}\\[2pt]
+\textit{综试（三）图1.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 81 ---
+【题2】假定各国在发射卫星时都必须遵从以下规定：卫星进入轨道后不允许离开与本国领土和领海对应的领空，即卫星与地心的连线和地球表面的交点必须落在本国的领土和领海上．为了以下讨论的需要，给出同步卫星的轨道半径为 $R_0 = 4.21\times 10^4\text{ km}$．
+\begin{enumerate}
+  \item 试问：一个占据北纬 $20^\circ$ 到北纬 $50^\circ$ 领空范围的国家，是否可能发射一颗不用动力飞行的卫星并遵从上述规定？对于另一个占据北纬 $15^\circ$ 到南纬 $10^\circ$ 领空范围的国家，又如何？
+  \item 现在讨论一个具体问题．某国发射了一颗周期 $T_0 = 1\text{ d}$ 的不用动力飞行的卫星，卫星的轨道平面即为赤道平面．容易理解，如果卫星采取椭圆轨道，则卫星相对地心的角速度就不是恒定值，即卫星与地面上的参考点之间会发生相对运动．假设这个国家仅拥有 $\theta_0 = 2^\circ$ 经度范围的赤道领空，则需将卫星椭圆轨道的偏心率 $e$ 限制在一个很小的范围内，以确保卫星不离开本国领空．设卫星椭圆轨道的半长轴为 $A$，半短轴为 $B$，则椭圆焦点与椭圆中心的间距 $C$ 为
+  \[
+    C = \sqrt{A^2 - B^2}
+  \]
+  椭圆偏心率 $e$ 的定义为 $e = C/A$．试求椭圆偏心率 $e$ 的最大可取值．
+  \item 一个没有赤道领空的国家决定发射一颗靠动力飞行的卫星，卫星定点在北纬 $40^\circ$ 的某城市上空，卫星与地心的间距刚好是 $R_0$．设卫星进入轨道时带有燃料火箭，空载火箭的质量为 $1.0\times 10^3\text{ kg}$，内装燃料 $9.0\times 10^3\text{ kg}$，卫星主体质量为 $100\text{ kg}$．若火箭喷气速度为 $5\text{ km/s}$．试求卫星可定位的最长时间 $t_e$．
+\end{enumerate}
+\vfill
+\newpage
+
+% --- Page 83 ---
+【题3】自由长度为 $L_0$、截面积为 $S$ 且面积变化可以忽略不计的柱形匀质弹性体，其杨氏模量 $E$ 与弹性系数 $K$ 之间的关系为
+\[
+  E = \frac{K L_0}{S}
+\]
+将自由长度为 $L_0$、质量为 $m$、弹性系数为 $K$（常量）的匀质圆柱形弹性体垂直悬挂，设悬挂过程中柱体的圆面积保持不变，且已达到平衡伸长的静止状态．
+\begin{enumerate}
+  \item 试求弹性体的总伸长量；
+  \item 取弹性体的悬挂处为坐标原点，取竖直向下的 $x$ 坐标，设 $K = mg/L_0$．试按弹性体伸长平衡时的位形，求出其质量线密度的分布．
+\end{enumerate}
+\vfill
+\newpage
+
+% --- Page 84 ---
+【题4】
+\begin{enumerate}
+  \item 试求解关于阻尼振动的两小题．
+  \begin{enumerate}
+    \item[(a)] 一单摆由长为 $l$ 的轻质细杆和质量为 $m$、密度为水密度 $\alpha$ 倍 $(\alpha > 1)$ 的小摆球组成，设单摆在水中做小角度摆动时，摆球所受阻力的大小与摆球在水中的运动速率成正比，比例系数为常量 $\gamma$．设细杆所受阻力可以忽略不计．试给出摆球做低阻尼摆动的条件．
+    \item[(b)] 在水平面上有如综试（三）图4.1所示的导电回路，$R$ 和 $L$ 已知，其余部分的电阻、电感等均可忽略，质量为 $m$、长为 $l$ 的导体棒放在框架上向右以初速 $v_0$ 运动，摩擦力可略．框架所在区域有方向如综试（三）图4.1所示的均匀磁场．试证明：导体棒运动速度随时间的变化与阻尼振动类似，并给出低阻尼、临界阻尼和高阻尼的条件．
+  \end{enumerate}
+  \item 试讨论受迫振动的暂态过程解和稳态解．为了讨论的需要，提供如下数学知识．
+
+  常系数线性二阶齐次微分方程 $\ddot{x} + p\dot{x} + qx = 0$ 的特征方程为 $r^2 + pr + q = 0$，它的两个根表示为 $r_1$ 和 $r_2$．
+  \begin{enumerate}
+    \item[(i)] 若 $r_1$ 和 $r_2$ 为不相等的实根，则微分方程的通解为 $x = C_1 e^{r_1 t} + C_2 e^{r_2 t}$；
+    \item[(ii)] 若 $r_1$ 和 $r_2$ 为相等的实根，均表示为 $r$，则微分方程的通解为 $x = (C_1 + C_2 t)e^{rt}$；
+    \item[(iii)] 若 $r_1 = a + bi$，$r_2 = a - bi$，则微分方程的通解为 $x = C e^{at} \cos(bt + \varphi_0)$．
+  \end{enumerate}
+  常系数线性二阶非齐次方程 $\ddot{x} + p\dot{x} + qx = f(t)$ 的通解为相应的齐次方程的通解和非齐次方程的一个特解 $x^*$ 之和．若 $f(t) = h\cos pt$ 且 $\pm ip$ 不是相应的齐次特征方程的根，则一个特解可表示为 $x^* = A\cos(pt + \varphi)$．
+
+  受迫振动的动力学方程的标准形式为
+  \[
+    \ddot{x} + 2\beta \dot{x} + \omega_0^2 x = h \cos pt
+  \]
+  其中的常量 $\beta, \omega_0, h, p$ 均不为零．
+  \begin{enumerate}
+    \item[(a)] 试导出 $x$ 的通解，此即暂态过程解．
+    \item[(b)] 试给出 $t \to \infty$ 的解及其中的有关常量，此即稳态解．
+  \end{enumerate}
+\end{enumerate}
+\vfill
+\newpage
+
+% --- Page 86 ---
+【题5】试求解以下三小题．
+\begin{enumerate}
+  \item 小孩猜糖．
+  过节时，常有大人将双手放在背后，把糖块藏在一只手中，然后伸手到小孩面前让猜．若小孩猜对了，得到糖块，若猜错了，重新藏后再猜．在这一游戏中，小孩往往因为多次猜错急得要哭，有些大人却以此为乐．试为孩子设计一种简易可行的猜糖方法，使大人在这个游戏中难以逗引孩子而兴味索然．
+  \item “盲”人打靶．
+  如综试（三）图5.1所示，取 $x$ 轴的原点 $O$ 为靶心，在靶心前方 $h$ 处为枪架，放置在枪架上的步枪枪管与 $x$ 轴在同一平面上．用布蒙住打靶者的双眼，打靶者因看不见靶心在何方位，致使综试（三）图5.1中枪管的 $\theta$ 角取值不定．为防止误伤后面的裁判，采用锁定装置限制 $\theta$ 角只能在 $-\pi/2$ 到 $\pi/2$ 之间取值．设打靶者所取 $\theta$ 值具有等概率分布，试求子弹在 $x$ 轴上的概率分布 $p(x)$．
+  \item 二维理想气体的麦克斯韦分布．
+  一维概率正态分布函数为
+  \[
+    p(x) = \frac{1}{\sqrt{2\pi}\sigma} e^{-x^2/(2\sigma^2)}, \qquad \sigma > 0
+  \]
+  一维理想气体处在温度为 $T$ 的平衡态时，其速度分布为一维正态分布，即
+  \[
+    F_1(v_x) = \frac{1}{\sqrt{2\pi}\sigma} e^{-v_x^2/(2\sigma^2)}
+  \]
+  式中 $\sigma = \sqrt{\frac{kT}{m}}$，其中：$k$ 为玻尔兹曼常量；$m$ 为分子质量．
+\end{enumerate}
+\begin{center}
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick, ->] (-2.0,0) -- (2.4,0) node[right] {$x$};
+  \node[above] at (0,0) {$O$};
+  \draw[thick, dashed] (0,0) -- (0,-2.2) node[below] {$S$};
+  \node[left] at (0,-1.1) {$h$};
+  \draw[thick, dashed] (0,-2.2) -- (1.0,-0.8);
+  \draw (0,-2.2) ++(54:0.65) arc (54:90:0.65);
+  \node at (0.28,-1.35) {$\theta$};
+\end{tikzpicture}\\[2pt]
+\textit{综试（三）图5.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 88 ---
+【题6】设仿照三相交流发电机设计出四相交流发电机，在四个线圈内分别产生交变电动势 $\mathscr{E}_1$、$\mathscr{E}_2$、$\mathscr{E}_3$ 和 $\mathscr{E}_4$，它们的峰值均为 $\mathscr{E}_0$，角频率均为 $\omega$，$\mathscr{E}_1$、$\mathscr{E}_2$、$\mathscr{E}_3$ 和 $\mathscr{E}_4$ 的相位依次超前 $\pi/2$（即 $\mathscr{E}_2$ 超前 $\mathscr{E}_1$，$\mathscr{E}_3$ 超前 $\mathscr{E}_2$，等等）．
+
+设再仿照三相电路中负载的星形连接，设计四相五线制的星形连接如综试（三）图6.1所示．其中各相的负载相应于角频率 $\omega$ 的复阻抗分别为 $\tilde{Z}_A$、$\tilde{Z}_B$、$\tilde{Z}_C$、$\tilde{Z}_D$，四个交变电动势 $\mathscr{E}_1$、$\mathscr{E}_2$、$\mathscr{E}_3$、$\mathscr{E}_4$ 分别通过 $A$、$B$、$C$、$D$ 四个端点及公共点 $O$ 与负载连接．设 $\mathscr{E}_1$、$\mathscr{E}_2$、$\mathscr{E}_3$、$\mathscr{E}_4$ 不会因与负载连接而发生变化．
+\begin{enumerate}
+  \item 设 $\mathscr{E}_1 = \mathscr{E}_0 \cos\omega t$，试求综试（三）图6.1中 $A$ 点与 $B$ 点、$A$ 点与 $C$ 点、$A$ 点与 $D$ 点之间线电压的瞬时值 $u_{AB}$、$u_{AC}$、$u_{AD}$．若 $\mathscr{E}_1$ 的有效值为 $220\text{ V}$，试问 $u_{AB}$、$u_{AC}$、$u_{AD}$ 的峰值各为多少？
+  \item 将 $\mathscr{E}_1$ 改用复电动势 $\tilde{\mathscr{E}}_1 = \mathscr{E}_0 e^{j\omega t}$，在此不考虑 $\mathscr{E}_0$ 的具体数值，假设综试（三）图6.1中的 $x$ 点和 $y$ 点均被切断．试求综试（三）图6.1所示方向的复电流 $\tilde{I}_A$．
+  \item 在第2问的基础上，进一步假设 $\tilde{Z}_A$ 为纯电阻 $R$，$\tilde{Z}_B$ 为 $L = R/\omega$ 的纯电感，$\tilde{Z}_C$ 为 $C = 1/(\omega R)$ 的纯电容．试再求 $\tilde{I}_A$．
+\end{enumerate}
+\begin{center}
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \coordinate (O) at (0,0);
+  \node[right] at (O) {$O$};
+  % Four diagonal arms from O
+  \draw[thick] (O) -- (-1.6,1.6) -- (-2.4,1.6) node[left] {$\mathscr{E}_1$};
+  \draw[thick] (O) -- (1.6,1.6) -- (1.6,2.1) -- (-2.4,2.1) node[left] {$\mathscr{E}_2$};
+  \draw[thick] (O) -- (1.6,-1.6) -- (1.6,-2.1) -- (-2.4,-2.1) node[left] {$\mathscr{E}_3$};
+  \draw[thick] (O) -- (-1.6,-1.6) -- (-2.4,-1.6) node[left] {$\mathscr{E}_4$};
+  % Neutral line x
+  \draw[thick] (O) -- (-2.4,0);
+  \draw[thick] (-1.9,0) -- (-1.9,0.12) node[above] {$x$};
+  % Cut mark y
+  \draw[thick] (-1.9,-1.6) -- (-1.9,-1.48) node[above] {$y$};
+  % Impedances as rotated rectangles
+  \begin{scope}[shift={(-0.8,0.8)}, rotate=-45]
+    \draw[fill=white, thick] (-0.35,-0.12) rectangle (0.35,0.12);
+  \end{scope}
+  \node[above right] at (-0.75,0.85) {$\tilde{Z}_A$};
+  \begin{scope}[shift={(0.8,0.8)}, rotate=45]
+    \draw[fill=white, thick] (-0.35,-0.12) rectangle (0.35,0.12);
+  \end{scope}
+  \node[above left] at (0.75,0.85) {$\tilde{Z}_B$};
+  \begin{scope}[shift={(0.8,-0.8)}, rotate=-45]
+    \draw[fill=white, thick] (-0.35,-0.12) rectangle (0.35,0.12);
+  \end{scope}
+  \node[below left] at (0.75,-0.85) {$\tilde{Z}_C$};
+  \begin{scope}[shift={(-0.8,-0.8)}, rotate=45]
+    \draw[fill=white, thick] (-0.35,-0.12) rectangle (0.35,0.12);
+  \end{scope}
+  \node[below right] at (-0.75,-0.85) {$\tilde{Z}_D$};
+  % Node labels A, B, C, D and current arrows
+  \node[above right] at (-1.6,1.6) {$A$};
+  \node[right] at (1.6,1.6) {$B$};
+  \node[right] at (1.6,-1.6) {$C$};
+  \node[below right] at (-1.6,-1.6) {$D$};
+  \draw[thick, ->] (-1.5,1.5) -- (-1.2,1.2);
+  \node[below left] at (-1.3,1.3) {$\tilde{I}_A$};
+  \draw[thick, ->] (1.5,1.5) -- (1.2,1.2);
+  \node[below right] at (1.3,1.3) {$\tilde{I}_B$};
+  \draw[thick, ->] (1.2,-1.2) -- (1.5,-1.5);
+  \node[above right] at (1.3,-1.3) {$\tilde{I}_C$};
+  \draw[thick, ->] (-1.5,-1.5) -- (-1.2,-1.2);
+  \node[above left] at (-1.3,-1.3) {$\tilde{I}_D$};
+\end{tikzpicture}\\[2pt]
+\textit{综试（三）图6.1}
+\end{center}
+\vfill
+\newpage

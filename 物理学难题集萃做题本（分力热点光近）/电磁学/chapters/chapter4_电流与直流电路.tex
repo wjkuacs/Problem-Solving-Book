@@ -1,0 +1,1193 @@
+% 电流、直流电路 (PDF printed pages 102-138)
+
+% --- Page 102 ---
+【题1】长方形导体块如电图4.1.1所示．从 $t = 0$ 开始，外加与导体表面垂直的均匀电场 $\boldsymbol{E}_0$，导体中开始有电流，导体两端的表面开始积累电荷．设 $\boldsymbol{E}_0$ 并不太强，故导体中自由电子的数密度近似不变，从而导体的电导率 $\sigma$ 可视为常数．设电子运动到导体两端后就停留在表面上．导体的表面很大，边缘效应可以忽略．试求导体表面积累电荷的面密度 $\sigma_e$ 及导体中电流密度 $j$ 随时间的变化．
+
+本题为导体在外电场下达到静电平衡的过程提供了一种简化模型．
+\begin{center}
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick] (-1.1,-1.1) rectangle (1.1,1.1);
+  \node[above] at (-1.1,1.15) {$-\sigma_e$};
+  \node[above] at (1.1,1.15) {$\sigma_e$};
+  \draw[thick, ->] (-2.2,0.5) -- (-1.3,0.5);
+  \draw[thick, ->] (-2.2,-0.5) -- (-1.3,-0.5);
+  \node at (-1.75,0) {$\boldsymbol{E}_0$};
+  \draw[thick, ->] (-0.3,0.5) -- (0.3,0.5) node[right] {$i$};
+  \draw[thick, ->] (-0.3,-0.5) -- (0.3,-0.5) node[right] {$j$};
+  \draw[thick, ->] (1.3,0.5) -- (2.2,0.5);
+  \draw[thick, ->] (1.3,-0.5) -- (2.2,-0.5);
+  \node at (1.75,0) {$\boldsymbol{E}_0$};
+\end{tikzpicture}\\[2pt]
+\textit{电图4.1.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 103 ---
+【题2】如电图4.2.1所示，圆柱形电阻器的截面积为 $S$，长为 $2L$，电导率为
+\[
+  \sigma =
+  \begin{cases}
+    \sigma_0\left(1 + \frac{x}{L}\right), & 0 < x < L \\[4pt]
+    \sigma_0\left(1 + \frac{2x}{L}\right), & L < x < 2L
+  \end{cases}
+\]
+在电阻器两端面之间加电压 $\Delta U$，电流恒定均匀地从一个端面流入，从另一端面流出．试求：
+\begin{enumerate}
+  \item 电阻器的电阻 $R$．
+  \item 电阻器中体电荷密度 $\rho_e$ 的分布（$x = L$ 处除外）．
+  \item 电阻器 $x = L$ 处的面电荷密度 $\sigma_e$．
+\end{enumerate}
+\begin{center}
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick] (0,-0.55) -- (3.8,-0.55);
+  \draw[thick] (0,0.55) -- (3.8,0.55);
+  \draw[thick] (0,0) ellipse (0.22 and 0.55);
+  \draw[thick] (3.8,0) ellipse (0.22 and 0.55);
+  \draw[thick, dashed] (1.9,0.55) arc (90:270:0.22 and 0.55);
+  \draw[thick, dashed] (1.9,0.55) arc (90:-90:0.22 and 0.55);
+  \draw[thick, ->] (-0.8,0) -- (0,0) node[midway, above] {$I$};
+  \draw[thick, ->] (3.8,0) -- (4.5,0) node[midway, above] {$I$};
+  \draw[thick, ->] (3.8,-0.55) -- (4.6,-0.55) node[below] {$x$};
+  \node[below] at (0,-0.6) {$O$};
+  \node[below] at (1.9,-0.6) {$L$};
+  \node[below] at (3.8,-0.6) {$2L$};
+  \node[above right] at (0.22,0.1) {$S$};
+  \draw (0,0.7) -- (0,1.15);
+  \draw (3.8,0.7) -- (3.8,1.15);
+  \draw[<->] (0,0.92) -- (3.8,0.92) node[midway, fill=white, inner sep=2pt] {$\Delta U$};
+\end{tikzpicture}\\[2pt]
+\textit{电图4.2.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 104 ---
+【题3】天气晴朗时，地球大气中沿径向有正的体电荷密度 $\rho_e(r)$ 分布，地球表面则有负的均匀面电荷密度 $\sigma_e$，这样，在大气中便有径向电场 $\boldsymbol{E}(r)$，从而形成径向电流．已知大气的电导率分布为
+\[
+  \sigma(r) = \sigma_0 + a(r - R)^2
+\]
+式中 $\sigma_0 = 3.0\times 10^{-14}\ (\Omega\cdot\text{m})^{-1}$，$a = 0.5\times 10^{-20}\ (\Omega\cdot\text{m}^3)^{-1}$，$R = 6\times 10^6\text{ m}$（地球半径），$r$ 从地球中心算起．已知地球表面的电场强度为
+\[
+  E(R) = -100\text{ V/m}
+\]
+负号表示电场强度指向地球中心．设地球作为导体，其内部无电荷，并设大气中的体电荷密度 $\rho_e(r)$ 及地球表面的面电荷密度 $\sigma_e$ 均不随时间变化（稳态近似），即大气中的径向电流是恒定的．试求：
+\begin{enumerate}
+  \item 地球表面的总电流强度．
+  \item 地球表面的面电荷密度 $\sigma_e$．
+  \item 地球大气中体电荷密度的分布 $\rho_e(r)$．
+  \item 大气顶层与地球表面之间的电势差 $V$．
+\end{enumerate}
+\vfill
+\newpage
+
+% --- Page 106 ---
+【题4】如电图4.4.1所示，在 $0 \le r < R_1$ 的球形区域内，充满了电容率（又称介电常量）为 $\varepsilon_1$、电导率为 $\sigma_1$ 的均匀介质．在 $R_1 < r < R_2$ 的球壳状区域内，充满了电容率为 $\varepsilon_2$、电导率为 $\sigma_2$ 的另一种均匀介质．在 $R_2$ 之外为真空．设 $t = 0$ 时，自由电荷体密度的分布为
+\[
+  \rho_e =
+  \begin{cases}
+    \rho_{e0}, & 0 \le r < R_1 \\[4pt]
+    0, & R_1 < r < R_2
+  \end{cases}
+\]
+且 $R_1$ 和 $R_2$ 两球面上自由电荷的面密度 $\sigma_{e1}$ 和 $\sigma_{e2}$ 均为零．试求 $\sigma_{e1}$ 和 $\sigma_{e2}$ 随时间 $t$ 变化的规律．
+\begin{center}
+\begin{tikzpicture}[scale=0.95]
+  \draw[thick] (0,0) circle (1.7);
+  \draw[thick] (0,0) circle (1.05);
+  \draw[thick, dashed] (0,0) -- (25:1.05) node[midway, above left] {$R_1$};
+  \draw[thick, dashed] (0,0) -- (155:1.7) node[midway, above right] {$R_2$};
+  \node at (0,-0.5) {$\sigma_1, \varepsilon_1$};
+  \node at (0,-1.35) {$\sigma_2, \varepsilon_2$};
+\end{tikzpicture}\\[2pt]
+\textit{电图4.4.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 107 ---
+【题5】在电容率（又称介电常量）为 $\varepsilon$ 的某超导体内，正、负离子的质量分别为 $m_+$ 和 $m_-$，正、负离子的电量分别为 $q_+$ 和 $q_-$，平衡时正、负离子的电荷密度分别为 $\rho_0$ 和 $-\rho_0$．超导体是以 $x$ 轴为母线的柱体，且始终处于低温（接近 $T \approx 0\text{ K}$）之中．开始时超导体处于平衡状态，后来因为受到 $x$ 方向的扰动使离子有微小的运动．试证明：离子的这种小运动必定是简谐振动，并求出振动的圆频率．
+\vfill
+\newpage
+
+% --- Page 108 ---
+【题6】$n$ 个电阻 $r$ 连成电阻为 $R$ 的系统，再将两个电阻 $r$ 与系统连接．试问：连接后电阻值能否保持不变，即仍为 $R$？
+\vfill
+\newpage
+
+% --- Page 109 ---
+【题7】将阻值分别为 $1\ \Omega, 2\ \Omega, 3\ \Omega, 4\ \Omega, 5\ \Omega, 6\ \Omega$ 的 $6$ 个电阻连接成如电图4.7.1所示的电路．若已测得 $R_{XY} = 7\frac{3}{13}\ \Omega$，$R_{YZ} = 10\frac{1}{13}\ \Omega$，$R_{ZX} = 6\frac{9}{13}\ \Omega$．试求电图4.7.1中 $6$ 个电阻 $a, b, c, d, e, f$ 各自的阻值．
+\begin{center}
+\begin{tikzpicture}[scale=0.95]
+  \coordinate (L) at (-0.65,0.45);
+  \coordinate (R) at (0.65,0.45);
+  \coordinate (B) at (0,-0.65);
+  \draw[thick] (L) -- (R) -- (B) -- cycle;
+  \draw[thick] (L) -- (-1.9,1.2) node[left] {$X$};
+  \draw[thick] (R) -- (1.9,1.2) node[right] {$Y$};
+  \draw[thick] (B) -- (0,-2.0) node[below] {$Z$};
+  % Resistors
+  \draw[fill=white, thick] (-0.3,0.35) rectangle (0.3,0.55);
+  \node[above] at (0,0.58) {$f$};
+  \draw[fill=white, thick, rotate around={-60:(-0.32,-0.1)}] (-0.6,-0.2) rectangle (-0.04,0.0);
+  \node[below left] at (-0.35,-0.1) {$e$};
+  \draw[fill=white, thick, rotate around={60:(0.32,-0.1)}] (0.04,-0.2) rectangle (0.6,0.0);
+  \node[below right] at (0.35,-0.1) {$d$};
+  \draw[fill=white, thick, rotate around={-31:(-1.28,0.82)}] (-1.58,0.72) rectangle (-0.98,0.92);
+  \node[above right] at (-1.25,0.85) {$a$};
+  \draw[fill=white, thick, rotate around={31:(1.28,0.82)}] (0.98,0.72) rectangle (1.58,0.92);
+  \node[above left] at (1.25,0.85) {$b$};
+  \draw[fill=white, thick] (-0.1,-1.6) rectangle (0.1,-1.05);
+  \node[right] at (0.12,-1.32) {$c$};
+\end{tikzpicture}\\[2pt]
+\textit{电图4.7.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 110 ---
+【题8】有 $8$ 个外观完全相同的电阻，其中 $7$ 个阻值相同，另一个阻值与它们不同，称为“特殊的”电阻．试设计一种测量方案，要求只使用欧姆表三次，便可将“特殊的”电阻检出．
+\vfill
+\newpage
+
+% --- Page 111 ---
+【题9】正四面体框架形电阻网络如电图4.9.1所示，其中每一小段的电阻均为 $R$．试求：
+\begin{enumerate}
+  \item $A, B$ 两端点之间的等效电阻 $R_{AB}$．
+  \item $C, D$ 两端点之间的等效电阻 $R_{CD}$．
+\end{enumerate}
+【本题是参加1995年第26届 IPhO（国际中学生物理奥林匹克竞赛）的中国队队员毛蔚编制的．】
+\begin{center}
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \coordinate (A) at (-1.5,-1.0);
+  \coordinate (B) at (1.9,-0.5);
+  \coordinate (T) at (0.2,1.8);
+  \coordinate (L) at (-2.0,0.4);
+  \coordinate (C) at ($(A)!0.5!(B)$);
+  \coordinate (D) at ($(L)!0.5!(T)$);
+  \coordinate (M1) at ($(A)!0.5!(T)$);
+  \coordinate (M2) at ($(B)!0.5!(T)$);
+  \coordinate (M3) at ($(A)!0.5!(L)$);
+  \coordinate (M4) at ($(B)!0.5!(L)$);
+  \draw[thick] (A) -- (B) -- (T) -- (L) -- cycle;
+  \draw[thick] (A) -- (T);
+  \draw[thick, dashed] (B) -- (L);
+  \draw[thick] (C) -- (M1) -- (D) -- (M3) -- cycle;
+  \draw[thick] (C) -- (M2) -- (M1);
+  \draw[thick, dashed] (D) -- (M2);
+  \draw[thick, dashed] (D) -- (M4) -- (C);
+  \draw[thick, dashed] (M3) -- (M4);
+  \node[below] at (A) {$A$};
+  \node[below right] at (B) {$B$};
+  \node[below] at (C) {$C$};
+  \node[above left] at (D) {$D$};
+  \draw[<->] (0.3,1.95) -- (1.15,0.8) node[midway, above right] {$R$};
+\end{tikzpicture}\\[2pt]
+\textit{电图4.9.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 112 ---
+【题10】三个相同的均匀金属圆圈两两相交地连接成如电图4.10.1所示的网络．已知每一个金属圆圈的电阻都是 $R$．试求电图4.10.1中 $A, B$ 两点之间的等效电阻 $R_{AB}$．
+\begin{center}
+\begin{tikzpicture}[scale=0.95]
+  \draw[thick] (0,0) circle (1.5);
+  \draw[thick] (-1.5,0) arc (180:360:1.5 and 0.45);
+  \draw[thick, dashed] (-1.5,0) arc (180:0:1.5 and 0.45);
+  \draw[thick] (0,1.5) arc (90:270:0.45 and 1.5);
+  \draw[thick, dashed] (0,1.5) arc (90:-90:0.45 and 1.5);
+  \node[left] at (-1.52,0) {$A$};
+  \node[below left] at (-0.42,-0.45) {$B$};
+\end{tikzpicture}\\[2pt]
+\textit{电图4.10.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 113 ---
+【题11】两端无限梯形电阻网络如电图4.11.1所示，它由 $K \to \infty$ 个相同的网络元串联而成，每个网络元包含三个相同的电阻 $R$．通常采用极限法来计算电图4.11.1中 $A, B$ 两端点之间的等效电阻 $R_{AB}$．所谓极限法，就是先设 $K$ 个网络元组成两端网络，其等效电阻记为 $R_K$，再连接一个网络元，其等效电阻记为 $R_{K+1}$．设法找出 $R_{K+1}$ 与 $R_K$ 之间的递推关系，最后令 $K \to \infty$，则 $R_{K+1}$ 与 $R_K$ 就都是所求的由无穷网络元构成的两端网络的等效电阻 $R_{AB}$．$R_{K+1}$ 与 $R_K$ 之间的递推关系成为关于 $R_{AB}$ 的一元代数方程，由此可解出 $R_{AB}$．
+
+不难看出，上述做法是不够严谨的，因为只有证明数列 $R_1, R_2, \cdots, R_K, \cdots$ 存在极限 $R_\infty$ 之后，才有 $K \to \infty$ 时，$R_{K+1} = R_K = R_\infty = R_{AB}$ 的结果．换言之，不能“想当然”地认为，$K \to \infty$ 时，一定有 $R_{K+1} = R_K = R_\infty$ 的结果．
+
+为了在严格的意义上讨论电图4.11.1中 $A, B$ 之间的等效电阻 $R_{AB}$，特编制以下各题，试逐一予以解答．
+\begin{enumerate}
+  \item 在找出数列 $R_K$ 的数学表达式之前，试定性证明 $\{R_K\}$ 是一个单调递减的有界数列，因此存在极限．
+  \item \begin{enumerate}
+    \item[(a)] 试导出 $R_{K+1}(R_K)$ 递推关系式．
+    \item[(b)] 试由上述递推关系式，解出 $R_K(R)$ 表达式．
+    \item[(c)] 试由 $R_K(R)$ 表达式定量证明 $\{R_K\}$ 是一个单调递减的有界数列，因此存在极限．
+    \item[(d)] 试求出 $R_K$ 的极限，即 $R_{AB}$ 值．
+  \end{enumerate}
+\end{enumerate}
+最后，需要指出，在求解两端无限网络的等效电阻问题时，一般说来，若题文中无特殊要求，即意味着该题存在极限，解题者可在此基础上求解，不必作如本题的严格论证．
+\begin{center}
+\begin{tikzpicture}[scale=0.85]
+  \draw[thick] (0,1.4) -- (2.6,1.4) -- (2.6,0) -- (0,0);
+  \draw[thick] (1.3,1.4) -- (1.3,0);
+  \node[left] at (0,1.4) {$A$};
+  \node[left] at (0,0) {$B$};
+  \node at (0.65,0.7) {$1$};
+  \node at (1.95,0.7) {$2$};
+  \foreach \x in {0.65, 1.95} {
+    \draw[fill=white, thick] (\x-0.25,1.3) rectangle (\x+0.25,1.5);
+    \node[above] at (\x,1.52) {$R$};
+    \draw[fill=white, thick] (\x-0.25,-0.1) rectangle (\x+0.25,0.1);
+    \node[below] at (\x,-0.12) {$R$};
+  }
+  \draw[fill=white, thick] (1.2,0.45) rectangle (1.4,0.95);
+  \node[right] at (1.42,0.7) {$R$};
+  \draw[fill=white, thick] (2.5,0.45) rectangle (2.7,0.95);
+  \node[right] at (2.72,0.7) {$R$};
+  \node at (3.4,1.4) {$\cdots\cdots$};
+  \node at (3.4,0) {$\cdots\cdots$};
+  \draw[thick] (4.2,1.4) -- (5.5,1.4) -- (5.5,0) -- (4.2,0);
+  \draw[fill=white, thick] (4.6,1.3) rectangle (5.1,1.5);
+  \node[above] at (4.85,1.52) {$R$};
+  \draw[fill=white, thick] (4.6,-0.1) rectangle (5.1,0.1);
+  \node[below] at (4.85,-0.12) {$R$};
+  \draw[fill=white, thick] (5.4,0.45) rectangle (5.6,0.95);
+  \node[right] at (5.62,0.7) {$R$};
+  \node at (4.85,0.7) {$K$};
+  \node at (6.0,1.4) {$\cdots$};
+  \node at (6.0,0) {$\cdots$};
+\end{tikzpicture}\\[2pt]
+\textit{电图4.11.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 115 ---
+【题12】如电图4.12.1所示是由电阻丝连接成的无限电阻网络，已知每一段电阻丝的电阻均为 $r$．试求 $A, B$ 两点之间的等效电阻 $R_{AB}$．
+\begin{center}
+\begin{tikzpicture}[scale=0.9]
+  \draw[thick, dashed] (-2.6,0.9) -- (-1.6,0.9);
+  \draw[thick, dashed] (-2.6,-0.9) -- (-1.6,-0.9);
+  \draw[thick, dashed] (2.0,0.9) -- (3.0,0.9);
+  \draw[thick, dashed] (2.0,-0.9) -- (3.0,-0.9);
+  \draw[thick, dashed] (-2.6,0) -- (3.0,0);
+  \draw[thick] (-1.6,-0.9) rectangle (2.0,0.9);
+  \draw[thick] (0,-0.9) -- (0,0.9);
+  \draw[thick, dashed] (-1.6,0.9) -- (-0.4,0) -- (-1.6,-0.9);
+  \draw[thick, dashed] (0,0.9) -- (1.2,0) -- (0,-0.9);
+  \draw[thick] (2.0,0.9) -- (3.0,0) -- (2.0,-0.9);
+  \node[above] at (0,0.95) {$B$};
+  \node[below] at (0,-0.95) {$A$};
+\end{tikzpicture}\\[2pt]
+\textit{电图4.12.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 116 ---
+【题13】由 $7$ 个阻值均为 $r$ 的电阻组成的网络元如电图4.13.1所示．由这种网络元彼此连接形成的无限梯形网络如电图4.13.2所示．试求 $P, Q$ 两点之间的等效电阻．
+\begin{center}
+\begin{tikzpicture}[scale=0.85]
+  \draw[thick, dashed] (0,0) rectangle (4.6,2.4);
+  \draw[thick] (0,1.9) -- (4.6,1.9);
+  \draw[thick] (0.6,1.9) -- (0.6,0.95) -- (3.8,0.95);
+  \draw[thick] (2.2,1.9) -- (2.2,0.95);
+  \draw[thick] (3.8,1.9) -- (3.8,0.4) -- (0,0.4);
+  \draw[thick] (3.8,0.95) -- (4.6,0.95);
+  \foreach \x in {1.4, 3.0} {
+    \draw[fill=white, thick] (\x-0.25,1.8) rectangle (\x+0.25,2.0);
+    \node[above] at (\x,2.02) {\scriptsize $r$};
+    \draw[fill=white, thick] (\x-0.25,0.85) rectangle (\x+0.25,1.05);
+    \node[above] at (\x,1.07) {\scriptsize $r$};
+  }
+  \foreach \x in {0.6, 2.2, 3.8} {
+    \draw[fill=white, thick] (\x-0.1,1.2) rectangle (\x+0.1,1.65);
+    \node[right] at (\x+0.1,1.42) {\scriptsize $r$};
+  }
+\end{tikzpicture}\\[2pt]
+\textit{电图4.13.1}
+\end{center}
+\begin{center}
+\begin{tikzpicture}[scale=0.85]
+  \draw[thick, dashed] (0,0) rectangle (1.6,1.2);
+  \fill (0.3,0.9) circle (1.5pt) node[left=6pt] {$P$};
+  \fill (0.3,0.3) circle (1.5pt) node[left=6pt] {$Q$};
+  \draw[thick] (1.1,0.9) -- (2.4,0.9);
+  \draw[thick] (1.1,0.3) -- (2.4,0.3);
+  \draw[thick, dashed] (2.0,0) rectangle (3.6,1.2);
+  \draw[thick] (3.2,0.9) -- (3.9,0.9);
+  \draw[thick] (3.2,0.3) -- (3.9,0.3);
+  \node at (4.2,0.9) {$\cdots$};
+  \node at (4.2,0.3) {$\cdots$};
+  \draw[thick] (4.5,0.9) -- (5.1,0.9);
+  \draw[thick] (4.5,0.3) -- (5.1,0.3);
+  \draw[thick, dashed] (4.8,0) rectangle (6.4,1.2);
+  \draw[thick] (6.0,0.9) -- (6.7,0.9);
+  \draw[thick] (6.0,0.3) -- (6.7,0.3);
+  \node at (7.0,0.9) {$\cdots$};
+  \node at (7.0,0.3) {$\cdots$};
+\end{tikzpicture}\\[2pt]
+\textit{电图4.13.2}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 117 ---
+【题14】用同种均匀金属丝连接成的无限内接等边三角形电阻网络如电图4.14.1所示，每个外三角形的三边中点为内接三角形的三个顶点．设最外面的等边三角形的边长为 $a$，金属丝单位长度的电阻为 $r$，试求 $A, B$ 之间的等效电阻 $R_{AB}$．
+\begin{center}
+\begin{tikzpicture}[scale=0.95]
+  \coordinate (A) at (-1.8,0);
+  \coordinate (B) at (1.8,0);
+  \coordinate (C) at (0,3.118);
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+  \coordinate (M1) at ($(A)!0.5!(B)$);
+  \coordinate (M2) at ($(B)!0.5!(C)$);
+  \coordinate (M3) at ($(C)!0.5!(A)$);
+  \draw[thick] (M1) -- (M2) -- (M3) -- cycle;
+  \coordinate (N1) at ($(M1)!0.5!(M2)$);
+  \coordinate (N2) at ($(M2)!0.5!(M3)$);
+  \coordinate (N3) at ($(M3)!0.5!(M1)$);
+  \draw[thick] (N1) -- (N2) -- (N3) -- cycle;
+  \coordinate (P1) at ($(N1)!0.5!(N2)$);
+  \coordinate (P2) at ($(N2)!0.5!(N3)$);
+  \coordinate (P3) at ($(N3)!0.5!(N1)$);
+  \draw[thick] (P1) -- (P2) -- (P3) -- cycle;
+  \fill (0,1.04) circle (1.2pt);
+  \node[below left] at (A) {$A$};
+  \node[below right] at (B) {$B$};
+  \node[below] at (M1) {$a$};
+  \node[left] at (M3) {$a$};
+  \node[right] at (M2) {$a$};
+\end{tikzpicture}\\[2pt]
+\textit{电图4.14.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 118 ---
+【题15】$10$ 根电阻均为 $R$ 的电阻丝连接成如电图4.15.1所示的电阻网络．试求 $A, B$ 两点之间的等效电阻 $R_{AB}$．
+\begin{center}
+\begin{tikzpicture}[scale=0.9]
+  \draw[thick] (0,0) rectangle (4.5,1.5);
+  \draw[thick] (1.5,0) -- (1.5,1.5);
+  \draw[thick] (3.0,0) -- (3.0,1.5);
+  \node[below left] at (0,0) {$A$};
+  \node[above right] at (4.5,1.5) {$B$};
+  \foreach \x in {0.75, 2.25, 3.75} {
+    \node[above] at (\x,1.5) {$R$};
+    \node[below] at (\x,0) {$R$};
+  }
+  \foreach \x in {0.25, 1.25, 2.75, 4.25} {
+    \node at (\x,0.75) {$R$};
+  }
+\end{tikzpicture}\\[2pt]
+\textit{电图4.15.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 119 ---
+【题16】如电图4.16.1所示的电阻丝网络包含 $N \ge 3$ 个正方形，网络中每一小段的电阻均为 $R$．试求 $A, B$ 之间的等效电阻 $R_{AB}$．\\
+【本题是参加1996年第27届 IPhO（国际中学生物理奥林匹克竞赛）的中国队队员刘雨润编制的．】
+\begin{center}
+\begin{tikzpicture}[scale=0.9]
+  \draw[thick] (0,0) -- (2.4,0);
+  \draw[thick] (0,1.2) -- (2.4,1.2);
+  \draw[thick] (3.0,0) -- (5.4,0);
+  \draw[thick] (3.0,1.2) -- (5.4,1.2);
+  \draw[thick] (0,0) -- (0,1.2);
+  \draw[thick] (1.2,0) -- (1.2,1.2);
+  \draw[thick] (4.2,0) -- (4.2,1.2);
+  \draw[thick] (5.4,0) -- (5.4,1.2);
+  \node at (0.6,0.6) {$1$};
+  \node at (1.8,0.6) {$2$};
+  \node at (2.7,1.2) {$\cdots$};
+  \node at (2.7,0) {$\cdots$};
+  \node at (3.6,0.6) {$N-1$};
+  \node at (4.8,0.6) {$N$};
+  \node[below left] at (0,0) {$A$};
+  \node[above right] at (5.4,1.2) {$B$};
+\end{tikzpicture}\\[2pt]
+\textit{电图4.16.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 120 ---
+【题17】电阻丝网络如电图4.17.1所示，每一小段的电阻均为 $R$．试求 $A, B$ 之间的等效电阻 $R_{AB}$．
+\begin{center}
+\begin{tikzpicture}[scale=0.95]
+  \draw[thick] (0,0) rectangle (2.4,2.4);
+  \draw[thick] (1.2,0) -- (1.2,2.4);
+  \draw[thick] (0,1.2) -- (2.4,1.2);
+  \node[below left] at (0,0) {$A$};
+  \node[below left] at (1.2,1.2) {$O$};
+  \node[right] at (2.4,1.2) {$B$};
+\end{tikzpicture}\\[2pt]
+\textit{电图4.17.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 121 ---
+【题18】电阻丝构成的圆环分格（格数 $n \ge 2$）网络如电图4.18.1所示，其中每段电阻丝的电阻均为 $R$．试求 $A, B$ 两节点之间的等效电阻 $R_{AB}$．\\
+【本题是参加1995年第26届 IPhO（国际中学生物理奥林匹克竞赛）的中国队队员谢小林编制的．】
+\begin{center}
+\begin{tikzpicture}[scale=0.95]
+  \draw[thick] (0,0) circle (1.7);
+  \draw[thick] (0,0) circle (1.2);
+  \foreach \k in {0,1,...,15} {
+    \draw[thick] ({22.5*\k}:1.2) -- ({22.5*\k}:1.7);
+  }
+  \node[below] at (-90:1.72) {$A$};
+  \node[above left] at (-45:1.18) {$B$};
+  \node[below right] at (-45:1.72) {$C$};
+  \node at (-78.75:1.45) {\scriptsize $n$};
+  \node at (-56.25:1.45) {\scriptsize $n\!-\!1$};
+  \node at (-33.75:1.45) {\scriptsize $n\!-\!2$};
+  \node at (-101.25:1.45) {\scriptsize $1$};
+  \node at (-123.75:1.45) {\scriptsize $2$};
+  \node at (-146.25:1.45) {\scriptsize $3$};
+\end{tikzpicture}\\[2pt]
+\textit{电图4.18.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 122 ---
+【题19】试求平面正方形无穷电阻网络任意两节点之间的等效电阻．已知网络中各小段电阻均为 $r$．并推广到其他类型的无穷电阻网络，如平面矩形网络、平面正三角形网络、平面正六角形网络、三维立方体网络等，试求这些无穷电阻网络任意两节点之间的等效电阻．\\
+【本题的原编题和解题者是波兰的中学生 Krzysztof Giaro，后经北京大学物理系1992级学生石长春、李翌、张霖涛及1993级学生韦韬改编．】
+\begin{center}
+\begin{tikzpicture}[scale=0.9, >=Stealth]
+  \foreach \x in {-0.5, 0, 0.5, 1.0, 1.5, 2.0, 2.5} {
+    \draw[thick] (\x,-0.9) -- (\x,2.4);
+  }
+  \foreach \y in {-0.5, 0, 0.5, 1.0, 1.5, 2.0} {
+    \draw[thick] (-0.9,\y) -- (2.9,\y);
+  }
+  \draw[thick, ->] (0,0) -- (2.9,0) node[below] {$\xi$};
+  \draw[thick, ->] (0,0) -- (0,2.5) node[right] {$\eta$};
+  \fill (0,0) circle (2.2pt);
+  \fill (2.0,1.0) circle (2.2pt);
+  \draw[thick] (0,0) to[bend right=15] (-0.2,-1.1) node[below] {$A(0,0)$};
+  \draw[thick] (2.0,1.0) to[bend left=15] (2.8,1.5) node[right] {$B(m,n)$};
+\end{tikzpicture}\\[2pt]
+\textit{电图4.19.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 123 ---
+【题20】如果电图4.20.1中两个电路之间具有这样的对应关系：当电路 (ii) 中 $a, b, c$ 端的电势分别与电路 (i) 中 $A, B, C$ 端的电势相同时，从 $a, b, c$ 端流入的电流便分别与从 $A, B, C$ 端流入的电流相同．若电路 (i) 中的三个电阻 $R_{AB}, R_{BC}, R_{CA}$ 为已知，试求电路 (ii) 中的 $R_a, R_b, R_c$．再利用上述结果计算电图4.20.2电路中的 $R_{PQ}$．
+\begin{center}
+\begin{minipage}[b]{0.52\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.82, >=Stealth]
+  % (i) Delta
+  \begin{scope}[shift={(-1.5,0)}]
+    \coordinate (A) at (-0.8,0.6);
+    \coordinate (B) at (0.8,0.6);
+    \coordinate (C) at (0,-0.8);
+    \draw[thick] (A) -- (B) -- (C) -- cycle;
+    \draw[thick, ->] (-1.3,0.95) -- (A);
+    \node[left] at (-1.3,0.95) {$A$};
+    \draw[thick, ->] (1.3,0.95) -- (B);
+    \node[right] at (1.3,0.95) {$B$};
+    \draw[thick, ->] (0,-1.45) -- (C);
+    \node[below] at (0,-1.45) {$C$};
+    \draw[fill=white, thick] (-0.28,0.5) rectangle (0.28,0.7);
+    \node[above] at (0,0.72) {\scriptsize $R_{AB}$};
+    \draw[fill=white, thick, rotate around={-60:(-0.4,-0.1)}] (-0.65,-0.2) rectangle (-0.15,0);
+    \node[left] at (-0.5,-0.1) {\scriptsize $R_{CA}$};
+    \draw[fill=white, thick, rotate around={60:(0.4,-0.1)}] (0.15,-0.2) rectangle (0.65,0);
+    \node[right] at (0.5,-0.1) {\scriptsize $R_{BC}$};
+    \node at (0,-1.95) {(i)};
+  \end{scope}
+  % (ii) Y
+  \begin{scope}[shift={(1.8,0)}]
+    \coordinate (O) at (0,0);
+    \draw[thick] (O) -- (-0.9,0.9);
+    \draw[thick] (O) -- (0.9,0.9);
+    \draw[thick] (O) -- (0,-1.3);
+    \draw[fill=white, thick, rotate around={-45:(-0.45,0.45)}] (-0.7,0.35) rectangle (-0.2,0.55);
+    \node[below left] at (-0.45,0.45) {\scriptsize $R_a$};
+    \draw[fill=white, thick, rotate around={45:(0.45,0.45)}] (0.2,0.35) rectangle (0.7,0.55);
+    \node[below right] at (0.45,0.45) {\scriptsize $R_b$};
+    \draw[fill=white, thick] (-0.1,-0.9) rectangle (0.1,-0.4);
+    \node[right] at (0.1,-0.65) {\scriptsize $R_c$};
+    \node[above left] at (-0.9,0.9) {$a$};
+    \node[above right] at (0.9,0.9) {$b$};
+    \node[below] at (0,-1.3) {$c$};
+    \node at (0,-1.95) {(ii)};
+  \end{scope}
+\end{tikzpicture}\\[2pt]
+\textit{电图4.20.1}
+\end{minipage}
+\hfill
+\begin{minipage}[b]{0.44\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.82]
+  \coordinate (P) at (-1.8,0);
+  \coordinate (Q) at (1.8,0);
+  \coordinate (T) at (0,2.8);
+  \coordinate (p) at (-0.75,0.65);
+  \coordinate (q) at (0.75,0.65);
+  \coordinate (t) at (0,1.65);
+  \draw[thick] (P) -- (Q) -- (T) -- cycle;
+  \draw[thick] (p) -- (q) -- (t) -- cycle;
+  \draw[thick] (P) -- (p);
+  \draw[thick] (Q) -- (q);
+  \draw[thick] (T) -- (t);
+  \node[below left] at (P) {$P$};
+  \node[below right] at (Q) {$Q$};
+  % Outer resistors
+  \draw[fill=white, thick, rotate around={57:(-0.9,1.4)}] (-1.15,1.3) rectangle (-0.65,1.5);
+  \node[left] at (-1.05,1.5) {\scriptsize $24\ \Omega$};
+  \draw[fill=white, thick, rotate around={-57:(0.9,1.4)}] (0.65,1.3) rectangle (1.15,1.5);
+  \node[right] at (1.05,1.5) {\scriptsize $12\ \Omega$};
+  \draw[fill=white, thick] (-0.25,-0.1) rectangle (0.25,0.1);
+  \node[below] at (0,-0.12) {\scriptsize $6\ \Omega$};
+  % Spokes
+  \draw[fill=white, thick] (-0.1,1.95) rectangle (0.1,2.4);
+  \node[right] at (0.1,2.18) {\scriptsize $6\ \Omega$};
+  \draw[fill=white, thick, rotate around={41:(-1.28,0.32)}] (-1.53,0.22) rectangle (-1.03,0.42);
+  \node[above left] at (-1.2,0.35) {\scriptsize $8\ \Omega$};
+  \draw[fill=white, thick, rotate around={-41:(1.28,0.32)}] (1.03,0.22) rectangle (1.53,0.42);
+  \node[above right] at (1.2,0.35) {\scriptsize $2\ \Omega$};
+  % Inner resistors
+  \draw[fill=white, thick, rotate around={53:(-0.37,1.15)}] (-0.62,1.05) rectangle (-0.12,1.25);
+  \node[left] at (-0.45,1.15) {\scriptsize $12\ \Omega$};
+  \draw[fill=white, thick, rotate around={-53:(0.37,1.15)}] (0.12,1.05) rectangle (0.62,1.25);
+  \node[right] at (0.45,1.15) {\scriptsize $12\ \Omega$};
+  \draw[fill=white, thick] (-0.25,0.55) rectangle (0.25,0.75);
+  \node[below] at (0,0.55) {\scriptsize $12\ \Omega$};
+\end{tikzpicture}\\[2pt]
+\textit{电图4.20.2}
+\end{minipage}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 124 ---
+【题21】如电图4.21.1所示，由电阻丝构成的网络中，每一段电阻丝的电阻均为 $R$，试求 $R_{AB}$．
+\begin{center}
+\begin{tikzpicture}[scale=0.9]
+  \draw[thick] (0,0) grid[step=0.6] (2.4,2.4);
+  \node[below left] at (0,0) {$A$};
+  \node[above right] at (2.4,2.4) {$B$};
+  \node[above] at (2.1,2.4) {$R$};
+  \node[left] at (0,0.6) {$M_1$};
+  \node[below] at (0.6,0) {$M_2$};
+\end{tikzpicture}\\[2pt]
+\textit{电图4.21.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 125 ---
+【题22】如电图4.22.1所示的立方体网络中，每一小段直线的电阻均为 $R$，试求 $R_{PQ}$．
+\begin{center}
+\begin{tikzpicture}[scale=0.95]
+  % Front 2x2 grid: (0,0)-(2,2)
+  \draw[thick] (0,0) rectangle (2,2);
+  \draw[thick] (1,0) -- (1,2);
+  \draw[thick] (0,1) -- (2,1);
+  % Back offset (0.7, 0.55)
+  \draw[thick] (0,2) -- (0.7,2.55) -- (2.7,2.55) -- (2,2);
+  \draw[thick] (2,0) -- (2.7,0.55) -- (2.7,2.55);
+  \draw[thick] (1,2) -- (1.7,2.55);
+  \draw[thick] (0.35,2.275) -- (2.35,2.275);
+  \draw[thick] (2,1) -- (2.7,1.55);
+  \draw[thick] (2.35,0.275) -- (2.35,2.275);
+  % Dashed internal/back edges
+  \draw[thick, dashed] (0,0) -- (0.7,0.55) -- (2.7,0.55);
+  \draw[thick, dashed] (0.7,0.55) -- (0.7,2.55);
+  \draw[thick, dashed] (0,1) -- (0.7,1.55) -- (2.7,1.55);
+  \draw[thick, dashed] (1,0) -- (1.7,0.55) -- (1.7,2.55);
+  \draw[thick, dashed] (0.35,0.275) -- (2.35,0.275);
+  \draw[thick, dashed] (0.35,0.275) -- (0.35,2.275);
+  \draw[thick, dashed] (1,1) -- (1.7,1.55);
+  \draw[thick, dashed] (0.35,1.275) -- (2.35,1.275);
+  \draw[thick, dashed] (1.35,0.275) -- (1.35,2.275);
+  \node[above right] at (1,1) {$P$};
+  \node[above right] at (2.35,1.275) {$Q$};
+  \node[above] at (1.2,2.55) {$R$};
+\end{tikzpicture}\\[2pt]
+\textit{电图4.22.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 126 ---
+【题23】电灯泡的电阻为 $R_0 = 2\ \Omega$，正常工作电压为 $U_0 = 4.5\text{ V}$，用电动势 $U = 6\text{ V}$ 且内阻可以忽略的电池供电，并利用一滑线电阻器将灯泡与电池相联．试求效率为最大的条件及最大效率值．又为使系统的效率不低于 $\eta = 0.6$，试计算电阻器的阻值及其承受的最大电流．
+\vfill
+\newpage
+
+% --- Page 127 ---
+【题24】
+\begin{enumerate}
+  \item 在如电图4.24.1所示的电路中，各个电阻的阻值都是 $1\ \Omega$，安培计与电源的内阻均可忽略不计，电源的电动势 $\mathscr{E} = 10\text{ V}$．试求通过安培计的电流强度．
+  \item 若电图4.24.1中的两个 $r$ 是好电阻，而 $r_1, r_2, r_3$ 是三个坏电阻，它们互不相关地时通、时断，已知 $r_1, r_2, r_3$ 各自通电的概率都是 $1/2$．试求电源的平均输出功率．
+\end{enumerate}
+\begin{center}
+\begin{tikzpicture}[scale=0.95]
+  \draw[thick] (0,0) -- (0,1.2) -- (0.5,1.2);
+  \draw[thick] (0.5,0.7) rectangle (3.5,1.7);
+  \draw[thick] (2.0,0.7) -- (2.0,1.7);
+  \draw[thick] (3.5,1.2) -- (4.0,1.2) -- (4.0,0) -- (0,0);
+  \node[below left] at (0.5,1.15) {$A$};
+  \node[below right] at (3.5,1.15) {$B$};
+  % Resistors
+  \draw[fill=white, thick] (1.0,1.6) rectangle (1.5,1.8);
+  \node[above] at (1.25,1.82) {$r$};
+  \draw[fill=white, thick] (1.0,0.6) rectangle (1.5,0.8);
+  \node[below] at (1.25,0.58) {$r$};
+  \draw[fill=white, thick] (2.5,1.6) rectangle (3.0,1.8);
+  \node[above] at (2.75,1.82) {$r_1$};
+  \draw[fill=white, thick] (2.5,0.6) rectangle (3.0,0.8);
+  \node[below] at (2.75,0.58) {$r_3$};
+  \draw[fill=white, thick] (1.9,0.95) rectangle (2.1,1.45);
+  \node[right] at (2.12,1.2) {$r_2$};
+  % Ammeter A
+  \draw[fill=white, thick] (4.0,0.6) circle (0.28);
+  \node at (4.0,0.6) {A};
+  % Battery E
+  \fill[white] (1.85,-0.25) rectangle (2.15,0.25);
+  \draw[thick] (1.9,-0.22) -- (1.9,0.22);
+  \draw[very thick] (2.1,-0.12) -- (2.1,0.12);
+  \node[below] at (2.0,-0.25) {$\mathscr{E}$};
+\end{tikzpicture}\\[2pt]
+\textit{电图4.24.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 128 ---
+【题25】为使如电图4.25.1和电图4.25.2所示的两个电路中，流过任意具有相同阻值的外电阻 $R$ 的电流 $I$ 相同．试求电源 $(\mathscr{E}, r)$ 与电源组 $(\mathscr{E}_1, r_1)$，$(\mathscr{E}_2, r_2)$ 之间的定量关系，其中符号 $\mathscr{E}$ 和 $r$ 分别表示电源的电动势和电阻．
+\begin{center}
+\begin{minipage}[b]{0.45\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.9, >=Stealth]
+  \draw[thick] (0,0) rectangle (2.6,1.8);
+  \fill[white] (1.2,1.6) rectangle (1.4,2.0);
+  \draw[thick] (1.22,1.58) -- (1.22,2.02);
+  \draw[very thick] (1.38,1.7) -- (1.38,1.9);
+  \node[above] at (1.3,2.05) {$\mathscr{E}, r$};
+  \draw[fill=white, thick] (0.95,-0.12) rectangle (1.65,0.12);
+  \node[below] at (1.3,-0.15) {$R$};
+  \draw[thick, ->] (0,1.0) -- (0,0.8) node[left] {$I$};
+\end{tikzpicture}\\[2pt]
+\textit{电图4.25.1}
+\end{minipage}
+\hfill
+\begin{minipage}[b]{0.48\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.9, >=Stealth]
+  \draw[thick] (0,0) -- (0,1.8) -- (0.7,1.8);
+  \draw[thick] (0.7,1.4) rectangle (1.9,2.2);
+  \draw[thick] (1.9,1.8) -- (2.6,1.8) -- (2.6,0) -- (0,0);
+  \fill[white] (1.2,2.0) rectangle (1.4,2.4);
+  \draw[thick] (1.22,1.98) -- (1.22,2.42);
+  \draw[very thick] (1.38,2.1) -- (1.38,2.3);
+  \node[above] at (1.3,2.45) {$\mathscr{E}_1, r_1$};
+  \fill[white] (1.2,1.2) rectangle (1.4,1.6);
+  \draw[thick] (1.22,1.18) -- (1.22,1.62);
+  \draw[very thick] (1.38,1.3) -- (1.38,1.5);
+  \node[below] at (1.3,1.18) {$\mathscr{E}_2, r_2$};
+  \draw[fill=white, thick] (0.95,-0.12) rectangle (1.65,0.12);
+  \node[below] at (1.3,-0.15) {$R$};
+  \draw[thick, ->] (0,1.0) -- (0,0.8) node[left] {$I$};
+\end{tikzpicture}\\[2pt]
+\textit{电图4.25.2}
+\end{minipage}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 129 ---
+【题26】如电图4.26.1所示为一惠斯通电桥，电路参量为 $R_1 = R_2 = R_3 = R_4 = 10.000\ \Omega$，电流计 G 的内阻为 $R_g$，电池内阻可略，电动势为 $\mathscr{E} = 2.000\text{ V}$．
+\begin{enumerate}
+  \item 在 $R_g = 0$ 和 $R_g = \infty$ 两种情况下，试计算线路中 $A$ 和 $B$ 两点之间的等效电阻．
+  \item 设电桥四臂电阻参量确如上述，试证明：合上电键 K 后，无论 $R_g$ 取何值，均无电流流过电流计 G．
+  \item 若 $R_4$ 增为 $10.001\ \Omega$，$R_g = 10.000\ \Omega$，试求电键 K 合上后通过电流计 G 的电流．
+\end{enumerate}
+\begin{center}
+\begin{tikzpicture}[scale=0.95]
+  \coordinate (A) at (-1.8,0);
+  \coordinate (B) at (1.8,0);
+  \coordinate (T) at (0,1.3);
+  \coordinate (D) at (0,-1.3);
+  \draw[thick] (A) -- (T) -- (B) -- (D) -- cycle;
+  \draw[thick] (T) -- (D);
+  \node[left] at (A) {$A$};
+  \node[right] at (B) {$B$};
+  % Bridge resistors
+  \draw[fill=white, thick, rotate around={36:(-0.9,0.65)}] (-1.2,0.55) rectangle (-0.6,0.75);
+  \node[above left] at (-0.9,0.68) {$R_1$};
+  \draw[fill=white, thick, rotate around={-36:(0.9,0.65)}] (0.6,0.55) rectangle (1.2,0.75);
+  \node[above right] at (0.9,0.68) {$R_2$};
+  \draw[fill=white, thick, rotate around={-36:(-0.9,-0.65)}] (-1.2,-0.75) rectangle (-0.6,-0.55);
+  \node[below left] at (-0.9,-0.68) {$R_3$};
+  \draw[fill=white, thick, rotate around={36:(0.9,-0.65)}] (0.6,-0.75) rectangle (1.2,-0.55);
+  \node[below right] at (0.9,-0.68) {$R_4$};
+  % G and Rg
+  \draw[fill=white, thick] (0,0.5) circle (0.28);
+  \node at (0,0.5) {G};
+  \draw[fill=white, thick] (-0.12,-0.65) rectangle (0.12,-0.1);
+  \node[right] at (0.14,-0.38) {$R_g$};
+  % Bottom battery & switch
+  \draw[thick] (A) -- (-1.8,-2.1) -- (1.8,-2.1) -- (1.8,-1.4);
+  \draw[thick] (B) -- (1.8,-0.8);
+  \draw[fill=white, thick] (1.8,-0.8) circle (2pt);
+  \draw[fill=white, thick] (1.8,-1.4) circle (2pt);
+  \draw[thick] (1.8,-1.4) -- (2.15,-0.95) node[right] {K};
+  \fill[white] (-0.15,-2.35) rectangle (0.15,-1.85);
+  \draw[thick] (-0.1,-2.32) -- (-0.1,-1.88);
+  \draw[very thick] (0.1,-2.22) -- (0.1,-1.98);
+  \node[below] at (0,-2.35) {$\mathscr{E}$};
+\end{tikzpicture}\\[2pt]
+\textit{电图4.26.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 130 ---
+【题27】在如电图4.27.1所示的电路中，$R_1, R_2, \cdots, R_g$ 均为阻值有限的电阻，电流计 G 连同其串联电阻 $R_g$ 接在 $B$ 和 $F$ 之间．若定义 $\alpha$ 和 $\beta$ 分别为
+\[
+  \alpha = \frac{R_1}{R_6}, \qquad \beta = \frac{R_2 + R_3}{R_4 + R_5}
+\]
+试证明：当 $R_5 = 0$ 时，无电流流过电流计的必要条件是 $\alpha = \beta$．再定义
+\[
+  \lambda = \frac{R_4}{R_4 + R_5}, \qquad \mu = \frac{R_5}{R_7}
+\]
+试证明：在一般情况下，即当 $R_5 \neq 0$ 时，如果
+\[
+  \alpha[(\beta + \lambda)\mu + 1] = \beta
+\]
+那么也不会有电流流过电流计．
+
+在平衡时，即无电流流过电流计时，将流过 $R_2, R_5, R_7$ 的电流分别记为 $i_2, i_5, i_7$．试用 $\alpha, \beta, \lambda, \mu$ 表述比值 $i_5/i_2$ 和 $i_7/i_2$．
+\begin{center}
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \coordinate (A) at (-2.0,0);
+  \coordinate (B) at (-1.0,1.5);
+  \coordinate (C) at (1.0,1.5);
+  \coordinate (D) at (2.0,0);
+  \coordinate (E) at (1.0,-1.5);
+  \coordinate (F) at (-1.0,-1.5);
+  \draw[thick] (A) -- (B) -- (C) -- (D) -- (E) -- (F) -- cycle;
+  \draw[thick] (B) -- (F);
+  \draw[thick] (B) -- (E);
+  \draw[thick, ->] (-2.8,0) -- (A);
+  \draw[thick, ->] (D) -- (2.8,0);
+  \node[below] at (A) {$A$};
+  \node[above left] at (B) {$B$};
+  \node[above right] at (C) {$C$};
+  \node[below] at (D) {$D$};
+  \node[below right] at (E) {$E$};
+  \node[below left] at (F) {$F$};
+  % Resistors
+  \draw[fill=white, thick, rotate around={56:(-1.5,0.75)}] (-1.8,0.65) rectangle (-1.2,0.85);
+  \node[above left] at (-1.55,0.75) {$R_1$};
+  \draw[fill=white, thick] (-0.3,1.4) rectangle (0.3,1.6);
+  \node[above] at (0,1.62) {$R_2$};
+  \draw[fill=white, thick, rotate around={-56:(1.5,0.75)}] (1.2,0.65) rectangle (1.8,0.85);
+  \node[above right] at (1.55,0.75) {$R_3$};
+  \draw[fill=white, thick, rotate around={56:(1.5,-0.75)}] (1.2,-0.85) rectangle (1.8,-0.65);
+  \node[below right] at (1.55,-0.75) {$R_4$};
+  \draw[fill=white, thick] (-0.3,-1.6) rectangle (0.3,-1.4);
+  \node[below] at (0,-1.62) {$R_5$};
+  \draw[fill=white, thick, rotate around={-56:(-1.5,-0.75)}] (-1.8,-0.85) rectangle (-1.2,-0.65);
+  \node[below left] at (-1.55,-0.75) {$R_6$};
+  \draw[fill=white, thick, rotate around={-56:(0,0)}] (-0.3,-0.1) rectangle (0.3,0.1);
+  \node[above right] at (0.05,0) {$R_7$};
+  % G and Rg on BF
+  \draw[fill=white, thick] (-1.0,0.45) circle (0.28);
+  \node at (-1.0,0.45) {G};
+  \draw[fill=white, thick] (-1.12,-0.85) rectangle (-0.88,-0.25);
+  \node[right] at (-0.86,-0.55) {$R_g$};
+\end{tikzpicture}\\[2pt]
+\textit{电图4.27.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 131 ---
+【题28】实验室有一个破损的多量程动圈式直流电流计，有 $1\text{ mA}$，$10\text{ mA}$，$100\text{ mA}$ 三挡，由一个单刀三掷开关转换，其内部电路如电图4.28.1所示．电流计的表头已烧坏，无法知道其电特性，但三个精密分流电阻完好，测得 $R_1 = 144\ \Omega$．现有两个表头 $A$ 和 $B$，外形都与原表头相同．表头 $A$ 的满刻度电流为 $0.2\text{ mA}$，内阻为 $660\ \Omega$；表头 $B$ 的满刻度电流为 $0.5\text{ mA}$，内阻为 $120\ \Omega$．试问：在保留分流电阻 $R_1, R_2, R_3$ 的情况下，应该用哪个表头修复此电流计？怎样修复？
+\begin{center}
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick] (0,0) -- (0,2.2) -- (3.0,2.2) -- (3.0,1.4);
+  \draw[thick] (0,1.4) -- (3.5,1.4);
+  \draw[thick] (0,0) -- (4.8,0);
+  \draw[thick] (2.1,1.4) -- (2.1,1.0) -- (3.5,1.0);
+  \draw[thick] (1.05,1.4) -- (1.05,0.6) -- (3.5,0.6);
+  % Meter symbol
+  \draw[fill=white, thick] (1.5,2.2) circle (0.3);
+  \draw[thick, ->] (1.38,2.05) -- (1.62,2.35);
+  % Resistors R3, R2, R1
+  \draw[fill=white, thick] (0.25,1.3) rectangle (0.8,1.5);
+  \node[above] at (0.52,1.52) {$R_3$};
+  \draw[fill=white, thick] (1.3,1.3) rectangle (1.85,1.5);
+  \node[above] at (1.58,1.52) {$R_2$};
+  \draw[fill=white, thick] (2.35,1.3) rectangle (2.85,1.5);
+  \node[above] at (2.6,1.52) {$R_1$};
+  % Terminals & switch
+  \draw[fill=white, thick] (3.5,1.4) circle (2pt);
+  \node[above left] at (3.5,1.45) {\small $1\text{ mA}$};
+  \draw[fill=white, thick] (3.5,1.0) circle (2pt);
+  \node[above left] at (3.5,1.0) {\small $10\text{ mA}$};
+  \draw[fill=white, thick] (3.5,0.6) circle (2pt);
+  \node[above left] at (3.5,0.6) {\small $100\text{ mA}$};
+  \draw[thick] (3.5,1.4) -- (4.1,1.0) -- (4.8,1.0);
+  \draw[fill=white, thick] (4.1,1.0) circle (2pt);
+  \draw[fill=white, thick] (4.8,1.0) circle (2pt);
+  \draw[fill=white, thick] (4.8,0) circle (2pt);
+\end{tikzpicture}\\[2pt]
+\textit{电图4.28.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 132 ---
+【题29】有若干个电阻构成如电图4.29.1所示的电路，其中 $A$ 和 $B$ 两点的接地电阻是固定不动的．输入电压 $V_1, V_2, \cdots, V_n$ 仅取 $1\text{ V}$ 或 $0\text{ V}$ 两个值，$0\text{ V}$ 表示接地．试问：$B$ 点的最大输出电压是多少？
+\begin{center}
+\begin{tikzpicture}[scale=0.9]
+  \draw[thick] (-0.3,0) -- (1.8,0);
+  \node[left] at (-0.3,0) {$A$};
+  \node at (2.2,0) {$\cdots$};
+  \draw[thick] (2.6,0) -- (4.8,0);
+  \node[right] at (4.8,0) {$B$};
+  % Vertical branches with 2 Ohm resistors
+  \foreach \x/\lbl in {0/V_n, 1.3/V_{n-1}, 3.1/V_2, 4.4/V_1} {
+    \draw[thick] (\x,0) -- (\x,1.5);
+    \draw[fill=white, thick] (\x-0.12,0.45) rectangle (\x+0.12,1.05);
+    \node[left] at (\x-0.12,0.75) {\scriptsize $2\ \Omega$};
+    \draw[fill=white, thick] (\x,1.5) circle (2pt);
+    \node[above] at (\x,1.55) {$\lbl$};
+  }
+  % Horizontal 1 Ohm resistors
+  \foreach \x in {0.65, 3.75} {
+    \draw[fill=white, thick] (\x-0.3,-0.12) rectangle (\x+0.3,0.12);
+    \node[below] at (\x,-0.12) {\scriptsize $1\ \Omega$};
+  }
+  % Ground branches at x=-0.2 and x=4.6
+  \foreach \x in {-0.2, 4.6} {
+    \draw[thick] (\x,0) -- (\x,-1.3);
+    \draw[fill=white, thick] (\x-0.12,-0.95) rectangle (\x+0.12,-0.35);
+    \node[right] at (\x+0.12,-0.65) {\scriptsize $2\ \Omega$};
+    \draw[thick] (\x-0.25,-1.3) -- (\x+0.25,-1.3);
+    \draw[thick] (\x-0.16,-1.42) -- (\x+0.16,-1.42);
+    \draw[thick] (\x-0.08,-1.54) -- (\x+0.08,-1.54);
+  }
+\end{tikzpicture}\\[2pt]
+\textit{电图4.29.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 133 ---
+【题30】在如电图4.30.1所示的电容网络中，已知 $C_1 = C_2 = C_3 = C_9 = 1\ \mu\text{F}$，$C_4 = C_5 = C_6 = C_7 = 2\ \mu\text{F}$，$C_8 = C_{10} = 3\ \mu\text{F}$．试求 $A, B$ 两点之间的等效电容 $C_{AB}$．
+\begin{center}
+\begin{tikzpicture}[scale=0.95]
+  \coordinate (A) at (-2.0,0);
+  \coordinate (B) at (2.0,0);
+  \coordinate (O) at (0,0);
+  \coordinate (T1) at (-1.1,1.6);
+  \coordinate (T2) at (1.1,1.6);
+  \coordinate (D) at (0,-1.2);
+  \draw[thick] (A) -- (T1) -- (T2) -- (B) -- (D) -- cycle;
+  \draw[thick] (A) -- (B);
+  \draw[thick] (T1) -- (O) -- (T2);
+  \draw[thick] (O) -- (D);
+  \node[left] at (A) {$A$};
+  \node[right] at (B) {$B$};
+  % Capacitor helper macro-like inline drawings:
+  % C1 on A-T1
+  \draw[fill=white, draw=none, rotate around={55:(-1.55,0.8)}] (-1.62,0.55) rectangle (-1.48,1.05);
+  \draw[thick, rotate around={55:(-1.55,0.8)}] (-1.62,0.55) -- (-1.62,1.05) (-1.48,0.55) -- (-1.48,1.05);
+  \node[left] at (-1.75,0.9) {$C_1$};
+  % C2 on T1-T2
+  \fill[white] (-0.07,1.35) rectangle (0.07,1.85);
+  \draw[thick] (-0.07,1.35) -- (-0.07,1.85) (0.07,1.35) -- (0.07,1.85);
+  \node[above] at (0,1.88) {$C_2$};
+  % C3 on T2-B
+  \fill[white, rotate around={-55:(1.55,0.8)}] (1.48,0.55) rectangle (1.62,1.05);
+  \draw[thick, rotate around={-55:(1.55,0.8)}] (1.48,0.55) -- (1.48,1.05) (1.62,0.55) -- (1.62,1.05);
+  \node[right] at (1.75,0.9) {$C_3$};
+  % C4 on T1-O
+  \fill[white, rotate around={-55:(-0.55,0.8)}] (-0.62,0.55) rectangle (-0.48,1.05);
+  \draw[thick, rotate around={-55:(-0.55,0.8)}] (-0.62,0.55) -- (-0.62,1.05) (-0.48,0.55) -- (-0.48,1.05);
+  \node[right] at (-0.48,0.95) {$C_4$};
+  % C5 on T2-O
+  \fill[white, rotate around={55:(0.55,0.8)}] (0.48,0.55) rectangle (0.62,1.05);
+  \draw[thick, rotate around={55:(0.55,0.8)}] (0.48,0.55) -- (0.48,1.05) (0.62,0.55) -- (0.62,1.05);
+  \node[left] at (0.48,0.95) {$C_5$};
+  % C6 on A-O
+  \fill[white] (-1.07,-0.25) rectangle (-0.93,0.25);
+  \draw[thick] (-1.07,-0.25) -- (-1.07,0.25) (-0.93,-0.25) -- (-0.93,0.25);
+  \node[above] at (-1.0,0.28) {$C_6$};
+  % C7 on O-B
+  \fill[white] (0.93,-0.25) rectangle (1.07,0.25);
+  \draw[thick] (0.93,-0.25) -- (0.93,0.25) (1.07,-0.25) -- (1.07,0.25);
+  \node[above] at (1.0,0.28) {$C_7$};
+  % C9 on O-D
+  \fill[white] (-0.25,-0.67) rectangle (0.25,-0.53);
+  \draw[thick] (-0.25,-0.67) -- (0.25,-0.67) (-0.25,-0.53) -- (0.25,-0.53);
+  \node[right] at (0.28,-0.6) {$C_9$};
+  % C8 on A-D
+  \fill[white, rotate around={-31:(-1.0,-0.6)}] (-1.07,-0.85) rectangle (-0.93,-0.35);
+  \draw[thick, rotate around={-31:(-1.0,-0.6)}] (-1.07,-0.85) -- (-1.07,-0.35) (-0.93,-0.85) -- (-0.93,-0.35);
+  \node[below left] at (-1.05,-0.65) {$C_8$};
+  % C10 on D-B
+  \fill[white, rotate around={31:(1.0,-0.6)}] (0.93,-0.85) rectangle (1.07,-0.35);
+  \draw[thick, rotate around={31:(1.0,-0.6)}] (0.93,-0.85) -- (0.93,-0.35) (1.07,-0.85) -- (1.07,-0.35);
+  \node[below right] at (1.05,-0.65) {$C_{10}$};
+\end{tikzpicture}\\[2pt]
+\textit{电图4.30.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 134 ---
+【题31】如电图4.31.1所示，左边的三端电容网络为 $\Delta$ 形网络元，右边的三端电容网络为 $\text{Y}$ 形网络元，试导出其间的等效变换公式．然后，利用上述等效变换，试计算电图4.31.2所示电容网络中 $A$ 和 $B$ 两点之间的等效电容 $C_{AB}$，电图4.31.2网络中各电容已用数字标明，单位均为 $\mu\text{F}$．
+\begin{center}
+\begin{minipage}[b]{0.50\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.82]
+  % Left Delta
+  \begin{scope}[shift={(-1.6,0)}]
+    \coordinate (A) at (-0.7,0.5);
+    \coordinate (B) at (0.7,0.5);
+    \coordinate (C) at (0,-0.7);
+    \draw[thick] (A) -- (B) -- (C) -- cycle;
+    \draw[thick] (A) -- (-1.2,0.9) node[above] {$A$};
+    \draw[thick] (B) -- (1.2,0.9) node[above] {$B$};
+    \draw[thick] (C) -- (0,-1.3) node[below] {$C$};
+    \fill[white] (-0.07,0.3) rectangle (0.07,0.7);
+    \draw[thick] (-0.07,0.3) -- (-0.07,0.7) (0.07,0.3) -- (0.07,0.7);
+    \node[above] at (0,0.72) {\scriptsize $C_{AB}$};
+    \fill[white, rotate around={-60:(-0.35,-0.1)}] (-0.42,-0.3) rectangle (-0.28,0.1);
+    \draw[thick, rotate around={-60:(-0.35,-0.1)}] (-0.42,-0.3) -- (-0.42,0.1) (-0.28,-0.3) -- (-0.28,0.1);
+    \node[left] at (-0.45,-0.15) {\scriptsize $C_{CA}$};
+    \fill[white, rotate around={60:(0.35,-0.1)}] (0.28,-0.3) rectangle (0.42,0.1);
+    \draw[thick, rotate around={60:(0.35,-0.1)}] (0.28,-0.3) -- (0.28,0.1) (0.42,-0.3) -- (0.42,0.1);
+    \node[right] at (0.45,-0.15) {\scriptsize $C_{BC}$};
+  \end{scope}
+  % Right Y
+  \begin{scope}[shift={(1.6,0)}]
+    \coordinate (O) at (0,0);
+    \draw[thick] (O) -- (-0.9,0.9) node[above] {$a$};
+    \draw[thick] (O) -- (0.9,0.9) node[above] {$b$};
+    \draw[thick] (O) -- (0,-1.3) node[below] {$c$};
+    \fill[white, rotate around={-45:(-0.45,0.45)}] (-0.52,0.25) rectangle (-0.38,0.65);
+    \draw[thick, rotate around={-45:(-0.45,0.45)}] (-0.52,0.25) -- (-0.52,0.65) (-0.38,0.25) -- (-0.38,0.65);
+    \node[below left] at (-0.45,0.45) {\scriptsize $C_a$};
+    \fill[white, rotate around={45:(0.45,0.45)}] (0.38,0.25) rectangle (0.52,0.65);
+    \draw[thick, rotate around={45:(0.45,0.45)}] (0.38,0.25) -- (0.38,0.65) (0.52,0.25) -- (0.52,0.65);
+    \node[below right] at (0.45,0.45) {\scriptsize $C_b$};
+    \fill[white] (-0.2,-0.72) rectangle (0.2,-0.58);
+    \draw[thick] (-0.2,-0.72) -- (0.2,-0.72) (-0.2,-0.58) -- (0.2,-0.58);
+    \node[right] at (0.22,-0.65) {\scriptsize $C_c$};
+  \end{scope}
+\end{tikzpicture}\\[2pt]
+\textit{电图4.31.1}
+\end{minipage}
+\hfill
+\begin{minipage}[b]{0.46\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.82]
+  \coordinate (A) at (-1.7,0);
+  \coordinate (B) at (1.7,0);
+  \coordinate (T) at (0,2.7);
+  \coordinate (a) at (-0.75,0.6);
+  \coordinate (b) at (0.75,0.6);
+  \coordinate (t) at (0,1.65);
+  \draw[thick] (A) -- (B) -- (T) -- cycle;
+  \draw[thick] (a) -- (b) -- (t) -- cycle;
+  \draw[thick] (A) -- (a) (B) -- (b) (T) -- (t);
+  \node[below left] at (A) {$A$};
+  \node[below right] at (B) {$B$};
+  % Outer 1, 2, 4
+  \fill[white, rotate around={58:(-0.85,1.35)}] (-0.91,1.15) rectangle (-0.79,1.55);
+  \draw[thick, rotate around={58:(-0.85,1.35)}] (-0.91,1.15) -- (-0.91,1.55) (-0.79,1.15) -- (-0.79,1.55);
+  \node[left] at (-1.0,1.45) {\scriptsize $1$};
+  \fill[white, rotate around={-58:(0.85,1.35)}] (0.79,1.15) rectangle (0.91,1.55);
+  \draw[thick, rotate around={-58:(0.85,1.35)}] (0.79,1.15) -- (0.79,1.55) (0.91,1.15) -- (0.91,1.55);
+  \node[right] at (1.0,1.45) {\scriptsize $2$};
+  \fill[white] (-0.06,-0.2) rectangle (0.06,0.2);
+  \draw[thick] (-0.06,-0.2) -- (-0.06,0.2) (0.06,-0.2) -- (0.06,0.2);
+  \node[below] at (0,-0.22) {\scriptsize $4$};
+  % Spokes 4, 3, 12
+  \fill[white] (-0.2,2.1) rectangle (0.2,2.22);
+  \draw[thick] (-0.2,2.1) -- (0.2,2.1) (-0.2,2.22) -- (0.2,2.22);
+  \node[right] at (0.2,2.16) {\scriptsize $4$};
+  \fill[white, rotate around={39:(-1.22,0.3)}] (-1.28,0.12) rectangle (-1.16,0.48);
+  \draw[thick, rotate around={39:(-1.22,0.3)}] (-1.28,0.12) -- (-1.28,0.48) (-1.16,0.12) -- (-1.16,0.48);
+  \node[above left] at (-1.2,0.35) {\scriptsize $3$};
+  \fill[white, rotate around={-39:(1.22,0.3)}] (1.16,0.12) rectangle (1.28,0.48);
+  \draw[thick, rotate around={-39:(1.22,0.3)}] (1.16,0.12) -- (1.16,0.48) (1.28,0.12) -- (1.28,0.48);
+  \node[above right] at (1.2,0.35) {\scriptsize $12$};
+  % Inner 2, 2, 2
+  \fill[white, rotate around={54:(-0.37,1.12)}] (-0.43,0.95) rectangle (-0.31,1.3);
+  \draw[thick, rotate around={54:(-0.37,1.12)}] (-0.43,0.95) -- (-0.43,1.3) (-0.31,0.95) -- (-0.31,1.3);
+  \node[left] at (-0.45,1.12) {\scriptsize $2$};
+  \fill[white, rotate around={-54:(0.37,1.12)}] (0.31,0.95) rectangle (0.43,1.3);
+  \draw[thick, rotate around={-54:(0.37,1.12)}] (0.31,0.95) -- (0.31,1.3) (0.43,0.95) -- (0.43,1.3);
+  \node[right] at (0.45,1.12) {\scriptsize $2$};
+  \fill[white] (-0.06,0.42) rectangle (0.06,0.78);
+  \draw[thick] (-0.06,0.42) -- (-0.06,0.78) (0.06,0.42) -- (0.06,0.78);
+  \node[below] at (0,0.4) {\scriptsize $2$};
+\end{tikzpicture}\\[2pt]
+\textit{电图4.31.2}
+\end{minipage}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 135 ---
+【题32】用由 $N$ 个相同的电池串联而成的电池组对一电容器充电．第一种充电方式是将此电容器与一电阻串联后，接在 $N$ 个串联电池的两端．第二种充电方式是将此电容器与同一电阻串联后，先用一个电池充电，接着改用两个串联电池继续充电，再改用三个串联电池继续充电……最后用 $N$ 个串联电池为其充电（即逐个添加电池，不断继续充电，直至 $N$ 个串联电池为其充电结束）．试问：这两种充电方式的电能损耗是否相同？若不相同，哪种充电方式损耗的电能较多？
+\vfill
+\newpage
+
+% --- Page 136 ---
+【题33】在如电图4.33.1所示的由电容和直流电源构成的网络中，$C_1 = 4C_0$，$C_2 = 2C_0$，$C_3 = C_0$，电源电动势为 $\mathscr{E}$，电源内阻可忽略不计．如电图4.33.1所示，先断开 $k_4$，接通 $k_1, k_2, k_3$，为三个电容器充电．尔后断开 $k_1, k_2, k_3$，接通 $k_4$，使电容器放电．
+\begin{enumerate}
+  \item 试计算放电过程中，电阻 $R$ 上产生的总热量．
+  \item 试确定，当放电量达到总放电量的一半时，流经电阻 $R$ 的电流强度．
+\end{enumerate}
+\begin{center}
+\begin{tikzpicture}[scale=0.95]
+  \draw[thick] (0,0) -- (0,1.4) -- (4.2,1.4);
+  \draw[thick] (0,0) -- (4.2,0);
+  \draw[thick] (4.2,0) -- (4.2,0.5);
+  \draw[thick] (4.2,1.1) -- (4.2,3.4);
+  \draw[thick] (0,1.4) -- (0,3.4);
+  \draw[thick] (1.4,1.4) -- (1.4,2.1);
+  \draw[thick] (1.4,2.7) -- (1.4,3.4);
+  \draw[thick] (2.8,0.5) -- (2.8,1.4);
+  \draw[thick] (0,0.5) -- (0.8,0.5);
+  \draw[thick] (1.4,0.5) -- (2.8,0.5);
+  \draw[thick] (0,3.4) -- (0.3,3.4);
+  \draw[thick] (0.9,3.4) -- (4.2,3.4);
+  % C1, C2, C3
+  \foreach \x/\lbl in {0.7/C_1, 2.1/C_2, 3.5/C_3} {
+    \fill[white] (\x-0.08,1.15) rectangle (\x+0.08,1.65);
+    \draw[thick] (\x-0.08,1.15) -- (\x-0.08,1.65);
+    \draw[thick] (\x+0.08,1.15) -- (\x+0.08,1.65);
+    \node[above] at (\x,1.68) {$\lbl$};
+  }
+  % Resistor R
+  \draw[fill=white, thick] (-0.12,2.1) rectangle (0.12,2.7);
+  \node[right] at (0.14,2.4) {$R$};
+  % Battery E
+  \fill[white] (1.8,-0.25) rectangle (2.4,0.25);
+  \draw[thick] (1.85,-0.22) -- (1.85,0.22);
+  \draw[very thick] (2.0,-0.12) -- (2.0,0.12);
+  \draw[thick] (2.15,-0.22) -- (2.15,0.22);
+  \draw[very thick] (2.3,-0.12) -- (2.3,0.12);
+  \node[below] at (2.1,-0.25) {$\mathscr{E}$};
+  % Switches k1, k2, k3, k4
+  \draw[thick] (4.2,0.5) -- (3.95,1.1);
+  \node[right] at (4.25,0.8) {$k_1$};
+  \draw[thick] (0.8,0.5) -- (1.4,0.75);
+  \node[below] at (1.1,0.45) {$k_2$};
+  \draw[thick] (1.4,2.1) -- (1.15,2.7);
+  \node[right] at (1.42,2.4) {$k_3$};
+  \draw[thick] (0.3,3.4) -- (0.9,3.65);
+  \node[below] at (0.6,3.35) {$k_4$};
+\end{tikzpicture}\\[2pt]
+\textit{电图4.33.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 137 ---
+【题34】由 $n$ 个网络元组成的电容网络如电图4.34.1所示，每一个网络元由三个电容器连接而成，其中上、下两个电容器的电容均为 $3C$，右侧电容器的电容均为 $2C$．电图4.34.1中的 $a$ 和 $b$ 点是网络的输入端，$a'$ 和 $b'$ 点是网络的输出端，在 $a$ 和 $b$ 之间有恒定的输入电压 $U$，在 $a'$ 和 $b'$ 之间连接一个电容为 $C$ 的电容器．
+\begin{enumerate}
+  \item 试求从第 $k\ (k < n)$ 个网络元的输入端算起，后面所有电容器贮存的总电能．
+  \item 先将第 $1$ 个网络元的输出端与其右侧的网络断开，再除去电源，并把它的输入端 $a$ 和 $b$ 连接起来．试求这时构成第 $1$ 个网络元的三个电容器中贮存的总电能．
+\end{enumerate}
+\begin{center}
+\begin{tikzpicture}[scale=0.9]
+  \draw[thick] (0,1.6) -- (3.9,1.6);
+  \draw[thick] (0,0) -- (3.9,0);
+  \draw[thick] (1.3,0) -- (1.3,1.6);
+  \draw[thick] (2.6,0) -- (2.6,1.6);
+  \draw[thick] (3.9,0) -- (3.9,1.2);
+  \node[left] at (0,1.6) {$a$};
+  \node[left] at (0,0) {$b$};
+  \node at (4.35,1.6) {$\cdots\cdots$};
+  \node at (4.35,0) {$\cdots\cdots$};
+  \draw[thick] (4.8,1.6) -- (6.3,1.6) node[right] {$a'$};
+  \draw[thick] (4.8,0) -- (6.3,0) node[right] {$b'$};
+  \draw[thick] (5.9,0) -- (5.9,1.6);
+  % Horizontal 3C capacitors
+  \foreach \x in {0.65, 1.95, 3.25, 5.35} {
+    \fill[white] (\x-0.08,1.4) rectangle (\x+0.08,1.8);
+    \draw[thick] (\x-0.08,1.4) -- (\x-0.08,1.8) (\x+0.08,1.4) -- (\x+0.08,1.8);
+    \node[above] at (\x,1.82) {$3C$};
+    \fill[white] (\x-0.08,-0.2) rectangle (\x+0.08,0.2);
+    \draw[thick] (\x-0.08,-0.2) -- (\x-0.08,0.2) (\x+0.08,-0.2) -- (\x+0.08,0.2);
+    \node[below] at (\x,-0.22) {$3C$};
+  }
+  % Vertical 2C capacitors
+  \foreach \x in {1.3, 2.6, 3.9, 5.9} {
+    \fill[white] (\x-0.2,0.72) rectangle (\x+0.2,0.88);
+    \draw[thick] (\x-0.2,0.72) -- (\x+0.2,0.72) (\x-0.2,0.88) -- (\x+0.2,0.88);
+    \node[left] at (\x-0.2,0.8) {$2C$};
+  }
+\end{tikzpicture}\\[2pt]
+\textit{电图4.34.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 138 ---
+【题35】如电图4.35.1所示，$12$ 根电阻均为 $R$ 的电阻丝连接成正六面体（立方体）．在两根电阻丝中连有电动势分别为 $\mathscr{E}_1$ 和 $\mathscr{E}_2$ 的电源，另 $5$ 根电阻丝中连有 $5$ 个相同的电容器 $C$．设电源正、负极之间的距离均可忽略，内阻亦可略，且 $\mathscr{E}_1 = 2I_0 R$，$\mathscr{E}_2 = I_0 R$．试求：
+\begin{enumerate}
+  \item $AB$ 中的电流 $I_{AB}$．
+  \item $A'B'$ 中电容器极板上的电量 $Q_{A'B'}$．
+\end{enumerate}
+\begin{center}
+\begin{tikzpicture}[scale=0.95]
+  % Front face X1(0,2) Y1(2.2,2) B'(2.2,0) A'(0,0)
+  % Back offset (0.8,0.6): A(0.8,2.6) B(3.0,2.6) Y2(3.0,0.6) X2(0.8,0.6)
+  \draw[thick] (0,0) rectangle (2.2,2.0);
+  \draw[thick] (0,2.0) -- (0.8,2.6) -- (3.0,2.6) -- (2.2,2.0);
+  \draw[thick] (2.2,0) -- (3.0,0.6) -- (3.0,2.6);
+  \draw[thick, dashed] (0,0) -- (0.8,0.6) -- (3.0,0.6);
+  \draw[thick, dashed] (0.8,0.6) -- (0.8,2.6);
+  % Labels
+  \node[above left] at (0,2.0) {$X_1$};
+  \node[below right] at (2.2,2.0) {$Y_1$};
+  \node[above] at (0.8,2.6) {$A$};
+  \node[above] at (3.0,2.6) {$B$};
+  \node[below left] at (0,0) {$A'$};
+  \node[below right] at (2.2,0) {$B'$};
+  \node[above left] at (0.8,0.6) {$X_2$};
+  \node[right] at (3.0,0.6) {$Y_2$};
+  % Batteries E1 on X1-Y1, E2 on X2-Y2
+  \fill[white] (0.95,1.8) rectangle (1.25,2.2);
+  \draw[thick] (1.02,1.8) -- (1.02,2.2);
+  \draw[very thick] (1.18,1.9) -- (1.18,2.1);
+  \node[below] at (1.1,1.78) {$\mathscr{E}_1$};
+  \fill[white] (1.75,0.4) rectangle (2.05,0.8);
+  \draw[thick] (1.82,0.4) -- (1.82,0.8);
+  \draw[very thick] (1.98,0.5) -- (1.98,0.7);
+  \node[below] at (1.9,0.4) {$\mathscr{E}_2$};
+  % Capacitors C on X1-A', Y1-B', A'-B', A'-X2, B'-Y2
+  \fill[white] (-0.2,0.92) rectangle (0.2,1.08);
+  \draw[thick] (-0.2,0.92) -- (0.2,0.92) (-0.2,1.08) -- (0.2,1.08);
+  \node[left] at (-0.2,1.0) {$C$};
+  \fill[white] (2.0,0.92) rectangle (2.4,1.08);
+  \draw[thick] (2.0,0.92) -- (2.4,0.92) (2.0,1.08) -- (2.4,1.08);
+  \node[right] at (2.4,1.0) {$C$};
+  \fill[white] (1.02,-0.2) rectangle (1.18,0.2);
+  \draw[thick] (1.02,-0.2) -- (1.02,0.2) (1.18,-0.2) -- (1.18,0.2);
+  \node[below] at (1.1,-0.22) {$C$};
+  \fill[white, rotate around={-53:(0.4,0.3)}] (0.34,0.12) rectangle (0.46,0.48);
+  \draw[thick, rotate around={-53:(0.4,0.3)}] (0.34,0.12) -- (0.34,0.48) (0.46,0.12) -- (0.46,0.48);
+  \node[below right] at (0.35,0.25) {$C$};
+  \fill[white, rotate around={-53:(2.6,0.3)}] (2.54,0.12) rectangle (2.66,0.48);
+  \draw[thick, rotate around={-53:(2.6,0.3)}] (2.54,0.12) -- (2.54,0.48) (2.66,0.12) -- (2.66,0.48);
+  \node[below right] at (2.55,0.25) {$C$};
+\end{tikzpicture}\\[2pt]
+\textit{电图4.35.1}
+\end{center}
+\vfill
+\newpage

@@ -1,0 +1,647 @@
+% 热力学第一、第二定律 (共25题)
+
+% --- 题1 ---
+\textbf{【题1】}试证明：如热图 2.1.1 所示的理想气体循环过程的比热 $c$ 必不为常量。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  \draw[->, thick] (0,0) -- (3.6,0) node[below] {$V$};
+  \draw[->, thick] (0,0) -- (0,3.2) node[left] {$p$};
+  \node[below left] at (0,0) {$O$};
+  \draw[thick,
+    decoration={markings, mark=at position 0.23 with {\arrow{Stealth}}, mark=at position 0.73 with {\arrow{Stealth}}},
+    postaction={decorate}]
+    (1.8, 2.1) .. controls (2.5, 2.1) and (2.6, 1.3) .. (2.1, 1.0)
+    .. controls (1.6, 0.85) and (1.1, 1.3) .. (1.2, 1.8)
+    .. controls (1.25, 2.05) and (1.55, 2.1) .. (1.8, 2.1);
+\end{tikzpicture}\\[4pt]
+\textit{热图 2.1.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题2 ---
+\textbf{【题2】}摩尔质量为 $\mu$、等体比热为 $c_V$ ($c_V$ 为常量) 的理想气体所经历的 $x$ 过程如热图 2.2.1 所示。若在此 $p$-$V$ 坐标面上，把上述 $x$ 过程向下平移 $p_0$ ($p_0 > 0$)，则所得之曲线刚好是该理想气体温度为 $T_0$ 的等温过程。
+
+1. 试确定 $x$ 过程中的温度下限，并指明该温度在 $x$ 过程曲线的哪个部位。
+
+2. 试导出 $x$ 过程中比热 $c$ 与压强 $p$ 的定量关系，并画出 $c - p$ 曲线。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  \draw[->, thick] (0,0) -- (4.2,0) node[below] {$V$};
+  \draw[->, thick] (0,0) -- (0,3.5) node[left] {$p$};
+  \node[below left] at (0,0) {$O$};
+
+  % 等温曲线 (y = 0.7/x) 与 x过程 (y = 0.7/x + 0.85)
+  \draw[thick, domain=0.65:3.1, samples=60,
+    decoration={markings, mark=at position 0.55 with {\arrow{Stealth}}}, postaction={decorate}]
+    plot (\x, {1.1/\x + 0.95});
+  \draw[thick, domain=0.65:3.1, samples=60,
+    decoration={markings, mark=at position 0.55 with {\arrow{Stealth}}}, postaction={decorate}]
+    plot (\x, {1.1/\x});
+
+  \draw[dashed, thick] (0.65, 1.692) -- (0.65, 2.642);
+  \draw[thick] (3.1, 0.355) -- (3.1, 1.305);
+
+  \draw[decorate, decoration={brace, amplitude=4pt}] (0.55, 1.692) -- (0.55, 2.642) node[midway, left=4pt, font=\small] {$p_0$};
+  \draw[decorate, decoration={brace, amplitude=4pt}] (3.2, 1.305) -- (3.2, 0.355) node[midway, right=4pt, font=\small] {$p_0$};
+
+  \node[above right, font=\small] at (1.5, 1.75) {$x$ 过程};
+  \node[below left, align=center, font=\small] at (1.35, 0.95) {等温过程\\$(T_0)$};
+\end{tikzpicture}\\[4pt]
+\textit{热图 2.2.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题3 ---
+\textbf{【题3】}质量为 $M$、摩尔质量为 $\mu$、等体比热为 $c_V = \frac{3R}{2\mu}$ 的理想气体经历的直线过程如热图 2.3.1 所示。
+
+1. 试确定此过程的 $T - V$ 关系，并画图。
+
+2. 试确定此过程中比热 $c$ 与体积 $V$ 之间的关系，画出曲线，并依据 $c = \frac{\mathrm{d}Q}{M\,\mathrm{d}T}$ 对各段曲线 $c$ 值的正、负作定性解释。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  \draw[->, thick] (0,0) -- (3.6,0) node[below] {$V$};
+  \draw[->, thick] (0,0) -- (0,3.0) node[left] {$p$};
+  \node[below left] at (0,0) {$O$};
+
+  \draw[dashed] (0, 2.2) -- (1.3, 2.2) -- (1.3, 0);
+  \draw[dashed] (0, 1.1) -- (2.6, 1.1) -- (2.6, 0);
+  \draw[thick, decoration={markings, mark=at position 0.55 with {\arrow{Stealth}}}, postaction={decorate}]
+    (1.3, 2.2) node[above] {$A$} -- (2.6, 1.1) node[right] {$B$};
+
+  \node[left] at (0, 2.2) {$2p_0$};
+  \node[left] at (0, 1.1) {$p_0$};
+  \node[below] at (1.3, 0) {$V_0$};
+  \node[below] at (2.6, 0) {$2V_0$};
+\end{tikzpicture}\\[4pt]
+\textit{热图 2.3.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题4 ---
+\textbf{【题4】}由 $\nu_1$ 摩尔的单原子分子理想气体与 $\nu_2$ 摩尔的双原子分子（设振动自由度未被激发）理想气体混合组成某种理想气体，其绝热过程方程为
+\[
+pV^{\frac{11}{7}} = \text{常量}
+\]
+试求 $\nu_1$ 与 $\nu_2$ 的比值 $\alpha$。
+\vfill
+\newpage
+
+% --- 题5 ---
+\textbf{【题5】}$1\,\mathrm{mol}$ 单原子分子理想气体经历某准静态过程，初态为 $(4p_0, V_0)$，终态为 $(p_0/4, 8V_0)$。已知在此过程的每一小过程中热功效率 $\mathrm{d}W/\mathrm{d}Q$ 均相同。试求此过程中气体对外界所做总功 $W$。
+\vfill
+\newpage
+
+% --- 题6 ---
+\textbf{【题6】}$2\,\mathrm{mol}$ 单原子分子理想气体从某初态经历热容量为 $C = 2R(1 + 0.01T)$ 的准静态过程，到达温度为初态温度 $2$ 倍、体积为初态体积 $\sqrt{2}$ 倍的终态。试求内能增量 $\Delta U$ 及系统对外所做的功 $W$。
+\vfill
+\newpage
+
+% --- 题7 ---
+\textbf{【题7】}空气是混合气体，其中的质量分配是，氮气约占 $76.9\%$，氧气约占 $23.1\%$，其余成分可忽略不计。现有一气缸，缸内充有空气，并装有一些由细钢丝做成的钢丝棉。设气缸内的活塞能无摩擦地运动，设缸内气压恒定为 $1\,\mathrm{atm}$。设缸内非常缓慢地进行化学反应，设化学反应生成 $1\,\mathrm{mol}$ 的 $\mathrm{Fe_2O_3}$ 后，因氧气耗尽而中止。已知化学反应过程是在 $1\,\mathrm{atm}$、$300\,\mathrm{K}$ 条件下进行的，在此过程中系统释放出 $8.24\times 10^5\,\mathrm{J}$ 的热量。试求在此过程中：
+
+1. 系统内能的改变量；
+
+2. 缸内气体内能的改变量；
+
+3. 缸内氮气密度的改变量。
+
+设缸内气体可视为理想气体。设 $1\,\mathrm{mol}$ 氧气和 $1\,\mathrm{mol}$ 氮气的内能均为 $\frac{5}{2}RT$。设缸内钢丝棉等固态物质与缸内气体相比，所占体积很小，可忽略不计。
+\vfill
+\newpage
+
+% --- 题8 ---
+\textbf{【题8】}如热图 2.8.1 所示为一固定的直立气缸，它由上、下两个相互连通的圆筒构成。上部圆筒的体积为 $V_m$，其中有一个质量为 $2m$、面积为 $2S$ 的薄活塞 $A$。下部圆筒足够长，其中有一个质量为 $m$、面积为 $S$ 的活塞 $B$。两圆筒由一细而短的管道连通，两活塞均可在各自的圆筒内无摩擦地上下滑动，活塞 $A$ 的上方盛有 $1\,\mathrm{mol}$ 的理想气体，活塞 $A, B$ 之间盛有某种气体，活塞 $B$ 下方与大气连通。开始时整个系统处于平衡态，$A$ 上方理想气体的温度为 $T_0$，已知该理想气体每摩尔的内能 $U = CT$，其中 $C$ 为常量，$T$ 为热力学温度，活塞 $B$ 下方的大气压强为常量 $p_0$，设气缸壁、管道、活塞均不导热。然后，通过置于上部圆筒顶端的电热丝 $L$ 对活塞 $A$ 上方的气体缓慢加热，设在整个加热过程中传递给 $A$ 上方气体的热量为 $Q_0$。试问：达到平衡时，$A$ 上方气体的温度 $T_f$ 是多少？
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  % 上部圆筒外壁与绝热填充
+  \path[pattern=north east lines]
+    (-2.0, 2.2) -- (2.0, 2.2) -- (2.0, 0.3) -- (0.22, 0.3) -- (0.22, -0.1) -- (0.95, -0.1) -- (0.95, -1.8)
+    -- (0.78, -1.8) -- (0.78, -0.25) -- (0.08, -0.25) -- (0.08, 0.45) -- (1.82, 0.45) -- (1.82, 2.02)
+    -- (-1.82, 2.02) -- (-1.82, 0.45) -- (-0.08, 0.45) -- (-0.08, -0.25) -- (-0.78, -0.25) -- (-0.78, -1.8)
+    -- (-0.95, -1.8) -- (-0.95, -0.1) -- (-0.22, -0.1) -- (-0.22, 0.3) -- (-2.0, 0.3) -- cycle;
+
+  % 轮廓线
+  \draw[thick] (-2.0, 2.2) -- (2.0, 2.2) -- (2.0, 0.3) -- (0.22, 0.3) -- (0.22, -0.1) -- (0.95, -0.1) -- (0.95, -1.8);
+  \draw[thick] (-2.0, 2.2) -- (-2.0, 0.3) -- (-0.22, 0.3) -- (-0.22, -0.1) -- (-0.95, -0.1) -- (-0.95, -1.8);
+  \draw[thick] (-1.82, 2.02) -- (1.82, 2.02) -- (1.82, 0.45) -- (0.08, 0.45) -- (0.08, -0.25) -- (0.78, -0.25) -- (0.78, -1.8);
+  \draw[thick] (-1.82, 2.02) -- (-1.82, 0.45) -- (-0.08, 0.45) -- (-0.08, -0.25) -- (-0.78, -0.25) -- (-0.78, -1.8);
+
+  % 活塞 A 和 B
+  \fill[pattern=north east lines] (-1.82, 1.15) rectangle (1.82, 1.3);
+  \draw[thick] (-1.82, 1.15) -- (1.82, 1.15);
+  \draw[thick] (-1.82, 1.3) -- (1.82, 1.3);
+  \node[above] at (0, 1.32) {$A$};
+
+  \fill[pattern=north east lines] (-0.78, -1.1) rectangle (0.78, -0.95);
+  \draw[thick] (-0.78, -1.1) -- (0.78, -1.1);
+  \draw[thick] (-0.78, -0.95) -- (0.78, -0.95);
+  \node[above] at (0, -0.93) {$B$};
+  \node[below, font=\small] at (0, -1.25) {大气};
+
+  % 电热丝 L
+  \draw[thick] (-0.55, 2.5) -- (-0.55, 1.82) -- (-0.35, 1.82);
+  \draw[thick] (0.55, 2.5) -- (0.55, 1.82) -- (0.35, 1.82);
+  \draw[thick, decorate, decoration={coil, aspect=0.5, segment length=3.5pt, amplitude=3pt}] (-0.35, 1.82) -- (0.35, 1.82);
+  \node[above] at (0, 2.45) {$L$};
+\end{tikzpicture}\\[4pt]
+\textit{热图 2.8.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题9 ---
+\textbf{【题9】}如热图 2.9.1 所示，$A$ 和 $B$ 是两个圆筒形绝热容器，中间用细的短管连通，短管中有导热性能良好的阀门 $K$，短管与阀门对外绝热。$F$ 是带柄的绝热活塞，与容器 $A$ 的内表面紧密接触，不漏气，且摩擦可忽略不计。开始时 $K$ 关闭，$F$ 处于 $A$ 的左端。$A$ 中有 $n$ 摩尔理想气体，温度为 $T_0$；$B$ 中为真空。现在向右推动 $F$，直到 $A$ 中气体的体积与 $B$ 的容积相等。在此过程中，已知对气体做功为 $W$，气体温度升为 $T_1$，然后将 $K$ 稍稍打开一点，使 $A$ 中的气体缓慢地向 $B$ 扩散，同时让活塞 $F$ 缓慢地前进，并保持 $A$ 中活塞 $F$ 附近气体的压强近似不变。试问：在此过程中，气体最后的温度是多少？设活塞、阀门、容器的热容量均可不计。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  % 容器 A (左侧带点)
+  \fill[pattern=dots] (-2.2, -0.75) rectangle (0.0, 0.75);
+  \draw[thick] (-2.6, 0.75) -- (0.0, 0.75) -- (0.0, 0.08) -- (1.0, 0.08) -- (1.0, 0.75) -- (3.0, 0.75) -- (3.0, -0.75) -- (1.0, -0.75) -- (1.0, -0.08) -- (0.0, -0.08) -- (0.0, -0.75) -- (-2.6, -0.75);
+
+  % 活塞 F
+  \fill[pattern=north east lines] (-2.35, -0.75) rectangle (-2.2, 0.75);
+  \draw[thick] (-2.35, -0.75) -- (-2.35, 0.75);
+  \draw[thick] (-2.2, -0.75) -- (-2.2, 0.75);
+  \fill[pattern=north east lines] (-3.1, -0.08) rectangle (-2.35, 0.08);
+  \draw[thick] (-3.1, 0.08) -- (-2.35, 0.08);
+  \draw[thick] (-3.1, -0.08) -- (-2.35, -0.08);
+  \node[below] at (-2.75, -0.15) {$F$};
+
+  % 阀门 K
+  \draw[thick] (0.5, -0.35) -- (0.5, 0.35);
+  \draw[thick] (0.35, 0.35) -- (0.65, 0.35);
+  \node[above] at (0.5, 0.38) {$K$};
+
+  \node[above] at (-1.1, 0.8) {$A$};
+  \node[above] at (2.0, 0.8) {$B$};
+\end{tikzpicture}\\[4pt]
+\textit{热图 2.9.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题10 ---
+\textbf{【题10】}如热图 2.10.1 所示，在一以绝热壁包围的刚性圆柱形封闭气缸内，装着一个有小阀门 $L$ 的绝热活塞，在气缸的 $A$ 端还装有电热器 $H$，可用于加热气体。开始时，活塞紧贴气缸 $B$ 端的内壁，小阀门 $L$ 关闭。整个气缸内装有一定质量的理想气体，其温度为 $T_0$。然后设法把活塞推到气缸中央，设活塞与气缸壁之间的摩擦可以忽略，并用销钉 $F$ 将活塞固定住，这样气缸被分成体积相等的左、右两室，如热图 2.10.1 所示。在上述压缩气体的过程中，设外界对气体做功 $W$，气体温度上升到 $T$。再开启小阀门，经过足够长时间后关闭，并拔去销钉使活塞可以自由移动。用电热器加热气体，加热完毕并经过一定时间后，测出左室气体压强增为加热前的 $1.5$ 倍，右室的体积变为原来的 $0.75$ 倍。试求电热器传递给气体的热量。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  % 外壳双层绝热壁
+  \draw[thick] (-2.6, -0.95) rectangle (2.6, 0.95);
+  \draw[thick] (-2.46, -0.82) rectangle (2.46, 0.82);
+
+  % 活塞与小阀门 L
+  \fill[pattern=north east lines] (-0.12, 0.12) rectangle (0.12, 0.82);
+  \fill[pattern=north east lines] (-0.12, -0.82) rectangle (0.12, -0.12);
+  \draw[thick] (-0.12, 0.12) rectangle (0.12, 0.82);
+  \draw[thick] (-0.12, -0.82) rectangle (0.12, -0.12);
+  \draw[thick] (-0.12, 0.08) -- (-0.4, -0.35) node[below left=-2pt] {$L$};
+
+  % 销钉 F
+  \draw[thick] (0, 0.82) -- (0, 1.15);
+  \draw[thick] (-0.18, 1.15) -- (0.18, 1.15);
+  \node[right] at (0.18, 1.15) {$F$};
+  \draw[thick] (0, -0.82) -- (0, -1.15);
+  \draw[thick] (-0.18, -1.15) -- (0.18, -1.15);
+  \node[right] at (0.18, -1.15) {$F$};
+
+  % 电热器 H
+  \draw[thick] (-3.0, 0.35) -- (-2.1, 0.35) -- (-2.1, 0.22);
+  \draw[thick] (-3.0, -0.35) -- (-2.1, -0.35) -- (-2.1, -0.22);
+  \draw[thick, decorate, decoration={coil, aspect=0.5, segment length=3pt, amplitude=2.5pt}] (-2.1, -0.22) -- (-2.1, 0.22);
+  \node[right] at (-2.0, 0) {$H$};
+
+  \node at (-2.2, 0.62) {$A$};
+  \node at (2.2, 0.62) {$B$};
+\end{tikzpicture}\\[4pt]
+\textit{热图 2.10.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题11 ---
+\textbf{【题11】}如热图 2.11.1 所示为两个底面积均为 $S = 100\,\mathrm{cm^2}$ 的圆筒。左筒内气体的质量 $M_{\text{左}} = 4\,\mathrm{g}$，体积 $V_{\text{左}} = 22.4\,\mathrm{L}$，压强 $p_{\text{左}} = 1\,\mathrm{atm}$，温度 $T_{\text{左}} = 273\,\mathrm{K}$。右筒内有同种气体，质量 $M_{\text{右}} = 7.44\,\mathrm{g}$，体积 $V_{\text{右}} = 22.4\,\mathrm{L}$，温度 $T_{\text{右}} = 273\,\mathrm{K}$。左筒筒壁绝热，右筒靠大热库维持恒定的 $0\,^\circ\mathrm{C}$ 的温度。整个系统在真空中，放开左、右筒相连的活塞后，活塞移动了 $l = 50\,\mathrm{cm}$ 后达到平衡而静止。试问：右筒内的气体吸收了多少热量？已知气体可视为理想气体，其定容比热为 $c_V = 0.75\,\mathrm{cal/(g\cdot K)} = 3.14\,\mathrm{J/(g\cdot K)}$，设活塞与筒壁之间无摩擦。
+
+【本题是 1972 年第 6 届 IPhO（国际中学生物理奥林匹克竞赛）试题。】
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.9]
+  % 左筒 (绝热壁)
+  \fill[pattern=north east lines] (-3.6, 0.9) -- (-1.0, 0.9) -- (-1.0, 0.72) -- (-3.42, 0.72) -- (-3.42, -0.72) -- (-1.0, -0.72) -- (-1.0, -0.9) -- (-3.6, -0.9) -- cycle;
+  \draw[thick] (-1.0, 0.72) -- (-3.42, 0.72) -- (-3.42, -0.72) -- (-1.0, -0.72);
+  \node at (-3.1, 0) {$S$};
+
+  % 左活塞
+  \draw[thick] (-1.55, -0.72) rectangle (-1.4, 0.72);
+
+  % 连杆
+  \draw[thick] (-1.4, 0) -- (-0.25, 0);
+
+  % 右活塞
+  \draw[thick] (-0.25, -0.72) rectangle (-0.1, 0.72);
+
+  % 右筒 (导热壁)
+  \draw[thick] (-0.5, 0.72) -- (2.1, 0.72) -- (2.1, -0.72) -- (-0.5, -0.72);
+  \draw[thick] (-0.5, 0.9) -- (2.28, 0.9) -- (2.28, -0.9) -- (-0.5, -0.9) -- (-0.5, -0.72);
+  \draw[thick] (-0.5, 0.72) -- (-0.5, 0.9);
+  \node at (1.8, 0) {$S$};
+  \node[below, font=\small] at (1.9, -0.95) {$0\,^\circ\mathrm{C}$};
+\end{tikzpicture}\\[4pt]
+\textit{热图 2.11.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题12 ---
+\textbf{【题12】}如热图 2.12.1 所示，底面积为 $100\,\mathrm{cm^2}$ 的圆筒，筒壁、活塞以及内部隔板都是完全绝热的。当筒内右方压强大于左方时，隔板的阀门打开。开始时有 $12\,\mathrm{g}$ 氦气在左方，有 $2\,\mathrm{g}$ 氦气在右方，左、右两方的长度均为 $112\,\mathrm{cm}$，温度均为 $0\,^\circ\mathrm{C}$。外部压强为 $10^5\,\mathrm{Pa}$。氦气定体比热 $c_V = 3.15\,\mathrm{J/(g\cdot K)}$，定压比热为 $c_p = 5.25\,\mathrm{J/(g\cdot K)}$。今把活塞缓慢地推向隔板，当阀门打开时稍停片刻，尔后继续缓慢地推动活塞，直至到达隔板为止，设氦气可看作理想气体，各过程可看作准静态过程，忽略摩擦。试求所做的总功。
+
+【本题是 1976 年第 9 届 IPhO（国际中学生物理奥林匹克竞赛）试题。】
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  \fill[pattern=north east lines] (-2.8, 0.95) -- (2.4, 0.95) -- (2.4, 0.75) -- (-2.6, 0.75) -- (-2.6, -0.75) -- (2.4, -0.75) -- (2.4, -0.95) -- (-2.8, -0.95) -- cycle;
+  \draw[thick] (2.4, 0.75) -- (-2.6, 0.75) -- (-2.6, -0.75) -- (2.4, -0.75);
+
+  % 内部隔板与单向阀
+  \fill[pattern=north east lines] (-0.25, 0.12) rectangle (-0.08, 0.75);
+  \fill[pattern=north east lines] (-0.25, -0.75) rectangle (-0.08, -0.12);
+  \draw[thick] (-0.25, 0.12) rectangle (-0.08, 0.75);
+  \draw[thick] (-0.25, -0.75) rectangle (-0.08, -0.12);
+  \draw[thick] (-0.25, 0.08) -- (-0.45, -0.25);
+
+  % 右侧活塞与推杆
+  \fill[pattern=north east lines] (1.95, -0.75) rectangle (2.12, 0.75);
+  \draw[thick] (1.95, -0.75) rectangle (2.12, 0.75);
+  \fill[pattern=north east lines] (2.12, -0.08) rectangle (2.8, 0.08);
+  \draw[thick] (2.12, 0.08) -- (2.8, 0.08);
+  \draw[thick] (2.12, -0.08) -- (2.8, -0.08);
+\end{tikzpicture}\\[4pt]
+\textit{热图 2.12.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题13 ---
+\textbf{【题13】}如热图 2.13.1 所示，长为 $2L$ 的长方形绝热容器被一个可以无摩擦地自由滑动的活塞分为容积相等的两部分 $A$ 和 $B$，$A$ 和 $B$ 内各装有相同摩尔的单原子分子理想气体，温度相同，压强均为一个大气压。今将活塞缓慢地向左推移，当活塞移过 $1/2$ 时便停住，再将活塞上的阀门打开，使两边的气体混合。试求容器内气体的最终压强 $p$。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  \draw[thick] (-2.4, -0.75) rectangle (2.4, 0.75);
+  % 活塞
+  \draw[thick] (-0.06, -0.75) rectangle (0.06, 0.75);
+  % 推移后虚线位置
+  \draw[dashed, thick] (-1.26, -0.75) -- (-1.26, 0.75);
+  \draw[dashed, thick] (-1.14, -0.75) -- (-1.14, 0.75);
+  % 活塞杆
+  \fill[pattern=north east lines] (0.06, -0.06) rectangle (3.1, 0.06);
+  \draw[thick] (0.06, 0.06) -- (3.1, 0.06);
+  \draw[thick] (0.06, -0.06) -- (3.1, -0.06);
+
+  \node[above] at (-1.2, 0.8) {$A$};
+  \node[above] at (1.2, 0.8) {$B$};
+
+  \draw (-2.4, -0.85) -- (-2.4, -1.35);
+  \draw (-1.2, -0.85) -- (-1.2, -1.35);
+  \draw (0, -0.85) -- (0, -1.35);
+  \draw (2.4, -0.85) -- (2.4, -1.35);
+
+  \draw[<->] (-2.4, -1.15) -- (-1.2, -1.15) node[midway, fill=white, inner sep=2pt, font=\small] {$\frac{L}{2}$};
+  \draw[<->] (-1.2, -1.15) -- (0, -1.15) node[midway, fill=white, inner sep=2pt, font=\small] {$\frac{L}{2}$};
+  \draw[<->] (0, -1.15) -- (2.4, -1.15) node[midway, fill=white, inner sep=2pt, font=\small] {$L$};
+\end{tikzpicture}\\[4pt]
+\textit{热图 2.13.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题14 ---
+\textbf{【题14】}如热图 2.14.1 所示，潮湿空气绝热地持续流过山脉。气象站 $M_0$ 和 $M_3$ 测出的大气压都是 $100\,\mathrm{kPa}$，气象站 $M_2$ 测出的大气压强为 $70\,\mathrm{kPa}$。在 $M_0$ 处，空气的温度是 $20\,^\circ\mathrm{C}$，随着空气的上升，在压强为 $84.5\,\mathrm{kPa}$ 的高度处（图中 $M_1$）开始有云形成。空气由此继续上升，经 $1500\,\mathrm{s}$ 之后到达山顶的 $M_2$ 站。在上升过程中，空气里的水蒸气凝结成雨落下。设每平方米上空潮湿空气的质量为 $2000\,\mathrm{kg}$，每千克潮湿空气中凝结出 $2.45\,\mathrm{g}$ 的雨水。
+
+1. 试求出在云层底部高度处（图中 $M_1$）的温度 $T_1$。
+
+2. 假定空气密度随高度线性地减小，试问：云层底部 $M_1$ 与 $M_0$ 的高度差 $h_1$ 是多少？
+
+3. 试问：在山顶 $M_2$ 处测出的温度 $T_2$ 是多少？
+
+4. 试求出由于空气中水蒸气的凝结，在 $3$ 小时内形成的降雨量。设在 $M_1$ 和 $M_2$ 之间降雨是均匀的。
+
+5. 试问：在山脉背面的气象站 $M_3$ 测出的温度 $T_3$ 是多少？讨论 $M_3$ 处空气的状态，并与 $M_0$ 处相比较。
+
+提示和数据：空气可看作是理想气体。水蒸气对空气热容量和密度的影响均可忽略。同样，汽化热随温度的变化也可忽略。温度的计算应精确到 $1\,\mathrm{K}$，云层底部高度的计算应精确到 $10\,\mathrm{m}$，降雨量的计算应精确到 $1\,\mathrm{mm}$。在有关的温度范围内，空气的定压比热为 $C_p = 1005\,\mathrm{J/(kg\cdot K)}$。在 $M_0$ 处，相当于 $p_0$ 和 $T_0$ 的空气密度为 $\rho_0 = 1.189\,\mathrm{kg/m^3}$。在云层中，水的汽化热为 $L_v = 2500\,\mathrm{kJ/kg}$。又，$C_p/C_V = \gamma$，$\gamma = 1.4$，$g = 9.81\,\mathrm{m/s^2}$。
+
+【本题是 1987 年第 18 届 IPhO（国际中学生物理奥林匹克竞赛）试题。】
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  \draw[thick] (-3.0, 0) -- (-2.0, 0) .. controls (-1.2, 0.8) and (-0.6, 2.2) .. (0.0, 2.2) .. controls (0.6, 2.2) and (1.5, 0.9) .. (2.0, 0) -- (3.0, 0);
+  \draw[dashed, thick] (-2.0, 0) -- (2.0, 0);
+  \draw[dashed, thick] (-1.35, 0.72) -- (-0.45, 0.72);
+
+  \node[below] at (-2.0, 0) {$M_0$};
+  \node[below right=-2pt] at (-1.35, 0.72) {$M_1$};
+  \node[above right=-2pt] at (0.0, 2.2) {$M_2$};
+  \node[below] at (2.0, 0) {$M_3$};
+
+  \draw[->] (-0.85, 1.25) -- (-0.85, 0.72);
+  \draw[->] (-0.85, -0.5) -- (-0.85, 0);
+  \node at (-0.85, 0.36) {$h_1$};
+
+  \draw[->, thick] (-1.45, 1.05) -- (-1.05, 1.5);
+  \draw[->, thick] (1.05, 1.55) -- (1.45, 1.1);
+
+  % 云朵示意弧线
+  \foreach \cx/\cy in {-1.55/1.45, -1.2/1.75, -0.9/2.05, -1.55/1.9, -1.35/2.15, -1.1/2.35, -0.75/2.38, -1.3/1.6} {
+    \draw[thick] (\cx, \cy) arc (140:30:0.18);
+  }
+\end{tikzpicture}\\[4pt]
+\textit{热图 2.14.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题15 ---
+\textbf{【题15】}在两端开口的竖直 $\mathrm{U}$ 形管中注入水银，水银柱的全长为 $h$。
+
+1. 将一边管中的水银下压，静止后撤去所加压力，水银便会振荡起来。试证明：不计摩擦时，振动周期为 $T_1 = 2\pi\sqrt{\frac{h}{2g}}$。
+
+2. 把管的右端封闭，设被封在右管内的空气柱的高度为 $L$，然后使水银柱做微小的振荡，仍设摩擦可忽略，设空气为理想气体，且可认为水银柱振荡时右管内被封闭的空气经历的是准静态绝热过程。试证明：振动周期为
+\[
+T_2 = 2\pi\sqrt{\frac{h/2}{g + \frac{\gamma h_0 g}{L}}}
+\]
+式中：$h_0$ 为用水银计测量大气压的水银柱的高度；$\gamma$ 是空气的绝热指数。
+
+3. 试证明：
+\[
+\gamma = \frac{2L}{h_0}\left(\frac{T_1^2}{T_2^2} - 1\right).
+\]
+\vfill
+\newpage
+
+% --- 题16 ---
+\textbf{【题16】}声波在气体管中形成驻波。现用 $1000\,\mathrm{Hz}$ 的声波在碘蒸气管中做实验，在温度为 $400\,\mathrm{K}$ 时，测得管内形成的驻波的相邻波节间距为 $6.77\,\mathrm{cm}$。试问：管内的碘蒸气分子是单原子的还是双原子的？已知碘的原子量是 $127$，声波在空气中的传播速度
+\[
+v = \frac{1}{\sqrt{\rho K_s}}
+\]
+其中 $\rho$ 为气体的密度，$K_s$ 为气体的绝热压缩系数，定义为
+\[
+K_s = -\frac{1}{V}\left(\frac{\mathrm{d}V}{\mathrm{d}p}\right)_{\text{绝热}}.
+\]
+\vfill
+\newpage
+
+% --- 题17 ---
+\textbf{【题17】}定体摩尔热容量 $C_V$ 为常量的某理想气体，经历如热图 2.17.1 所示的 $p$-$V$ 平面上的两个循环过程 $A_1B_1C_1A_1$ 和 $A_2B_2C_2A_2$，相应的效率分别为 $\eta_1$ 和 $\eta_2$。试比较 $\eta_1$ 与 $\eta_2$ 的大小（用不等式或等式表示）。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  \draw[->, thick] (0,0) -- (4.0,0) node[below] {$V$};
+  \draw[->, thick] (0,0) -- (0,3.2) node[left] {$p$};
+  \node[below left] at (0,0) {$O$};
+
+  \draw[dashed] (0,0) -- (1.6, 1.5);
+  \draw[dashed] (0,0) -- (1.6, 0.75);
+  \draw[dashed] (1.6, 0) -- (1.6, 1.5);
+  \draw[dashed] (2.8, 0) -- (2.8, 2.625);
+
+  \node[below] at (1.6, 0) {$V_1$};
+  \node[below] at (2.8, 0) {$V_2$};
+
+  % 循环 1
+  \draw[thick, decoration={markings, mark=at position 0.55 with {\arrow{Stealth}}}, postaction={decorate}] (1.6, 1.5) -- (2.8, 2.625);
+  \draw[thick, decoration={markings, mark=at position 0.55 with {\arrow{Stealth}}}, postaction={decorate}] (2.8, 2.625) -- (2.8, 1.5);
+  \draw[thick, decoration={markings, mark=at position 0.55 with {\arrow{Stealth}}}, postaction={decorate}] (2.8, 1.5) -- (1.6, 1.5);
+  \node[above left=-1pt] at (1.6, 1.5) {$A_1$};
+  \node[above right=-1pt] at (2.8, 2.625) {$B_1$};
+  \node[right] at (2.8, 1.5) {$C_1$};
+
+  % 循环 2
+  \draw[thick, decoration={markings, mark=at position 0.55 with {\arrow{Stealth}}}, postaction={decorate}] (1.6, 0.75) -- (2.8, 1.3125);
+  \draw[thick, decoration={markings, mark=at position 0.55 with {\arrow{Stealth}}}, postaction={decorate}] (2.8, 1.3125) -- (2.8, 0.75);
+  \draw[thick, decoration={markings, mark=at position 0.55 with {\arrow{Stealth}}}, postaction={decorate}] (2.8, 0.75) -- (1.6, 0.75);
+  \node[above left=-1pt] at (1.6, 0.75) {$A_2$};
+  \node[right] at (2.8, 1.3125) {$B_2$};
+  \node[right] at (2.8, 0.75) {$C_2$};
+\end{tikzpicture}\\[4pt]
+\textit{热图 2.17.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题18 ---
+\textbf{【题18】}如热图 2.18.1 所示，在 $p$-$V$ 平面上用实线画出了 $C_V$ 为常量的某理想气体的几条准静态过程线，其中两条实曲线是绝热过程，三条实直线是直线过程，其延长线交于原点 $O$。
+
+1. 试比较 $\eta_{12431}$（循环过程 $12431$ 的效率，余同）与 $\eta_{12651}$ 的大小。
+
+2. 设 $p_1^* : p_2^* : p_3^* = 1 : 2 : 3$，试比较 $\eta_{12431}$ 与 $\eta_{34653}$ 的大小。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  \draw[->, thick] (0,0) -- (4.2,0) node[below] {$V$};
+  \draw[->, thick] (0,0) -- (0,3.2) node[left] {$p$};
+  \node[below left] at (0,0) {$O$};
+
+  % 两条绝热线 p = c1/V^1.4, p = c2/V^1.4
+  \draw[thick, domain=0.95:2.9, samples=60] plot (\x, {1.8/(\x^1.4)});
+  \draw[thick, domain=1.45:3.5, samples=60] plot (\x, {3.4/(\x^1.4)});
+  \node[below right=-1pt, font=\small] at (2.8, 0.42) {绝热线};
+  \node[above right=-1pt, font=\small] at (3.45, 0.62) {绝热线};
+
+  % 三条过原点的射线 (k = 1.4, 0.85, 0.45)
+  \draw[dashed] (0,0) -- (1.11, 1.55);
+  \draw[thick] (1.11, 1.55) -- (1.45, 2.03);
+  \node[left] at (1.11, 1.55) {$1$};
+  \node[above right=-1pt] at (1.45, 2.03) {$2$};
+
+  \draw[dashed] (0,0) -- (1.37, 1.16);
+  \draw[thick] (1.37, 1.16) -- (1.78, 1.51);
+  \node[below left=-1pt] at (1.37, 1.16) {$3$};
+  \node[above right=-1pt] at (1.78, 1.51) {$4$};
+
+  \draw[dashed] (0,0) -- (1.78, 0.80);
+  \draw[thick] (1.78, 0.80) -- (2.32, 1.04);
+  \node[below left=-1pt] at (1.78, 0.80) {$5$};
+  \node[above right=-1pt] at (2.32, 1.04) {$6$};
+
+  % p1*, p2*, p3* 标注
+  \draw[dashed] (0.85, 0) -- (0.85, 1.19);
+  \draw[dashed] (0, 1.19) -- (0.85, 1.19);
+  \draw[dashed] (0, 0.72) -- (0.85, 0.72);
+  \draw[dashed] (0, 0.38) -- (0.85, 0.38);
+  \node[left] at (0, 1.19) {$p_3^*$};
+  \node[left] at (0, 0.72) {$p_2^*$};
+  \node[left] at (0, 0.38) {$p_1^*$};
+\end{tikzpicture}\\[4pt]
+\textit{热图 2.18.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题19 ---
+\textbf{【题19】}$1\,\mathrm{mol}$ 氦气（理想气体）经历如热图 2.19.1 所示的循环过程，热图 2.19.1 中 $AB, BC, CA$ 均为直线，有关参量已经标明。试求循环效率 $\eta$。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  \draw[->, thick] (0,0) -- (3.8,0) node[below] {$V$};
+  \draw[->, thick] (0,0) -- (0,3.2) node[left] {$p$};
+  \node[below left] at (0,0) {$O$};
+
+  \draw[dashed] (0, 2.3) -- (1.4, 2.3);
+  \draw[dashed] (0, 1.1) -- (1.4, 1.1) -- (1.4, 0);
+  \draw[dashed] (2.8, 1.1) -- (2.8, 0);
+
+  \draw[thick, decoration={markings, mark=at position 0.55 with {\arrow{Stealth}}}, postaction={decorate}] (2.8, 1.1) -- (1.4, 1.1);
+  \draw[thick, decoration={markings, mark=at position 0.55 with {\arrow{Stealth}}}, postaction={decorate}] (1.4, 1.1) -- (1.4, 2.3);
+  \draw[thick, decoration={markings, mark=at position 0.55 with {\arrow{Stealth}}}, postaction={decorate}] (1.4, 2.3) -- (2.8, 1.1);
+
+  \node[right] at (2.8, 1.1) {$A$};
+  \node[below left] at (1.4, 1.1) {$B$};
+  \node[above] at (1.4, 2.3) {$C$};
+
+  \node[left] at (0, 2.3) {$2p_1$};
+  \node[left] at (0, 1.1) {$p_1$};
+  \node[below] at (1.4, 0) {$V_1$};
+  \node[below] at (2.8, 0) {$2V_1$};
+\end{tikzpicture}\\[4pt]
+\textit{热图 2.19.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题20 ---
+\textbf{【题20】}如热图 2.20.1 所示，$0.1\,\mathrm{mol}$ 单原子分子理想气体从初态 ($p_0 = 32.0\,\mathrm{Pa}, V_0 = 8.00\,\mathrm{m^3}$) 经 $p - V$ 图上的直线过程到达终态 ($p_1 = 1.0\,\mathrm{Pa}, V_1 = 64.0\,\mathrm{m^3}$)，再经绝热过程回到初态，构成循环。试求：
+
+1. 循环效率；
+
+2. 上述循环的最高温度和最低温度。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  \draw[->, thick] (0,0) -- (3.6,0) node[below] {$V$};
+  \draw[->, thick] (0,0) -- (0,3.2) node[left] {$p$};
+  \node[below left] at (0,0) {$O$};
+
+  \draw[thick, decoration={markings, mark=at position 0.55 with {\arrow{Stealth}}}, postaction={decorate}] (0.8, 2.5) -- (2.6, 0.55);
+  \draw[thick, decoration={markings, mark=at position 0.55 with {\arrow{Stealth}}}, postaction={decorate}] (2.6, 0.55) .. controls (1.5, 1.0) and (1.0, 1.55) .. (0.8, 2.5);
+
+  \node[above right=-1pt] at (0.8, 2.5) {$(p_0, V_0)$};
+  \node[right] at (2.6, 0.55) {$(p_1, V_1)$};
+\end{tikzpicture}\\[4pt]
+\textit{热图 2.20.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题21 ---
+\textbf{【题21】}$1\,\mathrm{mol}$ 单原子分子理想气体所经准静态循环过程是如热图 2.21.1 所示的圆。有关参量已在热图 2.21.1 中标明。
+
+1. 试求一次循环对外所做的功 $W$。
+
+2. 试计算由 $A$ 经 $B$ 到 $C$ 过程中内能的增量 $\Delta U$。
+
+3. 试计算由 $A$ 经 $B$ 到 $C$ 过程中吸收的热量 $Q$。
+
+4. 为了求出循环效率，必须知道循环过程中吸热与放热的转折点。试导出转折点坐标所满足的代数方程（不必求解）。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  \draw[->, thick] (0,0) -- (4.0,0) node[right] {$V/(10^{-3}\,\mathrm{m^3})$};
+  \draw[->, thick] (0,0) -- (0,3.6) node[above] {$p/(10^5\,\mathrm{N\cdot m^{-2}})$};
+  \node[below left] at (0,0) {$O$};
+
+  \foreach \x in {1,2,3} {
+    \node[below] at (\x, 0) {$\x$};
+  }
+  \foreach \y in {1,2,3} {
+    \node[left] at (0, \y) {$\y$};
+  }
+
+  \draw[dashed] (0,3) -- (2,3) -- (2,0);
+  \draw[dashed] (0,2) -- (3,2) -- (3,0);
+  \draw[dashed] (0,1) -- (2,1);
+  \draw[dashed] (1,0) -- (1,2);
+
+  \draw[thick, decoration={markings, mark=at position 0.42 with {\arrow{Stealth}}, mark=at position 0.90 with {\arrow{Stealth}}}, postaction={decorate}] (2,2) circle (1);
+  \node[below left] at (1,2) {$A$};
+  \node[above] at (2,3) {$B$};
+  \node[right] at (3,2) {$C$};
+  \node[below right] at (2,1) {$D$};
+\end{tikzpicture}\\[4pt]
+\textit{热图 2.21.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题22 ---
+\textbf{【题22】}某空调器按可逆卡诺循环运转，其中的做功装置连续工作时所提供的功率为 $P_0$。
+
+1. 夏天，室外温度为恒定的 $T_1$，启动空调器连续工作，最后可将室温降至恒定的 $T_2$。室外通过热传导在单位时间内向室内传输的热量正比于 $T_1 - T_2$（牛顿冷却定律），比例系数为 $A$。试用 $T_1, P_0$ 和 $A$ 来表示 $T_2$。
+
+2. 当室外温度为 $30\,^\circ\mathrm{C}$ 时，若这台空调器只有 $30\%$ 的时间处于工作状态，则室温可维持在 $20\,^\circ\mathrm{C}$。试问：室外温度最高为多少时，用此空调器仍可使室温维持在 $20\,^\circ\mathrm{C}$？
+
+3. 冬天，可将空调器吸热、放热反向。试问：室外温度最低为多少时，用此空调器可使室温维持在 $20\,^\circ\mathrm{C}$？绝对零度取为 $-273\,^\circ\mathrm{C}$。
+\vfill
+\newpage
+
+% --- 题23 ---
+\textbf{【题23】}长 $l$ 的均匀细棒，质量线密度为 $\lambda$，开始时一端温度为 $T_1$，另一端温度为 $T_2 = 2T_1$，中间各处温度线性地分布。此棒在绝热的情况下，最终达到热平衡。已知棒各处的比热为相同的常量 $C$。试求全过程棒的熵增量，并说明此过程是否可逆。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  \draw[->, thick] (-0.8, 0) -- (4.8, 0) node[below] {$x$};
+  \draw[thick] (0, 0.55) rectangle (4.0, 0.95);
+  \draw[thick] (1.45, 0.55) -- (1.45, 0.95);
+  \draw[thick] (1.75, 0.55) -- (1.75, 0.95);
+
+  \draw[thick] (1.6, 0.75) -- (2.15, 1.3) node[above] {$\lambda\,\mathrm{d}x$};
+
+  \foreach \x/\lbl in {0/O, 1.45/x, 1.75/x+\mathrm{d}x, 4.0/l} {
+    \draw[thick] (\x, 0) -- (\x, 0.14);
+  }
+  \node[below] at (0, 0) {$O$};
+  \node[below] at (1.35, 0) {$x$};
+  \node[below] at (2.1, 0) {$x+\mathrm{d}x$};
+  \node[below] at (4.0, 0) {$l$};
+\end{tikzpicture}\\[4pt]
+\textit{热图 2.23.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题24 ---
+\textbf{【题24】}$3.2\,\mathrm{g}$ 的氧气（绝热指数取为 $7/5$）从初态 $1$ ($p_1 = 1.0\,\mathrm{atm}, V_1 = 1.0\,\mathrm{L}$) 出发，经过等压过程到达状态 $2$ ($V_2 = 2.0\,\mathrm{L}$)，再经过等体过程到达状态 $3$ ($p_3 = 2.0\,\mathrm{atm}$)，又经过绝热过程到达状态 $4$，状态 $4$ 的温度刚好与状态 $1$ 的温度相同，最后经等温过程回到状态 $1$，构成循环过程。
+
+1. 试求循环过程的效率 $\eta$。
+
+2. 设初态 $1$ 的熵为 $S_1$，取系统熵 $S$ 为纵坐标，系统温度 $T$ 为横坐标。试尽可能正确地画出循环过程的 $S$-$T$ 曲线。要求：曲线形状定性正确，标明曲线各特征点的坐标，其中 $S$ 可表为 $S_1$ 加上或减去相应的数值。
+\vfill
+\newpage
+
+% --- 题25 ---
+\textbf{【题25】}$\nu$ 摩尔理想气体经历的某过程的 $T$-$S$ 曲线是如热图 2.25.1 所示的一条直线，设绝热指数 $\gamma$ 为常数。试导出该过程的过程方程。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  \draw[->, thick] (0,0) -- (3.6,0) node[below] {$S$};
+  \draw[->, thick] (0,0) -- (0,3.0) node[left] {$T$};
+  \node[below left] at (0,0) {$O$};
+
+  \draw[dashed] (0, 2.2) -- (2.3, 2.2) -- (2.3, 0);
+  \draw[dashed] (0, 1.1) -- (1.1, 1.1) -- (1.1, 0);
+
+  \draw[thick, decoration={markings, mark=at position 0.55 with {\arrow{Stealth}}}, postaction={decorate}] (1.1, 1.1) -- (2.3, 2.2);
+
+  \node[left] at (0, 2.2) {$T_2$};
+  \node[left] at (0, 1.1) {$T_1$};
+  \node[below] at (1.1, 0) {$S_1$};
+  \node[below] at (2.3, 0) {$S_2$};
+\end{tikzpicture}\\[4pt]
+\textit{热图 2.25.1}
+\end{center}
+\vfill
+\newpage

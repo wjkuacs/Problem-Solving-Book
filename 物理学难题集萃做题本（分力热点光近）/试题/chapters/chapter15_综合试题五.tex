@@ -1,0 +1,144 @@
+% 综合试题（五）（模拟研究生入学考试普物试题） (PDF printed pages 98-104)
+
+% --- Page 98 ---
+【题1】名词解释（以文字叙述为主，如必要，应附公式或图）．
+\begin{enumerate}
+  \item 力学相对性原理（伽利略相对性原理）；
+  \item 科里奥利力；
+  \item 多普勒效应；
+  \item 内能和熵；
+  \item 静电屏蔽和磁屏蔽；
+  \item 涡旋电场（有旋电场）和位移电流；
+  \item 惠更斯–菲涅耳原理；
+  \item 光电效应．
+\end{enumerate}
+\vfill
+\newpage
+
+% --- Page 99 ---
+【题2】下列物理学家所做的一系列重要实验在近代物理学史中起过重要作用，试简要说明这些实验的内容及主要结论．
+\begin{enumerate}
+  \item 1897年 J. J. Thomson（汤姆孙）的阴极射线实验；
+  \item 1910年 R. A. Millikan（密立根）的油滴实验；
+  \item 1909年前后 E. Rutherford（卢瑟福）等的实验；
+  \item 1914年 J. Franck（夫兰克）和 G. Hertz（赫兹）的实验；
+  \item 1901年 P. N. Lebedev（列别捷夫）、1903年 Nichols（尼科尔斯）和 Hull（赫耳）的实验；
+  \item 1922～1923年 A. H. Compton（康普顿）的实验；
+  \item 1927年 C. J. Davisson（戴维孙）和 L. H. Germer（革末）的实验；
+  \item 1881～1884年 A. Michelson（迈克耳逊）和 E. Morley（莫雷）的实验．
+\end{enumerate}
+\vfill
+\newpage
+
+% --- Page 100 ---
+【题3】如综试（五）图3.1所示，质量为 $M$ 的圆环用细线（质量可略）悬挂，圆环上串着两个质量均为 $m$ 的小球．两小球自圆环顶端从静止开始同时向两边滑下，设摩擦可略．
+\begin{enumerate}
+  \item 在圆环不动的条件下，试画出悬线中的张力 $T$ 随 $\cos\theta$ 变化的曲线（$\theta$ 如综试（五）图3.1所示），并求出张力 $T$ 的极小值和相应的 $\cos\theta$、$\theta$ 角；
+  \item 试问：小球与圆环的质量比 $m/M$ 至少为多大时，圆环才有可能上升？试画出临界情形（即能使圆环上升的最小质量比）下，张力 $T$ 随 $\cos\theta$ 变化的曲线，并求圆环开始上升时的 $\theta$ 角．
+\end{enumerate}
+\begin{center}
+\begin{tikzpicture}[scale=0.95]
+  \draw[thick] (-1.2,2.4) -- (1.2,2.4);
+  \foreach \x in {-1.0,-0.8,...,1.0} \draw (\x,2.4) -- (\x+0.12,2.55);
+  \draw[thick, dashed] (0,2.4) -- (0,0);
+  \draw[thick] (0,0) circle (1.5);
+  \node[below left] at (-1.15,-1.15) {$M$};
+  \draw[thick, dashed] (0,0) -- (135:1.5) node[above left] {$m$};
+  \draw[thick, dashed] (0,0) -- (45:1.5) node[midway, below right] {$R$};
+  \node[above right] at (45:1.5) {$m$};
+  \draw (0,0.45) arc (90:135:0.45);
+  \node at (-0.18,0.62) {$\theta$};
+  \draw (0,0.45) arc (90:45:0.45);
+  \node at (0.18,0.62) {$\theta$};
+\end{tikzpicture}\\[2pt]
+\textit{综试（五）图3.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 101 ---
+【题4】在一柱形容器内，有大量相同的小球沿着容器的长度方向往返运动．小球可视为质点，小球之间以及小球与容器端面（与其长度方向垂直）之间做弹性正碰撞．小球的速率以及向前还是向后运动都是无规的．可引入“温度” $T$ 的概念，它是由小球的平均动能 $\bar{\varepsilon}$ 定义的，为
+\[
+  \bar{\varepsilon} = \frac{1}{2} kT
+\]
+式中：$k$ 为玻尔兹曼常量．今在容器的一端安装平面弹性活塞，并使活塞缓慢地沿着容器长度方向向内推进，运动的小球因与活塞做弹性正碰撞增加动能，从而使系统的“温度”升高．
+
+上述模型实际上就是单原子理想气体一维热运动绝热压缩的微观模型．
+
+试导出在活塞缓慢推进过程中“温度” $T$ 与体积 $V$ 的关系式，此即单原子理想气体的一维绝热过程方程．
+
+设重力、引力以及各种阻力、摩擦力均可忽略．
+\vfill
+\newpage
+
+% --- Page 102 ---
+【题5】已知截面为圆形的无穷长直导线的半径为 $R$，导线的电导率为 $\sigma$，流过导线的稳恒电流强度为 $I$．
+\begin{enumerate}
+  \item 试指出导线内能流密度的方向；
+  \item 试计算单位时间内通过长度为 $l$ 的一段导线表面流入导线的能量；
+  \item 试证明上述能量等于该段导线释放的热功率．
+\end{enumerate}
+\begin{center}
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick] (-1.0,0) -- (-1.0,2.4);
+  \draw[thick] (1.0,0) -- (1.0,2.4);
+  \draw[thick] (0,2.4) ellipse (1.0 and 0.3);
+  \draw[thick] (-1.0,0) arc (180:360:1.0 and 0.3);
+  \draw[dashed] (-1.0,0) arc (180:0:1.0 and 0.3);
+  \draw[dashed] (0,-0.3) -- (0,2.4);
+  \draw[thick, ->] (0,2.4) -- (0,3.1) node[right] {$I$};
+  % Poynting vector S, E, B on surface
+  \fill (0.7,1.0) circle (2pt);
+  \draw[thick] (0.7,1.0) circle (0.12);
+  \draw (0.62,0.92) -- (0.78,1.08);
+  \draw (0.62,1.08) -- (0.78,0.92);
+  \node[below] at (0.7,0.85) {$B$};
+  \draw[thick, ->] (0.7,1.12) -- (0.7,1.7) node[above] {$E$};
+  \draw[thick, ->] (0.58,1.0) -- (0.05,1.0) node[below] {$S$};
+\end{tikzpicture}\\[2pt]
+\textit{综试（五）图5.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 103 ---
+【题6】如综试（五）图6.1所示，空心汉字“王”，被当作衍射屏．试导出它的夫琅和费衍射场．
+
+注意：要求扼要说明主要思路，导出最后的表达式，并在后焦面上粗略地“点画”出衍射图样的主要特征．
+\begin{center}
+\begin{tikzpicture}[scale=0.9, >=Stealth]
+  % Left circle: 字符平面
+  \begin{scope}[shift={(-2.3,0)}]
+    \draw[thick] (0,0) circle (2.0);
+    \draw[->] (-2.0,0) -- (2.1,0) node[right] {$x$};
+    \draw[->] (0,-2.0) -- (0,2.1) node[above] {$y$};
+    \fill[pattern=north east lines] (-1.1,-1.3) rectangle (1.1,1.3);
+    % Hollow 王 shape in white
+    \fill[white] (-0.75,0.6) rectangle (0.75,1.0);
+    \fill[white] (-0.75,-0.2) rectangle (0.75,0.2);
+    \fill[white] (-0.75,-1.0) rectangle (0.75,-0.6);
+    \fill[white] (-0.25,-0.6) rectangle (0.25,0.6);
+    \draw[thick] (-0.75,1.0) -- (0.75,1.0) -- (0.75,0.6) -- (0.25,0.6) -- (0.25,0.2) -- (0.75,0.2) -- (0.75,-0.2) -- (0.25,-0.2) -- (0.25,-0.6) -- (0.75,-0.6) -- (0.75,-1.0) -- (-0.75,-1.0) -- (-0.75,-0.6) -- (-0.25,-0.6) -- (-0.25,-0.2) -- (-0.75,-0.2) -- (-0.75,0.2) -- (-0.25,0.2) -- (-0.25,0.6) -- (-0.75,0.6) -- cycle;
+    % Dimension markers a
+    \draw[<->] (1.2,0.6) -- (1.2,1.0) node[right] {\scriptsize $a$};
+    \draw[<->] (1.2,0.2) -- (1.2,0.6) node[right] {\scriptsize $a$};
+    \draw[<->] (1.2,-0.2) -- (1.2,0.2) node[right] {\scriptsize $a$};
+    \draw[<->] (1.2,-0.6) -- (1.2,-0.2) node[right] {\scriptsize $a$};
+    \draw[<->] (1.2,-1.0) -- (1.2,-0.6) node[right] {\scriptsize $a$};
+    \draw[<->] (-0.75,-1.45) -- (-0.25,-1.45) node[midway, below] {\scriptsize $a$};
+    \draw[<->] (-0.25,-1.45) -- (0.25,-1.45) node[midway, below] {\scriptsize $a$};
+    \draw[<->] (0.25,-1.45) -- (0.75,-1.45) node[midway, below] {\scriptsize $a$};
+    \node at (0,-2.35) {字符平面};
+  \end{scope}
+  % Right circle: 后焦面
+  \begin{scope}[shift={(2.3,0)}]
+    \draw[thick] (0,0) circle (2.0);
+    \draw[->] (-2.0,0) -- (2.1,0) node[right] {$x'$};
+    \draw[->] (0,-2.0) -- (0,2.1) node[above] {$y'$};
+    \node at (0,-2.35) {后焦面};
+  \end{scope}
+\end{tikzpicture}\\[2pt]
+\textit{综试（五）图6.1}
+\end{center}
+\vfill
+\newpage

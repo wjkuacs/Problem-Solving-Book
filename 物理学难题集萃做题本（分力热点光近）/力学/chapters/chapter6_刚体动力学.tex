@@ -3,10 +3,24 @@
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图6-1-1.png}\\[2pt]
+\begin{tikzpicture}[scale=1.0]
+  \draw[thick] (-1.2,0) -- (3.8,0);
+  \draw[thick] (0,0.45) rectangle (2.9,1.25);
+  \draw[thick,fill=white] (0.7,0.225) circle (0.225);
+  \draw[thick,fill=white] (2.2,0.225) circle (0.225);
+  \draw[dashed] (0,0.85) -- (1.45,0.85);
+  \draw[-{Stealth[length=2mm]},thick] (1.45,0.85) -- (1.45,-0.25) node[right] {$mg$};
+  \draw[-{Stealth[length=2mm]},thick] (0.7,0.225) -- (0.7,1.1) node[right] {$\boldsymbol{N}_2$};
+  \draw[-{Stealth[length=2mm]},thick] (2.2,0.225) -- (2.2,0.95) node[right] {$\boldsymbol{N}_1$};
+  \draw[-{Stealth[length=2mm]},thick] (0.7,0) -- (1.2,0) node[below] {$f$};
+  \draw[-{Stealth[length=2mm]},thick] (3.1,0.85) -- (3.75,0.85) node[below] {$\boldsymbol{a}$};
+  \draw[<->,>=Stealth,thin] (-0.25,0) -- (-0.25,0.85) node[midway,left] {$h$};
+  \draw[thin] (-0.4,0.85) -- (-0.05,0.85);
+  \draw[thin] (0.7,-0.15) -- (0.7,-0.6);
+  \draw[thin] (2.2,-0.15) -- (2.2,-0.6);
+  \draw[<->,>=Stealth,thin] (0.7,-0.4) -- (2.2,-0.4) node[midway,fill=white,inner sep=1.5pt] {$2l$};
+\end{tikzpicture}\\[2pt]
 \textit{力图6-1-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -16,10 +30,26 @@
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图6-2-1.png}\\[2pt]
+\begin{tikzpicture}[scale=1.0]
+  \draw[thick] (-1.0,0.75) -- (1.0,0.75);
+  \draw[thick] (-1.0,-0.75) -- (1.0,-0.75);
+  \draw[thick] (-1.0,0) ellipse (0.3 and 0.75);
+  \draw[thick] (1.0,-0.75) arc (-90:90:0.3 and 0.75);
+  \draw[thick,dashed] (1.0,0.75) arc (90:270:0.3 and 0.75);
+  % 转轴
+  \draw[dashed,thick] (-1.6,0) -- (1.6,0) node[right] {$\sigma_3$};
+  \draw[dashed,thick] (0,-1.15) -- (0,1.25) node[above] {$\sigma_4$};
+  \draw[dashed,thick] (-1.4,1.05) -- (1.4,-1.05);
+  \node[above left] at (-1.35,1.05) {$\sigma_1$};
+  \draw[dashed,thick] (-1.4,-1.05) -- (1.4,1.05);
+  \node[above right] at (1.35,1.05) {$\sigma_2$};
+  \node[right] at (0.05,0.12) {$\sigma_5$};
+  \draw[dashed] (-1.0,0) -- (-1.0,-0.75) node[midway,right] {$R$};
+  \draw[thin] (-1.0,-0.95) -- (-1.0,-1.35);
+  \draw[thin] (1.0,-0.95) -- (1.0,-1.35);
+  \draw[<->,>=Stealth,thin] (-1.0,-1.15) -- (1.0,-1.15) node[midway,fill=white,inner sep=1.5pt] {$2R$};
+\end{tikzpicture}\\[2pt]
 \textit{力图6-2-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -29,10 +59,30 @@
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图6-3-1.png}\\[2pt]
+\begin{tikzpicture}[scale=0.95]
+  \draw[thick] (-1.8,0) -- (0,0) -- (0,-1.8);
+  \node[below left] at (0,0) {$A$};
+  % 水平杆
+  \draw[thick] (-0.9,0) rectangle (2.1,0.14);
+  \fill (0.6,0.07) circle (1.8pt) node[above] {$C$};
+  % 倾斜虚线杆 (旋转 -40 deg)
+  \begin{scope}[rotate=-40]
+    \draw[thick,dashed] (-0.9,0) rectangle (2.1,0.14);
+    \node[above left] at (-0.9,0.14) {$B$};
+    \fill (0.6,0.07) circle (1.8pt);
+    \draw[-{Stealth[length=2mm]},thick] (0,0) -- (-0.65,0) node[above] {$f$};
+    \draw[-{Stealth[length=2mm]},thick] (0,0) -- (0,0.85) node[right] {$N$};
+  \end{scope}
+  \draw[-{Stealth[length=2mm]},thick] ({0.6*cos(40)},{-0.6*sin(40)}) -- ++(0,-0.65) node[right] {$mg$};
+  \draw (0.5,0) arc (0:-40:0.5);
+  \node at (0.35,-0.2) {$\theta$};
+  \draw[thin] ({0.6*cos(40)},-0.65) -- ({0.6*cos(40)},-0.95);
+  \draw[<->,>=Stealth,thin] (0,-0.8) -- ({0.6*cos(40)},-0.8) node[midway,above] {$b$};
+  \draw[thin] (-0.9,-1.25) -- (-0.9,-1.55);
+  \draw[thin] (2.1,-1.25) -- (2.1,-1.55);
+  \draw[<->,>=Stealth,thin] (-0.9,-1.4) -- (2.1,-1.4) node[midway,fill=white,inner sep=1.5pt] {$l$};
+\end{tikzpicture}\\[2pt]
 \textit{力图6-3-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -42,10 +92,24 @@
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图6-4-1.png}\\[2pt]
+\begin{tikzpicture}[scale=1.0]
+  \draw[thick] (-1.8,0) -- (0,0) -- (0,-1.6);
+  \foreach \x in {-1.7,-1.45,...,0} \draw (\x,0) -- (\x-0.14,-0.16);
+  \foreach \y in {-0.2,-0.45,...,-1.5} \draw (0,\y) -- (-0.16,\y-0.14);
+  \node[below left] at (-0.1,0) {$A$};
+  \def\r{1.05}
+  \draw[thick] (0,\r) circle (\r);
+  \draw[thick] ({\r*sin(48)},{\r*cos(48)}) circle (\r);
+  \draw[dashed] (0,0) -- (0,\r) arc (90:42:\r);
+  \draw[dashed] (0,0) -- ({\r*sin(48)},{\r*cos(48)});
+  \draw (0,0.48) arc (90:42:0.48);
+  \node at (0.2,0.62) {$\theta$};
+  \draw[-{Stealth[length=2mm]},thick] (0,0) -- (-0.65,0.65) node[left] {$f$};
+  \draw[-{Stealth[length=2mm]},thick] (0,0) -- ({0.85*sin(48)},{0.85*cos(48)}) node[above] {$N$};
+  \draw[-{Stealth[length=2mm]},thick] ({\r*sin(48)},{\r*cos(48)}) -- ++(0,-1.1) node[right] {$mg$};
+  \draw[-{Stealth[length=2mm]},thick] (1.15,2.05) arc (65:28:1.4);
+\end{tikzpicture}\\[2pt]
 \textit{力图6-4-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -57,10 +121,29 @@
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图6-5-1.png}\\[2pt]
+\begin{tikzpicture}[scale=0.95]
+  % 水平虚线麦杆
+  \draw[thick,dashed] (-2.1,0) rectangle (2.1,0.12);
+  % 倾斜实线麦杆
+  \begin{scope}[rotate=-28]
+    \draw[thick] (-2.1,0) rectangle (2.1,0.12);
+    \fill (1.6,0.06) circle (2.2pt);
+    \draw[thin] (0,-0.1) -- (0,-0.45);
+    \draw[thin] (1.6,-0.1) -- (1.6,-0.45);
+    \draw[<->,>=Stealth,thin] (0,-0.32) -- (1.6,-0.32) node[midway,fill=white,inner sep=1.5pt] {$r$};
+  \end{scope}
+  \fill (0,0.06) circle (2.2pt) node[above] {$O$};
+  \node[above right] at (-1.85,1.05) {$m$};
+  \draw (0.65,0) arc (0:-28:0.65);
+  \node at (0.82,-0.18) {$\varphi$};
+  % 甲虫下落
+  \fill (1.05,1.35) circle (2.2pt) node[right] {$m$};
+  \draw[-{Stealth[length=2mm]},thick] (1.05,1.3) -- (1.05,0.6) node[right] {$\boldsymbol{v}_0$};
+  \draw[dashed] (1.05,0.6) -- (1.05,-0.45);
+  \draw[thin] (2.1,-0.1) -- (2.1,-0.55);
+  \draw[<->,>=Stealth,thin] (1.05,-0.38) -- (2.1,-0.38) node[midway,fill=white,inner sep=1.5pt] {$\dfrac{l}{4}$};
+\end{tikzpicture}\\[2pt]
 \textit{力图6-5-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -72,10 +155,23 @@
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图6-6-1.png}\\[2pt]
+\begin{tikzpicture}[scale=1.0]
+  \draw[thick] (-1.8,0) -- (1.2,0) -- (1.2,0.7) -- (2.5,0.7);
+  \foreach \x in {-1.7,-1.5,...,1.1} \draw (\x,0) -- (\x-0.1,-0.16);
+  \foreach \x in {1.3,1.5,...,2.4} \draw (\x,0.7) -- (\x-0.1,0.54);
+  \node[below right] at (1.25,0.5) {$A$};
+  \def\R{1.2}
+  % 圆柱中心在 x = 1.2 - sqrt(1.2^2 - (1.2-0.7)^2) = 1.2 - 1.091 = 0.109
+  \draw[thick] (0.11,\R) circle (\R);
+  \fill (0.11,\R) circle (1.5pt) node[above] {$O$};
+  \draw[-{Stealth[length=2mm]},thick] (0.11,\R) -- (1.05,\R) node[below] {$\boldsymbol{v}_0$};
+  \draw[dashed] (0.11,\R) -- ({0.11 - \R*cos(35)},{\R - \R*sin(35)}) node[midway,below right] {$R$};
+  \draw[-{Stealth[length=2mm]},thick] ({0.11 - 0.8*\R*cos(40)},{\R + 0.8*\R*sin(40)}) arc (140:105:1.05);
+  \node[above left] at (-0.55,1.85) {$\omega_0$};
+  \draw[thin] (1.35,0) -- (2.3,0);
+  \draw[<->,>=Stealth,thin] (2.15,0) -- (2.15,0.7) node[midway,right] {$h$};
+\end{tikzpicture}\\[2pt]
 \textit{力图6-6-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -103,10 +199,18 @@ $$
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图6-7-1.png}\\[2pt]
+\begin{tikzpicture}[scale=1.0]
+  \draw[thick] (0,0) circle (0.78);
+  \draw[dashed,thick] (0,0) ellipse (2.15 and 0.85);
+  \draw[dashed,thick] (0,-1.25) -- (0,1.35);
+  \draw[-{Stealth[length=2mm]},thick] (-0.25,1.2) arc (160:380:0.25 and 0.1) node[right] {$\omega_{\mathrm{E}}$};
+  \node[left] at (0,0.05) {$M_{\mathrm{E}}$};
+  \coordinate (M) at (1.55,-0.58);
+  \draw[dashed,thick] (0,0) -- (M) node[midway,above right] {$r$};
+  \fill (M) circle (2.6pt) node[below right] {$M_{\mathrm{m}}$};
+  \draw[-{Stealth[length=2mm]},thick] (2.0,-0.45) arc (-28:5:0.95) node[right] {$\omega_{\mathrm{m}}$};
+\end{tikzpicture}\\[2pt]
 \textit{力图6-7-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -124,10 +228,28 @@ $$
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图6-9-1.png}\\[2pt]
+\begin{tikzpicture}[scale=1.0]
+  \def\R{1.3}
+  \def\r{0.62}
+  \draw[thick] (-1.8,0) -- (2.2,0);
+  \foreach \x in {-1.7,-1.45,...,2.0} \draw (\x,0) -- (\x-0.14,-0.16);
+  \draw[thick] (0,\R) circle (\R);
+  \draw[thick] (0,\R) circle (\r);
+  \draw[dashed] (0,\R) -- ({-\R*cos(22)},{\R-\R*sin(22)}) node[midway,above] {$R$};
+  \draw[dashed] (0,\R) -- ({\r*sin(28)},{\R-\r*cos(28)}) node[midway,right] {$r$};
+  \draw[-{Stealth[length=2mm]},thick] (0,\R) -- (0,\R+0.95) node[right] {$N$};
+  \draw[-{Stealth[length=2mm]},thick] (0,\R) -- (0,\R-0.95) node[right] {$mg$};
+  \draw[-{Stealth[length=2mm]},thick] (0,\R) -- (0.55,\R) node[right] {$a_{\mathrm{C}}$};
+  % 拉力 F (沿内圆下方切线, theta = 28 deg)
+  \coordinate (T) at ({\r*sin(28)},{\R-\r*cos(28)});
+  \draw (0,{\R-\r}) -- (1.85,{\R-\r});
+  \draw[-{Stealth[length=2mm]},thick] (T) -- ++({1.6*cos(28)},{1.6*sin(28)}) node[right] {$F$};
+  \draw (0.75,{\R-\r}) arc (0:28:0.75);
+  \node at (0.95,{\R-\r+0.16}) {$\theta$};
+  \draw[-{Stealth[length=2mm]},thick] (0,0) -- (-1.4,0) node[below] {$f$};
+  \node[below] at (0.95,-0.1) {$\mu$};
+\end{tikzpicture}\\[2pt]
 \textit{力图6-9-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -137,10 +259,24 @@ $$
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图6-10-1.png}\\[2pt]
+\begin{tikzpicture}[scale=1.0]
+  \draw[thick] (-0.5,0) -- (3.8,0);
+  \draw[thick] (0,0) -- (3.2,0) -- (3.2,1.85) -- cycle;
+  \draw (0.55,0) arc (0:30:0.55);
+  \node at (0.78,0.22) {$\alpha$};
+  % 圆柱 m1 与木块 m2
+  \begin{scope}[shift={(1.1,0.635)},rotate=30]
+    \draw[thick] (0,0.32) circle (0.32);
+    \draw[dashed] (0,0.32) -- (-0.22,0.1);
+    \node at (0.08,0.18) {$r$};
+    \node at (0,0.85) {$m_1$};
+    \draw[thick] (0,0.32) -- (1.15,0.32);
+    \draw[thick,fill=white] (1.15,0) rectangle (1.65,0.48);
+    \node at (1.4,0.7) {$m_2$};
+    \node[below] at (1.4,-0.02) {$\mu$};
+  \end{scope}
+\end{tikzpicture}\\[2pt]
 \textit{力图6-10-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -150,10 +286,17 @@ $$
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图6-11-1.png}\\[2pt]
+\begin{tikzpicture}[scale=1.0]
+  \def\R{1.2}
+  \draw[thick] (-1.8,0) -- (2.0,0);
+  \draw[thick] (0,\R) circle (\R);
+  \draw[dashed] (0,0) -- (0,\R) node[midway,left] {$R$};
+  \draw[-{Stealth[length=2mm]},thick] (0,\R) -- (1.05,\R) node[above] {$\boldsymbol{v}_{\mathrm{C}0}$};
+  \draw[-{Stealth[length=2mm]},thick] ({\R*1.12*cos(25)},{\R+\R*1.12*sin(25)}) arc (25:55:{\R*1.12}) node[above right] {$\omega_0$};
+  \node[below] at (0,0) {$O$};
+  \node[below] at (1.0,0) {$\mu$};
+\end{tikzpicture}\\[2pt]
 \textit{力图6-11-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -163,10 +306,22 @@ $$
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图6-12-1.png}\\[2pt]
+\begin{tikzpicture}[scale=0.95]
+  \draw[thick] (0,1.75) -- (0,0) -- (2.4,0) .. controls (3.2,0) and (3.9,0.5) .. (4.4,1.35);
+  \draw[dashed] (2.4,0) -- (4.7,0);
+  \foreach \y in {0.15,0.45,...,1.6} \draw (0,\y) -- (-0.16,\y-0.14);
+  \node[right] at (0.25,1.5) {光滑};
+  \node[below] at (1.55,0) {$\mu$};
+  % 左下滚动圆柱
+  \draw[thick] (0.9,0.32) circle (0.32);
+  \draw[-{Stealth[length=2mm]},thick] (0.9,0.32) -- (0.15,0.32) node[above] {$\boldsymbol{v}_{\mathrm{C}0}$};
+  \draw[-{Stealth[length=2mm]},thick] (1.15,0.72) arc (60:120:0.5) node[above] {$\omega_0$};
+  % 右上斜坡圆柱
+  \draw[thick] (3.85,1.15) circle (0.32);
+  \draw[thin] (4.05,0.95) -- (4.7,0.95);
+  \draw[<->,>=Stealth,thin] (4.5,0) -- (4.5,0.95) node[midway,right] {$h$};
+\end{tikzpicture}\\[2pt]
 \textit{力图6-12-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -182,10 +337,30 @@ $$
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图6-13-1.png}\\[2pt]
+\begin{tikzpicture}[scale=1.0]
+  \def\R{1.8}
+  \def\r{0.28}
+  \draw[thick] (\R,0) arc (0:180:\R);
+  \fill (0,0) circle (1.5pt) node[below] {$O$};
+  \draw[dashed] (0,0) -- (0,\R+\r) node[midway,left] {$R$};
+  \draw[thick] (0,\R+\r) circle (\r);
+  \node[right] at (0.3,\R+\r+0.15) {$m$};
+  \node[right] at (0.05,\R+0.12) {$r$};
+  \node[below] at (0.45,\R-0.1) {$\mu$};
+  % 倾角 phi = 50 deg 处的小球
+  \coordinate (Q) at ({(\R+\r)*sin(50)},{(\R+\r)*cos(50)});
+  \coordinate (P) at ({\R*sin(50)},{\R*cos(50)});
+  \draw[dashed] (0,0) -- (P);
+  \draw (0,0.55) arc (90:40:0.55);
+  \node at (0.25,0.72) {$\varphi$};
+  \draw[thick] (Q) circle (\r);
+  \draw[-{Stealth[length=2mm]},thick] (P) -- ++({-0.75*cos(50)},{0.75*sin(50)}) node[above] {$f$};
+  \draw[-{Stealth[length=2mm]},thick] (P) -- ++({1.1*sin(50)},{1.1*cos(50)}) node[above] {$N$};
+  \draw[-{Stealth[length=2mm]},thick] (Q) -- ++(0,-0.95) node[below] {$mg$};
+  \draw[-{Stealth[length=2mm]},thick] (Q) -- ++({0.65*cos(50)},{-0.65*sin(50)}) node[below] {$v_{\mathrm{C}}$};
+  \draw[-{Stealth[length=2mm]},thick] (Q) ++(0.35,0.22) arc (30:-30:0.42) node[right] {$\omega$};
+\end{tikzpicture}\\[2pt]
 \textit{力图6-13-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -201,10 +376,33 @@ $$
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图6-15-1.png}\\[2pt]
+\begin{tikzpicture}[scale=0.9]
+  % (a)
+  \draw[thick] (-1.0,0) -- (3.0,0);
+  \draw[thick] (0,0.45) circle (0.45);
+  \draw[thick] (1.35,0.45) circle (0.45);
+  \draw[thick] (0,0.45) -- (1.35,0.45);
+  \node[above] at (0,0.92) {$2$};
+  \node[above] at (1.35,0.92) {$1$};
+  \node[below] at (0,0) {$\mu_2$};
+  \node[below] at (1.35,0) {$\mu_1$};
+  \draw[-{Stealth[length=2mm]},thick] (2.0,0.45) -- (2.7,0.45) node[right] {$v_0$};
+  \node[below] at (1.0,-0.45) {(a)};
+  % (b)
+  \begin{scope}[shift={(4.8,0)}]
+    \draw[thick] (-1.0,0) -- (3.0,0);
+    \draw[thick] (0,0.45) circle (0.45);
+    \draw[thick] (1.35,0.45) circle (0.45);
+    \draw[thick] (0,0.45) -- (1.35,0.45);
+    \draw[-{Stealth[length=2mm]},thick] (-0.25,1.02) arc (120:45:0.55) node[above left] {$\omega_2$};
+    \draw[-{Stealth[length=2mm]},thick] (1.1,1.02) arc (120:45:0.55) node[above left] {$\omega_1$};
+    \draw[-{Stealth[length=2mm]},thick] (0,0) -- (-0.65,0) node[below] {$f_2$};
+    \draw[-{Stealth[length=2mm]},thick] (1.35,0) -- (0.7,0) node[below] {$f_1$};
+    \draw[-{Stealth[length=2mm]},thick] (2.0,0.45) -- (2.7,0.45) node[right] {$a_{\mathrm{C}}$};
+    \node[below] at (1.0,-0.45) {(b)};
+  \end{scope}
+\end{tikzpicture}\\[2pt]
 \textit{力图6-15-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -220,10 +418,24 @@ $$
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图6-16-1.png}\\[2pt]
+\begin{tikzpicture}[scale=1.0]
+  \draw[thick] (-0.8,0) -- (4.2,0);
+  \draw[thick] (0,2.2) circle (0.42);
+  \draw[dashed] (0,2.2) -- (0.42,2.2) node[midway,below] {$R$};
+  \draw[-{Stealth[length=2mm]},thick] (0.15,2.75) arc (70:0:0.55);
+  \node[above] at (0.35,2.72) {$\omega_0$};
+  \draw[thick] (0,1.78) -- (0,0.84);
+  \draw[thick] (0,0.42) circle (0.42);
+  \draw[dashed] (0,0) -- (0,0.42);
+  \draw[thin] (-0.75,1.78) -- (-0.1,1.78);
+  \draw[<->,>=Stealth,thin] (-0.58,0) -- (-0.58,1.78) node[midway,fill=white,inner sep=1.5pt] {$h$};
+  \draw[dashed] (0,0.42) -- (3.6,0.42);
+  \draw[thick,dashed] (0,0.42) .. controls (1.1,1.5) and (2.5,1.5) .. (3.6,0.42);
+  \draw[-{Stealth[length=2mm]},thick] (0,0.42) -- (0.75,1.15);
+  \draw (0.48,0.42) arc (0:44:0.48);
+  \node at (0.68,0.58) {$\theta$};
+\end{tikzpicture}\\[2pt]
 \textit{力图6-16-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -233,10 +445,26 @@ $$
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图6-17-1.png}\\[2pt]
+\begin{tikzpicture}[scale=1.0]
+  \draw[-{Stealth[length=2mm]},thick] (-0.5,0) -- (4.2,0) node[below] {$x$};
+  \draw[-{Stealth[length=2mm]},thick] (0,0) -- (0,2.6) node[left] {$y$};
+  \node[below] at (0,0) {$O$};
+  \draw[thick] (-0.35,0) circle (0.1);
+  \fill (-0.35,0) circle (1.2pt);
+  \node[below] at (-0.35,-0.12) {$z$};
+  \draw[thick] (0.75,0) -- (3.5,0) -- (0.75,1.95) -- cycle;
+  \draw (2.9,0) arc (180:144.7:0.6);
+  \node at (2.68,0.18) {$\theta$};
+  \fill (1.7,0.55) circle (1.5pt) node[right] {$C_1$};
+  % 圆柱
+  \coordinate (C2) at (1.95,1.58);
+  \draw[thick] (C2) circle (0.42);
+  \node[above] at (C2) {$C_2$};
+  \coordinate (T) at ({1.95 - 0.42*sin(35.3)},{1.58 - 0.42*cos(35.3)});
+  \draw[dashed] (C2) -- (T) node[midway,right] {$R$};
+  \node[below left] at (T) {$T$};
+\end{tikzpicture}\\[2pt]
 \textit{力图6-17-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -246,10 +474,26 @@ $$
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图6-18-1.png}\\[2pt]
+\begin{tikzpicture}[scale=1.0]
+  % 水平面透视框
+  \draw[thick] (-2.2,-0.8) -- (2.0,-0.8) -- (2.5,0.6) -- (1.1,0.6);
+  \draw[thick] (-1.1,0.6) -- (-1.7,0.6) -- (-2.2,-0.8);
+  % 球
+  \draw[thick] (0,0.65) circle (1.15);
+  \fill (0,0.65) circle (1.5pt) node[left] {$C$};
+  \fill (0,-0.5) circle (1.8pt) node[below left] {$M$};
+  \draw[-{Stealth[length=2mm]},thick] (0,0.65) -- (0,-0.5) node[midway,right] {$\boldsymbol{r}$};
+  \draw[dashed,-{Stealth[length=2mm]},thick] (0,0.65) -- (-0.65,2.0) node[left] {$\boldsymbol{\omega}$};
+  \draw[-{Stealth[length=2mm]},thick] (0,0.65) -- (0.85,0.95) node[below right] {$\boldsymbol{v}_{\mathrm{C}}$};
+  % 底部速度与摩擦力
+  \draw[-{Stealth[length=2mm]},thick] (0,-0.5) -- (0.75,-0.23) node[right] {$\boldsymbol{v}_{\mathrm{C}}$};
+  \draw[-{Stealth[length=2mm]},thick] (0,-0.5) -- (-0.45,0.18) node[above left] {$\boldsymbol{v}_{\mathrm{s}}$};
+  \draw[-{Stealth[length=2mm]},thick] (0,-0.5) -- (-1.1,-0.15) node[above left] {$\boldsymbol{v}'$};
+  \draw[dashed] (0.75,-0.23) -- (-0.45,0.18) -- (-1.1,-0.15);
+  \draw[-{Stealth[length=2mm]},thick] (0,-0.5) -- (0,-1.3) node[left] {$mg$};
+  \draw[-{Stealth[length=2mm]},thick] (0,-0.5) -- (0.5,-1.25) node[right] {$\boldsymbol{f}$};
+\end{tikzpicture}\\[2pt]
 \textit{力图6-18-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -263,10 +507,23 @@ $$
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图6-19-1.png}\\[2pt]
+\begin{tikzpicture}[scale=1.0]
+  \draw[-{Stealth[length=2mm]},thick] (-2.6,0) -- (1.8,0) node[below] {$x$};
+  \draw[-{Stealth[length=2mm]},thick] (0,-1.4) -- (0,2.4) node[left] {$y$};
+  \node[below left] at (0,0) {$O$};
+  % 圆盘 B (center 0,0) & 圆盘 A
+  \draw[thick] (0,0) circle (0.8);
+  \node[below right] at (0.6,-0.6) {$B$};
+  \coordinate (CA) at (-1.35,1.25);
+  \draw[thick] (CA) circle (1.04);
+  \node[above left] at (-2.15,2.05) {$A$};
+  \draw[thick] (0,0) -- (CA);
+  \node[right] at (-0.8,1.0) {$R_A$};
+  \node[left] at (-0.35,0.4) {$R_B$};
+  \draw[-{Stealth[length=2mm]},thick] (CA) -- ++(0.9,0) node[above] {$\boldsymbol{V}$};
+  \draw[dashed] (CA) -- (-1.35,0) node[midway,left] {$b$};
+\end{tikzpicture}\\[2pt]
 \textit{力图6-19-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -278,10 +535,17 @@ $$
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图6-20-1.png}\\[2pt]
+\begin{tikzpicture}[scale=1.0]
+  \def\R{1.4}
+  \draw[thick] (0,0) circle (\R);
+  \node[left] at (-\R,0) {$m$};
+  \node[above left] at (0,0) {$O$};
+  \draw[dashed] (0,0) -- ({-\R*cos(45)},{-\R*sin(45)}) node[midway,above left] {$R$};
+  \draw[-{Stealth[length=2mm]},thick] (0,0) -- (2.1,0) node[midway,below] {$\boldsymbol{v}_{\mathrm{C}0}$};
+  \draw[-{Stealth[length=2mm]},thick] ({\R*1.12*cos(60)},{\R*1.12*sin(60)}) arc (60:25:{\R*1.12});
+  \node[above right] at (0.85,1.45) {$\omega_0$};
+\end{tikzpicture}\\[2pt]
 \textit{力图6-20-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -289,10 +553,22 @@ $$
 \textbf{6-21} 长为 $l$ 的均匀细杆竖直地放置在光滑地面上，从静止倒下．试求落到地面时的质心速度.
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图6-21-1.png}\\[2pt]
+\begin{tikzpicture}[scale=1.0]
+  \draw[-{Stealth[length=2mm]},thick] (-1.4,0) -- (2.2,0) node[below] {$x$};
+  \draw[-{Stealth[length=2mm]},thick] (0,0) -- (0,2.4) node[left] {$y$};
+  \node[below left] at (0,0) {$O$};
+  \draw[thick] (-0.04,0) rectangle (0.04,1.95);
+  \node[right] at (0.08,1.5) {$l$};
+  \draw[-{Stealth[length=2mm]},thick] (0,0) -- (0,-0.65) node[right] {$mg$};
+  % 倾倒细杆
+  \begin{scope}[shift={(1.05,0)},rotate=48]
+    \draw[thick] (-0.04,0) rectangle (0.04,1.95);
+  \end{scope}
+  \draw[-{Stealth[length=2mm]},thick] (1.05,0) -- (1.05,0.75) node[above] {$N$};
+  \draw (0,0.45) arc (-90:-42:0.45);
+  \node at (0.28,0.5) {$\theta$};
+\end{tikzpicture}\\[2pt]
 \textit{力图6-21-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -304,10 +580,15 @@ $$
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图6-22-1.png}\\[2pt]
+\begin{tikzpicture}[scale=1.0]
+  \draw[thick] (-1.8,0) rectangle (1.8,0.12);
+  \node[above] at (-1.6,0.15) {$M$};
+  \node[above] at (0,0.15) {$l$};
+  \fill (0,0.06) circle (1.5pt) node[below=3pt] {$O$};
+  \fill (1.72,1.35) circle (2.2pt) node[right] {$m$};
+  \draw[-{Stealth[length=2mm]},thick] (1.72,1.3) -- (1.72,0.55) node[right] {$\boldsymbol{v}$};
+\end{tikzpicture}\\[2pt]
 \textit{力图6-22-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -317,10 +598,20 @@ $$
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图6-23-1.png}\\[2pt]
+\begin{tikzpicture}[scale=1.0]
+  \draw[-{Stealth[length=2mm]},thick] (0,0) -- (3.4,0) node[below] {$x$};
+  \draw[-{Stealth[length=2mm]},thick] (0,0) -- (0,2.2) node[left] {$y$};
+  \node[below left] at (0,0) {$O$};
+  \coordinate (A) at (0,1.55);
+  \coordinate (B) at (2.7,0);
+  \draw[double distance=2pt,thick] (A) -- (B);
+  \draw[-{Stealth[length=2mm]},thick] (A) -- (0.75,1.55) node[above] {$N_1$};
+  \draw[-{Stealth[length=2mm]},thick] (B) -- (2.7,0.75) node[above] {$N_2$};
+  \draw[-{Stealth[length=2mm]},thick] (1.35,0.775) -- (1.35,-0.3) node[right] {$mg$};
+  \draw (2.15,0) arc (180:150:0.55);
+  \node at (1.92,0.2) {$\theta$};
+\end{tikzpicture}\\[2pt]
 \textit{力图6-23-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -330,10 +621,20 @@ $$
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图6-24-1.png}\\[2pt]
+\begin{tikzpicture}[scale=1.0]
+  % 杆1
+  \draw[thick] (0,1.2) rectangle (3.2,1.32);
+  \node[above] at (1.6,1.35) {$m,l$};
+  \node[right] at (3.25,1.26) {杆1};
+  \draw[-{Stealth[length=2mm]},thick] (0,0.5) -- (0,1.2) node[midway,right] {$J$};
+  % 杆2
+  \draw[thick] (0,0) rectangle (3.2,0.12);
+  \draw[thick,fill=white] (1.6,0.06) circle (0.07);
+  \node[above] at (1.6,0.15) {$m,l$};
+  \node[right] at (3.25,0.06) {杆2};
+  \draw[-{Stealth[length=2mm]},thick] (0,-0.7) -- (0,0) node[midway,right] {$J$};
+\end{tikzpicture}\\[2pt]
 \textit{力图6-24-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -343,10 +644,28 @@ $$
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图6-25-1.png}\\[2pt]
+\begin{tikzpicture}[scale=1.0]
+  \def\R{1.65}
+  \draw[thick] (0,0) circle (\R);
+  \draw[dashed] (0,-2.0) -- (0,2.05);
+  \draw[-{Stealth[length=2mm]},thick] (-0.32,1.9) arc (160:380:0.32 and 0.11) node[right] {$\omega$};
+  \fill (0,0) circle (2pt) node[left] {$O$};
+  % 杆长为 sqrt(2)*R，故两半径夹角为 90 deg，中心在 25 deg 偏下即 -65 deg..+25 deg
+  \coordinate (P1) at ({\R*cos(25)},{\R*sin(25)});
+  \coordinate (P2) at ({\R*cos(-65)},{\R*sin(-65)});
+  \draw[double distance=2pt,thick] (P1) -- (P2);
+  \coordinate (C) at ({\R/sqrt(2)*cos(-20)},{\R/sqrt(2)*sin(-20)});
+  \draw[dashed] (0,0) -- (P1) node[midway,above] {$R$};
+  \draw[dashed] (0,0) -- (P2);
+  \draw[dashed] (0,0) -- (C);
+  \node[right] at (C) {$C$};
+  \draw (0,-0.55) arc (-90:-20:0.55);
+  \node at (0.28,-0.62) {$\theta$};
+  \draw[thin] (P1) -- ++(0.95,-0.34);
+  \draw[thin] (P2) -- ++(0.95,-0.34);
+  \draw[<->,>=Stealth,thin] ({\R*cos(25)+0.78},{\R*sin(25)-0.28}) -- ({\R*cos(-65)+0.78},{\R*sin(-65)-0.28}) node[midway,fill=white,inner sep=1.5pt] {$L=\sqrt{2}R$};
+\end{tikzpicture}\\[2pt]
 \textit{力图6-25-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -358,10 +677,32 @@ $$
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图6-26-1.png}\\[2pt]
+\begin{tikzpicture}[scale=1.0]
+  % 支架铅垂臂 Oy 和水平臂 Ox
+  \draw[thick] (-0.06,-2.3) rectangle (0.06,2.2);
+  \draw[thick] (-0.06,2.2) rectangle (3.1,2.08);
+  \draw[-{Stealth[length=2mm]},thick] (3.1,2.14) -- (3.6,2.14) node[below] {$x$};
+  \draw[-{Stealth[length=2mm]},thick] (0,-2.3) -- (0,-2.8) node[left] {$y$};
+  \node[above left] at (0,2.2) {$O$};
+  \draw[-{Stealth[length=2mm]},thick] (0,2.2) -- (0,2.85);
+  \draw[-{Stealth[length=2mm]},thick] (-0.25,2.65) arc (160:380:0.25 and 0.1) node[right] {$\omega$};
+  % 细杆 AB
+  \coordinate (A) at (0,0.45);
+  \coordinate (B) at (2.5,2.14);
+  \draw[double distance=2.5pt,thick] (A) -- (B);
+  \fill (A) circle (2pt) node[left] {$A$};
+  \fill (B) circle (2pt) node[above] {$B$};
+  \coordinate (C) at (1.25,1.295);
+  \fill (C) circle (2pt) node[right] {$C$};
+  \draw[dashed] (0,2.14) -- (C);
+  \draw (0,1.5) arc (-90:-34:0.64);
+  \node at (0.3,1.4) {$\theta$};
+  \draw[dashed] (0,1.05) -- (0.9,1.05) node[midway,above] {$r$};
+  \fill (0.9,1.05) circle (2.2pt);
+  \node[below] at (0.85,0.85) {$l$};
+  \node[below right] at (1.1,1.1) {$l+\mathrm{d}l$};
+\end{tikzpicture}\\[2pt]
 \textit{力图6-26-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage

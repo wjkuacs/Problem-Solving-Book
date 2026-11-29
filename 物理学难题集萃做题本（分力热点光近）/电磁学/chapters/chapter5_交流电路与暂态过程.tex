@@ -1,0 +1,795 @@
+% 交流电路、暂态过程及其他 (PDF printed pages 139-163)
+
+% --- Page 139 ---
+【题1】矩形导线线圈的垂直边长为 $l$，水平边长为 $3b$，共有 $N$ 匝，构成闭合回路．今使它在磁感应强度为 $\boldsymbol{B}_0$ 的水平匀强磁场中绕垂直轴旋转，角速度为 $\omega$，转轴到线圈一条垂直边的距离为 $b$，如电图5.1.1所示．
+\begin{enumerate}
+  \item 试证明：在一个小的时间间隔内，线圈在转动中克服磁场作用力所做的功等于线圈中通过感应电动势消耗的能量．
+  \item 若线圈的电阻为 $R$，自感为 $L$，试写出线圈中的电流 $i$ 在 $t$ 时刻满足的方程，设在 $t = 0$ 时刻线圈平面与磁感线平行．当 $\omega$ 为常量时，试采用代入法验证方程有以下形式的一个解：
+  \[
+    i = I_0 \cos(\omega t + \varphi)
+  \]
+  其中 $I_0$ 和 $\varphi$ 均为常量．试证明：振幅 $I_0$ 与 $\sqrt{R^2 + \omega^2 L^2}$ 成反比，并求出初相位 $\varphi$．
+  \item 试分别计算线圈每转一周，电阻和电感消耗的能量．
+\end{enumerate}
+\begin{center}
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  % Magnetic field lines
+  \foreach \y in {-0.8, -0.35, 0.1, 0.55, 1.0} {
+    \draw[thick, ->] (-1.4,\y) -- (2.2,\y);
+  }
+  \node[below right] at (1.9,0.1) {$\boldsymbol{B}_0$};
+  % Tilted coil
+  \draw[thick, fill=white] (-0.8,-1.1) -- (-0.8,0.7) -- (1.1,1.6) -- (1.1,-0.2) -- cycle;
+  \draw[thick] (-0.85,-1.15) -- (-0.85,0.72) -- (1.05,1.62);
+  \draw[thick] (-0.75,-1.05) -- (1.15,-0.15) -- (1.15,1.58);
+  % Rotation axis
+  \draw[thick] (-0.17,1.0) -- (-0.17,1.65);
+  \draw[thick] (-0.28,1.82) -- (-0.06,1.82) -- (-0.17,1.65) -- cycle;
+  \draw[thick] (-0.17,-0.8) -- (-0.17,-1.45);
+  \draw[thick] (-0.28,-1.62) -- (-0.06,-1.62) -- (-0.17,-1.45) -- cycle;
+  \node[above left] at (-0.45,1.15) {$b$};
+  \node[above left] at (0.55,1.45) {$2b$};
+  \node[left] at (-0.9,-0.2) {$l$};
+\end{tikzpicture}\\[2pt]
+\textit{电图5.1.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 140 ---
+【题2】简化的电子张弛振荡器如电图5.2.1所示．电图5.2.1中 S 为恒流源，输出恒定的直流电流 $I_0$．K 是一个电子开关，它的开关动作由一个正弦信号发生器（电图5.2.1中未画出）产生的电压
+\[
+  u_F(t) = U_1 + U_0 \sin\omega t
+\]
+控制，其中 $U_1, U_0$ 和 $\omega$ 都是正的常量，且 $U_1 > U_0$，$u_F$ 只是控制 K 的开关动作，对电容 $C$ 的充电和放电不起作用．当 $t$ 时刻 K 两端的电压亦即电容两端的电压 $u_C(t)$ 恰好达到 $t$ 时刻的 $u_F(t)$ 值时，K 自动合上，使电容器放电；当 $u_C(t)$ 直线下降，降到 $U_{\min}$ 时，K 才自动断开．这里的 $U_{\min}$ 是小于 $U_1 - U_0$ 的正的常量．
+\begin{enumerate}
+  \item 试在 $u\text{-}t$ 坐标上画出 $u_F(t)$ 曲线和 $U_{\min}$ 直线．设 $t = 0$ 时刻，$u_C(t)$ 具有任意某个不小于 $U_{\min}$ 但小于 $u_F(t)$ 的初始值，试在同一个 $u\text{-}t$ 坐标上画出 $u_C(t)$ 曲线．
+  \item 若在一定的 $I_0, U_1, U_0, \omega, U_{\min}$ 等参数值时，$u_C(t)$ 每相邻两次达到 $u_F(t)$ 的时间间隔都相等，试求每次 $u_C(t) = u_F(t)$ 时的 $u_C(t)$ 值．
+\end{enumerate}
+\begin{center}
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick] (0,0) rectangle (3.6,1.6);
+  \draw[thick] (1.6,0) -- (1.6,1.6);
+  % Current source S
+  \draw[fill=white, thick] (0,0.8) circle (0.28);
+  \draw[thick, ->] (0,0.58) -- (0,1.02);
+  \draw[thick, ->] (0,1.15) -- (0,1.45);
+  \node[left] at (-0.05,1.3) {$I_0$};
+  \node[right] at (0.3,0.8) {S};
+  % Capacitor C
+  \fill[white] (1.35,0.72) rectangle (1.85,0.88);
+  \draw[thick] (1.35,0.72) -- (1.85,0.72) (1.35,0.88) -- (1.85,0.88);
+  \node[right] at (1.88,0.8) {$C$};
+  % Electronic switch K
+  \fill[white] (3.3,0.45) rectangle (3.8,1.15);
+  \draw[thick, dashed] (3.1,0.3) rectangle (4.0,1.3);
+  \draw[thick] (3.6,1.3) -- (3.6,1.05);
+  \draw[thick] (3.6,0.3) -- (3.6,0.55) -- (3.4,1.02);
+  \node[right] at (3.6,0.8) {K};
+\end{tikzpicture}\\[2pt]
+\textit{电图5.2.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 141 ---
+【题3】如电图5.3.1所示的电路是由下述元器件组成的：电容为 $C$ 的电容器（开始时未充电），电感为 $L$ 的线圈，电动势为 $\mathscr{E}$、内阻可略的直流电源，氖灯 N，以及电键 K．氖灯在其接点电压小于燃点电压 $U_z$ 时保持绝缘体的特性，超过 $U_z$ 时即点燃，并引起电容器迅速放电．当氖灯的接点电压降至熄灭点电压 $U_g$ 时，氖灯又成为绝缘体，并使电容放电停止．假定电容通过氖灯放电的时间非常短，以至于可认为放电过程中流经线圈的电流没有变化．设 $\mathscr{E} = 34\text{ V}$，$U_z = 64\text{ V}$，$U_g = 22\text{ V}$．试证明：合上电键 K 后，氖灯 N 只亮一次．
+\begin{center}
+\begin{tikzpicture}[scale=0.95]
+  \draw[thick] (0,0) -- (0,1.4) -- (4.2,1.4) -- (4.2,0) -- (0,0);
+  \draw[thick] (1.0,1.4) -- (1.0,2.4) -- (3.2,2.4) -- (3.2,1.4);
+  % Neon lamp N
+  \draw[fill=white, thick] (2.1,2.4) circle (0.3);
+  \draw[thick] (1.8,2.4) -- (2.0,2.4) (2.2,2.4) -- (2.4,2.4);
+  \draw[thick] (2.0,2.22) -- (2.0,2.58) (2.2,2.22) -- (2.2,2.58);
+  \node[right] at (2.42,2.45) {N};
+  % Capacitor C
+  \fill[white] (2.02,1.15) rectangle (2.18,1.65);
+  \draw[thick] (2.02,1.15) -- (2.02,1.65) (2.18,1.15) -- (2.18,1.65);
+  \node[below] at (2.1,1.12) {$C$};
+  % Inductor L
+  \fill[white] (4.0,0.3) rectangle (4.4,1.1);
+  \draw[thick, decorate, decoration={coil, aspect=0.5, segment length=2.2mm, amplitude=1.3mm}] (4.2,1.1) -- (4.2,0.3);
+  \node[right] at (4.35,0.7) {$L$};
+  % Switch K & Battery E
+  \fill[white] (1.0,-0.15) rectangle (1.7,0.15);
+  \draw[thick] (1.0,0) -- (1.65,0.28);
+  \node[above] at (1.2,0.15) {K};
+  \fill[white] (2.6,-0.25) rectangle (2.9,0.25);
+  \draw[thick] (2.65,-0.22) -- (2.65,0.22);
+  \draw[very thick] (2.85,-0.12) -- (2.85,0.12);
+  \node[below] at (2.75,-0.25) {$\mathscr{E}$};
+\end{tikzpicture}\\[2pt]
+\textit{电图5.3.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 142 ---
+【题4】在如电图5.4.1所示的电路中，适当选择电阻 $R_1, R_2, R_3, R_4$ 和电感 $L_1, L_2$，使得无论电源的电动势 $\mathscr{E}$ 是否随时间 $t$ 变化，都没有电流通过电流计 M，设上述条件得到满足，并已知 $R_2 = 90\ \Omega$，$R_3 = 300\ \Omega$，$R_4 = 60\ \Omega$，$L_2 = 900\text{ mH}$．试求 $R_1$ 和 $L_1$．
+\begin{center}
+\begin{tikzpicture}[scale=0.95]
+  \coordinate (A) at (-2.0,0);
+  \coordinate (B) at (2.0,0);
+  \coordinate (T) at (0,1.4);
+  \coordinate (D) at (0,-1.4);
+  \draw[thick] (A) -- (T) -- (B) -- (D) -- cycle;
+  \draw[thick] (T) -- (D);
+  \draw[thick] (A) -- (-2.0,-2.1) -- (-0.4,-2.1);
+  \draw[thick] (B) -- (2.0,-2.1) -- (0.4,-2.1);
+  \draw[fill=white, thick] (-0.4,-2.1) circle (2pt);
+  \draw[fill=white, thick] (0.4,-2.1) circle (2pt);
+  \node at (0,-2.1) {$\mathscr{E}$};
+  % Meter M
+  \draw[fill=white, thick] (0,0) circle (0.32);
+  \node at (0,0) {M};
+  % L1, R1 on A-T
+  \fill[white, rotate around={35:(-1.3,0.49)}] (-1.65,0.38) rectangle (-0.95,0.6);
+  \draw[thick, rotate around={35:(-1.3,0.49)}, decorate, decoration={coil, aspect=0.5, segment length=2mm, amplitude=1.1mm}] (-1.65,0.49) -- (-0.95,0.49);
+  \node[above left] at (-1.35,0.55) {$L_1$};
+  \draw[fill=white, thick, rotate around={35:(-0.55,1.02)}] (-0.82,0.92) rectangle (-0.28,1.12);
+  \node[above left] at (-0.6,1.08) {$R_1$};
+  % L2, R2 on A-D
+  \fill[white, rotate around={-35:(-1.3,-0.49)}] (-1.65,-0.6) rectangle (-0.95,-0.38);
+  \draw[thick, rotate around={-35:(-1.3,-0.49)}, decorate, decoration={coil, aspect=0.5, segment length=2mm, amplitude=1.1mm}] (-1.65,-0.49) -- (-0.95,-0.49);
+  \node[below left] at (-1.35,-0.55) {$L_2$};
+  \draw[fill=white, thick, rotate around={-35:(-0.55,-1.02)}] (-0.82,-1.12) rectangle (-0.28,-0.92);
+  \node[below left] at (-0.6,-1.08) {$R_2$};
+  % R3 on T-B, R4 on D-B
+  \draw[fill=white, thick, rotate around={-35:(1.0,0.7)}] (0.7,0.6) rectangle (1.3,0.8);
+  \node[above right] at (1.05,0.75) {$R_3$};
+  \draw[fill=white, thick, rotate around={35:(1.0,-0.7)}] (0.7,-0.8) rectangle (1.3,-0.6);
+  \node[below right] at (1.05,-0.75) {$R_4$};
+\end{tikzpicture}\\[2pt]
+\textit{电图5.4.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 143 ---
+【题5】黑盒子内装着由电阻、电容、电感各一个组成的网络，两端点置盒外．以 $100\text{ V}$ 的直流电压接到两端，测得电流为 $0.1\text{ A}$．以 $60\text{ Hz}$、$100\text{ V}$（有效值）的交流电压接到两端，测得电流为 $1\text{ A}$（有效值）．当交流电的频率增大到 $1000\text{ Hz}$ 时，电流达到很大的极大值．试问：盒内三元件是如何联接的？并求各元件的数值．
+\vfill
+\newpage
+
+% --- Page 144 ---
+【题6】三相交流电的相电压为 $220\text{ V}$，负载是不对称的纯电阻，$R_A = R_B = 22\ \Omega$，$R_C = 27.5\ \Omega$，按星形联接．
+\begin{enumerate}
+  \item 试求中线电流．
+  \item 试求各线电压．
+  \item 若中线断开，试求各线电流．
+\end{enumerate}
+\vfill
+\newpage
+
+% --- Page 145 ---
+【题7】一个含有非直流电源的电路如电图5.7.1所示．已知电源的电动势为 $\mathscr{E}(t) = 4\mathscr{E}_0 \cos^3\omega t$，其中 $\mathscr{E}_0$ 为常量．又 $\omega$ 刚好使得 $\omega L = R$，试求 $t = 0$ 时电感 $L$ 两端的电压．
+\begin{center}
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick] (0,0) -- (0,1.4) -- (1.4,1.4) -- (1.4,2.0) -- (3.4,2.0) -- (3.4,1.4) -- (4.4,1.4) -- (4.4,0) -- (0,0);
+  \draw[thick] (1.4,1.4) -- (1.4,0.8) -- (3.4,0.8) -- (3.4,1.4);
+  \draw[fill=white, thick] (0.4,1.3) rectangle (1.0,1.5);
+  \node[above] at (0.7,1.52) {$R$};
+  \draw[fill=white, thick] (2.1,0.7) rectangle (2.7,0.9);
+  \node[above] at (2.4,0.92) {$R$};
+  \fill[white] (2.0,1.85) rectangle (2.8,2.15);
+  \draw[thick, decorate, decoration={coil, aspect=0.5, segment length=2.2mm, amplitude=1.3mm}] (2.0,2.0) -- (2.8,2.0);
+  \node[above] at (2.4,2.15) {$L$};
+  \draw[thick, ->] (0,0.4) -- (0,0.8) node[left] {$i$};
+  \draw[thick, ->] (1.5,2.0) -- (1.85,2.0) node[above] {$i_L$};
+  \draw[thick, ->] (1.5,0.8) -- (1.85,0.8) node[above] {$i_R$};
+  \draw[fill=white, thick] (2.2,0) circle (0.28);
+  \node at (2.2,0) {$\sim$};
+  \node[above] at (2.2,0.3) {$\mathscr{E}(t)$};
+\end{tikzpicture}\\[2pt]
+\textit{电图5.7.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 146 ---
+【题8】由三个 $R$，两个 $L$，两个 $C$ 构成的交流网络，如电图5.8.1所示．当 $A$ 和 $B$ 两端加上 $U = U_0 \cos(\omega t + \varphi_u)$ 的电压时，使 $\omega L = \frac{1}{\omega C} = R$．若已知 $U_0$ 与 $R$，试用复数法求出 $A$ 和 $B$ 之间的总阻抗（即复阻抗的模量）及流过中间（即图中 $X, Y$ 两点之间）电阻的电流的有效值．
+\begin{center}
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick] (0,0) rectangle (4.4,2.0);
+  \draw[thick] (2.2,0) -- (2.2,2.0);
+  \draw[thick, ->] (-0.5,-0.5) -- (0,0);
+  \node[below] at (-0.4,-0.55) {$\tilde{I}$};
+  \node[below right] at (0,0) {$A$};
+  \draw[thick, ->] (4.4,2.0) -- (4.9,2.5);
+  \node[right] at (4.9,2.5) {$\tilde{I}$};
+  \node[below right] at (4.4,2.0) {$B$};
+  \node[above] at (2.2,2.02) {$Y$};
+  \node[below] at (2.2,-0.02) {$X$};
+  % Vertical resistors
+  \foreach \x in {0, 2.2, 4.4} {
+    \draw[fill=white, thick] (\x-0.12,0.75) rectangle (\x+0.12,1.25);
+    \node[right] at (\x+0.14,1.0) {$R$};
+  }
+  % Top left L, bottom right L
+  \fill[white] (0.7,1.85) rectangle (1.5,2.15);
+  \draw[thick, decorate, decoration={coil, aspect=0.5, segment length=2.2mm, amplitude=1.3mm}] (0.7,2.0) -- (1.5,2.0);
+  \node[above] at (1.1,2.15) {$L$};
+  \fill[white] (2.9,-0.15) rectangle (3.7,0.15);
+  \draw[thick, decorate, decoration={coil, aspect=0.5, segment length=2.2mm, amplitude=1.3mm}] (2.9,0) -- (3.7,0);
+  \node[above] at (3.3,0.15) {$L$};
+  % Bottom left C, top right C
+  \fill[white] (1.02,-0.22) rectangle (1.18,0.22);
+  \draw[thick] (1.02,-0.22) -- (1.02,0.22) (1.18,-0.22) -- (1.18,0.22);
+  \node[below] at (1.1,-0.22) {$C$};
+  \fill[white] (3.22,1.78) rectangle (3.38,2.22);
+  \draw[thick] (3.22,1.78) -- (3.22,2.22) (3.38,1.78) -- (3.38,2.22);
+  \node[above] at (3.3,2.22) {$C$};
+  % Current labels
+  \draw[thick, ->] (0,0.2) -- (0,0.5) node[left] {$\tilde{I}_1$};
+  \draw[thick, ->] (0.2,0) -- (0.6,0) node[above] {\scriptsize $\tilde{I}-\tilde{I}_1$};
+  \draw[thick, ->] (2.2,0.2) -- (2.2,0.5) node[right] {$\tilde{I}_2$};
+  \node[below] at (3.3,-0.15) {\scriptsize $\tilde{I}-\tilde{I}_1-\tilde{I}_2$};
+\end{tikzpicture}\\[2pt]
+\textit{电图5.8.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 147 ---
+【题9】实际的电感元件（例如线圈）均有电阻，在通有交流电时总会有热能损耗．若将损耗的有功功率记为 $P_{\text{有功}}$，纯电感性的无功功率记为 $P_{\text{无功}}$，则元件的品质因数 $Q$ 定义为
+\[
+  Q = \frac{P_{\text{无功}}}{P_{\text{有功}}}
+\]
+\begin{enumerate}
+  \item 电感元件可以采用如电图5.9.1所示的 $L$ 和 $R$ 串联式描述，也可采用如电图5.9.2所示的 $L'$ 和 $R'$ 并联式描述．若交流电的圆频率为 $\omega$，试求 $L, R$ 与 $L', R'$ 之间的关系，并验证在两种描述下的 $Q$ 值相同．
+  \item 为了测量电感线圈的 $Q$ 值，采用如电图5.9.3所示的导纳电桥．电桥的两个臂 $1, 2$ 是有抽头的变压器副线圈，交流电源通过这个变压器耦合起来，抽头与检流计 G 相联．另外两个臂，一个是电阻 $R$，另一个是电容 $C$ 与待测线圈的并联，$R$ 和 $C$ 都是可调的．试证明：当电桥达到平衡时，待测线圈的 $Q$ 值为
+  \[
+    Q = \frac{N_2}{N_1}\omega C R
+  \]
+  式中：$N_1, N_2$ 分别为 $1, 2$ 两臂变压器副线圈的匝数；$\omega$ 为电源电动势的圆频率．
+\end{enumerate}
+\begin{center}
+\begin{minipage}[b]{0.26\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.82]
+  \draw[thick] (0,0) -- (0.4,0);
+  \draw[thick, decorate, decoration={coil, aspect=0.5, segment length=2mm, amplitude=1.1mm}] (0.4,0) -- (1.1,0);
+  \node[above] at (0.75,0.12) {$L$};
+  \draw[thick] (1.1,0) -- (1.5,0);
+  \draw[fill=white, thick] (1.5,-0.1) rectangle (2.1,0.1);
+  \node[above] at (1.8,0.12) {$R$};
+  \draw[thick] (2.1,0) -- (2.5,0);
+\end{tikzpicture}\\[2pt]
+\textit{电图5.9.1}
+\end{minipage}
+\hfill
+\begin{minipage}[b]{0.28\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.82]
+  \draw[thick] (0,0) -- (0.5,0);
+  \draw[thick] (0.5,-0.6) rectangle (2.1,0.6);
+  \draw[thick] (2.1,0) -- (2.6,0);
+  \fill[white] (0.95,0.45) rectangle (1.65,0.75);
+  \draw[thick, decorate, decoration={coil, aspect=0.5, segment length=2mm, amplitude=1.1mm}] (0.95,0.6) -- (1.65,0.6);
+  \node[above] at (1.3,0.75) {$L'$};
+  \draw[fill=white, thick] (1.0,-0.7) rectangle (1.6,-0.5);
+  \node[above] at (1.3,-0.48) {$R'$};
+\end{tikzpicture}\\[2pt]
+\textit{电图5.9.2}
+\end{minipage}
+\hfill
+\begin{minipage}[b]{0.42\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.78, >=Stealth]
+  \draw[thick] (0,0) -- (0,1.6) -- (4.2,1.6) -- (4.2,0.1);
+  \draw[thick] (0,0) -- (0.7,0);
+  \draw[thick, decorate, decoration={coil, aspect=0.5, segment length=1.8mm, amplitude=1.1mm}] (0.7,0) -- (3.1,0);
+  \draw[thick] (3.1,0) -- (4.2,0);
+  \node[above] at (1.3,0.15) {\scriptsize $N_1$};
+  \node[above] at (2.5,0.15) {\scriptsize $N_2$};
+  % Galvanometer G
+  \draw[thick] (1.9,0) -- (1.9,1.6);
+  \draw[fill=white, thick] (1.9,0.8) circle (0.28);
+  \node at (1.9,0.8) {G};
+  % Variable R on left
+  \draw[fill=white, thick] (-0.1,0.5) rectangle (0.1,1.1);
+  \draw[thick, ->] (-0.28,0.55) -- (0.28,1.05);
+  \node[left] at (-0.15,0.8) {\scriptsize $R$};
+  % Variable C
+  \draw[thick] (3.2,0) -- (3.2,1.6);
+  \fill[white] (3.0,0.72) rectangle (3.4,0.88);
+  \draw[thick] (3.0,0.72) -- (3.4,0.72) (3.0,0.88) -- (3.4,0.88);
+  \draw[thick, ->] (2.95,0.55) -- (3.45,1.05);
+  \node[left] at (2.95,0.8) {\scriptsize $C$};
+  % Test coil on right
+  \fill[white] (4.0,0.4) rectangle (4.4,1.2);
+  \draw[thick, decorate, decoration={coil, aspect=0.5, segment length=1.8mm, amplitude=1.1mm}] (4.2,1.2) -- (4.2,0.4);
+  \node[right, align=left] at (4.35,0.8) {\scriptsize 待\\[-2pt]\scriptsize 测\\[-2pt]\scriptsize 线\\[-2pt]\scriptsize 圈};
+  % Transformer core & primary
+  \draw[thick] (0.7,-0.25) -- (3.1,-0.25);
+  \draw[thick] (0.7,-0.35) -- (3.1,-0.35);
+  \draw[thick, decorate, decoration={coil, aspect=0.5, segment length=1.8mm, amplitude=1.1mm}] (0.7,-0.6) -- (3.1,-0.6);
+  \draw[thick] (0.7,-0.6) -- (0.4,-0.6) -- (0.4,-1.2) -- (3.4,-1.2) -- (3.4,-0.6) -- (3.1,-0.6);
+  \draw[fill=white, thick] (1.9,-1.2) circle (0.24);
+  \node at (1.9,-1.2) {$\sim$};
+\end{tikzpicture}\\[2pt]
+\textit{电图5.9.3}
+\end{minipage}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 148 ---
+【题10】试解释“跳环”实验．
+
+如电图5.10.1所示，竖直铁棒外绕有线圈，线圈接交流电源．铁棒上套一铝环．接通开关时，铝环会跳起来；适当调整电压，铝环会悬浮在空中．这就是“跳环”实验，试予解释．提示：铝环有电阻和电感，应看作 $RL$ 串联．注意分析有关简谐量的相位关系．证明铝环所受的平均作用力是斥力．
+\begin{center}
+\begin{tikzpicture}[scale=0.85, >=Stealth]
+  % Iron core & coil body
+  \draw[thick] (-0.8,0) -- (-0.8,2.2);
+  \draw[thick] (0.8,0) -- (0.8,2.2);
+  \draw[thick] (0,2.2) ellipse (0.8 and 0.25);
+  \draw[thick] (-0.8,0) arc (180:360:0.8 and 0.25);
+  \draw[thick] (-0.3,2.2) -- (-0.3,2.75);
+  \draw[thick] (0.3,2.2) -- (0.3,2.75);
+  \draw[thick] (0,2.75) ellipse (0.3 and 0.1);
+  \node[right] at (0.35,2.55) {铁棒};
+  % Coil windings
+  \foreach \y in {0.25, 0.55, 0.85, 1.15, 1.45, 1.75} {
+    \draw[thick] (-0.85,\y) arc (180:360:0.85 and 0.12);
+  }
+  \node[right] at (0.95,1.1) {线圈};
+  % Aluminum ring floating
+  \draw[thick] (0,3.5) ellipse (0.65 and 0.18);
+  \draw[thick] (0,3.5) ellipse (0.55 and 0.12);
+  \node[right] at (0.7,3.5) {铝环};
+  % Magnetic field lines
+  \draw[thick, ->] (0,2.75) -- (0,3.95);
+  \draw[thick, ->] (-0.12,2.75) to[bend left=15] (-0.35,3.9);
+  \draw[thick, ->] (0.12,2.75) to[bend right=15] (0.35,3.9);
+  \node[above] at (0,4.0) {磁力线};
+  % AC source & switch K
+  \draw[thick] (-0.85,1.85) -- (-1.6,1.85) -- (-1.6,1.3);
+  \draw[thick] (-1.6,1.3) -- (-1.4,1.0);
+  \node[left] at (-1.6,1.1) {K};
+  \draw[thick] (-1.6,0.95) -- (-1.6,0.15) -- (0.8,0.15);
+  \draw[fill=white, thick] (-1.6,0.55) circle (0.24);
+  \node at (-1.6,0.55) {$\sim$};
+  \node[left, align=center] at (-1.9,0.55) {交流\\电源};
+\end{tikzpicture}\\[2pt]
+\textit{电图5.10.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 149 ---
+【题11】在如电图5.11.1所示的电路中，$L_1 = 10\text{ mH}$，$L_2 = 20\text{ mH}$，$C_1 = 10\ \mu\text{F}$，$C_2 = 5\ \mu\text{F}$，$R = 100\text{ k}\Omega$．
+
+开关 K 长时间闭合．电源的正弦式频率 $f$ 可改变但其电流振幅保持不变．
+\begin{enumerate}
+  \item 以 $f_m$ 表示有功功率为极大值 $P_{\max}$ 时的频率，以 $f_+$ 和 $f_-$ 分别表示有功功率为 $\frac{1}{2}P_{\max}$ 时的两个频率．试确定 $f_m$ 和 $\Delta f = f_+ - f_-$ 的比值．
+\end{enumerate}
+打开开关 K，在开关打开 $t$ 时间后，通过 $L_1$ 和 $L_2$ 的电流分别为 $i_{01} = 0.1\text{ A}$，$i_{02} = 0.2\text{ A}$，电压 $U_0 = 40\text{ V}$．
+\begin{enumerate}
+  \setcounter{enumi}{1}
+  \item 试计算电路 $L_1 C_1 C_2 L_2$ 的固有振荡频率．
+  \item 试确定导线 $AB$ 内的电流．
+  \item 试计算线圈 $L_1$ 中的电流振荡的振幅．
+\end{enumerate}
+【本题是1983年第14届 IPhO（国际中学生物理奥林匹克竞赛）试题．】
+\begin{center}
+\begin{tikzpicture}[scale=0.85, >=Stealth]
+  \draw[thick] (0,-0.4) -- (0,3.6) -- (3.0,3.6) -- (3.0,1.2);
+  \draw[thick] (0,2.7) -- (3.0,2.7);
+  \draw[thick] (0,1.8) -- (3.0,1.8);
+  \draw[thick] (0,0.9) -- (3.0,0.9);
+  \draw[thick] (0,0.1) -- (3.0,0.1);
+  \draw[thick] (0,-0.4) -- (3.0,-0.4) -- (3.0,0.4);
+  % L1, C1, C2, L2, R, AC
+  \fill[white] (1.0,3.45) rectangle (2.0,3.75);
+  \draw[thick, decorate, decoration={coil, aspect=0.5, segment length=2.2mm, amplitude=1.3mm}] (1.0,3.6) -- (2.0,3.6);
+  \node[above] at (1.5,3.75) {$L_1$};
+  \fill[white] (1.42,2.48) rectangle (1.58,2.92);
+  \draw[thick] (1.42,2.48) -- (1.42,2.92) (1.58,2.48) -- (1.58,2.92);
+  \node[above] at (1.5,2.92) {$C_1$};
+  \fill[white] (1.42,1.58) rectangle (1.58,2.02);
+  \draw[thick] (1.42,1.58) -- (1.42,2.02) (1.58,1.58) -- (1.58,2.02);
+  \node[above] at (1.5,2.02) {$C_2$};
+  \fill[white] (1.0,0.75) rectangle (2.0,1.05);
+  \draw[thick, decorate, decoration={coil, aspect=0.5, segment length=2.2mm, amplitude=1.3mm}] (1.0,0.9) -- (2.0,0.9);
+  \node[above] at (1.5,1.05) {$L_2$};
+  \draw[fill=white, thick] (1.2,-0.02) rectangle (1.8,0.22);
+  \node[above] at (1.5,0.24) {$R$};
+  \draw[fill=white, thick] (1.5,-0.4) circle (0.24);
+  \node at (1.5,-0.4) {$\sim$};
+  % Switch K and current arrows
+  \draw[thick] (3.0,0.9) -- (3.25,0.45);
+  \node[right] at (3.25,0.7) {K};
+  \draw[thick, ->] (3.0,3.4) -- (3.0,3.0) node[right] {$i_{01}$};
+  \draw[thick, ->] (3.0,1.1) -- (3.0,1.5) node[right] {$i_{02}$};
+  \node[right] at (3.0,2.7) {$A$};
+  \node[right] at (3.0,1.8) {$B$};
+\end{tikzpicture}\\[2pt]
+\textit{电图5.11.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 151 ---
+【题12】角频率为 $\omega$ 的正弦交流电电流波沿着如电图5.12.1所示的无限 $LC$ 网络传播，相邻两电容上的交流电压的相移均为 $\varphi$．
+\begin{enumerate}
+  \item 试确定 $\varphi$ 对 $\omega, L, C$ 的函数关系．
+  \item 如果每个网络的长度为 $l$，试求电流波的传播速度．
+  \item 试说明在什么条件下电流波的传播速度几乎与 $\omega$ 无关，并求出这种情况下电流波的传播速度．
+\end{enumerate}
+【本题是1987年第18届 IPhO（国际中学生物理奥林匹克竞赛）的试题．】
+\begin{center}
+\begin{tikzpicture}[scale=0.95]
+  \draw[thick] (-0.6,1.4) -- (4.8,1.4);
+  \draw[thick] (-0.6,0) -- (4.8,0);
+  \node[left] at (-0.6,0.7) {$\cdots$};
+  \node[right] at (4.8,0.7) {$\cdots$};
+  \foreach \x in {0.2, 2.1, 4.0} {
+    \draw[thick] (\x,0) -- (\x,1.4);
+    \fill[white] (\x-0.2,0.62) rectangle (\x+0.2,0.78);
+    \draw[thick] (\x-0.2,0.62) -- (\x+0.2,0.62) (\x-0.2,0.78) -- (\x+0.2,0.78);
+    \node[right] at (\x+0.22,0.7) {$C$};
+  }
+  \foreach \x in {1.15, 3.05} {
+    \fill[white] (\x-0.4,1.25) rectangle (\x+0.4,1.55);
+    \draw[thick, decorate, decoration={coil, aspect=0.5, segment length=2.2mm, amplitude=1.3mm}] (\x-0.4,1.4) -- (\x+0.4,1.4);
+    \node[above] at (\x,1.55) {$L$};
+    \node[below] at (\x,-0.02) {$l$};
+  }
+\end{tikzpicture}\\[2pt]
+\textit{电图5.12.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 152 ---
+【题13】如电图5.13.1所示是一对互感耦合的 $LR$ 电路．试证明：在无漏磁条件下，两电路充、放电的时间常量都是
+\[
+  \tau = \frac{L_1}{R_1} + \frac{L_2}{R_2}
+\]
+\begin{center}
+\begin{tikzpicture}[scale=0.95]
+  % Left circuit
+  \draw[thick] (0,0) -- (0,1.6) -- (2.8,1.6) -- (2.8,0);
+  \draw[thick] (0,0) -- (0.6,0);
+  \draw[thick] (0.9,0.2) -- (1.4,0.2) -- (2.8,0.2);
+  \draw[thick] (0.9,1.6) -- (0.9,0.5);
+  \node[left] at (0.9,0.5) {$1$};
+  \node[below] at (0.9,-0.05) {$2$};
+  \node[right] at (1.3,0.4) {K};
+  % Battery E
+  \fill[white] (-0.25,0.65) rectangle (0.25,0.95);
+  \draw[thick] (-0.22,0.9) -- (0.22,0.9);
+  \draw[very thick] (-0.12,0.7) -- (0.12,0.7);
+  \node[left] at (-0.25,0.8) {$\mathscr{E}$};
+  % Resistor R1
+  \draw[fill=white, thick] (1.4,1.5) rectangle (2.0,1.7);
+  \node[above] at (1.7,1.72) {$R_1$};
+  % Inductor L1
+  \fill[white] (2.6,0.4) rectangle (3.0,1.2);
+  \draw[thick, decorate, decoration={coil, aspect=0.5, segment length=2.2mm, amplitude=1.3mm}] (2.8,1.2) -- (2.8,0.4);
+  \node[left] at (2.6,0.8) {$L_1$};
+  % Core & M
+  \draw[thick] (3.05,0.4) -- (3.05,1.2);
+  \draw[thick] (3.15,0.4) -- (3.15,1.2);
+  \node[above] at (3.1,1.22) {$M$};
+  % Right circuit
+  \draw[thick] (3.4,1.6) -- (4.8,1.6) -- (4.8,0) -- (3.4,0) -- (3.4,1.6);
+  \fill[white] (3.2,0.4) rectangle (3.6,1.2);
+  \draw[thick, decorate, decoration={coil, aspect=0.5, segment length=2.2mm, amplitude=1.3mm}] (3.4,1.2) -- (3.4,0.4);
+  \node[right] at (3.6,0.8) {$L_2$};
+  \draw[fill=white, thick] (4.7,0.5) rectangle (4.9,1.1);
+  \node[right] at (4.92,0.8) {$R_2$};
+\end{tikzpicture}\\[2pt]
+\textit{电图5.13.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 153 ---
+【题14】在如电图5.14.1所示的电路中，各元件的值均已标明．设在 $t = 0$ 时刻，$A$ 到 $B$ 的电压值为 $U_{10}$，$B$ 到 $D$ 的电压值为 $U_{20}$．试求尔后 $A$ 和 $B$ 之间的电压随时间 $t$ 的变化．
+\begin{center}
+\begin{tikzpicture}[scale=0.95]
+  \draw[thick] (0,0) rectangle (5.2,2.4);
+  \draw[thick] (1.1,0) -- (1.1,2.4);
+  \draw[thick] (2.2,0) -- (2.2,2.4);
+  \draw[thick] (3.7,0) -- (3.7,2.4);
+  \draw[thick] (2.2,1.2) -- (3.7,1.2);
+  \node[above] at (2.2,2.42) {$B$};
+  \node[below] at (2.2,-0.02) {$A$};
+  \node[below] at (3.7,-0.02) {$D$};
+  % Capacitors
+  \fill[white] (-0.2,1.12) rectangle (0.2,1.28);
+  \draw[thick] (-0.2,1.12) -- (0.2,1.12) (-0.2,1.28) -- (0.2,1.28);
+  \node[right] at (0.2,1.2) {\scriptsize $1.5\ \mu\text{F}$};
+  \fill[white] (2.0,1.72) rectangle (2.4,1.88);
+  \draw[thick] (2.0,1.72) -- (2.4,1.72) (2.0,1.88) -- (2.4,1.88);
+  \node[right] at (2.4,1.8) {\scriptsize $0.5\ \mu\text{F}$};
+  \fill[white] (2.87,1.0) rectangle (3.03,1.4);
+  \draw[thick] (2.87,1.0) -- (2.87,1.4) (3.03,1.0) -- (3.03,1.4);
+  \node[above] at (2.95,1.4) {\scriptsize $0.8\ \mu\text{F}$};
+  \fill[white] (2.67,-0.2) rectangle (3.23,0.2);
+  \draw[thick] (2.67,-0.2) -- (2.67,0.2) (2.83,-0.2) -- (2.83,0.2);
+  \draw[thick] (3.07,-0.2) -- (3.07,0.2) (3.23,-0.2) -- (3.23,0.2);
+  \node[above] at (2.75,0.2) {\scriptsize $2\ \mu\text{F}$};
+  \node[above] at (3.25,0.2) {\scriptsize $3\ \mu\text{F}$};
+  % Resistors
+  \draw[fill=white, thick] (1.0,0.9) rectangle (1.2,1.5);
+  \node[right] at (1.2,1.2) {\scriptsize $500\text{ k}\Omega$};
+  \draw[fill=white, thick] (2.65,2.3) rectangle (3.25,2.5);
+  \node[above] at (2.95,2.52) {\scriptsize $300\text{ k}\Omega$};
+  \draw[fill=white, thick] (3.6,1.5) rectangle (3.8,2.1);
+  \node[right] at (3.8,1.8) {\scriptsize $1\text{ M}\Omega$};
+  \draw[fill=white, thick] (5.1,0.9) rectangle (5.3,1.5);
+  \node[right] at (5.3,1.2) {\scriptsize $250\text{ k}\Omega$};
+\end{tikzpicture}\\[2pt]
+\textit{电图5.14.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 154 ---
+【题15】在如电图5.15.1所示的电路中，$A$ 和 $B$ 为放大器的输入端，$P$ 为输出端，输出电压 $U_P$ 取决于 $A$ 和 $B$ 之间的电势差 $U_A - U_B$，其间的关系如电图5.15.2所示．
+\begin{enumerate}
+  \item 设开始时电键 K 断开，放大器尚未工作，电容 $C$ 中也不带电荷，且可变电阻器阻值 $R_2 = 0$，然后将 K 迅速合上并立即断开，使放大器被触发而开始工作．试求放大器输出的电流 $I_P$ 随时间 $t$ 的变化．
+  \item 开始的情况如同第1问所述，但 $R_2 = 1\text{ k}\Omega$，同样将 K 迅速合上并立即断开．试求 $U_P$ 最终达到的稳定的变化周期 $T$．
+\end{enumerate}
+\begin{center}
+\begin{minipage}[b]{0.52\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.82]
+  \draw[thick] (0,0) -- (3.8,0);
+  \draw[thick] (0,0) -- (0,0.45);
+  \draw[thick] (0,0.85) -- (0,1.6) -- (1.5,1.6);
+  \draw[thick] (0.8,0) -- (0.8,2.6) -- (3.8,2.6) -- (3.8,0);
+  \draw[thick] (1.5,1.9) -- (1.5,0.9) -- (2.4,1.4) -- cycle;
+  \node[right] at (1.5,1.65) {\scriptsize $A$};
+  \node[right] at (1.5,1.15) {\scriptsize $B$};
+  \node[above right] at (2.4,1.4) {\scriptsize $P$};
+  \draw[thick] (2.4,1.4) -- (3.8,1.4);
+  \draw[thick] (1.5,1.15) -- (1.2,1.15) -- (1.2,0.7) -- (3.8,0.7);
+  \draw[thick] (1.95,1.15) -- (1.95,0);
+  % Ground
+  \draw[thick] (1.75,-0.2) -- (2.15,-0.2);
+  \draw[thick] (1.83,-0.32) -- (2.07,-0.32);
+  \draw[thick] (1.9,-0.44) -- (2.0,-0.44);
+  % Battery & K
+  \fill[white] (-0.2,0.5) rectangle (0.2,0.8);
+  \draw[thick] (-0.18,0.75) -- (0.18,0.75);
+  \draw[very thick] (-0.1,0.55) -- (0.1,0.55);
+  \node[left] at (-0.2,0.65) {\scriptsize $1.5\text{ V}$};
+  \fill[white] (-0.15,1.0) rectangle (0.15,1.45);
+  \draw[thick] (0,1.0) -- (-0.2,1.4);
+  \node[left] at (-0.15,1.2) {\scriptsize K};
+  % R4, R3, C, R1, R2
+  \draw[fill=white, thick] (0.7,0.55) rectangle (0.9,1.05);
+  \node[right] at (0.9,0.8) {\scriptsize $R_4=5\text{ k}\Omega$};
+  \draw[fill=white, thick] (0.7,1.85) rectangle (0.9,2.35);
+  \node[right] at (0.9,2.1) {\scriptsize $R_3=5\text{ k}\Omega$};
+  \fill[white] (2.22,2.4) rectangle (2.38,2.8);
+  \draw[thick] (2.22,2.4) -- (2.22,2.8) (2.38,2.4) -- (2.38,2.8);
+  \node[above] at (2.3,2.82) {\scriptsize $C=10\ \mu\text{F}$};
+  \draw[fill=white, thick] (3.7,0.85) rectangle (3.9,1.25);
+  \node[right] at (3.9,1.05) {\scriptsize $R_1=5\text{ k}\Omega$};
+  \draw[fill=white, thick] (3.7,0.15) rectangle (3.9,0.55);
+  \draw[thick, ->] (3.55,0.2) -- (4.05,0.5);
+  \node[right] at (3.9,0.35) {\scriptsize $R_2$};
+\end{tikzpicture}\\[2pt]
+\textit{电图5.15.1}
+\end{minipage}
+\hfill
+\begin{minipage}[b]{0.44\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.82, >=Stealth]
+  \draw[thick, ->] (-1.8,0) -- (2.0,0) node[below] {\scriptsize $U_A-U_B$};
+  \draw[thick, ->] (0,-1.3) -- (0,1.5) node[left] {$U_P$};
+  \node[below left] at (0,0) {$O$};
+  \draw[thick] (0,0.8) -- (1.6,0.8);
+  \node[left] at (0,0.8) {\scriptsize $10\text{ V}$};
+  \draw[thick] (0,-0.8) -- (-1.6,-0.8);
+  \node[right] at (0,-0.8) {\scriptsize $-10\text{ V}$};
+\end{tikzpicture}\\[2pt]
+\textit{电图5.15.2}
+\end{minipage}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 155 ---
+【题16】两个理想电容器 $C_1$ 和 $C_2$ 串联起来接在直流电源上，电压分配为 $U_1 : U_2 = C_2 : C_1$．实际电容器都有一定的漏阻，漏阻相当于并联在理想电容器 $C_1, C_2$ 上的电阻 $R_1, R_2$，如电图5.16.1所示．当漏阻趋于无穷时，实际电容器趋于理想电容器．将两个实际电容器接在直流电源上，根据稳恒条件，电压分配应为 $U_1 : U_2 = R_1 : R_2$．设 $C_1 : C_2 = R_1 : R_2 = 1 : 2$，并设想 $R_1$ 和 $R_2$ 按此比例趋于无穷．试问：这时电压分配 $U_1 : U_2$ 如何？一种看法认为，这时两个电容器都是理想的，故应为 $U_1 : U_2 = C_2 : C_1 = 2 : 1$．另一种看法认为，电压的分配只与 $R_1$ 和 $R_2$ 的比值有关，而此比值不变，故当 $R_1 \to \infty$ 及 $R_2 \to \infty$ 时，电压分配仍应为 $U_1 : U_2 = R_1 : R_2 = 1 : 2$．试问：哪一种看法正确？\\
+【本题由参加1995年第26届 IPhO（国际中学生物理奥林匹克竞赛）的中国队队员于海涛同学提供解答．】
+\begin{center}
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick] (0,0) rectangle (3.6,1.6);
+  \draw[thick] (1.8,0.8) -- (1.8,1.6);
+  \draw[thick] (0,0.8) -- (3.6,0.8);
+  % R1, R2
+  \draw[fill=white, thick] (0.6,1.5) rectangle (1.2,1.7);
+  \node[below] at (0.9,1.48) {$R_1$};
+  \draw[fill=white, thick] (2.4,1.5) rectangle (3.0,1.7);
+  \node[below] at (2.7,1.48) {$R_2$};
+  % C1, C2
+  \fill[white] (0.82,0.6) rectangle (0.98,1.0);
+  \draw[thick] (0.82,0.6) -- (0.82,1.0) (0.98,0.6) -- (0.98,1.0);
+  \node[below] at (0.9,0.58) {$C_1$};
+  \fill[white] (2.62,0.6) rectangle (2.78,1.0);
+  \draw[thick] (2.62,0.6) -- (2.62,1.0) (2.78,0.6) -- (2.78,1.0);
+  \node[below] at (2.7,0.58) {$C_2$};
+  % Battery E
+  \fill[white] (1.65,-0.25) rectangle (1.95,0.25);
+  \draw[thick] (1.7,-0.22) -- (1.7,0.22);
+  \draw[very thick] (1.9,-0.12) -- (1.9,0.12);
+  \node[below] at (1.8,-0.25) {$\mathscr{E}$};
+  % U1, U2 dimensions
+  \draw (0,1.8) -- (0,2.2);
+  \draw (1.8,1.8) -- (1.8,2.2);
+  \draw (3.6,1.8) -- (3.6,2.2);
+  \draw[<->] (0,2.0) -- (1.8,2.0) node[midway, fill=white, inner sep=2pt] {$U_1$};
+  \draw[<->] (1.8,2.0) -- (3.6,2.0) node[midway, fill=white, inner sep=2pt] {$U_2$};
+\end{tikzpicture}\\[2pt]
+\textit{电图5.16.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 156 ---
+【题17】电路如电图5.17.1所示，开始时断路，电容器上无电量，在 $t = 0$ 时刻合上电键 K．已知交流电源的电动势为
+\[
+  \mathscr{E} = \mathscr{E}_0 \cos(\omega t + \varphi_\mathscr{E})
+\]
+试求电流随时间 $t$ 的变化 $i(t)$．
+\begin{center}
+\begin{tikzpicture}[scale=0.95]
+  \draw[thick] (0,0) -- (0,2.0) -- (3.6,2.0) -- (3.6,1.25);
+  \draw[thick] (3.6,0.75) -- (3.6,0) -- (0,0);
+  \draw[thick] (3.6,0.75) -- (3.85,1.25);
+  \node[right] at (3.75,1.0) {K};
+  % Capacitor C
+  \fill[white] (0.92,1.75) rectangle (1.08,2.25);
+  \draw[thick] (0.92,1.75) -- (0.92,2.25) (1.08,1.75) -- (1.08,2.25);
+  \node[above] at (1.0,2.25) {$C$};
+  % Resistor R
+  \draw[fill=white, thick] (2.1,1.9) rectangle (2.7,2.1);
+  \node[above] at (2.4,2.12) {$R$};
+  % AC source
+  \draw[fill=white, thick] (1.8,0) circle (0.28);
+  \node at (1.8,0) {$\sim$};
+  \node[below] at (1.8,-0.35) {$\mathscr{E} = \mathscr{E}_0 \cos(\omega t + \varphi_\mathscr{E})$};
+\end{tikzpicture}\\[2pt]
+\textit{电图5.17.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 157 ---
+【题18】按照静电学的观点，可以认为地球表面是良导体．设地球表面所带总电量为 $Q_0$，平均面电荷密度为 $\sigma_0$．
+\begin{enumerate}
+  \item 天气晴好时，大气中有一垂直向下的电场，记为 $\boldsymbol{E}$，在地球表面附近其值约为 $E_0 = 150\text{ V/m}$．试求地球表面的面电荷密度 $\sigma_0$ 和地球表面所带的总电量 $Q_0$．
+  \item 电场强度的绝对值随着高度的增加而减小，在距地面 $100\text{ m}$ 的高度处，场强约为 $100\text{ V/m}$．试求 $100\text{ m}$ 高度处与地球表面之间每立方米大气中的平均净电荷量．
+  \item 在第2问中求出的净电荷体密度，实际上是数值几乎相等的单位体积内单价正离子（数密度为 $n_+$）的电量和负离子（数密度为 $n_-$）的电量的代数和．天气晴好时，在地面附近 $n_+ \approx n_- = 6\times 10^8\text{ m}^{-3}$．这些离子会在竖直向下电场的作用下运动，它们（实指其中的正离子）的运动速度 $v$ 与场强 $E$ 的关系为
+  \[
+    v \approx 1.5\times 10^{-4} E
+  \]
+  式中 $v$ 的单位取 $\text{m/s}$，$E$ 的单位取 $\text{V/m}$．若无其他过程（例如闪电）为地球表面充电，试问：因大气中离子的运动需经多长时间才能使地球表面的电荷中和掉一半？
+  \item 用如电图5.18.1所示的实验装置，可以测出大气中的电场强度 $E$ 和地球表面的面电荷密度 $\sigma$．电图5.18.1中，一对固定的金属象限板 B 互相连通，但与转轴绝缘．它们被放在一个具有象限形开孔、匀速转动的金属圆盘 A 下面，金属圆盘 A 及其转轴接地．为了看得清楚，在电图5.18.1中，象限板 B、转动盘 A 之间的距离被夸大了．金属圆盘 A 每旋转一周，象限板 B 完全暴露在电场下两次，并被转动圆盘 A 完全屏蔽两次．完全暴露与完全屏蔽之间的时间间隔为 $T/4$，其中 $T$ 是金属圆盘 A 的转动周期．
+
+  如电图5.18.2所示，设 $r_1$ 和 $r_2$ 分别是象限板 B 内圆弧和外圆弧的半径，并设象限板 B 某次被完全屏蔽时为 $t = 0$ 时刻．（注意：此时电图5.18.1中的导线尚未接通．）
+
+  试求从 $t = 0$ 到 $t = T/2$，象限板 B 的上表面由于感应而产生的全部电荷 $q$ 随时间 $t$ 变化的函数关系，并作相应的 $q(t)$ 图线．设大气中离子流的影响可忽略不计．
+  \item 把第4问中描述的实验装置与一个放大器连接，如电图5.18.3所示，放大器的输入电路相当于一个电容器（电容为 $C$）与一个电阻器（电阻为 $R$）并联的电路．设象限板 B 系统的电容与 $C$ 相比可以忽略不计．
+
+  试求，在以下两种情形，从 $t = 0$ 到 $t = T$，电图5.18.3中 $M$ 和 $N$ 两点之间的电势差 $V$ 随时间 $t$ 变化的函数关系，并作 $V(t)$ 图线．
+  \begin{enumerate}
+    \item[(a)] $T = T_a \ll CR$；
+    \item[(b)] $T = T_b \gg CR$．
+  \end{enumerate}
+  设 $C$ 和 $R$ 的值是固定的，即在 (a) 和 (b) 两种情形中 $T$ 的值是不同的．
+
+  把 (a) 和 (b) 两种情形中，$V(t)$ 的极大值分别记为 $V_a$ 和 $V_b$，试求 $V_a / V_b$ 的近似表达式．
+  \item 设 $E_0 = 150\text{ V/m}$，$r_1 = 1\text{ cm}$，$r_2 = 7\text{ cm}$，$C = 0.01\ \mu\text{F}$，$R = 20\text{ M}\Omega$．设金属圆盘 A 每秒旋转 $50\text{ rev}$．在这种情形，试求一个周期内 $V(t)$ 极大值的近似值．
+\end{enumerate}
+【本题是1993年第24届 IPhO（国际中学生物理奥林匹克竞赛）试题．】
+\begin{center}
+\begin{minipage}[b]{0.52\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.78, >=Stealth]
+  % Rotating disk A
+  \draw[thick] (0,2.2) ellipse (1.6 and 0.65);
+  \draw[thick] (0,2.35) -- (-0.4,2.75) -- (0.4,2.75) -- cycle;
+  \draw[thick] (0,2.05) -- (-0.4,1.65) -- (0.4,1.65) -- cycle;
+  \draw[thick, ->] (-1.2,2.2) arc (180:200:1.2);
+  \draw[thick, ->] (1.2,2.2) arc (0:20:1.2);
+  \node[right] at (1.65,2.2) {\scriptsize 转动盘};
+  \node at (0.5,2.2) {\scriptsize A};
+  % E0 arrows
+  \foreach \x in {-1.0, 0, 1.0} \draw[thick, ->] (\x,3.3) -- (\x,2.85);
+  \node[left] at (-1.0,3.1) {\scriptsize $\boldsymbol{E}_0$};
+  \node[right] at (1.0,3.1) {\scriptsize $\boldsymbol{E}_0$};
+  % Shaft
+  \draw[thick] (-0.08,-0.5) -- (-0.08,2.2);
+  \draw[thick] (0.08,-0.5) -- (0.08,2.2);
+  \draw[thick, ->] (-0.25,-0.55) arc (180:360:0.25 and 0.08);
+  % Quadrant plates B
+  \draw[thick] (0.08,0.8) -- (0.7,1.25) -- (0.95,0.85) -- (0.08,0.7);
+  \draw[thick] (-0.08,0.75) -- (-0.95,0.5) -- (-0.75,0.15) -- (-0.08,0.65);
+  \node at (-0.6,0.4) {\scriptsize B};
+  \node at (0.65,0.95) {\scriptsize B};
+  \node[right] at (0.85,1.25) {\scriptsize 固定象限板};
+  % Ground & Amplifier
+  \draw[thick] (-0.08,0.1) -- (0.95,0.1) -- (0.95,-0.5);
+  \draw[thick] (0.75,-0.5) -- (1.15,-0.5);
+  \draw[thick] (0.83,-0.6) -- (1.07,-0.6);
+  \draw[thick] (0.9,-0.7) -- (1.0,-0.7);
+  \draw[thick] (0.95,0.1) -- (1.5,0.1);
+  \draw[thick] (0.85,0.8) -- (1.1,0.8) -- (1.1,0.45) -- (1.5,0.45);
+  \draw[thick] (1.5,-0.15) -- (1.5,0.7) -- (2.3,0.28) -- cycle;
+  \node[above] at (1.9,0.55) {\scriptsize 放大器};
+  \draw[thick] (2.3,0.28) -- (2.6,0.28);
+  \draw[thick] (2.78,0.28) circle (0.18);
+  \draw[thick, ->] (2.7,0.2) -- (2.86,0.36);
+  \draw[thick] (2.78,0.1) -- (2.78,-0.5);
+  \draw[thick] (2.58,-0.5) -- (2.98,-0.5);
+  \draw[thick] (2.66,-0.6) -- (2.9,-0.6);
+  \draw[thick] (2.73,-0.7) -- (2.83,-0.7);
+\end{tikzpicture}\\[2pt]
+\textit{电图5.18.1}
+\end{minipage}
+\hfill
+\begin{minipage}[b]{0.44\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.78, >=Stealth]
+  \draw[thick] (45:0.75) -- (45:1.5) arc (45:135:1.5) -- (135:0.75) arc (135:45:0.75);
+  \draw[thick] (225:0.75) -- (225:1.5) arc (225:315:1.5) -- (315:0.75) arc (315:225:0.75);
+  \draw[thick, dashed] (0,0) -- (115:0.75) node[midway, left] {\scriptsize $r_1$};
+  \draw[thick, dashed] (0,0) -- (70:1.5) node[midway, right] {\scriptsize $r_2$};
+  \node at (-0.75,1.0) {\scriptsize B};
+  \node at (-0.75,-1.0) {\scriptsize B};
+  \draw[<->] (45:1.65) arc (45:-45:1.65) node[midway, right] {\scriptsize $90^\circ$};
+\end{tikzpicture}\\[2pt]
+\textit{电图5.18.2}
+\end{minipage}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 160 ---
+【题19】如果存在磁荷（磁单极子），那么在对磁荷量 $q_m$ 的单位作适当定义后，真空中麦克斯韦方程组的微分形式应补充修改为下述形式：
+\[
+  \begin{cases}
+    \nabla \cdot \boldsymbol{E} = \frac{\rho}{\varepsilon_0} \\[4pt]
+    \nabla \cdot \boldsymbol{B} = \frac{\rho_m}{\mu_0} \\[4pt]
+    \nabla \times \boldsymbol{E} = -\frac{\partial \boldsymbol{B}}{\partial t} - \frac{1}{\mu_0}\boldsymbol{j}_m \\[4pt]
+    \nabla \times \boldsymbol{B} = \mu_0 \varepsilon_0 \frac{\partial \boldsymbol{E}}{\partial t} + \mu_0 \boldsymbol{j}
+  \end{cases}
+\]
+式中：$\rho$ 和 $\boldsymbol{j}$ 分别为电荷密度和电流密度；$\rho_m$ 和 $\boldsymbol{j}_m$ 分别为磁荷密度和磁流密度．为了寻找磁荷，物理学家设计了如电图5.19.1所示的实验．图中，由 $n$ 匝线圈和电量计或电流表 G 构成回路．让可能带有磁荷 $q_m$ 的物质碎块连续 $N$ 次通过线圈，若 $q_m \neq 0$，则在线圈中会形成可以测出的电流．
+\begin{enumerate}
+  \item 设线圈总电阻为 $R$，而自感 $L$ 可略．试问：磁荷 $q_m$ 经线圈环行 $N$ 周后有多少电荷 $Q$ 通过线圈？
+  \item 设线圈用超导材料制成，即 $R$ 可略，而 $L$ 不可略，且开始时线圈内无电流．试问：$q_m$ 经线圈环行 $N$ 周后，线圈中的电流 $I$ 为多大？
+\end{enumerate}
+\begin{center}
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick] (-1.6,0.4) -- (-1.6,1.6) -- (1.6,1.6) -- (1.6,0.4) -- (0.75,0.4);
+  \draw[thick] (-1.6,0.4) -- (-0.75,0.4);
+  \draw[thick, decorate, decoration={coil, aspect=0.5, segment length=2.2mm, amplitude=1.3mm}] (-0.75,0.4) -- (0.75,0.4);
+  \node[below] at (0,0.2) {$n$ 匝};
+  \draw[fill=white, thick] (0,1.6) circle (0.28);
+  \node at (0,1.6) {G};
+  \draw[thick, dashed] (0,-0.8) circle (1.2);
+  \fill (230:1.2) ++(0,-0.8) circle (2pt) node[above right] {$q_m$};
+  \draw[thick, ->] (-0.95,-1.55) arc (210:238:1.35);
+\end{tikzpicture}\\[2pt]
+\textit{电图5.19.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 162 ---
+【题20】高能带电粒子在介质中运动速度超过电磁波在该介质中的传播速度时，便发生切连科夫辐射．
+\begin{enumerate}
+  \item 设切连科夫辐射的方向与粒子运动方向之间的夹角为 $\theta$．试导出粒子速度 $v$ 与真空中光速 $c$ 的比值 $\beta$，介质的折射率 $n$ 以及 $\theta$ 角三者之间的关系．
+  \item 一个大气压的氢气在 $20\ ^\circ\text{C}$ 时的折射率为 $n = 1 + 1.35\times 10^{-4}$，为使一个电子（质量为 $0.5\text{ MeV}/c^2$）穿过这样的氢气时能发出切连科夫辐射，试问：该电子所需的最小动能是多少兆电子伏？
+  \item 把充有一个大气压、$20\ ^\circ\text{C}$ 氢气的长管和一个能探测电磁辐射并且可以测量发射角 $\theta$（精确到 $\delta\theta = 10^{-3}\text{ rad}$）的系统联合起来，便构成了一个切连科夫辐射粒子的探测器．设有一束动量为 $100\text{ GeV}/c$ 的带电粒子穿过长管，通过切连科夫辐射角 $\theta$ 的测量，得出该粒子的静止质量 $m_0$ 为 $1\text{ GeV}/c^2$．试求结果的相对误差 $|\delta m_0|/m_0$，要求精确到 $0.01$．
+\end{enumerate}
+\vfill
+\newpage

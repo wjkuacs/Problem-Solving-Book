@@ -1,0 +1,135 @@
+% 热学试题（一） (共5题)
+
+% --- 题1 ---
+\textbf{【题1】}已知 $\nu\,\mathrm{mol}$ 理想气体所经历的某准静态过程中，摩尔热容量 $C$ 可表示为
+\[
+C = \frac{V_0 - 2\left(1 + \frac{1}{\gamma}\right)V}{V_0 - 4V} C_p
+\]
+式中：$C_p$ 为定压摩尔热容量；$\gamma$ 为绝热指数；$C_p$ 和 $\gamma$ 均为常量。设气体体积为 $V_0$ 时，其温度为 $T_0$。试求：气体在该过程中体积从 $V_0$ 增为 $2V_0$ 的膨胀阶段对外所做的功 $W$。
+\vfill
+\newpage
+
+% --- 题2 ---
+\textbf{【题2】}已知某理想气体的绝热指数 $\gamma$ 为常量，它经历的正循环过程如热试（一）图 2.1 中实线所示，由两个绝热过程和两个直线过程构成。
+
+1. 已知 $T_A$ 和 $T_B$，试求循环过程的效率 $\eta$。
+
+2. 设该理想气体为 $1\,\mathrm{mol}$ 的单原子分子理想气体。已知 $T_B = T_0$，$V_B = V_0$，$S_B = S_0 = 8R\ln 2$，$T_A = 4T_0$，$V_A = V_0/8$，$V_C = V_0/2$。试求：
+
+(a) $T_C$，$T_D$，$V_D$（分别用 $T_0$，$V_0$ 表示）；
+
+(b) $S_A$，$S_C$，$S_D$（均用 $S_0$ 表示），并在热试（一）图 2.2 中画出该循环过程的 $\frac{T}{T_0} \sim \frac{S}{S_0}$ 曲线。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.9]
+  % --- 热试（一）图 2.1 ---
+  \begin{scope}[shift={(-3.2, 0)}]
+    \draw[->, thick] (0,0) -- (3.2,0) node[below] {$V$};
+    \draw[->, thick] (0,0) -- (0,3.2) node[left] {$p$};
+    \node[below left] at (0,0) {$O$};
+
+    \coordinate (A) at (1.0, 2.75);
+    \coordinate (B) at (2.4, 0.75);
+    \coordinate (C) at (1.2, 0.375);
+    \coordinate (D) at (0.55, 1.51);
+
+    \draw[dashed] (0,0) -- (D);
+    \draw[dashed] (0,0) -- (C);
+    \draw[thick, decoration={markings, mark=at position 0.5 with {\arrow{Stealth}}}, postaction={decorate}] (D) -- (A);
+    \draw[thick, decoration={markings, mark=at position 0.5 with {\arrow{Stealth}}}, postaction={decorate}] (B) -- (C);
+
+    \draw[thick, decoration={markings, mark=at position 0.5 with {\arrow{Stealth}}}, postaction={decorate}]
+      (A) .. controls (1.35, 1.75) and (1.8, 1.15) .. (B);
+    \draw[thick, decoration={markings, mark=at position 0.5 with {\arrow{Stealth}}}, postaction={decorate}]
+      (C) .. controls (0.85, 0.65) and (0.65, 1.0) .. (D);
+
+    \node[above] at (A) {$A$};
+    \node[right] at (B) {$B$};
+    \node[below] at (C) {$C$};
+    \node[left] at (D) {$D$};
+    \node[rotate=-55, font=\small] at (1.72, 1.8) {绝热线};
+    \node[rotate=-65, font=\small] at (0.95, 0.95) {绝热线};
+
+    \node[font=\small] at (1.6, -0.65) {\textit{热试（一）图 2.1}};
+  \end{scope}
+
+  % --- 热试（一）图 2.2 ---
+  \begin{scope}[shift={(2.4, 0)}]
+    \draw[->, thick] (0,0) -- (3.4,0) node[right] {$\frac{S}{S_0}$};
+    \draw[->, thick] (0,0) -- (0,3.2) node[above] {$\frac{T}{T_0}$};
+    \node[below left] at (0,0) {$0$};
+    \draw (1.25, 0) -- (1.25, 0.1) node[below=3pt, font=\small] {$0.5$};
+    \draw (2.5, 0) -- (2.5, 0.1) node[below=3pt, font=\small] {$1.0$};
+    \foreach \y/\lbl in {0.65/1.0, 1.3/2.0, 1.95/3.0, 2.6/4.0} {
+      \draw (0, \y) -- (0.1, \y);
+      \node[left, font=\small] at (0, \y) {$\lbl$};
+    }
+    \node[font=\small] at (1.6, -0.65) {\textit{热试（一）图 2.2}};
+  \end{scope}
+\end{tikzpicture}
+\end{center}
+\vfill
+\newpage
+
+% --- 题3 ---
+\textbf{【题3】}对流层是贴近地面的一层大气，接近地面的部分在缓慢上升过程中与周围大气的热传递可以忽略。设空气分子中有 $4/5$ 的氮分子和 $1/5$ 的氧分子。
+
+1. 若地面附近温度为 $27\,^\circ\mathrm{C}$，压强为 $1\,\mathrm{atm}$。试求对流层中距地面 $10\,\mathrm{km}$ 高度处的温度。
+
+2. 设在距地面 $10\,\mathrm{km}$ 高度处有一个截面积为 $1\,\mathrm{m^2}$ 的球形人造卫星，它以某初速度开始绕地球运动，如果没有大气的阻碍作用，这一初速度恰好能使人造卫星绕地球沿圆轨道运行。然而，由于存在着大气，人造卫星将会受到阻力。为了估算此空气阻力，可将大气分子与卫星的碰撞近似地处理为大气分子与垂直于飞行方向的卫星圆截面之间的弹性碰撞。试估算开始时卫星所受大气阻力的大小。
+\vfill
+\newpage
+
+% --- 题4 ---
+\textbf{【题4】}热容量分别为 $C_1$ 和 $C_2$ 的两个金属块用一根热容量可忽略不计的粗棍连接起来，整个系统与外界绝热。设 $t = 0$ 时，两金属块的温度分别为 $\tau_{10}$ 和 $\tau_{20}$，设单位时间两金属块之间借助于粗棍传递的热量正比于两金属块的温度差，比例系数 $\kappa$ 为常量。设在此过程中每一金属块内部各处的温度差可以忽略。试求两金属块的温度差降为初始温度差之半所需的时间 $t$，以及在 $t$ 时刻两金属块各自的温度 $\tau_1$ 和 $\tau_2$。
+\vfill
+\newpage
+
+% --- 题5 ---
+\textbf{【题5】}在 $\mathrm{NaCl}$ 晶体中，离子间相互作用能量的总和可表示为
+\[
+E_p = N\left(\frac{a_m}{r^m} - \frac{\alpha e^2}{4\pi\varepsilon_0 r}\right)
+\]
+式中：$N$ 为晶体中正、负离子对的数目，是一个很大的整数；$r$ 为相邻正、负离子的间距；$e$ 为电子电量；$a_m, \alpha$ 和 $m$ 为常量。$E_p$ 的极小值称为结合能，表示为 $E_{p0}$，相应的相邻正、负离子间距表示为 $r_0$。任意 $r$ 对应的 $E_p$ 以及 $r_0$ 对应的 $E_{p0}$ 的关系可表示为
+\[
+E_p = E_{p0} + U
+\]
+若引入相邻正、负离子间距的相对偏移
+\[
+x = \frac{\Delta r}{r_0} = \frac{r - r_0}{r_0}
+\]
+则 $U$ 是 $x$ 的函数。由于 $x$ 一般为小量，可将 $U$ 表示为 $x$ 的幂级数，即
+\[
+U(x) = A_0 + A_1 x + A_2 x^2 + A_3 x^3 + A_4 x^4 + \dots
+\]
+通常可近似地只取前几项。如果只取前四项（即取 $U(x) = A_0 + A_1 x + A_2 x^2 + A_3 x^3$），而且认为相对偏移 $x$ 是由热运动引起的，则由玻尔兹曼统计可以证明（略），当温度为 $T$ 时，$x$ 的统计平均值 $\bar{x}$ 与 $T$ 成正比，即
+\[
+\bar{x} = CT
+\]
+其中：$C$ 是表征晶体线膨胀的一个系数，可通过实验测定，亦可表示为
+\[
+C = -\frac{3Nk A_3}{4A_2^2}
+\]
+其中：$k$ 为玻尔兹曼常量。
+
+1. 试导出 $A_0$、$A_1$、$A_2$、$A_3$ 各自与参量 $m$、$\alpha$、$r_0$ 的关系。
+
+2. 若已测出
+\[
+r_0 = 2.81\times 10^{-10}\,\mathrm{m},\qquad C = 7.65\times 10^{-6}\,\mathrm{K^{-1}}
+\]
+以及 $r_0$ 附近的绝热压缩系数为
+\[
+\kappa_s = -\frac{1}{V}\left(\frac{\mathrm{d}V}{\mathrm{d}p}\right)_s = 3.3\times 10^{-11}\,\mathrm{m^2/N}
+\]
+试求 $m$、$\alpha$ 和 $a_m$ 的值。
+
+有用的数学公式：
+\[
+(1 + x)^\beta = 1 + \beta x + \frac{1}{2!}\beta(\beta - 1)x^2 + \frac{1}{3!}\beta(\beta - 1)(\beta - 2)x^3 + \dots
+\]
+其中：$\beta$ 为任意实数。
+
+有关的物理常量有：$e = 1.6\times 10^{-19}\,\mathrm{C}$，$\varepsilon_0 = 8.9\times 10^{-12}\,\mathrm{C^2/(N\cdot m^2)}$，$k = 1.38\times 10^{-23}\,\mathrm{J/K}$。
+\vfill
+\newpage

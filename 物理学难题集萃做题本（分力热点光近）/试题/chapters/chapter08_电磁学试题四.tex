@@ -1,0 +1,241 @@
+% 电磁学试题（四）（电路） (PDF printed pages 44-49)
+
+% --- Page 44 ---
+【题1】截面积为 $S$、长为 $L$ 的圆柱形电阻器如电试（四）图1.1所示，电流从 $x = 0$ 端面均匀地流入，从 $x = L$ 端面均匀地流出．设电阻器的电阻率分布为
+\[
+  \rho = \rho_0 \left| \sin \frac{2\pi x}{L} \right|
+\]
+设电阻器两端面之间所加电压为 $U$．试求：
+\begin{enumerate}
+  \item 电阻器的电阻 $R$；
+  \item 电阻器中体电荷密度 $\rho_e$ 的分布及 $\rho_e > 0$ 的区域（体电荷密度 $\rho_e$ 与电阻率 $\rho$ 请勿混淆）；
+  \item 电阻器中 $x = L/2$ 处的面电荷密度 $\sigma_e$．
+\end{enumerate}
+\begin{center}
+\begin{tikzpicture}[scale=1.0, >=Stealth]
+  \draw[->] (-0.8,0) -- (5.0,0) node[right] {$x$};
+  \draw[thick] (0,-0.6) -- (3.8,-0.6);
+  \draw[thick] (0,0.6) -- (3.8,0.6);
+  \draw[thick] (0,0) ellipse (0.25 and 0.6);
+  \draw[thick] (3.8,-0.6) arc (-90:90:0.25 and 0.6);
+  \draw[dashed] (3.8,0.6) arc (90:270:0.25 and 0.6);
+  \node[below] at (0,-0.65) {$O$};
+  \node[below] at (3.8,-0.65) {$L$};
+  \draw[thick, ->] (-0.8,0.25) -- (-0.25,0.25);
+  \draw[thick, ->] (-0.8,-0.25) -- (-0.25,-0.25);
+  \node[left] at (-0.8,0.25) {$I$};
+  \draw[thick, ->] (4.05,0.25) -- (4.6,0.25);
+  \draw[thick, ->] (4.05,-0.25) -- (4.6,-0.25);
+  \node[right] at (4.6,0.25) {$I$};
+\end{tikzpicture}\\[2pt]
+\textit{电试（四）图1.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 45 ---
+【题2】内部连通，有 $N$ 个外接端的电阻网络称为 $N$ 端网络．把没有内节点，每两个外接点之间有一个电阻的 $N$ 端网络，称为 $N$ 端标准网络或 $N$ 端完全网络．把有内节点的 $N$ 端网络称为 $N$ 端非完全网络．
+可以证明，任何一个 $N$ 端非完全网络，无论所包含的内节点是有限的还是无限的，均可等效变换成一个相应的 $N$ 端完全网络．
+\begin{enumerate}
+  \item 试画出四端完全网络．试画出一个由8个电阻（其间并无串并联关系）组成的、含有一个内节点的四端非完全网络．
+  \item 用电阻丝连成的三端非完全网络如电试（四）图2.1所示，其中每一小段电阻丝的电阻均为 $R$，$A$、$B$、$C$ 是三个外接点．试把这个三端非完全网络等效变换为三端完全网络，并求出后者的各电阻．
+  \item 用单位长度电阻为 $r$ 的电阻丝连成的网络如电试（四）图2.2所示，其中两个大三角形的边长均为 $a$，从左侧大三角形三边中点开始无限内接小三角形．试求 $A$ 点和 $B$ 点之间的等效电阻 $R_{AB}$．
+\end{enumerate}
+\begin{center}
+\begin{minipage}[b]{0.44\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.9]
+  % Equilateral triangle divided into 4 smaller triangles
+  \coordinate (A) at (0,2.2);
+  \coordinate (B) at (-1.3,0);
+  \coordinate (C) at (1.3,0);
+  \coordinate (M1) at ($(A)!0.5!(B)$);
+  \coordinate (M2) at ($(A)!0.5!(C)$);
+  \coordinate (M3) at ($(B)!0.5!(C)$);
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+  \draw[thick] (M1) -- (M2) -- (M3) -- cycle;
+  \fill (A) circle (1.5pt) node[above] {$A$};
+  \fill (B) circle (1.5pt) node[below left] {$B$};
+  \fill (C) circle (1.5pt) node[below right] {$C$};
+\end{tikzpicture}\\[2pt]
+\textit{电试（四）图2.1}
+\end{minipage}
+\hfill
+\begin{minipage}[b]{0.50\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.9]
+  % Two large triangles sharing a vertex? Wait: left triangle with nested triangles, right triangle sharing vertex C?
+  \coordinate (A) at (-2.4,0);
+  \coordinate (C) at (0,0);
+  \coordinate (T1) at (-1.2,2.08);
+  \coordinate (B) at (2.4,0);
+  \coordinate (T2) at (1.2,2.08);
+  \draw[thick] (A) -- (C) -- (T1) -- cycle;
+  \draw[thick] (C) -- (B) -- (T2) -- cycle;
+  % nested triangles inside left triangle
+  \coordinate (P1) at ($(A)!0.5!(C)$);
+  \coordinate (P2) at ($(A)!0.5!(T1)$);
+  \coordinate (P3) at ($(C)!0.5!(T1)$);
+  \draw[thick] (P1) -- (P2) -- (P3) -- cycle;
+  \coordinate (Q1) at ($(P1)!0.5!(P2)$);
+  \coordinate (Q2) at ($(P1)!0.5!(P3)$);
+  \coordinate (Q3) at ($(P2)!0.5!(P3)$);
+  \draw[thick] (Q1) -- (Q2) -- (Q3) -- cycle;
+  \coordinate (S1) at ($(Q1)!0.5!(Q2)$);
+  \coordinate (S2) at ($(Q1)!0.5!(Q3)$);
+  \coordinate (S3) at ($(Q2)!0.5!(Q3)$);
+  \draw[thick] (S1) -- (S2) -- (S3) -- cycle;
+  \fill (A) circle (1.5pt) node[below left] {$A$};
+  \fill (B) circle (1.5pt) node[below right] {$B$};
+  \node[below] at (-1.2,0) {$a$};
+  \node[below] at (1.2,0) {$a$};
+\end{tikzpicture}\\[2pt]
+\textit{电试（四）图2.2}
+\end{minipage}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 46 ---
+【题3】交流电路如电试（四）图3.1所示．
+\begin{enumerate}
+  \item 设电源电动势为
+  \[
+    \mathscr{E} = \mathscr{E}_0 \sin^2 \omega t
+  \]
+  且
+  \[
+    \omega L = \frac{1}{\omega C} = R
+  \]
+  试用矢量图解法求 $i(t)$．
+  \item 设电源电动势可普遍地表示为
+  \[
+    \mathscr{E} = \mathscr{E}_0 + \sum_i \mathscr{E}_{i0} \cos(\omega_i t + \varphi_i)
+  \]
+  其中 $\mathscr{E}_0, \mathscr{E}_{i0}, \omega_i, \varphi_i$ 均为常量，且
+  \[
+    R = \sqrt{\frac{L}{C}}
+  \]
+  试用复数法求 $i(t)$．
+\end{enumerate}
+\begin{center}
+\begin{tikzpicture}[scale=1.0, >=Stealth]
+  % Left source E, then top/bottom rails with two parallel branches: (R, L) and (R, C)
+  \draw[thick] (0,0) -- (0,2.2) -- (4.2,2.2);
+  \draw[thick] (0,0) -- (4.2,0);
+  \draw[fill=white, thick] (0,1.1) circle (0.28);
+  \draw[->] (0,0.88) -- (0,1.32);
+  \node[left] at (-0.3,1.1) {$\mathscr{E}$};
+  \draw[thick, ->] (0.5,2.2) -- (1.0,2.2) node[above] {$i$};
+  % Branch 1: R and L at x=2.2
+  \draw[thick] (2.2,2.2) -- (2.2,1.85);
+  \draw[fill=white, thick] (2.08,1.3) rectangle (2.32,1.85);
+  \node[left] at (2.05,1.58) {$R$};
+  \draw[thick] (2.2,1.3) -- (2.2,1.05);
+  \draw[thick, decorate, decoration={coil, aspect=0.5, segment length=2.4mm, amplitude=1.2mm}] (2.2,1.05) -- (2.2,0.3);
+  \node[left] at (2.05,0.68) {$L$};
+  \draw[thick] (2.2,0.3) -- (2.2,0);
+  % Branch 2: R and C at x=4.2
+  \draw[thick] (4.2,2.2) -- (4.2,1.85);
+  \draw[fill=white, thick] (4.08,1.3) rectangle (4.32,1.85);
+  \node[right] at (4.35,1.58) {$R$};
+  \draw[thick] (4.2,1.3) -- (4.2,0.85);
+  \draw[thick] (3.95,0.85) -- (4.45,0.85);
+  \draw[thick] (3.95,0.68) -- (4.45,0.68);
+  \node[right] at (4.48,0.76) {$C$};
+  \draw[thick] (4.2,0.68) -- (4.2,0);
+\end{tikzpicture}\\[2pt]
+\textit{电试（四）图3.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 47 ---
+【题4】交流电路两端网络如电试（四）图4.1所示，设交流电角频率为 $\omega$．试求 $A$ 和 $B$ 两端之间的等效复阻抗 $\tilde{Z}_{AB}$．再设 $\omega L = \frac{1}{\omega C} = R$．试求 $Z_{AB}$（用 $R$ 表示）及此两端网络的功率因数 $\cos\varphi$．
+\begin{center}
+\begin{tikzpicture}[scale=1.0]
+  % 3 vertical columns of R? Actually 4 vertical R's at x=0, 1.8, 3.6, 5.4;
+  % top and bottom rails: C, L, C on top; C, L, C on bottom
+  \draw[thick] (0,0) -- (0,2.4) -- (5.4,2.4) -- (5.4,0) -- cycle;
+  \draw[thick] (1.8,0) -- (1.8,2.4);
+  \draw[thick] (3.6,0) -- (3.6,2.4);
+  % Vertical resistors
+  \foreach \x in {0, 1.8, 3.6, 5.4} {
+    \draw[fill=white, thick] (\x-0.12,0.9) rectangle (\x+0.12,1.5);
+    \node[right] at (\x+0.14,1.2) {$R$};
+  }
+  % Top & bottom C (left: 0.9, right: 4.5)
+  \foreach \y in {0, 2.4} {
+    \foreach \x in {0.9, 4.5} {
+      \fill[white] (\x-0.08,\y-0.25) rectangle (\x+0.08,\y+0.25);
+      \draw[thick] (\x-0.08,\y-0.25) -- (\x-0.08,\y+0.25);
+      \draw[thick] (\x+0.08,\y-0.25) -- (\x+0.08,\y+0.25);
+    }
+    % Middle L
+    \fill[white] (2.25,\y-0.2) rectangle (3.15,\y+0.2);
+    \draw[thick, decorate, decoration={coil, aspect=0.5, segment length=2.2mm, amplitude=1.2mm}] (2.25,\y) -- (3.15,\y);
+  }
+  \node[above] at (0.9,2.65) {$C$};
+  \node[above] at (2.7,2.6) {$L$};
+  \node[above] at (4.5,2.65) {$C$};
+  \node[below] at (0.9,-0.25) {$C$};
+  \node[below] at (2.7,-0.2) {$L$};
+  \node[below] at (4.5,-0.25) {$C$};
+  \node[below left] at (0,0) {$A$};
+  \node[below right] at (5.4,0) {$B$};
+\end{tikzpicture}\\[2pt]
+\textit{电试（四）图4.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 48 ---
+【题5】长方体导体块如电试（四）图5.1所示，从 $t = 0$ 开始，外加与导体左右侧面垂直的交变匀强电场 $\boldsymbol{E} = \boldsymbol{E}_0 \cos\omega t$，其中常矢量 $\boldsymbol{E}_0$ 的方向已在电试（四）图5.1中标明．设导体的电导率
+\[
+  \sigma = \alpha \varepsilon_0 \omega
+\]
+其中：$\alpha$ 是无量纲的常量．忽略边缘效应（即在需要时可把导体块的侧面视为无穷大平面）．
+\begin{enumerate}
+  \item 以 $\boldsymbol{E}_0$ 的方向为基准方向，引入导体块中的电流密度 $j$，试求 $t > 0$ 的 $j(t)$ 关系．
+  \item 导体块左右侧面的大小实际上是有限的，导体块中的电流强度 $i$ 也是有限的．把外电场 $\boldsymbol{E}$ 从导体块左侧面到右侧面的电势降表示为 $u$．试求电流达到稳定后，$i$ 超前 $u$ 的相位 $\varphi$（用 $\tan\varphi$ 表示）．
+  \item 设导体块左、右侧面的面积均为 $S$，其间的间距为 $l$．另取如电试（四）图5.2所示的并联电路，若当外加电压为第2问中的 $u$，电试（四）图5.2电路中的总电流刚好是第2问中的 $i$．试求电试（四）图5.2电路中的 $R$ 和 $C$．又，若电试（四）图5.2电路中的电容器是平行板介质电容器，极板面积也为 $S$，两板间距（亦即其中介质的厚度）也为 $l$．试求该介质的相对介电常量 $\varepsilon_r$，并判断该电容器能否制作．
+\end{enumerate}
+\begin{center}
+\begin{minipage}[b]{0.42\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick] (0,0) rectangle (1.6,2.2);
+  \node[align=center] at (0.8,1.1) {导\\体\\块};
+  \draw[thick, ->] (0.2,-0.45) -- (1.4,-0.45) node[midway, below] {$\boldsymbol{E}_0$};
+\end{tikzpicture}\\[2pt]
+\textit{电试（四）图5.1}
+\end{minipage}
+\hfill
+\begin{minipage}[b]{0.50\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick] (0,0) -- (0,1.3) -- (0.7,1.3);
+  \draw[thick] (0.7,1.3) -- (0.7,1.8) -- (2.3,1.8) -- (2.3,1.3) -- (3.0,1.3) -- (3.0,0);
+  \draw[thick] (0.7,1.3) -- (0.7,0.8) -- (1.42,0.8);
+  \draw[thick] (1.58,0.8) -- (2.3,0.8) -- (2.3,1.3);
+  % R on top
+  \draw[fill=white, thick] (1.2,1.68) rectangle (1.8,1.92);
+  \node[above] at (1.5,1.95) {$R$};
+  % C on bottom
+  \draw[thick] (1.42,0.58) -- (1.42,1.02);
+  \draw[thick] (1.58,0.58) -- (1.58,1.02);
+  \node[below] at (1.5,0.55) {$C$};
+  % Terminals and arrows
+  \draw[fill=white, thick] (0,0) circle (2pt);
+  \draw[fill=white, thick] (3.0,0) circle (2pt);
+  \draw[<->] (0.1,0) -- (2.9,0) node[midway, fill=white, inner sep=1pt] {$u$};
+  \draw[->] (0,0.4) -- (0,0.8);
+  \node[left] at (0,0.6) {$i$};
+  \draw[->] (3.0,0.8) -- (3.0,0.4);
+  \node[right] at (3.0,0.6) {$i$};
+\end{tikzpicture}\\[2pt]
+\textit{电试（四）图5.2}
+\end{minipage}
+\end{center}
+\vfill
+\newpage

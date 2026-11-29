@@ -1,0 +1,149 @@
+% 电磁学试题（二） (PDF printed pages 32-37)
+
+% --- Page 32 ---
+【题1】如电试（二）图1.1所示，电荷线密度为 $\lambda\ (\lambda > 0)$，半径为 $R$ 的均匀带电圆环，固定在光滑的水平绝缘桌面上．质量为 $m$、电量为 $q\ (q > 0)$ 的光滑小球静止地放在桌面上与圆环中心 $O$ 点非常接近的位置处．设圆环上电荷的分布不受小球电荷的影响．试判断小球尔后的运动是否为振动？若为振动，设小球初始位置与 $O$ 点的距离 $r_0 \ll R$．试用适当的近似方法，估算小球的振动周期 $T$．
+\begin{center}
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick] (0,0) circle (1.8);
+  \fill (0,0) circle (1.5pt) node[below left] {$O$};
+  \draw[->] (0,0) -- (140:1.8) node[midway, above right] {$R$};
+  \fill (0.35,0.22) circle (2.2pt);
+  \node[right] at (0.4,0.22) {$q, m$};
+  \node at (-1.5,1.4) {$\lambda$};
+\end{tikzpicture}\\[2pt]
+\textit{电试（二）图1.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 33 ---
+【题2】试应用毕奥-萨伐尔定律，求解以下两题．
+\begin{enumerate}
+  \item 椭圆形闭合导线的椭圆方程为
+  \[
+    \frac{x^2}{A^2} + \frac{y^2}{B^2} = 1, \quad A > B
+  \]
+  其中 $A$ 和 $B$ 均为已知量．设导线中通以稳恒电流 $I$，试求椭圆焦点处磁感强度 $B_1$ 的大小．
+  \item 在 $x > 0$ 区域有一条无限双曲线形导线，其双曲线方程为
+  \[
+    \frac{x^2}{A^2} - \frac{y^2}{B^2} = 1
+  \]
+  其中：$A$ 和 $B$ 均为已知量．设导线中通以稳恒电流 $I$，试求双曲线内焦点（即在 $x > 0$ 区域中的焦点）处磁感强度 $B_2$ 的大小．
+\end{enumerate}
+\vfill
+\newpage
+
+% --- Page 34 ---
+【题3】试讨论带电质点在洛伦兹力的辅助作用下，贴着竖直平面内固定光滑圆环外周做持续圆运动的可能性．如电试（二）图3.1所示，在竖直平面内有一个半径为 $R$ 的固定光滑绝缘圆环，在空间有垂直环面的水平方向的匀强磁场 $B$．质量为 $m$、电量为 $Q\ (Q > 0)$ 的质点，开始时在圆环最高点 $A$（在圆环外）并具有沿水平方向向左的速度 $v_0$．引入两个无量纲的非零正参数 $\lambda$ 和 $\mu$，分别定义为
+\[
+  \lambda = \frac{v_0^2}{Rg}, \qquad \mu = \frac{Q^2 B^2 R}{m^2 g}
+\]
+其中：$g$ 是重力加速度．
+\begin{enumerate}
+  \item 假设质点能够沿着圆环外周从最高的 $A$ 点到达最低的 $B$ 点，为了使质点尔后刚好能够继续做圆周运动而不离开圆环，试问 $\mu$ 与 $\lambda$ 之间应满足什么关系？
+  \item 对于上述 $\mu \sim \lambda$ 关系，试证明无论 $\lambda$ 取何值（注意 $\lambda > 0$），质点在 $A$ 处必能贴着圆环做圆周运动，且在 $A$ 处质点对圆环的正压力 $N > 0$．
+  \item 对于上述 $\mu \sim \lambda$ 关系，为使质点在电试（二）图3.1中 $\pi > \theta > 0$ 位置对圆环的正压力均满足 $N > 0$，即为了使质点必能贴着圆环的左半圆周运动，试求 $\lambda$ 的全部可取值．
+  \item 对于上述 $\mu \sim \lambda$ 关系，试给出质点必能贴着全部圆环做持续圆周运动的条件．
+\end{enumerate}
+\begin{center}
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick] (0,0) circle (1.6);
+  \fill (0,0) circle (1.5pt) node[below right] {$O$};
+  % A and B points
+  \fill (0,1.6) circle (2pt) node[below] {$A$};
+  \fill (0,-1.6) circle (2pt) node[above] {$B$};
+  % v0 at A
+  \draw[thick, ->] (0,1.6) -- (-1.1,1.6) node[above] {$v_0$};
+  % theta angle
+  \draw[dashed] (0,1.6) -- (0,-1.6);
+  \coordinate (P) at (135:1.6);
+  \draw (0,0) -- (P);
+  \fill (P) circle (2.2pt);
+  \draw[->] (0,0.48) arc (90:135:0.48);
+  \node at (-0.18,0.68) {$\theta$};
+  % B field crosses
+  \foreach \x/\y in {-2.1/1.5, 2.1/1.5, -2.1/-1.4, 2.1/-1.4} {
+    \draw (\x,\y) circle (0.14);
+    \draw (\x-0.1,\y-0.1) -- (\x+0.1,\y+0.1);
+    \draw (\x-0.1,\y+0.1) -- (\x+0.1,\y-0.1);
+  }
+  \node[right] at (2.28,1.5) {$B$};
+\end{tikzpicture}\\[2pt]
+\textit{电试（二）图3.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 36 ---
+【题4】如电试（二）图4.1所示，平面 $\Sigma_1$ 与平面 $\Sigma_2$ 相交于直线 $MN$，两平面之间的夹角为 $\varphi = 45^\circ$，在周围空间有如电试（二）图4.1所示的匀强磁场 $B$，其方向与平面 $\Sigma_1$ 平行且与直线 $MN$ 垂直．在平面 $\Sigma_2$ 上有一长方形网络，它是由7根长度均为 $l$ 的不同材料电阻丝连接而成的，网络的 $ab$ 边与直线 $MN$ 平行，设各段的电阻依次为 $R_{ab} = R_{fc} = R_{ed} = R$，$R_{af} = R_{bc} = 2R$，$R_{fe} = R_{cd} = 4R$，且电流 $I$ 从 $a$ 点流入，从 $d$ 点流出．试求电流网络 $abcdef$ 所受磁场安培力的大小 $F$．
+\begin{center}
+\begin{tikzpicture}[scale=1.0, >=Stealth]
+  % Plane Sigma_1 (horizontal-ish parallelogram)
+  \draw[thick] (0,0) -- (4.5,0) -- (5.8,1.4) -- (1.3,1.4) -- cycle;
+  \node at (0.85,1.1) {$\Sigma_1$};
+  % Line MN
+  \node[below left] at (0,0) {$M$};
+  \node[below right] at (4.5,0) {$N$};
+  % Plane Sigma_2 (tilted upward from MN)
+  \draw[thick] (0,0) -- (1.8,3.2) -- (6.3,3.2) -- (4.5,0);
+  \node at (2.2,2.9) {$\Sigma_2$};
+  % Angle phi
+  \draw[->] (4.5,0) ++(0.45,0) arc (0:60:0.45);
+  \node at (5.15,0.35) {$\varphi$};
+  % Magnetic field B parallel to Sigma_1, perp to MN
+  \foreach \x in {1.5, 2.3, 3.1, 3.9} {
+    \draw[->] (\x,0.3) -- (\x+0.7,1.0);
+  }
+  \node[right] at (4.65,0.85) {$B$};
+  % Resistor network abcdef on Sigma_2
+  \coordinate (a) at (1.5,0.7);
+  \coordinate (b) at (4.3,0.7);
+  \coordinate (f) at (2.1,1.7);
+  \coordinate (c) at (4.9,1.7);
+  \coordinate (e) at (2.7,2.7);
+  \coordinate (d) at (5.5,2.7);
+  \draw[thick] (a) -- (b) -- (c) -- (d) -- (e) -- (f) -- cycle;
+  \draw[thick] (f) -- (c);
+  \draw[thick, ->] (0.8,0.7) -- (a) node[midway, above] {$I$};
+  \draw[thick, ->] (d) -- (6.2,2.7) node[midway, above] {$I$};
+  \node[below] at (a) {$a$};
+  \node[below] at (b) {$b$};
+  \node[right] at (c) {$c$};
+  \node[above] at (d) {$d$};
+  \node[above] at (e) {$e$};
+  \node[left] at (f) {$f$};
+\end{tikzpicture}\\[2pt]
+\textit{电试（二）图4.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 37 ---
+【题5】如电试（二）图5.1所示，半径为 $R$ 的光滑绝缘圆环固定在水平面上，环所在的与水平面垂直的长直圆柱体空间内有均匀磁场，圆柱体空间外无磁场．磁感应强度 $B$ 的基准方向竖直向下．在圆环内有一根质量为 $m$、电量为 $Q\ (Q > 0)$ 且都均匀分布的绝缘刚性细杆 $ab$，杆中心与圆环中心的距离为 $R/2$，杆两端被约束在环壁上可绕环做无摩擦的运动．设 $t = 0$ 时，杆静止，尔后，因磁场 $B$ 的大小按 $B = B_0 \sin\omega_0 t$ 变化，杆在环内先逆时针转过 $2\pi$ 角，再顺时针转回 $2\pi$ 角，并如此不断交替．设杆的运动并不改变杆上电荷的均匀分布．
+\begin{enumerate}
+  \item 试确定 $\omega_0$ 与 $m$，$Q$，$B_0$ 之间的关系；
+  \item 试确定杆通过其 $a$ 和 $b$ 两端对环所施作用力 $N_a$ 和 $N_b$ 随时间 $t$ 的变化规律．
+\end{enumerate}
+\begin{center}
+\begin{tikzpicture}[scale=1.0, >=Stealth]
+  \draw[thick] (0,0) circle (1.7);
+  \fill (0,0) circle (1.5pt) node[below] {$O$};
+  % Rod ab at distance R/2 above O (y = 0.85, x = +- sqrt(1.7^2 - 0.85^2) = +- 1.472)
+  \draw[very thick] (-1.472,0.85) -- (1.472,0.85);
+  \node[left] at (-1.52,0.85) {$a$};
+  \node[right] at (1.52,0.85) {$b$};
+  \draw[dashed] (0,0) -- (0,0.85);
+  \draw[dashed] (0,0) -- (1.472,0.85) node[midway, below right] {$R$};
+  \node[left] at (0,0.42) {$\frac{R}{2}$};
+  % B field crosses
+  \foreach \x/\y in {-0.8/-0.7, 0.8/-0.7, 0/-1.15, -0.75/0.25, 0.75/0.25} {
+    \draw (\x,\y) circle (0.12);
+    \draw (\x-0.08,\y-0.08) -- (\x+0.08,\y+0.08);
+    \draw (\x-0.08,\y+0.08) -- (\x+0.08,\y-0.08);
+  }
+  \node[right] at (0.95,-0.7) {$B$};
+\end{tikzpicture}\\[2pt]
+\textit{电试（二）图5.1}
+\end{center}
+\vfill
+\newpage

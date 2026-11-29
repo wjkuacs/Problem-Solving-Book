@@ -1,0 +1,168 @@
+% 近代物理试题 (PDF printed pages 56-62)
+
+% --- Page 56 ---
+【题1】气体分子因热运动而会有热辐射，其逆过程则是对辐射的吸收．假设热辐射的某一谱线的频率为 $\nu_0$，相应的波长为 $\lambda_0 = c/\nu_0$，由于作为辐射源的分子处于热运动状态，对于观察者就会有相应的多普勒频移，这将使 $\lambda_0$ 谱线展宽．分子间的热运动碰撞使得每一个分子的辐射均为间断的，据海森堡测不准原理，辐射的能量有不确定性，这也会使谱线展宽．
+\begin{enumerate}
+  \item 设摩尔质量为 $\mu$ 的理想气体处于温度为 $T$ 的热平衡态，对于中心频率为 $\nu_0$ 的谱线，试导出由于多普勒展宽引起的频率分布函数 $F(\nu)$．
+  \item 在一容器中盛有氩气，温度为 $200\ ^\circ\text{C}$，压强为 $10\text{ mmHg}$．容器内有一小块钠，使氩气中有少量的钠蒸气，实验观察从钨灯发出的光通过容器后的波长为 $589.6\text{ nm}$ 的吸收谱线，已知钠的原子量为 $23$，钠原子直径约为 $0.1\text{ nm}$．
+  \begin{enumerate}
+    \item[(a)] 取 $\nu_0$ 两侧 $F(\nu) = F(\nu_0)/\sqrt{2}$ 的频率间隔 $\Delta\nu$ 为多普勒效应的频率展宽范围，试计算吸收谱线 $\Delta\nu$ 对应的波长展宽；
+    \item[(b)] 试估算吸收谱线波长的碰撞展宽．
+  \end{enumerate}
+\end{enumerate}
+\vfill
+\newpage
+
+% --- Page 57 ---
+【题2】核反应产生的低能中子，可用来检验重力引起的物质波的干涉．实验装置如近试图2.1所示．从同一块单晶片上切下的三块单晶片 $C$，$BE$，$D$ 平行地放置在平面 $S$ 中，平面 $S$ 与水平面 $S_0$ 的夹角为 $\varphi$，$|\varphi| \le 90^\circ$，从 $S_0$ 到 $S$ 逆时针旋转时 $\varphi$ 取正，顺时针旋转时 $\varphi$ 取负．低能中子束从 $A$ 射到 $B$，一束反射，经 $BCE$ 路径射向 $F$，另一束透射，经 $BDE$ 路径射向 $F$．其中 $BC$、$CE$、$BD$ 和 $DE$ 段的长度均为 $l$，$BE$ 与 $BC$ 之间的夹角为 $\theta$，因此 $BE$ 与 $BD$ 之间的夹角也为 $\theta$．实验装置可绕 $BD$ 转动，使 $\varphi$ 值可调．当 $\varphi \neq 0$ 时，两束中子所受重力的影响不对称，在 $E$ 点相遇后会发生中子波的干涉，这种干涉可被 $F$ 处的中子计数器测出．实验中，$l$ 取得较短，使中子重力势能的变化远小于中子的动能．
+\begin{enumerate}
+  \item 试证明：两束中子波在 $E$ 点的相位差 $\delta$ 可表示为
+  \[
+    \delta = q \sin\varphi
+  \]
+  其中
+  \[
+    q = k \lambda l^2 \sin 2\theta
+  \]
+  式中：$\lambda$ 为入射中子的波长；$k$ 为常量．证明过程中应确定常量 $k$ 与哪些因素有关．
+  \item 设入射中子的动能为 $3.9\times 10^{-2}\text{ eV}$，设实验装置中的 $l = 4\text{ cm}$，$\theta = 22.5^\circ$．试问：在 $\varphi$ 从 $-90^\circ$ 转到 $90^\circ$ 的全过程中，在 $F$ 处的中子计数器的读数出现多少次极大？
+
+  已知中子静止质量 $m = 939\text{ MeV}/c^2$，$\hbar c = 1.97\times 10^{-11}\text{ MeV}\cdot\text{cm}$．
+\end{enumerate}
+\begin{center}
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  % Plane S (tilted) and S0 (horizontal-ish behind)
+  \draw[thick] (0,0) -- (5.0,0) -- (6.2,2.8) -- (1.2,2.8) -- cycle;
+  \node[below left] at (5.9,2.5) {$S$};
+  % Plane S0
+  \draw[thick] (5.0,0) -- (6.8,2.1) -- (5.9,2.1);
+  \draw[dashed] (5.9,2.1) -- (1.8,2.1) -- (0,0);
+  \node[below right] at (6.2,2.0) {$S_0$};
+  \draw (5.0,0) ++(40:0.65) arc (40:67:0.65);
+  \node[right] at (5.45,0.6) {$\varphi$};
+  % Path ABCDEF
+  \coordinate (A) at (0.3,0.2);
+  \coordinate (B) at (1.3,0.2);
+  \coordinate (C) at (2.0,1.9);
+  \coordinate (D) at (3.7,0.2);
+  \coordinate (E) at (4.4,1.9);
+  \coordinate (F) at (4.9,1.9);
+  \draw[thick, ->] (A) -- (B);
+  \draw[thick] (B) -- (C) -- (E) -- (D) -- (B);
+  \draw[thick, ->] (B) -- (E);
+  \draw[thick, ->] (E) -- (F);
+  % Crystal slabs C, BE, D
+  \draw[thick, pattern=north east lines] (1.65,1.8) -- (2.35,2.1) -- (2.42,2.0) -- (1.72,1.7) -- cycle;
+  \draw[thick, pattern=north east lines] (1.35,0.12) -- (4.35,1.82) -- (4.28,1.92) -- (1.28,0.22) -- cycle;
+  \draw[thick, pattern=north east lines] (3.35,0.05) -- (4.05,0.35) -- (4.12,0.25) -- (3.42,-0.05) -- cycle;
+  % Labels
+  \node[below] at (A) {$A$};
+  \node[below] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \node[below] at (D) {$D$};
+  \node[above] at (E) {$E$};
+  \node[right] at (F) {$F$};
+  \node[left] at (1.65,1.05) {$l$};
+  \node[above] at (3.1,1.95) {$l$};
+  \node[below] at (2.5,0.2) {$l$};
+  \node[right] at (4.05,1.05) {$l$};
+  \draw (B) ++(0:0.45) arc (0:29:0.45);
+  \node at (1.95,0.36) {\scriptsize $\theta$};
+  \draw (B) ++(29:0.45) arc (29:68:0.45);
+  \node at (1.7,0.68) {\scriptsize $\theta$};
+\end{tikzpicture}\\[2pt]
+\textit{近试图2.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 59 ---
+【题3】$\text{Pb}$ 原子核内有 $82$ 个质子，核半径为 $7.1\text{ fm}$（费米），$1\text{ fm} = 10^{-6}\text{ nm}$．$\text{Pb}$ 原子核与 $81$ 个电子及 $1$ 个 $\mu^-$ 子构成的原子称为 $\text{Pb}$ 的 $\mu$ 介子原子．假设所有电子均在原子核外，$\mu^-$ 的基态轨道在第一激发态轨道之内，第一激发态轨道在所有电子轨道之内，但在原子核外．实验上测得 $\mu^-$ 子从第一激发态跃迁到基态所发出的光子能量为 $6.0\text{ MeV}$．试估算 $\mu^-$ 子的基态轨道半径．
+已知 $\mu^-$ 子的质量为电子的 $207$ 倍，所带电荷与电子电荷相同．
+\vfill
+\newpage
+
+% --- Page 60 ---
+【题4】参考系 $S'$ 相对惯性系 $S$ 按近试图4.1所示方向以 $v$ 匀速运动．两根细长的直尺 $A'B'$ 和 $AB$ 的静止长度相同，它们分别按图中所示的方式静置于 $S'$ 系和 $S$ 系中，且设两尺在垂直于长度方向上的间距可略．静止在 $A'$ 和 $B'$ 上的两个钟的计时率已按相对论的要求调好，静止在 $A$ 和 $B$ 上的两个钟的计时率也已按相对论的要求调好，但这四个钟的零点却是按下述方式确定的：当 $A'$ 钟与 $A$ 钟相遇时，两钟均调到零点；当 $B'$ 钟与 $B$ 钟相遇时，两钟均调到零点．
+设 $A'$ 与 $A$ 相遇时，$A'$ 发出光信号．已知 $B'$ 接收到该信号时，$B'$ 钟的读数为 $1$ 个时间单位．
+\begin{enumerate}
+  \item 试问 $B$ 接收到该信号时，$B$ 钟的读数为多少个时间单位？
+  \item 若 $B'$ 接收到信号后，立即发出应答光信号．试问：(a) $A'$ 接收到该应答信号时，$A'$ 钟的读数为多少时间单位？(b) $A$ 接收到该应答信号时，$A$ 钟的读数为多少时间单位？
+\end{enumerate}
+注意：引入 $\beta = v/c$，其中 $c$ 为真空中的光速，全部答案均请用 $\beta$ 表述．
+\begin{center}
+\begin{tikzpicture}[scale=1.0, >=Stealth]
+  % S' frame (top)
+  \draw[thick, ->] (-0.8,1.5) -- (5.2,1.5) node[right] {$x'$};
+  \draw[thick, fill=white] (0.5,1.43) rectangle (3.5,1.57);
+  \node[above left] at (0.5,1.55) {$A'$};
+  \node[above] at (2.0,1.58) {$S'$};
+  \node[above right] at (3.5,1.55) {$B'$};
+  \draw[thick, ->] (3.0,2.1) -- (4.0,2.1) node[midway, above] {$v$};
+  % S frame (bottom)
+  \draw[thick, ->] (-0.8,0) -- (5.2,0) node[right] {$x$};
+  \draw[thick, fill=white] (0.5,-0.07) rectangle (3.5,0.07);
+  \node[below left] at (0.5,-0.05) {$A$};
+  \node[below] at (2.0,-0.08) {$S$};
+  \node[below right] at (3.5,-0.05) {$B$};
+\end{tikzpicture}\\[2pt]
+\textit{近试图4.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 61 ---
+【题5】如近试图5.1所示，在一次粒子碰撞实验中，观察到一个低速 $k^-$ 介子与一个静止质子 $p$ 发生相互作用，生成一个 $\pi^+$ 介子和一个未知的 $x$ 粒子，在匀强磁场 $B$ 中 $\pi^+$ 介子和 $x$ 粒子的径迹已在图中画出．已知磁场的磁感应强度大小为 $B = 1.70\text{ Wb/m}^2$，测得 $\pi^+$ 介子径迹的曲率半径为 $R_1 = 34.0\text{ cm}$．
+\begin{enumerate}
+  \item 试确定 $x$ 粒子径迹的曲率半径 $R_2$；
+  \item 请参考近试表5.1确定 $x$ 为何种粒子．
+\end{enumerate}
+\begin{center}
+\begin{tikzpicture}[scale=0.82, >=Stealth]
+  % Magnetic field crosses
+  \foreach \x/\y in {-2.5/1.2, 2.5/1.2, -2.5/-0.8, 2.5/-0.8} {
+    \draw (\x,\y) circle (0.12);
+    \draw (\x-0.08,\y-0.08) -- (\x+0.08,\y+0.08);
+    \draw (\x-0.08,\y+0.08) -- (\x+0.08,\y-0.08);
+  }
+  \node[right] at (-2.35,-0.8) {$B$};
+  % Collision point
+  \fill (0,1.05) circle (1.8pt) node[right] {$k^-$};
+  \fill (0,0.75) circle (1.8pt) node[below] {$p$};
+  % Tracks
+  \draw[thick, ->] (-0.2,0.9) .. controls (-1.4,0.85) and (-2.4,0.45) .. (-3.2,-0.15);
+  \fill (-2.85,0.08) circle (1.5pt);
+  \node[below right] at (-2.85,0.08) {$\pi^+$};
+  \draw[thick, ->] (0.2,0.9) .. controls (1.4,0.85) and (2.4,0.45) .. (3.2,-0.15);
+  \fill (2.85,0.08) circle (1.5pt);
+  \node[below left] at (2.85,0.08) {$x$};
+\end{tikzpicture}\\[1pt]
+\textit{近试图5.1}
+\end{center}
+\begin{center}
+\small
+\textit{近试表5.1}\\[2pt]
+\renewcommand{\arraystretch}{1.05}
+\begin{tabular}{c|c|c|c}
+\hline
+粒子名称 & 符号 & 静质量 / $\text{MeV}^*$ & 电荷 ($e$) \\
+\hline
+正电子，电子 & $\mathrm{e}^+, \mathrm{e}^-$ & $0.511$ & $\pm 1$ \\
+$\mu$ 子 & $\mu^+, \mu^-$ & $105.7$ & $\pm 1$ \\
+$\pi$ 介子 & $\pi^+, \pi^-$ & $139.6$ & $\pm 1$ \\
+$k$ 介子 & $k^+, k^-$ & $493.8$ & $\pm 1$ \\
+质子 & $\mathrm{p}$ & $938.3$ & $1$ \\
+中子 & $\mathrm{n}$ & $939.6$ & $0$ \\
+$\Lambda$ 粒子 & $\Lambda^0$ & $1115.4$ & $0$ \\
+正 $\Sigma$ 粒子 & $\Sigma^+$ & $1189.4$ & $1$ \\
+中性 $\Sigma$ 粒子 & $\Sigma^0$ & $1192.3$ & $0$ \\
+负 $\Sigma$ 粒子 & $\Sigma^-$ & $1197.2$ & $-1$ \\
+中性 $\Xi$ 粒子 & $\Xi^0$ & $1314.3$ & $0$ \\
+负 $\Xi$ 粒子 & $\Xi^-$ & $1320.8$ & $-1$ \\
+$\Omega$ 粒子 & $\Omega^-$ & $1675$ & $-1$ \\
+\hline
+\multicolumn{4}{l}{\footnotesize $*$ 此处静质量是指静能量 $m_0 c^2$．}
+\end{tabular}
+\end{center}
+\vfill
+\newpage

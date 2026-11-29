@@ -3,10 +3,20 @@
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图3-1-1.png}\\[2pt]
+\begin{tikzpicture}[scale=1.0]
+  \draw[thick] (-0.8,2.6) -- (0.8,2.6);
+  \foreach \x in {-0.7,-0.45,...,0.65} \draw (\x,2.6) -- (\x+0.15,2.78);
+  \draw[thick] (0,2.6) -- (0,2.3);
+  \draw[thick,decorate,decoration={coil,aspect=0.45,segment length=4pt,amplitude=4.5pt}] (0,2.3) -- (0,1.25);
+  \node[right] at (0.25,1.78) {$k$};
+  \draw[thick] (0,1.25) -- (0,0.95);
+  \draw[thick] (-0.35,0.4) rectangle (0.35,0.95);
+  \node at (0,0.675) {$m_1$};
+  \draw[thick] (0,0.4) -- (0,0);
+  \draw[thick] (-0.35,-0.55) rectangle (0.35,0);
+  \node at (0,-0.275) {$m_2$};
+\end{tikzpicture}\\[2pt]
 \textit{力图3-1-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -20,10 +30,27 @@
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图3-2-1.png}\\[2pt]
+\begin{tikzpicture}[scale=1.0]
+  \draw[thick] (0,1.3) -- (0,0) -- (4.2,0);
+  \foreach \y in {0.1,0.35,...,1.2} \draw (0,\y) -- (-0.16,\y+0.14);
+  \draw[thick] (0,0.35) -- (0.5,0.35);
+  \draw[thick,decorate,decoration={coil,aspect=0.45,segment length=4pt,amplitude=4pt}] (0.5,0.35) -- (1.95,0.35);
+  \node[above] at (1.22,0.55) {$k$};
+  \draw[thick] (1.95,0.35) -- (2.75,0.35);
+  \draw[thick,fill=white] (3.1,0.35) circle (0.35);
+  \node[above] at (3.1,0.75) {$m$};
+  \node[right] at (3.5,0.35) {$\mu$};
+  \foreach \x/\lbl in {1.75/$B$,2.4/$O$,3.1/$A$} {
+    \draw[thick] (\x,0) -- (\x,0.08);
+    \node[below] at (\x,-0.02) {\lbl};
+  }
+  \draw[thin] (1.75,-0.4) -- (1.75,-0.75);
+  \draw[thin] (2.4,-0.4) -- (2.4,-0.75);
+  \draw[thin] (3.1,-0.4) -- (3.1,-0.75);
+  \draw[<->,>=Stealth,thin] (1.75,-0.58) -- (2.4,-0.58) node[midway,above] {$l_1$};
+  \draw[<->,>=Stealth,thin] (2.4,-0.58) -- (3.1,-0.58) node[midway,above] {$l_0$};
+\end{tikzpicture}\\[2pt]
 \textit{力图3-2-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -32,10 +59,31 @@
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图3-3-1.png}\\[2pt]
+\begin{tikzpicture}[scale=1.0]
+  \draw[thick] (-0.8,0) -- (3.8,0);
+  \draw[thick] (-0.4,2.1) -- (3.25,0);
+  \draw (2.55,0) arc (180:150:0.7);
+  \node at (2.3,0.22) {$\theta$};
+  % 初位置木块
+  \begin{scope}[shift={(2.05,0.693)},rotate=-30]
+    \draw[thick,fill=white] (-0.25,0) rectangle (0.25,0.35);
+    \draw[-{Stealth[length=2mm]},thick] (-0.1,0.48) -- (-0.75,0.48) node[above] {$\boldsymbol{v}_0$};
+  \end{scope}
+  % 末位置木块 (虚线)
+  \begin{scope}[shift={(0.75,1.443)},rotate=-30]
+    \draw[thick,dashed] (-0.25,0) rectangle (0.25,0.35);
+    \node[right] at (0.28,0.18) {$\mu$};
+    \draw[-{Stealth[length=2mm]},thick] (-0.1,0.48) -- (-0.75,0.48) node[above] {$\boldsymbol{v}$};
+  \end{scope}
+  % 高度 h 与距离 l
+  \draw[dashed] (0.75,1.443) -- (-0.5,1.443);
+  \draw[dashed] (2.05,0.693) -- (-0.5,0.693);
+  \draw[<->,>=Stealth,thin] (-0.3,0.693) -- (-0.3,1.443) node[midway,fill=white,inner sep=1.5pt] {$h$};
+  \draw[thin] (0.75,1.443) -- ++(-0.3,-0.52);
+  \draw[thin] (2.05,0.693) -- ++(-0.3,-0.52);
+  \draw[<->,>=Stealth,thin] (0.55,1.1) -- (1.85,0.35) node[midway,fill=white,inner sep=1.5pt] {$l$};
+\end{tikzpicture}\\[2pt]
 \textit{力图3-3-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -44,10 +92,22 @@
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图3-4-1.png}\\[2pt]
+\begin{tikzpicture}[scale=1.0]
+  \draw[thick,pattern=north east lines] (-1.8,0) rectangle (0.95,0.18);
+  \draw[thick,pattern=north east lines] (1.2,0) rectangle (2.6,0.18);
+  \draw[-{Stealth[length=2mm]},thick] (0,0) -- (0,-2.4) node[left] {$x$};
+  \node[below left] at (0,0) {$O$};
+  % 链条水平与下垂部分
+  \foreach \x in {-0.8,-0.55,...,0.75} {
+    \draw[thick,fill=white] (\x,0.23) ellipse (0.14 and 0.05);
+  }
+  \foreach \y in {0.06,-0.2,-0.46,-0.72,-0.98,-1.24} {
+    \draw[thick,fill=white] (1.07,\y) ellipse (0.05 and 0.14);
+  }
+  \draw[dashed] (0,-1.35) -- (1.07,-1.35);
+  \node[left] at (0,-1.35) {$x_0$};
+\end{tikzpicture}\\[2pt]
 \textit{力图3-4-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -59,10 +119,34 @@
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图3-5-1.png}\\[2pt]
+\begin{tikzpicture}[scale=1.0]
+  \draw[thick] (-0.9,2.6) -- (0.9,2.6);
+  \foreach \x in {-0.8,-0.55,...,0.7} \draw (\x,2.6) -- (\x+0.15,2.78);
+  \coordinate (O) at (0,2.6);
+  \draw[dashed] (O) -- (0,-0.3);
+  % 左侧摆球
+  \coordinate (L1) at ({-2.3*sin(26)},{2.6 - 2.3*cos(26)});
+  \draw[thick] (O) -- (L1) node[midway,left] {$L$};
+  \fill (L1) circle (2.5pt) node[below left] {$m$};
+  \draw (0,2.0) arc (-90:-116:0.6);
+  \node at (-0.18,1.82) {$\alpha$};
+  % 右侧钉子与摆球
+  \coordinate (P) at ({1.0*sin(18)},{2.6 - 1.0*cos(18)});
+  \coordinate (R1) at ({1.0*sin(18) + 1.3*sin(62)},{2.6 - 1.0*cos(18) - 1.3*cos(62)});
+  \draw[thick] (O) -- (P) node[midway,right] {$r$};
+  \draw[thick] (P) -- (R1) node[midway,above right] {$L-r$};
+  \draw[dashed] (P) -- ++(0,-1.0);
+  \draw (0,2.1) arc (-90:-72:0.5);
+  \node at (0.14,1.9) {$\beta$};
+  \draw (P) ++(0,-0.45) arc (-90:-28:0.45);
+  \node at (0.5,1.12) {$\theta$};
+  \draw[thick,fill=white] (P) circle (0.07) node[above right=2pt] {钉子};
+  \fill (R1) circle (2.5pt) node[right] {$m$};
+  \draw[-{Stealth[length=2mm]},thick] (R1) -- ++(0,-0.75) node[below] {$m\boldsymbol{g}$};
+  \draw[-{Stealth[length=2mm]},thick] (R1) -- ++({0.5*cos(62)},{0.5*sin(62)}) node[above] {$\boldsymbol{v}$};
+  \draw[-{Stealth[length=2mm]},thick] (R1) -- ++({-0.6*sin(62)},{0.6*cos(62)}) node[below left] {$\boldsymbol{T}$};
+\end{tikzpicture}\\[2pt]
 \textit{力图3-5-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -72,10 +156,27 @@
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图3-6-1.png}\\[2pt]
+\begin{tikzpicture}[scale=1.0]
+  \draw[thick] (-0.9,2.4) -- (0.9,2.4);
+  \foreach \x in {-0.8,-0.55,...,0.7} \draw (\x,2.4) -- (\x+0.15,2.58);
+  \draw[thick] (0,2.4) -- (0,1.45);
+  \def\R{1.45}
+  \draw[thick] (0,0) circle (\R);
+  \fill (0,0) circle (1.5pt) node[below] {$O$};
+  \draw[dashed] (0,0) -- (0,\R);
+  \coordinate (M1) at ({-\R*sin(38)},{\R*cos(38)});
+  \coordinate (M2) at ({\R*sin(38)},{\R*cos(38)});
+  \draw[dashed] (0,0) -- (M1);
+  \draw[dashed] (0,0) -- (M2) node[midway,below right] {$R$};
+  \fill (M1) circle (2.8pt) node[above left] {$m$};
+  \fill (M2) circle (2.8pt) node[above right] {$m$};
+  \draw (0,0.55) arc (90:128:0.55);
+  \node at (-0.18,0.7) {$\theta$};
+  \draw (0,0.55) arc (90:52:0.55);
+  \node at (0.18,0.7) {$\theta$};
+  \node[below left] at (-1.15,-0.85) {$M$};
+\end{tikzpicture}\\[2pt]
 \textit{力图3-6-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -85,10 +186,24 @@
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图3-7-1.png}\\[2pt]
+\begin{tikzpicture}[scale=1.0]
+  \draw[thick] (0,2.2) -- (0,0) -- (2.9,0);
+  \foreach \y in {0.15,0.4,...,2.0} \draw (0,\y) -- (-0.16,\y-0.14);
+  \foreach \x in {0.15,0.4,...,2.7} \draw (\x,0) -- (\x-0.14,-0.16);
+  \node[below left] at (0,0) {$O$};
+  \coordinate (A) at (0,1.75);
+  \coordinate (B) at (2.4,0);
+  \draw[thick] (A) -- (B);
+  \node[above right] at (A) {$A$};
+  \node[above right] at (B) {$B$};
+  \coordinate (C) at (1.2,0.875);
+  \fill (C) circle (2.5pt);
+  \node[below left] at (C) {$C$};
+  \node[above right] at (C) {$m$};
+  \node[above right] at (0.6,1.31) {$r$};
+  \node[above right] at (1.8,0.44) {$r$};
+\end{tikzpicture}\\[2pt]
 \textit{力图3-7-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -98,10 +213,16 @@
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图3-8-1.png}\\[2pt]
+\begin{tikzpicture}[scale=1.0]
+  \draw[thick] (-1.8,0) -- (2.2,0);
+  \draw[thick] (0,0) -- (0,2.2);
+  \fill (0,2.2) circle (2.5pt) node[right=2pt] {小重球};
+  \node[left] at (0,1.1) {$L$};
+  \node[right] at (0.1,1.3) {细杆};
+  \node[below] at (0,0) {$O$};
+  \node[below] at (1.4,0) {粗糙地面};
+\end{tikzpicture}\\[2pt]
 \textit{力图3-8-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -109,10 +230,17 @@
 \textbf{3-9} 如力图3-9-1，长为 $2l$ 的不可伸长的细绳一端固定于 $A$ 点的钉子上，另一端系一小球，小球可绕 $A$ 点在铅垂面内运动。开始时小球与 $A$ 点位于同一水平线上，小球在 $A$ 点右侧，垂直向下的初速度为 $v_{0}$。与 $A$ 点在同一水平线上左侧的 $B$ 点也有一钉子，$A$ 与 $B$ 之间的距离为 $l$。当细绳转到 $B$ 点后，小球将绕 $B$ 点向上运动。为使小球能与 $A$ 点的钉子相碰，试问小球初速 $v_{0}$ 的最小值应为多少？
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图3-9-1.png}\\[2pt]
+\begin{tikzpicture}[scale=1.0]
+  \draw[dashed,thick] (-1.4,0) -- (0,0);
+  \draw[thick] (0,0) -- (2.8,0);
+  \fill (-1.4,0) circle (2pt) node[above] {钉} node[below] {$B$};
+  \fill (0,0) circle (2pt) node[above] {钉} node[below] {$A$};
+  \fill (2.8,0) circle (2pt) node[above] {小球};
+  \node[above] at (-0.7,0) {$l$};
+  \node[above] at (1.4,0) {$2l$};
+  \draw[-{Stealth[length=2mm]},thick] (2.8,0) -- (2.8,-0.85) node[right] {$\boldsymbol{v}_0$};
+\end{tikzpicture}\\[2pt]
 \textit{力图3-9-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -124,10 +252,18 @@
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图3-10-1.png}\\[2pt]
+\begin{tikzpicture}[scale=1.0]
+  \draw[dashed,thick] (0,0) -- (3.6,0);
+  \fill (0,0) circle (2.2pt) node[below] {$A$};
+  \node[above] at (0,0.12) {$m_1$};
+  \fill (3.6,0) circle (2.2pt) node[below] {$B$};
+  \node[above] at (3.6,0.12) {$m_2$};
+  \node[below] at (1.8,0) {$l_0$};
+  \node[below] at (1.8,-0.45) {（在$S$系中）};
+  \draw[-{Stealth[length=2mm]},thick] (3.6,0.08) -- (4.7,0.08) node[above] {$\boldsymbol{v}_0$};
+  \draw[-{Stealth[length=2mm]},thick] (3.6,-0.04) -- (4.9,-0.04) node[below] {$F$};
+\end{tikzpicture}\\[2pt]
 \textit{力图3-10-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -137,10 +273,25 @@
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图3-11-1.png}\\[2pt]
+\begin{tikzpicture}[scale=1.0]
+  \def\R{1.6}
+  \draw[thick] (0,0) circle (\R);
+  \fill (0,0) circle (1.5pt) node[below] {$O$};
+  % 隧道弦 AB 在 y = 0.65
+  \pgfmathsetmacro{\xh}{sqrt(\R*\R - 0.65*0.65)}
+  \draw[thick] (-\xh,0.65) -- (\xh,0.65);
+  \draw[thick] (-\xh,0.53) -- (\xh,0.53);
+  \node[above left] at (-\xh,0.65) {$A$};
+  \node[above right] at (\xh,0.65) {$B$};
+  \node[above] at (0,0.68) {$L$};
+  \fill (-\xh+0.1,0.59) circle (2.5pt);
+  \fill (-0.65,0.59) circle (2.5pt);
+  \draw [decorate,decoration={brace,mirror,amplitude=4pt}] (-\xh+0.1,0.5) -- (-0.65,0.5) node[midway,below=4pt] {$x$};
+  \draw[dashed] (0,0) -- (-0.65,0.59) node[midway,below left] {$r$};
+  \draw[dashed] (0,0) -- (0,0.53) node[midway,right] {$d$};
+  \draw[dashed] (0,0) -- (\xh,0.59) node[midway,below right] {$R$};
+\end{tikzpicture}\\[2pt]
 \textit{力图3-11-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -149,10 +300,18 @@
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图3-12-1.png}\\[2pt]
+\begin{tikzpicture}[scale=1.0]
+  \draw[thick] (0,0) -- (4.4,0);
+  \fill (0,0) circle (2pt) node[below] {$O$};
+  \draw[thick,decorate,decoration={coil,aspect=0.45,segment length=4pt,amplitude=3.5pt}] (0.4,0) -- (1.45,0);
+  \node[above] at (0.92,0.2) {$k$};
+  \fill (1.8,0) circle (2.5pt) node[below] {$m$};
+  \draw[thick,decorate,decoration={coil,aspect=0.45,segment length=4pt,amplitude=3.5pt}] (2.15,0) -- (3.2,0);
+  \node[above] at (2.68,0.2) {$k$};
+  \fill (3.85,0) circle (2.5pt) node[below] {$m$};
+  \draw[-{Stealth[length=2mm]},thick] (4.35,-0.15) arc (-15:25:1.5) node[right] {$\omega$};
+\end{tikzpicture}\\[2pt]
 \textit{力图3-12-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -161,10 +320,22 @@
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图3-13-1.png}\\[2pt]
+\begin{tikzpicture}[scale=1.0]
+  \def\R{1.5}
+  \draw[thick] (0,0) circle (\R);
+  \draw[dashed] (0,-1.85) -- (0,1.85);
+  \draw[-{Stealth[length=2mm]},thick] (-0.35,1.68) arc (160:380:0.35 and 0.12);
+  \node[right] at (0.38,1.68) {$\omega$};
+  \fill (0,0) circle (1.5pt) node[left] {$O$};
+  \coordinate (M) at ({\R*sin(52)},{-\R*cos(52)});
+  \draw[dashed] (0,0) -- (M) node[midway,above right] {$R$};
+  \draw[dashed] (0,{-\R*cos(52)}) -- (M) node[midway,below] {$r$};
+  \draw (0,-0.45) arc (-90:-38:0.45);
+  \node at (0.18,-0.6) {$\theta$};
+  \fill (M) circle (2.8pt) node[below] {$m$};
+  \draw[-{Stealth[length=2mm]},thick] (M) -- ++(0.75,0) node[below] {$\boldsymbol{F}_{\mathrm{i}}$};
+\end{tikzpicture}\\[2pt]
 \textit{力图3-13-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -175,10 +346,16 @@
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图3-14-1.png}\\[2pt]
+\begin{tikzpicture}[scale=1.0]
+  \draw[thick] (-0.12,0) rectangle (0,2.4);
+  \draw[thick] (2.4,0) rectangle (2.52,2.4);
+  \draw[-{Stealth[length=2mm]},thick] (0,1.8) -- (0.75,1.8) node[right] {$\boldsymbol{V}$};
+  \draw[thick,fill=white] (1.75,1.15) circle (0.1);
+  \node[above] at (1.75,1.3) {$m$};
+  \draw[-{Stealth[length=2mm]},thick] (1.65,1.15) -- (0.95,1.15) node[midway,above] {$\boldsymbol{v}_0$};
+  \draw[<->,>=Stealth,thin] (0,0.2) -- (2.4,0.2) node[midway,above] {$l$};
+\end{tikzpicture}\\[2pt]
 \textit{力图3-14-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -188,10 +365,20 @@
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图3-15-1.png}\\[2pt]
+\begin{tikzpicture}[scale=1.0]
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (1.8,0);
+  \coordinate (C) at (3.2,1.1);
+  \draw[thick] (A) -- (B) -- (C);
+  \draw[dashed] (B) -- (2.9,0);
+  \draw (2.35,0) arc (0:38.2:0.55);
+  \node at (2.55,0.22) {$\alpha$};
+  \fill (A) circle (2.2pt) node[below] {$A$} node[above] {$m_1$};
+  \fill (B) circle (2.2pt) node[below] {$B$} node[above left] {$m_2$};
+  \fill (C) circle (2.2pt) node[below right] {$C$} node[above left] {$m_3$};
+  \draw[-{Stealth[length=2mm]},thick] (C) -- ++(0.7,0.55) node[above] {$\boldsymbol{I}$};
+\end{tikzpicture}\\[2pt]
 \textit{力图3-15-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -201,10 +388,20 @@
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图3-16-1.png}\\[2pt]
+\begin{tikzpicture}[scale=1.0]
+  \draw[-{Stealth[length=2mm]},thick] (0,0) -- (4.2,0) node[below] {$x$};
+  \draw[-{Stealth[length=2mm]},thick] (0,0) -- (0,2.2) node[left] {$y$};
+  \node[below left] at (0,0) {$O$};
+  \draw[thick] (0,0) .. controls (0.45,1.0) and (1.1,1.38) .. (1.75,1.4);
+  \draw[thick,dashed] (1.75,1.4) .. controls (2.4,1.38) and (3.05,1.0) .. (3.5,0);
+  % 炮弹图标
+  \draw[thick,fill=white] (1.65,1.35) -- (1.88,1.35) -- (1.96,1.4) -- (1.88,1.45) -- (1.65,1.45) -- cycle;
+  \draw[dashed] (1.78,1.35) -- (1.78,0) node[midway,right] {$h$};
+  \draw[thin] (0,-0.15) -- (0,-0.65);
+  \draw[thin] (1.78,-0.15) -- (1.78,-0.65);
+  \draw[<->,>=Stealth,thin] (0,-0.45) -- (1.78,-0.45) node[midway,fill=white,inner sep=1.5pt] {$S_1$};
+\end{tikzpicture}\\[2pt]
 \textit{力图3-16-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -218,10 +415,20 @@
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图3-18-1.png}\\[2pt]
+\begin{tikzpicture}[scale=1.0]
+  \draw[thick] (-0.5,0) -- (3.5,0);
+  \draw[thick] (0,0) -- (2.6,0) -- (2.6,1.65) -- cycle;
+  \node at (1.7,0.5) {$M$};
+  \draw (0.55,0) arc (0:32.4:0.55);
+  \node at (0.78,0.22) {$\theta$};
+  \begin{scope}[shift={(2.38,1.51)},rotate=32.4]
+    \draw[thick,fill=white] (-0.26,0) rectangle (0.26,0.34);
+    \node at (0,0.52) {$m$};
+  \end{scope}
+  \draw[thin] (2.75,1.65) -- (3.15,1.65);
+  \draw[<->,>=Stealth,thin] (2.95,0) -- (2.95,1.65) node[midway,fill=white,inner sep=1.5pt] {$h$};
+\end{tikzpicture}\\[2pt]
 \textit{力图3-18-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -231,10 +438,21 @@
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图3-19-1.png}\\[2pt]
+\begin{tikzpicture}[scale=1.0]
+  \draw[thick] (-2.2,0) -- (2.2,0);
+  \def\R{1.2}
+  \draw[thick] (-1.65,0) -- (-1.65,1.75) -- (-\R,1.75) arc (180:360:\R) -- (1.65,1.75) -- (1.65,0);
+  \draw[dashed] (-\R,1.75) -- (\R,1.75);
+  \draw[dashed] (0,1.75) -- (0,{1.75-\R}) node[midway,left] {$R$};
+  \coordinate (Q) at ({\R*sin(32)},{1.75-\R*cos(32)});
+  \draw[dashed] (0,1.75) -- (Q);
+  \draw (0,1.25) arc (-90:-58:0.5);
+  \node at (0.2,1.1) {$\theta$};
+  \fill (Q) circle (2.4pt) node[below left] {$m$};
+  \fill (\R,1.75) circle (2.4pt) node[above] {$m$};
+  \node at (0,0.35) {$M$};
+\end{tikzpicture}\\[2pt]
 \textit{力图3-19-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -244,10 +462,21 @@
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图3-20-1.png}\\[2pt]
+\begin{tikzpicture}[scale=1.0]
+  \draw[thick] (-0.9,0) -- (1.1,0);
+  \draw[thick] (-0.45,0) rectangle (0.45,0.5);
+  \node[left] at (-0.52,0.25) {$m_3$};
+  \draw[thick] (0,0.5) -- (0,0.7);
+  \draw[thick,decorate,decoration={coil,aspect=0.45,segment length=3.5pt,amplitude=3.5pt}] (0,0.7) -- (0,1.25);
+  \draw[thick] (0,1.25) -- (0,1.45);
+  \draw[thick] (-0.35,1.45) rectangle (0.35,1.85);
+  \node[left] at (-0.42,1.65) {$m_2$};
+  \draw[dashed] (0.4,1.85) -- (1.15,1.85);
+  \fill (0,3.2) circle (2.5pt) node[left=4pt] {$m_1$};
+  \draw[thin] (0.35,3.2) -- (0.8,3.2);
+  \draw[<->,>=Stealth,thin] (0.58,1.85) -- (0.58,3.2) node[midway,fill=white,inner sep=1.5pt] {$h$};
+\end{tikzpicture}\\[2pt]
 \textit{力图3-20-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -256,10 +485,25 @@
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图3-21-1.png}\\[2pt]
+\begin{tikzpicture}[scale=1.0]
+  \draw[thick] (-0.8,0) -- (4.2,0);
+  \draw[thick] (3.95,0) -- (3.95,1.7);
+  \foreach \y in {0.1,0.35,...,1.55} \draw (3.95,\y) -- (4.12,\y+0.15);
+  \draw[thick] (0,0) rectangle (2.6,0.75);
+  \node at (1.3,0.38) {$M$};
+  \draw[thick] (2.6,0.38) -- (3.95,0.38);
+  % 左挡板与弹簧
+  \draw[thick] (0,0.75) rectangle (0.12,1.65);
+  \draw[thick] (0.12,1.2) -- (0.38,1.2);
+  \draw[thick,decorate,decoration={coil,aspect=0.45,segment length=4pt,amplitude=3.5pt}] (0.38,1.2) -- (1.05,1.2);
+  \draw[thick] (1.05,1.2) -- (1.3,1.2);
+  \draw[thick] (1.3,1.0) -- (1.3,1.4);
+  % 小物块 m
+  \draw[thick] (2.15,0.75) rectangle (2.6,1.2);
+  \node at (2.38,0.98) {$m$};
+  \draw[-{Stealth[length=2mm]},thick] (2.15,0.98) -- (1.45,0.98) node[above] {$\boldsymbol{v}_0$};
+\end{tikzpicture}\\[2pt]
 \textit{力图3-21-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -268,10 +512,18 @@
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图3-22-1.png}\\[2pt]
+\begin{tikzpicture}[scale=1.0]
+  \draw[thick] (-0.5,0) -- (3.8,0) -- (3.8,1.9);
+  \foreach \y in {0.1,0.35,...,1.75} \draw (3.8,\y) -- (3.96,\y+0.15);
+  \draw[thick] (0.35,0.28) circle (0.28);
+  \node[above] at (0.35,0.62) {$m_1$};
+  \node[below] at (0.35,-0.02) {球1};
+  \draw[-{Stealth[length=2mm]},thick] (0.63,0.28) -- (1.45,0.28) node[above] {$\boldsymbol{v}_{10}$};
+  \draw[thick] (2.35,0.28) circle (0.28);
+  \node[above] at (2.35,0.62) {$m_2$};
+  \node[below] at (2.35,-0.02) {球2};
+\end{tikzpicture}\\[2pt]
 \textit{力图3-22-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -281,10 +533,18 @@
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图3-23-1.png}\\[2pt]
+\begin{tikzpicture}[scale=1.0]
+  \draw[thick] (-1.8,0) -- (1.8,0);
+  \coordinate (T) at (0,2.0);
+  \coordinate (L) at (-0.85,0.12);
+  \coordinate (R) at (0.85,0.12);
+  \draw[thick] (T) -- (L) node[midway,left] {$l$};
+  \draw[thick] (T) -- (R) node[midway,right] {$l$};
+  \draw[thick,fill=white] (T) circle (0.12) node[above=3pt] {$m$};
+  \draw[thick,fill=white] (L) circle (0.12) node[left=3pt] {$m$};
+  \draw[thick,fill=white] (R) circle (0.12) node[right=3pt] {$2m$};
+\end{tikzpicture}\\[2pt]
 \textit{力图3-23-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -292,10 +552,31 @@
 \textbf{3-24} 小球从高度为 $h$ 处静止下落，与地面碰撞时的恢复系数为 $e$。忽略空气阻力，忽略碰撞过程所需时间。
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图3-24-1.png}\\[2pt]
+\begin{tikzpicture}[scale=1.0]
+  \draw[thick] (-0.8,0) -- (3.0,0);
+  \draw[dashed,thick] (0,2.5) -- (0,0);
+  \fill (0,2.5) circle (2.5pt);
+  \fill (0,0) circle (2.2pt);
+  \draw[-{Stealth[length=2mm]},thick] (0,0) -- (0,-0.85) node[below] {$\boldsymbol{v}_0$};
+  % 第1次反弹
+  \draw[dashed,thick] (0.3,0) -- (0.3,2.0) arc (180:0:0.06) -- (0.42,0);
+  \fill (0.3,0) circle (2.2pt);
+  \draw[-{Stealth[length=2mm]},thick] (0.3,0) -- (0.3,0.75) node[above left] {$\boldsymbol{v}_1$};
+  \draw[-{Stealth[length=2mm]},thick] (0.42,0) -- (0.42,-0.65) node[below] {$\boldsymbol{v}_1$};
+  % 第n-1, n次
+  \draw[dashed,thick] (1.6,0) -- (1.6,1.4) arc (180:0:0.06) -- (1.72,0);
+  \fill (1.6,0) circle (2.2pt);
+  \draw[-{Stealth[length=2mm]},thick] (1.6,0) -- (1.6,0.55) node[above left] {$\boldsymbol{v}_{n-1}$};
+  \draw[-{Stealth[length=2mm]},thick] (1.72,0) -- (1.72,-0.5) node[below] {$\boldsymbol{v}_{n-1}$};
+  \draw[dashed,thick] (2.05,0) -- (2.05,1.0) arc (180:0:0.06) -- (2.17,0);
+  \fill (2.05,0) circle (2.2pt);
+  \draw[-{Stealth[length=2mm]},thick] (2.05,0) -- (2.05,0.4) node[above left] {$\boldsymbol{v}_n$};
+  \draw[-{Stealth[length=2mm]},thin] (1.6,-0.9) -- (1.72,-0.12);
+  \node[below] at (1.55,-0.9) {第$n$次碰前};
+  \draw[-{Stealth[length=2mm]},thin] (2.35,-0.38) -- (2.08,-0.08);
+  \node[below right] at (2.1,-0.35) {第$n$次碰后};
+\end{tikzpicture}\\[2pt]
 \textit{力图3-24-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -305,10 +586,29 @@
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图3-25-1.png}\\[2pt]
+\begin{tikzpicture}[scale=0.9]
+  % 三级台阶
+  \draw[thick] (-0.5,0) -- (0.6,0) -- (0.6,1.0) -- (1.8,1.0) -- (1.8,2.0) -- (3.0,2.0) -- (3.0,3.0) -- (4.1,3.0);
+  \draw[dashed] (0.6,0) -- (0.6,0.6);
+  \draw[<->,>=Stealth,thin] (0.6,0.45) -- (1.8,0.45) node[midway,fill=white,inner sep=1.5pt] {$l$};
+  \draw[thin] (1.8,1.0) -- (1.8,0.25);
+  \draw[thin] (3.0,2.0) -- (3.95,2.0);
+  \draw[<->,>=Stealth,thin] (3.7,2.0) -- (3.7,3.0) node[midway,fill=white,inner sep=1.5pt] {$l$};
+  % 坐标轴
+  \draw[dashed,-{Stealth[length=2mm]}] (2.4,2.0) -- (0.2,2.0) node[left] {$x$};
+  \draw[dashed,-{Stealth[length=2mm]}] (2.4,2.0) -- (2.4,0.3) node[below] {$y$};
+  \node[below right] at (2.4,2.0) {$O$};
+  % 弹跳抛物线
+  \draw[thick] (3.55,3.0) parabola bend (3.05,3.8) (2.4,2.0);
+  \draw[thick] (2.4,2.0) parabola bend (1.9,2.8) (1.25,1.0);
+  \draw[thick] (1.25,1.0) parabola bend (0.75,1.8) (0.1,0.0);
+  % 标注 H 与 l
+  \draw[dashed] (3.05,3.8) -- (0.9,3.8);
+  \draw[dashed] (1.9,2.8) -- (0.9,2.8);
+  \draw[<->,>=Stealth,thin] (1.1,2.8) -- (1.1,3.8) node[midway,fill=white,inner sep=1.5pt] {$l$};
+  \draw[<->,>=Stealth,thin] (1.1,2.0) -- (1.1,2.8) node[midway,fill=white,inner sep=1.5pt] {$H$};
+\end{tikzpicture}\\[2pt]
 \textit{力图3-25-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -320,10 +620,29 @@
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图3-26-1.png}\\[2pt]
+\begin{tikzpicture}[scale=1.0]
+  \draw[thick] (-0.6,0) -- (3.8,0);
+  \draw[thick] (0,0) -- (0,1.65) -- (3.3,0);
+  \draw (2.55,0) arc (180:153.4:0.75);
+  \node at (2.3,0.18) {$\theta$};
+  \coordinate (O) at (1.1,1.1);
+  \coordinate (P) at (2.9,0.2);
+  \fill (1.1,2.55) circle (2.2pt);
+  \draw[dashed,thick] (1.1,2.55) -- (O) node[midway,left] {$h$};
+  \fill (O) circle (1.8pt);
+  \node[below right] at (O) {$O$};
+  \node[above right] at (P) {$P$};
+  \draw[-{Stealth[length=2mm]},thick] (O) -- ++(0.6,0.6);
+  \draw[thick] (O) .. controls (1.7,1.65) and (2.4,1.35) .. (P);
+  \draw[dashed] (O) -- (3.1,1.1);
+  \draw[dashed] (1.9,1.42) -- (3.1,1.42);
+  \draw[<->,>=Stealth,thin] (2.95,1.1) -- (2.95,1.42);
+  \node[right] at (3.02,1.26) {$h_{\max}$};
+  \draw[thin] (O) -- ++(-0.2,-0.4);
+  \draw[thin] (P) -- ++(-0.2,-0.4);
+  \draw[<->,>=Stealth,thin] (0.95,0.8) -- (2.75,-0.1) node[midway,fill=white,inner sep=1.5pt] {$S$};
+\end{tikzpicture}\\[2pt]
 \textit{力图3-26-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -332,10 +651,35 @@
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图3-27-1.png}\\[2pt]
+\begin{tikzpicture}[scale=1.0]
+  \draw[thick] (-0.8,0) -- (4.2,0);
+  \draw[thick] (0,0) -- (0,1.5) -- (3.1,0);
+  \node at (1.55,0.3) {$M$};
+  \draw (2.4,0) arc (180:154.2:0.7);
+  \node at (2.15,0.18) {$\theta$};
+  \coordinate (O) at (1.05,0.99);
+  \fill (O) circle (1.8pt) node[below left] {$O$};
+  % 坐标轴
+  \draw[-{Stealth[length=2mm]},thick] (O) -- (1.05,2.75) node[right] {$y'$};
+  \draw[-{Stealth[length=2mm]},thick] (O) -- (3.9,0.99) node[below] {$x'$};
+  \draw[-{Stealth[length=2mm]},thick] (O) -- ++(0.65,1.35) node[right] {$y$};
+  \draw[-{Stealth[length=2mm]},thick] (O) -- ++(2.65,-1.28) node[right] {$x$};
+  \fill (1.05,2.25) circle (2.2pt) node[right] {$m$};
+  \draw[thin] (0.25,2.25) -- (0.75,2.25);
+  \draw[dashed] (0,0.99) -- (O);
+  \draw[<->,>=Stealth,thin] (0.5,0.99) -- (0.5,2.25) node[midway,fill=white,inner sep=1.5pt] {$h$};
+  \draw[<->,>=Stealth,thin] (0.5,0) -- (0.5,0.99) node[midway,fill=white,inner sep=1.5pt] {$H$};
+  \draw[-{Stealth[length=2mm]},thick] (O) -- ++(0.8,0.4) node[above] {$\boldsymbol{v}_1$};
+  \draw[-{Stealth[length=2mm]},thick] (O) -- (1.05,0.3) node[right] {$\boldsymbol{u}_1$};
+  \draw[-{Stealth[length=2mm]},thick] (0,0.45) -- (-0.75,0.45) node[left] {$\boldsymbol{v}_2$};
+  \draw (1.05,1.45) arc (90:64.2:0.46);
+  \node at (1.2,1.62) {$\theta$};
+  \draw (1.3,1.5) arc (64.2:26.5:0.55);
+  \node at (1.52,1.35) {$\theta'$};
+  \draw (1.6,0.99) arc (0:26.5:0.55);
+  \node at (1.72,1.12) {$\alpha$};
+\end{tikzpicture}\\[2pt]
 \textit{力图3-27-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -348,10 +692,19 @@
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图3-29-1.png}\\[2pt]
+\begin{tikzpicture}[scale=1.0]
+  \def\R{1.4}
+  \draw[thick] (0,0) circle (\R);
+  \node[left] at (-0.1,0.2) {$O$};
+  \draw[dashed] (0,0) -- (0,-\R) node[midway,left] {$R$};
+  \node[below left] at (-1.15,-0.8) {$M$};
+  \coordinate (H) at ({\R*cos(15)},{\R*sin(15)});
+  \draw[dashed] ({\R*cos(60)},{\R*sin(60)}) -- (2.15,-1.1);
+  \draw[thick,fill=white] (2.2,-1.18) circle (0.08) node[left=3pt] {$m$};
+  \draw[-{Stealth[length=2mm]},thick] (2.15,-1.1) -- (1.75,-0.45) node[right] {$\boldsymbol{v}$};
+  \node[right] at (H) {$H$};
+\end{tikzpicture}\\[2pt]
 \textit{力图3-29-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -370,10 +723,23 @@
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图3-32-1.png}\\[2pt]
+\begin{tikzpicture}[scale=1.0]
+  \draw[thick] (-1.2,0) -- (4.4,0);
+  % 子弹
+  \draw[thick] (-0.6,0.25) -- (-0.25,0.25) -- (-0.1,0.33) -- (-0.25,0.41) -- (-0.6,0.41) -- cycle;
+  \node[above] at (-0.35,0.48) {$m$};
+  \draw[-{Stealth[length=2mm]},thick] (0,0.33) -- (0.7,0.33) node[midway,above] {$\boldsymbol{v}_0$};
+  % 木块 m1, 弹簧, 木块 m2
+  \draw[thick] (1.2,0) rectangle (1.85,0.65);
+  \node at (1.525,0.325) {$m_1$};
+  \draw[thick] (1.85,0.325) -- (2.15,0.325);
+  \draw[thick,decorate,decoration={coil,aspect=0.45,segment length=4pt,amplitude=3.5pt}] (2.15,0.325) -- (2.95,0.325);
+  \node[above] at (2.55,0.52) {$k$};
+  \draw[thick] (2.95,0.325) -- (3.25,0.325);
+  \draw[thick] (3.25,0) rectangle (4.05,0.75);
+  \node at (3.65,0.375) {$m_2$};
+\end{tikzpicture}\\[2pt]
 \textit{力图3-32-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -384,10 +750,15 @@
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图3-33-1.png}\\[2pt]
+\begin{tikzpicture}[scale=1.0]
+  \draw[thick] (-0.8,0) -- (4.2,0);
+  \draw[thick] (0,0) -- (0,1.4) -- (0.3,1.4) -- (0.3,0.32) -- (2.9,0.32) -- (2.9,1.4) -- (3.2,1.4) -- (3.2,0) -- cycle;
+  \node[right] at (3.25,0.32) {$m$};
+  \draw[thick] (0.75,0.32) rectangle (1.1,0.75);
+  \node[above] at (0.92,0.8) {$m$};
+  \draw[-{Stealth[length=2mm]},thick] (1.1,0.52) -- (1.85,0.52) node[right] {$\boldsymbol{v}_0$};
+\end{tikzpicture}\\[2pt]
 \textit{力图3-33-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage
@@ -428,10 +799,23 @@ M\frac{\mathrm{d}v}{\mathrm{d}t} = (u - v)\frac{\mathrm{d}M}{\mathrm{d}t} + F
 
 
 \begin{center}
-\begin{tabular}{c}
-\includegraphics[width=0.3\linewidth,height=0.6\textheight,keepaspectratio]{figures/力图3-38-1.png}\\[2pt]
+\begin{tikzpicture}[scale=1.0]
+  \draw[thick] (-1.2,0) -- (2.2,0);
+  \draw[-{Stealth[length=2mm]},thick] (1.35,0) -- (1.35,2.7) node[right] {$x$};
+  \node[below] at (1.35,0) {$O$};
+  % 盘绕的绳子与竖直绳
+  \foreach \x in {-0.5,-0.38,...,0.25} {
+    \draw[thick,fill=white] (\x,0.09) ellipse (0.04 and 0.09);
+  }
+  \foreach \y in {0.25,0.45,...,1.75} {
+    \draw[thick,fill=white] (-0.12,\y) ellipse (0.04 and 0.1);
+  }
+  \draw[thick,fill=gray!25] (-0.12,2.0) circle (0.18);
+  \node[left] at (-0.32,2.0) {$m$};
+  \draw[-{Stealth[length=2mm]},thick] (-0.12,2.18) -- (-0.12,2.7) node[right] {$\boldsymbol{v}$};
+  \draw[dashed] (0.06,2.0) -- (1.35,2.0) node[right] {$x$};
+\end{tikzpicture}\\[2pt]
 \textit{力图3-38-1}
-\end{tabular}
 \end{center}
 \vfill
 \newpage

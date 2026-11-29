@@ -1,0 +1,147 @@
+% 综合试题（二） (PDF printed pages 73-79)
+
+% --- Page 73 ---
+【题1】试用物理方法讨论以下两个数学问题．
+\begin{enumerate}
+  \item 试用力学方法求解光滑曲线的曲率半径．
+  \begin{enumerate}
+    \item[(a)] 在平面直角坐标系中，双曲线方程可表示为
+    \[
+      \frac{x^2}{A^2} - \frac{y^2}{B^2} = 1
+    \]
+    此双曲线与 $x$ 轴的交点称为顶点．试利用小行星绕太阳运动可能采取的双曲线轨道，计算双曲线顶点处的曲率半径 $\rho$，结果用 $A$ 和 $B$ 表示．
+    \item[(b)] 旋转半径为 $r$、螺距为 $h$ 的等距螺旋线，曲率半径 $\rho$ 处处相同．试用质点运动学方法求解 $\rho$ 值．
+  \end{enumerate}
+  \item 光滑弯曲液面上任意某点内、外压强差的拉普拉斯公式为
+  \[
+    p_{\text{内}} - p_{\text{外}} = \sigma\left(\frac{1}{\rho_1} + \frac{1}{\rho_2}\right)
+  \]
+  式中：$\sigma$ 为液体表面张力系数；$\rho_1$ 和 $\rho_2$ 为曲面上该点任意一对正交正截面两截线的曲率半径．
+
+  由于 $p_{\text{内}}$ 和 $p_{\text{外}}$ 的值与一对正交正截面的选取无关，拉普拉斯公式成立的数学前提是，在光滑曲面上每一位置 $Q$ 点处任意一对正交正截面两截线的曲率半径的倒数之和只是 $Q$ 点位置的函数，而与这一对正交正截面的选取无关．
+
+  取一个圆柱面，在面上任选一点 $Q$，试自行设计两对通过 $Q$ 点的正交正截面，并用物理方法验证这两对正截面各自对应的两条截线在 $Q$ 点的曲率半径倒数之和相同．
+\end{enumerate}
+\vfill
+\newpage
+
+% --- Page 75 ---
+【题2】如综试（二）图2.1所示，质量为 $m_1$ 的小球连在质量可略、弹性系数为 $k$ 的弹簧的一端，弹簧的另一端连在质量为 $m_2$ 的均匀薄球壳内壁之上．弹簧的自由长度与球壳的半径相同，均为 $R$，开始时，球壳置于水平地面之上，弹簧在球壳内处于竖直状态并位于球壳直径处，小球在其力平衡点 $P$ 点下方的 $Q$ 点处，并用一根轻而直的细绳与球壳底端相连，如综试（二）图2.1所示．在某时刻，断开细绳，尔后发现球壳时而升离地面，时而无碰撞地落回地面，并且在球壳升离与落回的两个瞬间小球离地面的高度相同．
+\begin{enumerate}
+  \item 如综试（二）图2.1所示，把 $P$ 点和 $Q$ 点的间距表为 $H$，忽略空气阻力，试导出可用于确定最小 $H$ 值的一组公式；
+  \item 设 $m_1 = m_2 = m$，$k = 10mg/R$．试计算 $H$ 的最小值，其中的系数要求精确到两位有效数字．
+\end{enumerate}
+\begin{center}
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick] (0,0) circle (1.7);
+  \draw[thick] (-2.2,-1.7) -- (2.2,-1.7);
+  \foreach \x in {-1.9,-1.7,...,1.9} \draw (\x,-1.7) -- (\x-0.12,-1.85);
+  % Spring from (0,1.7) down to (0,-1.1)
+  \draw[thick, decorate, decoration={coil, aspect=0.45, segment length=2.2mm, amplitude=1.6mm}] (0,1.6) -- (0,-1.1);
+  \draw[thick] (0,1.7) -- (0,1.6);
+  \draw[thick] (0,-1.1) -- (0,-1.7);
+  \fill (0,-1.1) circle (2.2pt);
+  \node[left] at (-0.15,-1.25) {$m_1$};
+  \node[right] at (0.15,-1.2) {$Q$};
+  \node[right] at (0.15,-0.65) {$P$};
+  \node[right] at (0.15,0) {$O$};
+  \node[right] at (0.2,0.9) {$k$};
+  \node[right] at (1.65,0.5) {$m_2$};
+  % R dimension
+  \draw (-2.0,1.7) -- (-1.5,1.7);
+  \draw (-2.0,0) -- (-1.5,0);
+  \draw[<->] (-1.75,0) -- (-1.75,1.7) node[midway, fill=white, inner sep=1pt] {$R$};
+\end{tikzpicture}\\[2pt]
+\textit{综试（二）图2.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 76 ---
+【题3】类比是物理学的重要研究方法之一，对物理学的发展起过积极的促进作用．早在1697年，J·伯努利在研究均匀重力场中最快下降路线时，想起了光在行进中所采取的路线是经历时间最短的路线（费马原理），他发现这两个问题在数学上是相似的．于是，伯努利把待求的重力场中的最快下降路线与光在折射率沿某方向连续变化介质中所采取的行进路线相类比，后者运用光的折射定律容易求解，从而前者也被求解．
+
+现在请遵循 J·伯努利的类比方法，试求解简单情形的重力场中最快下降路线问题．
+
+如综试（二）图3.1所示，在均匀重力场 $\boldsymbol{g}$ 中，在竖直平面建立水平向右的 $x$ 轴和竖直向下的 $y$ 轴（$\boldsymbol{g}$ 沿 $y$ 轴）．在此平面内任取 $P$ 点，其坐标为 $x_P = a > 0$，$y_P = b > 0$．试找出一条从坐标原点 $O$ 点到 $P$ 点的光滑曲线轨道，使得质点从 $O$ 点静止出发无摩擦地沿此轨道滑到 $P$ 点所需时间最短．
+\begin{center}
+\begin{tikzpicture}[scale=1.0, >=Stealth]
+  \draw[thick, ->] (0,0) -- (3.8,0) node[right] {$x$};
+  \draw[thick, ->] (0,0) -- (0,-3.2) node[right] {$y$};
+  \node[above left] at (0,0) {$O$};
+  \draw[thick, ->] (0,-0.4) -- (0,-1.0) node[left] {$\boldsymbol{g}$};
+  \fill (2.6,-2.4) circle (2pt) node[below right] {$P(a,b)$};
+\end{tikzpicture}\\[2pt]
+\textit{综试（二）图3.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 77 ---
+【题4】假设万有引力与距离的一次方成正比．
+\begin{enumerate}
+  \item 试仿照开普勒三定律的内容，建立相应的行星闭合轨道三定律；
+  \item 若施力者为若干固定的质点，试问受力质点能取什么样的运动轨道？
+\end{enumerate}
+\vfill
+\newpage
+
+% --- Page 78 ---
+【题5】试求解以下三道估算题．
+\begin{enumerate}
+  \item 看电影时，常常发现银幕上的小轿车虽然在开动，但其车轮似乎并未转动．设车轮的外观如综试（二）图5.1所示．试估算此时轿车行进的最低非零速度，并把它与学生百米短跑的平均速度相比，看看哪一个速度快．
+  \item 把教室里的桌椅取走，只留下学生和教师．试估算全体师生的质量与教室内空气质量之比．
+  \item 设半径为 $R$ 的圆环均匀带电，总电量为 $Q\ (Q > 0)$．试用适当的近似方法估算圆环平面上与圆心相距 $r$ 处的电场强度 $E_r$．已知 $r \ll R$．
+\end{enumerate}
+\begin{center}
+\begin{tikzpicture}[scale=0.9]
+  \draw[thick] (0,0) circle (1.6);
+  \draw[thick] (0,0) circle (1.1);
+  \foreach \ang in {30, 90, 150, 210, 270, 330} {
+    \fill (\ang:1.35) circle (1.8pt);
+  }
+  \foreach \ang in {60, 120, 180, 240, 300, 360} {
+    \draw[thick] (\ang-15:1.6) arc (\ang-15:\ang+15:0.35);
+    % Actually let's draw the 6 rounded spoke cutouts cleanly
+  }
+  % Cleaner cutouts at 0, 60, 120, 180, 240, 300:
+  \foreach \ang in {0, 60, 120, 180, 240, 300} {
+    \draw[thick] (\ang-10:1.1) .. controls (\ang-18:1.35) and (\ang-18:1.45) .. (\ang-14:1.6);
+    \draw[thick] (\ang+10:1.1) .. controls (\ang+18:1.35) and (\ang+18:1.45) .. (\ang+14:1.6);
+  }
+\end{tikzpicture}\\[2pt]
+\textit{综试（二）图5.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 79 ---
+【题6】如综试（二）图6.1所示，半径为 $R$、质量为 $m$ 的匀质细圆环上均匀地分布着相对圆环固定不动的正电荷，总电量为 $Q$．$t = 0$ 时，圆环在绝缘的水平地面上具有如综试（二）图6.1所示的指向正东方向的平动速度 $v_0$，且无滚动．设圆环与地面之间的摩擦系数为 $\mu$，设圆环所在处及其周围有沿水平指向北方的匀强地磁场 $B$．
+\begin{enumerate}
+  \item 为使圆环在尔后的运动过程中始终不会离开地面，试确定 $v_0$ 的取值范围；
+  \item 在第1问的 $v_0$ 取值范围内，设圆环最后能够达到纯滚动状态，试导出此前 $t$ 时刻的圆环平均速度 $\bar{v}$；
+  \item 设 $v_0 = \frac{mg}{2QB}$，试确定圆环刚达到纯滚动状态的时刻 $T$．
+\end{enumerate}
+\begin{center}
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick] (0,0) circle (1.5);
+  \draw[thick] (-2.2,-1.5) -- (2.2,-1.5) node[right] {地面};
+  \foreach \x in {-1.8,-1.6,...,1.8} \draw (\x,-1.5) -- (\x-0.12,-1.65);
+  \node[below] at (0,-1.65) {$\mu$};
+  \fill (0,0) circle (1.5pt) node[left] {$O$};
+  \draw[dashed] (0,0) -- (-45:1.5) node[midway, below left] {$R$};
+  \node[above] at (0,1.55) {$m, Q$};
+  \node[left] at (-1.65,0) {圆环};
+  \node at (-2.0,-1.1) {西};
+  \node at (2.0,-1.1) {东};
+  \draw[thick, ->] (1.8,0) -- (2.6,0) node[midway, above] {$v_0$};
+  \foreach \x in {-2.0, 2.0} {
+    \draw (\x,1.1) circle (0.12);
+    \draw (\x-0.08,1.02) -- (\x+0.08,1.18);
+    \draw (\x-0.08,1.18) -- (\x+0.08,1.02);
+    \node[right] at (\x+0.12,1.1) {$B$};
+  }
+\end{tikzpicture}\\[2pt]
+\textit{综试（二）图6.1}
+\end{center}
+\vfill
+\newpage

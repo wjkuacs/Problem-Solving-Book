@@ -1,0 +1,105 @@
+% !TeX program = xelatex
+% 物理学难题集萃 试题篇 · 做题本
+\documentclass[12pt,a4paper,openany]{ctexbook}
+
+\usepackage{amsmath,amssymb,amsthm,mathrsfs}
+\usepackage{esint}
+\usepackage{geometry}
+\geometry{left=2.2cm,right=2.2cm,top=2.2cm,bottom=2.2cm}
+\usepackage{graphicx}
+\usepackage{array}
+\usepackage{fancyhdr}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,patterns,decorations.pathmorphing,decorations.pathreplacing,decorations.markings,angles,quotes}
+\usepackage[hidelinks,bookmarks=true,bookmarksnumbered=true,bookmarksopen=true]{hyperref}
+
+\everymath{\displaystyle}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small 物理学难题集萃（试题）}
+\fancyhead[C]{\small\leftmark}
+\fancyhead[R]{\small 试题}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\setlength{\headheight}{15pt}
+
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+\allowdisplaybreaks
+\raggedbottom
+
+\begin{document}
+
+% 封面
+\thispagestyle{empty}
+\pdfbookmark[0]{封面}{cover}
+\begin{center}
+  \vspace*{0.22\textheight}
+  {\fontsize{26}{34}\selectfont\heiti 物理学难题集萃《试题》}\\[0.9cm]
+  {\fontsize{22}{28}\selectfont\heiti 做题本}\\[1.8cm]
+  {\Large 习题整理与作答空间}\\[0.9cm]
+  {\normalsize 第一至十五章 \quad 共 80 题 \quad 每页一题}
+  \vfill
+  {\normalsize 姓名：\underline{\hspace{3.2cm}} \qquad 日期：\underline{\hspace{3.2cm}}}
+  \vspace*{1.5cm}
+\end{center}
+\clearpage
+
+% 目录
+\pagenumbering{roman}
+\pagestyle{plain}
+\pdfbookmark[0]{目录}{toc}
+\tableofcontents
+\clearpage
+
+\pagenumbering{arabic}
+\setcounter{page}{1}
+\pagestyle{fancy}
+
+\chapter{力学试题（一）}
+\input{chapters/chapter01_力学试题一.tex}
+
+\chapter{力学试题（二）}
+\input{chapters/chapter02_力学试题二.tex}
+
+\chapter{热学试题（一）}
+\input{chapters/chapter03_热学试题一.tex}
+
+\chapter{热学试题（二）}
+\input{chapters/chapter04_热学试题二.tex}
+
+\chapter{电磁学试题（一）}
+\input{chapters/chapter05_电磁学试题一.tex}
+
+\chapter{电磁学试题（二）}
+\input{chapters/chapter06_电磁学试题二.tex}
+
+\chapter{电磁学试题（三）（电路）}
+\input{chapters/chapter07_电磁学试题三.tex}
+
+\chapter{电磁学试题（四）（电路）}
+\input{chapters/chapter08_电磁学试题四.tex}
+
+\chapter{光学试题}
+\input{chapters/chapter09_光学试题.tex}
+
+\chapter{近代物理试题}
+\input{chapters/chapter10_近代物理试题.tex}
+
+\chapter{综合试题（一）}
+\input{chapters/chapter11_综合试题一.tex}
+
+\chapter{综合试题（二）}
+\input{chapters/chapter12_综合试题二.tex}
+
+\chapter{综合试题（三）}
+\input{chapters/chapter13_综合试题三.tex}
+
+\chapter{综合试题（四）}
+\input{chapters/chapter14_综合试题四.tex}
+
+\chapter[综合试题（五）]{综合试题（五）（模拟研究生入学考试普物试题）}
+\input{chapters/chapter15_综合试题五.tex}
+
+\end{document}

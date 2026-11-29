@@ -1,0 +1,649 @@
+% 磁场、磁介质 (PDF printed pages 48-78)
+
+% --- Page 48 ---
+【题1】如电图2.1.1所示，电流强度为 $2I$ 的直流电经半无限长导线到达半径为 $R$ 的金属球面的南极点，由球面流到北极点后，再从另一半无限长直导线流向远处．设想将上述电流分布切成左、右两半．左半部分为半无限长直电流 $I$ 到半球面南极点后，经左半球面（注意，此半球面的电流分布与原全球面左半的电流分布相同）流向北极点，再经半无限长直导线流向远处，并设置 $Oxyz$ 坐标，如电图2.1.2所示．试求球心 $O$ 处的磁感应强度 $\boldsymbol{B}$．
+\begin{center}
+\begin{minipage}[b]{0.42\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick] (0,0) circle (1.2);
+  \draw[thick, ->] (0,-2.0) -- (0,-1.2);
+  \node[right] at (0.05,-1.65) {$2I$};
+  \draw[thick, ->] (0,1.2) -- (0,2.0);
+  \node[right] at (0.05,1.65) {$2I$};
+  \fill (0,0) circle (1.5pt) node[right] {$O$};
+  \draw[thick, dashed] (0,0) -- (-130:1.2) node[midway, right] {$R$};
+\end{tikzpicture}\\[2pt]
+\textit{电图2.1.1}
+\end{minipage}
+\hfill
+\begin{minipage}[b]{0.52\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick, ->] (0,-2.0) -- (0,2.2) node[right] {$z$};
+  \draw[thick, ->] (0,0) -- (1.8,0) node[below] {$y$};
+  \draw[thick, ->] (0,0) -- (-1.6,-1.1) node[left] {$x$};
+  \draw[thick] (0,0) -- (0.8,0.55);
+  \node[above left] at (0,0.05) {$O$};
+  % Left hemisphere meridians
+  \draw[thick] (0,1.2) arc (90:270:1.2);
+  \draw[thick] (0,1.2) arc (90:270:0.75 and 1.2);
+  \draw[thick] (0,1.2) arc (90:270:0.35 and 1.2);
+  \draw[thick] (0,1.2) arc (90:-90:0.45 and 1.2);
+  % Current arrows on meridians
+  \draw[thick, ->] (-1.2,0.1) -- (-1.2,0.15);
+  \draw[thick, ->] (-0.75,0.1) -- (-0.75,0.15);
+  \draw[thick, ->] (-0.35,0.1) -- (-0.35,0.15);
+  \draw[thick, ->] (0,-1.7) -- (0,-1.55);
+  \node[right] at (0.05,-1.65) {$I$};
+  \draw[thick, ->] (0,1.5) -- (0,1.75);
+  \node[right] at (0.05,1.6) {$I$};
+  \draw[thick, dashed] (0,0) -- (-55:1.2) node[midway, right] {$R$};
+\end{tikzpicture}\\[2pt]
+\textit{电图2.1.2}
+\end{minipage}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 49 ---
+【题2】抛物线形状的无穷长导线载有电流 $I$．设焦点到顶点的距离为 $a$．试求焦点处的磁感应强度 $\boldsymbol{B}$．
+\vfill
+\newpage
+
+% --- Page 50 ---
+【题3】匀带电的球面绕着它的某一直径匀速旋转．试证明：在该直径上的磁感应强度处处相同．
+\vfill
+\newpage
+
+% --- Page 51 ---
+【题4】如电图2.4.1所示，在 $Oxyz$ 坐标系中有一半径为 $R$ 的无限长圆柱面，圆柱面的中央轴线沿 $y$ 轴，圆柱面上绕有螺距为 $H$ 的无限长等距螺旋导线，导线与 $x$ 轴相交，导线内通有稳恒电流 $I$．设空间各处的相对磁导率近似为 $1$，试求坐标原点 $O$ 处的磁感应强度 $\boldsymbol{B}$ 的三个直角坐标分量 $B_x$，$B_y$ 和 $B_z$．
+\begin{center}
+\begin{tikzpicture}[scale=0.9, >=Stealth]
+  \draw[thick, ->] (-2.6,0) -- (3.0,0) node[below] {$y$};
+  \draw[thick, ->] (0,0) -- (0,2.3) node[left] {$z$};
+  \draw[thick, ->] (0,0) -- (-1.8,-1.3) node[left] {$x$};
+  \node[below right] at (0,0) {$O$};
+  % Helix loops along y
+  \foreach \yc in {-1.5, -0.6, 0.3, 1.2} {
+    \draw[thick, ->] (\yc,-0.8) .. controls (\yc-0.35,-0.8) and (\yc-0.35,0.8) .. (\yc+0.45,0.8);
+    \draw[thick, dashed] (\yc+0.45,0.8) .. controls (\yc+0.8,0.8) and (\yc+0.8,-0.8) .. (\yc+0.9,-0.8);
+  }
+  \draw (-0.65,-0.45) circle (0.16);
+  \node[below] at (-0.85,-0.62) {$P$};
+  \node[right] at (-0.45,-0.45) {$R$};
+  % Pitch H
+  \draw (0.75,0.95) -- (0.75,1.35);
+  \draw (1.65,0.95) -- (1.65,1.35);
+  \draw[<->] (0.75,1.15) -- (1.65,1.15) node[midway, above] {$H$};
+  % Zoomed inset
+  \draw[thick, dashed] (2.8,-1.2) circle (1.0);
+  \draw[thick] (-0.65,-0.61) to[bend right=20] (1.8,-1.2);
+  \draw[thick, ->] (2.45,-1.65) -- (2.45,-0.85) node[left] {\scriptsize $I\mathrm{d}\boldsymbol{l}_1$};
+  \draw[thick, ->] (2.45,-1.65) -- (3.05,-1.65) node[right] {\scriptsize $I\mathrm{d}\boldsymbol{l}_2$};
+  \draw[thick, ->] (2.45,-1.65) -- (3.05,-0.85) node[above] {\scriptsize $I\mathrm{d}\boldsymbol{l}$};
+  \draw[dashed] (2.45,-0.85) -- (3.05,-0.85) -- (3.05,-1.65);
+\end{tikzpicture}\\[2pt]
+\textit{电图2.4.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 52 ---
+【题5】如电图2.5.1所示，$C_+$ 和 $C_-$ 是沿 $z$ 轴放置的两根互相绝缘的长直非磁性导体，其中的电流分别沿 $z$ 轴的正方向和负方向流动，电流强度均为 $I$．电图2.5.1中画斜线的部分是两导体的正截面，它们分别是 $xy$ 平面中的部分圆，两圆的直径均为 $D$，两圆心的间距为 $\frac{D}{2}$，不难算出，两导体正截面的面积均为 $\left(\frac{1}{12}\pi + \frac{1}{8}\sqrt{3}\right)D^2$．每一根导体中的电流均匀地分布在自身的正截面内．试求两根导体之间空白区域内的磁场分布 $\boldsymbol{B}(x, y)$．【本题是1996年第27届 IPhO（国际中学生物理奥林匹克竞赛）试题的一部分．】
+\begin{center}
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \begin{scope}
+    \clip (-0.6,0) circle (1.35) (0.6,0) circle (1.35);
+    \foreach \t in {-2.6,-2.35,...,2.6} \draw[thick] (\t,-1.6) -- (\t+1.6,1.6);
+  \end{scope}
+  % Erase overlap lens cleanly
+  \begin{scope}
+    \clip (-0.6,0) circle (1.35);
+    \fill[white] (0.6,0) circle (1.35);
+  \end{scope}
+  \draw[thick] (-0.6,0) circle (1.35);
+  \draw[thick] (0.6,0) circle (1.35);
+  \draw[thick, ->] (-2.4,0) -- (2.5,0) node[below] {$x$};
+  \draw[thick, ->] (0,-1.7) -- (0,1.8) node[left] {$y$};
+  \node[below left] at (0,0) {$O$};
+  \node[fill=white, inner sep=2pt] at (-1.0,0.65) {$C_+$};
+  \node[fill=white, inner sep=2pt] at (1.0,0.65) {$C_-$};
+\end{tikzpicture}\\[2pt]
+\textit{电图2.5.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 53 ---
+【题6】如电图2.6.1所示，取直角坐标系 $xyz$，在 $-d \le x \le d$ 的一层无穷区域内均匀地传导电流，电流密度的方向为 $z$ 轴的正方向，大小恒定为 $j$．试求真空中磁感应强度 $\boldsymbol{B}$ 的分布．
+\begin{center}
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick] (-1.1,-1.5) -- (-1.1,1.6);
+  \draw[thick] (1.1,-1.5) -- (1.1,1.6);
+  \draw[thick, ->] (0,0) -- (2.4,0) node[below] {$x$};
+  \draw[thick, ->] (0,0) -- (0,1.9) node[left] {$y$};
+  \draw[fill=white, thick] (0,0) circle (0.14);
+  \fill (0,0) circle (1.5pt);
+  \node[left] at (-0.18,0) {$z$};
+  \draw[fill=white, thick] (0.55,-0.75) circle (0.14);
+  \fill (0.55,-0.75) circle (1.5pt);
+  \node[right] at (0.72,-0.7) {$\boldsymbol{j}$};
+  \draw (-1.1,-1.6) -- (-1.1,-2.05);
+  \draw (1.1,-1.6) -- (1.1,-2.05);
+  \draw[<->] (-1.1,-1.82) -- (1.1,-1.82) node[midway, fill=white, inner sep=2pt] {$2d$};
+\end{tikzpicture}\\[2pt]
+\textit{电图2.6.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 54 ---
+【题7】无限长直圆柱导体在没有电流时，自由电子的体电荷密度为常量 $\rho_0$，正离子的体电荷密度为 $-\rho_0$，导体内处于电中性．当沿导体长度方向通以直流电时，体电流会在导体中产生轴对称的环状分布磁场，沿轴向运动的自由电子便会在磁场力的作用下向中轴移动，从而破坏了原来的 $\rho_0$ 分布．当积聚的净电荷产生的径向电场与运动的自由电子所受的磁场力恰好抵消时，便形成只沿导体方向的稳恒电流．设此时自由电子的漂移速度为 $\bar{u}$．试求导体中净电荷密度的分布．
+\vfill
+\newpage
+
+% --- Page 55 ---
+【题8】如电图2.8.1所示，在水平面上有一根光滑的刚性细长杆，它可以无摩擦地绕固定的竖直轴旋转，转动惯量为 $I$．在杆周围有与转轴平行的匀强磁场 $\boldsymbol{B}$，其方向如电图2.8.1所示．把质量为 $m$、电量为 $q\ (q > 0)$ 的光滑带电小圆环套在杆上，设环与杆之间无电荷转移．
+\begin{enumerate}
+  \item 试问：杆连同环的旋转角速度 $\omega$ 取何值时，环在杆上任何位置均可相对杆静止？
+  \item 设杆的初始角速度 $\omega_0$ 大于第1问中的 $\omega$ 值，设开始时环静止于转轴位置，后因受微小扰动，环离开转轴位置沿杆运动．试问：环是否可能在到达杆的某一位置后，其径向速度为零，从而停留在该处相对杆保持静止？
+  \item 若杆的初始角速度改取第2问中所给初始角速度的 $\alpha$ 倍 $(\alpha > 0)$．试问：为使圆环的运动轨道保持不变，应如何改变磁场的大小？
+\end{enumerate}
+\begin{center}
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick] (-1.8,-0.9) -- (1.8,0.9);
+  \draw[thick] (-1.84,-0.83) -- (1.76,0.97);
+  \node[below right] at (-0.1,-0.15) {固定轴};
+  \draw[thick] (0.75,0.42) arc (60:300:0.12 and 0.2);
+  \node[above left] at (0.75,0.55) {$m, q$};
+  \draw[thick, ->] (1.95,0.6) arc (-20:55:0.45) node[above left] {$\omega$};
+  \draw[thick, ->] (-1.95,-0.6) arc (160:235:0.45) node[below right] {$\omega$};
+  \foreach \x/\y in {-1.9/1.1, 1.9/1.1, -1.9/-1.1, 1.9/-1.1} {
+    \draw (\x,\y) circle (0.13);
+    \draw (\x-0.09,\y-0.09) -- (\x+0.09,\y+0.09);
+    \draw (\x-0.09,\y+0.09) -- (\x+0.09,\y-0.09);
+    \node[right] at (\x+0.14,\y) {$\boldsymbol{B}$};
+  }
+\end{tikzpicture}\\[2pt]
+\textit{电图2.8.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 56 ---
+【题9】如电图2.9.1所示，半径为 $R$、质量为 $m$ 的匀质细圆环上均匀地分布着相对圆环固定不动的正电荷，总电量为 $Q$．$t = 0$ 时，圆环在水平地面上具有沿正东方向的平动速度 $v_0$，且无滚动．假设圆环与地面之间的摩擦系数为 $\mu$，在圆环周围只有沿水平面指向北方（电图2.9.1中垂直纸面向里为北方）的匀强地磁场 $B$．
+\begin{enumerate}
+  \item 为了使圆环在尔后的运动过程中始终不会离开地面，试求 $v_0$ 的取值范围．
+  \item 若 $v_0$ 在第1问的取值范围内，假设圆环最后能达到纯滚状态．试导出在达到纯滚前，圆环的平动速度 $v$ 与时间 $t$ 的关系．
+  \item 设 $v_0 = \frac{mg}{2QB}$，试求圆环达到纯滚状态的时刻 $T$．
+\end{enumerate}
+\begin{center}
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick] (0,0) circle (1.35);
+  \draw[thick] (-2.2,-1.35) -- (2.2,-1.35);
+  \foreach \x in {-1.8,-1.6,...,1.8} \draw (\x,-1.35) -- (\x-0.12,-1.5);
+  \node[below] at (0,-1.55) {$\mu$};
+  \fill (0,0) circle (1.5pt) node[right] {$O$};
+  \draw[thick, dashed] (0,0) -- (-135:1.35) node[midway, left] {$R$};
+  \node[above] at (0,1.4) {$m, Q$};
+  \node at (-1.85,-1.05) {西};
+  \node at (1.85,-1.05) {东};
+  \draw[thick, ->] (1.6,0) -- (2.4,0) node[midway, above] {$\boldsymbol{v}_0$};
+  \foreach \x in {-1.8, 1.8} {
+    \draw (\x,1.35) circle (0.13);
+    \draw (\x-0.09,1.26) -- (\x+0.09,1.44);
+    \draw (\x-0.09,1.44) -- (\x+0.09,1.26);
+    \node[right] at (\x+0.14,1.35) {$\boldsymbol{B}$};
+  }
+\end{tikzpicture}\\[2pt]
+\textit{电图2.9.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 57 ---
+【题10】如电图2.10.1所示，经 $U = 1000\text{ V}$ 电压加速的电子（加速前电子静止）从电子枪 $T$ 射出，其初速沿直线 $a$ 的方向．若要求电子能击中在 $\varphi = 60^\circ$ 方向、与枪口相距 $d = 5.0\text{ cm}$ 的靶 $M$．试求在以下两种情形，所需的匀强磁场的磁感应强度 $B$ 的大小．
+\begin{enumerate}
+  \item 磁场 $\boldsymbol{B}$ 垂直于直线 $a$ 与靶 $M$ 所确定的平面．
+  \item 磁场 $\boldsymbol{B}$ 平行于枪口 $T$ 向靶 $M$ 所引的直线 $TM$．
+\end{enumerate}
+【本题是1977年第10届 IPhO（国际中学生物理奥林匹克竞赛）的试题．】
+\begin{center}
+\begin{tikzpicture}[scale=1.0, >=Stealth]
+  \draw[thick] (-2.2,0.12) -- (-0.4,0.12) -- (0,0.06);
+  \draw[thick] (-2.2,-0.12) -- (-0.4,-0.12) -- (0,-0.06);
+  \node[above] at (-0.2,0.12) {$T$};
+  \draw[thick, dashed] (0,0) -- (2.8,0);
+  \node[above] at (2.2,0.05) {$a$};
+  \draw[thick, dashed] (0,0) -- (-48:2.4) node[below right] {$M$};
+  \node[below left] at (-48:1.2) {$d$};
+  \draw (0.5,0) arc (0:-48:0.5);
+  \node at (0.7,-0.25) {$\varphi$};
+\end{tikzpicture}\\[2pt]
+\textit{电图2.10.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 58 ---
+【题11】如电图2.11.1所示，设在本题所涉及的空间范围内有磁感应强度为 $B$ 的匀强磁场，其方向垂直纸平面向里．在纸平面上有一个长为 $h$ 的光滑绝缘空心细管 $MN$，在管的 $M$ 端内有一个质量为 $m$、电量为 $q\ (q > 0)$ 的带电小球 $P_1$，在管的 $N$ 端外侧有另一个不带电的小球 $P_2$．开始时，$P_1$ 相对管静止，管带着 $P_1$ 以垂直于管长度方向的速度 $u_1$ 在纸面上向电图2.11.1中正右方向运动，小球 $P_2$ 则以速度 $u_2$ 向着电图2.11.1中正左方向运动．设管的质量远大于 $m$，小球 $P_1$ 在管内运动对管运动的影响可以忽略．设重力可略．如果 $P_1$ 从管的 $N$ 端离开管后，最终能与 $P_2$ 相碰．试求满足此要求的 $u_2$ 的可能取值．
+\begin{center}
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick] (-0.12,-1.3) -- (-0.12,1.3);
+  \draw[thick] (0.12,-1.3) -- (0.12,1.3);
+  \fill (0,-1.1) circle (2pt);
+  \node[right] at (0.15,-1.1) {$M$};
+  \node[below] at (0,-1.35) {$P_1(m, q)$};
+  \fill (0,1.1) circle (2pt);
+  \node[right] at (0.15,1.1) {$N$};
+  \node[above] at (0,1.35) {$P_2$};
+  \node[left] at (-0.18,0) {$h$};
+  \draw[thick, ->] (0.35,0) -- (1.25,0) node[right] {$\boldsymbol{u}_1$};
+  \draw[thick, ->] (-0.35,1.1) -- (-1.25,1.1) node[left] {$\boldsymbol{u}_2$};
+  \foreach \x/\y in {-2.1/1.4, 2.1/1.4, -2.1/-1.4, 2.1/-1.4} {
+    \draw (\x,\y) circle (0.13);
+    \draw (\x-0.09,\y-0.09) -- (\x+0.09,\y+0.09);
+    \draw (\x-0.09,\y+0.09) -- (\x+0.09,\y-0.09);
+    \node[right] at (\x+0.14,\y) {$\boldsymbol{B}$};
+  }
+\end{tikzpicture}\\[2pt]
+\textit{电图2.11.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 59 ---
+【题12】如电图2.12.1所示，在半径为 $R$ 的圆筒形真空管中有两个隔板，将管内分为三个区域，两隔板中心各有个小孔 $A$ 和 $A'$，两孔间距为 $L$．在左边的区域 I 中有加速电场，在中间的区域 II 中有沿管轴方向的匀强磁场 $B$，在右边的区域 III 中既无电场也无磁场．区域 I 中的阴极 $K$ 连续发射的电子经其中的电场加速后，使穿过小孔 $A$ 的电子形成发散束进入区域 II．设穿过小孔 $A$ 的这些电子的速度在管轴方向的分量均为 $v$，设电子之间的相互作用可以忽略．当将区域 II 中沿管轴方向的磁感应强度的大小调到某些值时，从小孔 $A$ 进入区域 II 的电子便能穿过小孔 $A'$ 射出，把这些磁场的最小值表为 $B_0$．取从 $A$ 到 $A'$ 的方向为正方向，区域 II 中的磁场 $B$ 随时间 $t$ 变化的曲线如电图2.12.2所示．即从 $t = 0$ 起 $B$ 沿正方向，每经 $T/2$ 的时间 $B$ 反向一次，$T$ 就是 $B$ 的变化周期．从 $t = 0$ 开始，电子束连续地从小孔 $A$ 进入区域 II，设凡遇管壁的电子均被管壁吸收．
+\begin{enumerate}
+  \item 为了使从小孔 $A$ 进入区域 II 的电子能经小孔 $A'$ 到达区域 III，试求磁场 $B$ 变化周期的最小值 $T_0$．
+  \item 若取磁场变化周期 $T = 2T_0$，试在电图2.12.2的时间轴上标明电子能经小孔 $A'$ 到达区域 III 的时间区间．
+  \item 在进入区域 III 的电子束中，电子运动方向与管轴之间夹角的最大值是多少？
+\end{enumerate}
+\begin{center}
+\begin{minipage}[b]{0.48\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.85, >=Stealth]
+  \draw[thick] (0,-1.0) rectangle (4.2,1.0);
+  \draw[thick] (1.3,-1.0) -- (1.3,1.0);
+  \draw[thick] (2.9,-1.0) -- (2.9,1.0);
+  \draw[thick, dashed] (-0.3,0) -- (4.4,0);
+  \draw[thick] (-0.4,0) -- (0.3,0);
+  \draw[thick] (0.3,-0.22) -- (0.3,0.22);
+  \node[below] at (0.3,-0.25) {$K$};
+  \node at (0.65,0.65) {I};
+  \node at (2.1,0.65) {II};
+  \node at (3.55,0.65) {III};
+  \draw[fill=white, thick] (1.3,0) circle (2.2pt);
+  \draw[fill=white, thick] (2.9,0) circle (2.2pt);
+  \node[below left] at (1.2,-0.1) {$A$};
+  \node[below right] at (3.0,-0.1) {$A'$};
+  \draw[thick, ->] (1.6,0) -- (2.6,0) node[midway, below] {$B$};
+  \draw (4.35,1.0) -- (4.75,1.0);
+  \draw (4.35,0) -- (4.75,0);
+  \draw[<->] (4.55,0) -- (4.55,1.0) node[midway, fill=white, inner sep=1pt] {$R$};
+  \draw (1.3,-1.1) -- (1.3,-1.55);
+  \draw (2.9,-1.1) -- (2.9,-1.55);
+  \draw[<->] (1.3,-1.35) -- (2.9,-1.35) node[midway, fill=white, inner sep=1pt] {$L$};
+\end{tikzpicture}\\[2pt]
+\textit{电图2.12.1}
+\end{minipage}
+\hfill
+\begin{minipage}[b]{0.48\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.85, >=Stealth]
+  \draw[thick, ->] (0,-1.3) -- (0,1.4) node[left] {$B$};
+  \draw[thick, ->] (-0.2,0) -- (4.2,0) node[below] {$t$};
+  \node[below left] at (0,0) {$O$};
+  \node[left] at (0,0.85) {$B_0$};
+  \node[left] at (0,-0.85) {$-B_0$};
+  \draw[thick] (0,0.85) -- (0.8,0.85) -- (0.8,-0.85) -- (1.6,-0.85) -- (1.6,0.85) -- (2.4,0.85) -- (2.4,-0.85) -- (3.2,-0.85) -- (3.2,0.85) -- (3.9,0.85);
+  \node[below left] at (1.6,0) {$T$};
+  \node[below right] at (3.2,0) {$2T$};
+\end{tikzpicture}\\[2pt]
+\textit{电图2.12.2}
+\end{minipage}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 61 ---
+【题13】如电图2.13.1所示，一个实心圆柱形导体和一个中空圆柱形导体共轴，其间为真空，内圆柱体的半径为 $a$，外圆柱体的内半径为 $b$．外圆柱体相对内圆柱体可具有正电势 $V$，故称为阳极．在涉及的空间范围内可以存在匀强磁场，磁感应强度 $\boldsymbol{B}$ 的方向与圆柱体的中央轴平行，即垂直于电图2.13.1所在的纸平面并外指．设导体的感应电荷一律不予考虑．本题讨论电子在两圆柱体之间的真空中运动的动力学问题．设电子的静止质量为 $m$，电量为 $-e$，电子一律从内圆柱体表面射出．
+\begin{enumerate}
+  \item 设外圆柱体相对内圆柱体的电势为 $V$，设 $B = 0$．设有一个电子从内圆柱体表面逸出，初速可略．试求该电子打到阳极（外圆柱体）时的速度大小 $v$，先给出非相对论的答案，再给出相对论的答案．以下几问则无需考虑相对论效应．
+  \item 设 $V = 0$，设匀强磁场 $B$ 不为零．一个电子以径向初速度 $v_0$ 从内圆柱体表面射出，当磁场超过某一临界值 $B_c$ 时，电子将不能到达阳极（外圆柱体），试求此 $B_c$ 值，并在磁场略大于 $B_c$ 的情况下，定性画出电子与圆柱体相碰撞前的运动轨道．
+  \item 电子从圆柱体射出后，磁场对电子的作用可使电子获得相对圆柱体中央轴的非零角动量 $L$．试导出 $L$ 随时间 $t$ 的变化率 $\mathrm{d}L/\mathrm{d}t$ 的表达式．试进而证明，这一表达式意味着下述量 $L - k e B r^2$ 是一个不随电子运动而变化的守恒量．其中 $k$ 是一个无量纲的常量，$r$ 是从圆柱体中央轴到电子所在位置的距离．最后，试确定 $k$ 的值．
+  \item 设一个电子无初速地从内圆柱体表面逸出后不能到达阳极，则它与圆柱体中央轴的距离必定会达到某个相应的极大值 $r_{\max}$．试求电子到达该 $r_{\max}$ 距离的速度大小 $v$ 与 $r_{\max}$ 的关系．
+  \item 若感兴趣的是如何利用磁场 $B$ 来限制到达阳极的电子流．设当 $B$ 稍大于某个临界值 $B_c$ 时，从内圆柱体表面无初速地逸出的电子便不能到达阳极．试确定此 $B_c$ 值．
+  \item 加热内圆柱体，使电子从内圆柱体表面逸出时具有非零的初速度．设电子初速度沿 $\boldsymbol{B}$ 方向的分量为 $v_B$，沿径向向外的分量为 $v_r$，逆时针的角向分量为 $v_\varphi$．对于这种情形，试求刚好能使电子到达阳极的临界磁场 $B_c$．
+\end{enumerate}
+【本题是1996年第27届 IPhO（国际中学生物理奥林匹克竞赛）试题．】
+\begin{center}
+\begin{tikzpicture}[scale=0.9]
+  \draw[thick] (0,0) circle (1.6);
+  \draw[thick, pattern=north east lines] (0,0) circle (0.55);
+  \draw[thick] (0,0) -- (0.5,0.22);
+  \node[fill=white, inner sep=1pt] at (0.25,0.12) {$a$};
+  \draw[thick, dashed] (0,0) -- (-125:1.6) node[midway, left] {$b$};
+  \draw[thick] (1.6,1.3) circle (0.12);
+  \fill (1.6,1.3) circle (1.5pt);
+  \node[right] at (1.75,1.3) {$B$};
+\end{tikzpicture}\\[2pt]
+\textit{电图2.13.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 63 ---
+【题14】如电图2.14.1所示，一簇质量均为 $m$、电量均为 $q$ 的离子在 $P$ 点以同一速率 $v$ 沿 $xy$ 上半平面中的各个方向射出．垂直于 $xy$ 平面的均匀磁场 $B$ 将这些离子聚焦在 $R$ 点，$P$ 点与 $R$ 点相距为 $2a$，离子的轨道应是轴对称的．试确定磁场区的边界．设离子之间的相互作用可以忽略．\\
+［本题是1975年第8届 IPhO（国际中学生物理奥林匹克竞赛）试题．］
+\begin{center}
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick, ->] (-2.4,0) -- (2.8,0) node[below] {$x$};
+  \draw[thick, ->] (0,-0.3) -- (0,2.2) node[left] {$y$};
+  \node[below] at (0,-0.05) {$O$};
+  \node[below] at (-1.8,-0.05) {$P$};
+  \node[below] at (-0.9,-0.05) {$a$};
+  \node[below] at (0.9,-0.05) {$a$};
+  \node[below] at (1.8,-0.05) {$R$};
+  \foreach \ang in {20, 55, 90, 125, 160} {
+    \draw[thick, ->] (-1.8,0) -- ++(\ang:0.7);
+  }
+  \node[above] at (-1.8,0.72) {$v$};
+\end{tikzpicture}\\[2pt]
+\textit{电图2.14.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 64 ---
+【题15】如电图2.15.1所示，在 $xy$ 平面上有一束稀疏的电子（其间的相互作用可以忽略），在 $-H < y < H$ 范围内，从 $x$ 轴负半轴的远处以相同的速率 $v$ 沿着 $x$ 轴方向平行地向 $y$ 轴射来．试设计一磁场，使得：
+\begin{enumerate}
+  \item 所有电子都能在磁场力的作用下通过坐标原点 $O$．
+  \item 这一片电子最后扩展到 $-2H < y < 2H$ 范围内继续沿着 $x$ 轴方向向 $x$ 轴正半轴的远处平行地以相同速率 $v$ 射去．
+\end{enumerate}
+\begin{center}
+\begin{tikzpicture}[scale=0.9, >=Stealth]
+  \draw[thick, ->] (-2.2,0) -- (2.5,0) node[below] {$x$};
+  \draw[thick, ->] (0,-1.8) -- (0,1.9) node[left] {$y$};
+  \node[below left] at (0,0) {$O$};
+  \foreach \y in {0.65, 0.35, -0.35, -0.65} {
+    \draw[thick, ->] (-1.8,\y) -- (-1.1,\y);
+  }
+  \node[right] at (-1.1,0.35) {$\boldsymbol{v}$};
+  \node[right] at (-1.1,-0.35) {$\boldsymbol{v}$};
+  \draw (-2.4,0.65) -- (-1.9,0.65);
+  \draw (-2.4,0) -- (-1.9,0);
+  \draw[<->] (-2.15,0) -- (-2.15,0.65) node[midway, fill=white, inner sep=1pt] {$H$};
+  \foreach \y in {1.3, 0.7, -0.7, -1.3} {
+    \draw[thick, ->] (1.1,\y) -- (1.8,\y);
+  }
+  \node at (1.45,1.0) {$\boldsymbol{v}$};
+  \node at (1.45,-0.4) {$\boldsymbol{v}$};
+  \draw (1.9,1.3) -- (2.4,1.3);
+  \draw (1.9,0) -- (2.4,0);
+  \draw[<->] (2.15,0) -- (2.15,1.3) node[midway, fill=white, inner sep=1pt] {$2H$};
+\end{tikzpicture}\\[2pt]
+\textit{电图2.15.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 65 ---
+【题16】如电图2.16.1所示，在螺绕环的平均半径 $R$ 处有点源 $P$，从 $P$ 点沿磁力线方向注入小孔径角为 $2\alpha_0\ (\alpha_0 \ll 1^\circ)$ 的电子束，束中电子都是经电压 $U_0$ 加速从 $P$ 点出发的．设螺绕环中磁场 $B$ 的大小为常量，电子束中各电子间的相互作用可以忽略．
+\begin{enumerate}
+  \item 为了使电子束沿环形磁场运动，需要另外加一个使电子束偏转的均匀磁场 $B_1$，对于在环内沿半径为 $R$ 的圆形轨道运动的一个电子，试计算所需的 $B_1$ 的大小．
+  \item 当电子束沿环形磁场运动时，为了使电子束绕一圈有四个聚焦点，即如电图2.16.1所示，每绕过 $\pi/2$ 的圆周角聚焦一次．试问：$B$ 应为多大？（此处可忽略 $B_1$，并可忽略磁场 $B$ 的弯曲．）
+  \item 如果没有偏转磁场 $B_1$，电子束便不可能维持在环平面附近，它将沿垂直于环平面的方向做总体的漂移运动而离开环平面．
+  \begin{enumerate}
+    \item[(a)] 试证明：相对于注入半径 $R$，电子的径向偏离是有限大的．
+    \item[(b)] 试确定漂移速度的指向．（电子束的孔径角可以忽略．）
+  \end{enumerate}
+\end{enumerate}
+【本题是1987年第18届 IPhO（国际中学生物理奥林匹克竞赛）试题．】
+\begin{center}
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick] (0,0) circle (1.75);
+  \draw[thick] (0,0) circle (1.25);
+  \draw[thick, dashed] (0,0) circle (1.5);
+  \draw[thick, ->] (125:1.5) -- (128:1.5);
+  \draw[thick, ->] (-95:1.5) -- (-92:1.5);
+  \draw[thick, ->] (55:1.5) -- (58:1.5);
+  \draw[thick, dashed] (0,0) -- (-135:1.5) node[midway, above left] {$R$};
+  \fill (-15:1.5) circle (1.8pt) node[below] {$P$};
+  \draw[thick] (-15:1.5) -- ++(115:0.7);
+  \draw[thick] (-15:1.5) -- ++(65:0.7);
+  \draw (-15:1.5) ++(65:0.45) arc (65:115:0.45);
+  \node[above] at (1.5,0.18) {$2\alpha_0$};
+\end{tikzpicture}\\[2pt]
+\textit{电图2.16.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 67 ---
+【题17】如电图2.17.1所示，电磁铁的两极是长方形平面，其长度 $L$ 远大于两极的间距．在两极之间除边缘外，为匀强场区，磁感应强度为 $B_0$，边缘部分的磁力线有所弯曲，如电图2.17.1所示．取 $Oxyz$ 坐标，$z$ 轴为两极之间的中央轴，$yz$ 平面为两极之间的中分面，$xy$ 平面是磁铁的左侧面，$x$ 轴与 $\boldsymbol{B}_0$ 的方向一致．
+
+一电量为 $q > 0$ 的带电粒子，从 $x$ 轴的 $x_0$ 处（$x_0$ 的绝对值远小于两极间距）以平行 $z$ 轴的初始动量 $p_0\ (p_0 \gg q B_0 L)$，从磁铁两极的左侧面射入场区．
+\begin{enumerate}
+  \item 试求粒子通过场区后，在 $yz$ 平面上的小偏转角 $\theta_y$．（$\theta_y$ 取正表示向 $y$ 轴正方向偏转，$\theta_y$ 取负表示向 $y$ 轴负方向偏转．）
+  \item 试证明：粒子通过场区后，在 $xz$ 平面上的小偏转角近似为 $\theta_x = -\frac{x_0 \theta_y^2}{L}$．（$\theta_x$ 取正表示向 $x$ 轴正方向偏转，$\theta_x$ 取负表示向 $x$ 轴负方向偏转．）
+  \item 在 $x$ 轴上取一段直线 $x_0 \ge x \ge -x_0$，假设有一束粒子（电量均为 $q$，初始动量均为 $p_0$）从此段直线上各点出发，射向场区．忽略粒子之间的相互作用．试证明：这些粒子将近似地会聚在 $z$ 轴的某一点上，该点与磁铁右侧面的间距称为焦距 $f$，试导出 $f$ 的近似表达式．
+\end{enumerate}
+\begin{center}
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  % Top magnet pole
+  \draw[thick] (0,1.6) -- (0,0.85) -- (3.0,0.85) -- (3.0,1.6);
+  \node at (1.5,1.22) {磁铁};
+  % Bottom magnet pole
+  \draw[thick] (0,-1.6) -- (0,-0.85) -- (3.0,-0.85) -- (3.0,-1.6);
+  \node at (1.5,-1.22) {磁铁};
+  % Axes
+  \draw[thick, ->] (0,0) -- (0,2.0) node[left] {$x$};
+  \draw[thick, ->] (0,0) -- (1.1,0) node[below] {$z$};
+  \draw[thick, ->] (0,0) -- (-0.85,-0.85) node[below] {$y$};
+  \node[below right] at (-0.05,-0.05) {$O$};
+  % Momentum p0
+  \draw[thick, ->] (0,0.5) -- (0.95,0.5) node[right] {$\boldsymbol{p}_0$};
+  \node[left] at (0,0.45) {$x_0$};
+  % Magnetic field B0
+  \draw[thick, ->] (1.6,-0.55) -- (1.6,0.55);
+  \node[right] at (1.65,0) {$\boldsymbol{B}_0$};
+  \draw[thick, ->] (2.8,-0.55) -- (2.8,0.55);
+  \draw[thick, ->] (3.05,-0.55) to[bend right=15] (2.95,0.55);
+  \draw[thick, ->] (3.3,-0.55) to[bend right=25] (3.05,0.55);
+  % L dimension
+  \draw (0,-1.7) -- (0,-2.1);
+  \draw (3.0,-1.7) -- (3.0,-2.1);
+  \draw[<->] (0,-1.9) -- (3.0,-1.9) node[midway, fill=white, inner sep=2pt] {$L$};
+\end{tikzpicture}\\[2pt]
+\textit{电图2.17.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 69 ---
+【题18】位于坐标原点 $O$ 的粒子发射源，沿着 $y$ 轴正方向以初速 $v_0$ 发射质量为 $m$、电量为 $q$ 的相同带电粒子．设粒子之间的相互作用及重力均可忽略．
+\begin{enumerate}
+  \item 若在粒子运动的空间范围内沿 $z$ 轴正方向有均匀磁场 $B$，则带电粒子将在 $xy$ 平面内做圆周运动．若在该空间范围内沿 $y$ 轴正方向再加一均匀的弱电场 $E$，则粒子的圆轨道便会沿 $x$ 轴的正方向或负方向产生漂移．试分别就 $q > 0$ 与 $q < 0$ 两种情形，定性地判断这种漂移的方向，画出示意图，并计算相应的漂移速度（允许作适当的近似）．
+  \item 若第1问中的电场 $E$ 未必很弱，但仍均匀并沿 $y$ 轴正方向．试严格导出带电粒子沿 $x$ 方向与 $y$ 方向的速度分量 $v_x$ 与 $v_y$ 随时间 $t$ 的变化关系．取粒子从原点发射的时刻为初始时刻 $t = 0$．
+  \item 取消第1、第2问中的电场．设磁场非均匀，在 $y$ 轴方向上有一微小的线性梯度 $\frac{\mathrm{d}B}{\mathrm{d}y}$ 等于正的常量，则带电粒子也将沿 $x$ 轴方向漂移．试定性确定正、负带电粒子这种漂移的方向，并画出示意图．
+\end{enumerate}
+\vfill
+\newpage
+
+% --- Page 70 ---
+【题19】如电图2.19.1所示，在空间有一个方向与水平面平行且垂直纸面向里的足够大的匀强磁场 $B$ 的区域．在磁场区域中有 $a$ 和 $b$ 两点，相距为 $s$，$ab$ 连线在水平面上且与 $B$ 垂直．一质量为 $m$、电量为 $q\ (q > 0)$ 的粒子从 $a$ 点以 $v_0$ 的初速对着 $b$ 点射出．为了使粒子能经过 $b$ 点，试问：$v_0$ 可以取什么值？（注意，重力不可忽略．）
+\begin{center}
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick, dashed] (-1.6,0) -- (1.6,0);
+  \node[below] at (-1.6,-0.05) {$a$};
+  \node[below] at (1.6,-0.05) {$b$};
+  \draw[thick, ->] (-1.6,0.2) -- (-0.7,0.2) node[midway, above] {$\boldsymbol{v}_0$};
+  \node[left] at (-1.7,0.2) {$m, q$};
+  \draw (-1.6,-0.45) -- (-1.6,-0.9);
+  \draw (1.6,-0.45) -- (1.6,-0.9);
+  \draw[<->] (-1.6,-0.68) -- (1.6,-0.68) node[midway, fill=white, inner sep=2pt] {$s$};
+  \foreach \x/\y in {-1.6/1.0, 1.6/1.0, -1.6/-1.2, 1.6/-1.2} {
+    \draw (\x,\y) circle (0.13);
+    \draw (\x-0.09,\y-0.09) -- (\x+0.09,\y+0.09);
+    \draw (\x-0.09,\y+0.09) -- (\x+0.09,\y-0.09);
+    \node[right] at (\x+0.14,\y) {$\boldsymbol{B}$};
+  }
+\end{tikzpicture}\\[2pt]
+\textit{电图2.19.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 71 ---
+【题20】如电图2.20.1所示，两个平行金属棒与两金属弹簧构成回路．已知棒长为 $L$，质量为 $m$，只能做左、右对称的运动，边缘效应可以忽略．已知弹簧的劲度系数为 $k$，原长为 $l_0\ (l_0 \ll L)$．设以某种方式使回路中有恒定的电流 $I$，设电磁感应可以忽略．试求两棒围绕平衡位置做小振动的周期．
+\begin{center}
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick] (-1.1,-1.4) -- (-1.1,1.4);
+  \draw[thick] (1.1,-1.4) -- (1.1,1.4);
+  \draw[thick, ->] (-1.1,0.2) -- (-1.1,-0.2) node[left] {$I$};
+  \draw[thick, ->] (1.1,-0.2) -- (1.1,0.2) node[right] {$I$};
+  \node[left] at (-1.15,0.6) {$L, m$};
+  \node[right] at (1.15,0.6) {$L, m$};
+  \draw[thick] (-1.1,1.4) -- (-0.45,1.4);
+  \draw[thick, decorate, decoration={zigzag, segment length=2.4mm, amplitude=1.4mm}] (-0.45,1.4) -- (0.45,1.4);
+  \draw[thick] (0.45,1.4) -- (1.1,1.4);
+  \node[above] at (0,1.55) {$k, l_0$};
+  \draw[thick] (-1.1,-1.4) -- (-0.45,-1.4);
+  \draw[thick, decorate, decoration={zigzag, segment length=2.4mm, amplitude=1.4mm}] (-0.45,-1.4) -- (0.45,-1.4);
+  \draw[thick] (0.45,-1.4) -- (1.1,-1.4);
+  \node[below] at (0,-1.55) {$k, l_0$};
+\end{tikzpicture}\\[2pt]
+\textit{电图2.20.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 72 ---
+【题21】如电图2.21.1所示，半径为 $R$、质量为 $m$ 的匀质细圆环均匀带电，总电量为 $Q\ (Q > 0)$，放在光滑的水平面上．环内、外有垂直环面向上的均匀磁场 $\boldsymbol{B}$．若将圆环以角速度 $\omega$ 绕着通过圆心的竖直轴匀速旋转．试求环内因为这种转动而形成的附加张力．
+\begin{center}
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick] (0,0) ellipse (1.5 and 0.45);
+  \draw[thick, dashed, ->] (0,0) -- (0,1.6);
+  \draw[thick, ->] (-0.25,1.3) arc (170:360:0.25 and 0.08) node[right] {$\omega$};
+  \draw[thick, dashed] (0,0) -- (1.05,-0.32) node[midway, above right] {$R$};
+  \draw[thick, ->] (-1.9,-0.6) -- (-1.9,0.9);
+  \draw[thick, ->] (-0.75,-0.1) -- (-0.75,0.9);
+  \draw[thick, ->] (0.75,-0.1) -- (0.75,0.9);
+  \draw[thick, ->] (1.9,-0.6) -- (1.9,0.9) node[right] {$\boldsymbol{B}$};
+  \draw (-0.75,-0.7) -- (-0.75,-0.4);
+  \draw (0.75,-0.7) -- (0.75,-0.4);
+  \node at (0,-0.75) {$m, Q$};
+\end{tikzpicture}\\[2pt]
+\textit{电图2.21.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 73 ---
+【题22】如电图2.22.1所示，无限长直导线中载有电流 $I_1$，在它旁边的半径为 $R$ 的圆形线圈中载有电流 $I_2$．长直导线与圆线圈在同一平面内，圆心到长直导线的距离为 $L$，两电流的方向如电图2.22.1所示．试求圆线圈对长直导线的作用力．
+\begin{center}
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick, ->] (-1.8,-1.6) -- (-1.8,1.8) node[left] {$I_1$};
+  \draw[thick] (0.8,0) circle (1.2);
+  \draw[thick, ->] (0.8,0) ++(135:1.2) -- ++(45:0.05) node[above left] {$I_2$};
+  \draw[thick, ->] (0.8,0) ++(-45:1.2) -- ++(-135:0.05) node[below right] {$I_2$};
+  \fill (0.8,0) circle (1.5pt) node[left] {$O$};
+  \draw[thick, dashed] (0.8,0) -- (-20:1.2) ++(0,0);
+  \draw[thick, dashed] (0.8,0) -- ($(0.8,0)+(-20:1.2)$) node[midway, above right] {$R$};
+  \draw (-1.8,-1.35) -- (-1.8,-1.8);
+  \draw (0.8,-1.35) -- (0.8,-1.8);
+  \draw[<->] (-1.8,-1.58) -- (0.8,-1.58) node[midway, fill=white, inner sep=2pt] {$L$};
+\end{tikzpicture}\\[2pt]
+\textit{电图2.22.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 74 ---
+【题23】试证明：两个任意的闭合稳恒电流回路之间的相互作用力遵循牛顿第三定律．
+\begin{center}
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick] plot[smooth cycle, tension=0.75] coordinates {(-2.4,0.2) (-1.8,1.3) (-0.4,1.1) (-0.3,0.1) (-1.5,-0.4)};
+  \draw[thick, ->] (-2.2,0.95) -- (-2.3,0.75) node[above left] {$I_1$};
+  \node[below left] at (-2.2,-0.15) {$l_1$};
+  \draw[thick, ->] (-1.5,-0.4) -- (-1.2,-0.32);
+  \node[below] at (-1.3,-0.45) {$I_1\mathrm{d}\boldsymbol{l}_1$};
+  \draw[thick] plot[smooth cycle, tension=0.75] coordinates {(0.8,0.0) (1.5,0.6) (2.3,0.1) (2.2,-0.9) (1.2,-1.0)};
+  \draw[thick, ->] (1.95,-0.95) -- (1.75,-1.02) node[below right] {$I_2$};
+  \node[below left] at (1.2,-0.95) {$l_2$};
+  \draw[thick, ->] (0.8,-0.35) -- (0.8,0.05) node[above right] {$I_2\mathrm{d}\boldsymbol{l}_2$};
+  \draw[thick, ->] (-1.25,-0.33) -- (0.8,-0.12) node[midway, below] {$\boldsymbol{r}_{12}$};
+\end{tikzpicture}\\[2pt]
+\textit{电图2.23.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 75 ---
+【题24】在外磁场中的超导体，平衡后超导体内部的磁感应强度处处为零，超导体表面外侧的磁感应强度与表面平行．
+
+在如电图2.24.1所示 $Oxyz$ 直角坐标系中，$xy$ 平面是水平面，其中有一超导平板．$z$ 轴竖直向上，超导平板在 $z = 0$ 处，在 $z = h$ 处有一质量为 $m$、半径为 $r$、环心在 $z$ 轴上、环平面为水平面的匀质金属圆环，且 $r \gg h$．在圆环内通以稳恒电流，刚好使圆环漂浮在 $z = h$ 处．
+\begin{enumerate}
+  \item 试求圆环中的电流强度．
+  \item 若使圆环保持水平，从平衡位置稍稍偏上或偏下，则圆环将上、下振动．试求振动周期 $T_1$．
+  \item 当圆环处在平衡位置时，其中与 $x$ 轴平行的直径标为 $P_1P_2$，与 $y$ 轴平行的直径标为 $Q_1Q_2$．若保持 $P_1P_2$ 不动，使圆环绕 $P_1P_2$ 稍有倾斜，即使 $Q_1Q_2$ 与 $y$ 轴有很小的夹角，则圆环将以 $P_1P_2$ 为轴摆动．试求摆动周期 $T_2$．
+\end{enumerate}
+\begin{center}
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick, ->] (0,0) -- (2.8,0) node[below] {$y$};
+  \draw[thick, ->] (0,0) -- (0,2.2) node[left] {$z$};
+  \draw[thick, ->] (0,0) -- (-1.3,-1.0) node[left] {$x$};
+  \node[below right] at (0,0) {$O$};
+  \node at (1.5,-0.4) {超导平板};
+  % Floating ring at z=1.35
+  \draw[thick] (0,1.35) ellipse (1.25 and 0.35);
+  \draw[thick, ->] (0,1.7) -- (-0.1,1.7) node[above left] {$I$};
+  \draw[thick, ->] (0.5,1.03) -- (0.6,1.04) node[below right] {$I$};
+  \draw[thick, dashed] (-1.25,1.35) -- (1.25,1.35);
+  \draw[thick, dashed] (-0.55,1.03) -- (0.55,1.67);
+  \node[left] at (-1.3,1.35) {$Q_1$};
+  \node[right] at (1.3,1.35) {$Q_2$};
+  \node[below left] at (-0.55,1.03) {$P_1$};
+  \node[above right] at (0.55,1.67) {$P_2$};
+  \node[above right] at (1.05,1.55) {$m$};
+  \node[left] at (-0.3,1.15) {$r$};
+  \draw (1.9,1.35) -- (2.4,1.35);
+  \draw[<->] (2.15,0) -- (2.15,1.35) node[midway, fill=white, inner sep=1pt] {$h$};
+\end{tikzpicture}\\[2pt]
+\textit{电图2.24.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 76 ---
+【题25】如电图2.25.1所示是截面为任意形状的沿长度方向均匀磁化的柱形磁棒．在其中垂面上取柱体侧面内外两个无限接近的点 $1$ 和 $2$．试证明：$H_1 = H_2$，$B_1 \neq B_2$．在电图2.25.1中标出了棒内各点的磁化强度矢量的方向与中垂面垂直．
+\begin{center}
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick] (-1.6,-0.7) rectangle (1.6,0.7);
+  \draw[thick, dashed] (0,-1.0) -- (0,1.25);
+  \node[below] at (0,-1.05) {中垂面};
+  \fill (0,0.45) circle (1.8pt) node[right] {$1$};
+  \fill (0,0.95) circle (1.8pt) node[right] {$2$};
+  \draw[thick, ->] (-1.2,0) -- (-0.4,0) node[below] {$\boldsymbol{M}$};
+  \draw[thick, ->] (0.5,0) -- (1.3,0) node[below] {$\boldsymbol{M}$};
+\end{tikzpicture}\\[2pt]
+\textit{电图2.25.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 77 ---
+【题26】试采用等效磁荷的方法，证明已被均匀磁化的球壳形磁介质在无外加磁场的情况下，它的球心处的磁感应强度为零．
+\vfill
+\newpage
+
+% --- Page 78 ---
+【题27】由永久极化的电介质制成半径为 $R$ 的无限长圆柱体，已知圆柱体内与轴相距为 $r$ 处的极化强度 $P = \alpha r$，其中 $\alpha$ 是正的常量．
+\begin{enumerate}
+  \item 当圆柱体静止时，试求圆柱体内、外的电场能量密度．
+  \item 当圆柱体以角速度 $\omega$ 绕轴匀速转动时，试求圆柱体内、外磁场能量密度．
+\end{enumerate}
+\vfill
+\newpage

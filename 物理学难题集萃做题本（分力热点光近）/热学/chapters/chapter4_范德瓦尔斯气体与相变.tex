@@ -1,0 +1,404 @@
+% 范德瓦尔斯气体、液体、固体、相变 (共17题)
+
+% --- 题1 ---
+\textbf{【题1】}试求 $1\,\mathrm{mol}$ 范德瓦尔斯气体由温度 $T_1$、体积 $V_1$ 自由膨胀到体积 $V_2$ 时熵的增量。设气体的 $C_V, a, b$ 均为已知的常量。
+\vfill
+\newpage
+
+% --- 题2 ---
+\textbf{【题2】}$1\,\mathrm{mol}$ 氧气在节流过程中体积由高压一边的 $4.0\times 10^{-3}\,\mathrm{m^3}$ 增大到低压一边的 $1.2\times 10^{-2}\,\mathrm{m^3}$。已知氧气为范德瓦耳斯气体，范氏常量为 $a = 0.138\,\mathrm{N\cdot m^4/mol^2}$，$b = 3.2\times 10^{-5}\,\mathrm{m^3/mol}$，摩尔定体热容量恒定，为 $C_V = 20.8\,\mathrm{J/(mol\cdot K)}$。试计算节流过程前后氧气的温度变化。
+\vfill
+\newpage
+
+% --- 题3 ---
+\textbf{【题3】}一定量的乙醚封装在玻璃管内，一部分呈液态，另一部分呈气态，管内无其他杂质。若管内体积恰好为这些乙醚的临界体积，那么在缓慢加热到临界温度时，因气、液两相不再有差别而使液面消失，这就是临界现象的演示实验。假设 $1\,\mathrm{mol}$ 乙醚的状态方程为
+\[
+\left(p + \frac{a}{V^2}\right)(V - b) = RT
+\]
+即为范德瓦耳斯方程，如热图 4.3.1 所示。
+
+1. 已知乙醚的摩尔临界体积为 $V_K$，在温度为 $T$、压强为饱和蒸汽压时，气相和液相的摩尔体积分别为 $V_g$ 和 $V_l$。试确定在该温度时玻璃管中气相和液相各占总体积的百分比 $B_g$ 和 $B_l$。
+
+2. 在 $V_g \gg V_l$ 的条件下，试用 $a, b, T$ 来表述 $V_l$。
+
+3. 若在 $20\,^\circ\mathrm{C}$ 封装乙醚，那么应取 $B_l$ 为何值？
+
+已知乙醚临界点的 $T_K = 466.95\,\mathrm{K}$，$p_K = 34.60\,\mathrm{atm}$。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  \draw[->, thick] (0,0) -- (4.4,0) node[below] {$V$};
+  \draw[->, thick] (0,0) -- (0,3.2) node[left] {$p$};
+  \node[below left] at (0,0) {$O$};
+
+  % 范氏等温线示意
+  \draw[thick] (0.5, 2.5) .. controls (0.8, 0.9) and (1.1, 0.3) .. (1.2, 0.65)
+    .. controls (1.35, 1.3) and (1.6, 1.55) .. (2.15, 1.15)
+    .. controls (2.7, 0.75) and (3.2, 0.5) .. (3.7, 0.35);
+  \draw[thick] (0.6, 2.65) .. controls (0.9, 1.3) and (1.05, 1.0) .. (1.25, 1.25)
+    .. controls (1.45, 1.65) and (1.7, 1.75) .. (2.25, 1.35)
+    .. controls (2.8, 0.95) and (3.3, 0.65) .. (3.7, 0.45);
+  \draw[thick] (0.85, 2.8) .. controls (1.0, 2.15) and (1.2, 2.15) .. (1.45, 2.15)
+    .. controls (1.75, 2.15) and (2.2, 1.7) .. (3.7, 0.65);
+  \draw[thick] (1.1, 3.0) .. controls (1.7, 2.4) and (2.6, 1.6) .. (3.7, 0.85);
+
+  \node[above] at (1.35, 2.2) {$K$};
+  \node[right] at (2.4, 2.45) {$T_K$};
+  \draw[thick] (1.9, 1.95) -- (2.4, 2.4);
+  \node[below] at (3.2, 0.45) {$T$};
+
+  \draw[dashed] (0, 2.15) -- (1.4, 2.15) -- (1.4, 0);
+  \draw[dashed] (0, 1.15) -- (2.15, 1.15) -- (2.15, 0);
+  \draw[dashed] (0.9, 1.15) -- (0.9, 0);
+
+  \node[left] at (0, 2.15) {$p_K$};
+  \node[left] at (0, 1.15) {$p_0$};
+  \node[below] at (0.9, 0) {$V_l$};
+  \node[below] at (1.4, 0) {$V_K$};
+  \node[below] at (2.15, 0) {$V_g$};
+\end{tikzpicture}\\[4pt]
+\textit{热图 4.3.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题4 ---
+\textbf{【题4】}一种所谓的第二类永动机装置如热图 4.4.1 所示。图中水平放置的大容器密封但与大气导热，容器左侧 $A$ 处被围出一个毛细管区域，上方直通容器顶部，右方是实物 $B$，$B$ 的外面有相当大的空间 $C$。图中 $D$ 为一导通管，内有活塞 $E$ 可以无摩擦地左右移动。$F$ 和 $G$ 是两个活门，$F$ 可在一定的压差作用下打开，直到压差几乎为零时才能关闭；$G$ 则在一定的压差作用下关闭，直到压差几乎为零时又打开，使得 $D$ 与 $C$ 导通。图中水平虚线区域代表某种液体，它与图中所有固体部分均为完全润湿，空白部分只有该液体的饱和蒸汽。设计者依据：第一，图中用点标出的两处饱和蒸汽压 $p_1$ 和 $p_2$ 相同。第二，气体内部因高度差引起的附加压强。推证出该装置能往复地从单一热源（大气）吸取热量全部转换为机械功，而不产生其他影响。
+
+1. 试完成设计者的推证过程。
+
+2. 通过对这个永动机装置的否定，导出 $p_1$ 与 $p_2$ 之间的定量关系，所需参量可自行设取。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  % 外壳双层
+  \draw[thick] (-2.4, -1.7) rectangle (2.4, 1.9);
+  \draw[thick] (-2.2, -1.5) rectangle (2.2, 1.7);
+
+  % 液体区域 (底部与左侧毛细管A)
+  \foreach \y in {-1.35, -1.15, -0.95, -0.75} {
+    \draw[densely dashed] (-2.15, \y) -- (2.15, \y);
+  }
+  \foreach \y in {-0.55, -0.35, -0.15, 0.05, 0.25} {
+    \draw[densely dashed] (-2.15, \y) -- (-1.45, \y);
+  }
+  % 左侧凹液面
+  \draw[thick] (-2.2, 0.4) .. controls (-2.0, 0.28) and (-1.6, 0.28) .. (-1.4, 0.4);
+  % 右侧液面
+  \draw[thick] (0.55, -0.58) -- (2.2, -0.58);
+
+  % 隔板与实物 B
+  \draw[thick] (-1.4, 1.7) -- (-1.4, 0.72) -- (0.55, 0.72);
+  \fill[gray!65] (-1.4, -0.6) rectangle (0.55, 0.45);
+  \draw[thick] (-1.4, 0.45) -- (0.55, 0.45) -- (0.55, -0.6);
+  \draw[thick] (-1.65, -0.6) -- (0.75, -0.6);
+  \node[fill=white, inner sep=2pt] at (-0.42, -0.05) {$B$};
+
+  % 活门 F 和 G
+  \draw[thick] (-1.35, 0.72) -- (-1.15, 0.52);
+  \draw[thick] (0.45, 0.72) -- (0.25, 0.52);
+  \node[font=\small] at (-0.95, 0.58) {$F$};
+  \node[font=\small] at (-0.42, 0.58) {$D$};
+  \node[font=\small] at (0.05, 0.58) {$G$};
+
+  % 活塞 E 及连杆
+  \draw[thick] (0.55, 0.72) .. controls (0.65, 0.65) and (0.65, 0.52) .. (0.55, 0.45);
+  \draw[thick] (0.62, 0.58) -- (2.55, 0.58);
+  \node[above, font=\small] at (1.5, 0.62) {$E$};
+
+  % 标注点 p1, p0, p2, h, A, C
+  \fill (-1.8, 0.36) circle (0.04) node[above] {$p_1$};
+  \fill (1.0, 0.35) circle (0.04) node[below] {$p_0$};
+  \fill (1.0, -0.45) circle (0.04) node[above] {$p_2$};
+  \draw[<->] (1.35, -0.45) -- (1.35, 0.35) node[midway, fill=white, inner sep=1pt, font=\small] {$h$};
+
+  \node[fill=white, inner sep=1pt, font=\small] at (-1.8, -0.25) {$A$};
+  \node[font=\small] at (1.9, -0.05) {$C$};
+\end{tikzpicture}\\[4pt]
+\textit{热图 4.4.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题5 ---
+\textbf{【题5】}如热图 4.5.1 所示，在一根两端开口、内直径为 $1.0\,\mathrm{mm}$ 的圆柱形毛细管中，滴入一滴水，然后将它竖直放置。若这滴水在毛细管中分别形成：\textcircled{1} $2.00\,\mathrm{cm}$；\textcircled{2} $4.00\,\mathrm{cm}$；\textcircled{3} $2.98\,\mathrm{cm}$ 的水柱。试问：在这三种情况下水柱下端的液面是平面，还是向液体内部凹陷的或向液体外部凸出的曲面？设毛细管能完全润湿水，已知水的表面张力系数 $\alpha = 0.073\,\mathrm{N/m}$。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  \draw[thick] (-0.35, -1.6) -- (-0.35, 1.8);
+  \draw[thick] (0.35, -1.6) -- (0.35, 1.8);
+
+  % 上端凹液面与下端平液面
+  \draw[thick] (-0.35, 1.15) .. controls (-0.15, 0.92) and (0.15, 0.92) .. (0.35, 1.15);
+  \draw[thick] (-0.35, -1.1) -- (0.35, -1.1);
+  \foreach \y in {-0.95, -0.75, ..., 0.85} {
+    \draw[densely dashed] (-0.32, \y) -- (0.32, \y);
+  }
+
+  \node[font=\small] at (0, 1.38) {$p_0$};
+  \node[font=\small] at (0, -1.42) {$p_0$};
+  \fill (0, 0.9) circle (0.04);
+  \node[fill=white, inner sep=1pt, font=\small] at (0, 0.4) {$A$};
+  \node[fill=white, inner sep=1pt, font=\small] at (0, -0.6) {$B$};
+  \fill (0, -0.95) circle (0.04);
+
+  \draw (0.45, 0.9) -- (1.0, 0.9);
+  \draw (0.45, -0.95) -- (1.0, -0.95);
+  \draw[<->] (0.75, -0.95) -- (0.75, 0.9) node[midway, fill=white, inner sep=2pt] {$h$};
+\end{tikzpicture}\\[4pt]
+\textit{热图 4.5.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题6 ---
+\textbf{【题6】}如热图 4.6.1 所示，有一总长度为 $L$、粗细均匀的 $\mathrm{U}$ 形毛细管，将它的两个开口端竖直向下稍稍浸入两个容器的等高液面之中。因毛细作用，液体 $1$ 和液体 $2$ 分别在毛细管中上升了 $h_1$ 和 $h_2$ 的高度。设液体 $1$ 和 $2$ 的密度分别为 $\rho_1$ 和 $\rho_2$，它们与毛细管壁的接触角均为 $0^\circ$，设液体在毛细管中上升时管内气体无外漏，大气压强为 $p_0$。试求液体 $1$ 与液体 $2$ 的表面张力系数的比值。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  % 左容器
+  \draw[thick] (-2.6, 0.15) -- (-2.6, -1.0) -- (-0.8, -1.0) -- (-0.8, 0.15);
+  \draw[thick] (-2.6, -0.15) -- (-0.8, -0.15);
+  \foreach \y in {-0.3, -0.45, -0.6, -0.75, -0.9} {
+    \draw[densely dashed] (-2.55, \y) -- (-0.85, \y);
+  }
+  \node[below, font=\small] at (-1.7, -1.05) {$\rho_1, \alpha_1$};
+
+  % 右容器
+  \draw[thick] (0.8, 0.15) -- (0.8, -1.0) -- (2.6, -1.0) -- (2.6, 0.15);
+  \draw[thick] (0.8, -0.15) -- (2.6, -0.15);
+  \foreach \y in {-0.3, -0.45, -0.6, -0.75, -0.9} {
+    \draw[densely dashed] (0.85, \y) -- (2.55, \y);
+  }
+  \node[below, font=\small] at (1.7, -1.05) {$\rho_2, \alpha_2$};
+
+  % 倒U形毛细管
+  \draw[thick] (-1.85, -0.3) -- (-1.85, 1.8) arc (180:90:0.25) -- (1.6, 2.05) arc (90:0:0.25) -- (1.85, -0.3);
+  \draw[thick] (-1.62, -0.3) -- (-1.62, 1.68) arc (180:90:0.15) -- (1.47, 1.83) arc (90:0:0.15) -- (1.62, -0.3);
+
+  % 管内液柱
+  \draw[thick] (-1.85, 1.15) -- (-1.62, 1.15);
+  \foreach \y in {0.0, 0.2, 0.4, 0.6, 0.8, 1.0} {
+    \draw (-1.82, \y) -- (-1.65, \y);
+  }
+  \node[right, font=\small] at (-1.55, 0.55) {$h_1$};
+
+  \draw[thick] (1.62, 1.4) -- (1.85, 1.4);
+  \foreach \y in {0.0, 0.2, 0.4, 0.6, 0.8, 1.0, 1.2} {
+    \draw (1.65, \y) -- (1.82, \y);
+  }
+  \node[right, font=\small] at (1.9, 0.65) {$h_2$};
+
+  \node[below] at (0, 1.75) {$p_0$};
+\end{tikzpicture}\\[4pt]
+\textit{热图 4.6.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题7 ---
+\textbf{【题7】}已知水在 $1\,\mathrm{atm}$ 和 $4\,^\circ\mathrm{C}$ 时的表面张力系数 $\alpha = 7.24\times 10^{-2}\,\mathrm{N/m}$，等温压缩系数 $\beta = -\frac{1}{V}\left(\frac{\partial V}{\partial p}\right)_T = 4.75\times 10^{-5}\,\mathrm{atm^{-1}}$。若在 $1\,\mathrm{atm}$ 和 $4\,^\circ\mathrm{C}$ 时，水平液面下附近水的密度为 $\rho_0$。试问：在 $1\,\mathrm{atm}$ 和 $4\,^\circ\mathrm{C}$ 时，半径 $r = 1.0\times 10^{-6}\,\mathrm{cm}$ 的小水滴密度为多大？
+\vfill
+\newpage
+
+% --- 题8 ---
+\textbf{【题8】}在连通管的两端吹出两个相同的球形肥皂泡 $A$ 和 $B$ 后，如热图 4.8.1 所示，关闭活栓 $K$，活栓 $K_A$ 和 $K_B$ 则依旧打开，两泡内的空气经管相通，两泡相对平衡。
+
+1. 如热图 4.8.2 所示，若 $A$ 泡和 $B$ 泡的形状小于半球，试证明：$A$ 泡和 $B$ 泡之间的平衡是稳定的。如热图 4.8.3 所示，若 $A$ 泡和 $B$ 泡的形状大于半球，试证明：$A$ 泡和 $B$ 泡之间的平衡是不稳定的。
+
+2. 当 $A$ 泡和 $B$ 泡的形状大于半球，设两管口的半径均为 $r = 2.00\,\mathrm{cm}$，$A$ 泡和 $B$ 泡的半径均为 $r_2 = 2.50\,\mathrm{cm}$。试问：当 $A$ 泡和 $B$ 泡分别变化成何种形状时，两泡能再次达到平衡？设空气因压缩或膨胀所引起的密度变化可以忽略。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.88]
+  % --- 热图 4.8.1 ---
+  \begin{scope}[shift={(-4.2, 0)}]
+    \draw[thick] (-0.15, 2.2) -- (-0.15, 1.55) -- (-1.55, 1.55) -- (-1.55, 0.35);
+    \draw[thick] (0.15, 2.2) -- (0.15, 1.55) -- (1.55, 1.55) -- (1.55, 0.35);
+    \draw[thick] (-1.2, 0.35) -- (-1.2, 1.25) -- (1.2, 1.25) -- (1.2, 0.35);
+    % 活栓 K, KA, KB
+    \draw[thick, fill=white] (0, 1.9) circle (0.14) node[right=4pt, font=\small] {$K$};
+    \draw[thick, fill=white] (-0.75, 1.4) circle (0.14) node[below=4pt, font=\small] {$K_A$};
+    \draw[thick, fill=white] (0.75, 1.4) circle (0.14) node[below=4pt, font=\small] {$K_B$};
+    % 肥皂泡 A, B
+    \draw[thick] (-1.55, 0.35) arc (125:415:0.32);
+    \draw[thick] (1.2, 0.35) arc (125:415:0.32);
+    \node[font=\small] at (-1.38, -0.45) {$A$};
+    \node[font=\small] at (1.38, -0.45) {$B$};
+    \node[font=\small] at (0, -1.05) {\textit{热图 4.8.1}};
+  \end{scope}
+
+  % --- 热图 4.8.2 ---
+  \begin{scope}[shift={(0.4, 0)}]
+    \draw[thick] (-0.35, 1.8) -- (-0.35, 0.1);
+    \draw[thick] (0.35, 1.8) -- (0.35, 0.1);
+    \draw[thick] (-0.35, 0.1) arc (205:335:0.386);
+    \draw[dashed] (0, 0.6) -- (-0.35, 0.1);
+    \draw[dashed] (0, 0.6) -- (0.35, 0.1);
+    \draw (0.12, 0.32) -- (0.7, 0.7) node[right, font=\small] {$r_2$};
+    \draw (-0.35, 1.5) -- (-0.15, 1.5);
+    \draw (-0.25, 1.5) -- (-0.55, 1.95) node[above left=-2pt, font=\small] {$r_1$};
+    \node[font=\small] at (0, -1.05) {\textit{热图 4.8.2}};
+  \end{scope}
+
+  % --- 热图 4.8.3 ---
+  \begin{scope}[shift={(4.2, 0)}]
+    \draw[thick] (-0.25, 1.8) -- (-0.25, 0.35);
+    \draw[thick] (0.25, 1.8) -- (0.25, 0.35);
+    \draw[thick] (-0.25, 0.35) arc (122:418:0.47);
+    \draw[dashed] (0, -0.05) -- (-0.25, 0.35);
+    \draw[dashed] (0, -0.05) -- (0.25, 0.35);
+    \draw (0.12, 0.15) -- (0.65, 0.5) node[right, font=\small] {$r_2$};
+    \draw (-0.25, 1.5) -- (-0.08, 1.5);
+    \draw (-0.16, 1.5) -- (-0.45, 1.95) node[above left=-2pt, font=\small] {$r_1$};
+    \node[font=\small] at (0, -1.05) {\textit{热图 4.8.3}};
+  \end{scope}
+\end{tikzpicture}
+\end{center}
+\vfill
+\newpage
+
+% --- 题9 ---
+\textbf{【题9】}如热图 4.9.1 所示，半径为 $R$、密度为 $\rho$ 的匀质球浮在 $0\,^\circ\mathrm{C}$ 的某液体表面上，球心高出液面 $h$。设球的热膨胀可以忽略。已知液体的膨胀系数为 $\alpha$，表面张力系数 $\sigma$ 随摄氏温度 $t$ 的变化关系为 $\sigma(t) = \sigma_0(1 - \beta t)$，其中 $\beta$ 为常量。设液体对球完全润湿。试证明：当系统温度小幅度变化时，球浸入液体部分体积不变的条件为
+\[
+\frac{\beta - \alpha}{\alpha} = \frac{2R^4\rho g}{3\sigma_0(R^2 - h^2)}
+\]
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  \draw[thick] (0, 0.45) circle (1.4);
+  \draw[thick] (-2.6, 0) -- (-1.33, 0);
+  \draw[thick] (1.33, 0) -- (2.6, 0);
+  \draw[dashed, thick] (-1.33, 0) -- (1.33, 0);
+
+  \draw[dashed, thick] (0, 0.45) -- (0, 0) node[midway, left] {$h$};
+  \draw[dashed, thick] (0, 0.45) -- (1.33, 0) node[midway, above right=-2pt] {$R$};
+  \node[below] at (0.66, 0) {$r$};
+
+  % 切线方向表面张力 df
+  \draw[->, thick] (-1.33, 0) -- (-1.0, -1.05) node[below] {$\mathrm{d}f$};
+  \draw[->, thick] (1.33, 0) -- (1.0, -1.05) node[below] {$\mathrm{d}f$};
+  \draw[dashed] (1.33, 0) -- (1.33, -0.95);
+  \draw (1.33, 0) ++(-90:0.55) arc (-90:-107.5:0.55);
+  \node[font=\small] at (1.25, -0.72) {$\theta$};
+\end{tikzpicture}\\[4pt]
+\textit{热图 4.9.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题10 ---
+\textbf{【题10】}同一液体的两个球形膜碰撞在一起后，形成如热图 4.10.1 所示的对称连体膜。连体膜的两个球面（实际上是两个超过半球面的部分球面）的半径均为 $R$，中间相连的圆膜的半径为 $r$，圆膜边缘用一匀质细线围住。已知液体的表面张力系数为 $\sigma$，不计重力。试求细线内的张力 $T$。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  \draw[thick] (0, 0.72) arc (40:320:1.12);
+  \draw[thick] (0, -0.72) arc (-140:140:1.12);
+  \draw[thick] (0, -0.72) -- (0, 0.72);
+  \draw[dashed, thick] (-0.86, 0) -- (0.86, 0);
+  \draw[dashed, thick] (-0.86, 0) -- (0, 0.72) node[midway, above left=-2pt] {$R$};
+  \draw[dashed, thick] (0.86, 0) -- (0, 0.72) node[midway, above right=-2pt] {$R$};
+  \node[right] at (0.02, 0.28) {$r$};
+\end{tikzpicture}\\[4pt]
+\textit{热图 4.10.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题11 ---
+\textbf{【题11】}将一竖直无限大平板部分地浸入与其有润湿作用的液体中，两者之间的接触角为 $\theta$，液体密度为 $\rho$，表面张力系数为 $\alpha$。试求液体沿此板上升的高度。
+\vfill
+\newpage
+
+% --- 题12 ---
+\textbf{【题12】}由同种原子组成的均匀一维晶体中，只有最相邻的原子之间有相互作用（余皆可略），作用势为 $V(x) = -\frac{A}{x^6} + \frac{B}{x^{12}}$，其中 $x$ 是相邻原子的间距，$A$ 和 $B$ 是两个常量。
+
+1. 试求平衡原子间的平均距离。
+
+2. 当此晶体在平衡位置附近的相对形变为单位值时，试求其弹性劲度系数（用 $A$ 和 $B$ 表示）。
+
+3. 将晶体慢慢拉伸，试问：当形变为多大时，晶体会被拉断？
+\vfill
+\newpage
+
+% --- 题13 ---
+\textbf{【题13】}$\mathrm{NaCl}$ 晶体在平衡态时 $\mathrm{Na}^+$ 和最邻近的 $\mathrm{Cl}^-$ 之间的距离为 $r_0 = 2.81\times 10^{-10}\,\mathrm{m}$，绝热压缩系数为
+\[
+k_s = -\frac{1}{V}\left(\frac{\mathrm{d}V}{\mathrm{d}p}\right)_s = 3.3\times 10^{-11}\,\mathrm{m^2/N}
+\]
+马德隆常量为 $\alpha = 1.75$。试求平衡态时 $1\,\mathrm{mol}$ $\mathrm{NaCl}$ 晶体的结合能 $E_{p0}$。
+\vfill
+\newpage
+
+% --- 题14 ---
+\textbf{【题14】}质量为 $2.0\,\mathrm{kg}$、温度为 $-13\,^\circ\mathrm{C}$、体积为 $0.19\,\mathrm{m^3}$ 的氟利昂（其分子量为 $121$），在保持温度不变的条件下被压缩，体积减小为 $0.10\,\mathrm{m^3}$。试问：在此过程中有多少千克的氟利昂被液化？已知在 $-13\,^\circ\mathrm{C}$ 时，液态氟利昂的密度为 $\rho = 1.44\times 10^3\,\mathrm{kg/m^3}$，饱和蒸汽压为 $p_{\text{饱}} = 2.08\times 10^5\,\mathrm{Pa}$，又氟利昂的饱和蒸汽可近似看作理想气体。
+\vfill
+\newpage
+
+% --- 题15 ---
+\textbf{【题15】}液体 $A, B$ 互不相溶，它们的饱和蒸汽压 $p$ 与温度 $T$（绝对温标）的关系为
+\[
+\ln\frac{p_i}{p_0} = \frac{a_i}{T} + b_i,\qquad i = A\text{ 或 }B
+\]
+式中：$p_0$ 为标准大气压；$a, b$ 是由液体本身性质确定的常量。测出两个温度的 $p_i/p_0$ 值如下：
+\[
+40\,^\circ\mathrm{C},\quad \frac{p_A}{p_0} = 0.284,\quad \frac{p_B}{p_0} = 0.07278
+\]
+\[
+90\,^\circ\mathrm{C},\quad \frac{p_A}{p_0} = 1.476,\quad \frac{p_B}{p_0} = 0.6918
+\]
+
+1. 在外部压强为 $p_0$ 时，试分别确定 $A$ 和 $B$ 的沸点。
+
+2. 现将 $100\,\mathrm{g}$ 液体 $A$ 和 $100\,\mathrm{g}$ 液体 $B$ 先后注入容器内，并在 $B$ 的表面覆盖上一薄层非挥发性液体 $C$，$C$ 与 $A$ 和 $B$ 互不相溶，$C$ 的作用是防止 $B$ 的自由蒸发。如热图 4.15.1 所示，各液层都不厚，因此液体内因重力产生的附加压强均可忽略。已知液体 $A$ 和 $B$ 的分子质量之比为 $\gamma = \mu_A/\mu_B = 8$。缓慢而持续地加热容器，液体的温度 $t$（摄氏温标）随时间 $\tau$ 的变化关系如热图 4.15.2 所示。试求出热图 4.15.2 中的温度 $t_1$ 和 $t_2$（精确到 $1\,^\circ\mathrm{C}$），以及在 $\tau_1$ 时刻液体 $A$ 和液体 $B$ 的质量（精确到 $0.1\,\mathrm{g}$）。设 $A$ 和 $B$ 的蒸汽均可看作理想气体，因而服从道尔顿分压定律。
+
+【本题是 1989 年第 20 届 IPhO（国际中学生物理奥林匹克竞赛）试题。】
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  % --- 热图 4.15.1 ---
+  \begin{scope}[shift={(-3.5, 0)}]
+    \draw[thick] (-1.3, 1.8) -- (-1.3, 0) -- (1.3, 0) -- (1.3, 1.8);
+    \draw[thick] (-1.3, 0.55) -- (1.3, 0.55);
+    \draw[thick] (-1.3, 1.15) -- (1.3, 1.15);
+    \draw[thick] (-1.3, 1.32) -- (1.3, 1.32);
+
+    \node[font=\small] at (0, 0.28) {$A$};
+    \node[font=\small] at (0, 0.85) {$B$};
+    \draw[thick] (0.0, 1.24) -- (0.35, 1.65) node[above right=-2pt, font=\small] {$C$};
+    \node[font=\small] at (-1.0, 1.6) {$p_0$};
+
+    \node[font=\small] at (0, -0.5) {\textit{热图 4.15.1}};
+  \end{scope}
+
+  % --- 热图 4.15.2 ---
+  \begin{scope}[shift={(1.5, 0)}]
+    \draw[->, thick] (0,0) -- (3.6,0) node[below] {$\tau$};
+    \draw[->, thick] (0,0) -- (0,2.4) node[left] {$t$};
+
+    \draw[thick] (0,0) -- (0.7, 0.7) -- (2.1, 0.7) -- (2.7, 1.8) -- (3.2, 1.8);
+    \draw[dashed] (0, 0.7) -- (0.7, 0.7);
+    \draw[dashed] (0, 1.8) -- (2.7, 1.8);
+    \draw[dashed] (2.4, 0) -- (2.4, 1.25);
+
+    \node[left, font=\small] at (0, 0.7) {$t_1$};
+    \node[left, font=\small] at (0, 1.8) {$t_2$};
+    \node[below, font=\small] at (2.4, 0) {$\tau_1$};
+
+    \node[font=\small] at (1.8, -0.5) {\textit{热图 4.15.2}};
+  \end{scope}
+\end{tikzpicture}
+\end{center}
+\vfill
+\newpage
+
+% --- 题16 ---
+\textbf{【题16】}在一密闭容器内有冰、水和水蒸气各 $1\,\mathrm{g}$，三态共存达到平衡，系统的温度为 $t = 0.01\,^\circ\mathrm{C}$，压强为 $p = 4.58\,\mathrm{mmHg}$，容器内无其他物质。现在保持容器体积不变的条件下，对此系统缓慢加热，输入热量 $Q = 0.255\,\mathrm{kJ}$。试估算此系统再次达到平衡后，冰、水和水蒸气各自的质量。已知冰的升华热 $L_{\text{升}} = 2.83\,\mathrm{kJ/g}$，水的汽化热 $L_{\text{汽}} = 2.49\,\mathrm{kJ/g}$。
+\vfill
+\newpage
+
+% --- 题17 ---
+\textbf{【题17】}地球深处 $35\,\mathrm{km}$ 到 $2900\,\mathrm{km}$ 之间的区域为固态地幔，地幔的主要成分是固态硅酸盐。设硅酸盐的熔解热为 $L_m$，其液态密度与固态密度之比为 $\alpha$。试求地幔中硅酸盐岩石的熔点 $T_m$ 随 $r$ 的变化率，$r$ 是岩石与地心的距离。
+
+若已知地幔较上部位某处的 $T_m = 1300\,^\circ\mathrm{C}$，$\alpha = 0.9$，$L_m = 10^5\,\mathrm{cal/kg}$。试估算从该处往地心深处 $1000\,\mathrm{m}$ 后，$T_m$ 变化了多少？
+\vfill
+\newpage

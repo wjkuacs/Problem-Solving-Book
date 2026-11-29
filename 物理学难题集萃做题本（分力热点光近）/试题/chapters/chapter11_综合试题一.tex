@@ -1,0 +1,225 @@
+% 综合试题（一） (PDF printed pages 63-72)
+
+% --- Page 63 ---
+【题1】如综试（一）图1.1所示，在质量均匀的刚性圆盘中间切割出一个半径为原圆盘半径二分之一的同轴小圆盘，切割使得小圆盘与其外部的圆环之间形成很小的缝隙，缝隙的宽度虽可忽略，但它却使小圆盘与圆环之间只有点接触（实际上相接触的是垂直于盘面的一小段直线，其长度为盘的厚度）．如综试（一）图1.1所示，把小圆盘和圆环放在水平地面上，并通过打击使它们具有共同的沿水平方向的初速度 $v_0$．设圆环与地面之间的摩擦系数为 $\mu_0 = 0.5$，设圆环与小圆盘之间的摩擦系数为 $\mu$．
+\begin{enumerate}
+  \item 设在尔后的运动过程中，圆环与小圆盘之间曾发生过相对滑动，试确定 $\mu$ 的取值范围．
+  \item 设 $\mu = 0.2$，试计算系统最后的沿水平方向的速度．
+\end{enumerate}
+\begin{center}
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick] (0,0) circle (1.6);
+  \draw[thick] (0,0) circle (0.8);
+  \draw[thick] (-2.2,-1.6) -- (2.2,-1.6);
+  \node at (0,0) {小圆盘};
+  \node at (0,-1.2) {圆环};
+  \node[below] at (0,-1.65) {水平地面};
+  \draw[thick, ->] (1.8,0) -- (2.6,0) node[midway, above] {$v_0$};
+\end{tikzpicture}\\[2pt]
+\textit{综试（一）图1.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 64 ---
+【题2】试求解以下关于万有引力和天体运动的两小题．
+\begin{enumerate}
+  \item 设万有引力的大小为
+  \[
+    F = G\frac{Mm}{r^a}
+  \]
+  其中各量的意义不言而明．已知地球绕太阳运动的轨道是一个 $A \neq B$ 的椭圆，其中 $A$ 和 $B$ 分别是椭圆的半长轴和半短轴．
+  \begin{enumerate}
+    \item[(a)] 如果太阳位于椭圆的中心，试确定 $a$ 的可取值；
+    \item[(b)] 如果太阳位于椭圆的某个焦点上，试确定 $a$ 的可取值．
+  \end{enumerate}
+  \item 牛顿万有引力的大小为 $F = G\frac{Mm}{r^2}$．
+  \begin{enumerate}
+    \item[(a)] 已知太阳的质量为 $M$，地球绕太阳椭圆轨道的半长轴和半短轴分别为 $A$ 和 $B$．试求地球在距太阳最近点处的速度和地球椭圆运动的周期．
+    \item[(b)] 1994年7月16日20时15分，哈勃望远镜观察到了苏梅克-列维9号彗星的第一块碎片与木星相撞，尔后其他碎片相继与木星相撞．在这之前，彗星早已开始绕木星做椭圆运动，据天文测量数据绘制的椭圆运动轨道如综试（一）图2.1所示，图平面即为轨道所在平面．试根据此图估算彗星碎片刚进入木星大气层时相对木星的速度大小．
+  \end{enumerate}
+\end{enumerate}
+\begin{center}
+\begin{tikzpicture}[scale=0.82, >=Stealth]
+  % Elongated tilted ellipse
+  \begin{scope}[rotate=-58]
+    \draw[thick] (0,0) ellipse (2.9 and 0.48);
+    \fill (-2.75,0.03) circle (2.2pt);
+    \node[above right] at (-2.85,0.22) {木星中心};
+    \fill (-2.2,-0.32) circle (1.5pt) node[left] {\scriptsize 7月15日};
+    \fill (-1.45,-0.41) circle (1.5pt) node[left] {\scriptsize 7月1日};
+    \fill (-0.65,-0.46) circle (1.5pt) node[left] {\scriptsize 6月19日};
+    \fill (0.2,-0.47) circle (1.5pt) node[left] {\scriptsize 5月15日};
+    \fill (1.0,-0.44) circle (1.5pt) node[left] {\scriptsize 3月30日};
+    \fill (1.85,-0.36) circle (1.5pt) node[left, align=right] {\scriptsize 1994年\\[-2pt]\scriptsize 1月27日};
+    \fill (2.82,-0.12) circle (1.5pt) node[below] {\scriptsize 7月1日};
+    \fill (2.6,0.21) circle (1.5pt) node[right, align=left] {\scriptsize 1993年\\[-2pt]\scriptsize 3月25日};
+  \end{scope}
+  % Scale bar at bottom
+  \draw[thick] (-2.2,-3.4) -- (2.2,-3.4);
+  \foreach \x/\lbl in {-1.8/0, -0.6/10, 0.6/20, 1.8/30} {
+    \draw (\x,-3.4) -- (\x,-3.3);
+    \node[below] at (\x,-3.4) {\scriptsize $\lbl$};
+  }
+  \node[below] at (0,-3.8) {\scriptsize 距离 ($10^6\text{ km}$)};
+\end{tikzpicture}\\[2pt]
+\textit{综试（一）图2.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 66 ---
+【题3】试讨论四维欧氏空间中的四维单原子理想气体．
+\begin{enumerate}
+  \item 设分子的质量为 $m$，分子的四维平动速度矢量为 $\boldsymbol{v}$．设系统处于平衡态时，能量均分原理仍成立，每一个方向的平均平动动能 $\varepsilon_k$ 仍为 $kT/2$，其中 $k$ 为玻尔兹曼常量，$T$ 为热力学温度．
+  \begin{enumerate}
+    \item[(a)] 试写出温度为 $T$ 时气体分子的方均根速率 $\sqrt{\overline{v^2}}$；
+    \item[(b)] 试写出四维麦克斯韦速度分布律 $F_4(\boldsymbol{v})$ 的表达式；
+    \item[(c)] 试由 $F_4(\boldsymbol{v})$ 导出四维麦克斯韦速率分布律 $f_4(v)$ 的表达式；
+    \item[(d)] 试计算温度为 $T$ 时气体分子的平均速率 $\bar{v}$．
+  \end{enumerate}
+  \item 引入四维空间容器器壁的压强
+  \[
+    p = \frac{\mathrm{d}F}{\mathrm{d}S_3}
+  \]
+  式中：$F$ 为作用力；$S_3$ 为三维器壁的“面积”；在平衡时压强 $p$ 为常量．引入分子的四维数密度
+  \[
+    n = \frac{N}{V_4}
+  \]
+  式中：$N$ 为总分子数；$V_4$ 为四维体积；在平衡时数密度 $n$ 为常量．采用气体分子运动论的方法可以同样导出 $p = 2n\varepsilon_k$．
+  \begin{enumerate}
+    \item[(a)] 设四维理想气体的摩尔数为 $\nu$，试导出其平衡态的状态方程；
+    \item[(b)] 设四维理想气体的泊松比（即绝热指数）为常量 $\gamma$，试导出绝热过程的 $p(V_4)$ 方程；
+    \item[(c)] 单原子四维理想气体的某个准静态过程在 $p\text{-}V_4$ 坐标面上的过程线如综试（一）图3.1所示．试导出该过程的摩尔热容量 $C$．要求答案除数字外，只能包含一个 $R$ 参量，$R$ 仍定义为 $R = N_A k$，其中 $N_A$ 为阿伏伽德罗常量．
+  \end{enumerate}
+\end{enumerate}
+\vfill
+\newpage
+
+% --- Page 68 ---
+【题4】在如综试（一）图4.1所示的支流电路中，三个电源的电动势分别为
+\[
+  \mathscr{E}_1 = \mathscr{E}_0 \cos\left(\frac{1}{2}\omega t + 30^\circ\right), \qquad \mathscr{E}_2 = \mathscr{E}_0 \cos(\omega t + 45^\circ), \qquad \mathscr{E}_3 = \mathscr{E}_0 \cos(2\omega t + 60^\circ)
+\]
+且有
+\[
+  \omega L = \frac{1}{\omega C} = R
+\]
+试求通过电阻 $R$ 的电流 $i$ 以及在电阻 $R$ 上消耗的平均功率 $\bar{P}$．
+\begin{center}
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  % Outer loop
+  \draw[thick] (0,0) -- (0,3.0) -- (4.0,3.0) -- (4.0,0) -- cycle;
+  \draw[thick] (2.2,3.0) -- (2.2,0);
+  % R on top left
+  \draw[fill=white, thick] (0.7,2.88) rectangle (1.5,3.12);
+  \node[above] at (1.1,3.14) {$R$};
+  % E1 on bottom left
+  \fill[white] (0.85,-0.15) rectangle (1.35,0.15);
+  \draw[thick] (0.85,0) circle (2pt);
+  \draw[thick] (1.35,0) circle (2pt);
+  \draw[->] (1.4,0.22) -- (0.8,0.22);
+  \node[below] at (1.1,-0.15) {$\mathscr{E}_1$};
+  % E2 and L on middle branch
+  \fill[white] (2.05,1.9) rectangle (2.35,2.4);
+  \draw[thick] (2.2,2.4) circle (2pt);
+  \draw[thick] (2.2,1.9) circle (2pt);
+  \draw[->] (1.98,2.45) -- (1.98,1.85);
+  \node[right] at (2.3,2.15) {$\mathscr{E}_2$};
+  \fill[white] (2.0,0.6) rectangle (2.4,1.4);
+  \draw[thick, decorate, decoration={coil, aspect=0.5, segment length=2.4mm, amplitude=1.2mm}] (2.2,1.4) -- (2.2,0.6);
+  \node[left] at (2.0,1.0) {$L$};
+  % C and E3 on right branch
+  \fill[white] (3.75,2.0) rectangle (4.25,2.2);
+  \draw[thick] (3.75,2.2) -- (4.25,2.2);
+  \draw[thick] (3.75,2.0) -- (4.25,2.0);
+  \node[right] at (4.3,2.1) {$C$};
+  \fill[white] (3.85,0.6) rectangle (4.15,1.1);
+  \draw[thick] (4.0,1.1) circle (2pt);
+  \draw[thick] (4.0,0.6) circle (2pt);
+  \draw[->] (3.78,1.15) -- (3.78,0.55);
+  \node[right] at (4.1,0.85) {$\mathscr{E}_3$};
+\end{tikzpicture}\\[2pt]
+\textit{综试（一）图4.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 69 ---
+【题5】综试（一）图5.1所在的纸平面代表某惯性系中的一个平面．设在此平面上有以 $O$ 点为力心的径向向心静电场，其电场强度分布为
+\[
+  \boldsymbol{E}(\boldsymbol{r}) = -k r^{-\beta} \frac{\boldsymbol{r}}{r}, \qquad \beta \neq 1
+\]
+式中：$\boldsymbol{r}$ 是平面上所要考察的点相对 $O$ 点的位矢；$k$ 是正的常量；$\beta$ 为常量．
+
+静电场中的 $S$ 点是带电粒子发射源，发射的带电粒子的电量均为 $q > 0$，质量均为 $m$，粒子间的相互作用可略．在理想情况下，从 $S$ 发射的带电粒子具有横向速度 $\boldsymbol{v}_0$，且尔后粒子刚好能绕力心 $O$ 点做匀速圆周运动．
+\begin{enumerate}
+  \item 试确定 $S$ 点相对 $O$ 点的位矢 $\boldsymbol{r}_0$ 的大小 $r_0$．
+  \item 设从 $S$ 点发射的粒子束在横向邻域有一个很小的散射角 $\alpha$ 范围，如综试（一）图5.1中虚线所示（即图中矢量 $\boldsymbol{v}_0$ 在 $\alpha$ 角的范围内，当然未必刚好居中），但每个粒子的初始速率仍为 $v_0$．试问：$\beta$ 取哪些值可使这些粒子重新会聚，且会聚点与 $O$ 点的距离仍为 $r_0$？
+  再求第一次重新会聚前，粒子束绕 $O$ 点转过的角度（称为聚焦角）$\varphi_1$，以及从 $S$ 点开始转到 $\varphi_1/2$ 时粒子束的径向宽度 $\Delta r_1$，并就 $\beta = -13$ 的特例画出粒子束绕 $O$ 点转过 $2\pi$ 角的轨迹．
+  \item 保留第2问开始时确定的 $\beta$ 取值范围，设从 $S$ 点发射的粒子束无散射，但横向速度的大小分布在从 $v_0$ 到 $v_0 + \Delta v_0$ 的小范围内（$\Delta v_0 > 0$），于是粒子束将会先散开尔后又会聚到一点．试求这种情况下的聚焦角 $\varphi_2$，并求从 $S$ 点出发转到 $\varphi_2/2$ 时，粒子束的径向宽度 $\Delta r_2$，最后仍就 $\beta = -13$ 的特例画出粒子束绕 $O$ 点转过 $2\pi$ 角的轨迹．
+\end{enumerate}
+\begin{center}
+\begin{tikzpicture}[scale=1.0, >=Stealth]
+  \draw[thick, ->] (0,0) -- (3.8,0) node[below] {$S$};
+  \node[below left] at (0,0) {$O$};
+  \node[below] at (1.9,0) {$r_0$};
+  \draw[thick, ->] (0,0) -- (54:3.2) node[midway, above left] {$r$};
+  \draw[thick, ->] (54:3.0) ++(0.15,-0.1) -- ++(234:1.4) node[midway, below right] {$\boldsymbol{E}(r)$};
+  \draw[thick, ->] (3.8,0) -- (3.8,1.5) node[right] {$\boldsymbol{v}_0$};
+  \draw[thick, dashed] (3.8,0) -- (3.3,1.2);
+  \draw[thick, dashed] (3.8,0) -- (4.3,1.2);
+  \draw (3.8,0) ++(67:0.75) arc (67:113:0.75);
+  \node at (3.8,0.95) {$\alpha$};
+\end{tikzpicture}\\[2pt]
+\textit{综试（一）图5.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 71 ---
+【题6】已知隧道 $A_1B_1$ 的长度为 $L_1$，火车 $A_2B_2$ 的静长为 $L_2$，$L_2 > L_1$．
+\begin{enumerate}
+  \item 如综试（一）图6.1所示，设火车以匀速率 $v$ 驶进隧道，使得地面 $S_1$ 系中的观察者发现 $A_2$ 与 $A_1$ 相遇时，$B_2$ 与 $B_1$ 也相遇．试求 $v$ 值．
+  \item 引入随火车一起运动的惯性系 $S_2$，在 $S_2$ 系中的观察者必定认为 $A_1$ 与 $A_2$ 先相遇，尔后 $B_1$ 与 $B_2$ 相遇．试求其间的时间间隔 $\Delta t_2$．
+  \item 设隧道 $A_1$ 端封闭，$B_1$ 端有一大门．$S_1$ 系中的观察者既然认定 $A_2$ 与 $A_1$ 相遇时 $B_2$ 与 $B_1$ 也相遇，便可在这一时刻把 $B_1$ 端的大门关闭，将火车 $A_2B_2$ 装入隧道．设 $S_2$ 系不会因火车运动受阻而减速，即 $S_2$ 始终是一个惯性系．$S_2$ 系的观察者认为，$A_1$ 与 $A_2$ 相遇后，需经 $\Delta t_2$ 时间，$B_1$ 才与 $B_2$ 相遇，但又必须承认火车会被装入隧道这一事实．为此，$S_2$ 系的观察者提出一种可能的物理模型来进行解释．
+
+  为了使问题简化，设隧道质量足够大，而且不会发生形变．当隧道封闭的 $A_1$ 端与火车的 $A_2$ 端相遇时，即令带动 $A_2$ 端以 $v$ 速率向综试（一）图6.2的右方运动．如果 $A_2$ 被带动的瞬间，火车的所有部位（包括 $B_2$ 端）都被以 $v$ 速率向右带动，即若火车具有经典的刚性结构，则隧道不可能把火车关入．现在假设被带动事件在火车中以一恒定的有限速度 $u$ 从 $A_2$ 传递到 $B_2$，便有可能在 $B_2$ 被带动之前或被带动之时，$B_1$ 已到达 $B_2$ 位置，则 $B_1$ 端的大门可将火车关入．
+
+  试先根据上述模型，确定 $u$ 的可取值．再假设 $u$ 是一个独立于 $v$ 和 $L_2$ 的火车内部结构参量，试证明 $u \le c$．
+\end{enumerate}
+\begin{center}
+\begin{minipage}[b]{0.48\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.82, >=Stealth]
+  \draw[thick] (-2.2,0.5) -- (0,0.5);
+  \draw[thick] (-2.2,-0.5) -- (0,-0.5);
+  \node[above] at (-2.0,0.5) {$A_1$};
+  \node[above] at (0,0.5) {$B_1$};
+  \node[below] at (-1.1,-0.55) {隧道};
+  \draw[thick, ->] (0.5,0) -- (-0.4,0) node[midway, above] {$v$};
+  \draw[thick] (0.7,-0.4) rectangle (3.5,0.4);
+  \node[above] at (2.1,0.45) {火车};
+  \node[below] at (0.8,-0.45) {$A_2$};
+  \node[below] at (3.4,-0.45) {$B_2$};
+\end{tikzpicture}\\[2pt]
+\textit{综试（一）图6.1}
+\end{minipage}
+\hfill
+\begin{minipage}[b]{0.48\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.82, >=Stealth]
+  \draw[thick] (0,0.6) -- (-2.4,0.6) -- (-2.4,-0.6) -- (0,-0.6) -- (0.6,-1.1);
+  \node[below right] at (0.5,-0.95) {门};
+  \node[above] at (-2.4,0.6) {$A_1$};
+  \node[above] at (0,0.6) {$B_1$};
+  \draw[thick] (-2.25,-0.4) rectangle (0.8,0.4);
+  \node[right] at (-2.2,0) {$A_2$};
+  \node[right] at (0.85,0) {$B_2$};
+  \draw[thick, ->] (-1.6,-1.1) -- (-0.5,-1.1) node[midway, below] {$v$};
+\end{tikzpicture}\\[2pt]
+\textit{综试（一）图6.2}
+\end{minipage}
+\end{center}
+\vfill
+\newpage

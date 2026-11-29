@@ -1,0 +1,153 @@
+% 综合试题（四） (PDF printed pages 90-97)
+
+% --- Page 90 ---
+【题1】刚体转动惯量的计算．
+\begin{enumerate}
+  \item 如综试（四）图1.1所示，在形状不规则且未必匀质的薄平板刚体中，$P_1$ 和 $P_2$ 两点相距 $2l$，$P_2$ 和 $P_3$ 两点相距 $l$，$P_3$ 和 $P_1$ 两点相距 $\sqrt{3}l$．已知刚体绕通过 $P_1$ 点的垂直轴（垂直于薄平板的轴）的转动惯量为
+  \[
+    I_1 = I_c + ml^2
+  \]
+  刚体绕通过 $P_2$ 点的垂直轴的转动惯量为
+  \[
+    I_2 = I_c + 3ml^2
+  \]
+  其中：$I_c$ 为刚体绕通过质心 $C$ 点［综试（四）图1.1中未画出］的垂直轴的转动惯量，$m$ 为刚体的质量．设 $I_c, m$ 和 $l$ 已知．试求刚体绕通过 $P_3$ 点的垂直轴的转动惯量 $I_3$．
+  \item (a) 已知匀质薄球壳的质量为 $m$，半径为 $R$．试求球壳绕其直径的转动惯量 $I_R$．
+  (b) 椭圆细环的半长轴为 $A$，半短轴为 $B$，质量为 $m$（未必匀质），已知该环绕长轴的转动惯量为 $I_A$．试求该环绕短轴的转动惯量 $I_B$．
+  \item 如综试（四）图1.2所示，匀质立方体的边长为 $a$，质量为 $m$，试求该立方体绕对角线轴 $PQ$ 的转动惯量 $I$．
+\end{enumerate}
+\begin{center}
+\begin{minipage}[b]{0.44\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.9]
+  \draw[thick] plot[smooth cycle, tension=0.8] coordinates {(-1.3,0.4) (-0.6,1.3) (0.7,1.2) (1.3,0.3) (1.1,-0.9) (-0.2,-1.3) (-1.1,-0.7)};
+  \coordinate (P1) at (-0.3,0.85);
+  \coordinate (P2) at (-0.3,-0.85);
+  \coordinate (P3) at (0.65,-0.25);
+  \draw[thick, dashed] (P1) -- (P2) node[midway, left] {$2l$};
+  \draw[thick, dashed] (P2) -- (P3) node[midway, below right] {$l$};
+  \draw[thick, dashed] (P1) -- (P3) node[midway, above right] {$\sqrt{3}l$};
+  \node[above left] at (P1) {$P_1$};
+  \node[below left] at (P2) {$P_2$};
+  \node[right] at (P3) {$P_3$};
+\end{tikzpicture}\\[2pt]
+\textit{综试（四）图1.1}
+\end{minipage}
+\hfill
+\begin{minipage}[b]{0.50\linewidth}
+\centering
+\begin{tikzpicture}[scale=0.9]
+  % Cube: front face (0,0)-(1.8,0)-(1.8,1.8)-(0,1.8), back offset (0.6,0.5)
+  \draw[thick] (0,0) rectangle (1.8,1.8);
+  \draw[thick] (0,1.8) -- (0.6,2.3) -- (2.4,2.3) -- (1.8,1.8);
+  \draw[thick] (1.8,0) -- (2.4,0.5) -- (2.4,2.3);
+  \draw[thick, dashed] (0,0) -- (0.6,0.5) -- (2.4,0.5);
+  \draw[thick, dashed] (0.6,0.5) -- (0.6,2.3);
+  % Diagonal PQ from front-top-left (0,1.8) to back-bottom-right (2.4,0.5)
+  \draw[thick, dashed] (-0.4,2.02) -- (2.8,0.28);
+  \node[above] at (-0.3,2.0) {$P$};
+  \node[below] at (2.8,0.25) {$Q$};
+\end{tikzpicture}\\[2pt]
+\textit{综试（四）图1.2}
+\end{minipage}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 92 ---
+【题2】长方体匀质木料的正截面为正方形，木料放在水中，设其长边始终与水平面平行．
+\begin{enumerate}
+  \item 试求木料浮在水面上（即木料的一部分在水面下方，另一部分在水面上方）达到平衡的条件．
+  \item 设木料对称地浮在水面上，且只有一条长边没于水中，达到平衡．试讨论平衡的稳定性．
+\end{enumerate}
+解题所需参量可自行设定．
+\vfill
+\newpage
+
+% --- Page 93 ---
+【题3】如综试（四）图3.1所示，质量为 $m$、长为 $2l$ 的刚性均匀细杆，其上端 $A$ 套在水平光滑横梁上，且可无摩擦地滑动．开始时 $A$ 与横梁左端相距为 $s$，细杆静止且与竖直方向夹 $60^\circ$ 角，尔后细杆自由摆下．
+\begin{enumerate}
+  \item 若 $s$ 足够长，试问细杆的摆动周期与另一个长为 $1.1l$、上端固定、幅角也为 $60^\circ$ 的单摆的摆动周期相比，哪一个周期长？
+  \item 若因 $s$ 不够长，当杆的下端摆到最低位置时，$A$ 端刚好脱离横梁使杆掉下．如果细杆的各部分刚好能够同时朝下落地，试求横梁距水平地面的高度 $h$．
+\end{enumerate}
+\begin{center}
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  % Beam and right post
+  \draw[thick] (-2.2,2.2) -- (2.4,2.2) -- (2.4,0);
+  \draw[thick] (-2.2,2.1) -- (2.3,2.1) -- (2.3,0);
+  % Ground
+  \draw[thick] (-2.4,0) -- (3.0,0);
+  \foreach \x in {-2.2,-2.0,...,2.8} \draw (\x,0) -- (\x-0.12,-0.15);
+  % Rod at A(0,2.15) tilted 60 deg from vertical
+  \draw[thick, fill=gray!40] (0,2.1) -- ++(-150:1.9) -- ++(120:0.08) -- ++(30:1.9) -- cycle;
+  \draw[thick] (-0.06,2.1) arc (180:0:0.06);
+  \node[above right] at (0.05,2.2) {$A$};
+  \draw[thick, dashed] (0,2.1) -- (0,0.6);
+  \draw (0,2.1) ++(-90:0.55) arc (-90:-150:0.55);
+  \node at (-0.32,1.4) {$60^\circ$};
+  \node[above left] at (-0.95,1.55) {$2l$};
+  % Dimensions s and h
+  \draw (-2.2,2.35) -- (-2.2,2.7);
+  \draw (0,2.35) -- (0,2.7);
+  \draw[<->] (-2.2,2.52) -- (0,2.52) node[midway, fill=white, inner sep=1pt] {$s$};
+  \draw (2.55,2.2) -- (2.95,2.2);
+  \draw[<->] (2.75,0) -- (2.75,2.2) node[midway, fill=white, inner sep=1pt] {$h$};
+\end{tikzpicture}\\[2pt]
+\textit{综试（四）图3.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 94 ---
+【题4】如综试（四）图4.1所示，在光滑的水平面上有一个固定的光滑大圆环，一个小的发射装置 $P$ 紧贴在圆环的内侧，开始时处于静止状态，且头部朝右，尾部朝左．在 $P$ 内存有许多微小的光滑珠子，这些珠子的总质量与空的发射装置的质量相同．设从某时刻起，$P$ 从其尾部不断向后发射小珠子，由于珠子微小，发射可认为是连续进行的．设珠子射出时相对 $P$ 的速率是常量，设单位时间发射的珠子质量也是常量．再设当 $P$ 的头部与前方运动过来的珠子相遇时，$P$ 刚好将其中的珠子全部发射完．
+\begin{enumerate}
+  \item 试求 $P$ 在发射珠子的全过程中，$P$ 相对圆环转过的总角度 $\theta$（要求精确到 $1^\circ$）；
+  \item 若 $P$ 的头部遇到前方运动过来的珠子时，能将珠子吞入其中且不再发射．试确定 $P$ 相对圆环的最终运动速率 $v_e$．
+\end{enumerate}
+\begin{center}
+\begin{tikzpicture}[scale=0.95]
+  \draw[thick] (0,0) circle (1.7);
+  \draw[thick] (80:1.58) arc (80:100:1.58) -- (102:1.42) arc (102:78:1.42) -- cycle;
+  \node[below] at (0,1.4) {$P$};
+  \node[below left] at (-0.35,1.42) {尾};
+  \node[below right] at (0.35,1.42) {头};
+\end{tikzpicture}\\[2pt]
+\textit{综试（四）图4.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 95 ---
+【题5】设想有一全空间为平面的二维世界，其中库仑力为距离一次方反比径向力，表示为
+\[
+  \boldsymbol{F} = \frac{Qq}{2\pi \varepsilon_0^* r^2} \boldsymbol{r}
+\]
+式中：$\varepsilon_0^*$ 为相应的真空常量．
+\begin{enumerate}
+  \item 在该空间中定义一种新的线元矢量 $\mathrm{d}\boldsymbol{l}$，其大小等于线元长度，其方向为线元的外法线方向．试导出该空间中相应的真空静电场的高斯定理．
+  \item 试通过特例验证真空静电场的能量密度（单位面积的静电场能量）$w$ 与电场强度的平方 $E^2$ 成正比．
+  \item 利用上述 $w$ 与 $E$ 的关系，试求均匀带电圆环（电量为 $Q > 0$，半径为 $R$）环上的电场强度 $E_R$．
+  \item 设该空间内有一如综试（四）图5.1所示的形状不规则的非零有限区域，其上均匀带电，电荷密度（单位面积的电量）为 $\sigma > 0$．试证明此时全空间电场的能量发散．
+\end{enumerate}
+\begin{center}
+\begin{tikzpicture}[scale=0.95]
+  \draw[thick] plot[smooth cycle, tension=0.75] coordinates {(-1.3,0.2) (-0.7,1.1) (0.5,1.3) (1.4,0.4) (1.2,-0.8) (0.2,-1.3) (-1.1,-0.9)};
+  \node at (0,0) {$\sigma$};
+\end{tikzpicture}\\[2pt]
+\textit{综试（四）图5.1}
+\end{center}
+\vfill
+\newpage
+
+% --- Page 97 ---
+【题6】在惯性系中 $S$ 平面上的 $O$ 点有一个带电量为 $Q > 0$ 的固定点电荷，另一个带负电 $-q\ (q > 0)$ 的质点 $P$ 受点电荷 $Q$ 的库仑力作用，绕 $O$ 点在 $S$ 平面上做有界曲线运动．设 $P$ 点的初始相对论能量为 $E_0$，$P$ 点相对 $O$ 点的初始角动量为 $L_0$，且有
+\[
+  \frac{qQ}{4\pi \varepsilon_0 L_0 c} \ll 1
+\]
+其中 $c$ 为真空中的光速．
+\begin{enumerate}
+  \item 试证明在零级近似下，即在 $\frac{qQ}{4\pi\varepsilon_0 L_0 c} \approx 0$ 的条件下，$P$ 点的运动轨道是一个椭圆．
+  \item 试证明 $P$ 点的实际运动是带有进动的椭圆运动，并求出 $P$ 点相对 $O$ 点的矢径长度每变化一周对应的进动角 $\Delta\theta$．
+\end{enumerate}
+\vfill
+\newpage

@@ -1,0 +1,143 @@
+% 力学试题（二） (共5题)
+
+% --- 题1 ---
+\textbf{【题1】}如力试（二）图 1.1 所示，在光滑水平面上有质量为 $M$ 且均匀分布、半径为 $R$ 的圆环。质量为 $m$ ($m < M$) 的质点可在环内壁做无摩擦滑动。开始时，圆环静止，环心在 $O$ 点，质点位于 $(0, R)$ 处，速度沿 $x$ 方向，大小为 $v_0$。
+
+1. 试证明质点不会离开环内壁；
+
+2. 试导出质点的运动方程；
+
+3. 试求质点运动轨迹转折处的曲率半径。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  \draw[thick] (0,0) circle (1.45);
+  \draw[->, thick] (0,0) -- (2.1, 0) node[right] {$x$};
+  \draw[->, thick] (0,0) -- (0, 2.0) node[above] {$y$};
+  \node[below left] at (0,0) {$O$};
+  \node[left] at (-1.48, 0.35) {$M$};
+  \node[left] at (0, 0.72) {$R$};
+
+  \fill (0, 1.45) circle (0.06);
+  \node[above left] at (0, 1.48) {$m$};
+  \draw[->, thick] (0, 1.45) -- (1.05, 1.45) node[right] {$v_0$};
+\end{tikzpicture}\\[4pt]
+\textit{力试（二）图 1.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题2 ---
+\textbf{【题2】}如力试（二）图 2.1 所示，一宇宙飞船绕地球做圆周运动，圆轨道半径为 $r_0$。开动飞船上的喷气发动机可改变运动轨道。假定每次喷气只维持极短的时间，因而喷气时间可忽略；每次喷气后飞船质量可看作不变。喷气后飞船的动量将发生变化，单位质量的动量改变 $|\Delta(mv)|/m = |\Delta\boldsymbol{v}|$，为方便将 $|\Delta\boldsymbol{v}|$ 改记为 $\Delta v$，称为比冲量。已知地球半径为 $R$，质量为 $M$。
+
+1. 为使飞船从 $r_0$ 轨道上逃逸地球的束缚，发动机作第一次喷气。试问所需最小比冲量是多少？
+
+2. 在飞船飞行过程中，飞船作第二次喷气，使它在半径为 $r_1$ 的更高的圆轨道上飞行。试问所需比冲量是多少？应向什么方向喷气？
+
+3. 为使飞船从 $r_1$ 轨道返回地球，发动机在 $A$ 点作第三次喷气，喷气按两种不同方式进行：一是向正前方，要求飞船沿地球表面的切面到达力试（二）图 2.1 中严格标定的 $B$ 点；另一是向外侧，要求飞船沿地球表面的切面到达力试（二）图 2.1 示意性给出的某一个 $B'$ 点。试分别计算两种方式所需的比冲量。若 $r_0 = 2R$，试比较两种比冲量的大小。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  \draw[thick] (0,0) circle (0.75);
+  \draw[thick] (0,0) circle (1.35);
+  \draw[thick] (0,0) circle (1.95);
+
+  \draw[dashed, thick] (-1.35, 0) -- (1.95, 0) node[right] {$A$};
+  \draw[->, thick] (-1.35, 0) -- (-1.28, 0.65) node[above] {$v_0$};
+  \node[above] at (-1.02, 0) {$r_0$};
+
+  \draw[dashed, thick] (0,0) -- (-55:1.35);
+  \node[right, font=\small] at (-55:0.95) {$r_0$};
+  \draw[dashed, thick] (0,0) -- (-38:1.95);
+  \node[above right=-2pt, font=\small] at (-38:1.55) {$r_1$};
+  \draw[dashed, thick] (0,0) -- (-122:0.75);
+  \node[right, font=\small] at (-122:0.45) {$R$};
+
+  \node[left] at (-0.78, -0.18) {$B$};
+  \fill (-138:0.75) circle (0.045) node[left] {$B'$};
+\end{tikzpicture}\\[4pt]
+\textit{力试（二）图 2.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题3 ---
+\textbf{【题3】}如力试（二）图 3.1 所示，$AB$ 为光滑水平面，$BC$ 是倾角为 $\theta$ 的光滑斜面，两者的连接处 $B$ 可看成是半径为 $r$ 的小圆弧面。质量分布均匀的柔软绳子全长为 $l$，静止放置在 $AB$ 面上，右端与 $B$ 取齐。由于不计摩擦力，只要稍有扰动，绳子将在重力作用下沿斜面下滑。试求下滑过程中绳子与圆弧边 $B$ 接触处的张力及圆弧边对绳子的支持力，并求绳子脱离圆弧边时绳子的位置。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  \draw[thick] (-2.2, 0) -- (0, 0) -- (2.1, -1.2);
+  \draw[thick] (-0.5, -1.2) -- (2.8, -1.2);
+  \draw[thick] (-1.85, 0) rectangle (0, 0.12);
+
+  \node[below] at (-1.85, 0) {$A$};
+  \node[below] at (0, 0) {$B$};
+  \node[below] at (2.1, -1.2) {$C$};
+
+  \draw (1.65, -1.2) arc (180:150:0.45);
+  \node[font=\small] at (1.5, -1.05) {$\theta$};
+
+  \draw (-1.85, 0.2) -- (-1.85, 0.65);
+  \draw (0, 0.2) -- (0, 0.65);
+  \draw[<->] (-1.85, 0.42) -- (0, 0.42) node[midway, fill=white, inner sep=2pt] {$l$};
+\end{tikzpicture}\\[4pt]
+\textit{力试（二）图 3.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题4 ---
+\textbf{【题4】}如力试（二）图 4.1 所示，光滑水平桌面上平行放置两匀质长杆 $A$ 和 $B$，长度均为 $l$，质量分别为 $m_A$ 和 $m_B$。杆 $A$ 静止，位于 $x$ 轴上 $(-l+\varepsilon, \varepsilon)$ 区域，$\varepsilon$ 是一小量。杆 $B$ 位于 $(0, l)$ 区域，并以速度 $v_0$ 向 $+y$ 方向做平移运动。当杆 $B$ 运动到 $x$ 轴时，其左端与杆 $A$ 的右端发生完全弹性碰撞。
+
+1. 试求碰后 $A$、$B$ 两杆的质心速度 $v_A$ 和 $v_B$ 以及两杆的转动角速度 $\omega_A$ 和 $\omega_B$；
+
+2. 试验证下述公式是否正确：
+\[
+v_0 = \left(v_A + \frac{l}{2}\omega_A\right) - \left(v_B - \frac{l}{2}\omega_B\right)
+\]
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  \draw[->, thick] (-2.8, 0) -- (2.8, 0) node[below] {$x$};
+  \draw[->, thick] (0, -1.5) -- (0, 1.5) node[left] {$y$};
+  \node[below left] at (0,0) {$O$};
+
+  \draw[thick, fill=white] (-2.2, 0.02) rectangle (0.08, 0.12);
+  \node[above] at (-2.2, 0.14) {$A$};
+  \node[below] at (-1.1, 0) {$m_A$};
+
+  \draw[thick, fill=white] (0, -0.95) rectangle (2.2, -0.85);
+  \node[right] at (2.22, -0.9) {$B$};
+  \node[below] at (1.1, -0.95) {$m_B$};
+  \draw[->, thick] (1.1, -0.85) -- (1.1, -0.25) node[right] {$v_0$};
+\end{tikzpicture}\\[4pt]
+\textit{力试（二）图 4.1}
+\end{center}
+\vfill
+\newpage
+
+% --- 题5 ---
+\textbf{【题5】}如力试（二）图 5.1 所示，质量为 $m$、长度为 $l$ 的两根相同均匀细杆用光滑铰链和一根线连接起来，竖直设置在光滑地平面上，系统原来静止，$\theta_0 = 30^\circ$，突然将线剪断。试求：
+
+1. 铰链与平面相碰前的速度；
+
+2. 铰链从开始运动到与平面相碰所需的时间（用积分式表示即可）。
+
+\begin{center}
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  \draw[thick] (-2.2, 0) -- (2.2, 0);
+  \draw[thick] (-1.5, 0) -- (0, 1.6) -- (1.5, 0);
+  \draw[thick, fill=white] (0, 1.6) circle (0.08);
+  \draw[dashed, thick] (-0.75, 0.8) -- (0.75, 0.8);
+
+  \node[left] at (-0.8, 0.85) {$l, m$};
+  \node[right] at (0.8, 0.85) {$l, m$};
+  \draw (-1.05, 0) arc (0:47:0.45);
+  \node[font=\small] at (-0.9, 0.22) {$\theta_0$};
+  \draw (1.05, 0) arc (180:133:0.45);
+  \node[font=\small] at (0.9, 0.22) {$\theta_0$};
+\end{tikzpicture}\\[4pt]
+\textit{力试（二）图 5.1}
+\end{center}
+\vfill
+\newpage
