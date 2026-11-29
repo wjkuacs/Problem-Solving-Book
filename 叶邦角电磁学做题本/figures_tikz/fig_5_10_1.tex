@@ -1,0 +1,23 @@
+\begin{tikzpicture}[>=Stealth, scale=0.9]
+  % Conducting plate with wavy top and bottom
+  \draw[thick] (-1.1,-1.5) -- (-1.1,1.3)
+    decorate[decoration={snake, amplitude=1.8pt, segment length=11pt}] { -- (1.1,2.2) }
+    -- (1.1,-0.6)
+    decorate[decoration={snake, amplitude=1.8pt, segment length=11pt}] { -- (-1.1,-1.5) };
+
+  % z-axis and current I
+  \draw[thick, dashed] (0,-0.75) -- (0,0);
+  \draw[thick, ->] (0,0) -- (0,2.25) node[left=1pt] {$z$};
+  \draw[thick, ->] (0,0.3) -- (0,0.85) node[left=2pt] {$I$};
+
+  % Dashed line A to B across plate
+  \draw[thick, dashed] (-1.1,-0.45) -- (1.1,0.45);
+  \node[left=1pt] at (-1.1,-0.45) {$A$};
+  \node[right=1pt] at (1.1,0.45) {$B$};
+  \node[above=1pt] at (-0.55,-0.22) {$a$};
+  \node[above=1pt] at (0.55,0.22) {$a$};
+
+  % Horizontal axis to P
+  \draw[thick] (0,0) -- (3.3,0);
+  \fill (2.7,0) circle (1.6pt) node[above=2pt] {$P$} node[below=2pt] {$x$};
+\end{tikzpicture}

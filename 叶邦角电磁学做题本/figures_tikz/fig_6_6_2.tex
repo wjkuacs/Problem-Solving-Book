@@ -1,0 +1,21 @@
+\begin{tikzpicture}[>=Stealth, scale=0.85]
+  % Axis A' (bottom part)
+  \draw[thick] (0,-0.6) -- (0,-1.55) node[midway, left=2pt] {$A'$};
+
+  % Disk bottom rim and thickness
+  \draw[thick] (-1.65,0) -- (-1.65,-0.22) arc (180:360:1.65 and 0.45) -- (1.65,0);
+  \foreach \ang in {205,255,285,335} {
+    \draw[thick] (\ang:1.65 and 0.45) -- ++(0,-0.22);
+  }
+
+  % Disk top face
+  \draw[thick, fill=white] (0,0) ellipse (1.65 and 0.45);
+  % Radius R
+  \draw[thick] (0,0) -- (1.65,0) node[midway, above=2pt] {$R$};
+
+  % Axis A (top part)
+  \draw[thick] (0,0) -- (0,1.55) node[pos=0.85, left=2pt] {$A$};
+
+  % Magnetic field B
+  \draw[thick, ->] (0.55,0.9) -- (1.75,0.9) node[right=2pt] {$\bm{B}$};
+\end{tikzpicture}

@@ -1,0 +1,26 @@
+\begin{tikzpicture}[>=Stealth, scale=0.85]
+  % Axes
+  \draw[thick, ->] (0,0) -- (0,1.9) node[left=1pt] {$z$};
+  \draw[thick, ->] (0,0) -- (4.0,0) node[above=2pt] {$y$};
+  \draw[thick, ->] (0,0) -- (-1.6,-1.6) node[below left=0pt] {$x$};
+
+  % Helix along y-axis
+  \draw[thick, smooth, samples=160, domain=0:5.5*pi]
+    plot ({0.25*\x - 0.55*cos(\x r)}, {0.82*sin(\x r)});
+  % Entry arrow on left side of first turn
+  \draw[thick, ->] (-0.55,0.95) -- (-0.55,0.2);
+
+  % Dimension R on left
+  \draw (-1.35,0) -- (-0.65,0);
+  \draw (-1.35,-0.82) -- (-0.65,-0.82);
+  \draw[->] (-1.1,0.55) -- (-1.1,0);
+  \draw[->] (-1.1,-1.35) -- (-1.1,-0.82);
+  \node[left=1pt] at (-1.1,-0.41) {$R$};
+
+  % Dimension h (pitch) at top
+  \draw (1.18,1.0) -- (1.18,1.65);
+  \draw (2.75,1.0) -- (2.75,1.65);
+  \draw[->] (0.55,1.4) -- (1.18,1.4);
+  \draw[->] (3.38,1.4) -- (2.75,1.4);
+  \node at (1.96,1.4) {$h$};
+\end{tikzpicture}

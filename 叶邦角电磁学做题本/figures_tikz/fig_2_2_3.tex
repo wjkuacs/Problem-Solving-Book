@@ -1,0 +1,28 @@
+\begin{tikzpicture}[>=Stealth, scale=0.85]
+    \def\Ra{0.8}
+    \def\Rb{1.5}
+    \def\Rc{1.9}
+
+    % Outer shell hatched
+    \fill[pattern=north east lines] (0,0) circle (\Rc);
+    \fill[white] (0,0) circle (\Rb);
+    \draw[thick] (0,0) circle (\Rc);
+    \draw[thick] (0,0) circle (\Rb);
+
+    % Inner sphere dotted
+    \fill[pattern=dots] (0,0) circle (\Ra);
+    \draw[thick] (0,0) circle (\Ra);
+
+    % Radii arrows
+    \draw[->, thick] (0,0) -- (55:\Ra);
+    \node[fill=white, inner sep=1pt] at (75:0.45*\Ra) {$R_1$};
+
+    \draw[->, thick] (0,0) -- (18:\Rb);
+    \node[fill=white, inner sep=1pt] at (26:0.75*\Rb) {$R_2$};
+
+    \draw[->, thick] (0,0) -- (0:\Rc);
+    \node[below, fill=white, inner sep=1pt] at (0:0.82*\Rc) {$R_3$};
+
+    % Label Q
+    \node[above right] at (45:\Rc) {$Q$};
+\end{tikzpicture}

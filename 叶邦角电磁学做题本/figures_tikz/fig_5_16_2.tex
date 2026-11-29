@@ -1,0 +1,31 @@
+\begin{tikzpicture}[>=Stealth, scale=0.9]
+  % Slab vertices (back-left at origin (0,0), width b along y, height a along z, length c along x)
+  \def\b{1.6}
+  \def\a{0.45}
+  \def\dx{-1.7}
+  \def\dy{-1.3}
+
+  % Axes
+  \draw[thick, ->] (0,0) -- (0,2.2) node[right=1pt] {$z$};
+  \draw[thick, ->] (0,0) -- (2.9,0) node[below=2pt] {$y$};
+  \draw[thick, ->] (0,0) -- (-2.1,-1.6) node[below left=0pt] {$x$};
+
+  % Slab
+  \draw[thick] (0,\a) -- (\b,\a) -- (\b+\dx,\a+\dy) -- (\dx,\a+\dy) -- cycle;
+  \draw[thick] (\dx,\a+\dy) -- (\dx,\dy) -- (\b+\dx,\dy) -- (\b+\dx,\a+\dy);
+  \draw[thick] (\b+\dx,\dy) -- (\b,0) -- (\b,\a);
+
+  % Magnetic field B
+  \draw[thick, ->] (-1.5,0.5) -- (-1.5,1.5) node[midway, right=2pt] {$B$};
+
+  % Current I along +x
+  \draw[thick, ->] (-0.25,0.12) -- (-0.8,-0.32);
+  \node[right=1pt] at (-0.45,-0.15) {$I$};
+
+  % Labels a, b, c, A, A'
+  \node[above=1pt] at (0.5*\b,\a) {$b$};
+  \node[right=1pt] at (\b,0.5*\a) {$a$};
+  \node[below right=1pt] at ($(\b,0)!0.5!(\b+\dx,\dy)$) {$c$};
+  \node at (0.3,-0.42) {$A$};
+  \node at (-0.95,-0.22) {$A'$};
+\end{tikzpicture}

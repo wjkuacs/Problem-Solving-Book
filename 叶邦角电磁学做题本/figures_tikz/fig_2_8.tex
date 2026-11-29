@@ -1,0 +1,23 @@
+\begin{tikzpicture}[>=Stealth, scale=0.85]
+    % Top and bottom plates
+    \fill[black] (-2.2,1.15) rectangle (2.2,1.38);
+    \fill[black] (-2.2,-1.38) rectangle (2.2,-1.15);
+    \node[left] at (-2.25,1.26) {$+q$};
+    \node[left] at (-2.25,-1.26) {$-q$};
+    \node[above] at (0,1.4) {$S$};
+
+    % Right-half slab
+    \fill[pattern=north east lines] (0,-0.65) rectangle (2.2,0.65);
+    \draw[thick] (0,-0.65) rectangle (2.2,0.65);
+    \node[below] at (1.1,-0.68) {$S/2$};
+
+    % Thickness t
+    \draw[<->] (2.55,-0.65) -- (2.55,0.65) node[midway, left, fill=white, inner sep=1pt] {$t$};
+    \draw (2.25,0.65) -- (2.7,0.65);
+    \draw (2.25,-0.65) -- (2.7,-0.65);
+
+    % Separation d
+    \draw (2.25,1.15) -- (3.35,1.15);
+    \draw (2.25,-1.15) -- (3.35,-1.15);
+    \draw[<->] (3.15,-1.15) -- (3.15,1.15) node[midway, right] {$d$};
+\end{tikzpicture}

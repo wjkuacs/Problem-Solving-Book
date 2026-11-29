@@ -1,0 +1,36 @@
+\begin{tikzpicture}[>=Stealth, scale=0.85]
+  \def\rx{0.7}
+  \def\ry{1.45}
+  \def\dx{-0.24}
+
+  % Left (back) rim of disk
+  \draw[thick] (0,\ry) -- (\dx,\ry) arc (90:270:\rx cm and \ry cm) -- (0,-\ry);
+  \foreach \ang in {105,120,...,255} {
+    \draw[thick] (\ang:\rx cm and \ry cm) -- ++(\dx,0);
+  }
+
+  % Front face of disk
+  \draw[thick, fill=white] (0,0) ellipse (\rx cm and \ry cm);
+  \draw[thick] (0,0) -- (245:\rx cm and \ry cm) node[midway, right=1pt] {$R$};
+  \node[below right=1pt] at (0,0) {$O$};
+
+  % Magnetic charge labels
+  \node at (0.15,0.75) {$\sigma_{\mathrm{m}}$};
+  \node at (-1.15,0.95) {$-\sigma_{\mathrm{m}}$};
+
+  % Axis
+  \draw[thick] (-2.1,0) -- (\dx-\rx,0);
+  \draw[thick] (0,0) -- (2.6,0);
+
+  % Dimension x
+  \draw (0,0) -- (0,0.75);
+  \draw (2.6,0) -- (2.6,0.75);
+  \draw[<->] (0,0.55) -- (2.6,0.55) node[midway, above=1pt] {$x$};
+
+  % Dimension l
+  \draw (\dx,-1.55) -- (\dx,-2.1);
+  \draw (0,-1.55) -- (0,-2.1);
+  \draw[->] (\dx-0.5,-1.85) -- (\dx,-1.85);
+  \draw[->] (0.5,-1.85) -- (0,-1.85);
+  \node[below=1pt] at (0.5*\dx,-1.9) {$l$};
+\end{tikzpicture}

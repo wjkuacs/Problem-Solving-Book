@@ -1,0 +1,35 @@
+\begin{tikzpicture}[>=Stealth, thick]
+    % Telephone lines between Yi and Jia stations
+    \draw (-2.3,0.35) to[short, o-o] (0,0.35);
+    \draw (-2.3,-0.35) to[short, o-o] (0,-0.35);
+    \node[above=3pt] at (-2.3,0.35) {乙站};
+    \node[above=3pt] at (0,0.35) {甲站};
+
+    % 50 km dimension
+    \draw[thin] (-2.3,0.75) -- (-2.3,1.35);
+    \draw[thin] (0,0.75) -- (0,1.35);
+    \draw[<->] (-2.3,1.15) -- node[above] {$50\,\mathrm{km}$} (0,1.15);
+
+    % Ground fault on lower line
+    \draw (-1.8,-0.35) -- (-1.8,-0.65) node[ground]{};
+
+    % Wheatstone bridge
+    \coordinate (T) at (1.1,1.35);
+    \coordinate (B) at (1.1,-1.35);
+    \coordinate (R) at (2.4,0);
+
+    \draw (0,0.35) -- (T);
+    \draw (0,-0.35) to[vR, l_=$r$] (B);
+    \draw (T) to[R, l=$R$] (R);
+    \draw (B) to[R, l_=$R$] (R);
+
+    % Galvanometer G
+    \draw (T) -- (1.1,0.35);
+    \draw (B) -- (1.1,-0.35);
+    \draw (1.1,0) circle (0.35) node {$G$};
+
+    % Battery and ground on right
+    \draw (R) -- (3.1,0) to[battery1] (3.1,-0.8) node[ground]{};
+    \node[right] at (3.25,-0.22) {$+$};
+    \node[right] at (3.25,-0.58) {$-$};
+\end{tikzpicture}

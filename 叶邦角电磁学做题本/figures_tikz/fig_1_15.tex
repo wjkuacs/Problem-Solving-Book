@@ -1,0 +1,28 @@
+\begin{tikzpicture}[>=Stealth, scale=0.85]
+    % Points A, O, B, D
+    \coordinate (A) at (-1.2,0);
+    \coordinate (O) at (0,0);
+    \coordinate (B) at (1.2,0);
+    \coordinate (D) at (2.4,0);
+
+    % Horizontal line A-B and ray from D
+    \draw[thick] (A) -- (B);
+    \draw[->, thick] (D) -- (3.4,0);
+
+    % Semicircle O-C-D
+    \draw[thick] (O) arc (180:0:1.2);
+    \node[below] at (1.2,1.15) {$C$};
+
+    % Charges and labels
+    \filldraw (A) circle (2pt) node[above] {$+q$};
+    \node[below right] at (A) {$A$};
+    \node[below] at (O) {$O$};
+    \filldraw (B) circle (2pt) node[above] {$-q$};
+    \node[below right] at (B) {$B$};
+    \node[below] at (D) {$D$};
+
+    % Dimension 2l
+    \draw (-1.2,-0.15) -- (-1.2,-0.8);
+    \draw (1.2,-0.15) -- (1.2,-0.8);
+    \draw[<->] (-1.2,-0.65) -- (1.2,-0.65) node[midway, fill=white, inner sep=1pt] {$2l$};
+\end{tikzpicture}

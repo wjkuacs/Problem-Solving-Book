@@ -1,0 +1,22 @@
+\begin{tikzpicture}[>=Stealth, scale=0.9]
+  % Perspective square loop
+  \coordinate (BL) at (-2.0,-0.9);
+  \coordinate (BR) at (1.6,-0.9);
+  \coordinate (TR) at (2.4,0.7);
+  \coordinate (TL) at (-1.2,0.7);
+  \coordinate (O) at (0.2,-0.1);
+
+  % Draw square loop
+  \draw[thick] (BL) -- (BR) -- (TR) -- (TL) -- cycle;
+  % Current arrow on back edge
+  \draw[thick, ->] (0.5,0.7) -- (0.9,0.7) node[above=2pt] {$I$};
+
+  % Vertical z-axis from O
+  \draw[thick, ->] (O) -- (0.2,2.0);
+  \fill (O) circle (1.3pt) node[below right=1pt] {$O$};
+  \fill (0.2,0.5) circle (1.5pt) node[right=2pt] {$z$};
+
+  % Side length labels
+  \node[below=2pt] at ($(BL)!0.5!(BR)$) {$a$};
+  \node[below right=1pt] at ($(BR)!0.5!(TR)$) {$a$};
+\end{tikzpicture}

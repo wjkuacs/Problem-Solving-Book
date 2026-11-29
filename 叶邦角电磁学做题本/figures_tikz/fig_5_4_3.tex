@@ -1,0 +1,26 @@
+\begin{tikzpicture}[>=Stealth, scale=0.9]
+  \def\r{1.0}
+  \def\R{2.0}
+  \coordinate (O) at (0,0);
+
+  % Concentric semicircles and radial segments
+  \draw[thick] (-\R,0) -- (-\r,0) arc (180:0:\r) -- (\R,0) arc (0:180:\R);
+
+  % Current arrows
+  \draw[thick, ->] (-1.65,0) -- (-1.45,0);
+  \draw[thick, ->] (1.35,0) -- (1.6,0);
+  \draw[thick, ->] (0.15,\R) -- (-0.05,\R);
+  \node at (0,1.45) {$I$};
+
+  % Center dot and radius R
+  \fill (O) circle (1.8pt);
+  \draw[thick] (O) -- (70:\r);
+  \node[left=1pt] at (70:0.55*\r) {$R$};
+
+  % Dimension 2R
+  \draw (O) ++(0,-0.2) -- ++(0,-0.7);
+  \draw (\R,-0.2) -- (\R,-0.9);
+  \draw[<-] (0,-0.65) -- (-0.9,-0.65);
+  \draw[<-] (\R,-0.65) -- (2.9,-0.65);
+  \node at (1.0,-0.65) {$2R$};
+\end{tikzpicture}

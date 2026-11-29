@@ -1,0 +1,27 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % Rails M
+  \draw (0,2.0) -- (3.8,2.0);
+  \draw (0,0) -- (3.8,0);
+  \node[above] at (1.1,2.05) {$M$};
+  % Left vertical connection with inductor L
+  \draw (0,2.0) -- (0,1.35);
+  \draw (0,1.35) arc (90:270:0.13) arc (90:270:0.13) arc (90:270:0.13);
+  \draw (0,0.57) -- (0,0);
+  \node[left] at (-0.2,0.96) {$L$};
+  % Magnetic field B out of page
+  \node[above] at (0.95,1.18) {$\bm{B}$};
+  \draw (0.95,0.95) circle (0.16);
+  \fill (0.95,0.95) circle (1.5pt);
+  % Dimension l
+  \draw[<->, thin] (1.95,0) -- (1.95,2.0) node[midway, fill=white, inner sep=2pt] {$l$};
+  % Sliding rod N
+  \draw[fill=white] (2.4,-0.15) rectangle (2.68,2.15);
+  \node[above] at (2.54,2.15) {$N$};
+  \node[below right] at (2.8,0.45) {$m$};
+  % Force F
+  \draw[->] (2.68,1.0) -- (3.5,1.0) node[right] {$\bm{F}$};
+  % Dimension x
+  \draw[thin] (0,-0.25) -- (0,-0.85);
+  \draw[thin] (2.4,-0.25) -- (2.4,-0.85);
+  \draw[<->, thin] (0,-0.65) -- (2.4,-0.65) node[midway, fill=white, inner sep=2pt] {$x$};
+\end{tikzpicture}

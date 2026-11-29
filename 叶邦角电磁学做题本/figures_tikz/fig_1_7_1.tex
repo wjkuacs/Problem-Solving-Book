@@ -1,0 +1,20 @@
+\begin{tikzpicture}[>=Stealth, scale=0.9]
+    \def\R{2.0}
+    % Semicircle
+    \draw[thick] (\R,0) arc (0:180:\R);
+    % Dashed diameter AC
+    \draw[dashed, thick] (-\R,0) -- (\R,0);
+    \node[left] at (-\R,0) {$A$};
+    \node[right] at (\R,0) {$C$};
+
+    % Center O
+    \filldraw (0,0) circle (2.2pt) node[above left] {$O$};
+
+    % Radius OB at 45 degrees
+    \draw[thick] (0,0) -- (45:\R) node[above right] {$B$};
+    \node[above left] at (45:0.55*\R) {$R$};
+
+    % Angle theta
+    \draw[->] (0.6,0) arc (0:45:0.6);
+    \node at (22.5:0.85) {$\theta$};
+\end{tikzpicture}

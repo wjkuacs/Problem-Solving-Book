@@ -1,0 +1,22 @@
+\begin{tikzpicture}[thick]
+    \def\R{1.6}
+    \coordinate (O) at (0,0);
+    \foreach \i/\ang/\lbl in {
+        0/0/{$-Q$},
+        1/60/{$+Q$},
+        2/120/{$-Q$},
+        3/180/{$+Q$},
+        4/240/{$-Q$},
+        5/300/{$+Q$}
+    } {
+        \coordinate (V\i) at (\ang:\R);
+        \fill (V\i) circle (2.2pt);
+        \node at (\ang:{\R+0.35}) {\lbl};
+    }
+    \draw (V0) -- (V1) -- (V2) -- (V3) -- (V4) -- (V5) -- cycle;
+    \draw (O) -- node[below] {$a$} (V0);
+    \draw (O) -- node[above left=-1pt] {$a$} (V1);
+    \path (V1) -- node[above] {$a$} (V2);
+    \path (V2) -- node[above left=-1pt] {$a$} (V3);
+    \node[below left=1pt] at (O) {$O$};
+\end{tikzpicture}

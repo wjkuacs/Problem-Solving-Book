@@ -1,0 +1,25 @@
+\begin{tikzpicture}[thick]
+    % Left branch
+    \draw (0,2.4) to[R, l_=$R_1$] (0,1.0)
+          to[battery1, l=$\mathcal{E}_1$] (0,0);
+
+    % Top and bottom rails with nodes a and b
+    \draw (0,2.4) -- (3.3,2.4) -- (3.3,2.0);
+    \draw (0,0) -- (3.3,0) -- (3.3,0.2);
+    \fill (1.65,2.4) circle (2.5pt) node[above=2pt] {$a$};
+    \fill (1.65,0) circle (2.5pt) node[below=2pt] {$b$};
+    \fill (3.3,2.0) circle (2.5pt);
+    \fill (3.3,0.2) circle (2.5pt);
+
+    % Right parallel branches
+    \draw (2.2,2.0) -- (4.4,2.0);
+    \draw (2.2,0.2) -- (4.4,0.2);
+
+    % Middle vertical branch
+    \draw (2.2,2.0) to[R, l_=$R_2$] (2.2,1.0)
+          to[battery1, l=$\mathcal{E}_2$] (2.2,0.2);
+
+    % Right vertical branch (E3 has - on top, + on bottom)
+    \draw (4.4,0.2) to[R, l_=$R_3$] (4.4,1.2)
+          to[battery1, l=$\mathcal{E}_3$] (4.4,2.0);
+\end{tikzpicture}

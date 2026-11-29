@@ -1,0 +1,27 @@
+\begin{tikzpicture}[>=Stealth, scale=0.8]
+    % Upper region (epsilon_1) hatched
+    \fill[pattern=north east lines] (-2.6,0) rectangle (2.6,2.1);
+    \node[right] at (2.65,0.6) {$\varepsilon_1$};
+
+    % Lower region (epsilon_2) dashed horizontal lines
+    \begin{scope}
+        \clip (-2.6,-2.1) rectangle (2.6,0);
+        \foreach \y in {-1.95,-1.75,...,-0.15} {
+            \draw[dashed, dash pattern=on 3pt off 2pt] (-2.6,\y) -- (2.6,\y);
+        }
+    \end{scope}
+    \node[right] at (2.65,-0.8) {$\varepsilon_2$};
+
+    % Interface and z-axis
+    \draw[thick] (-2.6,0) -- (2.6,0);
+    \draw[->, thick] (0,-2.1) -- (0,2.2) node[below right, fill=white, inner sep=1pt] {$z$};
+
+    % Point charges -q at z=a and +q at z=-a
+    \filldraw (0,1.1) circle (2pt);
+    \node[left, fill=white, inner sep=1pt] at (-0.1,1.1) {$a$};
+    \node[right, fill=white, inner sep=1pt] at (0.1,1.1) {$-q$};
+
+    \filldraw (0,-1.1) circle (2pt);
+    \node[left, fill=white, inner sep=1pt] at (-0.1,-1.1) {$-a$};
+    \node[right, fill=white, inner sep=1pt] at (0.1,-1.1) {$+q$};
+\end{tikzpicture}

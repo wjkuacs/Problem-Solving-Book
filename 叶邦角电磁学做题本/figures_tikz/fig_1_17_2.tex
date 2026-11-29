@@ -1,0 +1,25 @@
+\begin{tikzpicture}[>=Stealth, scale=0.8]
+    \def\a{1.1}
+    \draw[thick] (-\a,-\a) rectangle (\a,\a);
+    \filldraw (-\a,\a) circle (2pt) node[above] {$+q$};
+    \filldraw (\a,\a) circle (2pt) node[above] {$-q$};
+    \filldraw (-\a,-\a) circle (2pt) node[below left] {$-q$};
+    \filldraw (\a,-\a) circle (2pt) node[below right] {$+q$};
+
+    \node[right] at (-\a,0) {$l$};
+    \node[above] at (0,-\a) {$l$};
+
+    % Axes Z and y
+    \draw[->, thick] (0,0) -- (2.8,0) node[above] {$Z$};
+    \draw[->, thick] (0,0) -- (0,2.2) node[right] {$y$};
+    \node[below left] at (0,0) {$O$};
+
+    % Vector OA
+    \coordinate (A) at (30:3.6);
+    \draw[->, thick] (0,0) -- (A);
+    \filldraw (A) circle (2pt) node[above left] {$A(r,\theta)$};
+
+    % Angle theta
+    \draw[->] (0.7,0) arc (0:30:0.7);
+    \node at (15:0.98) {$\theta$};
+\end{tikzpicture}

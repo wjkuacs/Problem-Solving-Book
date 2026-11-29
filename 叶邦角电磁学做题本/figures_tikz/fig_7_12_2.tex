@@ -1,0 +1,22 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % Rectangular loop
+  \draw (0,0) rectangle (3.2,1.9);
+  % Boundary line
+  \draw (-0.5,0.95) -- (3.8,0.95);
+  \node[left] at (-0.1,1.35) {$\bm{B}=0$};
+  \node[left] at (-0.1,0.35) {$\bm{B}$};
+  % Crosses below boundary
+  \foreach \x in {-0.2, 0.5, 1.2, 1.9, 2.6, 3.3} {
+    \foreach \y in {0.65, 0.15, -0.35} {
+      \node[font=\small] at (\x,\y) {$\times$};
+    }
+  }
+  % Dimension l
+  \draw[thin] (0,1.9) -- (0,2.5);
+  \draw[thin] (3.2,1.9) -- (3.2,2.5);
+  \draw[<->, thin] (0,2.3) -- (3.2,2.3) node[midway, fill=white, inner sep=2pt] {$l$};
+  % Dimension w
+  \draw[thin] (3.2,1.9) -- (3.95,1.9);
+  \draw[thin] (3.2,0) -- (3.95,0);
+  \draw[<->, thin] (3.75,0) -- (3.75,1.9) node[midway, fill=white, inner sep=2pt] {$w$};
+\end{tikzpicture}

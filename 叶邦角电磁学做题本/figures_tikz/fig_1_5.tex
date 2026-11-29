@@ -1,0 +1,21 @@
+\begin{tikzpicture}[>=Stealth, scale=0.85]
+    % Square of side l centered at O
+    \def\a{1.2}
+    \draw[thick] (-\a,-\a) rectangle (\a,\a);
+    \filldraw (-\a,\a) circle (2pt) node[above] {$+q$};
+    \filldraw (\a,\a) circle (2pt) node[above right] {$-q$};
+    \filldraw (-\a,-\a) circle (2pt) node[below left] {$-q$};
+    \filldraw (\a,-\a) circle (2pt) node[below right] {$+q$};
+
+    % Side length labels
+    \node[right] at (-\a,0) {$l$};
+    \node[above] at (0,-\a) {$l$};
+
+    % Axes from O
+    \draw[->, thick] (0,0) -- (3.2,0) node[above] {$x$};
+    \draw[->, thick] (0,0) -- (0,2.2) node[right] {$y$};
+    \node[below left] at (0,0) {$O$};
+
+    % Point A
+    \filldraw (2.4,0) circle (2pt) node[above] {$A$};
+\end{tikzpicture}

@@ -1,0 +1,38 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % Outer core frame
+  \draw (0,0) rectangle (4.4,1.7);
+  % Left and right windows
+  \draw (0.35,0.28) rectangle (2.0,1.42);
+  \draw (2.4,0.28) rectangle (4.05,1.42);
+  % Dimensions 0.2m and 0.2m
+  \draw[thin] (0.175,1.85) -- (0.175,2.45);
+  \draw[thin] (2.2,1.85) -- (2.2,2.45);
+  \draw[thin] (4.225,1.85) -- (4.225,2.45);
+  \draw[<->, thin] (0.175,2.2) -- (2.2,2.2) node[midway, fill=white, inner sep=2pt, font=\small] {$0.2\mathrm{m}$};
+  \draw[<->, thin] (2.2,2.2) -- (4.225,2.2) node[midway, fill=white, inner sep=2pt, font=\small] {$0.2\mathrm{m}$};
+  % Dimension 0.1m
+  \draw[thin] (4.55,1.56) -- (5.15,1.56);
+  \draw[thin] (4.55,0.14) -- (5.15,0.14);
+  \draw[<->, thin] (4.9,0.14) -- (4.9,1.56) node[midway, fill=white, inner sep=2pt, font=\small] {$0.1\mathrm{m}$};
+  % Coil A (left limb)
+  \draw (-0.7,1.2) -- (0.35,1.2);
+  \draw (-0.7,0.5) -- (0.35,0.5);
+  \foreach \y in {0.6, 0.9} {
+    \draw (0.35,\y+0.3) .. controls (0.5, \y+0.25) and (-0.15, \y+0.05) .. (0,\y);
+  }
+  \node[below] at (0.18,-0.1) {$A$};
+  % Coil B (middle limb)
+  \draw (1.2,1.25) -- (2.4,1.25);
+  \draw (1.2,0.45) -- (2.4,0.45);
+  \foreach \y in {0.5, 0.85} {
+    \draw (2.4,\y+0.35) .. controls (2.55, \y+0.28) and (1.85, \y+0.07) .. (2.0,\y);
+  }
+  \node[below] at (2.2,-0.1) {$B$};
+  % Coil C (right limb)
+  \draw (4.05,1.25) -- (5.1,1.25);
+  \draw (4.05,0.45) -- (5.1,0.45);
+  \foreach \y in {0.5, 0.8, 1.1} {
+    \draw (4.05,\y+0.15) .. controls (3.9, \y+0.12) and (4.55, \y-0.05) .. (4.4,\y-0.1);
+  }
+  \node[below] at (4.22,-0.1) {$C$};
+\end{tikzpicture}

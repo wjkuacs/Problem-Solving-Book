@@ -1,0 +1,11 @@
+\begin{tikzpicture}[thick]
+    \draw (0,0) -- (0,1.2)
+          to[R, l=$R_3$] (0,2.5)
+          to[battery1, l=$\mathcal{E}_3$] (2.3,2.5)
+          to[R, l=$R_4$] (2.3,1.2);
+    \draw (0,1.2) to[R, l_=$R_2$] (2.3,1.2)
+          to[battery1, l_=$\mathcal{E}_1$] (4.2,1.2)
+          to[R, l=$R_1$] (4.2,0)
+          -- (2.3,0);
+    \draw (0,0) to[battery1, l=$\mathcal{E}_2$] (4.2,0);
+\end{tikzpicture}

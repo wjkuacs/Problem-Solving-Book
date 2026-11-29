@@ -1,0 +1,32 @@
+\begin{tikzpicture}[>=Stealth, scale=0.85]
+  \def\L{4.0}
+  % Left concentric ellipses (rx, ry)
+  \draw[thick] (0,0) ellipse (0.35 and 0.65);
+  \draw[thick] (0,0) ellipse (0.55 and 0.98);
+  \draw[thick] (0,0) ellipse (0.78 and 1.28);
+
+  % Right concentric ellipses (dashed, except outer right half solid)
+  \draw[thick, dashed] (\L,0) ellipse (0.35 and 0.65);
+  \draw[thick, dashed] (\L,0) ellipse (0.55 and 0.98);
+  \draw[thick, dashed] (\L,1.28) arc (90:270:0.78 and 1.28);
+  \draw[thick] (\L,-1.28) arc (-90:90:0.78 and 1.28);
+
+  % Horizontal lines
+  \draw[thick] (0,1.28) -- (\L,1.28);
+  \draw[thick] (0,-1.28) -- (\L,-1.28);
+  \draw[thick, dashed] (0,0.98) -- (\L,0.98);
+  \draw[thick, dashed] (0,-0.98) -- (\L,-0.98);
+  \draw[thick, dashed] (0,0.65) -- (\L,0.65);
+  \draw[thick, dashed] (0,-0.65) -- (\L,-0.65);
+
+  % Current arrows
+  \draw[thick, ->] (2.2,1.28) -- (1.8,1.28) node[above=1pt] {$I$};
+  \draw[thick, ->] (2.2,-1.28) -- (1.8,-1.28) node[below=1pt] {$I$};
+  \draw[thick, ->] (1.6,0) -- (2.3,0);
+  \node[left=2pt] at (1.6,0) {$I$};
+
+  % Radii a, b, c
+  \draw[thick] (0,0) -- (-0.28,0.38) node[midway, left=1pt] {$a$};
+  \draw[thick] (0,0) -- (-0.42,-0.62) node[midway, left=1pt] {$b$};
+  \draw[thick] (0,0) -- (0,-1.28) node[pos=0.72, right=1pt] {$c$};
+\end{tikzpicture}

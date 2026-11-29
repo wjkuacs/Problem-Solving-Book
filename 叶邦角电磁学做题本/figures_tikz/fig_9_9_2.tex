@@ -1,0 +1,26 @@
+\begin{tikzpicture}[thick]
+    % Bridge vertices
+    \coordinate (T) at (0, 1.45);
+    \coordinate (L) at (-1.55, 0);
+    \coordinate (B) at (0, -1.45);
+    \coordinate (R) at (1.55, 0);
+
+    % Four impedance arms
+    \draw (T) to[generic] (L);
+    \draw (T) to[generic] (R);
+    \draw (L) to[generic] (B);
+    \draw (B) to[generic] (R);
+
+    \node[above left=2pt] at ($ (T)!0.5!(L) $) {$\widetilde{Z}_1$};
+    \node[above right=2pt] at ($ (T)!0.5!(R) $) {$\widetilde{Z}_2$};
+    \node[below left=2pt] at ($ (L)!0.5!(B) $) {$\widetilde{Z}_3$};
+    \node[below right=2pt] at ($ (B)!0.5!(R) $) {$\widetilde{Z}_4$};
+
+    % Galvanometer branch
+    \draw (L) -- (R);
+    \draw[fill=white] (0, 0) circle (0.3cm) node {$\mathrm{G}$};
+
+    % AC source branch
+    \draw (T) -- (2.7, 1.45) -- (2.7, -1.45) -- (B);
+    \draw[fill=white] (2.7, 0) circle (0.32cm) node {$\sim$};
+\end{tikzpicture}

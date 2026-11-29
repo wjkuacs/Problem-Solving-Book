@@ -1,0 +1,19 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % Long straight wire
+  \draw (-0.5,2.4) -- (3.6,2.4);
+  \draw[->] (1.2,2.4) -- (1.8,2.4) node[above=2pt] {$I$};
+  % Rectangle loop
+  \draw (0,0) rectangle (2.8,1.7);
+  % Distance vt
+  \draw[thin] (-0.5,1.7) -- (-0.1,1.7);
+  \draw[thin, ->] (-0.35,2.9) -- (-0.35,2.4);
+  \draw[thin, ->] (-0.35,1.2) -- (-0.35,1.7);
+  \node at (-0.35,2.05) {$vt$};
+  % Dimension a
+  \draw[thin] (0,0) -- (0,-0.65);
+  \draw[thin] (2.8,0) -- (2.8,-0.65);
+  \draw[thin] (-0.6,0) -- (-0.1,0);
+  \draw[<->, thin] (0,-0.45) -- (2.8,-0.45) node[midway, fill=white, inner sep=2pt] {$a$};
+  % Velocity arrow
+  \draw[->] (3.3,1.7) -- (3.3,0.4) node[midway, right] {$v$};
+\end{tikzpicture}

@@ -1,0 +1,36 @@
+\begin{tikzpicture}[>=Stealth, scale=0.85]
+    \def\rx{0.9}
+    \def\ry{1.6}
+    \def\dx{-0.25}
+
+    % Left axis segment behind disk
+    \draw[thick] (-1.8,0) -- (-0.9+\dx,0);
+
+    % Back disk edge (left half)
+    \draw[thick] (\dx,\ry) arc (90:270:\rx cm and \ry cm);
+
+    % Front disk
+    \draw[thick, fill=white] (0,0) ellipse (\rx cm and \ry cm);
+
+    % Connect top and bottom tangents
+    \draw[thick] (\dx,\ry) -- (0,\ry);
+    \draw[thick] (\dx,-\ry) -- (0,-\ry);
+
+    % Right axis from center of front face
+    \draw[->, thick] (0,0) -- (2.5,0) node[right] {$x$};
+
+    % Labels -sigma and sigma
+    \node[above left] at (-0.45,1.15) {$-\sigma$};
+    \node[above right] at (0.45,1.15) {$\sigma$};
+
+    % Thickness l at top
+    \draw (\dx,\ry+0.1) -- (\dx,\ry+0.5);
+    \draw (0,\ry+0.1) -- (0,\ry+0.5);
+    \draw[->] (\dx-0.45,\ry+0.3) -- (\dx,\ry+0.3);
+    \draw[->] (0.45,\ry+0.3) -- (0,\ry+0.3);
+    \node[right] at (0.05,\ry+0.35) {$l$};
+
+    % Radius R on left
+    \draw (-1.35,-\ry) -- (-0.1,-\ry);
+    \draw[<->] (-1.15,0) -- (-1.15,-\ry) node[midway, fill=white, inner sep=1pt] {$R$};
+\end{tikzpicture}

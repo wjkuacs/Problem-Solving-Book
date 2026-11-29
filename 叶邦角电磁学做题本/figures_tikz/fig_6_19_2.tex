@@ -1,0 +1,37 @@
+\begin{tikzpicture}[>=Stealth, scale=0.82]
+  % Outer rectangle
+  \draw[thick] (0,0) rectangle (4.0,2.2);
+  % Left inner window
+  \draw[thick] (0.4,0.4) rectangle (1.8,1.8);
+  % Right inner window with air gap on right leg
+  \draw[thick] (3.6,0.4) -- (2.2,0.4) -- (2.2,1.8) -- (3.6,1.8) -- (3.6,1.35) -- (4.0,1.35);
+  \draw[thick] (3.6,0.4) -- (3.6,0.85) -- (4.0,0.85);
+  \fill[white] (3.62,0.87) rectangle (4.05,1.33);
+
+  % Center leg coil turns and B arrow
+  \foreach \y in {0.75,1.0,1.25} {
+    \draw[thick] (1.8,\y) to[bend left=18] (2.2,\y+0.18);
+  }
+  \draw[thick, ->] (2.0,0.2) -- (2.0,2.0);
+  \node[above left=0pt] at (1.95,1.45) {$\bm{B}$};
+  \node at (2.9,0.95) {$\mathcal{E}_{\mathrm{m}}$};
+
+  % Top dimensions L and L
+  \draw (0.2,2.35) -- (0.2,2.95);
+  \draw (2.0,2.35) -- (2.0,2.95);
+  \draw (3.8,2.35) -- (3.8,2.95);
+  \draw[<->] (0.2,2.75) -- (2.0,2.75) node[midway, fill=white, inner sep=2pt] {$L$};
+  \draw[<->] (2.0,2.75) -- (3.8,2.75) node[midway, fill=white, inner sep=2pt] {$L$};
+
+  % Left dimension L
+  \draw (-0.15,2.0) -- (-0.85,2.0);
+  \draw (-0.15,0.2) -- (-0.85,0.2);
+  \draw[<->] (-0.65,0.2) -- (-0.65,2.0) node[midway, fill=white, inner sep=2pt] {$L$};
+
+  % Right dimension Lg
+  \draw (4.1,1.35) -- (4.7,1.35);
+  \draw (4.1,0.85) -- (4.7,0.85);
+  \draw[->] (4.45,1.9) -- (4.45,1.35);
+  \draw[->] (4.45,0.3) -- (4.45,0.85);
+  \node at (4.5,1.1) {$L_{\mathrm{g}}$};
+\end{tikzpicture}

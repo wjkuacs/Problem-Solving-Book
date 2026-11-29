@@ -1,0 +1,32 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % Toroidal iron core with air gap w on the right
+  \draw (7:1.25) arc (7:353:1.25);
+  \draw (6:1.6) arc (6:354:1.6);
+  % Air gap caps
+  \draw (7:1.25) -- (6:1.6);
+  \draw (353:1.25) -- (354:1.6);
+  % Center dot and radius b
+  \fill (0,0) circle (2pt);
+  \draw[->] (0,0) -- (45:1.25);
+  \node[right] at (18:0.35) {$b$};
+  % Core thickness 2a
+  \draw[thin, ->] (0,-0.8) -- (0,-1.25);
+  \draw[thin, ->] (0,-2.1) -- (0,-1.6);
+  \node[right] at (0.05,-1.9) {$2a$};
+  % Gap width w
+  \draw[thin] (1.7,0.16) -- (2.25,0.16);
+  \draw[thin] (1.7,-0.16) -- (2.25,-0.16);
+  \draw[thin, ->] (2.05,0.65) -- (2.05,0.16);
+  \draw[thin, ->] (2.05,-0.65) -- (2.05,-0.16);
+  \node[right] at (2.1,0) {$w$};
+  % Coil windings on the left
+  \foreach \ang in {145, 160, 175, 190, 205} {
+    \draw (\ang:1.25) -- (\ang+12:1.6);
+  }
+  % Leads and voltage V
+  \draw (-2.3,0.85) -- (140:1.25);
+  \draw (-2.3,-0.85) -- (215:1.6);
+  \filldraw[fill=white] (-2.3,0.85) circle (2pt);
+  \filldraw[fill=white] (-2.3,-0.85) circle (2pt);
+  \draw[<->, thin] (-2.3,0.75) -- (-2.3,-0.75) node[midway, fill=white, inner sep=2pt] {$V$};
+\end{tikzpicture}

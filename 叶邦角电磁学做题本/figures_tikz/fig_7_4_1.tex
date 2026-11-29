@@ -1,0 +1,17 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % Rotation axis
+  \draw[dashed] (0,-0.8) -- (0,3.2);
+  % Rotation arrow
+  \draw[->] (-0.6,2.9) arc (210:330:0.7 and 0.28) node[right] {$\omega$};
+  % Equilateral triangle
+  \draw (0,2.2) -- (1.9,1.1) -- (0,0) -- cycle;
+  % Vertices
+  \node[left] at (0,2.2) {$A$};
+  \node[left] at (0,0) {$B$};
+  \node[right] at (1.9,1.1) {$C$};
+  % Magnetic field symbol
+  \draw (0.65,1.1) circle (0.24);
+  \draw (0.48,0.93) -- (0.82,1.27);
+  \draw (0.48,1.27) -- (0.82,0.93);
+  \node[right] at (1.0,1.1) {$\bm{B}$};
+\end{tikzpicture}

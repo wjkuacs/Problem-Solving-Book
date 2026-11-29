@@ -1,0 +1,34 @@
+\begin{tikzpicture}[>=Stealth, scale=0.85]
+  % Magnetic field crosses
+  \foreach \x in {-1.5,-0.75,0,0.75,1.5} {
+    \foreach \y in {1.15,1.75} {
+      \node[font=\large] at (\x,\y) {$\times$};
+    }
+  }
+  \node[right=4pt] at (1.55,1.75) {$\bm{B}$};
+
+  % Inverted U-shaped wire
+  \draw[thick] (-1.0,-0.55) -- (-1.0,1.55) -- (1.0,1.55) -- (1.0,-0.55);
+
+  % Dimension l
+  \draw[<->] (-1.0,0.65) -- (1.0,0.65) node[midway, fill=white, inner sep=1.5pt] {$l$};
+
+  % Mercury troughs (hatched)
+  \fill[pattern=north east lines] (-1.6,-0.7) rectangle (-0.7,-0.15);
+  \draw[thick] (-1.6,0.05) -- (-1.6,-0.7) -- (-0.7,-0.7) -- (-0.7,0.05);
+  \draw (-1.6,-0.15) -- (-0.7,-0.15);
+
+  \fill[pattern=north east lines] (0.7,-0.7) rectangle (1.6,-0.15);
+  \draw[thick] (0.7,0.05) -- (0.7,-0.7) -- (1.6,-0.7) -- (1.6,0.05);
+  \draw (0.7,-0.15) -- (1.6,-0.15);
+
+  % External circuit with battery and switch K
+  \draw[thick] (-1.35,-0.55) -- (-1.35,0.25) -- (-1.95,0.25) -- (-1.95,-1.45) -- (-0.7,-1.45);
+  % Battery
+  \draw[thick] (-0.7,-1.15) -- (-0.7,-1.75);
+  \draw[line width=2pt] (-0.5,-1.28) -- (-0.5,-1.62);
+  % Switch K
+  \draw[thick] (-0.5,-1.45) -- (0.0,-1.45) -- (0.6,-1.75);
+  \node[above=2pt] at (0.3,-1.4) {K};
+  \draw[thick] (0.7,-1.45) -- (1.95,-1.45) -- (1.95,0.25) -- (1.35,0.25) -- (1.35,-0.55);
+\end{tikzpicture}

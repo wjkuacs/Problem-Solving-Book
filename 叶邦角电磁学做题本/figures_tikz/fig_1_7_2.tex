@@ -1,0 +1,18 @@
+\begin{tikzpicture}[>=Stealth, scale=0.85]
+    \def\R{1.4}
+    % Semicircle from A (top) to B (bottom)
+    \draw[thick] (0,\R) arc (90:270:\R);
+    \node[above] at (0,\R) {$A$};
+    \node[below] at (0,-\R) {$B$};
+
+    % Straight wires and dashed extensions
+    \draw[thick] (0,\R) -- (2.8,\R);
+    \draw[dashed, thick] (2.8,\R) -- (3.8,\R);
+    \draw[thick] (0,-\R) -- (2.8,-\R);
+    \draw[dashed, thick] (2.8,-\R) -- (3.8,-\R);
+
+    % Center O and radius arrow R
+    \filldraw (0,0) circle (2pt) node[right] {$O$};
+    \draw[->, thick] (0,0) -- (140:\R);
+    \node[below left] at (140:0.55*\R) {$R$};
+\end{tikzpicture}

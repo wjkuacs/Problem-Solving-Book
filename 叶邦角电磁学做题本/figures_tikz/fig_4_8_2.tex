@@ -1,0 +1,28 @@
+\begin{tikzpicture}[>=Stealth, thick]
+    % Outer cylinder bottom and sides
+    \draw (-1.55,1.3) -- (-1.55,-1.2) arc (180:360:1.55 and 0.5) -- (1.55,1.3);
+
+    % Outer cylinder rim
+    \draw[fill=gray!40, even odd rule] (0,1.3) ellipse (1.55 and 0.5) (0,1.3) ellipse (1.42 and 0.44);
+
+    % Inner cylinder (clipped below outer rim's front arc)
+    \begin{scope}
+        \clip (-1.5,0.7) rectangle (1.5,2.0);
+        \draw (-0.82,1.3) -- (-0.82,0.88);
+        \draw (0.82,1.3) -- (0.82,0.88);
+    \end{scope}
+    \draw[fill=gray!40, even odd rule] (0,1.3) ellipse (0.82 and 0.28) (0,1.3) ellipse (0.70 and 0.22);
+
+    % Radii arrows
+    \draw[->] (0,1.3) -- ++(30:0.70 and 0.22) node[midway, above left=-2pt] {$a$};
+    \draw[->] (0,1.3) -- (1.42,1.3) node[pos=0.72, below=1pt] {$b$};
+
+    % Medium labels
+    \node at (-1.05,1.45) {$\varepsilon$};
+    \node at (-1.1,1.15) {$\rho$};
+
+    % Height l
+    \draw[thin] (1.45,1.3) -- (2.1,1.3);
+    \draw[thin] (1.55,-1.2) -- (2.1,-1.2);
+    \draw[<->] (1.95,-1.2) -- node[right] {$l$} (1.95,1.3);
+\end{tikzpicture}

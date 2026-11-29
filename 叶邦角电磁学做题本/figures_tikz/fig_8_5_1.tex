@@ -1,0 +1,16 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % Conducting ring in perspective
+  \draw (0,0) ellipse (0.8 and 1.4);
+  % Radius b
+  \draw[->] (0,0) -- (0,1.4);
+  \node[right] at (0.05,0.7) {$b$};
+  % Symmetry axis
+  \draw[dashed] (0,0) -- (2.1,0);
+  % Magnetic dipole m
+  \draw[<-] (2.1,0) -- (2.7,0);
+  \node[above] at (2.4,0.05) {$\bm{m}$};
+  % Distance z
+  \draw[dashed, thin] (2.35,0) -- (2.35,-1.7);
+  \draw[thin] (0,-1.45) -- (0,-1.8);
+  \draw[<->, thin] (0,-1.65) -- (2.35,-1.65) node[midway, fill=white, inner sep=2pt] {$z$};
+\end{tikzpicture}

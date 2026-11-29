@@ -1,0 +1,15 @@
+\begin{tikzpicture}[thick]
+    \coordinate (T) at (0,2.4);
+    \coordinate (B) at (0,0);
+    \coordinate (M) at (1.5,1.2);
+
+    % Left resistor triangle
+    \draw (T) to[R, l_=$R_2$] (B);
+    \draw (T) to[R, l=$R_1$] (M);
+    \draw (B) to[R, l_=$R_3$] (M);
+
+    % Right parallel battery branches
+    \draw (T) -- (2.6,2.4) to[battery1, l=$\mathcal{E}_1$] (4.2,2.4) -- (4.2,0);
+    \draw (M) -- (2.6,1.2) to[battery1, l=$\mathcal{E}_2$] (4.2,1.2);
+    \draw (B) -- (2.6,0) to[battery1, l=$\mathcal{E}_3$] (4.2,0);
+\end{tikzpicture}

@@ -1,0 +1,40 @@
+\begin{tikzpicture}[>=Stealth, scale=0.85]
+  \coordinate (L) at (-1.6,0);
+  \coordinate (T) at (0,1.6);
+  \coordinate (R) at (1.6,0);
+  \coordinate (B) at (0,-1.6);
+
+  % Input/output leads
+  \draw[thick, ->] (-2.6,0) -- (-2.0,0) node[midway, above=2pt] {$I$};
+  \draw[thick] (-2.0,0) -- (L);
+  \draw[thick, ->] (R) -- (2.6,0) node[midway, above=2pt] {$I$};
+
+  % Resistors on 4 sides (manual clean rectangles)
+  \foreach \P/\Q/\arr in {L/T/1, L/B/1, T/R/2, B/R/2} {
+    \draw[thick] (\P) -- ($(\P)!0.28!(\Q)$);
+    \draw[thick] ($(\P)!0.72!(\Q)$) -- (\Q);
+    \begin{scope}[shift={($(\P)!0.5!(\Q)$)}]
+      \pgfmathanglebetweenpoints{\pgfpointanchor{\P}{center}}{\pgfpointanchor{\Q}{center}}
+      \let\ang\pgfmathresult
+      \draw[thick, rotate=\ang] (-0.42,-0.14) rectangle (0.42,0.14);
+    \end{scope}
+  }
+  % Branch current arrows
+  \draw[thick, ->] ($(L)!0.1! (T)$) -- ($(L)!0.24!(T)$);
+  \draw[thick, ->] ($(L)!0.1! (B)$) -- ($(L)!0.24!(B)$);
+  \draw[thick, ->] ($(T)!0.76!(R)$) -- ($(T)!0.92!(R)$);
+  \draw[thick, ->] ($(B)!0.76!(R)$) -- ($(B)!0.92!(R)$);
+
+  % Galvanometer branch
+  \draw[thick] (T) -- (0,0.42);
+  \draw[thick] (0,-0.42) -- (B);
+  \draw[thick] (0,0) circle (0.42) node {G};
+
+  % Magnetic field B
+  \draw[thick, ->] (-0.65,-0.55) -- (-0.65,0.55) node[midway, left=2pt] {$\bm{B}$};
+
+  % Dimension a on bottom-right side
+  \draw (0.1,-1.7) -- (0.6,-2.2);
+  \draw (1.7,-0.1) -- (2.2,-0.6);
+  \draw[<->] (0.45,-2.05) -- (2.05,-0.45) node[midway, fill=white, inner sep=2pt] {$a$};
+\end{tikzpicture}

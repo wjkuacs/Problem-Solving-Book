@@ -1,0 +1,15 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % Rotation axis
+  \draw[dashed] (0,-2.0) -- (0,2.2);
+  % Rotation arrow
+  \draw[->] (-0.8,2.05) arc (210:330:0.9 and 0.35) node[right] {$\omega$};
+  % Circular loop in perspective (ellipse)
+  \draw (0,0) ellipse (0.95 and 1.5);
+  % Labels P and Q
+  \node[above right] at (0,1.5) {$P$};
+  \node[below right] at (0,-1.5) {$Q$};
+  % Point C
+  \fill (0.95,0) circle (2pt) node[right=3pt] {$C$};
+  % Magnetic dipole moment mu
+  \draw[->] (0,0.25) -- (0,-0.25) node[right=2pt] {$\bm{\mu}$};
+\end{tikzpicture}

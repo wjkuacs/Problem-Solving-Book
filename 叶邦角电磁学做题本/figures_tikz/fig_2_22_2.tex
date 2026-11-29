@@ -1,0 +1,21 @@
+\begin{tikzpicture}[>=Stealth, scale=0.85]
+    \def\R{1.6}
+    % Spherical shell
+    \draw[thick] (0,0) circle (\R);
+
+    % Center O and x-axis
+    \filldraw (0,0) circle (2pt) node[above] {$O$};
+    \draw[->, thick] (0,0) -- (3.2,0) node[above] {$x$};
+
+    % Radius R arrow
+    \draw[->, thick] (0,0) -- (128:\R);
+    \node[below left] at (128:0.55*\R) {$R$};
+
+    % Point charge q at distance d
+    \filldraw (0.7,0) circle (2pt) node[above] {$q$};
+
+    % Dimension d
+    \draw (0,-0.15) -- (0,-0.65);
+    \draw (0.7,-0.15) -- (0.7,-0.65);
+    \draw[<->] (0,-0.48) -- (0.7,-0.48) node[midway, below] {$d$};
+\end{tikzpicture}

@@ -1,0 +1,27 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % Symmetry axis
+  \draw[dash dot, thin] (0,-0.8) -- (0,2.5);
+  % Left rectangular cross-section
+  \draw (-1.8,0) rectangle (-1.2,0.75);
+  % Right rectangular cross-section
+  \draw (1.2,0) rectangle (1.8,0.75);
+  % Toroid upper arcs
+  \draw (-1.8,0.75) arc (180:0:1.8 and 1.45);
+  \draw (-1.2,0.75) arc (180:0:1.2 and 0.95);
+  \draw (-1.2,0) arc (180:0:1.2 and 1.15);
+  % Dimension 2a
+  \draw[thin] (-1.8,-0.05) -- (-1.8,-0.55);
+  \draw[thin] (-1.2,-0.05) -- (-1.2,-0.55);
+  \draw[thin, ->] (-2.3,-0.35) -- (-1.8,-0.35);
+  \draw[thin, ->] (-0.7,-0.35) -- (-1.2,-0.35);
+  \node at (-1.5,-0.7) {$2a$};
+  % Dimension R
+  \draw[->, thin] (0,0.38) -- (1.5,0.38);
+  \node[below] at (0.75,0.35) {$R$};
+  % Dimension h
+  \draw[thin] (1.85,0.75) -- (2.45,0.75);
+  \draw[thin] (1.85,0) -- (2.45,0);
+  \draw[thin, ->] (2.25,1.25) -- (2.25,0.75);
+  \draw[thin, ->] (2.25,-0.5) -- (2.25,0);
+  \node at (2.25,0.38) {$h$};
+\end{tikzpicture}

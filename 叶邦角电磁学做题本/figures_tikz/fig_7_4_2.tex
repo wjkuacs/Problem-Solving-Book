@@ -1,0 +1,31 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % Wheel rim and hub
+  \draw (0,0) circle (1.35);
+  \draw (0,0) circle (1.12);
+  \draw (0,0) circle (0.28);
+  \fill (0,0) circle (1.5pt);
+  % Four spokes (top, bottom, left, right)
+  \draw (-0.1,0.26) -- (-0.1,1.12);
+  \draw (0.1,0.26) -- (0.1,1.12);
+  \draw (-0.1,-0.26) -- (-0.1,-1.12);
+  \draw (0.1,-0.26) -- (0.1,-1.12);
+  \draw (-0.26,0.1) -- (-1.12,0.1);
+  \draw (-0.26,-0.1) -- (-1.12,-0.1);
+  \draw (0.26,0.1) -- (1.12,0.1);
+  \draw (0.26,-0.1) -- (1.12,-0.1);
+  % Rotation arrow
+  \draw[->] (-1.65,0.2) arc (175:125:1.65) node[above right] {$\omega$};
+  % Magnetic field B
+  \node[left] at (-1.5,-1.35) {$\bm{B}$};
+  \draw (-1.3,-1.35) circle (0.18);
+  \draw (-1.42,-1.47) -- (-1.18,-1.23);
+  \draw (-1.42,-1.23) -- (-1.18,-1.47);
+  % Brushes and circuit to resistor R
+  \draw (-0.28,1.55) arc (200:340:0.3 and 0.22);
+  \draw (0.28,1.48) -- (2.6,1.48) -- (2.6,1.15);
+  \draw (-0.28,0.48) arc (200:340:0.3 and 0.22);
+  \draw (0.28,0.41) -- (2.6,0.41) -- (2.6,0.55);
+  % Resistor R
+  \draw[very thick] (2.45,0.55) rectangle (2.75,1.15);
+  \node[left] at (2.4,0.85) {$R$};
+\end{tikzpicture}

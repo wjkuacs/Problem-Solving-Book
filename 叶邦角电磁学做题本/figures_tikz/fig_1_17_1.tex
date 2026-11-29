@@ -1,0 +1,26 @@
+\begin{tikzpicture}[>=Stealth, scale=0.85]
+    \coordinate (L) at (-1.3,0);
+    \coordinate (O) at (0,0);
+    \coordinate (R) at (1.3,0);
+    \coordinate (A) at (30:3.2);
+
+    % Line with charges
+    \draw[thick] (L) -- (R);
+    \filldraw (L) circle (2pt) node[above] {$+q$};
+    \filldraw (O) circle (2pt) node[above] {$-2q$};
+    \node[below] at (O) {$O$};
+    \filldraw (R) circle (2pt) node[above] {$+q$};
+
+    % Vector OA
+    \draw[->, thick] (O) -- (A);
+    \filldraw (A) circle (2pt) node[above left] {$A(r,\theta)$};
+
+    % Angle theta
+    \draw[->] (0.65,0) arc (0:30:0.65);
+    \node at (15:0.9) {$\theta$};
+
+    % Dimension 2l
+    \draw (-1.3,-0.15) -- (-1.3,-0.75);
+    \draw (1.3,-0.15) -- (1.3,-0.75);
+    \draw[<->] (-1.3,-0.6) -- (1.3,-0.6) node[midway, fill=white, inner sep=1pt] {$2l$};
+\end{tikzpicture}

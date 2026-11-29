@@ -1,0 +1,33 @@
+\begin{tikzpicture}[>=Stealth, scale=0.85]
+  \def\Ra{1.65}
+  \def\Rb{0.72}
+  \def\a{0.85}
+  \coordinate (O) at (0,0);
+  \coordinate (Op) at (\a,0);
+
+  % Outer and inner circles
+  \draw[thick] (O) circle (\Ra);
+  \draw[thick] (Op) circle (\Rb);
+
+  % Radii R1 and R2
+  \draw[thick] (O) -- (135:\Ra) node[midway, above right=0pt] {$R_1$};
+  \draw[thick] (Op) -- (\a,\Rb) node[above=1pt] {$R_2$};
+
+  % Center labels
+  \node[below left=1pt] at (O) {$O$};
+  \node[below=2pt] at (Op) {$O'$};
+
+  % Current symbol (cross into page)
+  \coordinate (Ipos) at (-0.9,-0.45);
+  \draw[thick] (Ipos) circle (0.14);
+  \draw[thick] ($(Ipos)+(-0.1,-0.1)$) -- ($(Ipos)+(0.1,0.1)$);
+  \draw[thick] ($(Ipos)+(-0.1,0.1)$) -- ($(Ipos)+(0.1,-0.1)$);
+  \node[above=3pt] at (Ipos) {$I$};
+
+  % Dimension a
+  \draw (0,-0.35) -- (0,-2.35);
+  \draw (\a,-0.35) -- (\a,-2.35);
+  \draw[<-] (0,-2.15) -- (-0.65,-2.15);
+  \draw[<-] (\a,-2.15) -- (\a+0.65,-2.15);
+  \node at (0.5*\a,-2.15) {$a$};
+\end{tikzpicture}

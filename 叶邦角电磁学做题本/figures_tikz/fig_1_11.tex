@@ -1,0 +1,20 @@
+\begin{tikzpicture}[>=Stealth, scale=0.85]
+    \def\b{1.1}
+    % Slab horizontal boundaries
+    \draw[thick] (-2.4,0) -- (2.4,0);
+    \draw[thick] (-2.4,\b) -- (2.4,\b);
+
+    % Wavy left and right cut boundaries
+    \foreach \x in {-2.4, 2.4} {
+        \draw[thick] (\x,0) .. controls (\x+0.15,0.35) and (\x-0.15,0.75) .. (\x,\b);
+        \draw[thick] (\x-0.15,0) .. controls (\x,0.35) and (\x-0.3,0.75) .. (\x-0.15,\b);
+    }
+
+    % Axes
+    \draw[->, thick] (0,0) -- (0,2.2) node[right] {$x$};
+    \draw[->, thick] (0,0) -- (3.0,0) node[above] {$y$};
+
+    % Labels
+    \node[above left] at (-0.4,0) {$x=0$};
+    \node[above left] at (-0.4,\b) {$x=b$};
+\end{tikzpicture}

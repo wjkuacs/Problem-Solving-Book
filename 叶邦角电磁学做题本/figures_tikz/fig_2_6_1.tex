@@ -1,0 +1,24 @@
+\begin{tikzpicture}[>=Stealth, scale=0.85]
+    \def\R{1.4}
+    % Hatched conducting sphere
+    \fill[pattern=north east lines] (0,0) circle (\R);
+    \draw[thick] (0,0) circle (\R);
+
+    % Two cavities
+    \filldraw[fill=white, draw=black, thick] (-0.65,0) circle (0.28);
+    \filldraw (-0.65,0) circle (1.8pt);
+    \node[above, fill=white, inner sep=1pt] at (-0.65,0.35) {$q_1$};
+
+    \filldraw[fill=white, draw=black, thick] (0.65,0) circle (0.28);
+    \filldraw (0.65,0) circle (1.8pt);
+    \node[above, fill=white, inner sep=1pt] at (0.65,0.35) {$q_2$};
+
+    % Radius R to A
+    \draw[->, thick] (0,0) -- (70:\R) node[above right] {$A$};
+    \node[left, fill=white, inner sep=1pt] at (70:0.55*\R) {$R$};
+
+    % Line to external charge q
+    \draw[thick] (0,0) -- (4.4,0);
+    \filldraw (4.0,0) circle (2pt) node[above] {$q$};
+    \node[above] at (2.7,0) {$r$};
+\end{tikzpicture}

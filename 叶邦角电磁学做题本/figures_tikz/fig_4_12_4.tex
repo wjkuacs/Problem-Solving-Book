@@ -1,0 +1,25 @@
+\begin{tikzpicture}[>=Stealth, thick]
+    % Concentric circles
+    \draw (0,0) circle (0.6);
+    \draw (0,0) circle (1.15);
+    \draw (0,0) circle (1.65);
+
+    % Cylinder extension lines
+    \draw (118:1.65) -- ++(32:2.4);
+    \draw (-52:1.65) -- ++(32:2.4);
+
+    % Radii arrows
+    \draw[->] (0,0) -- (-15:0.6) node[pos=0.65, above=-1pt] {$R_1$};
+    \draw[->] (0,0) -- (25:1.15) node[pos=0.72, above=-1pt] {$R_0$};
+    \draw[->] (0,0) -- (-65:1.65) node[pos=0.75, right=1pt] {$R_2$};
+
+    % Current arrow I
+    \draw[->] (155:0.9) -- (155:1.45) node[above=1pt] {$I$};
+
+    % Medium labels
+    \node at (90:0.88) {$\varepsilon_a,\sigma_a$};
+    \node at (208:1.38) {$\varepsilon_b,\sigma_b$};
+
+    % Voltage source U
+    \draw (0,-0.6) -- (0,-2.2) to[battery1, l=$U$] (1.0,-2.2) -- (1.0,-1.31);
+\end{tikzpicture}

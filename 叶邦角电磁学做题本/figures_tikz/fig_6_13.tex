@@ -1,0 +1,30 @@
+\begin{tikzpicture}[>=Stealth, scale=0.9]
+  \def\a{1.4}
+  % Axes
+  \draw[thick, ->] (-2.3,0) -- (2.5,0) node[above=2pt] {$x$};
+  \draw[thick, ->] (0,-1.1) -- (0,2.1) node[right=2pt] {$y$};
+
+  % Semicircle of radius a
+  \draw[thick] (\a,0) arc (0:180:\a);
+  \draw[thick, ->] (0,0) -- (60:\a);
+
+  % Labels
+  \node[below right=1pt] at (0,0) {$O$};
+  \node[above=1pt] at (0.5*\a,0) {$a$};
+  \node at (-0.45,0.65) {$\mu_2$};
+  \node at (-0.45,-0.55) {$\mu_1$};
+  \node at (-0.95,1.5) {真空};
+
+  % Current A (dot, out of page) at (-a,0)
+  \fill[white] (-\a,0) circle (0.16);
+  \draw[thick] (-\a,0) circle (0.16);
+  \fill (-\a,0) circle (1.8pt);
+  \node[below=4pt] at (-\a,0) {$A$};
+
+  % Current B (cross, into page) at (a,0)
+  \fill[white] (\a,0) circle (0.16);
+  \draw[thick] (\a,0) circle (0.16);
+  \draw[thick] (\a-0.11,-0.11) -- (\a+0.11,0.11);
+  \draw[thick] (\a-0.11,0.11) -- (\a+0.11,-0.11);
+  \node[below=4pt] at (\a,0) {$B$};
+\end{tikzpicture}

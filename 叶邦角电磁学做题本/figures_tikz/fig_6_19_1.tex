@@ -1,0 +1,26 @@
+\begin{tikzpicture}[>=Stealth, scale=0.85]
+  % C-shaped core
+  \draw[thick] (0,0) -- (2.4,0) -- (2.4,0.85) -- (1.95,0.85) -- (1.95,0.4) -- (0.45,0.4)
+    -- (0.45,2.0) -- (1.95,2.0) -- (1.95,1.55) -- (2.4,1.55) -- (2.4,2.4) -- (0,2.4) -- cycle;
+
+  % Coil turns on left leg
+  \draw[thick, ->] (-0.65,1.85) -- (0.45,1.85);
+  \node[below=1pt] at (-0.35,1.85) {$I$};
+  \foreach \y in {1.65,1.3,0.95,0.6} {
+    \draw[thick] (0,\y) to[bend left=25] (0.45,\y-0.2);
+  }
+  \draw[thick, ->] (0.45,0.4) -- (-0.65,0.4);
+  \node[below=1pt] at (-0.35,0.4) {$I$};
+
+  % Dimension l at bottom
+  \draw (0,-0.1) -- (0,-0.6);
+  \draw (2.4,-0.1) -- (2.4,-0.6);
+  \draw[<->] (0,-0.4) -- (2.4,-0.4) node[midway, fill=white, inner sep=2pt] {$l$};
+
+  % Dimension d at right gap
+  \draw (2.5,1.55) -- (3.0,1.55);
+  \draw (2.5,0.85) -- (3.0,0.85);
+  \draw[->] (2.75,2.05) -- (2.75,1.55);
+  \draw[->] (2.75,0.35) -- (2.75,0.85);
+  \node at (2.75,1.2) {$d$};
+\end{tikzpicture}

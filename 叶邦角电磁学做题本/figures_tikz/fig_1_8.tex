@@ -1,0 +1,38 @@
+\begin{tikzpicture}[>=Stealth, scale=0.72]
+    % Left figure: dipole parallel to OQ
+    \begin{scope}
+        \draw[->, thick] (-2.8,0) -- (1.4,0) node[below] {$x$};
+        \draw[->, thick] (0,-1.1) -- (0,1.4) node[right] {$y$};
+        \node[above right] at (0,0) {$O$};
+
+        \filldraw (-2.4,0) circle (2pt) node[above] {$Q$};
+        \filldraw (-0.55,0) circle (2pt) node[above] {$-q$};
+        \filldraw (0.55,0) circle (2pt) node[above] {$+q$};
+
+        % Dimension l
+        \draw (-0.55,-0.2) -- (-0.55,-0.55);
+        \draw (0.55,-0.2) -- (0.55,-0.55);
+        \draw[<-] (-0.55,-0.38) -- (-0.18,-0.38);
+        \draw[->] (0.18,-0.38) -- (0.55,-0.38);
+        \node at (0,-0.38) {$l$};
+
+        % Dimension D
+        \draw (-2.4,-0.2) -- (-2.4,-0.95);
+        \draw[<->] (-2.4,-0.78) -- (0,-0.78) node[midway, above] {$D$};
+    \end{scope}
+
+    % Right figure: dipole perpendicular to OQ
+    \begin{scope}[xshift=5.2cm]
+        \draw[->, thick] (-2.8,0) -- (1.2,0) node[above] {$x$};
+        \draw[->, thick] (0,-1.1) -- (0,1.4) node[right] {$y$};
+        \node[above right] at (0,0) {$O$};
+
+        \filldraw (-2.4,0) circle (2pt) node[above] {$Q$};
+        \filldraw (0,0.6) circle (2pt) node[right] {$+q$};
+        \filldraw (0,-0.6) circle (2pt) node[right] {$-q$};
+
+        % Dimension D
+        \draw (-2.4,-0.2) -- (-2.4,-0.95);
+        \draw[<->] (-2.4,-0.78) -- (0,-0.78) node[midway, above] {$D$};
+    \end{scope}
+\end{tikzpicture}

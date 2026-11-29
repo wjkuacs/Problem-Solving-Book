@@ -1,0 +1,39 @@
+\begin{tikzpicture}[>=Stealth, thick]
+    % Left diagram: E1 and E2
+    \coordinate (O1) at (0, 0);
+    \draw (-1.6, 0) -- (1.6, 0);
+    \draw[dashed] (0, -1.25) -- (0, 1.25);
+
+    \coordinate (E1start) at (-1.2, 0.95);
+    \coordinate (E2end) at (0.65, -1.15);
+    \coordinate (N1top) at (0, 1.25);
+    \coordinate (N1bot) at (0, -1.25);
+
+    \draw[->] (E1start) -- (O1);
+    \draw[->] (O1) -- (E2end);
+    \node[above right=-1pt] at (-1.15, 0.9) {$\bm{E}_1$};
+    \node[right=1pt] at (E2end) {$\bm{E}_2$};
+
+    \pic[draw, thin, angle radius=0.48cm, angle eccentricity=1.45, "$\theta_1$"] {angle = N1top--O1--E1start};
+    \pic[draw, thin, angle radius=0.48cm, angle eccentricity=1.45, "$\theta_2$"] {angle = N1bot--O1--E2end};
+
+    % Right diagram: H1 and H2
+    \begin{scope}[xshift=4.2cm]
+        \coordinate (O2) at (0, 0);
+        \draw (-1.6, 0) -- (1.6, 0);
+        \draw[dashed] (0, -1.25) -- (0, 1.25);
+
+        \coordinate (H1start) at (-0.52, 1.15);
+        \coordinate (H2end) at (1.1, -1.1);
+        \coordinate (N2top) at (0, 1.25);
+        \coordinate (N2bot) at (0, -1.25);
+
+        \draw[->] (H1start) -- (O2);
+        \draw[->] (O2) -- (H2end);
+        \node[left=1pt] at (-0.42, 0.95) {$\bm{H}_1$};
+        \node[right=1pt] at (H2end) {$\bm{H}_2$};
+
+        \pic[draw, thin, angle radius=0.52cm, angle eccentricity=1.4, "$\varphi_1$"] {angle = N2top--O2--H1start};
+        \pic[draw, thin, angle radius=0.45cm, angle eccentricity=1.45, "$\varphi_2$"] {angle = N2bot--O2--H2end};
+    \end{scope}
+\end{tikzpicture}

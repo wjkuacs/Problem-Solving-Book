@@ -1,0 +1,11 @@
+\begin{tikzpicture}[thick]
+    \draw (-0.7,0) node[left] {$a$} to[short, *-] (0,0);
+    \draw (0,-1.0) -- (0,1.0)
+          to[R, l=$R_1$] (2.2,1.0)
+          to[R, l=$R_2$] (4.4,1.0)
+          -- (4.4,-1.0);
+    \draw (0,-1.0) to[R, l=$R_3$] (2.2,-1.0)
+          to[R, l=$R_4$] (4.4,-1.0);
+    \draw (2.2,1.0) to[R, l=$r$] (2.2,-1.0);
+    \draw (4.4,0) to[short, -*] (5.1,0) node[right] {$b$};
+\end{tikzpicture}

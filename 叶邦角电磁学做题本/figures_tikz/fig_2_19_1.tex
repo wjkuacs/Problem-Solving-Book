@@ -1,0 +1,22 @@
+\begin{tikzpicture}[>=Stealth, scale=0.85]
+    % Interface
+    \draw[thick] (-2.6,0) -- (2.6,0) node[right] {$\sigma$};
+    \node[above left] at (-1.8,0) {$\varepsilon_1$};
+    \node[below left] at (-1.8,0) {$\varepsilon_2$};
+
+    % Normal
+    \draw[dashed, thick] (0,-1.8) -- (0,1.6);
+
+    % Vectors E2 and E1
+    \draw[->, thick] (-1.4,-1.6) -- (0,0);
+    \node[left] at (-1.35,-1.5) {$\bm{E}_2$};
+
+    \draw[->, thick] (0,0) -- (2.4,1.1) node[right] {$\bm{E}_1$};
+
+    % Angles theta2 and theta1
+    \draw (0,-0.65) arc (-90:-131:0.65);
+    \node at (-0.28,-0.85) {$\theta_2$};
+
+    \draw (0,0.65) arc (90:24.6:0.65);
+    \node at (0.38,0.75) {$\theta_1$};
+\end{tikzpicture}

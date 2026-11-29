@@ -1,0 +1,14 @@
+\begin{tikzpicture}[scale=0.85]
+    % Left and right plates
+    \draw[thick] (-0.25,0) rectangle (0,2.8);
+    \draw[thick] (2.5,0) rectangle (2.75,2.8);
+
+    % Left dielectric (epsilon_1)
+    \fill[pattern=north east lines] (0,0) rectangle (1.0,2.8);
+    \draw[thick] (1.0,0) -- (1.0,2.8);
+    \node[fill=white, inner sep=2pt] at (0.5,1.4) {$\varepsilon_1$};
+
+    % Right dielectric (epsilon_2)
+    \fill[pattern=north west lines] (1.0,0) rectangle (2.5,2.8);
+    \node[fill=white, inner sep=2pt] at (1.75,1.4) {$\varepsilon_2$};
+\end{tikzpicture}

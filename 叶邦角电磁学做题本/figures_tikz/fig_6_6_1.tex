@@ -1,0 +1,27 @@
+\begin{tikzpicture}[>=Stealth, scale=0.85]
+  % Magnetic field B
+  \draw[thick, ->] (-1.9,-0.5) -- (-1.9,0.5) node[midway, right=2pt] {$B$};
+
+  % Inclined plane base and slope
+  \draw[thick] (-2.0,-0.9) -- (1.6,-0.9) -- (-1.4,1.0);
+  \draw[thick] (-1.0,0.75) -- (-0.25,1.8) -- (2.7,-0.1) -- (1.6,-0.9);
+  % Angle theta
+  \draw (0.85,-0.9) arc (180:147:0.75);
+  \node at (0.6,-0.68) {$\theta$};
+
+  % Wooden cylinder
+  \coordinate (C1) at (0.45,-0.15);
+  \coordinate (C2) at (1.55,0.95);
+  \draw[thick] (C1) circle (0.48);
+  \draw[thick] ($(C1)+(135:0.48)$) -- ($(C2)+(135:0.48)$);
+  \draw[thick] ($(C1)+(-45:0.48)$) -- ($(C2)+(-45:0.48)$);
+  \draw[thick] ($(C2)+(135:0.48)$) arc (135:-45:0.48);
+
+  % Current loop on cylinder
+  \draw[thick, ->] ($(C1)+(135:0.48)$) ++(0.5,0.5) -- ($(C1)+(135:0.48)+(0.32,0.32)$);
+  \node[above left=0pt] at ($(C1)+(135:0.48)+(0.45,0.45)$) {$I$};
+  \draw[thick, ->] ($(C1)+(135:0.48)$) -- ($(C1)+(-45:0.48)$);
+  \draw[thick, ->] ($(C1)+(-45:0.48)$) -- ($(C1)+(-45:0.48)+(0.55,0.55)$);
+  \node[below right=0pt] at ($(C1)+(-45:0.48)+(0.5,0.5)$) {$l$};
+  \node[right=3pt] at ($(C2)+(-10:0.48)$) {$m$};
+\end{tikzpicture}

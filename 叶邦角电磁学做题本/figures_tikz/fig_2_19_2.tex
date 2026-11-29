@@ -1,0 +1,25 @@
+\begin{tikzpicture}[>=Stealth, scale=0.85]
+    \def\a{1.15}
+    % Upper half space (epsilon_1) hatched
+    \fill[pattern=north east lines] (-2.8,0) rectangle (2.8,1.8);
+    \node[fill=white, inner sep=1pt] at (-2.2,0.3) {$\varepsilon_1$};
+
+    % Lower half space (epsilon_2) dashed horizontal lines
+    \begin{scope}
+        \clip (-2.8,-1.8) rectangle (2.8,0);
+        \foreach \y in {-1.65,-1.45,...,-0.15} {
+            \draw[dashed, dash pattern=on 3pt off 2pt] (-2.8,\y) -- (2.8,\y);
+        }
+    \end{scope}
+    \node[fill=white, inner sep=1pt] at (-2.2,-0.35) {$\varepsilon_2$};
+
+    % Interface
+    \draw[thick] (-2.8,0) -- (2.8,0);
+
+    % Conducting sphere
+    \filldraw[fill=white, draw=black, thick] (0,0) circle (\a);
+    \filldraw (0,0) circle (2pt) node[left] {$O$};
+    \draw[->, thick] (0,0) -- (62:\a);
+    \node[right] at (62:0.55*\a) {$a$};
+    \node at (0.3,-0.65) {$q$};
+\end{tikzpicture}

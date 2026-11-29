@@ -1,0 +1,28 @@
+\begin{tikzpicture}[>=Stealth, scale=0.85]
+    % Vertical boundaries
+    \draw[thick] (-1.4,-1.4) -- (-1.4,1.4);
+    \draw[thick] (0,-1.4) -- (0,1.4);
+    \draw[thick] (1.4,-1.4) -- (1.4,1.4);
+
+    % Top and bottom wavy borders
+    \draw[thick] (-1.4,1.4) .. controls (-0.7,1.52) and (-0.3,1.3) .. (0,1.42)
+                 .. controls (0.5,1.55) and (1.0,1.35) .. (1.4,1.4);
+    \draw[thick] (-1.4,-1.4) .. controls (-0.8,-1.52) and (-0.4,-1.3) .. (0,-1.42)
+                 .. controls (0.5,-1.55) and (1.0,-1.35) .. (1.4,-1.4);
+
+    % x-axis
+    \draw[->, thick] (-2.2,0) -- (2.4,0) node[below] {$x$};
+    \node[below left] at (-1.4,0) {$-x_{\mathrm{n}}$};
+    \node[below right] at (0,0) {$O$};
+    \node[below right] at (1.4,0) {$x_{\mathrm{p}}$};
+
+    % Charges
+    \node at (-0.7,0.75) {$+$};
+    \node at (-0.7,-0.75) {$+$};
+    \node at (0.7,0.75) {$-$};
+    \node at (0.7,-0.75) {$-$};
+
+    % Region labels
+    \node[below] at (-0.7,-1.55) {n区};
+    \node[below] at (0.7,-1.55) {p区};
+\end{tikzpicture}

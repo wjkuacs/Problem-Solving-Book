@@ -1,0 +1,10 @@
+\begin{tikzpicture}[>=Stealth, thick]
+    \draw (-1.8,0) -- (1.8,0);
+    \foreach \x/\lbl in {-1.8/{$-q$}, 0/{$+2q$}, 1.8/{$-q$}} {
+        \fill (\x,0) circle (2.2pt);
+        \node[below=4pt] at (\x,0) {\lbl};
+        \draw (\x,0) -- (\x,0.7);
+    }
+    \draw[<->] (-1.8,0.5) -- node[above] {$a$} (0,0.5);
+    \draw[<->] (0,0.5) -- node[above] {$a$} (1.8,0.5);
+\end{tikzpicture}

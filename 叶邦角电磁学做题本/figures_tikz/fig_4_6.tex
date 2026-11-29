@@ -1,0 +1,21 @@
+\begin{tikzpicture}[thick, scale=0.85, transform shape]
+    \def\dx{1.35}
+    \def\dy{1.25}
+    % Horizontal resistors and dashed extensions
+    \foreach \j in {0,1,2} {
+        \draw[dashed] (-0.45,\j*\dy) -- (-0.1,\j*\dy);
+        \draw (-0.1,\j*\dy) to[R, l_=$r$] (\dx,\j*\dy)
+              to[R, l_=$r$] (2*\dx,\j*\dy)
+              to[R, l_=$r$] (3*\dx,\j*\dy)
+              to[R, l_=$r$] (4*\dx,\j*\dy);
+        \draw[dashed] (4*\dx,\j*\dy) -- (4*\dx+0.45,\j*\dy);
+    }
+    % Vertical resistors
+    \foreach \i in {1,2,3,4} {
+        \draw (\i*\dx,0) to[R, l=$r$] (\i*\dx,\dy)
+              to[R, l=$r$] (\i*\dx,2*\dy);
+    }
+    % Nodes A and B
+    \fill (2*\dx,\dy) circle (2.5pt) node[above left=2pt] {$A$};
+    \fill (3*\dx,\dy) circle (2.5pt) node[above right=2pt] {$B$};
+\end{tikzpicture}

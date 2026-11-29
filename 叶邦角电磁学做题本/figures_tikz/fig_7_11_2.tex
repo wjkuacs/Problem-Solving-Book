@@ -1,0 +1,27 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % Front cylinder cross-section (circle with small gap at top)
+  \draw (0.14,0.99) arc (82:-262:1.0);
+  % Radius R
+  \draw (0,0) -- (-0.7,-0.7);
+  \node[above left] at (-0.25,-0.35) {$R$};
+  % Back arc and bottom slant
+  \draw (0,-1.0) -- (3.0,-0.4);
+  \draw (3.0,-0.4) arc (-90:82:0.85 and 1.0);
+  % Top slit lines
+  \draw (-0.14,0.99) -- (2.86,1.59);
+  \draw (0.14,0.99) -- (3.14,1.59);
+  % Parallel plates
+  \draw (-0.14,0.99) -- (-0.14,1.74) -- (2.86,2.34) -- (2.86,1.59);
+  \draw (0.14,0.99) -- (0.14,1.74) -- (3.14,2.34) -- (3.14,1.59);
+  % Labels A and B
+  \fill (1.36,2.04) circle (2pt) node[above left] {$A$};
+  \fill (1.64,2.04) circle (2pt) node[below right] {$B$};
+  % Label d
+  \draw[<->, thin] (-0.14,1.15) -- (0.14,1.15) node[midway, above=1pt] {$d$};
+  % Label a
+  \node[right] at (3.15,1.9) {$a$};
+  % Dimension l
+  \draw[thin] (0,-1.0) -- (0,-1.55);
+  \draw[thin] (3.0,-0.4) -- (3.0,-0.95);
+  \draw[<->, thin] (0,-1.35) -- (3.0,-0.75) node[midway, fill=white, inner sep=2pt] {$l$};
+\end{tikzpicture}

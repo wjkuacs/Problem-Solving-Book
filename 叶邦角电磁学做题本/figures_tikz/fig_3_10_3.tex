@@ -1,0 +1,22 @@
+\begin{tikzpicture}[>=Stealth, thick]
+    % Grounded conductor plane z = 0
+    \fill[pattern=north east lines] (-2.4,-0.75) rectangle (2.4,0);
+    \draw[very thick] (-2.4,0) -- (2.4,0);
+
+    % Axes
+    \draw[->] (2.4,0) -- (3.1,0) node[right] {$x$};
+    \draw[->] (0,0) -- (0,2.1) node[right] {$z$};
+
+    % Ground symbol
+    \draw (2.15,0) -- (2.15,-0.25);
+    \draw (1.95,-0.25) -- (2.35,-0.25);
+
+    % Point charges
+    \fill (-1.2,1.0) circle (2.5pt);
+    \node[above=2pt] at (-1.2,1.0) {$-q$};
+    \node[below=2pt] at (-1.2,1.0) {$(-a,0,a)$};
+
+    \fill (1.2,1.0) circle (2.5pt);
+    \node[above=2pt] at (1.2,1.0) {$+q$};
+    \node[below=2pt] at (1.2,1.0) {$(a,0,a)$};
+\end{tikzpicture}

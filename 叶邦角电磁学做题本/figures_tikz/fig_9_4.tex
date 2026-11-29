@@ -1,0 +1,21 @@
+\begin{tikzpicture}[>=Stealth, thick]
+    % Top and bottom rails
+    \draw (0, 1.8) -- (1.1, 1.8);
+    \draw (1.1, 1.8) to[L, l=$L$] (4.1, 1.8);
+    \draw (4.1, 1.8) -- (5.2, 1.8);
+    \draw (0, 0) -- (5.2, 0);
+
+    % Capacitors
+    \draw (1.1, 1.8) to[C, l=$C_1$] (1.1, 0);
+    \draw (4.1, 1.8) to[C, l=$C_2$] (4.1, 0);
+
+    % Input and output terminals
+    \draw[fill=white] (0, 1.8) circle (1.6pt);
+    \draw[fill=white] (0, 0) circle (1.6pt);
+    \draw[fill=white] (5.2, 1.8) circle (1.6pt);
+    \draw[fill=white] (5.2, 0) circle (1.6pt);
+
+    % Voltage arrows and labels
+    \draw[<->, thin] (0, 0.12) -- (0, 1.68) node[midway, left=2pt] {$U_1$};
+    \draw[<->, thin] (5.2, 0.12) -- (5.2, 1.68) node[midway, right=2pt] {$U_2$};
+\end{tikzpicture}

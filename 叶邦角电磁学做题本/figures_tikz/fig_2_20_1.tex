@@ -1,0 +1,30 @@
+\begin{tikzpicture}[scale=0.8]
+    % Dielectric in left half of capacitor
+    \fill[pattern=north east lines] (-1.6,0) rectangle (0,1.6);
+    \draw[thick] (0,0) -- (0,1.6);
+
+    % Top and bottom capacitor plates
+    \draw[thick] (-1.6,1.6) -- (1.8,1.6);
+    \draw[thick] (-1.6,0) -- (1.8,0);
+
+    % Points A and B
+    \filldraw (-0.8,0.65) circle (2pt);
+    \node[above, fill=white, inner sep=1pt] at (-0.8,0.8) {$A$};
+    \filldraw (0.7,0.65) circle (2pt) node[above] {$B$};
+
+    % Circuit with switch K and battery V
+    \draw[thick] (0.9,1.6) -- (0.9,2.8) -- (2.2,2.8);
+    % Open switch K
+    \draw[thick] (2.2,2.8) -- (2.9,3.15);
+    \node[above] at (2.55,3.15) {$\mathrm{K}$};
+    \draw[thick] (2.9,2.8) -- (3.8,2.8) -- (3.8,2.2);
+
+    % Battery V
+    \draw[thick] (3.5,2.2) -- (4.1,2.2);
+    \draw[ultra thick] (3.65,2.0) -- (3.95,2.0);
+    \node[right] at (4.05,2.35) {$+$};
+    \node[right] at (4.05,1.85) {$-$};
+    \node[left] at (3.55,2.1) {$V$};
+
+    \draw[thick] (3.8,2.0) -- (3.8,-0.8) -- (0.9,-0.8) -- (0.9,0);
+\end{tikzpicture}

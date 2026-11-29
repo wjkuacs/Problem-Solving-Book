@@ -1,0 +1,39 @@
+\begin{tikzpicture}[>=Stealth, scale=0.9]
+  \coordinate (O1) at (-1.8,0);
+  \coordinate (O2) at (1.8,0);
+  \coordinate (O) at (0,0);
+  \coordinate (P) at (0.8,0);
+
+  % Axis
+  \draw[thick] (-3.1,0) -- (3.1,0);
+
+  % Coils
+  \draw[thick] (O1) ellipse (0.55 and 1.35);
+  \draw[thick] (O2) ellipse (0.55 and 1.35);
+
+  % Current arrows on left side of each ellipse (pointing down)
+  \draw[thick, ->] ($(O1)+(-0.55,0.1)$) -- ($(O1)+(-0.55,-0.15)$) node[left=3pt] {$I$};
+  \draw[thick, ->] ($(O2)+(-0.55,0.2)$) -- ($(O2)+(-0.55,-0.05)$) node[left=3pt] {$I$};
+
+  % Radii R
+  \draw[thick] (O1) -- ($(O1)+(0.46,0.75)$);
+  \node[above left=0pt] at ($(O1)+(0.2,0.4)$) {$R$};
+  \draw[thick] (O2) -- ($(O2)+(0.46,0.75)$);
+  \node[above left=0pt] at ($(O2)+(0.2,0.4)$) {$R$};
+
+  % Labels O1, O2, O, P
+  \node[below=2pt] at (O1) {$O_1$};
+  \node[below=2pt] at (O2) {$O_2$};
+  \fill (O) circle (1.6pt) node[above=2pt] {$O$};
+  \fill (P) circle (1.6pt) node[above=2pt] {$P$};
+
+  % Dimension a at top
+  \draw (-1.8,1.35) -- (-1.8,1.95);
+  \draw (1.8,1.35) -- (1.8,1.95);
+  \draw[<->] (-1.8,1.75) -- (1.8,1.75) node[midway, fill=white, inner sep=2pt] {$a$};
+
+  % Dimension x below
+  \draw (0,-0.15) -- (0,-0.75);
+  \draw (0.8,-0.15) -- (0.8,-0.75);
+  \draw[<->] (0,-0.55) -- (0.8,-0.55) node[midway, below=1pt] {$x$};
+\end{tikzpicture}

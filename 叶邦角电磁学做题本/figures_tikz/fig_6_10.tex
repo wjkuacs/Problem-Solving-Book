@@ -1,0 +1,15 @@
+\begin{tikzpicture}[>=Stealth, scale=0.85]
+  % Circular coil
+  \draw[thick] (0,0) ellipse (0.52 and 1.25);
+  \draw[thick, ->] (-0.52,0.15) -- (-0.52,-0.12) node[left=2pt] {$I$};
+  \draw[thick] (0,0) -- (0.4,0.8) node[midway, left=1pt] {$R$};
+
+  % Axis and diamagnetic sphere
+  \draw[thick] (0,0) -- (3.0,0);
+  \draw[thick, fill=white, pattern=north west lines] (3.18,0) circle (0.18);
+
+  % Dimension l
+  \draw (0,-0.2) -- (0,-0.8);
+  \draw (3.18,-0.25) -- (3.18,-0.8);
+  \draw[<->] (0,-0.6) -- (3.18,-0.6) node[midway, fill=white, inner sep=2pt] {$l$};
+\end{tikzpicture}

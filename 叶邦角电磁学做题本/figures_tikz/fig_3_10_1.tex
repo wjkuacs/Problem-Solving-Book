@@ -1,0 +1,27 @@
+\begin{tikzpicture}[>=Stealth, thick]
+    % Bottom plate
+    \draw (-0.5,-1.0) -- node[below] {$a$} (2.5,-1.0) -- node[below right=-1pt] {$b$} (3.5,-0.2) -- (0.5,-0.2) -- cycle;
+    \node at (1.5,-0.6) {$-Q$};
+
+    % Dielectric slab (partially pulled out to the left)
+    \fill[white] (-1.8,0.05) -- (1.0,0.05) -- (2.0,0.85) -- (2.0,1.15) -- (-0.8,1.15) -- (-1.8,0.35) -- cycle;
+    \draw (-1.8,0.05) rectangle (1.0,0.35);
+    \draw (1.0,0.05) -- (2.0,0.85) -- (2.0,1.15) -- (1.0,0.35);
+    \draw (-1.8,0.35) -- (-0.8,1.15) -- (2.0,1.15);
+
+    % Top plate
+    \draw (-0.5,1.4) -- (2.5,1.4) -- (3.5,2.2) -- (0.5,2.2) -- cycle;
+    \node at (1.5,1.8) {$Q$};
+
+    % Thickness t dimension on left
+    \draw[thin] (-1.8,0.35) -- (-2.4,0.35);
+    \draw[thin] (-1.8,0.05) -- (-2.4,0.05);
+    \draw[->] (-2.2,0.75) -- (-2.2,0.35);
+    \draw[->] (-2.2,-0.35) -- (-2.2,0.05);
+    \node[left] at (-2.2,0.2) {$t$};
+
+    % Distance d dimension on right
+    \draw[thin] (3.5,2.2) -- (4.1,2.2);
+    \draw[thin] (3.5,-0.2) -- (4.1,-0.2);
+    \draw[<->] (3.9,-0.2) -- node[right] {$d$} (3.9,2.2);
+\end{tikzpicture}

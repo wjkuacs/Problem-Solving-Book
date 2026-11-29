@@ -1,0 +1,36 @@
+\begin{tikzpicture}[>=Stealth, scale=0.82]
+  \def\ri{0.85}
+  \def\ro{1.65}
+  \def\yc{2.0}
+
+  % Top view: concentric circles
+  \draw[thick] (0,\yc) circle (\ri);
+  \draw[thick] (0,\yc) circle (\ro);
+
+  % Winding arcs around toroid
+  \foreach \ang in {0,30,...,330} {
+    \draw[thick] (\ang:\ri) ++(0,\yc) to[bend left=20] ($(0,\yc)+(\ang+12:\ro)$);
+  }
+  % Leads at top
+  \draw[thick, ->] (-0.3,\yc+\ro+0.75) -- (-0.3,\yc+\ro);
+  \draw[thick, ->] (0.2,\yc+\ri) -- (0.2,\yc+\ro+0.75);
+
+  % Projection lines down to cross-section
+  \draw (-\ro,\yc) -- (-\ro,-1.1);
+  \draw (\ro,\yc) -- (\ro,-1.1);
+  \draw (-\ri,\yc) -- (-\ri,-0.4);
+  \draw (\ri,\yc) -- (\ri,-0.4);
+
+  % Shaded right cross-section
+  \fill[gray!35] (\ri,-0.4) rectangle (\ro,0.3);
+  \draw[thick] (-\ro,-0.4) rectangle (\ro,0.3);
+  \draw[thick] (-\ri,-0.4) -- (-\ri,0.3);
+  \draw[thick] (\ri,-0.4) -- (\ri,0.3);
+
+  % Dimensions d1, d2, h
+  \draw[<->] (-\ri,0.6) -- (\ri,0.6) node[midway, fill=white, inner sep=1.5pt] {$d_1$};
+  \draw[<->] (-\ro,-0.9) -- (\ro,-0.9) node[midway, fill=white, inner sep=1.5pt] {$d_2$};
+  \draw (\ro+0.15,0.3) -- (\ro+0.8,0.3);
+  \draw (\ro+0.15,-0.4) -- (\ro+0.8,-0.4);
+  \draw[<->] (\ro+0.55,-0.4) -- (\ro+0.55,0.3) node[midway, right=2pt] {$h$};
+\end{tikzpicture}
