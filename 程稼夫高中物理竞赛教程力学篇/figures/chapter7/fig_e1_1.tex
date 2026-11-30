@@ -1,0 +1,32 @@
+\begin{tikzpicture}[scale=1.0]
+  % 3D oblique view of inclined plane at angle alpha
+  \coordinate (A) at (0, 0);
+  \coordinate (B) at (3.4, 0);
+  \coordinate (C) at (3.4, 2.0);
+  \coordinate (A2) at (2.2, 0.9);
+  \coordinate (C2) at (5.6, 2.9);
+
+  \fill[gray!12] (A) -- (C) -- (C2) -- (A2) -- cycle;
+  \draw[thick] (A) -- (C) -- (C2) -- (A2) -- cycle;
+  \draw[thick] (A) -- (B) -- (C);
+
+  % Angle alpha
+  \draw (0.85, 0) arc (0:30.5:0.85);
+  \node at (1.12, 0.28) {$\alpha$};
+
+  % Line of steepest descent (dashed)
+  \coordinate (M1) at (3.1, 1.9);
+  \coordinate (M2) at (2.0, 0.85);
+  \draw[dashed_line] (M1) -- ++(-1.5, -0.88);
+
+  % Two blocks connected by taut string at angle theta to steepest descent
+  \draw[rope] (M1) -- (M2);
+  \draw[thick, fill=blue!20] ($(M1)+(-0.18,-0.12)$) rectangle ($(M1)+(0.18,0.12)$);
+  \node[above right] at (M1) {$\mu_1$};
+  \draw[thick, fill=blue!20] ($(M2)+(-0.18,-0.12)$) rectangle ($(M2)+(0.18,0.12)$);
+  \node[below right] at (M2) {$\mu_2$};
+
+  % Angle theta
+  \draw ($(M1)+(-0.65,-0.38)$) arc (210:224:0.75);
+  \node at ($(M1)+(-0.85,-0.68)$) {$\theta$};
+\end{tikzpicture}

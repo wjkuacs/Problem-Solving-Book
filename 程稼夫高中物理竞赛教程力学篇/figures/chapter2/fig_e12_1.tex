@@ -1,0 +1,39 @@
+\begin{tikzpicture}[scale=0.9]
+  % Fixed pivots O1 and O2
+  \def\l{1.5}
+  \coordinate (O1) at (0,0);
+  \coordinate (O2) at ({2*\l},0);
+  \coordinate (A) at (0,\l);
+  \coordinate (B) at ({2*\l},\l);
+  \coordinate (C) at (\l,\l);
+  \coordinate (D) at (\l,{\l+1.4});
+
+  \draw[ground] (-0.3,-0.2) rectangle (0.3,0);
+  \draw[thick] (-0.3,0) -- (0.3,0);
+  \draw[ground] ({2*\l-0.3},-0.2) rectangle ({2*\l+0.3},0);
+  \draw[thick] ({2*\l-0.3},0) -- ({2*\l+0.3},0);
+
+  % Links O1A, O2B, AB
+  \draw[very thick] (O1) -- (A) node[midway, left, font=\small] {$l$};
+  \draw[very thick] (O2) -- (B) node[midway, right, font=\small] {$l$};
+  \draw[very thick] (A) -- (B);
+
+  % Sleeve C and vertical rod CD in vertical guide
+  \draw[wall] (\l-0.3, \l+0.55) rectangle (\l-0.12, \l+1.15);
+  \draw[wall] (\l+0.12, \l+0.55) rectangle (\l+0.3, \l+1.15);
+  \draw[thick] (\l-0.12, \l+0.55) -- (\l-0.12, \l+1.15);
+  \draw[thick] (\l+0.12, \l+0.55) -- (\l+0.12, \l+1.15);
+  \draw[very thick] (C) -- (D);
+  \draw[thick, fill=gray!25] ($(C)+(-0.16,-0.12)$) rectangle ($(C)+(0.16,0.12)$);
+
+  % Labels
+  \node[dot_node, label=below left:$O_1$] at (O1) {};
+  \node[dot_node, label=below right:$O_2$] at (O2) {};
+  \node[dot_node, label=above left:$A$] at (A) {};
+  \node[dot_node, label=above right:$B$] at (B) {};
+  \node[dot_node, label=below:$C$] at (C) {};
+  \node[above] at (D) {$D$};
+
+  % Angular velocity omega
+  \draw[->, thin] ($(O1)+(115:0.55)$) arc (115:60:0.55) node[above right=-2pt, font=\small] {$\omega$};
+\end{tikzpicture}

@@ -1,0 +1,35 @@
+\begin{tikzpicture}[>=Latex]
+  % Nuclei a and b
+  \coordinate (a) at (0, 0);
+  \coordinate (b) at (3.6, 0);
+  % Electrons 1 and 2
+  \coordinate (e1) at (0, 1.8);
+  \coordinate (e2) at (4.1, 2.5);
+
+  % Connecting lines
+  \draw[thick] (a) -- (b);
+  \draw[thick] (a) -- (e1) node[midway, left] {$r_{a1}$};
+  \draw[thick] (b) -- (e1) node[pos=0.45, below left] {$r_{b1}$};
+  \draw[thick] (a) -- (e2) node[pos=0.55, above left] {$r_{a2}$};
+  \draw[thick] (b) -- (e2) node[midway, right] {$r_{b2}$};
+
+  % Positive charges (nuclei)
+  \filldraw[fill=white, thick] (a) circle (0.22);
+  \draw[thick] ($(a)+(-0.14,0)$) -- ($(a)+(0.14,0)$);
+  \draw[thick] ($(a)+(0,-0.14)$) -- ($(a)+(0,0.14)$);
+  \node[below=0.25cm] at (a) {$a$};
+
+  \filldraw[fill=white, thick] (b) circle (0.22);
+  \draw[thick] ($(b)+(-0.14,0)$) -- ($(b)+(0.14,0)$);
+  \draw[thick] ($(b)+(0,-0.14)$) -- ($(b)+(0,0.14)$);
+  \node[below=0.25cm] at (b) {$b$};
+
+  % Negative charges (electrons)
+  \filldraw[fill=white, thick] (e1) circle (0.20);
+  \draw[thick] ($(e1)+(-0.12,0)$) -- ($(e1)+(0.12,0)$);
+  \node[above left=0.15cm] at (e1) {$1$};
+
+  \filldraw[fill=white, thick] (e2) circle (0.20);
+  \draw[thick] ($(e2)+(-0.12,0)$) -- ($(e2)+(0.12,0)$);
+  \node[above right=0.15cm] at (e2) {$2$};
+\end{tikzpicture}

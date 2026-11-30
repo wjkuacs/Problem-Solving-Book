@@ -1,0 +1,26 @@
+\begin{tikzpicture}
+  % Smooth ground
+  \fill[ground] (-1.0, -0.3) rectangle (5.2, 0);
+  \draw[thick] (-1.0, 0) -- (5.2, 0);
+
+  % Large block M
+  \draw[thick, fill=gray!12] (0.8, 0) rectangle (4.0, 2.2);
+  \node at (2.4, 1.1) {$M$};
+
+  % Pulley at top-right corner of M
+  \draw[thick] (4.0, 2.2) -- (4.22, 2.42);
+  \draw[thick, fill=white] (4.22, 2.42) circle (0.18);
+
+  % Block M1 on top of M
+  \draw[thick, fill=gray!28] (1.4, 2.2) rectangle (2.6, 2.8);
+  \node at (2.0, 2.5) {$M_1$};
+
+  % Rope and hanging block M2
+  \draw[rope] (2.6, 2.6) -- (4.22, 2.6);
+  \draw[rope] (4.4, 2.42) -- (4.4, 1.35);
+  \draw[thick, fill=gray!28] (4.1, 0.7) rectangle (4.7, 1.35);
+  \node at (4.4, 1.025) {$M_2$};
+
+  % Force F pushing M
+  \draw[force] (-0.5, 1.1) -- (0.8, 1.1) node[midway, above] {$F$};
+\end{tikzpicture}

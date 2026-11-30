@@ -1,0 +1,28 @@
+\begin{tikzpicture}
+  % Ground
+  \fill[ground] (-0.5, -0.3) rectangle (5.0, 0);
+  \draw[thick] (-0.5, 0) -- (5.0, 0);
+
+  % Wedge ABC
+  \coordinate (C) at (0.5, 0);
+  \coordinate (B) at (4.2, 0);
+  \coordinate (A) at (4.2, 2.14);
+  \draw[thick, fill=gray!12] (C) -- (B) -- (A) -- cycle;
+
+  \node[below left] at (C) {$C$};
+  \node[below right] at (B) {$B$};
+  \node[above right] at (A) {$A$};
+  \node at (3.2, 0.7) {$M$};
+
+  % Height h
+  \draw[<->, thin] (4.5, 0) -- (4.5, 2.14) node[midway, right] {$h$};
+
+  % Angle theta
+  \pic[draw, angle radius=0.6cm, "$\theta$", angle eccentricity=1.35] {angle = B--C--A};
+
+  % Block m at top A
+  \begin{scope}[shift={(C)}, rotate=30]
+    \draw[thick, fill=gray!30] (3.45, 0) rectangle (4.15, 0.45);
+    \node[above] at (3.8, 0.45) {$m$};
+  \end{scope}
+\end{tikzpicture}

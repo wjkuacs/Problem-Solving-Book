@@ -1,0 +1,41 @@
+\begin{tikzpicture}[scale=1.0]
+  % Fixed point O
+  \coordinate (O) at (0, 3.0);
+  \draw[ground] (-0.6, 3.0) rectangle (0.6, 3.2);
+  \draw[thick] (-0.6, 3.0) -- (0.6, 3.0);
+  \node[dot_node, label=below left:$O$] at (O) {};
+
+  % Vertical reference line
+  \draw[dashed_line] (O) -- (0, -0.5);
+
+  % Spheres A and B of radius R = 0.55, centers at (-0.82, 0.3), (0.82, 0.3)
+  \def\R{0.55}
+  \coordinate (A) at (-0.82, 0.3);
+  \coordinate (B) at (0.82, 0.3);
+  % Sphere C resting on top of A and B: y_C = 0.3 + sqrt(1.1^2 - 0.82^2) = 1.033
+  \coordinate (C) at (0, 1.033);
+
+  % Strings OA and OB
+  \draw[rope] (O) -- (A);
+  \draw[rope] (O) -- (B);
+
+  % Spheres
+  \draw[thick, fill=gray!18] (A) circle (\R);
+  \draw[thick, fill=gray!18] (B) circle (\R);
+  \draw[thick, fill=gray!28] (C) circle (\R);
+
+  \node[below] at ($(A)+(0,-0.05)$) {$A$};
+  \node[below] at ($(B)+(0,-0.05)$) {$B$};
+  \node[above] at ($(C)+(0,0.05)$) {$C$};
+
+  % Line AC and angle beta
+  \draw[dashed_line] (A) -- (C);
+  \draw (0, 2.2) arc (-90:-73:0.8);
+  \node at (0.2, 2.0) {$\beta$};
+  % Wait: alpha is string angle with vertical, beta is AC angle with vertical
+  % Let's label alpha at O and beta at C!
+  \draw (0, 2.25) arc (-90:-107:0.75);
+  \node at (-0.2, 2.02) {$\alpha$};
+  \draw ($(C)+(0,-0.45)$) arc (-90:-138:0.45);
+  \node at ($(C)+(-0.22,-0.62)$) {$\beta$};
+\end{tikzpicture}

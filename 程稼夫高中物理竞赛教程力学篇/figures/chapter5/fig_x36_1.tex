@@ -1,0 +1,12 @@
+\begin{tikzpicture}[scale=0.9]
+  \draw[thick] (-0.8,0) -- (5.2,0);
+  \fill[ground] (-0.8,-0.25) rectangle (5.2,0);
+  % Block M, width l
+  \draw[thick, fill=gray!20] (1.6,0) rectangle (3.6,1.4);
+  \node at (2.6,0.7) {$M$};
+  \draw[<->, >=Latex, thin] (1.6,1.7) -- (3.6,1.7) node[midway, above] {$l$};
+  % Bullet m
+  \draw[thick, fill=black] (-0.3,0.7) ellipse (0.16 and 0.06);
+  \node[above] at (-0.3,0.8) {$m$};
+  \draw[vel] (0.0,0.7) -- (1.2,0.7) node[midway, above] {$v_0$};
+\end{tikzpicture}

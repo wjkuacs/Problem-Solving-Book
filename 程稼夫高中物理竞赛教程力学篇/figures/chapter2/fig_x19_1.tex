@@ -1,0 +1,22 @@
+\begin{tikzpicture}[scale=0.9]
+  % Ground
+  \draw[ground] (-0.4,-0.25) rectangle (4.8,0);
+  \draw[thick] (-0.4,0) -- (4.8,0);
+
+  \coordinate (O) at (0.3,0);
+  \node[dot_node, label=below:$O$] at (O) {};
+
+  % Two trajectories intersecting
+  \draw[thick] (O) .. controls (1.3,2.7) and (2.6,2.7) .. (3.6,0);
+  \draw[thick] (O) .. controls (1.6,1.6) and (3.1,1.6) .. (4.4,0);
+
+  % Initial velocities
+  \draw[vel] (O) -- ++(64:1.3) node[above left=-2pt] {$\vec{v}_0$};
+  \draw[vel] (O) -- ++(38:1.3) node[right] {$\vec{v}_0$};
+
+  % Angles alpha_1 and alpha_2
+  \draw[thin] (0.95,0) arc (0:38:0.65);
+  \node[font=\footnotesize] at (1.18,0.22) {$\alpha_2$};
+  \draw[thin] (1.15,0) arc (0:64:0.85);
+  \node[font=\footnotesize] at (1.3,0.58) {$\alpha_1$};
+\end{tikzpicture}

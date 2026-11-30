@@ -1,0 +1,24 @@
+\begin{tikzpicture}
+  % Ceiling
+  \fill[wall] (-1.2, 4.2) rectangle (1.2, 4.45);
+  \draw[thick] (-1.2, 4.2) -- (1.2, 4.2);
+
+  % String l1
+  \draw[rope] (0, 4.2) -- (0, 2.3) node[midway, right] {$l_1$};
+
+  % Ball A (m1)
+  \node[circle, draw, thick, fill=gray!20, minimum size=0.46cm, inner sep=0pt] (A) at (0, 2.1) {};
+  \node[right=6pt] at (A) {$A\,(m_1)$};
+
+  % String l2
+  \draw[rope] (0, 1.87) -- (0, 0.43) node[midway, right] {$l_2$};
+
+  % Ball B (m2)
+  \node[circle, draw, thick, fill=gray!20, minimum size=0.46cm, inner sep=0pt] (B) at (0, 0.2) {};
+  \node[right=6pt] at (B) {$B\,(m_2)$};
+
+  % Ball C (m1) with velocity v0
+  \node[circle, draw, thick, fill=gray!20, minimum size=0.46cm, inner sep=0pt] (C) at (-2.1, 2.1) {};
+  \node[above=5pt] at (C) {$C\,(m_1)$};
+  \draw[vel] (-1.85, 2.1) -- (-0.85, 2.1) node[midway, above] {$v_0$};
+\end{tikzpicture}

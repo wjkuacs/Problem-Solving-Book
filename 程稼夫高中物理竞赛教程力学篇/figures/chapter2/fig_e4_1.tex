@@ -1,0 +1,26 @@
+\begin{tikzpicture}[scale=0.9]
+  % Horizontal disk of radius R
+  \def\R{2.1}
+  \fill[gray!10] (0,0) circle (\R);
+  \draw[thick] (0,0) circle (\R);
+  \node[dot_node, label=below left:$O$] (O) at (0,0) {};
+
+  % Pivot O_1 at OO_1 = R/2
+  \coordinate (O1) at (1.05,0);
+  \draw[dashed_line] (O) -- (2.25,0);
+  \node[dot_node, label=below:$O_1$] at (O1) {};
+  \node[below, font=\footnotesize] at (0.52,0) {$R/2$};
+
+  % Rigid rod O_1 P at angle varphi
+  \coordinate (P) at ($(O1)+(55:1.35)$);
+  \draw[very thick] (O1) -- (P);
+  \node[dot_node, label=above right:$P$] at (P) {};
+
+  % Angle varphi
+  \draw[thin] ($(O1)+(0.5,0)$) arc (0:55:0.5);
+  \node[font=\small] at ($(O1)+(27:0.75)$) {$\varphi$};
+
+  % Angular velocities omega and omega'
+  \draw[->, thick] (125:0.55) arc (125:215:0.55) node[below left=-2pt, font=\small] {$\omega$};
+  \draw[->, thick] ($(O1)+(75:0.65)$) arc (75:145:0.65) node[above left=-2pt, font=\small] {$\omega'$};
+\end{tikzpicture}

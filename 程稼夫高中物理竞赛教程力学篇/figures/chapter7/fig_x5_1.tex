@@ -1,0 +1,25 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\r{0.7}
+  \def\R{1.05}
+  % Horizontal ground
+  \draw[ground] (-2.4, 0) rectangle (2.4, -0.25);
+  \draw[thick] (-2.4, 0) -- (2.4, 0);
+
+  % Two bottom cylinders of radius r
+  \coordinate (C1) at (-\r, \r);
+  \coordinate (C2) at (\r, \r);
+  \draw[thick, fill=gray!18] (C1) circle (\r);
+  \draw[thick, fill=gray!18] (C2) circle (\r);
+
+  % Rope connecting centers of length 2r
+  \draw[rope, blue!70!black] (C1) -- (C2);
+  \node[dot_node] at (C1) {};
+  \node[dot_node] at (C2) {};
+
+  % Top cylinder of radius R: y = r + sqrt((r+R)^2 - r^2) = 0.7 + sqrt(1.75^2 - 0.7^2) = 0.7 + 1.604 = 2.304
+  \coordinate (C3) at (0, 2.304);
+  \draw[thick, fill=gray!25] (C3) circle (\R);
+  \node[dot_node] at (C3) {};
+  \draw[->, >=Latex, thin] (C3) -- ++(35:\R) node[midway, above left] {$R$};
+  \draw[->, >=Latex, thin] (C1) -- ++(210:\r) node[midway, above left] {$r$};
+\end{tikzpicture}

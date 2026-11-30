@@ -1,0 +1,48 @@
+\begin{tikzpicture}[scale=0.9]
+  % (a) Equilibrium position
+  \begin{scope}[xshift=-2.5cm]
+    \def\R{1.3}
+    \def\th{55}
+    % Water level
+    \pgfmathsetmacro{\wy}{-\R*cos(\th)}
+    \fill[blue!10] (-2.0, -1.8) rectangle (2.0, \wy);
+    \draw[thick, blue!60!black] (-2.0, \wy) -- (2.0, \wy);
+
+    % Cylinder cross section
+    \draw[thick, fill=gray!15, fill opacity=0.6] (0,0) circle (\R);
+    \coordinate (O) at (0,0);
+    \coordinate (L) at ({-\R*sin(\th)}, \wy);
+    \coordinate (Rm) at ({\R*sin(\th)}, \wy);
+    \coordinate (B) at (0, -\R);
+
+    \draw[dashed_line] (0, \R+0.3) -- (0, -\R-0.3);
+    \draw[thin] (O) -- (L);
+    \draw[thin] (O) -- (Rm) node[midway, right=2pt] {$a$};
+    \node[dot_node] at (O) {};
+
+    % Thin rod attached
+    \draw[very thick] (0, -\R) -- (0, \R);
+
+    % Angle theta
+    \pic[draw, angle radius=0.4cm, "$\theta$", angle eccentricity=1.4] {angle=B--O--Rm};
+
+    \node at (0, -2.2) {(a)};
+  \end{scope}
+
+  % (b) Small vertical displacement
+  \begin{scope}[xshift=2.5cm]
+    \def\R{1.3}
+    \def\th{55}
+    \pgfmathsetmacro{\wy}{-\R*cos(\th)+0.25}
+    \fill[blue!10] (-2.0, -1.8) rectangle (2.0, \wy);
+    \draw[thick, blue!60!black] (-2.0, \wy) -- (2.0, \wy);
+    \draw[dashed_line] (-1.8, {-\R*cos(\th)}) -- (1.8, {-\R*cos(\th)});
+
+    \draw[thick, fill=gray!15, fill opacity=0.6] (0,0) circle (\R);
+    \draw[very thick] (0, -\R) -- (0, \R);
+    \node[dot_node] at (0,0) {};
+    \draw[<->, >=Latex, thin] (1.6, {-\R*cos(\th)}) -- (1.6, \wy) node[midway, right] {$\Delta y$};
+
+    \node at (0, -2.2) {(b)};
+  \end{scope}
+\end{tikzpicture}

@@ -1,0 +1,30 @@
+\begin{tikzpicture}[scale=1]
+  % Fixed point O'
+  \fill[wall] (-0.8,3.2) rectangle (0.8,3.4);
+  \draw[thick] (-0.8,3.2) -- (0.8,3.2);
+  \node[dot_node, label=above right:{$O'$}] (Op) at (0,3.2) {};
+
+  % Vertical dashed line
+  \draw[dashed_line] (0,3.2) -- (0,0.4);
+
+  % Horizontal circle (ellipse)
+  \draw[dashed_line] (0,0.8) ellipse (1.5 and 0.42);
+
+  % String to ball at A (left) and dashed position at B (right)
+  \coordinate (A) at (-1.5, 0.8);
+  \coordinate (B) at (1.5, 0.8);
+  \draw[rope] (Op) -- (A);
+  \draw[dashed_line] (Op) -- (B);
+
+  \draw[fill=gray!40, thick] (A) circle (0.15);
+  \node[left=4pt] at (A) {$A(m)$};
+  \draw[fill=white, thick, dashed] (B) circle (0.15);
+  \node[right=4pt] at (B) {$B$};
+
+  % Angle theta
+  \coordinate (V) at (0,0.8);
+  \pic[draw, angle radius=7mm, angle eccentricity=1.35, "$\theta$"] {angle=A--Op--V};
+
+  % Velocity direction at A
+  \draw[vel] (-1.5,0.62) -- (-1.1,0.38) node[below left] {$v$};
+\end{tikzpicture}

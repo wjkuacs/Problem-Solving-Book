@@ -1,0 +1,28 @@
+\begin{tikzpicture}[scale=1.0]
+  % Horizontal ground
+  \draw[ground] (-0.8, 0) rectangle (5.2, -0.25);
+  \draw[thick] (-0.8, 0) -- (5.2, 0);
+
+  % Wedge with angle theta on the right
+  \coordinate (L) at (0.5, 0);
+  \coordinate (R) at (4.2, 0);
+  \coordinate (T) at (0.5, 2.3);
+  \draw[thick, fill=gray!12] (L) -- (R) -- (T) -- cycle;
+
+  % Angle theta
+  \draw (3.3, 0) arc (180:148.1:0.9);
+  \node at (3.05, 0.28) {$\theta$};
+
+  % Block A on the slope
+  % Slope angle ~ 31.9 deg. Let's place A near middle-upper part
+  \begin{scope}[shift={(2.05, 1.335)}, rotate=-31.9]
+    \draw[thick, fill=blue!15] (-0.35, 0) rectangle (0.35, 0.42);
+    \node at (0, 0.21) {$A$};
+  \end{scope}
+
+  % Height h dashed line
+  \draw[dashed_line] (2.05, 1.335) -- (2.05, 0) node[midway, left] {$h$};
+
+  % Acceleration a of wedge
+  \draw[acc] (0.5, 1.1) -- ++(1.1, 0) node[midway, above] {$a$};
+\end{tikzpicture}

@@ -1,0 +1,11 @@
+\begin{tikzpicture}[scale=1]
+  % Tangent axis AA'
+  \draw[thick, dash dot] (0,-1.8) -- (0,1.8);
+  \node[above] at (0,1.8) {$A$};
+  \node[below] at (0,-1.8) {$A'$};
+
+  % Circle of radius R=1.2 tangent to AA'
+  \draw[thick, fill=gray!15] (1.2,0) circle (1.2);
+  \node[dot_node, label=below:{$O$}] at (1.2,0) {};
+  \draw[->] (1.2,0) -- ($(1.2,0) + (40:1.2)$) node[midway, above left, inner sep=1pt] {$R$};
+\end{tikzpicture}

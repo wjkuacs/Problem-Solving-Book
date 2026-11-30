@@ -1,0 +1,19 @@
+\begin{tikzpicture}[scale=1.0]
+  % Trajectory line
+  \draw[dashed_line] (-2.5, 1.8) -- (3.0, 1.8);
+  \draw[->] (-2.2, 1.8) -- (2.6, 1.8);
+
+  % Point O and perpendicular distance x
+  \node[dot_node, label=below:$O$] (O) at (-0.8, 0) {};
+  \coordinate (P) at (-0.8, 1.8);
+  \draw[dashed_line] (O) -- node[left] {$x$} (P);
+  % Right angle mark at P
+  \draw[thin] ($(P)+(0,-0.2)$) -- ($(P)+(0.2,-0.2)$) -- ($(P)+(0.2,0)$);
+
+  % Mass m and velocity v
+  \node[dot_node, minimum size=5pt, label=above:$m$] (M) at (1.2, 1.8) {};
+  \draw[vel] (M) -- ++(1.1, 0) node[above] {$\vec{v}$};
+
+  % Position vector r from O to m
+  \draw[vec] (O) -- node[below right] {$\vec{r}$} (M);
+\end{tikzpicture}

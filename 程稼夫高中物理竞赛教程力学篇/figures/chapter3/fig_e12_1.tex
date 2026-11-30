@@ -1,0 +1,34 @@
+\begin{tikzpicture}
+  % Fixed point O1 and pulley O2
+  \coordinate (O1) at (-2.0, 3.0);
+  \coordinate (O2) at (2.0, 3.0);
+  \fill[wall] (-2.3, 3.0) rectangle (-1.7, 3.25);
+  \draw[thick] (-2.3, 3.0) -- (-1.7, 3.0);
+  \node[above left] at (O1) {$O_1$};
+
+  \draw[thick, fill=white] (O2) circle (0.18);
+  \node[above right] at (O2) {$O_2$};
+  \draw[dashed_line] (O1) -- (O2) node[midway, above] {$2l$};
+
+  % Ring C
+  \coordinate (C) at (0, 1.85);
+  \draw[rope] (O1) -- (C) -- ($(O2)+(150:0.18)$);
+  \draw[thick, fill=white] (C) circle (0.09);
+  \node[above=4pt] at (C) {$C$};
+
+  % Vertical dashed line and angle alpha
+  \draw[dashed_line] (C) -- (0, 3.0);
+  \coordinate (CU) at (0, 3.0);
+  \pic[draw, angle radius=0.5cm, "$\alpha$", angle eccentricity=1.38] {angle = CU--C--O1};
+  \pic[draw, angle radius=0.5cm, "$\alpha$", angle eccentricity=1.38] {angle = O2--C--CU};
+
+  % Mass A hanging from C
+  \draw[rope] ($(C)-(0,0.09)$) -- (0, 1.1);
+  \draw[thick, fill=gray!20] (-0.32, 0.5) rectangle (0.32, 1.1);
+  \node at (0, 0.8) {$A\,(M)$};
+
+  % Mass B hanging from O2
+  \draw[rope] ($(O2)+(0.18,0)$) -- (2.18, 1.4);
+  \draw[thick, fill=gray!20] (1.88, 0.85) rectangle (2.48, 1.4);
+  \node at (2.18, 1.125) {$B\,(m)$};
+\end{tikzpicture}

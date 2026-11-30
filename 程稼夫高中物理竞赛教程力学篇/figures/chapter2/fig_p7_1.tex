@@ -1,0 +1,29 @@
+\begin{tikzpicture}[scale=0.9]
+  % Ground
+  \draw[ground] (-0.5,-0.25) rectangle (5.2,0);
+  \draw[thick] (-0.5,0) -- (5.2,0);
+
+  % Boy/slingshot point O and flagpole base A
+  \coordinate (O) at (0.4,0);
+  \coordinate (A) at (4.2,0);
+  \coordinate (P) at (4.2,2.3);
+
+  \node[dot_node, label=below:$O$] at (O) {};
+  \node[dot_node, label=below:$A$] at (A) {};
+
+  % Flagpole
+  \draw[very thick] (A) -- (P);
+  \node[dot_node, label=right:$P$] at (P) {};
+
+  % Trajectory
+  \draw[dashed_line, thick] (O) .. controls (1.7,2.4) and (3.1,2.85) .. (P);
+
+  % Initial velocity
+  \draw[vel] (O) -- ++(55:1.5) node[above left=-2pt] {$\vec{v}_0$};
+  \draw[thin] (1.1,0) arc (0:55:0.7);
+  \node[font=\small] at (1.35,0.42) {$\theta$};
+
+  % Dimensions s and h
+  \draw[<->, thin] (0.4,-0.5) -- (4.2,-0.5) node[midway, fill=white, inner sep=1.5pt, font=\small] {$s$};
+  \draw[<->, thin] (4.5,0) -- (4.5,2.3) node[midway, right, font=\small] {$h$};
+\end{tikzpicture}

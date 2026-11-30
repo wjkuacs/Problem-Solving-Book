@@ -1,0 +1,33 @@
+\begin{tikzpicture}[scale=1.0]
+  % Left: slab of thickness t
+  \draw[thick] (0,-1.5) -- (0,1.8);
+  \draw[thick] (0.9,-1.5) -- (0.9,1.8);
+  \foreach \y in {-1.3,-1.05,...,1.6} {
+    \draw (0,\y) -- (0.9,\y);
+  }
+  \draw[{Stealth}-{Stealth}] (0,1.95) -- (0.9,1.95) node[midway, above] {$t$};
+  % Normal dashed line
+  \draw[dashed] (-1.6,0.2) -- (0,0.2);
+  % Incident rays
+  \draw[-{Stealth}, thick] (-1.8,-0.8) -- (0,0.2);
+  \draw[-{Stealth}, thick] (-1.8,-1.1) -- (0,-0.1);
+  \draw[-{Stealth}, thick] (-1.8,-1.4) -- (0,-0.4);
+  % Angle theta
+  \draw (-0.7,0.2) arc (180:209:0.7);
+  \node at (-0.9,-0.02) {$\theta$};
+  % Reflected ray
+  \draw[-{Stealth}, thick] (0,0.2) -- (-1.6,1.2);
+  % Transmitted rays
+  \draw[-{Stealth}, thick] (0.9,0.5) -- (2.2,1.25);
+  \draw[-{Stealth}, thick] (0.9,0.2) -- (2.2,0.95);
+  \draw[-{Stealth}, thick] (0.9,-0.1) -- (2.2,0.65);
+
+  % Right: coordinate system for t -> infinity
+  \begin{scope}[xshift=4.8cm]
+    \draw[-{Stealth}] (0,-1.3) -- (0,1.8) node[right] {$y$};
+    \draw[-{Stealth}] (0,0) -- (1.8,0) node[right] {$x$};
+    \foreach \y in {-1.0,-0.65,...,1.4} {
+      \draw (0,\y) -- (0.7,\y+0.45);
+    }
+  \end{scope}
+\end{tikzpicture}

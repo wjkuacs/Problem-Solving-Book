@@ -1,0 +1,24 @@
+\begin{tikzpicture}[scale=1.0]
+  % Horizontal ground
+  \draw[ground] (-0.6, 0) rectangle (4.6, -0.25);
+  \draw[thick] (-0.6, 0) -- (4.6, 0);
+
+  % Wedge with angle theta on the right
+  \coordinate (L) at (0.4, 0);
+  \coordinate (R) at (3.8, 0);
+  \coordinate (T) at (0.4, 2.1);
+  \draw[thick, fill=gray!12] (L) -- (R) -- (T) -- cycle;
+
+  % Angle theta
+  \draw (2.95, 0) arc (180:148.3:0.85);
+  \node at (2.7, 0.25) {$\theta$};
+
+  % Block A on slope
+  \begin{scope}[shift={(1.95, 1.14)}, rotate=-31.7]
+    \draw[thick, fill=blue!15] (-0.35, 0) rectangle (0.35, 0.42);
+    \node at (0, 0.21) {$A$};
+  \end{scope}
+
+  % Acceleration arrow
+  \draw[acc] (0.4, 0.9) -- ++(1.0, 0) node[midway, above] {$a$};
+\end{tikzpicture}

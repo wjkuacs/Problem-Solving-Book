@@ -1,0 +1,26 @@
+\begin{tikzpicture}[scale=0.9]
+  % Line AB (horizontal) and Line CD (tilted at angle varphi)
+  \coordinate (P) at (2.0,1.4);
+  \draw[thick] (-0.3,1.4) -- (4.5,1.4);
+  \node[left] at (-0.3,1.4) {$A$};
+  \node[right] at (4.5,1.4) {$B$};
+
+  \draw[thick] ($(P)+(-130:1.7)$) -- ($(P)+(50:2.1)$);
+  \node[below left] at ($(P)+(-130:1.7)$) {$C$};
+  \node[above right] at ($(P)+(50:2.1)$) {$D$};
+
+  \node[dot_node, label=above left:$P$] at (P) {};
+
+  % Angle varphi
+  \draw[thin] ($(P)+(0.65,0)$) arc (0:50:0.65);
+  \node[font=\small] at ($(P)+(25:0.9)$) {$\varphi$};
+
+  % Velocity v1 perpendicular to AB (upward)
+  \draw[vel] (0.7,1.4) -- ++(0,1.0) node[left, midway] {$\vec{v}_1$};
+  \draw[thin] (0.7,1.58) -- (0.88,1.58) -- (0.88,1.4);
+
+  % Velocity v2 perpendicular to CD (up-left)
+  \coordinate (M) at ($(P)+(50:1.25)$);
+  \draw[vel] (M) -- ++(140:1.0) node[above right=-2pt, midway] {$\vec{v}_2$};
+  \draw[thin] ($(M)+(50:0.18)$) -- ($(M)+(50:0.18)+(140:0.18)$) -- ($(M)+(140:0.18)$);
+\end{tikzpicture}

@@ -1,0 +1,28 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\R{0.9}
+  \def\r{0.37} % (sqrt(2)-1)*R ~ 0.414*R
+  % Table
+  \draw[ground] (-2.6, 0) rectangle (2.6, -0.25);
+  \draw[thick] (-2.6, 0) -- (2.6, 0);
+
+  % Two large cylinders of radius R
+  \coordinate (C1) at (-\R, \R);
+  \coordinate (C2) at (\R, \R);
+  \draw[thick, fill=gray!18] (C1) circle (\R);
+  \draw[thick, fill=gray!18] (C2) circle (\R);
+
+  % Small cylinder of radius r on top
+  % y_c = R + sqrt((R+r)^2 - R^2) = 0.9 + sqrt(1.27^2 - 0.9^2) = 0.9 + 0.896 = 1.796
+  \coordinate (C3) at (0, 1.796);
+  \draw[thick, fill=gray!30] (C3) circle (\r);
+
+  % Rigid inverted U-shaped box of inner width 4R
+  \draw[very thick] (-2*\R, 0) -- (-2*\R, 2.6) -- (2*\R, 2.6) -- (2*\R, 0);
+  \draw[very thick] (-2*\R-0.12, 0) -- (-2*\R-0.12, 2.72) -- (2*\R+0.12, 2.72) -- (2*\R+0.12, 0);
+
+  % Upward lifting force
+  \draw[force] (0, 2.72) -- (0, 3.4);
+
+  % Dimension 4R
+  \draw[<->, >=Latex, thin] (-2*\R, 2.95) -- (2*\R, 2.95) node[midway, above] {$4R$};
+\end{tikzpicture}

@@ -1,0 +1,40 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\a{1.7}
+  \pgfmathsetmacro{\h}{0.866*\a}
+  % Bottom joints A, C, E, G
+  \coordinate (A) at (0, 0);
+  \coordinate (C) at (\a, 0);
+  \coordinate (E) at (2*\a, 0);
+  \coordinate (G) at (3*\a, 0);
+  % Top joints B, D, F
+  \coordinate (B) at (0.5*\a, \h);
+  \coordinate (D) at (1.5*\a, \h);
+  \coordinate (F) at (2.5*\a, \h);
+
+  % 11 rods
+  \draw[thick] (A) -- (C) -- (E) -- (G);
+  \draw[thick] (B) -- (D) -- (F);
+  \draw[thick] (A) -- (B) -- (C) -- (D) -- (E) -- (F) -- (G);
+
+  % Fixed support at A
+  \draw[thick] (A) -- ++(-0.22, -0.35) -- ++(0.44, 0) -- cycle;
+  \draw[ground] ($(A)+(-0.35,-0.35)$) rectangle ($(A)+(0.35,-0.5)$);
+  \draw[thick] ($(A)+(-0.35,-0.35)$) -- ($(A)+(0.35,-0.35)$);
+
+  % Vertical roller support at G
+  \draw[thick] (G) -- ++(-0.22, -0.3) -- ++(0.44, 0) -- cycle;
+  \draw ($(G)+(-0.12,-0.38)$) circle (0.08);
+  \draw ($(G)+(0.12,-0.38)$) circle (0.08);
+  \draw[ground] ($(G)+(-0.35,-0.46)$) rectangle ($(G)+(0.35,-0.6)$);
+  \draw[thick] ($(G)+(-0.35,-0.46)$) -- ($(G)+(0.35,-0.46)$);
+
+  % Weight W hanging at E
+  \draw[rope] (E) -- ++(0, -0.6);
+  \draw[fill=gray!25, thick] ($(E)+(-0.25,-1.05)$) rectangle ($(E)+(0.25,-0.6)$);
+  \node at ($(E)+(0,-0.82)$) {$W$};
+
+  % Joint dots and labels
+  \foreach \p/\pos in {A/left, B/above, C/below, D/above, E/below right, F/above, G/right} {
+    \node[dot_node, label=\pos:$\p$] at (\p) {};
+  }
+\end{tikzpicture}

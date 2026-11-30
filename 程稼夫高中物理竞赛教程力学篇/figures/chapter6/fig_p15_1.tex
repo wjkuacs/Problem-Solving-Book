@@ -1,0 +1,20 @@
+\begin{tikzpicture}[scale=1.0]
+  % Horizontal circular orbit (perspective ellipse)
+  \draw[dashed_line] (0, 0) ellipse (2.3 and 0.9);
+
+  % Fixed point O at center
+  \node[dot_node, label=left:$O$] (O) at (0, 0) {};
+
+  % Mass m on the orbit
+  \coordinate (Mpos) at (25:2.3 and 0.9);
+  \node[dot_node, minimum size=5.5pt, label=above right:$m$] (M) at (Mpos) {};
+
+  % Spring from O to m
+  \draw[spring] (O) -- node[above left] {$k, r_0$} (M);
+
+  % Radius R label
+  \draw[dashed_line] (O) -- node[below] {$R$} (2.3, 0);
+
+  % Tangential velocity arrow
+  \draw[vel] (M) -- ++(-0.55, 0.45) node[above] {$v$};
+\end{tikzpicture}

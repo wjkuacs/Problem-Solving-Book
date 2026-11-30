@@ -1,0 +1,68 @@
+\begin{tikzpicture}[scale=0.82]
+  % (a) Hollow sphere with chord from highest point P
+  \begin{scope}[shift={(0,0)}]
+    \def\R{1.15}
+    \coordinate (O) at (0,0);
+    \coordinate (P) at (0,\R);
+    \coordinate (A) at (-42:\R);
+    \draw[thick] (O) circle (\R);
+    \draw[dashed_line] (0,-\R) -- (P);
+    \draw[thick] (P) -- (A);
+    \node[dot_node, label=above:$P$] at (P) {};
+    \node[dot_node] at (A) {};
+    \node[font=\footnotesize] at (-0.2,0.15) {$R$};
+    \draw[thin] (O) -- (-145:\R);
+    \node[font=\small] at (0,-1.55) {(a)};
+  \end{scope}
+
+  % (b) Inclined plane and chute PA
+  \begin{scope}[shift={(4.4,0)}]
+    \coordinate (C) at (-1.5,-1.1);
+    \coordinate (D) at (1.5,-1.1);
+    \coordinate (E) at (1.5,0.65);
+    \fill[ground] (C) -- (D) -- (E) -- cycle;
+    \draw[thick] (C) -- (E);
+    \draw[thin] (C) -- (D);
+    \draw[thin] ($(C)+(0.6,0)$) arc (0:30:0.6);
+    \node[font=\footnotesize] at ($(C)+(0.82,0.18)$) {$\alpha$};
+
+    \coordinate (P) at (-0.6,1.1);
+    \coordinate (A) at (0.3,-0.06);
+    \draw[thick] (P) -- (A);
+    \draw[dashed_line] (P) -- ++(0,-1.4);
+    \draw[thin] ($(P)+(0,-0.6)$) arc (-90:-52:0.6);
+    \node[font=\footnotesize] at ($(P)+(0.22,-0.82)$) {$\theta$};
+    \node[dot_node, label=above:$P$] at (P) {};
+    \node[dot_node, label=below right:$A$] at (A) {};
+    \node[font=\small] at (0,-1.55) {(b)};
+  \end{scope}
+
+  % (c) Fixed sphere on ground, P outside
+  \begin{scope}[shift={(0,-3.7)}]
+    \draw[ground] (-1.6,-1.1) rectangle (1.8,-0.9);
+    \draw[thick] (-1.6,-0.9) -- (1.8,-0.9);
+    \def\R{0.9}
+    \coordinate (O) at (-0.2,0);
+    \fill[gray!15] (O) circle (\R);
+    \draw[thick] (O) circle (\R);
+    \coordinate (P) at (1.4,1.25);
+    \coordinate (Q) at ($(O)+(40:\R)$);
+    \draw[thick] (P) -- (Q);
+    \node[dot_node, label=above:$P$] at (P) {};
+    \node[dot_node, label=above left:$Q$] at (Q) {};
+    \node[font=\small] at (0,-1.55) {(c)};
+  \end{scope}
+
+  % (d) Fixed sphere, P inside
+  \begin{scope}[shift={(4.4,-3.7)}]
+    \def\R{1.15}
+    \coordinate (O) at (0,0.1);
+    \draw[thick] (O) circle (\R);
+    \coordinate (P) at (-0.3,0.45);
+    \coordinate (Q) at ($(O)+(-45:\R)$);
+    \draw[thick] (P) -- (Q);
+    \node[dot_node, label=above left:$P$] at (P) {};
+    \node[dot_node, label=below right:$Q$] at (Q) {};
+    \node[font=\small] at (0,-1.55) {(d)};
+  \end{scope}
+\end{tikzpicture}

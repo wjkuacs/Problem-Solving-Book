@@ -1,0 +1,17 @@
+\begin{tikzpicture}[scale=0.85]
+  % Axis OO'
+  \draw[thick, dash dot] (0.5,-0.5) -- (0.5,3.0);
+  \node[above] at (0.5,3.0) {$O$};
+  \node[below] at (0.5,-0.5) {$O'$};
+  \draw[->, >=Latex, thin] (0.2,2.5) arc (160:380:0.3 and 0.12);
+  % Cylinder of length l2 at distance l1
+  \draw[thick, fill=gray!15] (1.8,0.9) rectangle (4.6,1.7);
+  % Horizontal rod connecting to axis
+  \draw[thick] (0.5,1.3) -- (1.8,1.3);
+  % Particle m at center
+  \draw[fill=black] (3.2,1.3) circle (0.09);
+  \node[above] at (3.2,1.35) {$m$};
+  % Dimensions l1, l2
+  \draw[<->, >=Latex, thin] (0.5,0.3) -- (1.8,0.3) node[midway, below] {$l_1$};
+  \draw[<->, >=Latex, thin] (1.8,0.3) -- (4.6,0.3) node[midway, below] {$l_2$};
+\end{tikzpicture}

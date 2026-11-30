@@ -1,0 +1,28 @@
+\begin{tikzpicture}[scale=1.0]
+  % Thin spherical shell of radius R
+  \def\R{1.9}
+  \draw[thick] (0, 0) circle (\R);
+  \node[dot_node, label=below:$O$] (O) at (0, 0) {};
+  \draw[thin] (O) -- node[above left] {$R$} (135:\R);
+
+  % Arbitrary point P inside
+  \coordinate (P) at (0.55, -0.25);
+  \node[dot_node, minimum size=4pt, label=below:$P$] at (P) {};
+
+  % Two opposite narrow cones through P
+  \coordinate (A1a) at (20:\R);
+  \coordinate (A1b) at (33:\R);
+  \coordinate (A2a) at (192:\R);
+  \coordinate (A2b) at (205:\R);
+
+  % Extend lines through P to opposite sides
+  \draw[thin] (A2a) -- (A1a);
+  \draw[thin] (A2b) -- (A1b);
+
+  % Highlight small area elements
+  \draw[very thick, red!75!black] (20:\R) arc (20:33:\R);
+  \draw[very thick, red!75!black] (192:\R) arc (192:205:\R);
+
+  \node[right] at (26.5:\R) {$\Delta A_1$};
+  \node[left] at (198.5:\R) {$\Delta A_2$};
+\end{tikzpicture}

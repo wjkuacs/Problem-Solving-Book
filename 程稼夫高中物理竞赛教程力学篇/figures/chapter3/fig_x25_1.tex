@@ -1,0 +1,16 @@
+\begin{tikzpicture}
+  % Axes
+  \draw[axis] (-2.6, 0) -- (2.6, 0) node[right] {$x$};
+  \draw[axis] (0, -0.4) -- (0, 3.4) node[above] {$y$};
+  \node[below left] at (0, 0) {$O$};
+
+  % Symmetric parabolic wire
+  \draw[very thick, domain=-2.2:2.2, smooth, samples=50] plot (\x, {0.55*\x*\x});
+
+  % Rotation arrow omega
+  \draw[->, thin] (-0.38, 2.95) arc[start angle=180, end angle=360, x radius=0.38, y radius=0.11];
+  \node[right] at (0.38, 2.95) {$\omega$};
+
+  % Ring on wire
+  \draw[thick, fill=gray!35] (1.5, {0.55*1.5*1.5}) circle (0.13);
+\end{tikzpicture}

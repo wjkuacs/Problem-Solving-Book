@@ -1,0 +1,14 @@
+\begin{tikzpicture}[>=Latex]
+  % z-axis arrow on the left
+  \draw[->, thick] (0, 0.2) -- (0, 2.4);
+  \node[left] at (0, 0.2) {$z$};
+
+  % Equilateral triangle vertices 1 (top), 2 (bottom-left), 3 (bottom-right)
+  \coordinate (p1) at (2.4, 2.0);
+  \coordinate (p2) at (1.6, 0.6);
+  \coordinate (p3) at (3.2, 0.6);
+
+  \draw[thick] (p1) circle (0.22) node[above=0.22cm] {$1$};
+  \draw[thick] (p2) circle (0.22) node[below left=0.15cm] {$2$};
+  \draw[thick] (p3) circle (0.22) node[below right=0.15cm] {$3$};
+\end{tikzpicture}

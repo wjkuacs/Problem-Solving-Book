@@ -1,0 +1,32 @@
+\begin{tikzpicture}[scale=1.0]
+  % Hinged V-boards AO and BO at O, half-angle alpha = 22 deg
+  \coordinate (O) at (0, 0);
+  \coordinate (A) at (-1.2, 3.0);
+  \coordinate (B) at (1.2, 3.0);
+
+  \draw[very thick] (A) -- (O) -- (B);
+  \node[dot_node, label=below:$O$] at (O) {};
+  \node[above left] at (A) {$A$};
+  \node[above right] at (B) {$B$};
+
+  % Vertical symmetry line
+  \draw[dashed_line] (O) -- (0, 3.3);
+  \draw (0, 0.8) arc (90:111.8:0.8);
+  \draw (0, 0.8) arc (90:68.2:0.8);
+  \node at (-0.22, 1.02) {$\alpha$};
+  \node at (0.22, 1.02) {$\alpha$};
+
+  % Cylinder wedged inside: radius r = 0.65, center O1 at y = r / sin(21.8) = 0.65 / 0.371 = 1.75
+  \def\r{0.65}
+  \coordinate (O1) at (0, 1.75);
+  \draw[thick, fill=gray!20] (O1) circle (\r);
+  \node[dot_node, label=below:$O_1$] at (O1) {};
+  \draw[->, >=Latex, thin] (O1) -- ++(30:\r) node[midway, above left] {$r$};
+
+  % Horizontal forces P at A and B
+  \draw[force] (-2.1, 3.0) -- (A) node[midway, above] {$P$};
+  \draw[force] (2.1, 3.0) -- (B) node[midway, above] {$P$};
+
+  % Distance a = AB
+  \draw[<->, >=Latex, thin] (-1.2, 3.35) -- (1.2, 3.35) node[midway, above] {$a$};
+\end{tikzpicture}

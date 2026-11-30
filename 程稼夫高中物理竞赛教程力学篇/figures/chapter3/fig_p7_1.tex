@@ -1,0 +1,27 @@
+\begin{tikzpicture}
+  % Axes
+  \draw[axis] (-2.2, 0) -- (2.2, 0) node[right] {$x$};
+  \draw[axis] (0, -3.0) -- (0, 3.0) node[above] {$y$};
+
+  % Ellipse (semi-major vertical a=2.5, semi-minor horizontal b=1.6)
+  \draw[thick] (0, 0) ellipse (1.6 and 2.5);
+
+  % Semi-axes labels
+  \node[below right] at (1.6, 0) {$b$};
+  \node[above right] at (0, 2.5) {$a$};
+  \node[below left] at (0, 0) {$O$};
+
+  % Diameter chord at angle
+  \coordinate (P1) at (58:1.6 and 2.5);
+  \coordinate (P2) at (238:1.6 and 2.5);
+  \draw[thick] (P1) -- (P2);
+
+  % Particle m on the chord
+  \coordinate (M) at ($(P1)!0.32!(P2)$);
+  \node[dot_node, label=right:{$m$}] at (M) {};
+
+  % Angle theta with vertical
+  \coordinate (Ytop) at (0, 2.5);
+  \coordinate (Orig) at (0, 0);
+  \pic[draw, angle radius=0.55cm, "$\theta$", angle eccentricity=1.35] {angle = P1--Orig--Ytop};
+\end{tikzpicture}

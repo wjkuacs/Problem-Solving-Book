@@ -1,0 +1,13 @@
+\begin{tikzpicture}[scale=1]
+  % Semicircular plate of radius R=2.0 with circular hole of radius r=0.55 at O'=(0, 1.1)
+  \fill[gray!20, even odd rule] (2.0,0) arc (0:180:2.0) -- cycle (0,1.1) circle (0.55);
+  \draw[thick] (2.0,0) arc (0:180:2.0) -- cycle;
+  \draw[thick] (0,1.1) circle (0.55);
+
+  % Centers O and O'
+  \draw[dashed_line] (0,0) -- (0,2.0);
+  \node[dot_node, label=below:{$O$}] at (0,0) {};
+  \node[dot_node, label=right:{$O'$}] at (0,1.1) {};
+  \draw[->] (0,0) -- (30:2.0) node[midway, above left, inner sep=1pt] {$R$};
+  \draw[->] (0,1.1) -- ($(0,1.1) + (-40:0.55)$) node[midway, right, inner sep=1pt] {\footnotesize $r$};
+\end{tikzpicture}

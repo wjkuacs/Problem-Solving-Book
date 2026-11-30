@@ -1,0 +1,40 @@
+\begin{tikzpicture}[scale=1.0]
+  % Bridge truss: 3 spans of 4 m (scaled: 1.5 cm per 4 m)
+  \coordinate (A) at (0, 0);
+  \coordinate (B) at (1.5, 0);
+  \coordinate (C) at (3.0, 0);
+  \coordinate (D) at (4.5, 0);
+  \coordinate (E) at (1.5, 1.4);
+  \coordinate (G) at (3.0, 1.4);
+
+  % Truss members
+  \draw[thick] (A) -- (B) -- (C) -- (D);
+  \draw[thick] (E) -- (G);
+  \draw[thick] (A) -- (E) -- (B);
+  \draw[thick] (E) -- (C) -- (G) -- (D);
+
+  % Fixed pin support at A
+  \draw[thick] (A) -- ++(-0.18, -0.28) -- ++(0.36, 0) -- cycle;
+  \draw[ground] (-0.3, -0.28) rectangle (0.3, -0.42);
+  \draw[thick] (-0.3, -0.28) -- (0.3, -0.28);
+
+  % Roller support at D
+  \draw[thick] (D) -- ++(-0.18, -0.24) -- ++(0.36, 0) -- cycle;
+  \draw ($(D)+(-0.1,-0.3)$) circle (0.06);
+  \draw ($(D)+(0.1,-0.3)$) circle (0.06);
+  \draw[ground] (4.2, -0.36) rectangle (4.8, -0.5);
+  \draw[thick] (4.2, -0.36) -- (4.8, -0.36);
+
+  % Joint labels
+  \node[above left] at (A) {$A$};
+  \node[below] at (B) {$B$};
+  \node[below] at (C) {$C$};
+  \node[above right] at (D) {$D$};
+  \node[above] at (E) {$E$};
+  \node[above] at (G) {$G$};
+
+  % Span dimensions (4 m each)
+  \draw[<->, >=Latex, thin] (0, -0.65) -- (1.5, -0.65) node[midway, below] {$4\,\text{m}$};
+  \draw[<->, >=Latex, thin] (1.5, -0.65) -- (3.0, -0.65) node[midway, below] {$4\,\text{m}$};
+  \draw[<->, >=Latex, thin] (3.0, -0.65) -- (4.5, -0.65) node[midway, below] {$4\,\text{m}$};
+\end{tikzpicture}

@@ -1,0 +1,32 @@
+\begin{tikzpicture}[scale=0.95]
+  % Left wall with hinge A
+  \fill[wall] (-2.8, 0.8) rectangle (-2.5, 2.4);
+  \draw[thick] (-2.5, 0.8) -- (-2.5, 2.4);
+
+  % Ceiling for spring
+  \fill[wall] (-1.4, 3.0) rectangle (0.2, 3.3);
+  \draw[thick] (-1.4, 3.0) -- (0.2, 3.0);
+
+  % Rod AB (horizontal)
+  \coordinate (A) at (-2.5, 1.6);
+  \coordinate (B) at (1.8, 1.6);
+  \coordinate (C) at (-0.6, 1.6);
+
+  \draw[very thick] (A) -- (B);
+  \node[dot_node, label=left:$A$] at (A) {};
+  \node[above right] at (B) {$B$};
+
+  % Spring k attached at C
+  \draw[spring] (-0.6, 3.0) -- (C) node[midway, right=4pt] {$k$};
+  \node[dot_node] at (C) {};
+
+  % Mass m at B
+  \draw[thick, fill=gray!45] (B) circle (0.22);
+  \node[right=6pt] at (B) {$m$};
+
+  % Dimensions l1 and l (or a and l)
+  \draw[<->, >=Latex, thin] (-2.5, 1.15) -- (-0.6, 1.15) node[midway, fill=white, inner sep=1.5pt] {$l_1$};
+  \draw[<->, >=Latex, thin] (-2.5, 0.65) -- (1.8, 0.65) node[midway, fill=white, inner sep=1.5pt] {$l$};
+  \draw[dashed_line] (-0.6, 1.6) -- (-0.6, 1.05);
+  \draw[dashed_line] (1.8, 1.6) -- (1.8, 0.55);
+\end{tikzpicture}

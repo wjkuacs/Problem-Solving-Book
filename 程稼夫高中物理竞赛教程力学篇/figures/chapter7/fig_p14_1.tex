@@ -1,0 +1,25 @@
+\begin{tikzpicture}[scale=1.0]
+  % Horizontal rod MN
+  \draw[very thick] (-2.6, 1.8) -- (2.6, 1.8);
+  \node[left] at (-2.6, 1.8) {$M$};
+  \node[right] at (2.6, 1.8) {$N$};
+
+  % Two rings A and B
+  \coordinate (A) at (-1.1, 1.8);
+  \coordinate (B) at (1.1, 1.8);
+  \draw[thick, fill=white] (A) circle (0.12);
+  \draw[thick, fill=white] (B) circle (0.12);
+  \node[above=3pt] at (A) {$A$};
+  \node[above=3pt] at (B) {$B$};
+
+  % Distance x
+  \draw[<->, >=Latex, thin] (-1.1, 2.35) -- (1.1, 2.35) node[midway, above] {$x$};
+
+  % Midpoint C with mass M
+  \coordinate (C) at (0, 0.4);
+  \draw[rope] (A) -- (C) -- (B);
+  \node[dot_node, label=right:$C$] at (C) {};
+  \draw[rope] (C) -- (0, 0.05);
+  \draw[thick, fill=gray!25] (-0.32, -0.5) rectangle (0.32, 0.05);
+  \node at (0, -0.22) {$M$};
+\end{tikzpicture}

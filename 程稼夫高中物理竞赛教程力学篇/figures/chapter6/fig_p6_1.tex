@@ -1,0 +1,24 @@
+\begin{tikzpicture}[scale=1.0]
+  % Ceiling
+  \draw[ground] (-1.6, 3.6) rectangle (1.6, 3.85);
+  \draw[thick] (-1.6, 3.6) -- (1.6, 3.6);
+  \node[dot_node, label=below left:$A$] (A) at (0, 3.6) {};
+
+  % Midpoint B and string AB
+  \node[dot_node, label=above right:$B$] (B) at (0, 2.2) {};
+  \draw[rope] (A) -- (B);
+
+  % Rod CD of length 2l
+  \node[dot_node, minimum size=5pt, label=left:$C$, label=above:$m$] (C) at (-1.4, 2.2) {};
+  \node[dot_node, minimum size=5pt, label=right:$D$, label=above:$m$] (D) at (1.4, 2.2) {};
+  \draw[very thick] (C) -- (D);
+
+  % Strings CE and DF of length l
+  \node[dot_node, minimum size=5pt, label=left:$E$, label=below:$m$] (E) at (-1.4, 0.8) {};
+  \node[dot_node, minimum size=5pt, label=right:$F$, label=below:$m$] (F) at (1.4, 0.8) {};
+  \draw[rope] (C) -- node[left] {$l$} (E);
+  \draw[rope] (D) -- node[right] {$l$} (F);
+
+  % Rod EF of length 2l
+  \draw[very thick] (E) -- node[below] {$2l$} (F);
+\end{tikzpicture}

@@ -1,0 +1,14 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % Axes
+  \draw[->] (0,0) -- (6.5,0) node[right] {$k$};
+  \draw[->] (0,0) -- (0,3.6) node[right] {$\sigma_t$};
+
+  % Curve: high at left, minimum around x=2.2, peak at x=3.8, y=2.3, then decays
+  \draw[very thick] (0.5,3.3) .. controls (1.1,1.9) and (1.7,1.4) .. (2.3,1.45)
+    .. controls (3.0,1.5) and (3.4,2.3) .. (3.8,2.3)
+    .. controls (4.2,2.3) and (4.7,1.0) .. (6.2,0.45);
+
+  % Dashed lines for resonance peak
+  \draw[dashed] (0,2.3) node[left] {$\sigma_R = 4.4\times 10^{-27}\,\mathrm{cm}^2$} -- (3.8,2.3);
+  \draw[dashed] (3.8,2.3) -- (3.8,0) node[below] {$k_R = 10^{14}/\mathrm{cm}$};
+\end{tikzpicture}

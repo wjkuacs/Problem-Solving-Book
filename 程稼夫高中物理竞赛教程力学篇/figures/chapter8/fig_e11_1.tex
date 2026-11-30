@@ -1,0 +1,24 @@
+\begin{tikzpicture}[scale=0.95]
+  % Smooth horizontal plane
+  \fill[ground] (-3.8, -0.3) rectangle (3.8, 0);
+  \draw[thick] (-3.8, 0) -- (3.8, 0);
+
+  % Ball P (mass M) moving right with v0
+  \draw[thick, fill=gray!40] (-2.7, 0.32) circle (0.32);
+  \node at (-2.7, 0.32) {$M$};
+  \node[above=2pt] at (-2.7, 0.64) {$P$};
+  \draw[vel] (-2.35, 0.32) -- (-1.35, 0.32) node[midway, above] {$v_0$};
+
+  % Ball A1 (mass m)
+  \draw[thick, fill=gray!25] (0.2, 0.25) circle (0.25);
+  \node at (0.2, 0.25) {$m$};
+  \node[above=2pt] at (0.2, 0.5) {$A_1$};
+
+  % Spring k
+  \draw[spring] (0.45, 0.25) -- (2.25, 0.25) node[midway, above=4pt] {$k$};
+
+  % Ball A2 (mass m)
+  \draw[thick, fill=gray!25] (2.5, 0.25) circle (0.25);
+  \node at (2.5, 0.25) {$m$};
+  \node[above=2pt] at (2.5, 0.5) {$A_2$};
+\end{tikzpicture}

@@ -1,0 +1,25 @@
+\begin{tikzpicture}[scale=0.9]
+  % Ceiling
+  \fill[wall] (-1.5, 3.6) rectangle (1.5, 3.9);
+  \draw[thick] (-1.5, 3.6) -- (1.5, 3.6);
+
+  % Spring k
+  \draw[spring] (0, 3.6) -- (0, 2.2) node[midway, right=4pt] {$k$};
+
+  % Cylinder M (non-rotating)
+  \draw[thick, fill=gray!20] (0, 1.75) circle (0.45);
+  \node at (0, 1.75) {$M$};
+
+  % Rope over cylinder
+  \draw[rope] (-0.45, 1.75) arc (180:0:0.45);
+  \draw[rope] (-0.45, 1.75) -- (-0.45, 0.6);
+  \draw[rope] (0.45, 1.75) -- (0.45, 0.3);
+
+  % Mass m1 on left
+  \draw[thick, fill=gray!30] (-0.7, 0.1) rectangle (-0.2, 0.6);
+  \node at (-0.45, 0.35) {$m_1$};
+
+  % Mass m2 on right
+  \draw[thick, fill=gray!30] (0.15, -0.3) rectangle (0.75, 0.3);
+  \node at (0.45, 0.0) {$m_2$};
+\end{tikzpicture}

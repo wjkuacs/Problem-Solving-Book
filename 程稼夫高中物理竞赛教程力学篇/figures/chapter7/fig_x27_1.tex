@@ -1,0 +1,16 @@
+\begin{tikzpicture}[scale=1.0]
+  % Closed/large container with water of depth h
+  \fill[cyan!12] (-1.8, 0) rectangle (1.8, 2.5);
+  \draw[thick] (-1.8, 2.8) -- (-1.8, 0) -- (1.8, 0) -- (1.8, 2.8);
+  \draw[thick, blue!60!black] (-1.8, 2.5) -- (1.8, 2.5);
+
+  % Inverted bowl at bottom: cylinder of radius R=0.95, height R=0.95, with hemispherical cavity of radius R
+  \def\R{0.95}
+  \fill[gray!55] (-\R, 0) arc (180:0:\R) -- cycle; % mercury inside cavity
+  \draw[thick, fill=gray!20, even odd rule] (-\R, 0) rectangle (\R, \R) (-\R, 0) arc (180:0:\R);
+  \draw[thick] (-\R, 0) arc (180:0:\R);
+
+  % Labels R and h
+  \draw[<->, >=Latex, thin] (1.35, 0) -- (1.35, 2.5) node[midway, right] {$h$};
+  \draw[->, >=Latex, thin] (0, 0) -- (45:\R) node[midway, above left] {$R$};
+\end{tikzpicture}

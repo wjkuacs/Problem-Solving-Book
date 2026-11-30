@@ -1,0 +1,23 @@
+\begin{tikzpicture}[scale=1]
+  % Points O, A, B in a plane with angle AOB = psi
+  \coordinate (O) at (0,0);
+  \coordinate (A) at (4.0,0);
+  \coordinate (B) at (38:3.8);
+
+  \draw[dashed_line] (O) -- (A);
+  \draw[dashed_line] (O) -- (B);
+
+  \node[dot_node, label=below left:{$O$}] at (O) {};
+  \node[dot_node, label=right:{$A$}] at (A) {};
+  \node[dot_node, label=above right:{$B$}] at (B) {};
+
+  % Rigid rod centered at O with sources S1 and S2
+  \coordinate (S1) at (110:1.1);
+  \coordinate (S2) at (-70:1.1);
+  \draw[very thick] (S1) -- (S2);
+  \node[dot_node, label=left:{$S_1$}] at (S1) {};
+  \node[dot_node, label=below left:{$S_2$}] at (S2) {};
+
+  % Angle psi
+  \pic[draw, angle radius=8mm, "$\psi$"] {angle=A--O--B};
+\end{tikzpicture}

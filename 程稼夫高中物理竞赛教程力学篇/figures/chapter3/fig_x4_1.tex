@@ -1,0 +1,25 @@
+\begin{tikzpicture}
+  % Table
+  \fill[ground] (-0.5, -1.6) rectangle (4.2, 0);
+  \draw[thick] (-0.5, 0) -- (4.2, 0) -- (4.2, -1.6);
+
+  % Pulley at table edge
+  \draw[thick] (4.2, 0) -- (4.45, 0.25);
+  \draw[thick, fill=white] (4.45, 0.25) circle (0.2);
+
+  % Block m2 on table
+  \draw[thick, fill=gray!15] (0.5, 0) rectangle (2.7, 0.65);
+  \node at (1.6, 0.325) {$m_2$};
+
+  % Block m1 on m2
+  \draw[thick, fill=gray!28] (0.9, 0.65) rectangle (2.3, 1.2);
+  \node at (1.6, 0.925) {$m_1$};
+
+  % Rope from m1 over pulley to m
+  \draw[rope] (2.3, 0.925) -- (4.45, 0.45);
+  \draw[rope] (4.65, 0.25) -- (4.65, -0.8);
+
+  % Hanging mass m
+  \draw[thick, fill=gray!20] (4.35, -1.35) rectangle (4.95, -0.8);
+  \node at (4.65, -1.075) {$m$};
+\end{tikzpicture}

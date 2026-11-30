@@ -1,0 +1,26 @@
+\begin{tikzpicture}[scale=1]
+  % Four balls A, B, C, D in a square orientation
+  \coordinate (A) at (-1.4, 0);
+  \coordinate (B) at (0, 1.4);
+  \coordinate (C) at (1.4, 0);
+  \coordinate (D) at (0, -1.4);
+
+  % Rigid rods
+  \draw[very thick] (A) -- (B) -- (C) -- (D) -- cycle;
+
+  % Balls
+  \foreach \p/\lbl/\pos in {A/A/left, B/B/above, C/C/below left, D/D/below} {
+    \draw[fill=gray!40, thick] (\p) circle (0.14);
+    \node[\pos] at ($(\p) + (0,0)$) {\lbl};
+  }
+  % Adjust labels slightly so they don't overlap rods
+  \node[left=3pt] at (A) {};
+
+  % Velocity arrow v along AC
+  \draw[dashed_line] (A) -- (C);
+  \draw[vel] (-0.3,0) -- (0.6,0) node[above] {$v$};
+
+  % Sticky solid wall on the right
+  \fill[wall] (2.6,-1.8) rectangle (2.95,1.8);
+  \draw[thick] (2.6,-1.8) -- (2.6,1.8);
+\end{tikzpicture}

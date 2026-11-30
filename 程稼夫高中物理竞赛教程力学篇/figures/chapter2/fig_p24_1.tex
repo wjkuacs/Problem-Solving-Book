@@ -1,0 +1,16 @@
+\begin{tikzpicture}[scale=0.9]
+  % Ground
+  \draw[ground] (-2.2,-0.25) rectangle (2.6,0);
+  \draw[thick] (-2.2,0) -- (2.6,0);
+
+  % Cylinder of radius r
+  \def\r{1.4}
+  \coordinate (O) at (0,\r);
+  \draw[thick] (O) circle (\r);
+  \node[dot_node, label=below left:$O$] at (O) {};
+  \draw[thin] (O) -- ($(O)+(-30:\r)$) node[midway, above right=-2pt, font=\small] {$r$};
+
+  % Angular velocity omega and angular acceleration epsilon
+  \draw[->, thick] ($(O)+(135:0.55)$) arc (135:30:0.55) node[above right=-2pt, font=\small] {$\omega$};
+  \draw[->, thick] ($(O)+(145:0.9)$) arc (145:40:0.9) node[above, midway, font=\small] {$\varepsilon$};
+\end{tikzpicture}

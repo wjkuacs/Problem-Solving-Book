@@ -1,0 +1,41 @@
+\begin{tikzpicture}[scale=1]
+  % Horizontal table
+  \draw[thick] (-0.5,0) -- (6.2,0);
+  \fill[ground] (-0.5,-0.22) rectangle (6.2,0);
+
+  % Double-inclined wedge C: alpha=37 deg (left), beta=53 deg (right)
+  % Apex at (3.6, 2.2), left base (0.68, 0), right base (5.26, 0)
+  \coordinate (L) at (0.68,0);
+  \coordinate (R) at (5.26,0);
+  \coordinate (Top) at (3.6,2.2);
+  \draw[thick, fill=gray!10] (L) -- (Top) -- (R) -- cycle;
+  \node at (3.3,0.7) {$C$};
+
+  % Angles alpha and beta
+  \draw (1.28,0) arc (0:37:0.6);
+  \node at (1.52,0.22) {\footnotesize $\alpha$};
+  \draw (4.66,0) arc (180:127:0.6);
+  \node at (4.42,0.22) {\footnotesize $\beta$};
+
+  % Pulley at Top
+  \coordinate (P) at (3.6,2.42);
+  \draw[thick] (Top) -- (P);
+  \draw[thick, fill=gray!30] (P) circle (0.16);
+
+  % Block A on left slope
+  \begin{scope}[shift={(2.1,1.07)}, rotate=37]
+    \draw[thick, fill=gray!35] (-0.35,0) rectangle (0.35,0.4);
+    \node at (0,0.2) {$A$};
+  \end{scope}
+  \draw[acc] (1.6,1.35) -- (1.0,0.9) node[above left] {$a$};
+
+  % Block B on right slope
+  \begin{scope}[shift={(4.45,1.07)}, rotate=-53]
+    \draw[thick, fill=gray!35] (-0.3,0) rectangle (0.3,0.38);
+    \node at (0,0.19) {$B$};
+  \end{scope}
+
+  % String
+  \draw[rope] (2.26,1.44) -- ($(P) + (127:0.16)$);
+  \draw[rope] ($(P) + (37:0.16)$) -- (4.42,1.42);
+\end{tikzpicture}

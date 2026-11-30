@@ -1,0 +1,25 @@
+\begin{tikzpicture}
+  % Vertical axis
+  \draw[dashed_line, thick] (0, -0.6) -- (0, 2.2);
+  \draw[->, thin] (-0.38, 1.85) arc[start angle=180, end angle=360, x radius=0.38, y radius=0.11];
+  \node[right] at (0.38, 1.85) {$\omega$};
+
+  % Rotating disk (perspective ellipse)
+  \draw[thick, fill=gray!10] (0, 0) ellipse (3.2 and 0.9);
+  \draw[thick] (-3.2, 0) -- (-3.2, -0.25);
+  \draw[thick] (3.2, 0) -- (3.2, -0.25);
+  \draw[thick] (-3.2, -0.25) arc[start angle=180, end angle=360, x radius=3.2, y radius=0.9];
+
+  % Groove along positive x-axis
+  \draw[thick, fill=white] (0, -0.14) rectangle (3.18, 0.14);
+
+  % Spring and ball m
+  \draw[spring, thick] (0, 0) -- (1.8, 0);
+  \node[above=4pt] at (0.9, 0.1) {$k$};
+  \node[circle, draw, thick, fill=gray!35, minimum size=0.28cm, inner sep=0pt] at (1.95, 0) {};
+  \node[below=4pt] at (1.95, -0.1) {$m$};
+  \node[below left] at (0, -0.05) {$O$};
+
+  % Radius label 3l0
+  \draw[<->, thin] (0, -1.35) -- (3.2, -1.35) node[midway, below] {$3l_0$};
+\end{tikzpicture}

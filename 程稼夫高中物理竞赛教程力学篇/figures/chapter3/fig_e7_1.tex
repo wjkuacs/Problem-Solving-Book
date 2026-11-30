@@ -1,0 +1,31 @@
+\begin{tikzpicture}
+  % Vertical axis
+  \draw[dashed_line, thick] (0, -0.3) -- (0, 4.0);
+  \draw[->, thin] (-0.35, 3.65) arc[start angle=180, end angle=360, x radius=0.35, y radius=0.1];
+  \node[right] at (0.35, 3.65) {$\omega$};
+
+  % Top point O
+  \coordinate (O) at (0, 3.3);
+  \node[dot_node] at (O) {};
+
+  % First string l to m1
+  \coordinate (M1) at (0.9, 1.5);
+  \draw[rope] (O) -- (M1) node[midway, above right] {$l$};
+  \node[circle, draw, thick, fill=gray!25, minimum size=0.36cm, inner sep=0pt] at (M1) {};
+  \node[left=5pt] at (M1) {$m_1$};
+
+  % Vertical dashed line from m1
+  \draw[dashed_line] (M1) -- (0.9, 0);
+
+  % Second string l to m2
+  \coordinate (M2) at (2.4, 0.2);
+  \draw[rope] (M1) -- (M2) node[midway, above right] {$l$};
+  \node[circle, draw, thick, fill=gray!25, minimum size=0.36cm, inner sep=0pt] at (M2) {};
+  \node[right=5pt] at (M2) {$m_2$};
+
+  % Angles
+  \coordinate (D0) at (0, 1.5);
+  \coordinate (D1) at (0.9, 0.2);
+  \pic[draw, angle radius=0.6cm, "$\theta_1$", angle eccentricity=1.35] {angle = D0--O--M1};
+  \pic[draw, angle radius=0.55cm, "$\theta_2$", angle eccentricity=1.38] {angle = D1--M1--M2};
+\end{tikzpicture}

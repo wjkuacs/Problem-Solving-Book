@@ -1,0 +1,30 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\R{2.0}
+  \coordinate (O) at (0, 0);
+
+  % Hemispherical bowl cross-section
+  \draw[thick] (-\R, 0) arc (180:360:\R);
+  \draw[dashed_line] (-\R, 0) -- (\R, 0);
+  \node[dot_node, label=above:$O$] at (O) {};
+
+  % Rod AB inside bowl: A at -130 deg, B at -10 deg (central angle 2*alpha = 120 deg)
+  % Midpoint angle = -70 deg -> rod angle with horizontal theta = 20 deg
+  \coordinate (A) at (-130:\R);
+  \coordinate (B) at (-10:\R);
+  \draw[very thick, brown!60!black] (A) -- (B);
+  \node[below left] at (A) {$A$};
+  \node[right] at (B) {$B$};
+
+  % Radii OA and OB
+  \draw[dashed_line] (O) -- (A);
+  \draw[dashed_line] (O) -- (B);
+
+  % Central angle 2*alpha
+  \draw (-130:0.48) arc (-130:-10:0.48);
+  \node at (-70:0.75) {$2\alpha$};
+
+  % Horizontal line at A to show theta
+  \draw[dashed_line] (A) -- ++(1.4, 0);
+  \draw ($(A)+(0.8,0)$) arc (0:20:0.8);
+  \node at ($(A)+(1.02,0.18)$) {$\theta$};
+\end{tikzpicture}

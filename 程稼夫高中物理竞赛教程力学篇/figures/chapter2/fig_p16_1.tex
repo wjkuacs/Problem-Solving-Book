@@ -1,0 +1,13 @@
+\begin{tikzpicture}[scale=0.9]
+  % Axes
+  \draw[axis] (-2.8,0) -- (2.9,0) node[right] {$x$};
+  \draw[axis] (0,-1.9) -- (0,2.0) node[above] {$y$};
+  \node[below left, font=\small] at (0,0) {$O$};
+
+  % Ellipse x^2/a^2 + y^2/b^2 = 1
+  \draw[thick] (0,0) ellipse (2.2 and 1.4);
+
+  % Points A(a,0) and B(0,b)
+  \node[dot_node, label=above right:{$A(a,0)$}] at (2.2,0) {};
+  \node[dot_node, label=above right:{$B(0,b)$}] at (0,1.4) {};
+\end{tikzpicture}

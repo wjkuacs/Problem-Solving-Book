@@ -1,0 +1,26 @@
+\begin{tikzpicture}[scale=1.0]
+  % Fixed point O' at top
+  \coordinate (Op) at (0, 2.5);
+  \draw[thick] (-0.6, 2.5) -- (0.6, 2.5);
+  \draw[ground] (-0.6, 2.5) rectangle (0.6, 2.68);
+  \node[dot_node, label=below left:$O'$] at (Op) {};
+
+  % Three vertices of tilted triangle plate
+  \coordinate (A) at (-1.5, 0.2);
+  \coordinate (B) at (1.4, -0.3);
+  \coordinate (C) at (-0.1, -0.8);
+
+  % Triangle plate
+  \fill[blue!12] (A) -- (B) -- (C) -- cycle;
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+
+  % Three strings l1, l2, l3
+  \draw[rope] (Op) -- node[left] {$l_1$} (A);
+  \draw[rope] (Op) -- node[right] {$l_2$} (B);
+  \draw[rope] (Op) -- node[right, pos=0.6] {$l_3$} (C);
+
+  % Side lengths a, b, c
+  \node[above] at ($(A)!0.5!(B)$) {$c$};
+  \node[below right] at ($(B)!0.5!(C)$) {$a$};
+  \node[below left] at ($(A)!0.5!(C)$) {$b$};
+\end{tikzpicture}

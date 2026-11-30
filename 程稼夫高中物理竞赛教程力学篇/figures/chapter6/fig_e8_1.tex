@@ -1,0 +1,28 @@
+\begin{tikzpicture}[scale=1.0]
+  % Moon of radius R
+  \def\R{1.3}
+  \def\H{0.55}
+  \def\Ro{1.85}
+  \draw[thick, fill=gray!20] (0, 0) circle (\R);
+  \node[dot_node, label=below:$O$] at (0, 0) {};
+  \draw[thin] (0, 0) -- node[above left, inner sep=1pt] {$R$} (135:\R);
+
+  % Initial circular orbit of radius R + h
+  \draw[dashed_line] (0, 0) circle (\Ro);
+
+  % Point P on the right
+  \coordinate (P) at (\Ro, 0);
+  \node[dot_node, label=right:$P$] at (P) {};
+
+  % Altitude h label
+  \draw[<->, >=Latex, thin] (\R, -0.25) -- node[below, inner sep=1pt] {$h$} (\Ro, -0.25);
+
+  % Trajectory 1: forward exhaust -> tangent at A (-R, 0)
+  % Center at (0.275, 0), a = 1.575, b = sqrt(1.85*1.3) = 1.551
+  \draw[thick, blue!75!black] (P) arc (0:180:1.575 and 1.551);
+  \node[dot_node, label=left:$A$] at (-\R, 0) {};
+
+  % Trajectory 2: outward radial exhaust -> inward path tangent at B
+  \draw[thick, red!75!black, dashed] (P) .. controls (1.2, -1.2) and (0.2, -1.5) .. (-110:\R);
+  \node[dot_node, label=below left:$B$] at (-110:\R) {};
+\end{tikzpicture}

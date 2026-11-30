@@ -1,0 +1,23 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % Central scattering region
+  \fill[pattern=north east lines] (0,0) circle (0.65);
+  \draw[very thick] (0,0) circle (0.65);
+
+  % Incoming particles
+  \draw[->] (-3.4,0) -- (-0.65,0);
+  \node[above] at (-2.2,0.05) {入射};
+  \draw[->] (3.4,0) -- (0.65,0);
+  \node[above] at (2.2,0.05) {入射};
+
+  % Outgoing particles at angle theta (45 deg)
+  \draw[->] (45:0.65) -- (45:3.1);
+  \node[above left] at (45:2.2) {出射};
+  \draw[->] (225:0.65) -- (225:3.1);
+  \node[above left] at (225:2.2) {出射};
+
+  % Angle arcs
+  \draw (0:1.45) arc (0:45:1.45);
+  \node at (22.5:1.75) {$\theta$};
+  \draw (180:1.45) arc (180:225:1.45);
+  \node at (202.5:1.75) {$\theta$};
+\end{tikzpicture}

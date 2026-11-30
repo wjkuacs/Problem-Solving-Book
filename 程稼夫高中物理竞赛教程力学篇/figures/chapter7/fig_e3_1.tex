@@ -1,0 +1,36 @@
+\begin{tikzpicture}[scale=1.0]
+  % 3D corner: vertical wall (back-right) and horizontal floor
+  \coordinate (O) at (0, 0);
+  % Wall-floor intersection along (1, 0.35)
+  \draw[thick] (-1.8, -0.63) -- (3.0, 1.05); % floor-wall line
+  \draw[thick] (-1.8, -0.63) -- (-1.8, 2.37);
+  \draw[thick] (3.0, 1.05) -- (3.0, 4.05);
+  \draw[thick] (-1.8, 2.37) -- (3.0, 4.05);
+
+  % Point A on floor in front of wall
+  \coordinate (A) at (1.5, -1.0);
+  % Projection O on wall-floor line
+  \coordinate (Ow) at (0, 0);
+  \draw[dashed_line] (A) -- (Ow);
+
+  % Vertical line up the wall from Ow
+  \draw[dashed_line] (Ow) -- (0, 2.6);
+
+  % Point B on the wall (tilted by angle theta from vertical)
+  \coordinate (B) at (1.1, 2.2);
+  \draw[dashed_line] (Ow) -- (B);
+
+  % Rod AB
+  \draw[very thick, brown!60!black] (A) -- (B);
+
+  % Angles theta and alpha
+  \draw (0, 0.9) arc (90:63.4:0.9);
+  \node at (0.24, 1.12) {$\theta$};
+  \draw ($(A)+(-0.55, 0.37)$) arc (146:100:0.65);
+  \node at (0.85, -0.45) {$\alpha$};
+
+  % Labels
+  \node[dot_node, label=below:$A$] at (A) {};
+  \node[dot_node, label=above right:$B$] at (B) {};
+  \node[dot_node, label=above left:$O$] at (Ow) {};
+\end{tikzpicture}

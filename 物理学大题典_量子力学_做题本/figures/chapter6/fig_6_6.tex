@@ -1,0 +1,18 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % Hatched infinite well [0, L]
+  \fill[pattern=north east lines] (-0.3,0) rectangle (0,3.2);
+  \fill[pattern=north east lines] (5.6,0) rectangle (5.9,3.2);
+  \fill[pattern=north east lines] (-0.3,-0.3) rectangle (5.9,0);
+  \draw (0,3.2) -- (0,0) -- (5.6,0) -- (5.6,3.2);
+  % Two narrow barriers of width a at L/4 and 3L/4
+  \draw (1.25,0) -- (1.25,1.0) (1.55,0) -- (1.55,1.0);
+  \node[above] at (1.4,1.05) {$a$};
+  \draw (4.05,0) -- (4.05,1.0) (4.35,0) -- (4.35,1.0);
+  \node[above] at (4.2,1.05) {$a$};
+  % x-axis below
+  \draw (-0.6,-0.9) -- (6.5,-0.9);
+  \foreach \x/\lbl in {0/{$x=0$}, 1.4/{$L/4$}, 4.2/{$3L/4$}, 5.6/{$L$}} {
+    \draw (\x,-0.75) -- (\x,-1.05);
+    \node[above] at (\x,-0.75) {\lbl};
+  }
+\end{tikzpicture}

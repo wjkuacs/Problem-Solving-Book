@@ -1,0 +1,21 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\r{0.85}
+  % Horizontal ground
+  \draw[ground] (-2.6, 0) rectangle (2.6, -0.25);
+  \draw[thick] (-2.6, 0) -- (2.6, 0);
+
+  % Two hemispheres with centers at (-1.15, 0) and (1.15, 0), b = 2.3
+  \coordinate (C1) at (-1.15, 0);
+  \coordinate (C2) at (1.15, 0);
+  \draw[thick, fill=gray!18] ($(C1)+(\r,0)$) arc (0:180:\r) -- cycle;
+  \draw[thick, fill=gray!18] ($(C2)+(\r,0)$) arc (0:180:\r) -- cycle;
+
+  % Top sphere of radius r: y = sqrt((2r)^2 - (b/2)^2) = sqrt(1.7^2 - 1.15^2) = 1.252
+  \coordinate (C3) at (0, 1.252);
+  \draw[thick, fill=gray!28] (C3) circle (\r);
+
+  % Distance b between hemisphere centers
+  \draw[<->, >=Latex, thin] (-1.15, -0.45) -- (1.15, -0.45) node[midway, below] {$b$};
+  \draw[dashed_line] (C1) -- (-1.15, -0.5);
+  \draw[dashed_line] (C2) -- (1.15, -0.5);
+\end{tikzpicture}

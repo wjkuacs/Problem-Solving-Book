@@ -1,0 +1,16 @@
+\begin{tikzpicture}[>=Latex]
+  % Finite square potential well
+  \draw[thick] (0, 2.0) -- (1.4, 2.0) -- (1.4, 0.3) -- (4.0, 0.3) -- (4.0, 2.0) -- (5.5, 2.0);
+
+  % Dashed bottom reference
+  \draw[thin] (4.0, 0.3) -- (4.9, 0.3);
+
+  % V_0 dimension arrows
+  \draw[->] (4.55, 0.85) -- (4.55, 0.3);
+  \draw[->] (4.55, 1.45) -- (4.55, 2.0);
+  \node at (4.55, 1.15) {$V_0$};
+
+  % Current density arrow and label
+  \draw[->, thick] (5.35, 2.32) -- (4.45, 2.32);
+  \node[right, font=\footnotesize] at (5.38, 2.32) {电流密度};
+\end{tikzpicture}

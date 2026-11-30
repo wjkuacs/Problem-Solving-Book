@@ -1,0 +1,14 @@
+\begin{tikzpicture}[scale=1]
+  % Horizontal table
+  \draw[thick] (-1.5,0) -- (1.5,0);
+  \fill[ground] (-1.5,-0.22) rectangle (1.5,0);
+
+  % Coiled rope on table
+  \draw[very thick, brown!60!black] (-0.5,0.05) -- (0.5,0.05) (-0.4,0.13) -- (0.4,0.13) (-0.28,0.21) -- (0.28,0.21);
+
+  % Lifted vertical part of height x
+  \draw[very thick, brown!60!black] (0,0.21) -- (0,2.2);
+  \draw[vel] (0,2.2) -- (0,2.9) node[right] {$v$};
+  \draw[force] (-0.25,2.2) -- (-0.25,2.85) node[left] {$F$};
+  \draw[<->, thin] (0.55,0) -- (0.55,2.2) node[midway, right] {$x$};
+\end{tikzpicture}

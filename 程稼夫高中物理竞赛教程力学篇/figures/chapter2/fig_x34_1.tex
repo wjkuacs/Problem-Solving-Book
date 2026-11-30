@@ -1,0 +1,26 @@
+\begin{tikzpicture}[scale=0.9]
+  % Shoreline
+  \draw[ground] (-0.5,0) rectangle (4.8,-0.25);
+  \draw[thick] (-0.5,0) -- (4.8,0);
+
+  % Island A in lake (above shore)
+  \coordinate (A) at (0.4,1.9);
+  \coordinate (O) at (0.4,0);
+  \coordinate (P) at (2.1,0);
+  \coordinate (B) at (4.2,0);
+
+  \node[dot_node, label=above:$A$] at (A) {};
+  \node[dot_node, label=below:$B$] at (B) {};
+  \node[dot_node, label=below:$P$] at (P) {};
+
+  % Perpendicular distance d
+  \draw[dashed_line] (A) -- (O) node[midway, left, black, font=\small] {$d$};
+  \draw[thin] (0.4,0.2) -- (0.6,0.2) -- (0.6,0);
+
+  % Path A -> P -> B
+  \draw[vel] (A) -- (P) node[midway, above right=-2pt, font=\small] {$v_1$};
+  \draw[vel] (P) -- (B) node[midway, above, font=\small] {$v_2$};
+
+  % Horizontal distance l
+  \draw[<->, thin] (0.4,-0.55) -- (4.2,-0.55) node[midway, fill=white, inner sep=1.5pt, font=\small] {$l$};
+\end{tikzpicture}

@@ -1,0 +1,20 @@
+\begin{tikzpicture}[scale=0.9]
+  % Pivot O
+  \coordinate (O) at (0,0);
+  \draw[ground] (-0.25,-0.25) rectangle (0.25,0.25);
+
+  % Horizontal rod of length L
+  \draw[very thick] (O) -- (3.8,0);
+  \node[dot_node, label=left:$O$] at (O) {};
+
+  % Small block at distance a from O
+  \coordinate (M) at (2.1,0);
+  \draw[fill=gray!35, thick] ($(M)+(-0.16,0.03)$) rectangle ($(M)+(0.16,0.3)$);
+
+  % Dimensions a and L
+  \draw[<->, thin] (0,-0.4) -- (2.1,-0.4) node[midway, fill=white, inner sep=1.5pt, font=\small] {$a$};
+  \draw[<->, thin] (0,-0.8) -- (3.8,-0.8) node[midway, fill=white, inner sep=1.5pt, font=\small] {$L$};
+
+  % Angular velocity omega
+  \draw[->, thick] (3.95,0.35) arc (20:-35:1.1) node[below right=-2pt, font=\small] {$\omega$};
+\end{tikzpicture}

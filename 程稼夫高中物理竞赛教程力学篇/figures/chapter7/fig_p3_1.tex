@@ -1,0 +1,27 @@
+\begin{tikzpicture}[scale=1.0]
+  % 3D wedge: front triangle (0,0)-(3.2,0)-(3.2,1.9), extruded by (2.2, 0.9)
+  \coordinate (A) at (0, 0);
+  \coordinate (B) at (3.2, 0);
+  \coordinate (C) at (3.2, 1.9);
+  \coordinate (A2) at (2.2, 0.9);
+  \coordinate (C2) at (5.4, 2.8);
+
+  % Inclined surface
+  \fill[gray!12] (A) -- (C) -- (C2) -- (A2) -- cycle;
+  \draw[thick] (A) -- (C) -- (C2) -- (A2) -- cycle;
+
+  % Front wedge side
+  \draw[thick] (A) -- (B) -- (C);
+  \draw[thin, dashed_line] (B) -- ++(2.2, 0.9);
+
+  % Angle varphi
+  \draw (0.85, 0) arc (0:30.7:0.85);
+  \node at (1.08, 0.28) {$\varphi$};
+
+  % Fixed point O' and mass m on the inclined plane
+  \coordinate (Op) at (3.6, 1.85);
+  \coordinate (M) at (2.2, 0.95);
+  \node[dot_node, label=above right:$O'$] at (Op) {};
+  \draw[spring, thick] (Op) -- (M);
+  \node[circle, fill=blue!70!black, inner sep=2.5pt, label=below:$m$] at (M) {};
+\end{tikzpicture}

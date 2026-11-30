@@ -1,0 +1,16 @@
+\begin{tikzpicture}[scale=1.0]
+  % Water tank
+  \fill[cyan!12] (-1.4, 0) rectangle (1.4, 1.5);
+  \draw[thick] (-1.4, 2.5) -- (-1.4, 0) -- (1.4, 0) -- (1.4, 2.5);
+  \draw[thick, blue!60!black] (-1.4, 1.5) -- (1.4, 1.5);
+
+  % Ceiling support and string
+  \draw[ground] (-0.5, 3.1) rectangle (0.5, 3.3);
+  \draw[thick] (-0.5, 3.1) -- (0.5, 3.1);
+  \draw[rope] (0, 3.1) -- (0, 2.5);
+
+  % Vertical wooden rod of length l0, submerged depth l
+  \draw[thick, fill=brown!30] (-0.1, 0.7) rectangle (0.1, 2.5);
+  \draw[<->, >=Latex, thin] (-0.45, 0.7) -- (-0.45, 2.5) node[midway, left] {$l_0$};
+  \draw[<->, >=Latex, thin] (0.45, 0.7) -- (0.45, 1.5) node[midway, right] {$l$};
+\end{tikzpicture}

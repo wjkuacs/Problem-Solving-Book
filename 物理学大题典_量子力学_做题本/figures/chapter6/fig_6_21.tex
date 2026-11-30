@@ -1,0 +1,17 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % Rod of length d with +Q and -Q at ends
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (3.6,2.1);
+  \coordinate (O) at (1.8,1.05);
+  \coordinate (Eend) at (4.4,1.05);
+  \draw (A) -- (B);
+  \filldraw[fill=white] (A) circle (0.08) node[left=3pt] {$-Q$};
+  \filldraw[fill=white] (B) circle (0.08) node[above right=2pt] {$+Q$};
+  % Dimension d parallel to rod
+  \draw ($(A)+(-0.25,0.43)$) -- ($(A)+(0.05,-0.08)$);
+  \draw ($(B)+(-0.25,0.43)$) -- ($(B)+(0.05,-0.08)$);
+  \draw[<->] ($(A)+(-0.18,0.31)$) -- ($(B)+(-0.18,0.31)$) node[midway, fill=white, inner sep=2pt] {$d$};
+  % Horizontal field/reference arrow E
+  \draw[->] (O) -- (Eend);
+  \pic[draw, angle radius=0.8cm, angle eccentricity=1.25, "$\theta$"] {angle = Eend--O--B};
+\end{tikzpicture}

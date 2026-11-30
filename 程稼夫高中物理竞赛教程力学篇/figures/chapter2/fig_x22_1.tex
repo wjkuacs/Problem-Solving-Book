@@ -1,0 +1,29 @@
+\begin{tikzpicture}[scale=0.85]
+  % Ground
+  \draw[ground] (-0.6,-0.25) rectangle (5.2,0);
+  \draw[thick] (-0.6,0) -- (5.2,0);
+
+  % Point A at height h
+  \coordinate (A) at (0.3,2.0);
+  \node[dot_node, label=left:$A$] at (A) {};
+  \draw[dashed_line] (0.3,0) -- (A) node[midway, left, black, font=\small] {$h$};
+
+  % Inclined plate OG at angle theta
+  \coordinate (O) at (2.8,0);
+  \coordinate (P) at (3.8,2.0);
+  \coordinate (G) at (4.4,3.2);
+  \draw[very thick] (O) -- (G);
+  \node[below] at (O) {$O$};
+  \node[above right] at (G) {$G$};
+
+  % Angle theta
+  \draw[thin] (3.4,0) arc (0:63.4:0.6);
+  \node[font=\footnotesize] at (3.6,0.35) {$\theta$};
+
+  % Trajectory of ball 1 from A to P
+  \draw[dashed_line] (A) -- (P);
+  \draw[thick, blue!75!black] (A) .. controls (1.5,3.2) and (2.6,3.2) .. (P);
+  \draw[vel] (A) -- ++(50:1.1) node[above left=-2pt] {$\vec{v}_0$};
+  \draw[thin] ($(A)+(0.65,0)$) arc (0:50:0.65);
+  \node[font=\footnotesize] at ($(A)+(0.85,0.28)$) {$\alpha$};
+\end{tikzpicture}

@@ -1,0 +1,438 @@
+\bookchapter{10}{量子信息物理学}
+
+\begin{problem}{10.1}
+设体系处于态 $\displaystyle \left|\psi \right\rangle = c_{1}Y_{11} + c_{2}Y_{10},\left|c_{1}\right|^{2} + \left|c_{2}\right|^{2} = 1$ ， $\displaystyle Y_{lm}$ 是球谐函数．利用测量公式考虑：当对此态进行角动量的测量时，(1）得到 $\displaystyle L_{z}$ 的可能值、相应概率，以及平均值分别是多少？(2）得到 $\displaystyle L^2$ 的可能值、相应概率分别是多少？(3）得到 $\displaystyle L_{x}$ 和 $\displaystyle L_{y}$ 的可能值，以及平均值分别是多少？
+\end{problem}
+
+\begin{problem}{10.2}
+求在 $\displaystyle S_{z}$ 为 $\displaystyle +1$ 的本征态下，(1) 沿 $\displaystyle \pmb{n}(\theta, \varphi)$ 方向测自旋，可能得到的数值分别是多少？(2) 测得自旋沿 $\displaystyle \pmb{n}(\theta, \varphi)$ 方向的概率是多少？(3) 测得自旋沿 $\displaystyle -\pmb{n}(\theta, \varphi)$ 方向的概率又是多少？
+\end{problem}
+
+\begin{problem}{10.3}
+若入射电子状态不知为下面两者中哪个
+
+\[
+\rho = \frac {1}{2} \big (| + z \rangle \langle + z | + | - z \rangle \langle - z | \big); \qquad | + x \rangle = \frac {1}{\sqrt {2}} \big (| + z \rangle + | - z \rangle \big)
+\]
+
+问如何用 Stern-Gerlach 装置对它们作区分？
+\end{problem}
+
+\begin{problem}{10.4}
+考虑三个Stern-Gerlach装置，顺序同轴串接放置的实验。设第一个与第二个的间距大于第二个与第三个的间距。第一个的非均匀磁场的方向沿 $\displaystyle +z$ 轴，第二个磁场方向沿 $\displaystyle +x$ 轴，第三个磁场方向又沿 $\displaystyle +z$ 轴。入射粒子自旋为1/2。问：
+
+(1) 入射粒子细束沿 +z 方向极化，最后接受屏图像如何？
+
+(2) 若入射束是非极化的，最后接受屏图像又如何？
+
+(3) 在(2)中，若将第二个装置 $\displaystyle +x$ 方向的S-G磁场逐渐关闭，最后接受屏上的图像又如何变化？
+\end{problem}
+
+\begin{problem}{10.5}
+考虑由两个全同粒子组成的体系. 设可能的单粒子态为 $\displaystyle \phi_{1}, \phi_{2}, \phi_{3}$ ，求体系的可能态的数目 (1) 两粒子为 Bose 子；(2) 两粒子为 Fermi 子；(3) 两粒子为经典粒子.
+\end{problem}
+
+\begin{problem}{10.6}
+设光子分束器入射光子的极化状态更为一般，即输入态改为一般形式
+
+\[
+\left| \psi_ {i} \right\rangle_ {1 2} = \left(\alpha | \leftrightarrow \rangle_ {1} + \beta | \updownarrow \rangle_ {1}\right) \otimes \left| a \right\rangle_ {1} \cdot \left(\gamma | \leftrightarrow \rangle_ {2} + \delta | \updownarrow \rangle_ {2}\right) \otimes \left| b \right\rangle_ {2}
+\]
+
+写出相应的输出态、对称化输出态并用 Bell 基将其展开.
+\end{problem}
+
+\begin{problem}{10.7}
+Dirac 在其名著《量子力学原理》一书中说：
+
+"Each photon then interferes only with itself. Interference between two different photons never occurs." (p.9) 
+
+有人做出两个光子在一定条件下的确可以发生干涉的实验. 但 1997 年 8 月 4\textasciitilde{}7 日, 在 University of Maryland 曾举办过主题为 “Fundamental Problems in Quantum Theory” 的 Workshop. 其中有人评论已做出的实验, 说该实验是 “1+1 is not 2”. 并在引用 Dirac 这段话之后说: “Dirac was correct.”
+
+根据全同性原理，应当怎样看待这个争论？
+\end{problem}
+
+\begin{problem}{10.8}
+对于单 qubit A 如下一个 POVM
+
+\[
+F _ {\alpha} = \frac {2}{3} \left| \boldsymbol {n} _ {\alpha} \right\rangle \left\langle \boldsymbol {n} _ {\alpha} \right|, \quad \alpha = 1, 2, 3, \quad \boldsymbol {n} _ {1} + \boldsymbol {n} _ {2} + \boldsymbol {n} _ {3} = 0
+\]
+
+也可以用张量积的方式来实现. 办法是再添一个 qubit $\displaystyle B$ ，并且在 $\displaystyle H_A \otimes H_B$ 空间中选择态矢
+
+\[
+\left\{ \begin{array}{l} \left| \phi_ {\alpha} \right\rangle = \sqrt {\frac {2}{3}} \left| n _ {\alpha} \right\rangle_ {A} | 0 \rangle_ {B} + \sqrt {\frac {1}{3}} | 0 \rangle_ {A} | 1 \rangle_ {B}, \\ \left| \phi_ {0} \right\rangle = | 1 \rangle_ {A} | 1 \rangle_ {B} \end{array} \quad \alpha = 1, 2, 3 \right.
+\]
+
+设初态为 $\displaystyle \rho_{AB} = \rho_A\otimes |0\rangle_{BB}\langle 0|$ ，验证（1）这四个态是正交归一的，可以看作是相应某组力学量的一个表象.(2）在 $\displaystyle H_{A}\otimes H_{B}$ 中执行向它们投影的正交测量，在 $\displaystyle H_{A}$ 上就实现了给定的
+
+POVM.
+\end{problem}
+
+\begin{problem}{10.9}
+证明上题的POVM也能以直和的办法，在一个三能级系统上的正交测量中实现.
+\end{problem}
+
+\begin{problem}{10.10}
+给定如下一组正算符
+
+\[
+p _ {1} = \frac {1}{2} | + \boldsymbol {e} _ {z} \rangle \langle + \boldsymbol {e} _ {z} |, \quad p _ {2} = \frac {1}{2} | - \boldsymbol {e} _ {z} \rangle \langle - \boldsymbol {e} _ {z} |, \quad p _ {3} = \frac {1}{2} | + \boldsymbol {e} _ {x} \rangle \langle + \boldsymbol {e} _ {x} |, \quad p _ {4} = \frac {1}{2} | - \boldsymbol {e} _ {x} \rangle \langle - \boldsymbol {e} _ {x} |
+\]
+\end{problem}
+
+\begin{problem}{10.11}
+一般的超算符 $\displaystyle : \rho \rightarrow \rho'$ 需要多少个实参数来表示？这里 $\displaystyle \rho$ 是 $\displaystyle d$ 维 Hilbert 空间中的一个密度矩阵.
+\end{problem}
+
+\begin{problem}{10.12}
+定义 Fock 空间的一个算符 $\displaystyle \Omega: |n\rangle \rightarrow |n+1\rangle, n=0,1,2,\cdots$ . 证明这是一个等距算子. 就是说，它满足 $\displaystyle \Omega^{\dagger}\Omega=I, \quad \Omega\Omega^{\dagger} \neq I$ . 求出第二个表达式等于什么.
+\end{problem}
+
+\begin{problem}{10.13}
+证明：转置映射 T 是个正映射，但不是一个完全正的映射.
+\end{problem}
+
+\begin{problem}{10.14}
+任何两维纯态 $\displaystyle |\psi\rangle$ 必定对应于单位球面上的某一点，因为它的密度矩阵总可以表示为 $\displaystyle \rho = |\psi\rangle\langle\psi| = \frac{1}{2}(1 + n\cdot\sigma)$ ，这里 $\displaystyle n$ 是单位球面上某一点的矢径；任何两维混态必定对应于单位球面内的某一点，因为它的密度矩阵总可以写为 $\displaystyle \rho = \frac{1}{2}(1 + p\cdot\sigma)$ ，这里 $\displaystyle |p| < 1$ （由于 $\displaystyle \det \rho = \frac{1}{4}(1 - p^2)$ ，根据 $\displaystyle \rho$ 的本征值为非负的要求，必有 $\displaystyle |p| < 1$ ）。这便是二维量子态的Bloch球表示。现在要求在Bloch球上表示下述态
+
+\[
+\begin{array}{c} \left| \psi \right\rangle = \sin \left(\frac {\theta}{2}\right) \left| 0 \right\rangle + \cos \left(\frac {\theta}{2}\right) e ^ {i \phi} | 1 \rangle \\ \rho = \frac {1}{2} \left[ | 0 \rangle \langle 0 | + | 1 \rangle \langle 1 | + (x + i y) | 0 \rangle \langle 1 | + (x - i y) | 1 \rangle \langle 0 | \right] \end{array}
+\]
+\end{problem}
+
+\begin{problem}{10.15}
+利用Bloch球证明（1）任何二维混态 $\displaystyle \rho$ 总可以表示为两个纯态的如下凸性和
+
+\[
+\rho = \lambda \rho_ {A} + (1 - \lambda) \rho_ {B}
+\]
+
+这里 $\displaystyle \rho_{A} = |A\rangle \langle A|, \rho_{B} = |B\rangle \langle B|$ 是两个纯态， $\displaystyle \lambda$ 是某个小于1的正数。(2)给出极化矢量的相应分解表示式.(3）这种表示方法不是唯一的.说明混态的纯态系综表示是含混的.
+\end{problem}
+
+\begin{problem}{10.16}
+对二维密度矩阵 $\displaystyle \pmb{\rho}_{A} = \frac{1}{2}\big(1 + \pmb{n}_{A}\cdot \pmb{\sigma}\big)$ 和 $\displaystyle \pmb{\rho}_{B} = \frac{1}{2}\big(1 + \pmb{n}_{B}\cdot \pmb{\sigma}\big)$ ，证明
+
+\[
+\operatorname{Tr} \left(\boldsymbol {\rho} _ {A} \boldsymbol {\rho} _ {B}\right) = \frac {1}{2} \left(1 + \boldsymbol {n} _ {A} \cdot \boldsymbol {n} _ {B}\right)
+\]
+\end{problem}
+
+\begin{problem}{10.17}
+给定系统 A 的一个混态 $\displaystyle \rho_{A}$ ，证明它能够作为两体系统 A 和 B 的 Hilbert 空间中某个纯态的约化密度矩阵来得到.
+\end{problem}
+
+\begin{problem}{10.18}
+求密度矩阵 $\displaystyle \boldsymbol{\rho}=\frac{1}{2}\begin{pmatrix}1&0\\0&1\end{pmatrix},\quad\boldsymbol{\rho}=\begin{pmatrix}1&0\\0&0\end{pmatrix},\quad\boldsymbol{\rho}=\frac{1}{2}\begin{pmatrix}1&1\\1&1\end{pmatrix},\quad\boldsymbol{\rho}=\frac{1}{3}\begin{pmatrix}2&1\\1&1\end{pmatrix},$ $\displaystyle \boldsymbol{\rho}=\begin{pmatrix}1/2&i/3\\-i/3&1/2\end{pmatrix}$ 的 von Neumann 熵 $\displaystyle S(\boldsymbol{\rho})$ .
+\end{problem}
+
+\begin{problem}{10.19}
+按均匀概率分布制备以下三个态
+
+\[
+\begin{array}{c} \left| \varphi_ {1} \right\rangle = \binom {1} {0}, \quad \left| \varphi_ {2} \right\rangle = \binom {- 1 / 2} {\sqrt {3} / 2}, \quad \left| \varphi_ {3} \right\rangle = \binom {- 1 / 2} {- \sqrt {3} / 2} \\ \rho = \frac {1}{3} \left(\sum_ {\alpha = 1} ^ {3} \left| \Phi_ {\alpha} \right\rangle_ {A B A B} \left\langle \Phi_ {\alpha} \right|\right), \qquad \left| \Phi_ {\alpha} \right\rangle_ {A B} = \left| \varphi_ {\alpha} \right\rangle_ {A} \left| \varphi_ {\alpha} \right\rangle_ {B}, \qquad \alpha = 1, 2, 3 \end{array}
+\]
+
+求此系综组成的两体密度矩阵的本征值.
+\end{problem}
+
+\begin{problem}{10.20}
+求证：4个Bell基 $\displaystyle \left\{\left|\psi^{\pm}\right\rangle_{AB},\left|\phi^{\pm}\right\rangle_{AB}\right\}$ 是力学量 $\displaystyle \left\{\sigma_x^A\sigma_x^B,\sigma_y^A\sigma_y^B,\sigma_z^A\sigma_z^B\right\}$ 的共同本征态.
+\end{problem}
+
+\begin{problem}{10.21}
+\[
+\text {\text{设}} \big | \Phi \big \rangle_ {A B} = \frac {1}{\sqrt {2}} \big | \uparrow \big \rangle_ {A} \left(\frac {1}{2} \big | \uparrow \big \rangle_ {B} + \frac {\sqrt {3}}{2} \big | \downarrow \big \rangle_ {B}\right) + \frac {1}{\sqrt {2}} \big | \downarrow \big \rangle_ {A} \left(\frac {\sqrt {3}}{2} \big | \uparrow \big \rangle_ {B} + \frac {1}{2} \big | \downarrow \big \rangle_ {B}\right),
+\]
+
+求：(1) 约化密度矩阵 $\displaystyle \rho_{A}, \rho_{B}$ ; (2) 作 Schmidt 分解.
+\end{problem}
+
+\begin{problem}{10.22}
+论证：任意给定的三粒子纯态不一定能进行 Schmidt 分解.
+\end{problem}
+
+\begin{problem}{10.23}
+已知两 qubit 系统的一个量子态 $\displaystyle \rho_{AB} = \frac{1}{8} I + \frac{1}{2}\left|\psi^{-}\right\rangle \left\langle \psi^{-}\right|$ ,
+
+(1) 求 $\displaystyle \rho_{AB}$ 的谱分解；
+
+(2) 沿 n 测 $\displaystyle \sigma_{A}$ ，沿 m 测 $\displaystyle \sigma_{B}$ ，这里 $\displaystyle n \cdot m = \cos \theta$ ，求它们都沿各自相应轴朝上的概率.
+\end{problem}
+
+\begin{problem}{10.24}
+设 $\displaystyle \rho = \lambda |\phi^{+}\rangle \langle \phi^{+}| + (1 - \lambda)|\psi^{+}\rangle \langle \psi^{+}|$ ， $\displaystyle 0 \leqslant \lambda \leqslant 1$ 。应用Peres判据求转置后矩阵的本征值，判断 $\displaystyle \lambda$ 为何值时，态是可分离的。
+\end{problem}
+
+\begin{problem}{10.25}
+确定使下述态成为不可分离态的 F 数值
+
+\[
+\pmb {\rho} = (1 - F) \big | \psi^ {-} \big > \big <   \psi^ {-} \big | + F \big | 1 1 \big > \big <   1 1 \big |
+\]
+
+\[
+\rho_ {2} = F \left| \psi^ {-} \right\rangle \left\langle \psi^ {-} \right| + \frac {1 - F}{3} \left| \psi^ {+} \right\rangle \left\langle \psi^ {+} \right| + \frac {1 - F}{3} \left| \phi^ {-} \right\rangle \left\langle \phi^ {-} \right| + \frac {1 - F}{3} \left| \phi^ {+} \right\rangle \left\langle \phi^ {+} \right|
+\]
+\end{problem}
+
+\begin{problem}{10.26}
+给定完全非极化态 $\displaystyle \rho = \frac{1}{2}\left(|0\rangle\langle 0|+|1\rangle\langle 1|\right)$ ，按照算子 $\displaystyle \sigma_{n_A}, \sigma_{n_B}$ 和 $\displaystyle \sigma_{n_C}$ 执行一系列过滤操作。计算下列结果的概率：(1) 测量 $\displaystyle \sigma_{n_A}$ 并得到 $\displaystyle +1$ ，接着测 $\displaystyle \sigma_{n_B}$ 得到 $\displaystyle +1$ ，再测 $\displaystyle \sigma_{n_C}$ 得到 $\displaystyle +1$ 。(2) 测量 $\displaystyle \sigma_{n_A}$ 并得到 $\displaystyle +1$ ，接着测 $\displaystyle \sigma_{n_B}$ 得到 $\displaystyle +1$ 或 $\displaystyle -1$ ，再测 $\displaystyle \sigma_{n_C}$ 得到 $\displaystyle +1$ 。(3) 测量 $\displaystyle \sigma_{n_A}$ 并得到 $\displaystyle +1$ ，接着测 $\displaystyle \sigma_{n_C}$ 得到 $\displaystyle +1$ 。
+\end{problem}
+
+\begin{problem}{10.27}
+考虑下述粒子数 $\displaystyle N \gg 1$ 的五个量子系综。(1) $\displaystyle S_{1}$ 由在态 $\displaystyle |0\rangle$ 和 $\displaystyle |1\rangle$ 中随机分布的粒子所组成；(2) $\displaystyle S_{2}$ 由在态 $\displaystyle \frac{1}{\sqrt{2}}(|0\rangle + |1\rangle)$ 和 $\displaystyle \frac{1}{\sqrt{2}}(|0\rangle - |1\rangle)$ 中随机分布的粒子所组成；(3) $\displaystyle S_{3}$ 由在态 $\displaystyle \frac{1}{\sqrt{2}}(|0\rangle - i|1\rangle)$ 和 $\displaystyle \frac{1}{\sqrt{2}}(|0\rangle + i|1\rangle)$ 中随机分布的粒子所组成；(4) $\displaystyle S_{4}$ 由在态 $\displaystyle \sin (\theta / 2)|0\rangle + \cos (\theta / 2)e^{i\phi}|1\rangle$ 的粒子所组成，这里 $\displaystyle \theta$ 和 $\displaystyle \phi$ 是两个常数分布的随机变数；(5) $\displaystyle S_{5}$ 由在态 $\displaystyle \sin (\theta / 2)|0\rangle + \cos (\theta / 2)|1\rangle$ 的粒子所组成，这里 $\displaystyle \theta$ 是一个常数分布的随机变数。
+
+试问有可能去设计一些测量来区分粒子是哪组的吗？
+\end{problem}
+
+\begin{problem}{10.28}
+考虑一个初始处在 $\displaystyle |0\rangle$ 态上的粒子. 我们执行 $\displaystyle N$ 次关于算符 $\displaystyle \sigma_{k} \equiv n_{k} \cdot \sigma$ 的过滤测量, 这里 $\displaystyle n_{k} = \left[\sin\left(\frac{k\pi}{2N}\right), 0, \cos\left(\frac{k\pi}{2N}\right)\right] (k = 1, 2, \cdots, N)$ . 计算全部测量结果都是 +1 的概率. 当 $\displaystyle N \to \infty$ 时出现什么?
+\end{problem}
+
+\begin{problem}{10.29}
+在Ramsey谱学中一个有兴趣的问题是测量如下Hamilton量中的频率 $\displaystyle \Delta$ ，
+
+\[
+H = - \frac {\Delta}{2} \sigma_ {z}
+\]
+
+为此，制备一个两能级系统在 $\displaystyle \frac{1}{\sqrt{2}} (|0\rangle + |1\rangle)$ 态上，并让它按这个 $\displaystyle H$ 演化一个固定的时间 $\displaystyle T$ 。在 $\displaystyle T$ 之后测量算符 $\displaystyle \sigma_z$ ，(1) 计算得到 $\displaystyle +1$ 的概率。通过测量这个概率即可算出 $\displaystyle \Delta$ 。(2) 如果重复 $\displaystyle N$ 次实验，计算得到 $\displaystyle n$ 次为 $\displaystyle +1$ 的概率。(3) 计算得到 $\displaystyle +1$ 结果的平均次数，以及它的方均差。(4) 证明 $\displaystyle \Delta$ 的测量误差是 $\displaystyle \delta \Delta = \frac{1}{T \sqrt{N}}$ 。
+\end{problem}
+
+\begin{problem}{10.30}
+对于存在退相干的情况, 考虑上面问题. 假设在 $\displaystyle T$ 期间退相干将密度算符的非对角项 $\displaystyle \left|0\right\rangle\left\langle1\right|$ 和 $\displaystyle \left|1\right\rangle\left\langle0\right|$ 衰减一个因子 $\displaystyle e^{-\gamma T}$ . 计算 $\displaystyle \Delta$ 测量中的误差.
+\end{problem}
+
+\begin{problem}{10.31}
+考虑 $\displaystyle n$ 个两能级系统，它们每一个都由Hamiltonian $\displaystyle H = -\frac{\Delta}{2}\sigma_z$ 所描述并执行如下Ramsey类型的实验 $\displaystyle N$ 次制备高纠缠态
+
+\[
+\left| \psi^ {+} \right\rangle = \frac {1}{2} \left(\left| 0 0 \dots 0 0 \right\rangle + \left| 1 1 \dots 1 1 \right\rangle\right)
+\]
+
+让它演化 $\displaystyle T$ 时间，接着执行态 $\displaystyle \left|\psi^{\pm}\right\rangle$ 的测量
+
+\[
+\left| \psi^ {\pm} \right\rangle = \frac {1}{2} \left(\left| 0 0 \dots 0 0 \right\rangle \pm \left| 1 1 \dots 1 1 \right\rangle\right)
+\]
+
+如果执行 $\displaystyle N$ 次这样的测量，计算 $\displaystyle \Delta$ 的测量误差. 将这里的结果和上面Ramsey谱学的标准测量办法相比较.
+\end{problem}
+
+\begin{problem}{10.32}
+证明 Kraus 定理.
+\end{problem}
+
+\begin{problem}{10.33}
+设 $\displaystyle _{1}$ 是一个保迹超算符，若存在另一个超算符 $\displaystyle _{2}$ 使得 $\displaystyle _{2} \circ _{1} = I$ ，则称 $\displaystyle _{1}$ 是可逆的， $\displaystyle _{2}$ 称为 $\displaystyle _{1}$ 的逆。证明：保迹超算符可逆的充分必要条件是它是幺正的。
+\end{problem}
+
+\begin{problem}{10.34}
+任何量子过程都可以用超算符来实现，量子态超空间传送也不例外。试用超算符实现量子态的超空间传送。即找出描述量子态超空间传送
+
+\[
+\left(\left| \psi \right\rangle_ {2 3 2 3} \langle \psi | \otimes \left| \phi \right\rangle_ {1 1} \langle \phi |\right) = \left| \phi \right\rangle_ {3 3} \langle \phi | \otimes \frac {I _ {1 2}}{4}
+\]
+
+的超算符的和表示. 这里 $\displaystyle \left|\psi\right\rangle_{23}$ 是某个最大纠缠态, $\displaystyle \left|\phi\right\rangle_1$ 是任一给定态. 也即找出 Kraus 算符序列 $\displaystyle \left\{L_\mu\right\}$ , 使得有
+
+\[
+\left\{ \begin{array}{l} \sum_ {\mu} L _ {\mu} \left(\left| \psi \right\rangle_ {2 3 2 3} \left\langle \psi \right| \otimes \left| \phi \right\rangle_ {1 1} \left\langle \phi \right|\right) L _ {\mu} ^ {\dagger} = \left| \phi \right\rangle_ {3 3} \left\langle \phi \right| \otimes \frac {I _ {1 2}}{4} \\ \sum_ {\mu} L _ {\mu} L _ {\mu} ^ {\dagger} = 1 \end{array} \right.
+\]
+\end{problem}
+
+\begin{problem}{10.35}
+为了再次具体地说明主方程方法和Kraus求和框架之间的关联，将下面两种主方程
+
+\[
+\frac {\mathrm{d} \rho_ {I}}{\mathrm{d} t} = \Gamma \left(a \rho_ {I} a ^ {\dagger} - \frac {1}{2} a ^ {\dagger} a \rho_ {I} - \frac {1}{2} \rho_ {I} a ^ {\dagger} a\right)
+\]
+
+\[
+\frac {\mathrm{d} \rho_ {I}}{\mathrm{d} t} = \Gamma \left[ a ^ {\dagger} a \rho_ {I} a ^ {\dagger} a - \frac {1}{2} (a ^ {\dagger} a) ^ {2} \rho_ {I} - \frac {1}{2} \rho_ {I} (a ^ {\dagger} a) ^ {2} \right]
+\]
+
+等效表示为Kraus求和的形式. 即给出它们Kraus算符 $\displaystyle \{M_0, M_1\}$ 的 $\displaystyle 2 \times 2$ 矩阵表示.
+\end{problem}
+
+\begin{problem}{10.36}
+寻找一个实现量子纠缠交换(swapping)操作的 Hamilton 量.
+\end{problem}
+
+\begin{problem}{10.37}
+考虑连续变量 teleportation 情况: 在 Alice 和 Bob 之间已建有一条连续变量
+
+纠缠态的量子通道（他俩分别掌握粒子 A 和 B）
+
+\[
+\left| Q, P \right\rangle_ {A B} = \frac {1}{\sqrt {2 \pi}} \int \mathrm{d} q \mathrm{e} ^ {\mathrm{i} P q} \left| q \right\rangle_ {A} \otimes \left| q + Q \right\rangle_ {B}
+\]
+
+这里 $\displaystyle Q = q_{A} - q_{B}, P = p_{A} + p_{B}$ 分别是两个粒子相对位置和总动量算符(它俩对易，有共同本征态)的本征值. 现 Alice 有波包 $\displaystyle \left|\psi \right\rangle_{C} = \int \mathrm{d}q\left|q\right\rangle_{C}\left\langle q\left|\psi \right\rangle_{C}\right.$ 需要传给 Bob. 为达此目的，他俩如何制定与所送波包无关的操作？
+\end{problem}
+
+\begin{problem}{10.38}
+证明：存在一个 $\displaystyle d \times d$ 的幺正矩阵 $\displaystyle U$ ，它不能被分解为少于 $\displaystyle d - 1$ 个二维幺正矩阵的乘积.
+\end{problem}
+
+\begin{problem}{10.39}
+解说 EPR 佯谬的物理思想.
+\end{problem}
+
+\begin{problem}{10.40}
+证明 EPR 态是对 Bell 不等式造成最大破坏的态.
+\end{problem}
+
+\begin{problem}{10.41}
+到目前为止，在Bell不等式问题上什么是实验支持了的？什么是还没能搞清楚的？
+\end{problem}
+
+\begin{problem}{10.42}
+详细推导 Hardy 定理的全部计算.
+\end{problem}
+
+\begin{problem}{10.43}
+证明关于条件概率的Bayes定理
+
+\[
+p (A | B) p (B) = p (B | A) p (A)
+\]
+\end{problem}
+
+\begin{problem}{10.44}
+求证，当系综 $\displaystyle \{x_{i}, p(x_{i})\}$ 中，先验分布是均匀分布 $\displaystyle p(x_{i}) = \frac{1}{k}$ ，即对均匀系综 $\displaystyle X_{\text{\text{均匀}}}$ ，此系综 Shannon 熵 $\displaystyle H(X_{\text{\text{均匀}}})$ 达到最大值 $\displaystyle \log k$ 。
+\end{problem}
+
+\begin{problem}{10.45}
+求证：不论初始为纯态或混态，经过含时 Schrödinger 方程的演化，其 von Neumann 熵是守恒量.
+\end{problem}
+
+\begin{problem}{10.46}
+求出 SU(2) 型一般混态的 von Neumann 熵普遍表达式.
+\end{problem}
+
+\begin{problem}{10.47}
+证明不等式
+
+\[
+\operatorname{Tr} \left(\rho_ {1} \lg \rho_ {1} + \rho_ {2} \lg \rho_ {2}\right) > \operatorname{Tr} \left(\rho_ {1} \lg \rho_ {2} + \rho_ {1} \lg \rho_ {2}\right)
+\]
+\end{problem}
+
+\begin{problem}{10.48}
+证明 von Neumann 熵的上限. 如果 $\displaystyle \rho$ 有 $\displaystyle D$ 个不为零的本征值, 于是将有
+
+\[
+\mathcal {S} (\rho) \leqslant \lg D
+\]
+
+等号在所有非零本征值均相等时成立.
+\end{problem}
+
+\begin{problem}{10.49}
+证明 von Neumann 熵的凸性(concavity)
+
+\[
+S \left(\sum_ {i = 1} ^ {n} \alpha_ {i} \rho_ {i}\right) > \sum_ {i = 1} ^ {n} \alpha_ {i} S (\rho_ {i})
+\]
+
+这一性质十分重要，下面给出三种证明.
+\end{problem}
+
+\begin{problem}{10.50}
+命题：设 $\displaystyle \rho_{AB}$ 是任意两体纯态，证明 $\displaystyle \rho_{AB}$ 有量子纠缠存在的充要条件是条件熵 $\displaystyle S(A|B)<0$ .
+\end{problem}
+
+\begin{problem}{10.51}
+证明：正交投影测量必增加熵. 只有当测量不改变态时，熵才不变.
+\end{problem}
+
+\begin{problem}{10.52}
+考虑一个处在态 $\displaystyle \rho_{AB}$ 上的双粒子系统 $\displaystyle A \otimes B$ . 证明两体熵有如下式定义的次可加性
+
+\[
+S \left(\rho_ {A B}\right) \leqslant S \left(\rho_ {A}\right) + S \left(\rho_ {B}\right)
+\]
+
+等号当也只当两个子系统无关联时成立.
+
+于是，对不关联的两个系统，它们熵是可加的；但若关联，则整个系统的熵小于两部分熵之和。就是说，量子纠缠(或者说量子关联)使系统的 von Neumann 熵减少。这个性质类似于 Shannon 熵性质
+
+\[
+H (X, Y) \leqslant H (X) + H (Y)
+\]
+
+(或 $\displaystyle I(X;Y)\geqslant0$ ). 这是因为，在 XY (或 AB) 系统中的某些信息已经编码在 X 和 Y (A 和 B) 之间的(经典或量子)关联里了.
+\end{problem}
+
+\begin{problem}{10.53}
+证明对三体系统有三角不等式(Araki-Lieb 不等式)成立
+
+\[
+S \left(\rho_ {A B}\right) > \left| S \left(\rho_ {A}\right) - S \left(\rho_ {B}\right) \right|
+\]
+\end{problem}
+
+\begin{problem}{10.54}
+首先定义，如实变数 $\displaystyle x$ 的可微实函数 $\displaystyle f(x)$ 对所有 $\displaystyle x$ 和 $\displaystyle y$ ，都有
+
+\[
+f (y) - f (x) \leqslant (y - x) f ^ {\prime} (x)
+\]
+
+就说此函数是凸的. 举个例子, 函数 $\displaystyle f(x) = -x \lg x$ 当 $\displaystyle x > 0$ 时就是凸的. 因为将它代入此式中, 得 (对于 $\displaystyle y > 0$ , 因运算中两边已同除以 $\displaystyle y$ ), $\displaystyle \lg \frac{x}{y} \leqslant \frac{x}{y} - 1$ . 此式当 $\displaystyle x > y > 0$ 时是成立的, 因为有不等式 $\displaystyle \lg (1 + X) < X (X > 0)$ .
+
+将上面定义式推广到矩阵求迹形式. 证明: 对任何两个不一定对易的 $\displaystyle n$ 维 Hermite 矩阵 $\displaystyle a, b$ (其中 $\displaystyle b$ 是完全正的), 有如下 “广义 Klein 不等式” 成立:
+
+\[
+\operatorname{Tr} \big (f (\boldsymbol {b}) - f (\boldsymbol {a}) \big) \leqslant \operatorname{Tr} \big ((\boldsymbol {b} - \boldsymbol {a}) f ^ {\prime} (\boldsymbol {a}) \big)
+\]
+\end{problem}
+
+\begin{problem}{10.55}
+体系的两个密度矩阵 $\displaystyle \rho$ 对于 $\displaystyle \sigma$ 的相对熵 $\displaystyle S(\rho \| \sigma)$ 定义为
+
+\[
+S (\rho \| \sigma) = \operatorname{Tr} (\rho \lg \rho) - \operatorname{Tr} (\rho \lg \sigma)
+\]
+\end{problem}
+
+\begin{problem}{10.56}
+非正交态的实验鉴别. Alice 已经制备她的 qubit 处于下面两个态之一上
+
+\[
+\left| u \right\rangle = \binom{1}{0}, \qquad \left| v \right\rangle = \binom{\cos \frac {\theta}{2}}{\sin \frac {\theta}{2}}
+\]
+
+这里 $\displaystyle 0 < \theta < \pi$ . Bob 知道 $\displaystyle \theta$ 数值，但不知道 Alice 制备的是两个态中的哪一个. 现在他选择所执行的测量，去做最好的判断，判断 Alice 所制备的是哪一个态. (1) 一个正交测量： $\displaystyle E_1 = |u\rangle \langle u|, E_2 = 1 - |u\rangle \langle u|$ . (在这种情况下，假如 Bob 得到结果 2，他就知道 Alice 制备的必定是态 $\displaystyle |\nu\rangle$ ) (2) 一组三个结果的 POVM
+
+\[
+F _ {1} = A (1 - | u \rangle \langle u |), F _ {2} = A (1 - | v \rangle \langle v |), F _ {3} = (1 - 2 A) I + A (| u \rangle \langle u | + | v \rangle \langle v |)
+\]
+
+这里 $\displaystyle A$ 选取和 $\displaystyle F_{3}$ 正定性相符合的最大数值. 这时, 如果 Bob 得到结果 1 或 2, 他就能断定 Alice 的制备, 若得到结果 3, 他将无法断定. (3) 一个正交测量 $\displaystyle E_{1} = |w\rangle \langle w|$ , $\displaystyle E_{2} = 1 - |w\rangle \langle w|$ , 而
+
+\[
+\left| w \right\rangle = \binom{\cos \left[ \frac {1}{4} (\pi + \theta) \right]}{\sin \left[ \frac {1}{4} (\pi + \theta) \right]}
+\]
+
+这里，自旋态 $\displaystyle \left|w\right\rangle$ 的极化方向位于x-z面内的 $\displaystyle \frac{1}{2}(\pi+\theta)$ 方向，它垂直于 $\displaystyle \left|u\right\rangle,\left|v\right\rangle$ 两个态极化
+
+方向的均分角线.
+
+在以上三种情况下，寻找 Bob 的平均信息增益 $\displaystyle I(\theta)$ (即制备和测量所得的互信息). 并指出，Bob 应当选用哪种测量？
+\end{problem}
+
+\begin{problem}{10.57}
+用 Peres-Wootters 方法对态 $\displaystyle \left\{\left|\Phi_{\alpha}\right\rangle\right\}=\left\{\left|\varphi_{\alpha}\right\rangle\left|\varphi_{\alpha}\right\rangle\right\}$ 构造 PGM(pretty good measurement) 的 POVM. 其中
+
+\[
+\left| \varphi_ {1} \right\rangle = \left| \boldsymbol {n} _ {1} \right\rangle = \binom{1}{0}, \quad \left| \varphi_ {2} \right\rangle = \left| \boldsymbol {n} _ {2} \right\rangle = \binom{- 1 / 2}{\sqrt {3} / 2}, \quad \left| \varphi_ {3} \right\rangle = \left| \boldsymbol {n} _ {3} \right\rangle = \binom{- 1 / 2}{- \sqrt {3} / 2}
+\]
+
+(1) 若以先验的等概率 $\displaystyle \frac{1}{3}$ 的随机制备上面三个态，将此时密度矩阵 $\displaystyle \pmb{\rho} = \frac{1}{3}\left(\sum_{\alpha}|\Phi_{\alpha}\rangle \langle \Phi_{\alpha}|\right)$ 表示成Bell基展开的形式，并计算 $\displaystyle S(\pmb {\rho})$ ；(2）由三个 $\displaystyle \left\{\left|\Phi_\alpha \right\rangle \right\}$ 构造PGM.这时PGM是正交测量.用Bell基形式表示PGM基的元素；(3）计算PGM结局和制备的互信息.
+\end{problem}
+

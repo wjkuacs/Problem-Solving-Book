@@ -1,0 +1,16 @@
+\begin{tikzpicture}
+  % Energy axis
+  \draw[-{Stealth[length=2.5mm]}, thick] (0, 0.7) -- (0, 3.8) node[above] {$E$};
+
+  % 6 energy levels (bottom to top)
+  \foreach \y/\lbl in {
+    0.2/{l=0},
+    1.1/{l=0},
+    1.7/{l=1},
+    2.4/{l=2},
+    3.4/{l=1},
+    4.0/{l=0}
+  } {
+    \draw[thick] (1.0, \y) -- (3.0, \y) node[right=4pt] {$\lbl$};
+  }
+\end{tikzpicture}

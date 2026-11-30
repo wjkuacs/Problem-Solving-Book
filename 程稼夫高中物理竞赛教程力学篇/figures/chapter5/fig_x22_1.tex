@@ -1,0 +1,22 @@
+\begin{tikzpicture}[scale=0.85]
+  % Ceiling
+  \draw[thick] (-1.0,4.2) -- (1.0,4.2);
+  \fill[wall] (-1.0,4.2) rectangle (1.0,4.45);
+  \node[above right] at (0,4.2) {$P$};
+  % String to ring top
+  \draw[rope] (0,4.2) -- (0,3.2);
+  % Ring of radius R=1.4
+  \coordinate (O) at (0,1.8);
+  \draw[very thick] (O) circle (1.4);
+  \draw[dashed_line] (0,3.2) -- (0,0.4);
+  \draw[dashed_line] (O) -- ++(45:1.4);
+  \draw[dashed_line] (O) -- ++(135:1.4);
+  % Two beads m
+  \draw[thick, fill=gray!45] ($(O)+(45:1.4)$) circle (0.14);
+  \node[above right] at ($(O)+(45:1.5)$) {$m$};
+  \draw[thick, fill=gray!45] ($(O)+(135:1.4)$) circle (0.14);
+  \node[above left] at ($(O)+(135:1.5)$) {$m$};
+  % Angle theta
+  \draw (0,2.45) arc (90:45:0.65);
+  \node at (0.28,2.65) {$\theta$};
+\end{tikzpicture}

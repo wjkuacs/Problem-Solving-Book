@@ -1,0 +1,34 @@
+\begin{tikzpicture}[scale=0.95]
+  % Panel (a): Hohmann transfer orbit
+  \begin{scope}[shift={(0,0)}]
+    \node[dot_node, minimum size=5pt, fill=orange!80!black, label=below:$S$] (S1) at (0, 0) {};
+    % Earth orbit R_E = 1.2, Mars orbit R_M = 1.8
+    \draw[thin] (0, 0) circle (1.2);
+    \draw[thin] (0, 0) circle (1.8);
+    % Transfer ellipse: perihelion at (1.2, 0), aphelion at (-1.8, 0)
+    % center at (-0.3, 0), a = 1.5, b = sqrt(1.2*1.8) = 1.47
+    \draw[thick, blue!75!black, dashed] (-0.3, 0) ++(0:1.5 and 1.47) arc (0:180:1.5 and 1.47);
+    \draw[->, >=Latex, blue!75!black] (-0.3, 1.47) -- (-0.4, 1.47);
+
+    \node[dot_node, fill=blue!75!black, label=right:$E$] at (1.2, 0) {};
+    \node[dot_node, fill=red!75!black, label=left:$M$] at (-1.8, 0) {};
+    \node at (0, -2.25) {(a)};
+  \end{scope}
+
+  % Panel (b): Initial 60 deg separation
+  \begin{scope}[shift={(4.8,0)}]
+    \node[dot_node, minimum size=5pt, fill=orange!80!black] (S2) at (0, 0) {};
+    \draw[thin] (0, 0) circle (1.2);
+    \draw[thin] (0, 0) circle (1.8);
+
+    \coordinate (E2) at (0:1.2);
+    \coordinate (M2) at (60:1.8);
+    \draw[dashed_line] (S2) -- (E2);
+    \draw[dashed_line] (S2) -- (M2);
+    \pic[draw, angle radius=0.55cm, angle eccentricity=1.4, "$60^\circ$"] {angle = E2--S2--M2};
+
+    \node[dot_node, fill=blue!75!black, label=right:$E$] at (E2) {};
+    \node[dot_node, fill=red!75!black, label=above right:$M$] at (M2) {};
+    \node at (0, -2.25) {(b)};
+  \end{scope}
+\end{tikzpicture}

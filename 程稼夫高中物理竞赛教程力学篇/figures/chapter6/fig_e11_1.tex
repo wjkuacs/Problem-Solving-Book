@@ -1,0 +1,30 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\ang{25}
+  \coordinate (O) at (0, 0);
+  \coordinate (Top) at (\ang:6.0);
+  \coordinate (Base) at ({6.0*cos(\ang)}, 0);
+
+  % Inclined plane
+  \fill[ground] (O) -- (Top) -- (Base) -- cycle;
+  \draw[thick] (O) -- (Base);
+  \draw[thick] (O) -- (Top);
+  \draw[thin] (Top) -- (Base);
+  \pic[draw, angle radius=0.8cm, angle eccentricity=1.35, "$\alpha$"] {angle = Base--O--Top};
+
+  % Rollers along the incline
+  \def\rr{0.18}
+  \foreach \s in {0.8, 1.6, 2.4, 3.2, 4.0, 4.8, 5.5} {
+    \coordinate (C) at ($(\ang:\s) + (\ang+90:\rr)$);
+    \draw[thick, fill=gray!25] (C) circle (\rr);
+    \node[dot_node, inner sep=0.7pt] at (C) {};
+  }
+
+  % Distance d between two rollers
+  \draw[<->, >=Latex, thin] ($(\ang:1.6)+(\ang-90:0.18)$) -- node[below right, inner sep=1pt] {$d$} ($(\ang:2.4)+(\ang-90:0.18)$);
+
+  % Thick plank M on top of rollers
+  \begin{scope}[rotate=\ang]
+    \draw[thick, fill=gray!12] (1.3, 2*\rr) rectangle (4.9, 2*\rr+0.35);
+    \node at (3.1, 2*\rr+0.175) {$M$};
+  \end{scope}
+\end{tikzpicture}

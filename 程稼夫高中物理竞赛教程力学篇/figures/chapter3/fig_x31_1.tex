@@ -1,0 +1,27 @@
+\begin{tikzpicture}
+  % Horizontal reference line A--C
+  \coordinate (A) at (-2.2, 2.4);
+  \coordinate (C) at (2.2, 2.4);
+  \draw[dashed_line] (A) -- (C);
+  \fill[wall] (-2.45, 2.15) rectangle (-2.2, 2.65);
+  \draw[thick] (-2.2, 2.15) -- (-2.2, 2.65);
+  \node[above left] at (A) {$A$};
+
+  % Pulley C
+  \draw[thick, fill=white] (C) circle (0.18);
+  \node[above right] at (C) {$C$};
+
+  % Particle B
+  \coordinate (B) at (-0.3, 1.1);
+  \draw[rope] (A) -- (B) node[midway, below left] {$a$};
+  \draw[rope] (B) -- ($(C)+(210:0.18)$);
+  \draw[rope] ($(C)+(0.18,0)$) -- (2.38, 0.7);
+  \draw[vel] (2.38, 1.1) -- (2.38, 0.3) node[right] {$v$};
+
+  \node[circle, draw, thick, fill=gray!30, minimum size=0.28cm, inner sep=0pt] at (B) {};
+  \node[below=4pt] at (B) {$B\,(m)$};
+
+  % Angles alpha and beta
+  \pic[draw, angle radius=0.55cm, "$\alpha$", angle eccentricity=1.38] {angle = B--A--C};
+  \pic[draw, angle radius=0.55cm, "$\beta$", angle eccentricity=1.38] {angle = A--C--B};
+\end{tikzpicture}

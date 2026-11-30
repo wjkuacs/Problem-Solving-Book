@@ -1,0 +1,13 @@
+\begin{tikzpicture}[scale=0.85]
+  \draw[thick] (-0.5,0) -- (6.2,0);
+  \fill[ground] (-0.5,-0.25) rectangle (6.2,0);
+  % Block 3 moving right
+  \draw[thick, fill=gray!25] (0.4,0) rectangle (2.0,0.55);
+  \node at (1.2,0.275) {$3$};
+  \draw[vel] (2.0,0.275) -- (3.0,0.275) node[above] {$v_0$};
+  % Blocks 2 and 1 stacked
+  \draw[thick, fill=gray!15] (3.6,0) rectangle (5.2,0.55);
+  \node at (4.4,0.275) {$2$};
+  \draw[thick, fill=gray!15] (3.6,0.55) rectangle (5.2,1.1);
+  \node at (4.4,0.825) {$1$};
+\end{tikzpicture}

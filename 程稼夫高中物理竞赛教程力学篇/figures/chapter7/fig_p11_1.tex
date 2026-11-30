@@ -1,0 +1,24 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\R{2.0}
+  \coordinate (O) at (0, 0);
+
+  % Hemispherical bowl in 3D perspective
+  \draw[thick] (-\R, 0) arc (180:360:\R);
+  \draw[thick] (0, 0) ellipse ({\R} and 0.45);
+  \node[dot_node, label=above:$O$] at (O) {};
+
+  % Bottom point A
+  \coordinate (A) at (0, -\R);
+  % Vertices B and C on inner bowl surface
+  \coordinate (B) at (-1.3, -0.7);
+  \coordinate (C) at (1.15, -0.85);
+
+  % Equilateral triangle plate ABC
+  \fill[blue!12, opacity=0.8] (A) -- (B) -- (C) -- cycle;
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+
+  % Labels
+  \node[dot_node, label=below:$A$] at (A) {};
+  \node[dot_node, label=left:$B$] at (B) {};
+  \node[dot_node, label=right:$C$] at (C) {};
+\end{tikzpicture}

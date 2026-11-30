@@ -1,0 +1,24 @@
+\begin{tikzpicture}[scale=0.85]
+  % Fixed gear of radius R centered at O
+  \def\R{1.4}
+  \def\r{0.75}
+  \coordinate (O) at (0,0);
+  \coordinate (O1) at ({\R+\r},0);
+
+  \fill[gray!15] (O) circle (\R);
+  \draw[thick] (O) circle (\R);
+  \draw[thick] (O1) circle (\r);
+
+  % Crank OO1
+  \draw[very thick] (O) -- (O1);
+  \node[dot_node, label=below left:$O$] at (O) {};
+  \node[dot_node, label=right:$O_1$] at (O1) {};
+
+  % Radii R and r
+  \draw[thin] (O) -- (135:\R) node[midway, above right=-2pt, font=\small] {$R$};
+  \draw[thin] (O1) -- ($(O1)+(60:\r)$) node[midway, left, font=\small] {$r$};
+
+  % Angular velocities omega_0 and omega
+  \draw[->, thick] (30:0.65) arc (30:105:0.65) node[above, font=\small] {$\omega_0$};
+  \draw[->, thick] ($(O1)+(-20:0.45)$) arc (-20:95:0.45) node[above right=-2pt, font=\small] {$\omega$};
+\end{tikzpicture}

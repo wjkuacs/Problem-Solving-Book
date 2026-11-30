@@ -1,0 +1,17 @@
+\begin{tikzpicture}[scale=0.95]
+  % Left fixed wall
+  \fill[wall] (-3.5, -0.6) rectangle (-3.2, 0.6);
+  \draw[thick] (-3.2, -0.6) -- (-3.2, 0.6);
+
+  % Right fixed wall
+  \fill[wall] (3.2, -0.6) rectangle (3.5, 0.6);
+  \draw[thick] (3.2, -0.6) -- (3.2, 0.6);
+
+  % Two identical springs
+  \draw[spring] (-3.2, 0) -- (-0.25, 0) node[midway, above=4pt] {$k,\,l_0$};
+  \draw[spring] (0.25, 0) -- (3.2, 0) node[midway, above=4pt] {$k,\,l_0$};
+
+  % Central ball m
+  \draw[thick, fill=gray!40] (0, 0) circle (0.25);
+  \node[above=6pt] at (0, 0.25) {$m$};
+\end{tikzpicture}

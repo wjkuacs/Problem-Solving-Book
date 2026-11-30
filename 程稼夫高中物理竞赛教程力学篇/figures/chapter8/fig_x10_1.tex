@@ -1,0 +1,23 @@
+\begin{tikzpicture}[scale=0.95]
+  % Perspective horizontal tabletop
+  \draw[thick, fill=gray!10] (-3.2, -0.9) -- (-1.6, 0.9) -- (3.2, 0.9) -- (1.6, -0.9) -- cycle;
+
+  % Small hole O
+  \coordinate (O) at (0, 0);
+  \draw[fill=white, thick] (O) ellipse (0.12 and 0.06);
+  \node[above left=2pt] at (O) {$O$};
+
+  % Fixed point A directly below O
+  \coordinate (A) at (0, -2.0);
+  \node[dot_node, label=below:$A$] at (A) {};
+
+  % Elastic string from A through O to B
+  \draw[spring] (A) -- (0, -0.05) node[midway, left=4pt] {$k$};
+  \coordinate (B) at (1.5, 0);
+  \draw[thick] (0.1, 0) -- (B) node[midway, above] {$l$};
+
+  % Mass m at B with velocity v0 perpendicular to OB
+  \draw[fill=black] (B) circle (0.09);
+  \node[below right] at (B) {$B\,(m)$};
+  \draw[vel] (B) -- (2.0, 0.6) node[right] {$v_0$};
+\end{tikzpicture}

@@ -1,0 +1,25 @@
+\begin{tikzpicture}[scale=0.9]
+  \coordinate (O) at (2.5,2.8);
+  % Pulley wheel
+  \draw[thick, fill=gray!15] (O) circle (0.65);
+  \draw[fill=black] (O) circle (0.06);
+  % Radius r
+  \draw[thin, ->] (O) -- ++(35:0.65) node[midway, above left, inner sep=1pt] {$r$};
+  % 4 spokes of length L with mass m
+  \foreach \ang in {45, 135, 225, 315} {
+    \draw[thick] (O) -- ++(\ang:1.5);
+    \draw[fill=gray!60] ($(O)+(\ang:1.5)$) circle (0.12);
+  }
+  \node[above right] at ($(O)+(45:1.5)$) {$m$};
+  \node[above left] at ($(O)+(135:1.5)$) {$m$};
+  \node[below left] at ($(O)+(225:1.5)$) {$m$};
+  \node[below right] at ($(O)+(315:1.5)$) {$m$};
+  \node[above right] at ($(O)+(45:0.9)$) {$L$};
+  % Hanging ropes and masses m1, m2
+  \draw[rope] ($(O)+(-0.65,0)$) -- (1.85,0.8);
+  \draw[thick, fill=gray!30] (1.55,0.2) rectangle (2.15,0.8);
+  \node at (1.85,0.5) {$m_1$};
+  \draw[rope] ($(O)+(0.65,0)$) -- (3.15,1.2);
+  \draw[thick, fill=gray!30] (2.9,0.7) rectangle (3.4,1.2);
+  \node at (3.15,0.95) {$m_2$};
+\end{tikzpicture}

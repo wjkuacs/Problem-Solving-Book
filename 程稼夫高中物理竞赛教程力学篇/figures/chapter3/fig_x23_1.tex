@@ -1,0 +1,21 @@
+\begin{tikzpicture}
+  % Ceiling
+  \fill[wall] (-1.2, 3.8) rectangle (1.2, 4.05);
+  \draw[thick] (-1.2, 3.8) -- (1.2, 3.8);
+
+  % Pulley
+  \coordinate (P) at (0, 3.25);
+  \draw[thick] (0, 3.8) -- (P);
+  \draw[thick, fill=white] (P) circle (0.35);
+
+  % Mass A
+  \draw[rope] (-0.35, 3.25) -- (-0.35, 1.8);
+  \draw[thick, fill=gray!20] (-0.65, 1.25) rectangle (-0.05, 1.8);
+  \node at (-0.35, 1.525) {$A$};
+
+  % Mass B accelerating down
+  \draw[rope] (0.35, 3.25) -- (0.35, 1.4);
+  \draw[thick, fill=gray!25] (0.05, 0.85) rectangle (0.65, 1.4);
+  \node at (0.35, 1.125) {$B$};
+  \draw[acc] (0.85, 1.4) -- (0.85, 0.5) node[midway, right] {$a$};
+\end{tikzpicture}

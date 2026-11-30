@@ -1,0 +1,17 @@
+\begin{tikzpicture}[scale=1.0]
+  % Planet of mass M and radius R
+  \def\R{1.0}
+  \draw[thick, fill=gray!20] (0, 0) circle (\R);
+  \node[dot_node] at (0, 0) {};
+  \draw[thin] (0, 0) -- node[above left, inner sep=1pt] {$R$} (135:\R);
+  \node[below] at (0, -\R-0.05) {$M$};
+
+  % Velocity V of the planet
+  \draw[vel] (\R+0.2, 0) -- ++(1.1, 0) node[right] {$\vec{V}$};
+
+  % Incoming gas trajectories curving toward the planet
+  \draw[->, >=Latex, thin, dashed] (3.4, 1.35) .. controls (1.8, 1.35) and (0.9, 1.1) .. (45:\R);
+  \draw[->, >=Latex, thin, dashed] (3.4, -1.35) .. controls (1.8, -1.35) and (0.9, -1.1) .. (-45:\R);
+  \draw[->, >=Latex, thin, dashed] (3.4, 0.7) .. controls (2.0, 0.7) and (1.4, 0.55) .. (20:\R);
+  \draw[->, >=Latex, thin, dashed] (3.4, -0.7) .. controls (2.0, -0.7) and (1.4, -0.55) .. (-20:\R);
+\end{tikzpicture}

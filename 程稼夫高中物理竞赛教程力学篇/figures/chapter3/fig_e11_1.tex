@@ -1,0 +1,25 @@
+\begin{tikzpicture}
+  % Ground
+  \fill[ground] (-0.5, -0.3) rectangle (5.2, 0);
+  \draw[thick] (-0.5, 0) -- (5.2, 0);
+
+  % Launch point A and trajectory to B
+  \coordinate (A) at (0.5, 2.6);
+  \coordinate (B) at (4.0, 0);
+  \node[dot_node, label=left:{$A$}] at (A) {};
+  \node[dot_node, label=below:{$B$}] at (B) {};
+
+  \draw[vel] (A) -- (1.6, 2.6) node[above] {$v_0$};
+  \draw[thick] (A) .. controls (2.6, 2.6) and (3.6, 1.5) .. (B);
+
+  % Velocity v0' at B
+  \draw[vel] (B) -- (4.7, -0.8) node[right] {$v_0'$};
+  \draw[dashed_line] (B) -- (4.9, 0);
+  \coordinate (H) at (4.9, 0);
+  \coordinate (V) at (4.7, -0.8);
+  \pic[draw, angle radius=0.45cm, "$\theta$", angle eccentricity=1.4] {angle = V--B--H};
+
+  % Horizontal distance S
+  \draw[dashed_line] (A) -- (0.5, 0);
+  \draw[<->, thin] (0.5, -0.45) -- (4.0, -0.45) node[midway, below] {$S$};
+\end{tikzpicture}

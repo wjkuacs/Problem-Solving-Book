@@ -1,0 +1,15 @@
+\begin{tikzpicture}[scale=1]
+  % Pan scale base and pan
+  \draw[thick, fill=gray!20] (-1.2,-0.6) rectangle (1.2,-0.15);
+  \node at (0,-0.38) {\footnotesize 盘秤};
+  \draw[thick] (-0.2,-0.15) -- (-0.2,0.05) (0.2,-0.15) -- (0.2,0.05);
+  \draw[thick] (-1.1,0.05) -- (1.1,0.05);
+
+  % Hourglass resting on pan
+  \draw[thick] (-0.7,0.05) -- (0.7,0.05) -- (0.7,0.2) -- (0.1,1.35) -- (0.7,2.5) -- (0.7,2.65) -- (-0.7,2.65) -- (-0.7,2.5) -- (-0.1,1.35) -- (-0.7,0.2) -- cycle;
+
+  % Sand in upper chamber
+  \fill[brown!40] (-0.52,2.4) -- (0.52,2.4) -- (0.08,1.45) -- (-0.08,1.45) -- cycle;
+  \node at (0,2.05) {\footnotesize $m$};
+  \node[right] at (0.75,1.35) {$M$};
+\end{tikzpicture}

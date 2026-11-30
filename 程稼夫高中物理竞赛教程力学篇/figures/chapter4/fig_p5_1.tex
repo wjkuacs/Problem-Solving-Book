@@ -1,0 +1,31 @@
+\begin{tikzpicture}[scale=1]
+  % Equilateral triangle ABC of side a = 4.4
+  \coordinate (B) at (0,0);
+  \coordinate (C) at (4.4,0);
+  \coordinate (A) at (2.2, 3.81);
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+  \node[above] at (A) {$A$};
+  \node[below left] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+
+  % Level 1 inscribed triangle (side a/2)
+  \coordinate (M1) at ($(A)!0.5!(B)$);
+  \coordinate (M2) at ($(A)!0.5!(C)$);
+  \coordinate (M3) at ($(B)!0.5!(C)$);
+  \draw[thick] (M1) -- (M2) -- (M3) -- cycle;
+
+  % Level 2 inscribed in upper triangle A-M1-M2 (side a/4)
+  \coordinate (N1) at ($(A)!0.5!(M1)$);
+  \coordinate (N2) at ($(A)!0.5!(M2)$);
+  \coordinate (N3) at ($(M1)!0.5!(M2)$);
+  \draw[thick] (N1) -- (N2) -- (N3) -- cycle;
+
+  % Level 3 inscribed in upper triangle A-N1-N2 (side a/8)
+  \coordinate (P1) at ($(A)!0.5!(N1)$);
+  \coordinate (P2) at ($(A)!0.5!(N2)$);
+  \coordinate (P3) at ($(N1)!0.5!(N2)$);
+  \draw[thin] (P1) -- (P2) -- (P3) -- cycle;
+
+  % Dots indicating infinite nesting near A
+  \node[font=\tiny] at ($(A) - (0, 0.3)$) {$\vdots$};
+\end{tikzpicture}

@@ -1,0 +1,39 @@
+\begin{tikzpicture}[scale=0.95]
+  % Inclined plane (perspective/3D-like view)
+  \coordinate (M) at (0,0);
+  \coordinate (N) at (5.2,0);
+  \coordinate (P) at (4.4,3.0);
+  \coordinate (Q) at (-0.8,3.0);
+
+  \draw[thick, fill=gray!5] (M) -- (N) -- (P) -- (Q) -- cycle;
+  \node[below left] at (M) {$M$};
+  \node[below right] at (N) {$N$};
+
+  % Base horizontal line to show inclination alpha
+  \draw[dashed_line] (N) -- (5.2,-0.8);
+  \draw[thick] (M) -- (5.2,-0.8);
+  \node[right] at (5.2,-0.4) {\small $\alpha$};
+
+  % Circle on the inclined plane
+  \coordinate (O) at (2.2,1.5);
+  \draw[dashed_line] (O) ellipse (1.15 and 0.95);
+  \node[dot_node, label=left:{$O$}] at (O) {};
+
+  % Lowest point A and highest point B
+  \coordinate (A) at (2.2,0.55);
+  \coordinate (B) at (2.2,2.45);
+  \coordinate (C) at ($(O)+(35:1.15 and 0.95)$);
+
+  \draw[rope] (O) -- (A);
+  \draw[dashed_line] (O) -- (C);
+  \node[right] at ($(O)!0.5!(A)$) {$l$};
+
+  \fill[gray!50, draw=black, thick] (A) circle (0.1);
+  \node[below=2pt] at (A) {$A(m)$};
+  \node[above=2pt] at (B) {$B$};
+  \fill[gray!20, draw=black, dashed] (C) circle (0.09);
+  \node[above right=1pt] at (C) {$C$};
+
+  % Initial velocity v0 parallel to MN
+  \draw[vel] (A) -- ++(0.95,0) node[right] {$\pmb{v}_0$};
+\end{tikzpicture}

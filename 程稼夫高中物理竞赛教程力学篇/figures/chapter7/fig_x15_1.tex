@@ -1,0 +1,30 @@
+\begin{tikzpicture}[scale=1.0]
+  % Two perpendicular inclined planes meeting at O
+  % Right plane OB at alpha = 35 deg, left plane OA at 125 deg
+  \coordinate (O) at (0, 0);
+  \coordinate (L) at (125:2.5);
+  \coordinate (R) at (35:3.3);
+
+  \draw[dashed_line] (-2.0, 0) -- (3.0, 0);
+  \draw[thick] (L) -- (O) -- (R);
+  \node[below] at (O) {$O$};
+
+  % Angle alpha
+  \draw (0.9, 0) arc (0:35:0.9);
+  \node at (1.15, 0.28) {$\alpha$};
+
+  % Right angle mark at O
+  \draw (35:0.25) -- ($(35:0.25)+(125:0.25)$) -- (125:0.25);
+
+  % Rod AB resting across the planes (B higher than A)
+  \coordinate (A) at (125:1.35);
+  \coordinate (B) at (35:2.75);
+  \draw[very thick, brown!60!black] (A) -- (B);
+  \node[below left] at (A) {$A$};
+  \node[below right] at (B) {$B$};
+
+  % Angle theta1 with horizontal at A
+  \draw[dashed_line] (A) -- ++(1.5, 0);
+  \draw ($(A)+(0.85,0)$) arc (0:8.3:0.85);
+  \node at ($(A)+(1.15,0.22)$) {$\theta_1$};
+\end{tikzpicture}

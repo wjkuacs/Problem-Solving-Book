@@ -1,0 +1,24 @@
+\begin{tikzpicture}
+  % Grounded conducting plane at z = 0
+  \draw[thick] (-2.6, 0) -- (2.6, 0);
+  \foreach \x in {-2.4, -2.0, ..., 2.4} {
+    \draw (\x, 0) -- (\x-0.25, -0.3);
+  }
+  % Ground symbol on right
+  \draw[thick] (2.3, 0) -- (2.3, -0.45);
+  \draw[thick] (2.0, -0.45) -- (2.6, -0.45);
+  \draw[thick] (2.1, -0.58) -- (2.5, -0.58);
+  \draw[thick] (2.2, -0.71) -- (2.4, -0.71);
+
+  % z-axis
+  \draw[-{Stealth[length=2.2mm]}, thick] (0, -1.6) -- (0, 1.8) node[right] {$z$};
+  \node[below left] at (0, 0) {$O$};
+
+  % Real electron at (0, 1.1)
+  \fill (0, 1.1) circle (2.2pt);
+  \node[right=4pt] at (0, 1.1) {$-e\ (z>0)$};
+
+  % Image charge at (0, -1.1)
+  \draw[thick, fill=white] (0, -1.1) circle (2.2pt);
+  \node[right=4pt] at (0, -1.1) {$+e\ (-z)$};
+\end{tikzpicture}

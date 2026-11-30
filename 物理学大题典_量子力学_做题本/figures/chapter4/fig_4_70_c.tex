@@ -1,0 +1,16 @@
+\begin{tikzpicture}
+  \draw[thick] (0, 0) circle (1.0);
+  \node at (0, 0) {$^{1}s_{0}$};
+
+  % Photon gamma_1 (up-left) and gamma_2 (up-right)
+  \draw[-{Stealth[length=2.2mm]}, thick, decorate, decoration={snake, amplitude=1.8pt, segment length=6pt, post length=3pt}]
+    (-0.5, 0.87) -- (-1.8, 2.3) node[midway, below left=2pt] {$\gamma_1$};
+  \draw[-{Stealth[length=2.2mm]}, thick, decorate, decoration={snake, amplitude=1.8pt, segment length=6pt, post length=3pt}]
+    (0.5, 0.87) -- (1.8, 2.3) node[midway, below right=2pt] {$\gamma_2$};
+
+  % Angle theta between directions
+  \draw[thin] (-0.95, 1.45) -- (-0.95, 1.05);
+  \draw[thin] (0.95, 1.45) -- (0.95, 1.05);
+  \draw[thick] (-0.95, 1.45) .. controls (-0.35, 1.75) and (0.35, 1.75) .. (0.95, 1.45);
+  \node[above] at (0, 1.68) {$\theta$};
+\end{tikzpicture}

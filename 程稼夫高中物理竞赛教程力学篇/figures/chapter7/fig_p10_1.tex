@@ -1,0 +1,41 @@
+\begin{tikzpicture}[scale=1.0]
+  % Inclined plane at 30 degrees sloping down to the left
+  \coordinate (O) at (0, 0);
+  \coordinate (H) at (5.0, 0);
+  \coordinate (Top) at (5.0, 2.89); % 5 * tan(30)
+
+  \draw[thick] (O) -- (H);
+  \draw[thick] (O) -- (Top);
+  \draw[ground] (O) -- (H) -- (5.0, -0.22) -- (0, -0.22) -- cycle;
+
+  % Angle 30 deg
+  \draw (0.95, 0) arc (0:30:0.95);
+  \node at (1.28, 0.3) {$30^\circ$};
+
+  % Vertical hinged plate at O (length l)
+  \draw[very thick] (O) -- (0, 2.2);
+  \node[dot_node] at (O) {};
+  \draw[<->, >=Latex, thin] (-0.3, 0) -- (-0.3, 2.2) node[midway, left] {$l$};
+
+  % Horizontal force P pushing right on the plate
+  \draw[force] (-1.0, 2.0) -- (0, 2.0) node[midway, above] {$P$};
+
+  % Cylinders along the 30 deg incline
+  % Radius R = 0.42
+  % First cylinder touches x=0 and y = x*tan(30)
+  % Center distance from O along incline: R*cot(30)? Wait: angle between vertical plate and 30 deg incline is 60 deg!
+  % So center of 1st cylinder is at x = R = 0.42, y = R/tan(30) = 0.42*1.732 = 0.727?
+  % Let's check: distance from (0.42, 0.727) to line x*sin30 - y*cos30 = 0 is |0.21 - 0.63| = 0.42 = R! Yes!
+  \def\R{0.42}
+  \pgfmathsetmacro{\cxone}{\R}
+  \pgfmathsetmacro{\cyone}{\R*1.732}
+  \pgfmathsetmacro{\dx}{2*\R*0.866}
+  \pgfmathsetmacro{\dy}{2*\R*0.5}
+
+  \draw[thick, fill=gray!18] (\cxone, \cyone) circle (\R);
+  \draw[thick, fill=gray!18] (\cxone+\dx, \cyone+\dy) circle (\R);
+  \draw[thick, fill=gray!18] (\cxone+2*\dx, \cyone+2*\dy) circle (\R);
+  % Dots to indicate n cylinders
+  \node[rotate=30] at (\cxone+3.1*\dx, \cyone+3.1*\dy) {$\cdots$};
+  \draw[thick, fill=gray!18] (\cxone+4.2*\dx, \cyone+4.2*\dy) circle (\R);
+\end{tikzpicture}

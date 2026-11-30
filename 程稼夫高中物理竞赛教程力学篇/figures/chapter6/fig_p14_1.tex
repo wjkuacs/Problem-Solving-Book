@@ -1,0 +1,26 @@
+\begin{tikzpicture}[scale=1.0]
+  % Smooth horizontal ground
+  \draw[ground] (-0.4, -0.25) rectangle (7.4, 0);
+  \draw[thick] (-0.4, 0) -- (7.4, 0);
+
+  % Slab A on the left
+  \draw[thick, fill=gray!15] (0.2, 0) rectangle (2.4, 0.35);
+  \node at (1.3, 0.175) {$A$};
+  \draw[vel] (1.3, 0.55) -- ++(0.9, 0) node[right] {$u$};
+
+  % Slab B on the right
+  \draw[thick, fill=gray!15] (3.6, 0) rectangle (6.8, 0.35);
+  \node at (5.8, 0.175) {$B$};
+
+  % Thin uniform cylinder on B at distance R from left end of B
+  \def\R{0.65}
+  \coordinate (C) at (3.6+\R, 0.35+\R);
+  \draw[thick, fill=gray!20] (C) circle (\R);
+  \draw[thick, fill=white] (C) circle (0.82*\R);
+  \node[dot_node] at (C) {};
+  \draw[thin] (C) -- node[above right, inner sep=1pt] {$R$} ($(C)+(40:\R)$);
+
+  % Dimension R from left end of B to contact point
+  \draw[dashed_line] (3.6, 0.35) -- (3.6, 1.0);
+  \draw[<->, >=Latex, thin] (3.6, 0.6) -- node[above, inner sep=1pt] {$R$} (3.6+\R, 0.6);
+\end{tikzpicture}

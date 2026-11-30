@@ -1,0 +1,14 @@
+\begin{tikzpicture}
+  % Conducting ring of radius R
+  \draw[very thick] (0, 0) circle (1.3);
+
+  % Radius and angle theta
+  \draw[thick] (0, 0) -- (1.3, 0);
+  \draw[thick] (0, 0) -- (48:1.3);
+  \draw[thick] (0.55, 0) arc (0:48:0.55);
+  \node at (24:0.82) {$\theta$};
+
+  % Radius dimension R
+  \draw[{Stealth[length=1.6mm]}-{Stealth[length=1.6mm]}, thin]
+    (0, -0.22) -- (1.3, -0.22) node[midway, fill=white, inner sep=1.5pt] {$R$};
+\end{tikzpicture}

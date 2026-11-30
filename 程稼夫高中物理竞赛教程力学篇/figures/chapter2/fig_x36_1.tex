@@ -1,0 +1,36 @@
+\begin{tikzpicture}[scale=0.9]
+  % Horizontal plane
+  \draw[ground] (-0.6,-0.25) rectangle (4.5,0);
+  \draw[thick] (-0.6,0) -- (4.5,0);
+
+  % Vertical z-axis through O
+  \coordinate (O) at (0,0);
+  \draw[axis] (O) -- (0,3.2) node[above] {$z$};
+  \node[below left] at (O) {$O$};
+
+  % Cone: apex at O, bottom generatrix on ground to C=(3.2,0),
+  % top generatrix at 2*alpha = 40 deg -> A at (3.2*cos(40), 3.2*sin(40)) = (2.45, 2.06)
+  % Symmetry axis at alpha = 20 deg
+  \coordinate (C) at (3.2,0);
+  \coordinate (A) at (40:3.2);
+  \coordinate (M) at (20:3.007); % center of base: 3.2*cos(20) = 3.007
+
+  \draw[thick] (O) -- (C);
+  \draw[thick] (O) -- (A);
+  \draw[dashed_line] (O) -- (M) node[midway, above left=-2pt, black, font=\small] {$h$};
+
+  % Base ellipse tilted by -70 deg
+  \draw[thick] (M) ellipse [x radius=0.45cm, y radius=1.09cm, rotate=-70];
+
+  % Point A
+  \node[dot_node, label=above:$A$] at (A) {};
+
+  % Half-angle alpha
+  \draw[thin] (1.1,0) arc (0:20:1.1);
+  \node[font=\footnotesize] at (10:1.35) {$\alpha$};
+  \draw[thin] (1.3,0) ++(20:0) arc (20:40:1.3);
+  \node[font=\footnotesize] at (30:1.55) {$\alpha$};
+
+  % Angular velocity Omega around z-axis
+  \draw[->, thick] (-0.35,2.5) arc (160:380:0.35 and 0.12) node[right, font=\small] {$\Omega$};
+\end{tikzpicture}

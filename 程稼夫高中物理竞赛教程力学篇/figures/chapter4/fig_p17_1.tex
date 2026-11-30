@@ -1,0 +1,18 @@
+\begin{tikzpicture}[scale=1]
+  % Rocket body moving right
+  \draw[thick, fill=gray!20] (-0.8,-0.35) -- (1.2,-0.35) -- (1.9,0) -- (1.2,0.35) -- (-0.8,0.35) -- cycle;
+  % Fins
+  \draw[thick, fill=gray!35] (-0.8,0.35) -- (-1.1,0.65) -- (-0.4,0.35) -- cycle;
+  \draw[thick, fill=gray!35] (-0.8,-0.35) -- (-1.1,-0.65) -- (-0.4,-0.35) -- cycle;
+  % Nozzle
+  \draw[thick, fill=gray!40] (-0.8,-0.2) -- (-1.05,-0.28) -- (-1.05,0.28) -- (-0.8,0.2) -- cycle;
+
+  % Exhaust plume
+  \draw[orange!80!red, thick, decorate, decoration={snake, amplitude=0.8mm, segment length=3mm}] (-1.05,0.12) -- (-2.3,0.18);
+  \draw[orange!80!red, thick, decorate, decoration={snake, amplitude=0.8mm, segment length=3mm}] (-1.05,-0.12) -- (-2.3,-0.18);
+
+  % Velocity vectors
+  \draw[vel] (1.9,0) -- (2.9,0) node[right] {$\pmb{v}$};
+  \draw[force] (-1.1,0) -- (-2.5,0) node[below, pos=0.6] {$v_{\mathrm{r}}$};
+  \node at (0.2,0) {$m$};
+\end{tikzpicture}

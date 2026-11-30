@@ -1,0 +1,25 @@
+\begin{tikzpicture}
+  % Track
+  \fill[ground] (-1.0, -0.3) rectangle (5.4, 0);
+  \draw[thick] (-1.0, 0) -- (5.4, 0);
+
+  % Car body & wheels
+  \draw[thick, fill=gray!8] (0.4, 0.45) rectangle (4.0, 2.8);
+  \draw[thick, fill=gray!30] (1.0, 0.22) circle (0.22);
+  \draw[thick, fill=gray!30] (3.4, 0.22) circle (0.22);
+
+  % Conical pendulum inside car
+  \coordinate (P) at (2.2, 2.8);
+  \draw[dashed_line] (P) -- (2.2, 0.8);
+  \coordinate (B) at (1.3, 1.2);
+  \draw[rope] (P) -- (B);
+  \node[circle, draw, thick, fill=gray!30, minimum size=0.32cm, inner sep=0pt] at (B) {};
+  \draw[dashed_line] (2.2, 1.2) ellipse (0.9 and 0.22);
+
+  % Angle theta
+  \coordinate (V) at (2.2, 1.2);
+  \pic[draw, angle radius=0.55cm, "$\theta$", angle eccentricity=1.35] {angle = B--P--V};
+
+  % Acceleration arrow
+  \draw[acc] (4.1, 1.6) -- (5.2, 1.6) node[above] {$a$};
+\end{tikzpicture}

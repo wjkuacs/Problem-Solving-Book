@@ -1,0 +1,27 @@
+\begin{tikzpicture}[scale=0.85]
+  \def\a{0.9}
+  % Axes: O at top, x right, y downward
+  \draw[axis] (-3.2, 0) -- (3.2, 0) node[right] {$x$};
+  \draw[axis] (0, 0.3) -- (0, -4.0) node[below] {$y$};
+  \node[above left] at (0, 0) {$O$};
+
+  % Right cycloid barrier: x = a*(phi - sin(phi)), y = -a*(1 - cos(phi))
+  \draw[very thick, domain=0:3.1416, samples=50, smooth]
+    plot ({\a*(\x - sin(\x r))}, {-\a*(1 - cos(\x r))});
+
+  % Left cycloid barrier: x = -a*(phi - sin(phi)), y = -a*(1 - cos(phi))
+  \draw[very thick, domain=0:3.1416, samples=50, smooth]
+    plot ({-\a*(\x - sin(\x r))}, {-\a*(1 - cos(\x r))});
+
+  % Pendulum string wrapping around right cycloid up to phi_0 = 1.6 rad
+  \pgfmathsetmacro{\ph}{1.6}
+  \pgfmathsetmacro{\tx}{\a*(\ph - sin(\ph r))}
+  \pgfmathsetmacro{\ty}{-\a*(1 - cos(\ph r))}
+  % Remaining length = 4a - 4a*(1 - cos(ph/2)) = 4a*cos(ph/2), tangent direction (sin(ph/2), -cos(ph/2))
+  \pgfmathsetmacro{\rem}{4*\a*cos(0.5*\ph r)}
+  \pgfmathsetmacro{\bx}{\tx + \rem*sin(0.5*\ph r)}
+  \pgfmathsetmacro{\by}{\ty - \rem*cos(0.5*\ph r)}
+
+  \draw[rope] (\tx, \ty) -- (\bx, \by);
+  \draw[fill=black] (\bx, \by) circle (0.1);
+\end{tikzpicture}

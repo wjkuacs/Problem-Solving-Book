@@ -1,0 +1,26 @@
+\begin{tikzpicture}
+  % Ground
+  \fill[ground] (-3.2, -0.3) rectangle (3.2, 0);
+  \draw[thick] (-3.2, 0) -- (3.2, 0);
+
+  % Left block Q1
+  \draw[thick, fill=gray!15] (-2.6, 0) -- (-0.4, 0) -- (-1.3, 1.8) -- (-2.6, 1.8) -- cycle;
+  \node at (-1.75, 0.7) {$Q_1\,(m_1)$};
+
+  % Right block Q2
+  \draw[thick, fill=gray!15] (0.4, 0) -- (2.6, 0) -- (2.6, 1.8) -- (1.1, 1.8) -- cycle;
+  \node at (1.75, 0.7) {$Q_2\,(m_2)$};
+
+  % Wedge P in the middle
+  \coordinate (V) at (0, 0.4);
+  \coordinate (TL) at (-1.0, 2.4);
+  \coordinate (TR) at (0.85, 2.4);
+  \draw[thick, fill=gray!28] (V) -- (TL) -- (TR) -- cycle;
+  \node at (-0.05, 1.7) {$P\,(M)$};
+
+  % Vertical dashed line at V
+  \draw[dashed_line] (0, 0.1) -- (0, 2.5);
+  \coordinate (VT) at (0, 2.4);
+  \pic[draw, angle radius=0.6cm, "$\alpha$", angle eccentricity=1.35] {angle = VT--V--TL};
+  \pic[draw, angle radius=0.75cm, "$\beta$", angle eccentricity=1.35] {angle = TR--V--VT};
+\end{tikzpicture}

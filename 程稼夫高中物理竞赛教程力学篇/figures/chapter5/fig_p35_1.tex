@@ -1,0 +1,16 @@
+\begin{tikzpicture}[scale=0.9]
+  % Table
+  \draw[thick] (-1.2,0) -- (5.5,0);
+  \fill[ground] (-1.2,-0.25) rectangle (5.5,0);
+  % Long box m
+  \draw[thick, fill=gray!15] (0.5,0) rectangle (4.6,1.1);
+  \draw[thick, fill=white] (0.75,0.2) rectangle (4.35,0.9);
+  % Small block m inside at left end
+  \draw[thick, fill=gray!40] (0.75,0.2) rectangle (1.35,0.75);
+  \node at (1.05,0.475) {$m$};
+  \node[above] at (2.55,1.1) {$m$};
+  % Impulse I
+  \draw[force] (-0.7,0.55) -- (0.5,0.55) node[midway, above] {$I$};
+  % Inner stroke L
+  \draw[<->, >=Latex, thin] (1.35,0.5) -- (4.35,0.5) node[midway, fill=white, inner sep=1pt] {$L$};
+\end{tikzpicture}

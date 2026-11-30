@@ -1,0 +1,33 @@
+\begin{tikzpicture}[scale=0.9]
+  % Ground
+  \draw[ground] (-2.4,-0.25) rectangle (3.6,0);
+  \draw[thick] (-2.4,0) -- (3.6,0);
+
+  % Hemicylinder of radius R
+  \def\R{1.8}
+  \coordinate (O) at (0,0);
+  \fill[gray!12] (\R,0) arc (0:180:\R) -- cycle;
+  \draw[thick] (\R,0) arc (0:180:\R) -- cycle;
+  \node[dot_node, label=below:$O$] at (O) {};
+
+  % Vertical radius and contact point P at angle theta
+  \draw[dashed_line] (O) -- (0,\R);
+  \coordinate (P) at (55:\R);
+  \draw[thin] (O) -- (P) node[midway, left, font=\small] {$R$};
+  \node[dot_node, label=right:$P$] at (P) {};
+
+  % Angle theta from vertical
+  \draw[thin] (0,0.75) arc (90:55:0.75);
+  \node[font=\small] at (72:1.0) {$\theta$};
+
+  % Vertical rod resting on P with guides
+  \draw[thick, fill=gray!25] ($(P)+(-0.1,0)$) rectangle ($(P)+(0.1,2.0)$);
+  \draw[wall] ($(P)+(-0.35,1.0)$) rectangle ($(P)+(-0.14,1.5)$);
+  \draw[wall] ($(P)+(0.14,1.0)$) rectangle ($(P)+(0.35,1.5)$);
+  \draw[thick] ($(P)+(-0.14,1.0)$) -- ($(P)+(-0.14,1.5)$);
+  \draw[thick] ($(P)+(0.14,1.0)$) -- ($(P)+(0.14,1.5)$);
+
+  % Velocity v and acceleration a of hemicylinder
+  \draw[vel] (2.0,0.6) -- ++(1.1,0) node[above, midway] {$\vec{v}$};
+  \draw[acc] (2.0,0.25) -- ++(1.1,0) node[above, midway] {$\vec{a}$};
+\end{tikzpicture}

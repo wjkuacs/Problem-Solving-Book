@@ -1,0 +1,24 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\r{0.85}
+  % Horizontal ground
+  \draw[ground] (-2.8, 0) rectangle (2.2, -0.25);
+  \draw[thick] (-2.8, 0) -- (2.2, 0);
+
+  % Fixed cylinder of radius r on ground
+  \coordinate (O) at (0, \r);
+  \draw[thick, fill=gray!18] (O) circle (\r);
+  \node[dot_node] at (O) {};
+  \draw[->, >=Latex, thin] (O) -- ++(35:\r) node[midway, above left] {$r$};
+
+  % Rod AB tangent to cylinder at angle alpha = 36 deg
+  % x0 = r*(1 + cos(36))/sin(36) = 0.85 * 1.809 / 0.588 = 2.615
+  \coordinate (A) at (-2.615, 0);
+  \coordinate (B) at ($(A)+(36:3.8)$);
+  \draw[very thick, brown!60!black] (A) -- (B);
+  \node[below] at (A) {$A$};
+  \node[above right] at (B) {$B$};
+
+  % Angle alpha
+  \draw ($(A)+(0.75,0)$) arc (0:36:0.75);
+  \node at ($(A)+(0.98,0.26)$) {$\alpha$};
+\end{tikzpicture}

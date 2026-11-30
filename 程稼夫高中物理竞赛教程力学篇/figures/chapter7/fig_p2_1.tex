@@ -1,0 +1,36 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\R{2.0}
+  \coordinate (O) at (0, 0);
+
+  % Large vertical circle
+  \draw[thick] (O) circle (\R);
+  \node[dot_node, label=below left:$O$] at (O) {};
+
+  % Vertical reference line through O
+  \draw[dashed_line] (0, -2.3) -- (0, 2.3);
+
+  % Beads m1 and m2 on the circle
+  % m1 at 125 deg (upper left), m2 at -20 deg (lower right)
+  \coordinate (M1) at (125:\R);
+  \coordinate (M2) at (-20:\R);
+
+  % Radii to beads
+  \draw[dashed_line] (O) -- (M1);
+  \draw[dashed_line] (O) -- (M2);
+
+  % Central angle alpha
+  \draw (125:0.45) arc (125:-20:0.45);
+  \node at (52:0.68) {$\alpha$};
+
+  % String connecting m1 and m2
+  \draw[rope] (M1) -- (M2);
+
+  % Vertical line at m1 to show angle theta
+  \draw[dashed_line] (M1) -- ++(0, -1.6);
+  \draw ($(M1)+(0,-0.65)$) arc (-90:-37.5:0.65);
+  \node at ($(M1)+(0.26,-0.82)$) {$\theta$};
+
+  % Beads
+  \node[circle, fill=blue!70!black, inner sep=2.5pt, label=above left:$m_1$] at (M1) {};
+  \node[circle, fill=blue!70!black, inner sep=2.5pt, label=right:$m_2$] at (M2) {};
+\end{tikzpicture}

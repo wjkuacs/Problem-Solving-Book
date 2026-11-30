@@ -1,0 +1,21 @@
+\begin{tikzpicture}[scale=0.9]
+  % Horizontal slot
+  \draw[thick] (0,0) -- (5.5,0);
+  \draw[thick] (0,0.45) -- (5.5,0.45);
+  \fill[ground] (0,-0.2) rectangle (5.5,0);
+  % Block at A
+  \draw[thick, fill=gray!30] (0.8,0.05) rectangle (1.4,0.4);
+  \node[below] at (1.1,-0.2) {$A$};
+  \node[below] at (4.2,-0.2) {$B$};
+  \node[dot_node] at (4.2,0.225) {};
+  % Fixed point C above B
+  \coordinate (C) at (4.2,2.4);
+  \draw[fill=white, thick] (C) circle (0.08);
+  \node[above] at (C) {$C$};
+  % Spring from A to C
+  \draw[spring, thick] (1.4,0.3) -- (C);
+  % Dashed vertical BC
+  \draw[dashed_line] (4.2,0.225) -- (C);
+  % Pulling force / rope along slot
+  \draw[force] (1.4,0.225) -- (2.5,0.225);
+\end{tikzpicture}

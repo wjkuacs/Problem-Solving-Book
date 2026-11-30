@@ -1,0 +1,18 @@
+\begin{tikzpicture}[scale=0.85]
+  % Ground
+  \draw[thick] (-0.5,0) -- (5.5,0);
+  \fill[ground] (-0.5,-0.25) rectangle (5.5,0);
+  % Train car
+  \draw[thick] (0.5,0.35) rectangle (4.5,2.7);
+  \draw[thick] (1.1,0.175) circle (0.175);
+  \draw[thick] (3.9,0.175) circle (0.175);
+  \draw[acc] (4.5,2.1) -- (5.6,2.1) node[right] {$a$};
+  % Half cylinder inside car
+  \draw[thick, fill=gray!15] (3.6,0.35) arc (0:180:1.1) -- cycle;
+  \draw[dashed_line] (2.5,0.35) -- (2.5,1.8);
+  % Ball sliding to the left at angle theta
+  \draw[dashed_line] (2.5,0.35) -- ++(130:1.1);
+  \draw[thick, fill=gray!45] ($(2.5,0.35)+(130:1.22)$) circle (0.12);
+  \draw (2.5,0.95) arc (90:130:0.6);
+  \node at (2.25,1.1) {$\theta$};
+\end{tikzpicture}

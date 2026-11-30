@@ -1,0 +1,27 @@
+\begin{tikzpicture}
+  % Ground
+  \fill[ground] (-0.4, -0.3) rectangle (5.6, 0);
+  \draw[thick] (-0.4, 0) -- (5.6, 0);
+
+  % Wedge
+  \coordinate (O) at (0.4, 0);
+  \coordinate (B) at (4.4, 0);
+  \coordinate (T) at (4.4, 2.31);
+  \draw[thick, fill=gray!12] (O) -- (B) -- (T) -- cycle;
+
+  % Post at top
+  \draw[thick] (4.4, 2.31) -- (4.4, 2.75);
+
+  % Angle theta
+  \pic[draw, angle radius=0.6cm, "$\theta$", angle eccentricity=1.35] {angle = B--O--T};
+
+  % Block and rope
+  \begin{scope}[shift={(O)}, rotate=30]
+    \draw[thick, fill=gray!28] (1.6, 0) rectangle (2.5, 0.55);
+    \node at (2.05, 0.275) {$m$};
+    \draw[rope] (2.5, 0.275) -- (4.62, 0.275);
+  \end{scope}
+
+  % Acceleration arrow
+  \draw[acc] (4.7, 1.1) -- (5.7, 1.1) node[above] {$a$};
+\end{tikzpicture}

@@ -1,0 +1,20 @@
+\begin{tikzpicture}[scale=0.9]
+  % Track DE
+  \draw[thick] (-0.5,2.5) -- (5.5,2.5);
+  \fill[wall] (-0.5,2.5) rectangle (5.5,2.75);
+  \node[above] at (0.0,2.75) {$D$};
+  \node[above] at (5.0,2.75) {$E$};
+  % Isosceles right triangle prism ABC
+  \coordinate (A) at (1.5,2.5);
+  \coordinate (B) at (4.1,2.5);
+  \coordinate (C) at (2.8,1.2);
+  \draw[thick, fill=gray!20] (A) -- (B) -- (C) -- cycle;
+  \node[below left] at (A) {$A$};
+  \node[below right] at (B) {$B$};
+  \node[below] at (C) {$C$};
+  % Ball m moving perpendicular to DE
+  \draw[thick, fill=gray!40] (2.1,0.2) circle (0.18);
+  \node[right] at (2.3,0.2) {$m$};
+  \draw[vel] (2.1,0.4) -- (2.1,1.4) node[midway, left] {$v_0$};
+  \node at (2.5,-0.5) {(a)};
+\end{tikzpicture}

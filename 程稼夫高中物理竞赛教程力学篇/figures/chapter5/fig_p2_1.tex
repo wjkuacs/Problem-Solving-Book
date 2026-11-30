@@ -1,0 +1,17 @@
+\begin{tikzpicture}[scale=0.9]
+  % Slope curve from A to B
+  \coordinate (A) at (0.5,3.2);
+  \coordinate (B) at (5.8,0.5);
+  \draw[thick] (0,3.4) .. controls (1.2,3.1) and (1.8,1.2) .. (3.0,1.4) .. controls (4.0,1.6) and (4.6,0.5) .. (6.5,0.5);
+  \fill[ground] (0,0) -- (6.5,0) -- (6.5,0.5) .. controls (4.6,0.5) and (4.0,1.6) .. (3.0,1.4) .. controls (1.8,1.2) and (1.2,3.1) .. (0,3.4) -- cycle;
+  % Points A and B
+  \node[dot_node] at (A) {};
+  \node[above right] at (A) {$A$};
+  \node[dot_node] at (B) {};
+  \node[above] at (B) {$B$};
+  % Horizontal displacement S
+  \draw[dashed_line] (A) -- (0.5,0.5);
+  \draw[<->, >=Latex, thin] (0.5,0.2) -- (5.8,0.2) node[midway, fill=white, inner sep=1pt] {$S$};
+  \draw[dashed_line] (B) -- (5.8,0.1);
+  \draw[dashed_line] (0.5,0.5) -- (0.5,0.1);
+\end{tikzpicture}

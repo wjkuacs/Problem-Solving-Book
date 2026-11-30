@@ -1,0 +1,15 @@
+\begin{tikzpicture}[scale=0.9]
+  % Water surface
+  \draw[thick, blue!60!black] (-1.0,0) -- (6.0,0);
+  % Boat hull
+  \draw[thick, fill=gray!20] (1.5,0) -- (4.2,0) -- (4.7,0.6) -- (1.2,0.6) -- cycle;
+  % Mast and sail
+  \draw[thick] (2.8,0.6) -- (2.8,2.9);
+  \draw[very thick] (2.8,0.9) -- (2.8,2.7);
+  % Wind velocity v0
+  \draw[vel] (-0.6,2.2) -- (0.8,2.2) node[midway, above] {$v_0$};
+  \draw[vel] (-0.6,1.6) -- (0.8,1.6);
+  \draw[vel] (-0.6,1.0) -- (0.8,1.0);
+  % Boat velocity V
+  \draw[vec] (4.9,0.5) -- (6.0,0.5) node[right] {$V$};
+\end{tikzpicture}

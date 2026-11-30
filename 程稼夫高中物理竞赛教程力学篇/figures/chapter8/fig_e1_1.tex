@@ -1,0 +1,26 @@
+\begin{tikzpicture}[scale=0.95]
+  % Smooth horizontal ground
+  \fill[ground] (-4.0, -0.3) rectangle (4.0, 0);
+  \draw[thick] (-4.0, 0) -- (4.0, 0);
+
+  % Cart m1
+  \draw[thick, fill=gray!15] (-3.4, 0.25) rectangle (-2.1, 0.95);
+  \node at (-2.75, 0.6) {$m_1$};
+  \draw[thick, fill=gray!50] (-3.15, 0.125) circle (0.125);
+  \draw[thick, fill=gray!50] (-2.35, 0.125) circle (0.125);
+  \draw[vel] (-2.75, 1.15) -- (-1.85, 1.15) node[midway, above] {$v_0$};
+
+  % Buffer spring k1 on m1
+  \draw[spring] (-2.1, 0.6) -- (-1.1, 0.6) node[midway, above=4pt] {$k_1$};
+  \draw[thick] (-1.1, 0.35) -- (-1.1, 0.85);
+
+  % Buffer spring k2 on m2
+  \draw[thick] (0.8, 0.35) -- (0.8, 0.85);
+  \draw[spring] (0.8, 0.6) -- (1.8, 0.6) node[midway, above=4pt] {$k_2$};
+
+  % Cart m2
+  \draw[thick, fill=gray!15] (1.8, 0.25) rectangle (3.1, 0.95);
+  \node at (2.45, 0.6) {$m_2$};
+  \draw[thick, fill=gray!50] (2.05, 0.125) circle (0.125);
+  \draw[thick, fill=gray!50] (2.85, 0.125) circle (0.125);
+\end{tikzpicture}

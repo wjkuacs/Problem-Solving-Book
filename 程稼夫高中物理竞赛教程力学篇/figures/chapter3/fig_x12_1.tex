@@ -1,0 +1,33 @@
+\begin{tikzpicture}
+  % Floor with bump E on the left
+  \fill[ground] (-0.5, -0.3) rectangle (5.2, 0);
+  \draw[thick] (-0.5, 0) -- (5.2, 0);
+  \draw[thick, fill=gray!40] (0.4, 0) rectangle (0.75, 0.35);
+  \node[left] at (0.4, 0.18) {$E$};
+
+  % Wedge D
+  \coordinate (BL) at (0.75, 0);
+  \coordinate (BR) at (4.5, 0);
+  \coordinate (TL) at (0.75, 2.3);
+  \draw[thick, fill=gray!12] (BL) -- (BR) -- (TL) -- cycle;
+  \node at (1.8, 0.65) {$D$};
+  \pic[draw, angle radius=0.6cm, "$\alpha$", angle eccentricity=1.35] {angle = TL--BR--BL};
+
+  % Pulley C at top-left
+  \coordinate (C) at (0.75, 2.48);
+  \draw[thick] (TL) -- (C);
+  \draw[thick, fill=white] (C) circle (0.18);
+  \node[above right=2pt] at (C) {$C$};
+
+  % Block A on incline
+  \begin{scope}[shift={(BR)}, rotate=148.5]
+    \draw[thick, fill=gray!28] (1.6, -0.45) rectangle (2.3, 0);
+    \node at (1.95, -0.225) {$A\,(M)$};
+  \end{scope}
+
+  % Rope from A over C to B
+  \draw[rope] (2.68, 1.38) -- ($(C)+(58:0.18)$);
+  \draw[rope] ($(C)+(-180:0.18)$) -- (0.57, 1.35);
+  \draw[thick, fill=gray!28] (0.3, 0.8) rectangle (0.84, 1.35);
+  \node[left=2pt] at (0.3, 1.08) {$B\,(m)$};
+\end{tikzpicture}

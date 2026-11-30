@@ -1,0 +1,23 @@
+\begin{tikzpicture}[scale=0.9]
+  % Ground
+  \draw[thick] (-0.5,0) -- (6.5,0);
+  \fill[ground] (-0.5,-0.25) rectangle (6.5,0);
+  % Cart M
+  \draw[thick] (0.5,0.35) rectangle (5.6,2.4);
+  \draw[thick] (1.2,0.175) circle (0.175);
+  \draw[thick] (4.9,0.175) circle (0.175);
+  \node at (5.1,2.0) {$M$};
+  % Platform inside cart
+  \draw[thick, fill=gray!15] (0.5,0.35) rectangle (2.6,1.35);
+  % Spring
+  \draw[spring, thick] (0.5,1.55) -- (1.9,1.55);
+  % Ball m
+  \draw[thick, fill=gray!40] (2.15,1.55) circle (0.2);
+  \node[above] at (2.15,1.78) {$m$};
+  % O and A
+  \node[dot_node] at (2.6,0.35) {};
+  \node[above right] at (2.55,0.35) {$O$};
+  \node[dot_node] at (4.6,0.35) {};
+  \node[above] at (4.6,0.35) {$A$};
+  \draw[<->, >=Latex, thin] (2.6,0.65) -- (4.6,0.65) node[midway, above] {$S_1$};
+\end{tikzpicture}

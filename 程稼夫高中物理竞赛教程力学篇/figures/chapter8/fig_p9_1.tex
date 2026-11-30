@@ -1,0 +1,20 @@
+\begin{tikzpicture}[scale=0.95]
+  % Ceiling
+  \fill[wall] (-2.4, 3.0) rectangle (2.4, 3.3);
+  \draw[thick] (-2.4, 3.0) -- (2.4, 3.0);
+
+  % Two parallel ropes of length l
+  \draw[rope] (-1.4, 3.0) -- (-1.4, 0.6) node[midway, left] {$l$};
+  \draw[rope] (1.4, 3.0) -- (1.4, 0.6) node[midway, right] {$l$};
+
+  % Smooth uniform flat plate M
+  \draw[thick, fill=gray!20] (-1.8, 0.4) rectangle (1.8, 0.6);
+  \node[below] at (0, 0.4) {$M$};
+
+  % Small smooth block m at center
+  \draw[thick, fill=gray!50] (-0.25, 0.6) rectangle (0.25, 0.95);
+  \node[above] at (0, 0.95) {$m$};
+
+  % Initial small horizontal velocity v0
+  \draw[vel] (1.8, 0.5) -- (2.7, 0.5) node[right] {$v_0$};
+\end{tikzpicture}

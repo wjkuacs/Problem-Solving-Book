@@ -1,0 +1,24 @@
+\begin{tikzpicture}[scale=0.9]
+  % Smooth horizontal plane
+  \fill[ground] (-4.4, -0.3) rectangle (4.4, 0);
+  \draw[thick] (-4.4, 0) -- (4.4, 0);
+
+  % Left system
+  \draw[thick, fill=gray!15] (-4.0, 0) rectangle (-3.3, 0.65);
+  \node at (-3.65, 0.325) {$m$};
+  \draw[spring] (-3.3, 0.325) -- (-2.0, 0.325) node[midway, above=4pt] {$k$};
+  \draw[thick, fill=gray!15] (-2.0, 0) rectangle (-1.3, 0.65);
+  \node at (-1.65, 0.325) {$m$};
+  \draw[vel] (-2.65, 0.95) -- (-1.85, 0.95) node[midway, above] {$v$};
+
+  % Right system
+  \draw[thick, fill=gray!15] (1.3, 0) rectangle (2.0, 0.65);
+  \node at (1.65, 0.325) {$m$};
+  \draw[spring] (2.0, 0.325) -- (3.3, 0.325) node[midway, above=4pt] {$k$};
+  \draw[thick, fill=gray!15] (3.3, 0) rectangle (4.0, 0.65);
+  \node at (3.65, 0.325) {$m$};
+  \draw[vel] (2.65, 0.95) -- (1.85, 0.95) node[midway, above] {$v$};
+
+  % Distance L
+  \draw[<->, >=Latex, thin] (-1.3, 0.325) -- (1.3, 0.325) node[midway, above] {$L$};
+\end{tikzpicture}

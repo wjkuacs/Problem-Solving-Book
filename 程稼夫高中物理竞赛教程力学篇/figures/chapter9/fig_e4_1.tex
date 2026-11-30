@@ -1,0 +1,27 @@
+\begin{tikzpicture}[scale=1]
+  % Earth cross-section: outer radius R=2.3, inner core radius Rc=1.25
+  \coordinate (O) at (0,0);
+  \fill[gray!18] (O) circle (1.25);
+  \draw[thick] (O) circle (2.3);
+  \draw[thick] (O) circle (1.25);
+
+  \node[dot_node, label=below:{$O$}] at (O) {};
+  \draw[->] (O) -- (-140:2.3) node[midway, above left, inner sep=1pt] {$R$};
+  \draw[->] (O) -- (-45:1.25) node[midway, right, inner sep=1pt] {$R_{\mathrm{C}}$};
+
+  % Earthquake E and seismograph X on surface
+  \coordinate (E) at (130:2.3);
+  \coordinate (X) at (30:2.3);
+  \node[dot_node, label=above left:{$E$}] at (E) {};
+  \node[dot_node, label=above right:{$X$}] at (X) {};
+
+  % Radii OE and OX
+  \draw[dashed_line] (O) -- (E);
+  \draw[dashed_line] (O) -- (X);
+
+  % Straight mantle ray EX
+  \draw[thick, blue!75!black] (E) -- (X);
+
+  % Angle 2*theta
+  \pic[draw, angle radius=6mm, "$2\theta$" {font=\footnotesize, shift={(0,0.22)}}] {angle=X--O--E};
+\end{tikzpicture}

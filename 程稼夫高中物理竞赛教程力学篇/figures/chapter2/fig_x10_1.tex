@@ -1,0 +1,29 @@
+\begin{tikzpicture}[scale=0.9]
+  % Circle of radius R
+  \def\R{1.8}
+  \draw[dashed_line] (0,0) circle (\R);
+  \node[dot_node] at (0,0) {};
+
+  % 5 evenly spaced vertices A, B, C, D, E
+  \coordinate (A) at (90:\R);
+  \coordinate (B) at (18:\R);
+  \coordinate (C) at (-54:\R);
+  \coordinate (D) at (-126:\R);
+  \coordinate (E) at (162:\R);
+
+  % Star chords: A->C, B->D, C->E, D->A, E->B
+  \draw[thin] (A) -- (C) -- (E) -- (B) -- (D) -- cycle;
+
+  % Velocity vectors along star chords
+  \draw[vel] (A) -- ($(A)!0.38!(C)$) node[midway, right, font=\footnotesize] {$\vec{v}$};
+  \draw[vel] (B) -- ($(B)!0.38!(D)$);
+  \draw[vel] (C) -- ($(C)!0.38!(E)$);
+  \draw[vel] (D) -- ($(D)!0.38!(A)$);
+  \draw[vel] (E) -- ($(E)!0.38!(B)$);
+
+  \node[dot_node, label=above:$A$] at (A) {};
+  \node[dot_node, label=right:$B$] at (B) {};
+  \node[dot_node, label=below right:$C$] at (C) {};
+  \node[dot_node, label=below left:$D$] at (D) {};
+  \node[dot_node, label=left:$E$] at (E) {};
+\end{tikzpicture}

@@ -1,0 +1,17 @@
+\begin{tikzpicture}[scale=0.9]
+  % Right triangle ABC: A top-left, B bottom-left, C bottom-right
+  \coordinate (A) at (0,2.6);
+  \coordinate (B) at (0,0);
+  \coordinate (C) at (3.6,0);
+
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+  \draw[thin] (0,0.22) -- (0.22,0.22) -- (0.22,0);
+
+  % Staircase dashed path inside triangle
+  \draw[dashed_line, thick, blue!70!black] (A) -- (0,1.73) -- (1.2,1.73) -- (1.2,0.87) -- (2.4,0.87) -- (2.4,0) -- (C);
+
+  % Labels
+  \node[dot_node, label=above left:$A$] at (A) {};
+  \node[below left] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+\end{tikzpicture}

@@ -1,0 +1,33 @@
+\begin{tikzpicture}[scale=0.9]
+  \def\ang{30}
+  \def\L{4.8}
+  \coordinate (O_base) at (0,0);
+  \coordinate (Top) at ({\L*cos(\ang)}, {\L*sin(\ang)});
+  \coordinate (Base) at ({\L*cos(\ang)}, 0);
+
+  % Incline
+  \draw[thick] (O_base) -- (Top) -- (Base) -- cycle;
+  \fill[ground] (-0.3, -0.25) rectangle ({\L*cos(\ang)+0.3}, 0);
+  \draw[thick] (-0.3, 0) -- ({\L*cos(\ang)+0.3}, 0);
+
+  % Angle 30 deg
+  \pic[draw, angle radius=0.65cm, "$30^\circ$", angle eccentricity=1.4] {angle=Base--O_base--Top};
+
+  % Fixed stop at top of incline
+  \begin{scope}[shift={(Top)}, rotate=\ang]
+    \draw[very thick] (0, 0) -- (0, 0.7);
+  \end{scope}
+
+  % Spring k from top down to block M at O
+  \coordinate (Mpos) at ({2.5*cos(\ang)}, {2.5*sin(\ang)});
+  \coordinate (SpringTop) at ($(Top)+({-0.25*sin(\ang)}, {0.25*cos(\ang)})$);
+  \coordinate (SpringBot) at ($(Mpos)+({-0.25*sin(\ang)}, {0.25*cos(\ang)})$);
+  \draw[spring] (SpringTop) -- (SpringBot) node[midway, above left=2pt] {$k$};
+
+  % Block M at O
+  \begin{scope}[shift={(Mpos)}, rotate=\ang]
+    \draw[thick, fill=gray!20] (-0.8, 0) rectangle (0, 0.55);
+    \node at (-0.4, 0.275) {$M$};
+  \end{scope}
+  \node[below right] at (Mpos) {$O$};
+\end{tikzpicture}

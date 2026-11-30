@@ -1,0 +1,15 @@
+\begin{tikzpicture}[scale=0.9]
+  % Ceiling
+  \draw[thick] (-1.5,3.5) -- (2.5,3.5);
+  \fill[wall] (-1.5,3.5) rectangle (2.5,3.75);
+  % String
+  \draw[rope] (0.5,3.5) -- (0.5,1.0);
+  \node[right] at (0.5,2.3) {$l$};
+  % Sandbag M
+  \draw[thick, fill=gray!25, rounded corners=4pt] (0.1,0.3) rectangle (0.9,1.0);
+  \node at (0.5,0.65) {$M$};
+  % Bullet m
+  \draw[thick, fill=black] (-1.8,0.65) ellipse (0.15 and 0.06);
+  \node[above] at (-1.8,0.75) {$m$};
+  \draw[vel] (-1.5,0.65) -- (-0.4,0.65) node[midway, above] {$v_0$};
+\end{tikzpicture}

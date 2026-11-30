@@ -1,0 +1,19 @@
+\begin{tikzpicture}[>=Latex]
+  % Outer infinite walls and double well
+  \draw[thick] (0, 3.0) -- (0, 0.6) -- (1.8, 0.6) -- (1.8, 2.7) -- (4.2, 2.7) -- (4.2, 0.6) -- (6.0, 0.6) -- (6.0, 3.0);
+
+  % Dimension ticks below
+  \draw (0, 0.6) -- (0, 0.05);
+  \draw (1.8, 0.6) -- (1.8, 0.05);
+  \draw (4.2, 0.6) -- (4.2, 0.05);
+  \draw (6.0, 0.6) -- (6.0, 0.05);
+
+  % Horizontal dimension arrows for L, a, L
+  \draw[<->] (0, 0.25) -- (1.8, 0.25) node[midway, below] {$L$};
+  \draw[<->] (1.8, 0.25) -- (4.2, 0.25) node[midway, below] {$a$};
+  \draw[<->] (4.2, 0.25) -- (6.0, 0.25) node[midway, below] {$L$};
+
+  % Vertical dimension arrow for V
+  \draw[dashed] (2.6, 0.6) -- (3.4, 0.6);
+  \draw[<->] (3.0, 0.6) -- (3.0, 2.7) node[midway, fill=white, inner sep=2pt] {$V$};
+\end{tikzpicture}

@@ -1,0 +1,29 @@
+\begin{tikzpicture}
+  % Vertical axis MN
+  \draw[dashed_line, thick] (0, -0.8) node[below, black] {$N$} -- (0, 2.2) node[above, black] {$M$};
+
+  % Rotation arrow omega
+  \draw[->, thin] (-0.45, 1.65) arc[start angle=180, end angle=360, x radius=0.45, y radius=0.14];
+  \node[right=1pt] at (0.45, 1.65) {$\omega$};
+
+  % Horizontal rod OA
+  \draw[thick] (0, 0.5) -- (6.0, 0.5) node[right] {$A$};
+  \node[dot_node] at (0, 0.5) {};
+  \node[left=2pt] at (0, 0.5) {$O$};
+
+  % Spring 1
+  \draw[spring, thick] (0, 0.5) -- (1.8, 0.5);
+  \node[above=5pt] at (0.9, 0.5) {$k$};
+
+  % Mass m1
+  \draw[thick, fill=gray!20] (1.8, 0.25) rectangle (2.4, 0.75);
+  \node[below=2pt] at (2.1, 0.25) {$m_1$};
+
+  % Spring 2
+  \draw[spring, thick] (2.4, 0.5) -- (4.2, 0.5);
+  \node[above=5pt] at (3.3, 0.5) {$k$};
+
+  % Mass m2
+  \draw[thick, fill=gray!20] (4.2, 0.25) rectangle (4.8, 0.75);
+  \node[below=2pt] at (4.5, 0.25) {$m_2$};
+\end{tikzpicture}

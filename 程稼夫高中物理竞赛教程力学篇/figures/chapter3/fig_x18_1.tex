@@ -1,0 +1,31 @@
+\begin{tikzpicture}
+  % Ceiling
+  \fill[wall] (-1.2, 4.4) rectangle (1.2, 4.65);
+  \draw[thick] (-1.2, 4.4) -- (1.2, 4.4);
+
+  % Pulley P
+  \coordinate (P) at (0, 3.85);
+  \draw[thick] (0, 4.4) -- (P);
+  \draw[thick, fill=white] (P) circle (0.35);
+  \node[right=4pt] at (0.35, 3.85) {$P$};
+
+  % Rope C
+  \draw[rope] (-0.35, 3.85) -- (-0.35, 2.65);
+  \draw[rope] (0.35, 3.85) -- (0.35, 1.85);
+  \node[above right=2pt] at (0.25, 4.1) {$C$};
+
+  % Left mass M + ring weight m
+  \draw[thick, fill=gray!20] (-0.62, 2.15) rectangle (-0.08, 2.65);
+  \node at (-0.35, 2.4) {$M$};
+  \draw[thick, fill=gray!45] (-0.68, 2.65) rectangle (-0.02, 2.8);
+  \node[left=2pt] at (-0.68, 2.72) {$m$};
+
+  % Right mass M
+  \draw[thick, fill=gray!20] (0.08, 1.35) rectangle (0.62, 1.85);
+  \node at (0.35, 1.6) {$M$};
+
+  % Ring stand at distance h below
+  \draw[thick] (-1.1, 1.0) -- (-0.52, 1.0);
+  \draw[thick] (-0.18, 1.0) -- (0.0, 1.0);
+  \draw[<->, thin] (-0.85, 1.0) -- (-0.85, 2.15) node[midway, left] {$h$};
+\end{tikzpicture}

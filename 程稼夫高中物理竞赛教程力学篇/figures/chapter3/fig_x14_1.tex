@@ -1,0 +1,34 @@
+\begin{tikzpicture}
+  % Ground
+  \fill[ground] (-3.2, -0.3) rectangle (3.4, 0);
+  \draw[thick] (-3.2, 0) -- (3.4, 0);
+
+  % Double wedge m
+  \coordinate (L) at (-2.7, 0);
+  \coordinate (R) at (2.9, 0);
+  \coordinate (T) at (-0.3, 2.1);
+  \draw[thick, fill=gray!12] (L) -- (R) -- (T) -- cycle;
+  \node at (-0.2, 0.7) {$m$};
+  \pic[draw, angle radius=0.55cm, "$\alpha_1$", angle eccentricity=1.4] {angle = R--L--T};
+  \pic[draw, angle radius=0.6cm, "$\alpha_2$", angle eccentricity=1.4] {angle = T--R--L};
+
+  % Small pulley at top
+  \coordinate (P) at (-0.3, 2.25);
+  \draw[thick, fill=white] (P) circle (0.15);
+
+  % Mass m1 on left incline
+  \begin{scope}[shift={(L)}, rotate=41.19]
+    \draw[thick, fill=gray!28] (1.1, 0) rectangle (1.8, 0.42);
+    \node at (1.45, 0.21) {$m_1$};
+  \end{scope}
+
+  % Mass m2 on right incline
+  \begin{scope}[shift={(R)}, rotate=146.65]
+    \draw[thick, fill=gray!28] (1.3, -0.42) rectangle (2.0, 0);
+    \node at (1.65, -0.21) {$m_2$};
+  \end{scope}
+
+  % Rope over pulley
+  \draw[rope] (-1.5, 1.32) -- ($(P)+(131:0.15)$);
+  \draw[rope] (1.38, 1.24) -- ($(P)+(56:0.15)$);
+\end{tikzpicture}

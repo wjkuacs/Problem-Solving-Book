@@ -1,0 +1,15 @@
+\begin{tikzpicture}[scale=0.9]
+  % Ground
+  \draw[thick] (-0.5,0) -- (6.5,0);
+  \fill[ground] (-0.5,-0.25) rectangle (6.5,0);
+  % Frame M (C-shaped open to left)
+  \draw[thick, fill=gray!20] (2.0,0) -- (5.5,0) -- (5.5,1.8) -- (2.0,1.8) -- (2.0,1.5) -- (5.1,1.5) -- (5.1,0.3) -- (2.0,0.3) -- cycle;
+  \node at (3.7,1.65) {$M$};
+  % Spring fixed to right inner wall
+  \draw[spring, thick] (5.1,0.9) -- (3.2,0.9);
+  \node[above] at (4.15,1.05) {$k$};
+  % Block m moving right
+  \draw[thick, fill=gray!40] (0.6,0.3) rectangle (1.3,0.9);
+  \node at (0.95,0.6) {$m$};
+  \draw[vel] (1.3,0.6) -- (2.4,0.6) node[above] {$v_0$};
+\end{tikzpicture}

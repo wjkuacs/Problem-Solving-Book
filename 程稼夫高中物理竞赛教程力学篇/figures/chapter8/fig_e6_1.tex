@@ -1,0 +1,26 @@
+\begin{tikzpicture}[scale=0.9]
+  % Ground
+  \fill[ground] (-2.2, -0.3) rectangle (2.2, 0);
+  \draw[thick] (-2.2, 0) -- (2.2, 0);
+
+  % Box M at height h above ground
+  \draw[thick] (-1.0, 1.2) rectangle (1.0, 3.8);
+  \draw[thick] (-0.88, 1.32) rectangle (0.88, 3.68);
+  \node[right] at (1.05, 2.5) {$M$};
+
+  % Spring inside box
+  \draw[spring] (0, 3.68) -- (0, 2.2) node[midway, right=4pt] {$k,\,l_0$};
+
+  % Ball m
+  \draw[thick, fill=gray!45] (0, 2.02) circle (0.18);
+  \node[right=4pt] at (0.1, 2.02) {$m$};
+
+  % Inner height l
+  \draw[<->, >=Latex, thin] (-1.35, 1.32) -- (-1.35, 3.68) node[midway, left] {$l$};
+  \draw[dashed_line] (-0.88, 1.32) -- (-1.45, 1.32);
+  \draw[dashed_line] (-0.88, 3.68) -- (-1.45, 3.68);
+
+  % Height h above ground
+  \draw[<->, >=Latex, thin] (-1.35, 0) -- (-1.35, 1.2) node[midway, left] {$h$};
+  \draw[dashed_line] (-1.0, 1.2) -- (-1.45, 1.2);
+\end{tikzpicture}

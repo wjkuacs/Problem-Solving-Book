@@ -1,0 +1,17 @@
+\begin{tikzpicture}
+  % Axes
+  \draw[axis] (-0.6, 0) -- (3.6, 0) node[right] {$x$};
+  \draw[axis] (0, -0.4) -- (0, 3.6) node[above] {$y$};
+  \node[below left] at (0, 0) {$O$};
+
+  % Parabolic wire y = x^2 / k
+  \draw[very thick, domain=0:2.6, smooth, samples=40] plot (\x, {0.42*\x*\x});
+  \node[right] at (2.6, 2.84) {$y = \frac{x^2}{k}$};
+
+  % Slider bead on wire
+  \draw[thick, fill=gray!35] (1.65, {0.42*1.65*1.65}) circle (0.14);
+
+  % Rotation arrow around y-axis
+  \draw[->, thin] (-0.35, 3.15) arc[start angle=180, end angle=360, x radius=0.35, y radius=0.1];
+  \node[right] at (0.35, 3.15) {$\omega$};
+\end{tikzpicture}

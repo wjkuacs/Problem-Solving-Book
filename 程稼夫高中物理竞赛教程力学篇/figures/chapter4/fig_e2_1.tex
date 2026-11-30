@@ -1,0 +1,21 @@
+\begin{tikzpicture}[scale=1]
+  % Rhombus ABCD with angle BAD = 2*alpha (alpha = 28 deg < 45 deg)
+  \coordinate (C) at (-2.2, 0);
+  \coordinate (A) at (2.2, 0);
+  \coordinate (B) at (0, 1.17);
+  \coordinate (D) at (0, -1.17);
+
+  \draw[rope] (A) -- (B) -- (C) -- (D) -- cycle;
+  \draw[dashed_line] (C) -- (A);
+
+  \foreach \p/\lbl/\pos in {A/A/below right, B/B/above, C/C/left, D/D/below} {
+    \node[dot_node, label=\pos:{$\lbl$}] at (\p) {};
+  }
+
+  % Velocity V at A along CA direction
+  \draw[vel] (A) -- (3.4, 0) node[right] {$V$};
+
+  % Angle alpha
+  \pic[draw, angle radius=6mm, "$\alpha$" {font=\footnotesize, shift={(-0.15,0.08)}}] {angle=B--A--C};
+  \pic[draw, angle radius=6mm, "$\alpha$" {font=\footnotesize, shift={(-0.15,-0.08)}}] {angle=C--A--D};
+\end{tikzpicture}

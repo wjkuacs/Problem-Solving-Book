@@ -1,0 +1,23 @@
+\begin{tikzpicture}[scale=0.95]
+  \def\R{1.8}
+  % Vertical smooth circular ring
+  \draw[thick] (0,0) circle (\R);
+  \node[dot_node, label=below left:$O$] (O) at (0,0) {};
+
+  % Highest point A
+  \coordinate (A) at (0, \R);
+  \node[dot_node, label=above:$A$] at (A) {};
+
+  % Point B at distance R from A (angle 30 deg from +x axis)
+  \coordinate (B) at ({\R*cos(30)}, {\R*sin(30)});
+  \draw[dashed_line] (O) -- (A);
+  \draw[dashed_line] (O) -- (B) node[midway, below right=-2pt] {$R$};
+
+  % Spring from A to B
+  \draw[spring] (A) -- (B) node[midway, above right=2pt] {$k$};
+
+  % Ball m at B
+  \draw[fill=gray!60, thick] (B) circle (0.14);
+  \node[right=4pt] at (B) {$m$};
+  \node[above right=2pt] at (B) {$B$};
+\end{tikzpicture}

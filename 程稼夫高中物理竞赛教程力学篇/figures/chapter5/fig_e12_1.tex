@@ -1,0 +1,20 @@
+\begin{tikzpicture}[scale=1.0]
+  % Circular ring of radius R and mass M
+  \def\R{1.6}
+  \draw[thick] (0,0) circle (\R);
+  \draw[thick] (0,0) circle (\R-0.14);
+  \node[dot_node, label=below left:{$O$}] at (0,0) {};
+  \node[above left=2pt] at (135:\R) {$M, R$};
+
+  % Vertical diameter (dashed)
+  \draw[dashed_line] (0,-\R-0.2) -- (0,\R+0.2);
+
+  % Two balls of mass m at top and bottom of vertical diameter
+  \fill[gray!50, draw=black, thick] (0,\R-0.25) circle (0.11);
+  \node[below right=1pt] at (0,\R-0.25) {$m$};
+  \fill[gray!50, draw=black, thick] (0,-\R+0.25) circle (0.11);
+  \node[above right=1pt] at (0,-\R+0.25) {$m$};
+
+  % Horizontal force F to the right through center
+  \draw[force] (\R,0) -- (\R+1.2,0) node[right] {$\pmb{F}$};
+\end{tikzpicture}

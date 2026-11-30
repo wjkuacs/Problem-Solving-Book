@@ -1,0 +1,46 @@
+\begin{tikzpicture}[>=Latex]
+  % (a) Circle of radius R with particle
+  \begin{scope}[shift={(0, 0)}]
+    \draw[thick] (0, 0) circle (0.65);
+    \fill (45:0.65) circle (2.2pt);
+    \draw[->] (0, 0) -- (-45:0.65);
+    \node at (-0.05, 0.15) {$R$};
+    \node[font=\footnotesize] at (0, -1.25) {(a)};
+  \end{scope}
+
+  % (b) Circle in uniform magnetic field B
+  \begin{scope}[shift={(2.7, 0)}]
+    \foreach \d in {-0.65, -0.32, 0, 0.32, 0.65} {
+      \draw[->] (-0.85+\d*0.5, -0.75-\d*0.5) -- (0.85+\d*0.5, 0.75-\d*0.5);
+    }
+    \draw[thick] (0, 0) circle (0.52);
+    \fill (75:0.52) circle (2.2pt);
+    \node[left] at (-0.75, -0.15) {$\vec{B}$};
+    \node[font=\footnotesize] at (0, -1.25) {(b)};
+  \end{scope}
+
+  % (c) Circle enclosing solenoid of diameter/width b
+  \begin{scope}[shift={(5.7, 0)}]
+    \foreach \d in {-0.12, 0, 0.12} {
+      \draw[->] (-0.85+\d*0.6, -0.65-\d*0.6) -- (0.85+\d*0.6, 0.65-\d*0.6);
+    }
+    \draw[thick] (0, 0) circle (0.52);
+    \fill (75:0.52) circle (2.2pt);
+    % Solenoid width b indicator on bottom-left
+    \draw (-0.98, -0.45) -- (-0.80, -0.68);
+    \draw (-0.78, -0.70) -- (-0.60, -0.93);
+    \draw[->] (-1.15, -0.23) -- (-0.91, -0.54);
+    \draw[->] (-0.53, -1.03) -- (-0.77, -0.72);
+    \node[left] at (-1.02, -0.65) {$b$};
+    \node[font=\footnotesize] at (0, -1.25) {(c)};
+  \end{scope}
+
+  % (d) Circle with strong electric field F
+  \begin{scope}[shift={(8.4, 0)}]
+    \draw[thick] (0, 0) circle (0.52);
+    \fill (-60:0.52) circle (2.2pt);
+    \draw[->, thick] (-1.05, 0.45) -- (-0.45, -0.55);
+    \node[left] at (-0.9, 0.05) {$F$};
+    \node[font=\footnotesize] at (0, -1.25) {(d)};
+  \end{scope}
+\end{tikzpicture}

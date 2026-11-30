@@ -1,0 +1,27 @@
+\begin{tikzpicture}[scale=1.0]
+  % Fixed hinges A and B on same horizontal line, distance 2l = 3.6
+  \def\l{1.8}
+  \coordinate (A) at (-\l, 0);
+  \coordinate (B) at (\l, 0);
+  \coordinate (C) at (-0.5*\l, -0.866*\l);
+  \coordinate (D) at (0.5*\l, -0.866*\l);
+
+  % Ceiling supports at A and B
+  \draw[ground] (-\l-0.4, 0) rectangle (-\l+0.4, 0.2);
+  \draw[thick] (-\l-0.4, 0) -- (-\l+0.4, 0);
+  \draw[ground] (\l-0.4, 0) rectangle (\l+0.4, 0.2);
+  \draw[thick] (\l-0.4, 0) -- (\l+0.4, 0);
+
+  % Three light rods AC, CD, DB
+  \draw[very thick] (A) -- (C) -- (D) -- (B);
+
+  % Hanging mass m at C
+  \draw[rope] (C) -- ++(0, -0.55);
+  \draw[thick, fill=gray!25] ($(C)+(-0.28,-1.05)$) rectangle ($(C)+(0.28,-0.55)$);
+  \node at ($(C)+(0,-0.8)$) {$m$};
+
+  % Joints
+  \foreach \p/\pos in {A/below left, B/below right, C/left, D/right} {
+    \node[dot_node, label=\pos:$\p$] at (\p) {};
+  }
+\end{tikzpicture}

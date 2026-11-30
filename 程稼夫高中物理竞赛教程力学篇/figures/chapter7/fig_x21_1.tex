@@ -1,0 +1,22 @@
+\begin{tikzpicture}[scale=1.0]
+  % Wall and floor
+  \draw[wall] (-0.25, 0) rectangle (0, 3.0);
+  \draw[ground] (-0.25, -0.25) rectangle (3.2, 0);
+  \draw[thick] (0, 3.0) -- (0, 0) -- (3.2, 0);
+
+  % Ladder of length 2l leaning against wall at angle varphi
+  \coordinate (B) at (2.2, 0);
+  \coordinate (T) at (0, 2.5);
+  \draw[very thick, brown!60!black] (B) -- (T);
+
+  % Angle varphi
+  \draw (1.45, 0) arc (180:131.3:0.75);
+  \node at (1.22, 0.28) {$\varphi$};
+
+  % Person P1 at distance h from bottom
+  \coordinate (M) at ($(B)!0.38!(T)$);
+  \node[circle, fill=blue!70!black, inner sep=3pt, label=above right:$P_1$] at (M) {};
+
+  % Dimension h along ladder
+  \draw[<->, >=Latex, thin] ($(B)+(-0.22,-0.19)$) -- ($(M)+(-0.22,-0.19)$) node[midway, below left] {$h$};
+\end{tikzpicture}

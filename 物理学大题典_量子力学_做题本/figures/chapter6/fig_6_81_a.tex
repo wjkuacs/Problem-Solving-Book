@@ -1,0 +1,7 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % Harmonic oscillator V(x) centered at O
+  \draw[->] (-2.2,0) -- (2.2,0) node[below] {$x$};
+  \draw[->] (0,-0.5) -- (0,2.8) node[above] {$V(x)$};
+  \draw[very thick, domain=-1.35:1.35, samples=50, smooth] plot (\x, {1.2*\x*\x});
+  \node[below right] at (0,0) {$O$};
+\end{tikzpicture}

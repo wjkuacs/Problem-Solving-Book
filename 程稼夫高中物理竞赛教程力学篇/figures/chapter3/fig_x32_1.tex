@@ -1,0 +1,16 @@
+\begin{tikzpicture}
+  % Belt 1 (moving up)
+  \fill[gray!10] (-0.8, -1.8) rectangle (0.8, 0);
+  \draw[thick] (-0.8, -1.8) -- (-0.8, 0);
+  \draw[thick] (0.8, -1.8) -- (0.8, 0);
+  \draw[vel] (0, -1.4) -- (0, -0.4) node[midway, right] {$v_1$};
+
+  % Belt 2 (moving right, width l)
+  \fill[gray!15] (-1.5, 0) rectangle (4.2, 1.8);
+  \draw[thick] (-1.5, 0) -- (4.2, 0);
+  \draw[thick] (-1.5, 1.8) -- (4.2, 1.8);
+  \draw[vel] (1.8, 0.9) -- (3.2, 0.9) node[above] {$v_2$};
+
+  % Width l of belt 2
+  \draw[<->, thin] (4.45, 0) -- (4.45, 1.8) node[midway, right] {$l$};
+\end{tikzpicture}

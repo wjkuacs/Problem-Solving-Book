@@ -1,0 +1,14 @@
+\begin{tikzpicture}[scale=0.85]
+  % Ground
+  \draw[thick] (-2.6,0) -- (2.6,0);
+  \fill[ground] (-2.6,-0.25) rectangle (2.6,0);
+  % Semicircular trough M
+  \draw[thick, fill=gray!15] (-2.0,1.8) -- (-1.6,1.8) arc (180:360:1.6) -- (2.0,1.8) -- (2.0,0) -- (-2.0,0) -- cycle;
+  \node at (0,0.12) {$M$};
+  % Radius R
+  \draw[dashed_line] (0,1.8) -- (1.6,1.8);
+  \draw[thin, ->] (0,1.8) -- ++(-45:1.6) node[midway, below left, inner sep=1pt] {$R$};
+  % Small ball m at left rim
+  \draw[thick, fill=gray!45] (-1.45,1.8) circle (0.14);
+  \node[above] at (-1.45,1.98) {$m$};
+\end{tikzpicture}

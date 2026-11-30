@@ -1,0 +1,23 @@
+\begin{tikzpicture}
+  % Ground
+  \fill[ground] (-1.5, -0.3) rectangle (1.5, 0);
+  \draw[thick] (-1.5, 0) -- (1.5, 0);
+
+  % Thin rod AB
+  \draw[thick] (0, 0) -- (0, 4.4);
+  \node[below right] at (0, 0) {$B$};
+  \node[above] at (0, 4.4) {$A$};
+
+  % Cylinder of length l at height h
+  \draw[thick, fill=gray!15] (-0.35, 1.4) rectangle (0.35, 3.6);
+  % Re-draw rod inside dashed or thin
+  \draw[dashed_line] (0, 1.4) -- (0, 3.6);
+
+  % Ring at top end of cylinder
+  \draw[ultra thick, red!75!black] (-0.42, 3.55) -- (0.42, 3.55);
+  \node[right] at (0.45, 3.55) {$m$};
+
+  % Dimensions l and h
+  \draw[<->, thin] (-0.75, 1.4) -- (-0.75, 3.6) node[midway, left] {$l$};
+  \draw[<->, thin] (-0.75, 0) -- (-0.75, 1.4) node[midway, left] {$h$};
+\end{tikzpicture}

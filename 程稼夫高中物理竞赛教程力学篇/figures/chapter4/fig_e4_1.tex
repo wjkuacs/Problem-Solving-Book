@@ -1,0 +1,21 @@
+\begin{tikzpicture}[scale=1]
+  % Curved river bend (radius R) and dam on outer bank
+  \coordinate (O) at (0,0);
+  \node[dot_node, label=below left:{$O$}] at (O) {};
+
+  % River channel (inner radius 2.0, outer radius 3.0)
+  \fill[blue!10] (20:2.0) arc (20:80:2.0) -- (80:3.0) arc (80:20:3.0) -- cycle;
+  \draw[thick] (20:2.0) arc (20:80:2.0);
+  \draw[thick] (20:3.0) arc (20:80:3.0);
+
+  % Outer dam wall
+  \draw[line width=3pt, gray!70!black] (20:3.05) arc (20:80:3.05);
+  \node[above right] at (50:3.1) {堤坝};
+
+  % Radius R
+  \draw[dashed_line] (O) -- (50:2.5);
+  \draw[->] (O) -- (35:2.5) node[midway, below right] {$R$};
+
+  % Water flow velocity v
+  \draw[vel] (65:2.5) arc (65:40:2.5) node[midway, below left] {$v$};
+\end{tikzpicture}

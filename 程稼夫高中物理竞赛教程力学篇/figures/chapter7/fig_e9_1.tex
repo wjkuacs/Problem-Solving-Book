@@ -1,0 +1,23 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\R{1.45}
+  \coordinate (O) at (0, 0);
+
+  % Cylinder cross-section
+  \draw[thick, fill=gray!12] (O) circle (\R);
+  \node[dot_node, label=below:$O$] at (O) {};
+
+  % String of length pi*R/2 (90 deg arc) from 135 deg to 45 deg
+  \draw[very thick, blue!70!black] (135:\R) arc (135:45:\R);
+
+  % Masses m2 (left) and m1 (right)
+  \node[circle, fill=gray!40!black, inner sep=3pt, label=above left:$m_2$] at (135:\R) {};
+  \node[circle, fill=gray!40!black, inner sep=4pt, label=above right:$m_1$] at (45:\R) {};
+
+  % Radius R
+  \draw[dashed_line] (O) -- (135:\R);
+  \draw[dashed_line] (O) -- (45:\R);
+  \draw[->, >=Latex, thin] (O) -- (-45:\R) node[midway, above right] {$R$};
+
+  % Rotation arrow (clockwise)
+  \draw[->, >=Latex, thick] (-0.55, 0.15) arc (165:15:0.55);
+\end{tikzpicture}

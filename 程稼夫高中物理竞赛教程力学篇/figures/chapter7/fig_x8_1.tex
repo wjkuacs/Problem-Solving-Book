@@ -1,0 +1,17 @@
+\begin{tikzpicture}[scale=1.0]
+  % Two movable thin circular rods A and B
+  \coordinate (A) at (-1.8, 0);
+  \coordinate (B) at (1.8, 0);
+  \draw[thick, fill=gray!30] (A) circle (0.14);
+  \draw[thick, fill=gray!30] (B) circle (0.14);
+  \node[below=4pt] at (A) {$A$};
+  \node[below=4pt] at (B) {$B$};
+
+  % Horizontal wooden rod of length l resting on A and B
+  \draw[thick, fill=brown!25] (-2.2, 0.14) rectangle (2.2, 0.38);
+  \draw[<->, >=Latex, thin] (-2.2, 0.6) -- (2.2, 0.6) node[midway, above] {$l$};
+
+  % Arrows showing A and B moving inward
+  \draw[vel] (-1.4, -0.25) -- (-0.8, -0.25);
+  \draw[vel] (1.4, -0.25) -- (0.8, -0.25);
+\end{tikzpicture}

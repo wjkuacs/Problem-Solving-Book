@@ -1,0 +1,27 @@
+\begin{tikzpicture}[scale=1.0]
+  % Inclined plane (theta = 30 deg)
+  \def\ang{30}
+  \coordinate (O) at (0, 0);
+  \coordinate (Top) at (\ang:5.0);
+  \coordinate (Base) at ({5.0*cos(\ang)}, 0);
+
+  \fill[ground] (O) -- (Top) -- (Base) -- cycle;
+  \draw[thick] (O) -- (Base);
+  \draw[thick] (O) -- (Top);
+  \draw[thin] (Top) -- (Base);
+
+  % Angle theta
+  \pic[draw, angle radius=0.75cm, angle eccentricity=1.35, "$\theta$"] {angle = Base--O--Top};
+
+  % Cylinder on the incline
+  \def\R{0.65}
+  \coordinate (C) at ($(\ang:2.8) + (\ang+90:\R)$);
+  \draw[thick, fill=gray!15] (C) circle (\R);
+  \node[dot_node] at (C) {};
+
+  % Radius R
+  \draw[thin] (C) -- node[above right, inner sep=1pt] {$R$} ($(C)+(\ang+35:\R)$);
+
+  % Acceleration a down the incline
+  \draw[acc] ($(C)+(\ang+90:\R+0.25)$) -- ++(\ang+180:1.1) node[above left] {$a$};
+\end{tikzpicture}

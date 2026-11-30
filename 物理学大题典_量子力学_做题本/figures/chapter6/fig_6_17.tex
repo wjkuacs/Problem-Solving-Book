@@ -1,0 +1,13 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  \coordinate (P) at (2.5,3.5);
+  \coordinate (V) at (2.5,0);
+  \coordinate (M) at (0.8,0.8);
+  % Vertical dashed line
+  \draw[dashed] (2.5,4.1) -- (V);
+  % String and bob
+  \draw (P) -- (M) node[midway, above left] {$l$};
+  \filldraw[fill=white, draw=black, thick] (M) circle (0.24) node[above left=4pt] {$m$};
+  \node[above right] at (P) {$P$};
+  % Angle theta
+  \pic[draw, angle radius=0.65cm, angle eccentricity=1.35, "$\theta$"] {angle = M--P--V};
+\end{tikzpicture}

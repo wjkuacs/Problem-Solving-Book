@@ -1,0 +1,18 @@
+\begin{tikzpicture}[scale=0.85]
+  \draw[thick] (-0.5,0) -- (5.5,0);
+  \fill[ground] (-0.5,-0.25) rectangle (5.5,0);
+  % Train car
+  \draw[thick] (0.5,0.35) rectangle (4.5,2.9);
+  \draw[thick] (1.1,0.175) circle (0.175);
+  \draw[thick] (3.9,0.175) circle (0.175);
+  \draw[vel] (4.5,2.3) -- (5.6,2.3) node[right] {$v_0$};
+  % Pendulum inside car
+  \coordinate (O) at (2.5,2.9);
+  \draw[dashed_line] (O) -- (2.5,0.8);
+  \coordinate (B) at ($(O)+(-125:1.8)$);
+  \draw[rope] (O) -- (B) node[midway, left] {$l$};
+  \draw[thick, fill=gray!45] (B) circle (0.15);
+  \node[below] at (B) {$m$};
+  \draw (2.5,2.1) arc (-90:-125:0.8);
+  \node at (2.18,1.9) {$\theta_0$};
+\end{tikzpicture}

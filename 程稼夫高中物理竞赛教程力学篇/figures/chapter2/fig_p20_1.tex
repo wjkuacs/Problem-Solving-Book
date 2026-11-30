@@ -1,0 +1,24 @@
+\begin{tikzpicture}[scale=0.9]
+  % Circular tabletop of radius R
+  \def\R{2.3}
+  \draw[thick] (0,0) circle (\R);
+  \draw[dashed_line] (0,0) -- (150:\R) node[midway, above right=-2pt, black, font=\small] {$R$};
+
+  % Smooth convex closed curve C around O
+  \fill[gray!25] plot[smooth cycle, tension=0.8] coordinates {(0.45,0.15) (0.2,0.55) (-0.35,0.45) (-0.5,-0.1) (-0.15,-0.48) (0.35,-0.35)};
+  \draw[thick] plot[smooth cycle, tension=0.8] coordinates {(0.45,0.15) (0.2,0.55) (-0.35,0.45) (-0.5,-0.1) (-0.15,-0.48) (0.35,-0.35)};
+  \node[dot_node, label=left:$O$] at (0,0) {};
+  \node[font=\small] at (-0.25,0.65) {$C$};
+
+  % Rope tangent from post to block m
+  \coordinate (T) at (0.45,0.15);
+  \coordinate (M) at (1.55,-1.1);
+  \draw[rope] (T) -- (M);
+
+  % Block m
+  \draw[fill=gray!40, thick, rotate around={-48.5:(M)}] ($(M)+(-0.18,-0.14)$) rectangle ($(M)+(0.18,0.14)$);
+  \node[below right] at (M) {$m$};
+
+  % Initial velocity v_0 perpendicular to rope
+  \draw[vel] (M) -- ++(41.5:1.1) node[above right=-2pt] {$\vec{v}_0$};
+\end{tikzpicture}

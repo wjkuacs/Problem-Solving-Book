@@ -1,0 +1,14 @@
+\begin{tikzpicture}[scale=0.9]
+  \draw[thick] (-0.5,0) -- (5.8,0);
+  \fill[ground] (-0.5,-0.25) rectangle (5.8,0);
+  % Box A
+  \draw[thick, fill=gray!15] (0.5,0) rectangle (4.8,1.2);
+  \draw[thick, fill=white] (0.75,0.2) rectangle (4.55,1.0);
+  \node[above] at (2.65,1.2) {$A$};
+  % Block B at center
+  \draw[thick, fill=gray!45] (2.45,0.2) rectangle (2.85,0.6);
+  \node[above] at (2.65,0.6) {$B$};
+  \draw[vel] (2.85,0.4) -- (3.85,0.4) node[above] {$v_0$};
+  % Length L
+  \draw[<->, >=Latex, thin] (0.75,-0.45) -- (4.55,-0.45) node[midway, below] {$L$};
+\end{tikzpicture}

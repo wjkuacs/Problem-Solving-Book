@@ -1,0 +1,24 @@
+\begin{tikzpicture}[scale=0.85]
+  % Circle A (radius R1) and Circle B (radius R2) inside
+  \def\Ra{1.8}
+  \def\Rb{0.75}
+  \coordinate (O1) at (0,0);
+  \coordinate (O2) at ({\Ra-\Rb},0);
+
+  \draw[thick] (O1) circle (\Ra);
+  \draw[thick] (O2) circle (\Rb);
+  \draw[dashed_line] (O1) -- (O2);
+
+  \node[dot_node, label=below left:$O_1$] at (O1) {};
+  \node[dot_node, label=below:$O_2$] at (O2) {};
+
+  % Labels A, B, R1, R2
+  \node[font=\small] at (135:\Ra+0.28) {$A$};
+  \node[font=\small] at ($(O2)+(120:\Rb+0.22)$) {$B$};
+  \draw[thin] (O1) -- (-140:\Ra) node[midway, above left=-2pt, font=\footnotesize] {$R_1$};
+  \draw[thin] (O2) -- ($(O2)+(-45:\Rb)$) node[midway, above right=-2pt, font=\footnotesize] {$R_2$};
+
+  % Angular velocities omega_1 and omega_2
+  \draw[->, thick] (35:0.65) arc (35:115:0.65) node[above, font=\small] {$\omega_1$};
+  \draw[->, thick] ($(O2)+(40:0.42)$) arc (40:140:0.42) node[above, font=\small] {$\omega_2$};
+\end{tikzpicture}

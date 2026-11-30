@@ -1,0 +1,39 @@
+\begin{tikzpicture}[scale=0.95]
+  % Coordinates: r = 1.4
+  \def\r{1.4}
+  \coordinate (O) at (0,0);
+  \coordinate (A) at (0,{1.732*\r});
+  \coordinate (B) at ({2*\r},{1.732*\r});
+  \coordinate (C) at ({(2-0.866)*\r},{(1.732-1.5)*\r});
+  \coordinate (D) at ({(3-0.866)*\r},{(1.732-1.5)*\r});
+
+  % Fixed pivots O and D
+  \draw[ground] (-0.35,-0.2) rectangle (0.35,0);
+  \draw[thick] (-0.35,0) -- (0.35,0);
+  \draw[ground] ($(D)+(-0.35,-0.2)$) rectangle ($(D)+(0.35,0)$);
+  \draw[thick] ($(D)+(-0.35,0)$) -- ($(D)+(0.35,0)$);
+
+  % Links
+  \draw[very thick] (O) -- (A) node[midway, left, font=\small] {$\sqrt{3}r$};
+  \draw[very thick] (A) -- (B) node[midway, above, font=\small] {$2r$};
+  \draw[very thick] (B) -- (C) node[midway, right, font=\small] {$\sqrt{3}r$};
+  \draw[very thick] (C) -- (D) node[midway, below, font=\small] {$r$};
+
+  % Right angle at A
+  \draw[thin] (0,{1.732*\r-0.22}) -- (0.22,{1.732*\r-0.22}) -- (0.22,{1.732*\r});
+
+  % Angle 60 deg at B
+  \draw[thin] ($(B)+(-0.6,0)$) arc (180:240:0.6);
+  \node[font=\footnotesize] at ($(B)+(210:0.85)$) {$60^\circ$};
+
+  % Joints
+  \node[dot_node, label=below left:$O$] at (O) {};
+  \node[dot_node, label=above left:$A$] at (A) {};
+  \node[dot_node, label=above right:$B$] at (B) {};
+  \node[dot_node, label=below left:$C$] at (C) {};
+  \node[dot_node, label=below right:$D$] at (D) {};
+
+  % Angular velocities
+  \draw[->, thin] ($(O)+(60:0.65)$) arc (60:115:0.65) node[midway, above, font=\small] {$\omega$};
+  \draw[->, thin] ($(D)+(150:0.6)$) arc (150:95:0.6) node[midway, above, font=\small] {$2\omega$};
+\end{tikzpicture}

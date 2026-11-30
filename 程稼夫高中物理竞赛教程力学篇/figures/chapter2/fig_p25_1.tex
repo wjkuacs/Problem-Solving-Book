@@ -1,0 +1,41 @@
+\begin{tikzpicture}[scale=0.9]
+  % Ground
+  \draw[ground] (-2.0,-0.25) rectangle (4.8,0);
+  \draw[thick] (-2.0,0) -- (4.8,0);
+
+  % Spool centered at O
+  \def\R{1.4}
+  \def\r{0.7}
+  \coordinate (O) at (0,\R);
+  \draw[thick] (O) circle (\R);
+  \draw[thick] (O) circle (\r);
+  \node[dot_node, label=below left:$O$] at (O) {};
+
+  % Radii R and r
+  \draw[thin] (O) -- ($(O)+(-135:\R)$) node[midway, above left=-2pt, font=\small] {$R$};
+  \draw[thin] (O) -- ($(O)+(-45:\r)$) node[midway, above right=-2pt, font=\small] {$r$};
+
+  % Tangent point P on inner cylinder and pulley Q
+  % Rope angle phi = 30 deg -> normal at 120 deg
+  \coordinate (P) at ($(O)+(120:\r)$);
+  \coordinate (Q) at (3.6,{1.4+0.7*sin(120)+(3.6+0.7*cos(60))*tan(30)});
+  \coordinate (Q) at (3.6,3.7);
+  \draw[rope] (P) -- (Q);
+  \node[dot_node, label=above left:$P$] at (P) {};
+
+  % Horizontal reference at P for angle varphi
+  \draw[dashed_line] (P) -- ++(1.6,0);
+  \draw[thin] ($(P)+(0.8,0)$) arc (0:26.5:0.8);
+  \node[font=\small] at ($(P)+(1.08,0.22)$) {$\varphi$};
+
+  % Pulley Q
+  \draw[wall] ($(Q)+(0,0.3)$) rectangle ($(Q)+(0.4,0.55)$);
+  \draw[thick] ($(Q)+(0.2,0.3)$) -- (Q);
+  \draw[thick, fill=white] (Q) circle (0.2);
+  \node[dot_node] at (Q) {};
+  \node[above left, font=\small] at ($(Q)+(-0.1,0.1)$) {$Q$};
+
+  % Rope pulled vertically down with velocity v
+  \draw[rope] ($(Q)+(0.2,0)$) -- ++(0,-1.4);
+  \draw[vel] ($(Q)+(0.2,-1.4)$) -- ++(0,-0.8) node[right, midway] {$v$};
+\end{tikzpicture}

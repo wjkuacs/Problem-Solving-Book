@@ -1,0 +1,17 @@
+\begin{tikzpicture}[scale=1.0]
+  % Supporting table edge on left
+  \draw[ground] (-1.5, -0.25) rectangle (1.6, 0);
+  \draw[thick] (-1.5, 0) -- (1.6, 0) -- (1.6, -0.25);
+
+  % Stack of 5 identical planks of length 2l = 2.6
+  \def\L{2.6}
+  \def\h{0.28}
+  \draw[thick, fill=gray!18] (0.0, 0) rectangle ++(\L, \h);
+  \draw[thick, fill=gray!18] (0.26, \h) rectangle ++(\L, \h);
+  \draw[thick, fill=gray!18] (0.58, 2*\h) rectangle ++(\L, \h);
+  \draw[thick, fill=gray!18] (1.02, 3*\h) rectangle ++(\L, \h);
+  \draw[thick, fill=gray!18] (1.65, 4*\h) rectangle ++(\L, \h);
+
+  % Dimension 2l on top plank
+  \draw[<->, >=Latex, thin] (1.65, 5*\h+0.2) -- (1.65+\L, 5*\h+0.2) node[midway, above] {$2l$};
+\end{tikzpicture}

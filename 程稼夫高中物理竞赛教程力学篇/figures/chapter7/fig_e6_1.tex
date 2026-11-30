@@ -1,0 +1,22 @@
+\begin{tikzpicture}[scale=1.0]
+  % Horizontal rod
+  \draw[very thick] (-2.6, 1.8) -- (2.6, 1.8);
+
+  % Rings A and B
+  \coordinate (A) at (-1.0, 1.8);
+  \coordinate (B) at (1.5, 1.8);
+  \draw[thick, fill=white] (A) circle (0.12);
+  \draw[thick, fill=white] (B) circle (0.12);
+  \node[above=3pt] at (A) {$A$};
+  \node[above=3pt] at (B) {$B$};
+
+  % Knot C and hanging mass m (l1 < l2)
+  \coordinate (C) at (-0.45, 0.35);
+  \draw[rope] (A) -- node[left] {$l_1$} (C);
+  \draw[rope] (B) -- node[right=2pt] {$l_2$} (C);
+  \node[dot_node, label=left:$C$] at (C) {};
+
+  \draw[rope] (C) -- (-0.45, 0);
+  \draw[thick, fill=gray!25] (-0.75, -0.5) rectangle (-0.15, 0);
+  \node at (-0.45, -0.25) {$m$};
+\end{tikzpicture}

@@ -1,0 +1,22 @@
+\begin{tikzpicture}[thick]
+  % Superconductors 1 and 2 with thin insulator in the middle
+  \draw[very thick] (-2.8,1.2) -- (2.8,1.2);
+  \draw[very thick] (-2.8,0.0) -- (2.8,0.0);
+
+  % Thin insulating barrier
+  \draw[very thick] (-0.2,0.0) -- (-0.2,1.2);
+  \draw[very thick] (0.2,0.0) -- (0.2,1.2);
+
+  % Labels 1 and 2
+  \node at (-1.5,0.6) {$1$};
+  \node at (1.5,0.6) {$2$};
+
+  % Voltage source loop below
+  \draw[very thick] (-0.2,0.0) .. controls (-1.8,-0.3) and (-1.8,-1.8) .. (-0.12,-1.8);
+  \draw[very thick] (0.2,0.0) .. controls (1.8,-0.3) and (1.8,-1.8) .. (0.12,-1.8);
+
+  % Battery symbol
+  \draw[very thick] (-0.12,-1.4) -- (-0.12,-2.2);
+  \draw[ultra thick] (0.12,-1.6) -- (0.12,-2.0);
+  \node[above] at (0,-1.35) {$V$};
+\end{tikzpicture}

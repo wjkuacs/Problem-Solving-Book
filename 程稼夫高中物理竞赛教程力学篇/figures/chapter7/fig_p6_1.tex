@@ -1,0 +1,30 @@
+\begin{tikzpicture}[scale=1.0]
+  % Inclined desk at angle alpha = 40 deg (3D oblique view)
+  \coordinate (A) at (0, 0);
+  \coordinate (B) at (2.8, 0);
+  \coordinate (C) at (2.8, 2.35); % tan(40) ~ 0.839
+  \coordinate (A2) at (2.8, 1.1);
+  \coordinate (C2) at (5.6, 3.45);
+
+  % Desk surface
+  \fill[gray!12] (A) -- (C) -- (C2) -- (A2) -- cycle;
+  \draw[thick] (A) -- (C) -- (C2) -- (A2) -- cycle;
+  \draw[thick] (A) -- (B) -- (C);
+
+  % Angle alpha
+  \draw (0.8, 0) arc (0:40:0.8);
+  \node at (1.05, 0.35) {$\alpha$};
+
+  % Horizontal reference line on the inclined desk (parallel to A-A2)
+  \coordinate (P0) at (1.8, 1.1);
+  \draw[dashed_line] (P0) -- ++(2.2, 0.86);
+
+  % Hexagonal pencil placed at angle varphi to horizontal line on desk
+  \draw[very thick, yellow!60!orange!80!black, fill=yellow!70!orange!30]
+    (2.3, 1.3) -- (3.8, 2.75) -- (3.92, 2.63) -- (2.42, 1.18) -- cycle;
+  \draw[thin] (2.3, 1.3) -- (3.92, 2.63);
+
+  % Angle varphi
+  \draw ($(P0)+(1.15, 0.45)$) arc (21.5:44:0.85);
+  \node at (3.25, 1.95) {$\varphi$};
+\end{tikzpicture}

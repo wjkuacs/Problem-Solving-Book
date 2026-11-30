@@ -1,0 +1,21 @@
+\begin{tikzpicture}[scale=0.9]
+  % Top fixed point O
+  \fill[wall] (-1.0, 3.8) rectangle (1.0, 4.1);
+  \draw[thick] (-1.0, 3.8) -- (1.0, 3.8);
+  \node[dot_node, label=above:$O$] at (0, 3.8) {};
+
+  % Bottom fixed point O'
+  \fill[ground] (-1.0, -0.3) rectangle (1.0, 0);
+  \draw[thick] (-1.0, 0) -- (1.0, 0);
+  \node[dot_node, label=below:$O'$] at (0, 0) {};
+
+  % Upper elastic string k1
+  \draw[spring] (0, 3.8) -- (0, 2.05) node[midway, right=4pt] {$k_1$};
+
+  % Lower elastic string k2
+  \draw[spring] (0, 1.65) -- (0, 0) node[midway, right=4pt] {$k_2$};
+
+  % Ball at C
+  \draw[thick, fill=gray!45] (0, 1.85) circle (0.2);
+  \node[left=4pt] at (-0.15, 1.85) {$C$};
+\end{tikzpicture}

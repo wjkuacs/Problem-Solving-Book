@@ -1,0 +1,29 @@
+\begin{tikzpicture}[scale=0.85]
+  % Coaxial cylinders A (radius R=1.1) and B (radius 2R=2.2)
+  \def\R{1.1}
+  \coordinate (O) at (0,0);
+  \draw[thick] (O) circle (\R);
+  \draw[thick] (O) circle ({2*\R});
+  \node[dot_node, label=below:$O$] at (O) {};
+
+  % Small cylinder between A and B at top (center at (0, 1.5*R), radius 0.5*R)
+  \coordinate (C0) at (0,{1.5*\R});
+  \draw[thick, fill=gray!15] (C0) circle ({0.5*\R});
+  \node[dot_node] at (C0) {};
+
+  % Contact points C (with B) and D (with A)
+  \coordinate (C) at (0,{2*\R});
+  \coordinate (D) at (0,\R);
+  \node[dot_node, label=above:$C$] at (C) {};
+  \node[dot_node, label=below:$D$] at (D) {};
+
+  % Labels A, B and radii
+  \node[font=\small] at (-135:\R+0.25) {$A$};
+  \node[font=\small] at (-45:2*\R+0.25) {$B$};
+  \draw[thin] (O) -- (-150:\R) node[midway, above left=-2pt, font=\footnotesize] {$R$};
+  \draw[thin] (O) -- (-30:2*\R) node[midway, above right=-2pt, font=\footnotesize] {$2R$};
+
+  % Angular velocities omega_1 and omega_2 (opposite directions)
+  \draw[->, thick] (130:0.65) arc (130:40:0.65) node[right, font=\small] {$\omega_1$};
+  \draw[->, thick] (40:2.45) arc (40:100:2.45) node[above left=-2pt, font=\small] {$\omega_2$};
+\end{tikzpicture}

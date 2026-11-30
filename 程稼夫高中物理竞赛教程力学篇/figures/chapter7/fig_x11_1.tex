@@ -1,0 +1,22 @@
+\begin{tikzpicture}[scale=1.0]
+  % Horizontal floor and two vertical walls
+  \draw[ground] (-2.6, 0) rectangle (2.6, -0.25);
+  \draw[wall] (-2.6, 0) rectangle (-2.35, 2.8);
+  \draw[wall] (2.35, 0) rectangle (2.6, 2.8);
+  \draw[thick] (-2.35, 2.8) -- (-2.35, 0) -- (2.35, 0) -- (2.35, 2.8);
+
+  % Meeting point at floor
+  \coordinate (M) at (-0.2, 0);
+  \coordinate (L) at (-2.35, 2.1);
+  \coordinate (R) at (2.35, 1.65);
+
+  % Two rods P1 and P2
+  \draw[very thick, brown!60!black] (M) -- node[above right] {$P_1$} (L);
+  \draw[very thick, brown!60!black] (M) -- node[above left] {$P_2$} (R);
+
+  % Angles alpha1 and alpha2
+  \draw ($(M)+(-0.65,0)$) arc (180:135.7:0.65);
+  \node at ($(M)+(-0.88,0.28)$) {$\alpha_1$};
+  \draw ($(M)+(0.75,0)$) arc (0:32.9:0.75);
+  \node at ($(M)+(0.98,0.25)$) {$\alpha_2$};
+\end{tikzpicture}

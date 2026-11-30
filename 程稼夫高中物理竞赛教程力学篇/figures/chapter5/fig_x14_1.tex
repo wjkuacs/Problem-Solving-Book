@@ -1,0 +1,17 @@
+\begin{tikzpicture}[scale=0.85]
+  % Ice surface
+  \draw[thick] (-0.5,0) -- (6.5,0);
+  \fill[ground] (-0.5,-0.25) rectangle (6.5,0);
+  % Ice hill A
+  \draw[thick, fill=gray!15] (0.2,0) -- (0.2,2.0) .. controls (0.8,1.8) and (1.2,0.1) .. (2.4,0) -- cycle;
+  \node at (0.7,0.5) {$A$};
+  % Ice hill B
+  \draw[thick, fill=gray!15] (3.6,0) .. controls (4.8,0.1) and (5.2,1.8) .. (5.8,2.0) -- (5.8,0) -- cycle;
+  \node at (5.3,0.5) {$B$};
+  % Mass m at top of A
+  \draw[thick, fill=gray!45] (0.25,2.0) circle (0.13);
+  \node[above] at (0.25,2.15) {$m$};
+  % Height H
+  \draw[dashed_line] (-0.2,2.0) -- (0.25,2.0);
+  \draw[<->, >=Latex, thin] (-0.1,0) -- (-0.1,2.0) node[midway, left] {$H$};
+\end{tikzpicture}

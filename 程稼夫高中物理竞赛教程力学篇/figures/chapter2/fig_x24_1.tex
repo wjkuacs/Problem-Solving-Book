@@ -1,0 +1,23 @@
+\begin{tikzpicture}[scale=0.9]
+  % Axes
+  \draw[axis] (-0.3,0) -- (3.8,0) node[right] {$x$};
+  \draw[axis] (0,-0.3) -- (0,3.2) node[above] {$y$};
+  \node[below left] at (0,0) {$O$};
+
+  % Rod AB of length l
+  \coordinate (A) at (3.0,0);
+  \coordinate (B) at (0,2.2);
+  \coordinate (P) at ($(B)!0.38!(A)$);
+
+  \draw[very thick] (A) -- (B);
+  \node[dot_node, label=below:$A$] at (A) {};
+  \node[dot_node, label=left:$B$] at (B) {};
+  \node[dot_node, label=above right:$P$] at (P) {};
+
+  % Velocity v_B downward
+  \draw[vel] (B) -- ++(0,-0.95) node[left, midway] {$\vec{v}_B$};
+
+  % Angle theta at A
+  \draw[thin] (2.3,0) arc (180:143.7:0.7);
+  \node[font=\small] at (2.05,0.26) {$\theta$};
+\end{tikzpicture}

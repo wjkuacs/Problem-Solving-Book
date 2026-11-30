@@ -1,0 +1,23 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\R{0.85}
+  % Horizontal table
+  \draw[ground] (-2.4, 0) rectangle (2.4, -0.25);
+  \draw[thick] (-2.4, 0) -- (2.4, 0);
+
+  % Three identical cylinders
+  \coordinate (C1) at (-\R, \R);
+  \coordinate (C2) at (\R, \R);
+  \coordinate (C3) at (0, \R + 1.732*\R);
+
+  \draw[thick, fill=gray!18] (C1) circle (\R);
+  \draw[thick, fill=gray!18] (C2) circle (\R);
+  \draw[thick, fill=gray!18] (C3) circle (\R);
+
+  % Centers
+  \node[dot_node] at (C1) {};
+  \node[dot_node] at (C2) {};
+  \node[dot_node] at (C3) {};
+
+  % Dashed triangle connecting centers
+  \draw[dashed_line] (C1) -- (C2) -- (C3) -- cycle;
+\end{tikzpicture}

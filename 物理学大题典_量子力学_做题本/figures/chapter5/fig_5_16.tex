@@ -1,0 +1,32 @@
+\begin{tikzpicture}
+  % Source on left
+  \coordinate (S) at (0, 0);
+  \node[left=3pt] at (S) {源};
+
+  % Double-slit barrier at x = 3.2
+  \draw[very thick] (3.2, 1.35) -- (3.2, -1.35);
+  % Slit openings (white gaps)
+  \fill[white] (3.12, 1.0) rectangle (3.28, 1.15);
+  \fill[white] (3.12, -1.15) rectangle (3.28, -1.0);
+
+  % Rays from source to slits to screen
+  \coordinate (U) at (3.2, 1.075);
+  \coordinate (L) at (3.2, -1.075);
+  \coordinate (P) at (6.0, 0);
+  \draw[thick] (S) -- (U) -- (P);
+  \draw[thick] (S) -- (L) -- (P);
+
+  % Slit separation d
+  \draw[thin] (2.2, 1.075) -- (3.0, 1.075);
+  \draw[thin] (2.2, -1.075) -- (3.0, -1.075);
+  \draw[{Stealth[length=1.8mm]}-{Stealth[length=1.8mm]}, thick]
+    (2.6, -1.075) -- (2.6, 1.075) node[midway, fill=white, inner sep=2pt] {$d$};
+
+  % Solenoid behind the barrier between slits
+  \draw[thick] (3.58, 0) circle (0.32);
+  \node[right=3pt] at (3.9, 0) {螺线管};
+
+  % Screen on right
+  \draw[thick] (6.0, -1.5) -- (6.0, 1.5);
+  \node[above right] at (6.0, 0.7) {屏};
+\end{tikzpicture}

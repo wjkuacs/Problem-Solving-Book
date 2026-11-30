@@ -1,0 +1,29 @@
+\begin{tikzpicture}[scale=0.9]
+  % Horizontal table
+  \draw[ground] (-2.6,-0.25) rectangle (2.6,0);
+  \draw[thick] (-2.6,0) -- (2.6,0);
+
+  % Hemispherical bowl of radius R
+  \def\R{1.6}
+  \coordinate (O) at (0,\R);
+  \draw[thick] (-\R,\R) arc (180:360:\R);
+  \draw[dashed_line] (-\R,\R) -- (\R,\R);
+  \node[dot_node, label=above:$O$] at (O) {};
+
+  % Rod AC: A on inner wall (at 215 deg from O), B on rim (R, R), C outside
+  \coordinate (A) at ($(O)+(220:\R)$);
+  \coordinate (B) at (\R,\R);
+  \coordinate (C) at ($(B)!-0.45!(A)$);
+
+  \draw[very thick] (A) -- (C);
+  \node[dot_node, label=below left:$A$] at (A) {};
+  \node[dot_node, label=below right:$B$] at (B) {};
+  \node[dot_node, label=above right:$C$] at (C) {};
+
+  % Radius OA
+  \draw[thin] (O) -- (A) node[midway, above left=-2pt, font=\small] {$R$};
+
+  % Angle theta at B (between horizontal rim and rod)
+  \draw[thin] ($(B)+(-0.6,0)$) arc (180:200:0.6);
+  \node[font=\small] at ($(B)+(-0.85,-0.15)$) {$\theta$};
+\end{tikzpicture}

@@ -1,0 +1,20 @@
+\begin{tikzpicture}[scale=1.0]
+  % Uniform disk of center O
+  \def\R{1.6}
+  \draw[thick, fill=gray!12] (0, 0) circle (\R);
+  \node[dot_node, label=left:$O$] (O) at (0, 0) {};
+
+  % Points A and B on the rim with central angle alpha
+  \coordinate (A) at (0, -\R);
+  \coordinate (B) at (-90+55:\R);
+
+  \draw[dashed_line] (O) -- (A);
+  \draw[dashed_line] (O) -- (B);
+  \pic[draw, angle radius=0.55cm, angle eccentricity=1.35, "$\alpha$"] {angle = A--O--B};
+
+  \node[dot_node, minimum size=4.5pt, label=below:$A$] at (A) {};
+  \node[dot_node, minimum size=4.5pt, label=below right:$B$] at (B) {};
+
+  % Angular velocity omega about A
+  \draw[->, >=Latex, thin] ($(A)+(0.55, 0.2)$) arc (20:160:0.55) node[midway, above] {$\omega$};
+\end{tikzpicture}

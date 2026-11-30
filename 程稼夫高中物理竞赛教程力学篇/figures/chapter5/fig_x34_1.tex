@@ -1,0 +1,14 @@
+\begin{tikzpicture}[scale=0.85]
+  \draw[thick] (-0.5,0) -- (6.2,0);
+  \fill[ground] (-0.5,-0.25) rectangle (6.2,0);
+  % Block M with symmetric trapezoidal trough
+  \draw[thick, fill=gray!15] (0.4,0) -- (5.4,0) -- (5.4,2.2) -- (4.7,2.2) -- (3.7,0.45) -- (2.1,0.45) -- (1.1,2.2) -- (0.4,2.2) -- cycle;
+  \node at (2.9,0.22) {$M$};
+  % Ball m at top left
+  \draw[thick, fill=gray!45] (1.15,2.1) circle (0.13);
+  \node[right] at (1.3,2.1) {$m$};
+  % Angle alpha = 60 deg
+  \draw[dashed_line] (1.6,0.45) -- (2.1,0.45);
+  \draw (1.6,0.45) arc (180:120:0.5);
+  \node at (1.4,0.85) {$\alpha$};
+\end{tikzpicture}

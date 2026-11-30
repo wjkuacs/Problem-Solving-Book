@@ -1,0 +1,22 @@
+\begin{tikzpicture}
+  % Ground
+  \fill[ground] (-3.0, -0.3) rectangle (3.0, 0);
+  \draw[thick] (-3.0, 0) -- (3.0, 0);
+
+  % Hemisphere of radius R
+  \draw[thick, fill=gray!10] (2.4, 0) arc[start angle=0, end angle=180, radius=2.4] -- cycle;
+  \draw[dashed_line] (0, 0) -- (0, 2.4);
+
+  % Ball at top with v0
+  \node[circle, draw, thick, fill=gray!35, minimum size=0.28cm, inner sep=0pt] (Top) at (0, 2.54) {};
+  \draw[vel] (Top) -- (1.1, 2.54) node[above] {$v_0$};
+
+  % Position at angle theta
+  \coordinate (O) at (0, 0);
+  \coordinate (P) at (48:2.4);
+  \draw[dashed_line] (O) -- (P) node[midway, below right] {$R$};
+  \node[circle, draw, dashed, fill=gray!20, minimum size=0.28cm, inner sep=0pt] at (48:2.54) {};
+
+  \coordinate (T) at (0, 2.4);
+  \pic[draw, angle radius=0.6cm, "$\theta$", angle eccentricity=1.35] {angle = P--O--T};
+\end{tikzpicture}

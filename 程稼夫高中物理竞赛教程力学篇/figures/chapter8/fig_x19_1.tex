@@ -1,0 +1,29 @@
+\begin{tikzpicture}[scale=0.95]
+  % Ceiling & hinge
+  \fill[wall] (-1.2, 3.2) rectangle (1.2, 3.5);
+  \draw[thick] (-1.2, 3.2) -- (1.2, 3.2);
+  \coordinate (O) at (0, 3.2);
+  \node[dot_node] at (O) {};
+
+  % Vertical dashed line
+  \draw[dashed_line] (O) -- (0, 0.1);
+
+  % Rigid light rod of length l at small angle theta
+  \def\th{20}
+  \def\L{2.8}
+  \def\x{1.5}
+  \coordinate (B) at ({\L*sin(\th)}, {3.2-\L*cos(\th)});
+  \coordinate (M1) at ({\x*sin(\th)}, {3.2-\x*cos(\th)});
+  \coordinate (V) at (0, 1.5);
+
+  \draw[very thick] (O) -- (B);
+  \draw[fill=black] (M1) circle (0.09) node[right=4pt] {$m$};
+  \draw[fill=black] (B) circle (0.09) node[right=4pt] {$m$};
+
+  % Angle theta
+  \pic[draw, angle radius=0.65cm, "$\theta$", angle eccentricity=1.35] {angle=V--O--B};
+
+  % Labels x and l
+  \draw[<->, >=Latex, thin] ($(O)+(-0.35, -0.1)$) -- ($(M1)+(-0.35, -0.1)$) node[midway, left] {$x$};
+  \draw[<->, >=Latex, thin] ($(O)+(-0.85, -0.1)$) -- ($(B)+(-0.85, -0.1)$) node[midway, left] {$l$};
+\end{tikzpicture}

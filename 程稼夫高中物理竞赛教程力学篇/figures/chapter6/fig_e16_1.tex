@@ -1,0 +1,24 @@
+\begin{tikzpicture}[scale=1.0]
+  % Smooth horizontal table
+  \draw[ground] (-0.8, -0.25) rectangle (4.2, 0);
+  \draw[thick] (-0.8, 0) -- (4.2, 0);
+
+  % Mass A on the table and Mass B in the air
+  \coordinate (A) at (0.8, 0.08);
+  \coordinate (B) at ($(A)+(35:2.6)$);
+
+  % Rod AB of length l at angle theta
+  \draw[very thick] (A) -- node[above left] {$l$} (B);
+  \node[dot_node, minimum size=5.5pt, label=below left:$A$] at (A) {};
+  \node[dot_node, minimum size=5.5pt, label=above:$B$] at (B) {};
+
+  % Horizontal reference and angle theta
+  \draw[dashed_line] (A) -- ++(1.8, 0) coordinate (H);
+  \pic[draw, angle radius=0.65cm, angle eccentricity=1.35, "$\theta$"] {angle = H--A--B};
+
+  % Constant horizontal force F on B
+  \draw[force] (B) -- ++(1.1, 0) node[right] {$\vec{F}$};
+
+  % Normal force N on A
+  \draw[force] (A) -- ++(0, 0.9) node[above] {$N$};
+\end{tikzpicture}

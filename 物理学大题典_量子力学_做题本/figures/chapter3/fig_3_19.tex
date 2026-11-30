@@ -1,0 +1,72 @@
+\begin{tikzpicture}[x=0.58cm, y=0.26cm]
+  % Grid: mu in [-4, 8], x in [0, 18]
+  \draw[very thin, gray!60] (-4, 0) grid[xstep=1, ystep=2] (8, 18);
+  \draw[thick] (-4, 0) rectangle (8, 18);
+
+  % X-axis ticks (mu)
+  \foreach \mu in {-4,-3,...,8} {
+    \node[below, font=\scriptsize] at (\mu, 0) {$\mu$};
+  }
+  % Y-axis ticks (x)
+  \foreach \xval in {0,2,...,18} {
+    \node[left, font=\scriptsize] at (-4, \xval) {$\xval$};
+  }
+
+  % Top zero labels
+  \foreach \mux in {-2.6, -1.0, 0.6, 2.5, 4.7} {
+    \node[above, font=\scriptsize] at (\mux, 18) {$0.0$};
+  }
+
+  % Right boundary contour labels
+  \node[right, font=\tiny, inner sep=1pt] at (8, 18.0) {$0.2$};
+  \node[right, font=\tiny, inner sep=1pt] at (8, 16.9) {$0.2$};
+  \node[right, font=\tiny, inner sep=1pt] at (8, 15.8) {$0.0$};
+  \node[right, font=\tiny, inner sep=1pt] at (8, 14.7) {$-0.1$};
+  \node[right, font=\tiny, inner sep=1pt] at (8, 13.7) {$-0.2$};
+  \node[right, font=\tiny, inner sep=1pt] at (8, 12.9) {$-0.2$};
+  \node[right, font=\tiny, inner sep=1pt] at (8, 12.1) {$-0.1$};
+  \node[right, font=\tiny, inner sep=1pt] at (8, 11.4) {$0.0$};
+  \node[right, font=\tiny, inner sep=1pt] at (8, 10.7) {$0.1$};
+  \node[right, font=\tiny, inner sep=1pt] at (8, 10.0) {$0.2$};
+  \node[right, font=\tiny, inner sep=1pt] at (8, 9.3) {$0.3$};
+  \node[right, font=\tiny, inner sep=1pt] at (8, 8.2) {$0.3$};
+  \node[right, font=\tiny, inner sep=1pt] at (8, 7.1) {$0.2$};
+  \node[right, font=\tiny, inner sep=1pt] at (8, 5.9) {$0.1$};
+
+  % Clip curves inside the plot box
+  \begin{scope}
+    \clip (-4, 0) rectangle (8, 18);
+    % First zero curve J_mu(x)=0 (starts around x=2.405 at mu=0)
+    \draw[thick] (-1, 0) .. controls (0, 2.4) and (3, 6.2) .. (8, 11.4);
+    % Second zero curve
+    \draw[thick] (-2, 0) .. controls (-0.8, 3.2) and (2.5, 8.8) .. (8, 15.8);
+    % Third zero curve
+    \draw[thick] (-3, 0) .. controls (-1.5, 4.5) and (1.2, 11.0) .. (4.7, 18);
+    % Fourth zero curve
+    \draw[thick] (-4, 0) .. controls (-2.2, 5.5) and (0.2, 12.5) .. (2.5, 18);
+    % Higher zero curves
+    \draw[thin] (-3.7, 3.5) .. controls (-1.8, 9.0) and (-0.2, 14.0) .. (0.6, 18);
+    \draw[thin] (-4, 6.5) .. controls (-2.5, 11.5) and (-1.6, 15.0) .. (-1.0, 18);
+    \draw[thin] (-4, 10.5) .. controls (-3.2, 14.0) and (-2.8, 16.5) .. (-2.6, 18);
+
+    % Positive & negative level curves (0.1, 0.2, 0.3, -0.1, -0.2)
+    \draw[thin] (0.2, 0) .. controls (1.5, 1.5) and (4.5, 3.6) .. (8, 5.9);
+    \draw[thin] (0.5, 0) .. controls (2.0, 2.0) and (5.0, 4.5) .. (8, 7.1);
+    \draw[thin] (0.8, 0) .. controls (2.4, 2.6) and (5.2, 5.5) .. (8, 8.2);
+    \draw[thin] (0.1, 0) .. controls (1.2, 2.2) and (4.2, 6.0) .. (8, 9.4);
+    \draw[thin] (-0.3, 0) .. controls (0.8, 2.4) and (3.8, 6.2) .. (8, 10.0);
+    \draw[thin] (-0.6, 0) .. controls (0.4, 2.5) and (3.5, 6.3) .. (8, 10.7);
+    \draw[thin] (-1.3, 0) .. controls (-0.2, 2.6) and (3.0, 7.2) .. (8, 12.1);
+    \draw[thin] (-1.5, 0) .. controls (-0.4, 2.8) and (2.8, 7.6) .. (8, 12.9);
+    \draw[thin] (-1.7, 0) .. controls (-0.5, 3.0) and (2.6, 8.2) .. (8, 13.7);
+    \draw[thin] (-1.85, 0) .. controls (-0.6, 3.1) and (2.5, 8.5) .. (8, 14.7);
+    \draw[thin] (-2.2, 0) .. controls (-1.0, 3.5) and (2.2, 9.5) .. (8, 16.9);
+    \draw[thin] (-2.5, 0) .. controls (-1.2, 3.8) and (2.0, 10.2) .. (8, 18.0);
+
+    % Small loops near negative integers mu = -1, -2, -3
+    \foreach \m in {-1, -2, -3} {
+      \draw[thin] (\m-0.4, 0) .. controls (\m-0.2, 0.9) and (\m+0.2, 0.9) .. (\m+0.4, 0);
+      \draw[thin] (\m-0.6, 0) .. controls (\m-0.3, 1.8) and (\m+0.3, 1.8) .. (\m+0.6, 0);
+    }
+  \end{scope}
+\end{tikzpicture}

@@ -1,0 +1,31 @@
+\begin{tikzpicture}[scale=1.0]
+  % Horizontal floor
+  \draw[ground] (-0.8, 0) rectangle (4.2, -0.25);
+  \draw[thick] (-0.8, 0) -- (4.2, 0);
+
+  % Fixed pivot O at top-left
+  \coordinate (O) at (0, 2.6);
+  \draw[ground] (-0.35, 2.6) rectangle (0.35, 2.8);
+  \draw[thick] (-0.35, 2.6) -- (0.35, 2.6);
+  \node[dot_node, label=left:$O$] at (O) {};
+
+  % Vertical reference line at O
+  \draw[dashed_line] (O) -- (0, 0.8);
+
+  % Rod OA (length 1.9, angle alpha = 35 deg from vertical)
+  \coordinate (A) at ($(O)+(-55:1.9)$);
+  % Rod AB (length 1.9, from A down-right to B on floor: y_A = 2.6 - 1.9*cos(35) = 1.044)
+  % sin(beta) = 1.044 / 1.9 = 0.549 -> beta = 33.3 deg
+  \coordinate (B) at (2.68, 0);
+
+  \draw[very thick, brown!60!black] (O) -- (A);
+  \draw[very thick, brown!60!black] (A) -- (B);
+  \node[dot_node, label=above right:$A$] at (A) {};
+  \node[below] at (B) {$B$};
+
+  % Angles alpha and beta
+  \draw (0, 1.85) arc (-90:-55:0.75);
+  \node at (0.24, 1.62) {$\alpha$};
+  \draw ($(B)+(-0.7,0)$) arc (180:146.7:0.7);
+  \node at ($(B)+(-0.92,0.25)$) {$\beta$};
+\end{tikzpicture}

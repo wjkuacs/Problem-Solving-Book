@@ -1,0 +1,14 @@
+\begin{tikzpicture}[scale=0.9]
+  % Ground
+  \draw[thick] (-2.2,0) -- (2.2,0);
+  \fill[ground] (-2.2,-0.25) rectangle (2.2,0);
+  % Cylinders B, C on ground (r=0.8)
+  \draw[thick, fill=gray!15] (-0.8,0.8) circle (0.8);
+  \node at (-0.8,0.8) {$B$};
+  \draw[thick, fill=gray!15] (0.8,0.8) circle (0.8);
+  \node at (0.8,0.8) {$C$};
+  % Cylinder A on top: y = 0.8 + 0.8*sqrt(3) = 2.186
+  \draw[thick, fill=gray!25] (0,2.186) circle (0.8);
+  \node at (0,2.186) {$A$};
+  \node at (0,-0.6) {(a)};
+\end{tikzpicture}

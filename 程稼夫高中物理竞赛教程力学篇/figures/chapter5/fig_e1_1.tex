@@ -1,0 +1,24 @@
+\begin{tikzpicture}[scale=0.9]
+  % Ceiling
+  \draw[thick] (-1.5,3.5) -- (2.5,3.5);
+  \fill[wall] (-1.5,3.5) rectangle (2.5,3.75);
+  \coordinate (O) at (0.5,3.5);
+  \node[above] at (O) {$O$};
+  % Vertical dashed line
+  \draw[dashed_line] (O) -- (0.5,0.2);
+  % Nail A at distance a, angle phi to the left
+  \coordinate (A) at ($(O)+(-115:1.6)$);
+  \draw[dashed_line] (O) -- (A) node[midway, left] {$a$};
+  \node[dot_node] at (A) {};
+  \node[left] at (A) {$A$};
+  % Angle phi
+  \draw (0.5,2.7) arc (-90:-115:0.8);
+  \node at (0.28,2.45) {$\varphi$};
+  % Pendulum at angle theta to the right
+  \coordinate (B) at ($(O)+(-52:2.8)$);
+  \draw[rope] (O) -- (B) node[midway, above right] {$l$};
+  \draw[thick, fill=gray!40] (B) circle (0.16);
+  % Angle theta
+  \draw (0.5,2.5) arc (-90:-52:1.0);
+  \node at (0.9,2.3) {$\theta$};
+\end{tikzpicture}

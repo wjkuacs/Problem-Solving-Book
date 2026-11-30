@@ -1,0 +1,19 @@
+\begin{tikzpicture}[scale=0.9]
+  \draw[thick] (-2.6,0) -- (2.6,0);
+  \fill[ground] (-2.6,-0.25) rectangle (2.6,0);
+  % Hemisphere of radius R=2.0
+  \draw[thick, fill=gray!15] (2.0,0) arc (0:180:2.0) -- cycle;
+  \node at (-0.6,0.7) {$M$};
+  \node[below] at (0,0) {$O$};
+  % Vertical dashed line and radius at angle theta
+  \draw[dashed_line] (0,0) -- (0,2.3);
+  \draw[dashed_line] (0,0) -- (50:2.0) node[midway, left] {$R$};
+  % Block m at 50 deg from x-axis (40 deg from vertical)
+  \begin{scope}[shift={(50:2.0)}, rotate=-40]
+    \draw[thick, fill=gray!40] (-0.2,0) rectangle (0.2,0.3);
+    \node[above right] at (0.1,0.2) {$m$};
+  \end{scope}
+  % Angle theta from vertical
+  \draw (0,0.8) arc (90:50:0.8);
+  \node at (0.3,1.0) {$\theta$};
+\end{tikzpicture}

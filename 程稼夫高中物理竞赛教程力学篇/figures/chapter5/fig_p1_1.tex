@@ -1,0 +1,20 @@
+\begin{tikzpicture}[scale=0.9]
+  % Ground / rail
+  \draw[thick] (-0.5,0) -- (6.5,0);
+  \fill[ground] (-0.5,-0.25) rectangle (6.5,0);
+  % Train car body
+  \draw[thick] (0.5,0.4) rectangle (5.8,3.0);
+  % Wheels
+  \draw[thick] (1.3,0.2) circle (0.2);
+  \draw[thick] (5.0,0.2) circle (0.2);
+  % Car velocity
+  \draw[vel] (4.8,3.4) -- (6.0,3.4) node[right] {$v$};
+  % Table inside car
+  \draw[thick] (0.5,1.2) -- (4.8,1.2);
+  \draw[thick] (4.5,0.4) -- (4.5,1.2);
+  % Spring fixed to left wall
+  \draw[spring, thick] (0.5,1.5) -- (2.2,1.5);
+  % Mass m
+  \draw[thick, fill=gray!20] (2.2,1.2) rectangle (3.0,1.8);
+  \node at (2.6,1.5) {$m$};
+\end{tikzpicture}

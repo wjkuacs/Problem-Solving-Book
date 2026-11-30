@@ -1,0 +1,24 @@
+\begin{tikzpicture}[scale=0.9]
+  % Square ABCD of side l
+  \def\L{2.8}
+  \coordinate (A) at (0,\L);
+  \coordinate (B) at (\L,\L);
+  \coordinate (C) at (\L,0);
+  \coordinate (D) at (0,0);
+
+  \draw[thick] (A) -- (B) -- (C) -- (D) -- cycle;
+
+  \node[dot_node, label=above left:$A$] at (A) {};
+  \node[dot_node, label=above right:$B$] at (B) {};
+  \node[dot_node, label=below right:$C$] at (C) {};
+  \node[dot_node, label=below left:$D$] at (D) {};
+
+  % Velocities along edges
+  \draw[vel] (A) -- ++(1.1,0) node[above, midway] {$\vec{v}$};
+  \draw[vel] (B) -- ++(0,-1.1) node[right, midway] {$\vec{v}$};
+  \draw[vel] (C) -- ++(-1.1,0) node[below, midway] {$\vec{v}$};
+  \draw[vel] (D) -- ++(0,1.1) node[left, midway] {$\vec{v}$};
+
+  % Side length l
+  \node[below, font=\small] at (0.7*\L,0) {$l$};
+\end{tikzpicture}

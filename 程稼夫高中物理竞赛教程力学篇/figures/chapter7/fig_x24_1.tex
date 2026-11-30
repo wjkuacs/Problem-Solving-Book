@@ -1,0 +1,11 @@
+\begin{tikzpicture}[scale=1.0]
+  % Water container
+  \fill[cyan!12] (-1.3, 0) rectangle (1.3, 2.1);
+  \draw[thick] (-1.3, 2.6) -- (-1.3, 0) -- (1.3, 0) -- (1.3, 2.6);
+  \draw[thick, blue!60!black] (-1.3, 2.1) -- (1.3, 2.1);
+
+  % Tethered ice block floating at surface
+  \draw[rope] (0, 0) -- (0, 1.45);
+  \draw[thick, fill=white!85!cyan] (-0.45, 1.45) rectangle (0.45, 2.25);
+  \node at (0, 1.85) {\small 冰};
+\end{tikzpicture}

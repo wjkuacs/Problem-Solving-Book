@@ -1,0 +1,32 @@
+\begin{tikzpicture}[scale=1]
+  % Smooth floor
+  \draw[thick] (-0.5,0) -- (6.2,0);
+  \fill[ground] (-0.5,-0.2) rectangle (6.2,0);
+
+  % Wedge C with flat platform on right and incline on left
+  \coordinate (W1) at (0.3,0);
+  \coordinate (W2) at (2.8,2.2);
+  \coordinate (W3) at (5.4,2.2);
+  \coordinate (W4) at (5.4,0);
+  \draw[thick, fill=gray!12] (W1) -- (W2) -- (W3) -- (W4) -- cycle;
+  \node at (3.6,1.0) {$C(M)$};
+
+  % Pulley at W2
+  \coordinate (P) at (2.73, 2.33);
+  \draw[thick] (W2) -- (P);
+  \draw[thick, fill=gray!30] (P) circle (0.14);
+
+  % Block A on incline
+  \begin{scope}[shift={(1.55,1.1)}, rotate=41.35]
+    \draw[thick, fill=gray!35] (-0.35,0) rectangle (0.35,0.4);
+    \node at (0,0.2) {$A$};
+  \end{scope}
+
+  % Block B on platform
+  \draw[thick, fill=gray!35] (3.8,2.2) rectangle (4.5,2.65);
+  \node at (4.15,2.42) {$B$};
+
+  % Rope
+  \draw[rope] (1.72,1.42) -- ($(P) + (131.35:0.14)$);
+  \draw[rope] ($(P) + (90:0.14)$) -- (3.8,2.47);
+\end{tikzpicture}

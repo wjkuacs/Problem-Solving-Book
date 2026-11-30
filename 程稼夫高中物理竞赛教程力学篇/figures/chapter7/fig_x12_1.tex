@@ -1,0 +1,37 @@
+\begin{tikzpicture}[scale=1.0]
+  % 3D perspective: vertical wall (back) and horizontal floor
+  \coordinate (E) at (-1.5, 0);
+  \coordinate (C) at (1.5, 0);
+  % Wall
+  \draw[thick] (-2.2, 0) -- (2.4, 0);
+  \draw[thick] (-2.2, 0) -- (-2.2, 2.8) -- (2.4, 2.8) -- (2.4, 0);
+
+  % Point A vertically above C on the wall, D vertically above E
+  \coordinate (A) at (1.5, 2.3);
+  \coordinate (D) at (-1.5, 2.3);
+  \draw[dashed_line] (A) -- (C);
+
+  % Point B on the floor in front of wall
+  \coordinate (B) at (0, -1.3);
+
+  % Horizontal ropes AD (on wall) and BC (on floor)
+  \draw[rope] (A) -- (D);
+  \draw[rope] (B) -- (C);
+  \draw[dashed_line] (B) -- (E);
+
+  % Rod AB
+  \draw[very thick, brown!60!black] (A) -- (B);
+
+  % Labels
+  \node[dot_node, label=right:$A$] at (A) {};
+  \node[dot_node, label=below:$B$] at (B) {};
+  \node[dot_node, label=below right:$C$] at (C) {};
+  \node[dot_node, label=left:$D$] at (D) {};
+  \node[dot_node, label=below left:$E$] at (E) {};
+
+  % Angles 60 deg at BCE and ABC
+  \draw ($(C)+(-0.55,0)$) arc (180:221:0.55);
+  \node at ($(C)+(-0.78,-0.22)$) {$60^\circ$};
+  \draw ($(B)+(0.42,0.36)$) arc (41:67:0.55);
+  \node at ($(B)+(0.48,0.68)$) {$60^\circ$};
+\end{tikzpicture}

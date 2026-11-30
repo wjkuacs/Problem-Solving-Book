@@ -1,0 +1,32 @@
+\begin{tikzpicture}[scale=1]
+  % Inclined conveyor belt at angle alpha = 28 deg
+  \def\ang{28}
+  \begin{scope}[rotate=\ang]
+    % Rollers
+    \draw[thick, fill=gray!30] (0,0) circle (0.3);
+    \draw[thick, fill=gray!30] (4.5,0) circle (0.3);
+    \draw[->] (4.5,0) -- ++(45:0.3) node[midway, right, inner sep=1pt] {\tiny $R$};
+    % Belt
+    \draw[thick] (0,0.3) -- (4.5,0.3);
+    \draw[thick] (0,-0.3) -- (4.5,-0.3);
+    % Length l
+    \draw[<->, thin] (0,-0.55) -- (4.5,-0.55) node[midway, below] {$l$};
+    % Upward velocity
+    \draw[vel] (2.0,0.5) -- (3.0,0.5) node[midway, above] {$v$};
+    % Sand grains on belt
+    \foreach \x in {0.8, 1.3, 1.8, 2.3, 2.8, 3.3, 3.8} {
+      \fill[brown!70!black] (\x, 0.34) circle (0.04);
+    }
+  \end{scope}
+
+  % Hopper at bottom left
+  \draw[thick, fill=gray!15] (-0.3,1.6) -- (0.5,1.6) -- (0.25,0.9) -- (-0.05,0.9) -- cycle;
+  \node[above] at (0.1,1.6) {\footnotesize 料斗 ($\mu$)};
+  \foreach \y in {0.75, 0.6, 0.45} {
+    \fill[brown!70!black] (0.1,\y) circle (0.035);
+  }
+
+  % Horizontal reference and angle alpha
+  \draw[dashed_line] (0,-0.3) -- (3.2,-0.3);
+  \draw[->] (1.8,-0.3) arc (0:\ang:1.8) node[midway, right] {$\alpha$};
+\end{tikzpicture}

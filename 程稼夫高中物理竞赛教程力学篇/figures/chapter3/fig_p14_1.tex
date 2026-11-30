@@ -1,0 +1,29 @@
+\begin{tikzpicture}
+  % Turntable and vertical axis
+  \draw[dashed_line, thick] (0, -0.5) -- (0, 3.2);
+  \draw[->, thin] (-0.38, 2.85) arc[start angle=180, end angle=360, x radius=0.38, y radius=0.11];
+  \node[right] at (0.38, 2.85) {$\omega$};
+
+  % Turntable base
+  \fill[ground] (-0.4, -0.25) rectangle (4.6, 0);
+  \draw[thick] (-0.4, 0) -- (4.6, 0);
+
+  % 3:4:5 incline fixed on turntable
+  \coordinate (A) at (0.5, 0);
+  \coordinate (B) at (3.7, 0);
+  \coordinate (C) at (3.7, 2.4);
+  \draw[thick, fill=gray!12] (A) -- (B) -- (C) -- cycle;
+
+  % Block on incline
+  \begin{scope}[shift={(A)}, rotate=36.87]
+    \draw[thick, fill=gray!30] (1.6, 0) rectangle (2.3, 0.45);
+  \end{scope}
+
+  % Distance r = 40 cm from axis to block
+  \coordinate (Mpos) at ($(A)!0.48!(C)$);
+  \draw[dashed_line] (Mpos) -- (Mpos |- 0, 0);
+  \draw[<->, thin] (0, 0.65) -- (Mpos |- 0, 0.65) node[midway, above] {$r$};
+
+  % Angle label
+  \pic[draw, angle radius=0.55cm, "$\theta$", angle eccentricity=1.4] {angle = B--A--C};
+\end{tikzpicture}

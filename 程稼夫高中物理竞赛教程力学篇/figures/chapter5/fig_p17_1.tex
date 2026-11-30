@@ -1,0 +1,16 @@
+\begin{tikzpicture}[scale=0.9]
+  \coordinate (C) at (3.2,1.5);
+  \draw[dashed_line] (0.2,1.5) -- (5.0,1.5);
+  % Particle 1
+  \draw[fill=black] (0.8,1.5) circle (0.1);
+  \node[above] at (0.8,1.65) {$1$};
+  \draw[vel] (0.95,1.5) -- (2.2,1.5) node[midway, above] {$u$};
+  % Particle 2 at angle theta
+  \draw[fill=black] (1.4,0.2) circle (0.1);
+  \node[below right] at (1.45,0.2) {$2$};
+  \draw[vel] (1.5,0.27) -- (2.45,0.96) node[midway, below right] {$u$};
+  \draw[dashed_line] (1.4,0.2) -- (C);
+  % Angle theta
+  \draw (2.5,1.5) arc (180:216:0.7);
+  \node at (2.25,1.22) {$\theta$};
+\end{tikzpicture}

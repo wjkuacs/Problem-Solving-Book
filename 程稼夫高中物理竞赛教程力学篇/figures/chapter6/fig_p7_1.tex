@@ -1,0 +1,23 @@
+\begin{tikzpicture}[scale=1.0]
+  % Fixed vertical wall on the right
+  \draw[wall] (3.4, -0.8) rectangle (3.7, 2.4);
+  \draw[thick] (3.4, -0.8) -- (3.4, 2.4);
+
+  % Balls A, B, C
+  \node[dot_node, minimum size=5.5pt, label=below:$A$] (A) at (0, 0.4) {};
+  \node[dot_node, minimum size=5.5pt, label=below:$B$] (B) at (1.8, 0.4) {};
+  % alpha = 35 deg, l = 1.8
+  \coordinate (Cpos) at ($(B)+(35:1.8)$);
+  \node[dot_node, minimum size=5.5pt, label=left:$C$] (C) at (Cpos) {};
+
+  % Rods AB and BC
+  \draw[very thick] (A) -- node[below] {$l$} (B);
+  \draw[very thick] (B) -- node[above left] {$l$} (C);
+
+  % Extension of AB for angle alpha
+  \draw[dashed_line] (B) -- ++(1.2, 0) coordinate (Bext);
+  \pic[draw, angle radius=0.55cm, angle eccentricity=1.35, "$\alpha$"] {angle = Bext--B--C};
+
+  % Velocity V
+  \draw[vel] (A) ++(0, 0.5) -- ++(0.9, 0) node[midway, above] {$V$};
+\end{tikzpicture}

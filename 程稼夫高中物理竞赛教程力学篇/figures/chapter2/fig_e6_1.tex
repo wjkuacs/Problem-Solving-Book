@@ -1,0 +1,21 @@
+\begin{tikzpicture}[scale=0.9]
+  % Vertical cylinder of radius R
+  \def\R{1.5}
+  \draw[thick] (-\R,0) -- (-\R,3.8);
+  \draw[thick] (\R,0) -- (\R,3.8);
+  \draw[thick] (0,0) ellipse (\R cm and 0.45cm);
+  \draw[thick] (0,3.8) ellipse (\R cm and 0.45cm);
+
+  % Axis
+  \draw[dashed_line] (0,-0.3) -- (0,4.1);
+  \draw[<->, thin] (0,3.8) -- (\R,3.8) node[midway, above, font=\small] {$R$};
+
+  % Helical trajectory on inner wall (two turns)
+  \draw[vel, thick, domain=0:360, samples=60, smooth] plot ({\R*cos(\x)}, {0.6 + 1.4*\x/360 - 0.45*sin(\x)});
+  \draw[thick, blue!75!black, domain=360:720, samples=60, smooth] plot ({\R*cos(\x)}, {0.6 + 1.4*\x/360 - 0.45*sin(\x)});
+
+  % Pitch h dimension
+  \draw[dashed_line] (\R,0.6) -- (\R+0.55,0.6);
+  \draw[dashed_line] (\R,2.0) -- (\R+0.55,2.0);
+  \draw[<->, thin] (\R+0.4,0.6) -- (\R+0.4,2.0) node[midway, right, font=\small] {$h$};
+\end{tikzpicture}

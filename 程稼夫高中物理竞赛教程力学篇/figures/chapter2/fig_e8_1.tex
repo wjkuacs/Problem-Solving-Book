@@ -1,0 +1,29 @@
+\begin{tikzpicture}[scale=0.9]
+  % Fixed pivot O
+  \coordinate (O) at (0,0);
+  \coordinate (A) at (0,2.0);
+  \coordinate (B) at (2.0,2.0);
+
+  \draw[ground] (-0.35,-0.2) rectangle (0.35,0);
+  \draw[thick] (-0.35,0) -- (0.35,0);
+
+  % Vertical guide for slider B
+  \draw[wall] (2.25,0.6) rectangle (2.5,3.2);
+  \draw[thick] (2.25,0.6) -- (2.25,3.2);
+
+  % Links OA and AB
+  \draw[very thick] (O) -- (A) node[midway, left, font=\small] {$a$};
+  \draw[very thick] (A) -- (B) node[midway, above, font=\small] {$a$};
+
+  % Right angle at A
+  \draw[thin] (0,1.8) -- (0.2,1.8) -- (0.2,2.0);
+
+  % Slider B
+  \draw[thick, fill=gray!25] ($(B)+(-0.18,-0.22)$) rectangle ($(B)+(0.24,0.22)$);
+  \node[dot_node, label=below left:$O$] at (O) {};
+  \node[dot_node, label=above left:$A$] at (A) {};
+  \node[dot_node, label=above:$B$] at (B) {};
+
+  % Velocity v of slider B perpendicular to AB
+  \draw[vel] (B) -- ++(0,-1.1) node[left, midway] {$\vec{v}$};
+\end{tikzpicture}

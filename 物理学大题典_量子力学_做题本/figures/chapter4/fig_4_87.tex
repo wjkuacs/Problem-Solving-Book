@@ -1,0 +1,44 @@
+\begin{tikzpicture}[scale=0.9]
+  % Source and collimator
+  \draw[thick] (-0.6, -0.22) rectangle (-0.1, 0.22);
+  \draw[thick] (0.2, -0.75) -- (0.2, -0.08);
+  \draw[thick] (0.2, 0.08) -- (0.2, 0.75);
+
+  % Beam line
+  \draw[thick] (-0.1, 0) -- (7.5, 0);
+
+  % SG Magnet A
+  \draw[thick] (0.8, 1.1) -- (0.8, 0.18) -- (2.1, 0.18) -- (2.1, 1.1);
+  \draw[thick] (0.8, -1.1) -- (0.8, -0.18) -- (2.1, -0.18) -- (2.1, -1.1);
+  \fill (1.45, 0) circle (1.5pt);
+  \node[above] at (1.45, 0.18) {$A$};
+
+  % Magnetic field region B of length L
+  \begin{scope}
+    \clip (2.6, -0.55) rectangle (4.4, 0.55);
+    \foreach \x in {2.2, 2.5, ..., 4.8} {
+      \draw[thin] (\x, 0.6) -- (\x+0.7, -0.6);
+    }
+  \end{scope}
+  \draw[dashed, thick] (2.6, -0.55) rectangle (4.4, 0.55);
+  \draw[-{Stealth[length=2.2mm]}, thick] (3.0, 0.85) -- (4.1, 0.85) node[midway, above] {$B$};
+  \draw[thin] (2.6, -0.7) -- (2.6, -1.05);
+  \draw[thin] (4.4, -0.7) -- (4.4, -1.05);
+  \draw[{Stealth[length=1.6mm]}-{Stealth[length=1.6mm]}, thick] (2.6, -0.88) -- (4.4, -0.88) node[midway, fill=white, inner sep=1.5pt] {$L$};
+
+  % SG Magnet B
+  \draw[thick] (5.0, 1.1) -- (5.0, 0.18) -- (6.3, 0.18) -- (6.3, 1.1);
+  \draw[thick] (5.0, -1.1) -- (5.0, -0.18) -- (6.3, -0.18) -- (6.3, -1.1);
+  \fill (5.65, 0) circle (1.5pt);
+  \node[above] at (5.65, 0.18) {$B$};
+
+  % Detector screen with two peaks
+  \draw[thick] (7.5, -1.0) -- (7.5, -0.55) -- (7.25, -0.4) -- (7.5, -0.25) -- (7.5, 0.25) -- (7.25, 0.4) -- (7.5, 0.55) -- (7.5, 1.0);
+
+  % Coordinate triad on right
+  \begin{scope}[shift={(8.65, -0.2)}]
+    \draw[-{Stealth[length=1.8mm]}, thick] (0, 0) -- (0, 0.7) node[above] {$z$};
+    \draw[-{Stealth[length=1.8mm]}, thick] (0, 0) -- (0.65, 0) node[right] {$y$};
+    \draw[-{Stealth[length=1.8mm]}, thick] (0, 0) -- (-0.45, -0.45) node[below left] {$x$};
+  \end{scope}
+\end{tikzpicture}

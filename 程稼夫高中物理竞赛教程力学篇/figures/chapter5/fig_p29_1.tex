@@ -1,0 +1,18 @@
+\begin{tikzpicture}[scale=0.9]
+  \draw[thick] (-2.8,0) -- (2.8,0);
+  \fill[ground] (-2.8,-0.25) rectangle (2.8,0);
+  % Semicircular ring M, radius R=2.0
+  \draw[very thick] (2.0,0) arc (0:180:2.0);
+  \node[below right] at (2.0,0) {$A$};
+  \node[below] at (0,0) {$O$};
+  \node at (-1.3,1.8) {$M$};
+  % Vertical dashed line and radius at angle theta
+  \draw[dashed_line] (0,0) -- (0,2.3);
+  \draw[dashed_line] (0,0) -- (45:2.0) node[midway, below right] {$R$};
+  % Bead m on ring
+  \draw[thick, fill=gray!40] (45:2.0) circle (0.14);
+  \node[above right] at (45:2.1) {$m$};
+  % Angle theta
+  \draw (0,0.75) arc (90:45:0.75);
+  \node at (0.3,0.98) {$\theta$};
+\end{tikzpicture}

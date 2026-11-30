@@ -1,0 +1,40 @@
+\begin{tikzpicture}[scale=0.85]
+  % (a) fixed hinge A1
+  \begin{scope}[shift={(0,0)}]
+    \draw[thick] (-0.8,0) -- (1.2,0);
+    \fill[ground] (-0.8,-0.25) rectangle (1.2,0);
+    \draw[thick] (0.2,0) -- (0.2,2.4);
+    \draw[fill=white, thick] (0.2,0) circle (0.07);
+    \node[below right] at (0.2,0) {$A_1$};
+    \draw[fill=gray!40, thick] (0.2,2.4) circle (0.14);
+    \node[above] at (0.2,2.55) {$P$};
+    \node[right] at (0.35,2.4) {$m$};
+    \node[left] at (0.2,1.2) {$l$};
+    \node at (0.2,-0.7) {(a)};
+  \end{scope}
+  % (b) hinge A2 on plank M
+  \begin{scope}[shift={(3.2,0)}]
+    \draw[thick] (-1.0,0) -- (1.4,0);
+    \fill[ground] (-1.0,-0.25) rectangle (1.4,0);
+    \draw[thick, fill=gray!15] (-0.7,0) rectangle (1.1,0.35);
+    \node[left] at (-0.7,0.175) {$M$};
+    \draw[thick] (0.2,0.35) -- (0.2,2.6);
+    \draw[fill=white, thick] (0.2,0.35) circle (0.07);
+    \node[below right] at (0.2,0.35) {$A_2$};
+    \draw[fill=gray!40, thick] (0.2,2.6) circle (0.14);
+    \node[above] at (0.2,2.75) {$P$};
+    \node[right] at (0.35,2.6) {$m$};
+    \node at (0.2,-0.7) {(b)};
+  \end{scope}
+  % (c) contact point A3 on rough ground
+  \begin{scope}[shift={(6.4,0)}]
+    \draw[thick] (-0.8,0) -- (1.2,0);
+    \fill[ground] (-0.8,-0.25) rectangle (1.2,0);
+    \draw[thick] (0.2,0) -- (0.2,2.4);
+    \node[below right] at (0.2,0) {$A_3$};
+    \draw[fill=gray!40, thick] (0.2,2.4) circle (0.14);
+    \node[above] at (0.2,2.55) {$P$};
+    \node[right] at (0.35,2.4) {$m$};
+    \node at (0.2,-0.7) {(c)};
+  \end{scope}
+\end{tikzpicture}

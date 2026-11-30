@@ -1,0 +1,22 @@
+\begin{tikzpicture}[scale=0.9]
+  % Ground
+  \draw[ground] (-2.2,-0.25) rectangle (2.6,0);
+  \draw[thick] (-2.2,0) -- (2.6,0);
+
+  % Ring of radius R
+  \def\R{1.4}
+  \coordinate (O) at (0,\R);
+  \draw[very thick] (O) circle (\R);
+  \node[dot_node, label=above left:$O$] at (O) {};
+
+  % Point P at same height as O
+  \coordinate (P) at (\R,\R);
+  \node[dot_node, label=right:$P$] at (P) {};
+
+  % Radius line OP and vertical radius
+  \draw[dashed_line] (O) -- (P) node[midway, below, font=\small, black] {$R$};
+  \draw[dashed_line] (O) -- (0,0);
+
+  % Velocity v_0 of center O
+  \draw[vel] (O) -- ++(1.3,0) node[above, midway] {$\vec{v}_0$};
+\end{tikzpicture}

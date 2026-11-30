@@ -1,0 +1,487 @@
+\bookchapter{8}{含时近似方法与跃迁}
+
+\begin{problem}{8.1}
+(1) 对于吸收或发射一个光子的原子态. 叙述电偶极选择定则. (2) 用光子的轨道角动量, 自旋, 螺旋度和宇称解释这个选择定则. (3) 用Bohr模型和经典公式
+
+\[
+P = \frac {2}{3} \frac {q ^ {2}}{c ^ {3}} \dot {V} ^ {2} (\mathrm{c.g.s\text{单位}})
+\]
+
+对氢原子 2p 态寿命作半径典估计. 用 e, $\displaystyle \hbar$ , c, a 和 $\displaystyle \omega$ 表示你的结果. P 是电荷为 q 加速度为 $\displaystyle \dot{V}$ 的粒子的辐射功率. a 是 Bohr 半径. $\displaystyle \omega$ 是圆轨道上的角速度. (4) 由 (3) 的答案, 2p 态宽度为多少电子伏特?
+\end{problem}
+
+\begin{problem}{8.2}
+一电子处在宽度从 $\displaystyle x = -\frac{a}{2}$ 到 $\displaystyle x = \frac{a}{2}$ 的一维无限深方势阱的 $\displaystyle n = 1$ 本征态. $\displaystyle t = 0$ 时在 $\displaystyle x$ 方向加一均匀电场 $\displaystyle E$ , 直至 $\displaystyle t = \tau$ 时撤去, 利用含时微扰论计算在 $\displaystyle t > \tau$ 时电子分别处于 $\displaystyle n = 2$ 及 $\displaystyle n = 3$ 的概率 $\displaystyle P_{2}$ 和 $\displaystyle P_{3}$ . 假设 $\displaystyle \tau \ll \frac{\hbar}{E_1 - E_2}$ . 指出为使含时微扰有效, 对题给参数有什么要求.
+\end{problem}
+
+\begin{problem}{8.3}
+一个质量为 $\displaystyle m$ 的粒子被置于一个长度为 $\displaystyle l$ 的一维势箱中. 其本征态定义为
+
+\[
+\psi_ {n} (x) = \sqrt {\frac {2}{l}} \sin \frac {n \pi x}{l}, \quad 0 \leqslant x \leqslant l
+\]
+
+\[
+E _ {n} = \frac {1}{2 m} \left(\frac {m \pi \hbar}{l}\right) ^ {2}, \quad n = \pm 1, \pm 2, \dots
+\]
+
+假设该粒子原来处于状态 $\displaystyle \left|n\right\rangle$ ，而势箱的长度在时间 $\displaystyle t\ll\hbar/E_{n}$ 内增加为2l(0$\displaystyle \leqslant $x$\displaystyle \leqslant $2l)。在此之后该粒子处于能量为 $\displaystyle E_{n}$ 的本征态的概率是多少？
+\end{problem}
+
+\begin{problem}{8.4}
+一个位于0到 $\displaystyle l$ 的无穷深势阱中有一粒子处于基态. $\displaystyle x = l$ 处的壁突然移动到 $\displaystyle x = 2l$ . (1) 计算粒子处于扩展后盒子内基态的概率. (2) 求扩展后盒子中该粒子最可能占有的态. (3) 假设盒子 $\displaystyle [0, l]$ 的壁突然解除，粒子原来处于基态，求自由了的粒子的动量分布.
+\end{problem}
+
+\begin{problem}{8.5}
+一个质量为 $\displaystyle m$ 的粒子处于一维谐振子势阱中， $\displaystyle V_{1} = \frac{1}{2} kx^{2}$ . (1) 粒子最初处在基态. 弹性系数突然增倍 $\displaystyle (k \to 2k)$ ，这样新的势阱就是 $\displaystyle V_{2} = kx^{2}$ . 测量粒子能量. 问发现粒子在新势阱 $\displaystyle V_{2}$ 的基态的概率是多少? (2) 弹性系数和(1)中一样突然增倍，所以 $\displaystyle V_{1}$ 突变为 $\displaystyle V_{2}$ ，但是新势阱中粒子的能量没有被测量. 而是在经过了 $\displaystyle T$ 时间后弹性系数突然回到了初值，问 $\displaystyle T$ 为何值可以使粒子态完全回复到 $\displaystyle V_{1}$ 阱的基态?
+\end{problem}
+
+\begin{problem}{8.6}
+一个在 $\displaystyle x$ 方向上运动的粒子被两堵位于 $\displaystyle x = 0$ 和 $\displaystyle x = a$ 的墙束缚在中间，如果粒子处于基态，它的能量是多少？设想墙忽然被分开相距无穷远，粒子动量值在 $\displaystyle p$ 到 $\displaystyle p + dp$ 间的概率是多少？这样粒子的能量是多少？如果结果与原先的基态能量不符，你如何看待有关能量守恒的问题？
+\end{problem}
+
+\begin{problem}{8.7}
+处于基态的一个带电谐振子上突然加上一个均匀电场，试求该谐振子受到此微扰后跃迁到激发态的概率.
+\end{problem}
+
+\begin{problem}{8.8}
+处于基态的原子的原子核，受到急剧冲撞后具有速度 $\displaystyle u$ ，撞击时间为 $\displaystyle \tau$ ，假定 $\displaystyle \tau$ 既小于电子周期，又小于 $\displaystyle a / u(a$ 为原子大小).求该原子在冲撞下的激发概率.
+\end{problem}
+
+\begin{problem}{8.9}
+求氢原子受到突然“冲撞”后激发和电离的总概率(参考上题).
+\end{problem}
+
+\begin{problem}{8.10}
+设有一系统，在 $\displaystyle t = 0$ 时刻处于两重简并能级的 $\displaystyle \psi_1^{(0)}$ 态，在某一恒定微扰势 $\displaystyle V$ 作用下发生跃迁，求 $\displaystyle t$ 时刻该系统跃迁到同一能级的 $\displaystyle \psi_2^{(0)}$ 态的概率.
+\end{problem}
+
+\begin{problem}{8.11}
+设有一周期性微扰 $\displaystyle V = Fe^{-i\omega t} + F^{\dagger}\mathrm{e}^{\mathrm{i}\omega t}$ ，其频率 $\displaystyle \omega$ 满足 $\displaystyle E_{m}^{(0)} - E_{n}^{(0)} = \hbar (\omega +\varepsilon)$ $\displaystyle \varepsilon$ 是一个小量. 求Schrödinger方程本征值为 $\displaystyle E_{m}^{(0)}$ 和 $\displaystyle E_{n}^{(0)}$ 的本征态受这种微扰后的改变量.
+\end{problem}
+
+\begin{problem}{8.12}
+设含时系统 $\displaystyle H(t)$ 作绝热演化，初态为对应 $\displaystyle E(0)$ 的定态 $\displaystyle \left|\varphi (0)\right\rangle$ 。由于演化无限缓慢，这时有 $\displaystyle \left|\varphi (t)\right\rangle$ 存在，使得下面准定态方程成立
+
+\[
+H (t) \big | \varphi (t) \big \rangle = E (t) \big | \varphi (t) \big \rangle
+\]
+
+(1) 证明此时初态为 $\displaystyle \left|\varphi(0)\right\rangle$ 的含时 Schrödinger 方程
+
+\[
+\mathrm{i} \hbar \frac {\partial | \psi (t) \rangle}{\partial t} = H (t) | \psi (t) \rangle
+\]
+
+的解 $\displaystyle \left|\psi(t)\right\rangle$ 可以表示为
+
+\[
+\left| \psi (t) \right\rangle = \exp \left\{- \frac {\mathrm{i}}{\hbar} \int_ {0} ^ {t} E (\tau) \mathrm{d} \tau \right\} \exp \{\mathrm{i} \gamma (t) \} | \varphi (t) \rangle
+\]
+
+求出 $\displaystyle \gamma(t)$ 的表达式.
+
+(2) 这里相位 $\displaystyle \gamma(t)$ 包括两种情况，平庸情况： $\displaystyle \gamma(t)$ 表达式是可积单值的，系统绝热演化一周返回 $\displaystyle |\varphi(0)\rangle$ 时， $\displaystyle \gamma(\tau) = 0$ ( $\displaystyle \tau$ 为周期时间)；非平庸情况： $\displaystyle \gamma(t)$ 表达式是不可积的，多值的 $\displaystyle \gamma(\tau) \neq 0$ ，这便是著名的 Berry 相位。试分析平庸的 $\displaystyle \gamma(t)$ 是否总是恒为零。
+\end{problem}
+
+\begin{problem}{8.13}
+如题图8.13所示由于 $\displaystyle \beta$ 衰变，一原子核的电量突然由 $\displaystyle Z$ 变为 $\displaystyle Z + 1$ 。问 $\displaystyle \beta$ 衰变后，原来在 $\displaystyle K$ 轨道的电子仍留在 $\displaystyle K$ 轨道上的概率是多少？忽略所有的电子之间的
+
+相互作用.
+\questionfigure{figures/chapter8/fig_8_13.tex}{8.13}
+\end{problem}
+
+\begin{problem}{8.14}
+氘( $\displaystyle ^{3}$ H)可放出$\displaystyle \beta $粒子而自发衰变成 $\displaystyle ^{3}$ He离子( $\displaystyle ^{3}$ He $\displaystyle ^{+}$ ). 电子离开如此之快，整个过程只显示出核电荷从Z=1变到Z=2. 计算He $\displaystyle ^{+}$ 留在基态的概率.
+\end{problem}
+
+\begin{problem}{8.15}
+氘(质量数为 3 的氢)具有 $\displaystyle \beta$ 放射性，并且衰变成质量数为 3 的氦核( $\displaystyle ^{3}He$ )，同时放出一个电子和一个中微子。假设原先束缚在氚原子中的电子处于基态，并且该电子与衰变产生的 $\displaystyle {}^{3}He$ 核结合在一起形成 $\displaystyle {}^{3}He^{+}$ 离子。(1) 计算 $\displaystyle {}^{3}He^{+}$ 离子处于 1s 态的概率。(2) $\displaystyle {}^{3}He^{+}$ 离子处于 2p 态的概率是多少？
+\end{problem}
+
+\begin{problem}{8.16}
+一束在 $\displaystyle x$ 方向极化的热中子束，在 $\displaystyle t = 0$ 时刻通过一个不变磁场 $\displaystyle \pmb{B}$ ，磁场 $\displaystyle \pmb{B}$ 沿子轴方向。（1）证明中子的自旋态 $\displaystyle \psi(t)$ 是算符 $\displaystyle S_{\rho}$ 的本征态（ $\displaystyle S_{\rho}$ 是自旋角动量沿 $\displaystyle (\cos \rho, \sin \rho, 0)$ 方向的分量），这里 $\displaystyle \rho = 2\mu_{\mathrm{n}} B t / \hbar$ （ $\displaystyle \mu_{\mathrm{n}}$ 是中子的磁矩）。(2）证明这一结果与一进动陀螺的经典结果一致。（3）当 $\displaystyle B = 10.00 \mathrm{mT}$ ，自旋转动 $\displaystyle 2\pi$ 的时间是 $\displaystyle 3.429\mu \mathrm{s}$ 。计算 $\displaystyle \mu_{\mathrm{n}}$ 的值（用核磁子表示）。
+\end{problem}
+
+\begin{problem}{8.17}
+(1) 三态氢分子(质子自旋态 $\displaystyle S = 1$ )束沿 $\displaystyle y$ 轴运动，通过一个磁场沿 $\displaystyle x$ 轴方向的Stern-Gerlach实验装置(题图8.17)分子束从装置射出后， $\displaystyle M_{s} = 1$ 的分子又通过第二个Stern-Gerlach实验仪，它的磁场同样沿 $\displaystyle x$ 轴。一个常磁场 $\displaystyle \pmb{B}$ 沿 $\displaystyle z$ 轴方向位于两个实验仪器的通路上。证明从第二个实验仪器出来的 $\displaystyle M_{s} = 1,0,-1$ 的分子数的比例是
+
+\[
+\cos^ {4} (\omega t / 2), \quad 2 \sin^ {2} (\omega t / 2) \cos^ {2} (\omega t / 2), \quad \sin^ {4} (\omega t / 2)
+\]
+
+这里 $\displaystyle \omega = 2\mu_{p}B / \hbar, t$ 是分子在磁场 $\displaystyle B$ 中的飞行时间 $\displaystyle (\mu_{p}$ 是质子的磁矩.)(2) 当处于 $\displaystyle B$ 中的路程长为 $\displaystyle 20\mathrm{mm}$ ，分子能量为 $\displaystyle 25\mathrm{meV}$ ，这时将发现，若磁场 $\displaystyle B = 1.80\left(n + \frac{1}{2}\right)\mathrm{mT}$ 时第二个实验仪中没有 $\displaystyle M_{s} = 1$ 的分子出来，这里 $\displaystyle n$ 为整数。由此导出 $\displaystyle \mu_{p}$ 的大小用核磁子表示(ortho 氢分子中的电子的自旋是反平行的).
+\questionfigure{figures/chapter8/fig_8_17.tex}{8.17}
+\end{problem}
+
+\begin{problem}{8.18}
+一个质量为 $\displaystyle m$ ，角频率为 $\displaystyle \omega$ 的一维谐振子，在 $\displaystyle t = 0$ 时初态为
+
+\[
+\psi (0) = \frac {1}{\sqrt {2 S}} \sum | n \rangle
+\]
+
+这里 $\displaystyle |n\rangle$ 是Hamilton量的量子数为n的本征态,求和从n=N-S到 $\displaystyle N+S$ ,并且有 $\displaystyle N\gg S\gg1$ .
+(1) 证明位移的平均值按正弦规律变化，振幅为 $\displaystyle (2\hbar N/m\omega)^{1/2}$ . (2) 将上述结果与一个经典
+
+谐振子的位移随时间的变化相比较.
+\end{problem}
+
+\begin{problem}{8.19}
+一个处于基态的氢原子系统被放置在平行板电容器的两极板之间。一个脉冲电压被加在电容器两极板上，在电容器内产生一个均匀电场
+
+\[
+\varepsilon = 0, \quad t <   0; \quad \varepsilon = \varepsilon_ {0} e ^ {- t / \tau}, \quad t > 0
+\]
+
+(1) 证明，很长时间后处于 $\displaystyle 2\mathrm{p}(m = 0)$ 态的原子的比例(一阶近似下)是
+
+\[
+\frac {2 ^ {1 5}}{3 ^ {1 0}} \cdot \frac {a _ {0} ^ {2} e ^ {2} \varepsilon_ {0} ^ {2}}{\hbar^ {2} (\omega^ {2} + 1 / \tau^ {2})}
+\]
+
+这里 $\displaystyle a_0$ 是 Bohr 半径, $\displaystyle \hbar\omega$ 是 2p 态与基态之间的能量差. (2) 处于 2s 态的原子的比例是多少?
+\end{problem}
+
+\begin{problem}{8.20}
+一个原子体系能够产生从激发态到基态的辐射跃迁. 若跃迁速率为 $\displaystyle \gamma$ ，证明辐射的能量谱是Lorentz型的且角频率的半高宽等于 $\displaystyle \gamma$ .
+\end{problem}
+
+\begin{problem}{8.21}
+中性 $\displaystyle \kappa$ 介子态 $\displaystyle \left|K^0\right\rangle$ 和 $\displaystyle \left|\bar{K}^0\right\rangle$ 可以用态 $\displaystyle \left|K_1\right\rangle, \left|K_5\right\rangle$ 来表示
+
+\[
+\left| K ^ {0} \right\rangle = \frac {1}{\sqrt {2}} \left(\left| K _ {1} \right\rangle + \left| K _ {\mathrm{s}} \right\rangle\right)
+\]
+
+\[
+\left| \bar {K} ^ {0} \right\rangle = \frac {1}{\sqrt {2}} \left(\left| K _ {1} \right\rangle - \left| K _ {\mathrm{s}} \right\rangle\right)
+\]
+
+态 $\displaystyle \left|K_{1}\right\rangle$ 和 $\displaystyle \left|K_{s}\right\rangle$ 有确定的寿命 $\displaystyle \tau_{1}=1/\gamma_{1}$ 和 $\displaystyle \tau_{s}=1/\gamma_{s}$ ，且有不同的静止能 $\displaystyle m_{1}c^{2}\neq m_{s}c^{2}.t=0$ 时刻产生一个介子， $\displaystyle \left|\psi(t=0)\right\rangle=\left|K^{0}\right\rangle$ ，用 $\displaystyle P_{0}(t)$ 表示t时刻发现系统处于 $\displaystyle \left|K^{0}\right\rangle$ 态的概率， $\displaystyle \bar{P}_{0}(t)$ 则表示处于 $\displaystyle \left|\bar{K}^{0}\right\rangle$ 态的概率，求 $\displaystyle P_{0}(t)-\bar{P}_{0}(t)$ 的表达式，以 $\displaystyle \gamma_{1},\gamma_{s},m_{1}c^{2}$ 和 $\displaystyle m_{s}c^{2}$ 来表示(不考虑CP不守恒).
+\end{problem}
+
+\begin{problem}{8.22}
+一原子四个最低能级态为(题图 8.22)
+
+\[
+E _ {0} = - 1 4. 0 \mathrm{eV}, E _ {1} = - 9. 0 \mathrm{eV}, E _ {2} = - 7. 0 \mathrm{eV}, E _ {3} = - 5. 5 \mathrm{eV}
+\]
+
+对 $\displaystyle i \to j$ 跃迁的跃迁率 $\displaystyle A_{ij}$ (Einstein 系数) 为
+
+\[
+A _ {1 0} = 3. 0 \times 1 0 ^ {8} \mathrm{s} ^ {- 1}, \quad A _ {2 0} = 1. 2 \times 1 0 ^ {8} \mathrm{s} ^ {- 1}
+\]
+
+\[
+A _ {3 0} = 4. 5 \times 1 0 ^ {7} \mathrm{s} ^ {- 1}, \quad A _ {2 1} = 8. 0 \times 1 0 ^ {7} \mathrm{s} ^ {- 1}
+\]
+
+\[
+A _ {3 1} = 0, A _ {3 2} = 1. 0 \times 1 0 ^ {7} \mathrm{s} ^ {- 1}
+\]
+
+设想有个包含大量处于 $\displaystyle E_{2}$ 能级的原子容器. (1) 求单位时间 $\displaystyle E_{2} \rightarrow E_{0}$ 跃迁与 $\displaystyle E_{2} \rightarrow E_{1}$ 跃迁
+
+所发射的能量比.(2) 计算 $\displaystyle E_{2}$ 能级的辐射寿命.
+\questionfigure{figures/chapter8/fig_8_22.tex}{8.22}
+\end{problem}
+
+\begin{problem}{8.23}
+一个处于第一激发态(2p)的氢原子位于一空腔中，当空腔的温度等于多少时，自发跃迁概率和受激跃迁概率相等？
+\end{problem}
+
+\begin{problem}{8.24}
+处于基态的一个氢原子(由无自旋电子和质子组成)被放置在一平板电容器之间，并受一均匀弱电场
+
+\[
+E = E _ {0} \mathrm{e} ^ {- \Gamma t} \theta (t)
+\]
+
+作用，其中 $\displaystyle \theta(t)$ 为阶梯函数 $\displaystyle \theta(t) = 0, t < 0$ ，且 $\displaystyle \theta(t) = 1, t > 0$ 。求经过长时间后，原子处于 $\displaystyle n = 2$ 中任意态的概率，准确到第一阶。球坐标中氢原子的一些波函数为
+
+\[
+\psi_ {1 0 0} = \frac {1}{\sqrt {\pi a _ {0} ^ {3}}} e ^ {- r / a _ {0}}
+\]
+
+\[
+\psi_ {2 1 0} = \frac {1}{\sqrt {3 2 \pi a _ {0} ^ {3}}} \mathrm{e} ^ {- \gamma / 2 a _ {0}} \frac {r}{a _ {0}} \cos \theta
+\]
+
+\[
+\psi_ {2 0 0} = \frac {1}{\sqrt {8 \pi a _ {0} ^ {3}}} \left(1 - \frac {r}{2 a _ {0}}\right) e ^ {- r / 2 a}
+\]
+
+\[
+\psi_ {2 1 \pm 1} = \mp \frac {1}{\sqrt {6 4 \pi a _ {0} ^ {3}}} \cdot \frac {r}{a _ {0}} \mathrm{e} ^ {- r / 2 a _ {0}} \sin \theta \mathrm{e} ^ {\pm \mathrm{i} \phi}
+\]
+
+一个有用的积分是
+
+\[
+\int_ {0} ^ {\infty} \mathrm{d} x x ^ {n} \mathrm{e} ^ {- a ^ {x}} = \frac {n !}{a ^ {n + 1}}
+\]
+\end{problem}
+
+\begin{problem}{8.25}
+设有由质量为 $\displaystyle M$ 的相同的两个原子组成的双原子分子，两原子相距为 $\displaystyle D$ 。分子是电极化的且绕通过质心垂直于两原子联线的轴转动。（1）用角动量量子数 $\displaystyle J$ 和其他力学参量表出分子转动态的能量。（2）导出分子转动态的电偶极辐射的选择定则。（3）确定转动分子电偶极辐射的频率对 $\displaystyle J$ 的依赖关系。（把答案表示为 $\displaystyle J, M, D$ 和其他必须引入的普适常数的函数）。
+\end{problem}
+
+\begin{problem}{8.26}
+(1) 一个质量为 $\displaystyle m$ 的粒子束缚在一个宽为 $\displaystyle l$ 的一维深方阱势中(题图8.26(a))求在势阱底部上粒子基态和头两个激发态的能量，画出相应波函数。(2) 计算从头两个激发态到基态间电偶极跃迁的距阵元，并解释任何定量差别(不必算出所有积分). (3) 给出系统任意两个态之间电偶极跃迁的一般选择定则.
+\questionfigure{figures/chapter8/fig_8_26.tex}{8.26}
+\end{problem}
+
+\begin{problem}{8.27}
+考虑一维无限深势阱中的一个粒子(题图8.27). 令原点位于势阱中心. (1) 所允许的能量是多少? (2) 所允许的波函数是什么? (3) 对哪类解微扰势 $\displaystyle \Delta V(x) = kx$ 对能量无第一级效应? (4) 若态之间可发生偶极辐射跃迁, 则选择定则是什么?
+\questionfigure{figures/chapter8/fig_8_27.tex}{8.27}
+\end{problem}
+
+\begin{problem}{8.28}
+一个做一维运动的，电荷为 $\displaystyle q$ 的粒子，初始时受到位于原点的 $\displaystyle \delta$ -函数势束缚。从 $\displaystyle t = 0$ 到 $\displaystyle t = \tau$ 这段时间内，该粒子受到一沿 $\displaystyle X$ 方向的匀强电场 $\displaystyle \varepsilon_0$ 作用。本题的目的是求出 $\displaystyle t > \tau$ 时该粒子处于一个能量范围在 $\displaystyle E_k$ 和 $\displaystyle E_k + \mathrm{d}E_k$ 之间的非束缚的概率。(1) 求对应于 $\displaystyle \delta$ -函
+
+\[
+V (x) = - A \delta (x)
+\]
+
+用满足箱长度为 $\displaystyle L$ 的周期性边界条件的自由粒子态来近似. 求波矢为 $\displaystyle k$ 的归一化波函数 $\displaystyle \psi_{k}(x)$ , 求其态密度, 并表为 $\displaystyle k$ 的函数 $\displaystyle D(k)$ 和自由粒子能量 $\displaystyle E_{k}$ 的函数 $\displaystyle D(E_{k})$ . (3) 假设电场可以当作微扰处理. 写下 Hamilton 量中的微扰项 $\displaystyle \widehat{H}_{1}$ , 并求 $\displaystyle \widehat{H}_{1}$ 在初态和末态间的矩阵元 $\displaystyle \left\langle k \mid \widehat{H}_{1} \mid 0 \right\rangle$ . (4) 由于弱微扰哈密顿量 $\displaystyle \widehat{H}_{1}(t)$ 引起的, 从初态 $\displaystyle |I\rangle$ 到末态 $\displaystyle |F\rangle$ 的跃迁概率为
+
+\[
+P _ {I \rightarrow F} (t) = \frac {1}{\hbar^ {2}} \left| \int_ {- \infty} ^ {+} \left\langle F \left| \widehat {H} _ {1} \left(t ^ {\prime}\right)\right| I \right\rangle e ^ {i \omega_ {F I} t} d t ^ {\prime} \right| ^ {2}
+\]
+
+式中， $\displaystyle \omega_{FI}\equiv(E_{F}-E_{I})/\hbar$ ．求 $\displaystyle t>\tau$ 时粒子处于一个能量范围在 $\displaystyle E_{k}$ 和 $\displaystyle E_{k}+dE_{k}$ 之间的非束缚态的概率 $\displaystyle P(E_{k})dE_{k}$ 的表达式.
+\end{problem}
+
+\begin{problem}{8.29}
+设有一个两能级原子，它具有能级差为 $\displaystyle E_{2} - E_{1} = \hbar \omega_{12}$ 的两个态 $\displaystyle \left|1\right\rangle$ 和 $\displaystyle \left|2\right\rangle$ 。一开始，原子处于其基态 $\displaystyle \left|1\right\rangle$ ，现受到电磁辐射 $\displaystyle E = E_{m}(\mathrm{e}^{\mathrm{i}\omega t} + \mathrm{e}^{-\mathrm{i}\omega t})$ 的作用。(1) 若 $\displaystyle \omega = \omega_{12}$ 计算过一段时间 $\displaystyle t$ 后，原子处于态 $\displaystyle \left|2\right\rangle$ 的概率。(2) 若 $\displaystyle \omega$ 只是近似地等于 $\displaystyle \omega_{12}$ ，这同上面的情况有何定性的差别？重新计算上述概率。
+\end{problem}
+
+\begin{problem}{8.30}
+在 HCl 分子中观察到了波数(以 cm $\displaystyle ^{-1}$ 作单位)为 83.03, 103.73, 124.30, 145.03, 165.51 和 185.86 的吸收线。这些是振动跃迁还是转动跃迁？若是前者，它的特征频率是多少？若是后者，它所对应的 J 值是多少？HCl 的惯量矩是多少？若是那样的话，估计两核子的间距。
+\end{problem}
+
+\begin{problem}{8.31}
+考虑一最初处于基态 $\displaystyle |0\rangle$ 的任意量子力学系统. 在 $\displaystyle t = 0$ 时刻. 加上一形式为 $\displaystyle H'(t) = H_0e^{-t / T}$ 的扰动. 证明在很长时间后, 系统处于态 $\displaystyle |1\rangle$ 的概率由下式给定
+
+\[
+\frac {\left| \left\langle 0 \right| H _ {0} \left| 1 \right\rangle \right| ^ {2}}{(\hbar / T) + (\Delta \varepsilon) ^ {2}}
+\]
+
+式中， $\displaystyle \Delta \varepsilon$ 是态 $\displaystyle |0\rangle$ 和态 $\displaystyle |1\rangle$ 间的能级差。指出在得到你的结论过程中应用了什么假设。
+\end{problem}
+
+\begin{problem}{8.32}
+一个电荷为 $\displaystyle e$ 的粒子被禁闭在各边为 $\displaystyle 2b$ 的立方盒子中，给定一个电场
+
+\[
+\pmb {E} = \left\{ \begin{array}{c c} {{0,}} & {{t <   0}} \\ {{\pmb {E} _ {0} \mathrm{e} ^ {- \alpha t},}} & {{t > 0}} \end{array} \right. \qquad \alpha \text {\text{为正常数}}
+\]
+
+$\displaystyle E_0$ 垂直于盒子的某一面. $\displaystyle t = 0$ 时. 带电粒子处于基态, 求 $\displaystyle t = \infty$ 时粒子处于第一激发态的概率. 计算到 $\displaystyle E_0$ 的最低阶(可将结果保留在无量纲定积分的形式).
+\end{problem}
+
+\begin{problem}{8.33}
+一个 $\displaystyle {}^{27}AI$ 核被束缚在自然频率为 $\displaystyle \omega$ 的一维谐振子势阱中，记各态为 $\displaystyle \psi_{m\alpha} = \psi_m(x)\phi_\alpha$ ，其中 $\displaystyle \psi_m(x)(m=0,1,2,\cdots)$ 是谐振子势场中的本征态，描写质心运动；而 $\displaystyle \phi_\alpha(\alpha=0,1,2,\cdots)$ 为确定核的内部状态的波函数。假定核一开始处于状态 $\displaystyle \psi_0(x)\phi_1$ ，然后衰变到基态 $\displaystyle \phi_0$ ，同时在 x 方向上发射一个光子。假定核激发能比谐振子激发能大得多： $\displaystyle E^* = (E_{\alpha=1} - E_{\alpha=0}) \gg \hbar\omega$ 。(1) 发射光子后核的波函数为何？(2) 计算相对概率 $\displaystyle P_1/P_0$ ，其中 $\displaystyle P_n$ 是核子处于态 $\displaystyle \psi_{n0} = \psi_n(x)\phi_0$ 的概率。(3) 设 $\displaystyle E^* = 840keV, \hbar\omega = 1keV$ ，估计 $\displaystyle P_1/P_0$ 的数值。
+\end{problem}
+
+\begin{problem}{8.34}
+考虑一个 $\displaystyle \mu$ 子被铝核 $\displaystyle (Z = 13)$ 俘获的情形。当 $\displaystyle \mu$ 子进入“电子云”的内层之后，它就与铝核形成一个类氢 $\displaystyle \mu$ 原子。 $\displaystyle \mu$ 子的质量为 $\displaystyle 105.7\mathrm{MeV}$ 。(1) 当这个 $\displaystyle \mu$ 原子从3d态衰变时，计算所发射光子的波长(A)。(2) 注意到3d态氢原子寿命为 $\displaystyle 1.6\times 10^{-8}\mathrm{s}$ 这一事实，计算3d态的上述 $\displaystyle \mu$ 原子的寿命。
+\end{problem}
+
+\begin{problem}{8.35}
+一个质量 $\displaystyle m$ ，电荷 $\displaystyle e$ ，自旋为零的粒子在吸引势 $\displaystyle k(x^2 + y^2 + z^2)$ 中运动。略去相对论效应。(1) 求三个最低能级 $\displaystyle E_0$ ， $\displaystyle E_1$ ， $\displaystyle E_2$ ；在每一情况下说明简并度。(2) 假设粒子受到一个 $\displaystyle z$ 方向的，小的常磁场 $\displaystyle B$ 的微扰。仅考虑未微扰能量 $\displaystyle E_2$ 对应的态，求出能量的微扰修正。(3) 假设小微扰势 $\displaystyle A x \cos \omega t$ 在(1)中不同的态之间引起跃迁。运用比较方便的简并态基，详细确定允许的跃迁。略去正比于 $\displaystyle A^2$ 的效应或 $\displaystyle A$ 的更高次方的贡献。(4) 在(3)中，假设 $\displaystyle t = 0$ 时粒子处于基态。求在 $\displaystyle t$ 时刻能量是 $\displaystyle E_1$ 的概率。(5) 对于没受微扰时的 Hamilton 量，哪些是运动常数？
+\end{problem}
+
+\begin{problem}{8.36}
+一个质子系统处于一稳定的沿 $\displaystyle z$ 方向的均匀磁场 $\displaystyle \pmb{B}$ 中，在 $\displaystyle xy$ 平面上有一旋转磁场 $\displaystyle \pmb{B}$ 
+
+\[
+\boldsymbol {B} ^ {\prime} = \boldsymbol {B} ^ {\prime} \cos \omega t e _ {x} - \boldsymbol {B} ^ {\prime} \sin \omega t e _ {y}
+\]
+
+(1) 证明系统的 Hamilton 量为
+
+\[
+\pmb {H} = \pmb {H} ^ {(0)} + \pmb {H} ^ {(1)}
+\]
+
+式中
+
+\[
+H ^ {(0)} = - \frac {1}{2} \hbar \omega_ {\mathrm{L}} \sigma_ {z}, \quad \omega_ {\mathrm{L}} = \gamma_ {\mathrm{P}} B
+\]
+
+\[
+H ^ {(1)} = - \frac {1}{2} \hbar \omega^ {\prime} (\sigma_ {x} \cos \omega t - \sigma_ {y} \sin \omega t), \quad \omega^ {\prime} = \gamma_ {\mathrm{P}} B ^ {\prime}
+\]
+
+式中， $\displaystyle \sigma_{x}$ 、 $\displaystyle \sigma_{y}$ 、 $\displaystyle \sigma_{z}$ 是 Pauli 自旋算符， $\displaystyle \gamma_{p}$ 为回转磁率.
+
+(2) 设系统的自旋波函数为
+
+\[
+\psi (t) = C _ {\alpha} \exp (\mathrm{i} \omega_ {2} t / 2) \alpha + C _ {\beta} \exp (- \mathrm{i} \omega_ {2} t / 2) \beta
+\]
+
+这里 $\displaystyle \alpha$ 、 $\displaystyle \beta$ 为 $\displaystyle \sigma_z$ 的本征态，证明 $\displaystyle C_{\alpha}$ 和 $\displaystyle C_{\beta}$ 满足下列关系
+
+\[
+\left\{ \begin{array}{l} \frac {\mathrm{d} C _ {\alpha}}{\mathrm{d} t} = \frac {1}{2} \mathrm{i} \omega^ {\prime} \exp (\mathrm{i} q t) C _ {\beta} \\ \frac {\mathrm{d} C _ {\beta}}{\mathrm{d} t} = \frac {1}{2} \mathrm{i} \omega^ {\prime} \exp (- \mathrm{i} q t) C _ {\alpha}, \qquad q = \omega - \omega_ {\mathrm{L}} \end{array} \right.
+\]
+
+(3) 若 $\displaystyle t = 0$ 时，质子系统都处于 $\displaystyle \alpha$ 态，证明 $\displaystyle t$ 时刻
+
+\[
+\left| C _ {\beta} (t) \right| ^ {2} = \frac {\omega^ {\prime 2}}{q ^ {2} + \omega^ {\prime 2}} \sin^ {2} \left(\sqrt {q ^ {2} + \omega^ {\prime 2}} t / 2\right)
+\]
+
+(4) 将上面严格的 $\displaystyle \left|C_{\beta}(t)\right|^{2}$ 的表达式与一阶微扰求出的表达式相比较.
+\end{problem}
+
+\begin{problem}{8.37}
+(1) 假定某一角频率为 $\displaystyle \omega$ 的谐振子的态由波函数
+
+\[
+\psi = N \sum_ {n = 0} ^ {\infty} \frac {\alpha^ {n}}{\sqrt {n !}} \psi_ {n} (x) e ^ {- i n \omega t}, \quad \alpha = x _ {0} \sqrt {\frac {m \omega}{2 \hbar}} e ^ {i \phi}, \quad N = e ^ {- \frac {1}{2} | \alpha | ^ {2}}
+\]
+
+给出. 计算振子在该态中的平均位置 $\displaystyle \langle x\rangle$ ，并证明 $\displaystyle \langle x\rangle$ 的时间依赖关系是振幅为 $\displaystyle x_0$ 相角为 $\displaystyle \phi$ 的经典振子.(2) 在一激光电磁场中一维谐振子 Hamilton 量为
+
+\[
+H = \frac {p ^ {2}}{2 m} + \frac {e p}{2 m \omega} E _ {0} \sin \omega t - \frac {1}{2} e E _ {0} x \cos \omega t + \frac {1}{2} m \omega_ {0} ^ {2} x ^ {2}
+\]
+
+其中 $\displaystyle \omega_0, m$ 和 $\displaystyle e$ 是振子的角频率，质量和电荷， $\displaystyle \omega$ 是辐射的角频率。假定激光在 $\displaystyle t = 0$ 时加在处于基态 $\displaystyle \psi_0$ 中的振子上。将电磁相互作用视为微扰，在第一级下，求任意的 $\displaystyle t > 0$ 时刻，振子处在激发态 $\displaystyle \psi_n$ 上的概率。
+
+有用的公式：归一化振子波函数 $\displaystyle \psi_{n}$ 有以下性质
+
+\[
+\begin{array}{r l} \left(x + \frac {\hbar}{m \omega} \frac {\mathrm{d}}{\mathrm{d} x}\right) \psi_ {n} & = \sqrt {\frac {2 \hbar}{m \omega}} n \psi_ {n - 1} \left(x - \frac {\hbar}{m \omega} \frac {\mathrm{d}}{\mathrm{d} x}\right) \psi_ {n} \\ & = \sqrt {\frac {2 \hbar}{m \omega} (n + 1)} \psi_ {n + 1} \end{array}
+\]
+\end{problem}
+
+\begin{problem}{8.38}
+假设存在小的宇称破坏力，则氢原子 $\displaystyle 2^{2}\mathrm{s}_{1 / 2}$ 态混入了少量的p波
+
+\[
+\psi \left(n = 2, j = \frac {1}{2}\right) = \psi_ {\mathrm{s}} \left(n = 2, j = \frac {1}{2}, l = 0\right) + \varepsilon \psi_ {\mathrm{p}} \left(n = 2, j = \frac {1}{2}, l = 1\right)
+\]
+
+一级辐射衰变下此态退激成什么态？求出衰变矩阵元. 当 $\displaystyle \varepsilon \to 0$ 时怎样？为什么？
+\end{problem}
+
+\begin{problem}{8.39}
+(1) 描述氢原子中电子质子间超精细相互作用部分的 Hamilton 量为
+
+\[
+H ^ {\prime} = - \frac {8 \pi}{3} \boldsymbol {\mu} _ {e} \cdot \boldsymbol {\mu} _ {\mathrm{p}} \delta^ {3} (\boldsymbol {r}).
+\]
+
+式中， $\displaystyle \pmb{\mu}_i = (e_i g_i / 2m_i c) S_i$ 是粒子 $\displaystyle i$ 的磁矩，且 $\displaystyle S_i = \frac{1}{2} \sigma_i$ 为粒子 $\displaystyle i$ 的自旋 ( $\displaystyle \sigma$ 是 Pauli 矩阵). 计算氢原子 $\displaystyle 1s^3 S_1$ 态与 $\displaystyle 1s^1 S_0$ 态之间的超精细分裂. 哪个态能量较低？物理上的解释为什么. (2) $\displaystyle 1s^3 S_1$ 态和 $\displaystyle 1s^1 S_0$ 态之间跃迁产生的辐射场的矢势当 $\displaystyle r \to \infty$ 有一般形式
+
+\[
+\boldsymbol {A} (\boldsymbol {r}) = \left[ - \mathrm{i} \frac {\omega}{c} \langle \boldsymbol {x} \rangle + \mathrm{i} \frac {\omega}{c} \hat {n} \times \frac {e}{2 m _ {\mathrm{e}} c} \langle \boldsymbol {L} \rangle + \mathrm{i} \frac {\omega e}{2 m _ {e} c ^ {2}} \hat {n} \times \langle \boldsymbol {\sigma} _ {\mathrm{e}} \rangle + \dots \frac {1}{r} \mathrm{e} ^ {\mathrm{i} \frac {\omega}{c} r - \mathrm{i} \omega t} \right]
+\]
+
+式中， $\displaystyle \hat{n}$ 是沿辐射传播方向的单位矢量，（）为这个跃迁的矩阵元。明确地证明上式中三个矩阵元是否不为零。跃迁中产生的辐射特性是什么？
+\end{problem}
+
+\begin{problem}{8.40}
+质子磁矩为 $\displaystyle \mu$ ，在磁场 $\displaystyle B_x = B_0 \cos \omega t, B_y = B_0 \sin \omega t, B_z =$ 常数 $\displaystyle (B_0 \ll B_z)$ 中运动。在 $\displaystyle t = 0$ 时，所有质子都在 $\displaystyle z$ 方向极化。(1) $\displaystyle \omega$ 为何值时发生共振跃迁？(2) 在时刻 $\displaystyle t$ ，质子自旋在 $\displaystyle -z$ 方向的概率有多大？
+\end{problem}
+
+\begin{problem}{8.41}
+一片石蜡放在一均匀磁场 $\displaystyle H_0$ 中. 石蜡中含许多氢原子核. 这些原子核的自旋与其周围环境彼此无相互作用，并且在一级近似下只与外磁场相互作用. (1) 在温度为 $\displaystyle T$ 时，写出处于各种磁亚稳态中质子数目的表达式. (2) 为了能够观察到由于振荡磁场而引起的共振吸收，引入一电频线圈。振荡磁场相对于磁场 $\displaystyle H_{0}$ 应沿何方向？为什么？(3)频率为多少时才能观察到共振吸收？在你的表达式中给出每一个量的单位使得频率以兆周为单位。(4)用质子自旋态发生跃迁的机制说明为什么在初始脉冲之后从磁场中吸收能量的现象仍然不消失，而实际上却是以一定的速率在连续进行着。当振荡磁场的强度增到很强时，吸收率如何改变？为什么？
+\end{problem}
+
+\begin{problem}{8.42}
+电子被下面的势束缚在基态
+
+\[
+V = \left\{ \begin{array}{l l} - \frac {\beta}{x}, & x > 0 \\ \infty , & x <   0 \end{array} \right.
+\]
+
+势与 $\displaystyle y, z$ 无关. 求方向 $\displaystyle \hat{k}$ , 极化矢量 $\displaystyle \varepsilon$ , 能量 $\displaystyle \hbar \omega$ 平面光波的吸收截面. 说明电子的末态. 设
+
+\[
+\frac {\beta^ {2} m}{\hbar^ {2}} \ll \hbar \omega \ll m c ^ {2}
+\]
+\end{problem}
+
+\begin{problem}{8.43}
+设 $\displaystyle P_{k \to j}(t)$ 为一个依赖时间变化的Hamilton量 $\displaystyle H^{(1)}(t')$ 引起的从 $\displaystyle t' = 0$ 时的 $\displaystyle k$ 态到 $\displaystyle t' = t$ 时刻的 $\displaystyle j$ 态的跃迁概率，用一阶含时微扰论证明 $\displaystyle P_{k \to j}(t) = P_{j \to k}(t)$ ，这里 $\displaystyle P_{j \to k}(t)$ 是同一Hamilton量引起的从 $\displaystyle t' = 0$ 时的 $\displaystyle j$ 态到 $\displaystyle t' = t$ 时的 $\displaystyle k$ 态的跃迁概率。
+\end{problem}
+
+\begin{problem}{8.44}
+一组全同原子, 它们有两个态 $\displaystyle k$ 和 $\displaystyle j$ , 分别有不简并的能级 $\displaystyle E_{k}$ 和 $\displaystyle E_{j}(E_{k} > E_{j})$ , 当它们处于一个壁的温度不随时间改变的盒子中, 通过考虑原子在两个态的平衡数量证明
+
+\[
+\frac {A}{B} = \frac {\hbar \omega_ {k j} ^ {3}}{\pi^ {2} c ^ {3}}
+\]
+
+这里 $\displaystyle A$ 和 $\displaystyle B$ 是Einstein自发辐射系数和受激辐射系数，而 $\displaystyle \hbar \omega_{kj} = E_k - E_j$
+\end{problem}
+
+\begin{problem}{8.45}
+设Einstein自发辐射系数 $\displaystyle A = \frac{4}{3} \cdot \frac{e^2}{4\pi\varepsilon_0} \cdot \frac{1}{\hbar c^3} \omega_{kj}^3 \left|\langle j|r|k\rangle\right|^2$ ，证明：一个原子通过电偶极辐射到氢原子基态，辐射的相对频率宽度具有 $\displaystyle \alpha^3$ 的数量级，这里 $\displaystyle \alpha = e^2 / 4\pi\varepsilon_0c\hbar$ 是精细结构常数.
+\end{problem}
+
+\begin{problem}{8.46}
+超导 Josephson 结由两个相同的超导体1和2构成，中间被一块很薄的绝缘体隔开(题图8.46). 设两边超导体内的 Cooper 电子对都处于相同的量子态(相位不同). 令 $\displaystyle n_1$ 表示1中的电子对密度，它们的波函数可表示为
+
+\[
+\psi_ {1} = n _ {1} ^ {1 / 2} \exp (\mathrm{i} \theta_ {1})
+\]
+
+这里 $\displaystyle \theta_{1}$ 是共同的相角. 类似有
+
+\[
+\psi_ {2} = n _ {2} ^ {1 / 2} \exp (\mathrm{i} \theta_ {2})
+\]
+
+式中， $\displaystyle \psi_{i}$ ， $\displaystyle n_{i}$ ， $\displaystyle \theta_{i}(i=1,2)$ 都依赖于时间。 $\displaystyle \psi_{1}$ 和 $\displaystyle \psi_{2}$ 随时间的变化分别满足关系式
+
+\[
+\frac {\partial \psi_ {1}}{\partial t} = \frac {1}{\mathrm{i} \hbar} (E _ {1} \psi_ {1} + F \psi_ {2})
+\]
+
+\[
+\frac {\partial \psi_ {2}}{\partial t} = \frac {1}{\mathrm{i} \hbar} (E _ {2} \psi_ {2} + F \psi_ {1})
+\]
+
+式中， $\displaystyle E_{1}$ ， $\displaystyle E_{2}$ 为 1 区与 2 区的超导电子的能量， $\displaystyle F\psi_{2}(F$ 为实常数) 表示从 2 通过遂道效应进入 1 的超导电子对。(1) 证明： $\displaystyle \frac{\partial n_{1}}{\partial t}=2\Omega n\sin(\theta_{2}-\theta_{1})$ ，其中 $\displaystyle \Omega=F/\hbar$ ， $\displaystyle n\approx n_{1}\approx n_{2}$ .(2) 由此证明，如果一个稳定电压 V 加在超导结上，则超导电流以频率 $\displaystyle \gamma=2eV/\hbar$ 振荡.
+\questionfigure{figures/chapter8/fig_8_46.tex}{8.46}
+\end{problem}
+
+\begin{problem}{8.47}
+由两个可分辨，自旋 $\displaystyle 1 / 2$ 的粒子构成的系统Hamilton量
+
+\[
+H _ {0} = - \frac {\hbar^ {2}}{2 m _ {1}} \nabla_ {1} ^ {2} - \frac {\hbar^ {2}}{2 m _ {2}} \nabla_ {2} ^ {2} + \frac {1}{2} \left(\frac {m _ {1} m _ {2}}{m _ {1} + m _ {2}}\right) \omega^ {2} (\boldsymbol {r} _ {1} - \boldsymbol {r} _ {2}) ^ {2} + g \sigma_ {1} \cdot \sigma_ {2} \ll \hbar \omega
+\]
+
+(1) 此系统的能级如何？给出最低两个能级的波函数(不必归一化). (2) $\displaystyle t \rightarrow -\infty$ 时系统处于基态，一个含时外场 $\displaystyle V(t)$ 施于系统上
+
+\[
+V (t) = \left(V _ {1} + V _ {2} \frac {z _ {1} - z _ {2}}{L}\right) f (t) \boldsymbol {\sigma} _ {1} \cdot \boldsymbol {n}
+\]
+
+式中， $\displaystyle n=(\sin\theta\cos\phi,\sin\theta\sin\phi,\cos\theta)$ . $\displaystyle |t|\to\infty$ 时 $\displaystyle f(t)\to0$ ．推导出一系列概率幅 $\displaystyle C_{n}(t)$ 所满足的耦合方程
+
+\[
+C _ {n} (t) = \left\langle n \mid \psi (t) \right\rangle
+\]
+
+式中，n 是 $\displaystyle H_{0}$ 的本征态， $\displaystyle \psi(t)$ 是含时波函数.
+
+(3) 对下列情形
+
+\[
+f (t) = \left\{ \begin{array}{l l} 0, & \quad t <   0 \text {\text{或}} t > \tau \\ 1, & \quad 0 <   t <   \tau \end{array} \right.
+\]
+
+计算 $\displaystyle C_n(\infty)$ . 假定 $\displaystyle \frac{g\tau}{\hbar} \ll 1$ 且 $\displaystyle V_2$ 很小. 计算到 $\displaystyle V_2$ 的一级并标明量子数.
+\end{problem}
+

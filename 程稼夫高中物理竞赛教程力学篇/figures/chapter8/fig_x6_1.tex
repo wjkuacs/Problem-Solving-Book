@@ -1,0 +1,14 @@
+\begin{tikzpicture}[scale=0.95]
+  % Table
+  \fill[ground] (-1.8, -0.3) rectangle (1.8, 0);
+  \draw[thick] (-1.8, 0) -- (1.8, 0);
+
+  % Spring k
+  \draw[spring] (0, 0) -- (0, 1.8) node[midway, right=4pt] {$k$};
+
+  % Tray
+  \draw[thick, fill=gray!20] (-0.7, 1.8) -- (0.7, 1.8) -- (0.85, 2.0) -- (-0.85, 2.0) -- cycle;
+
+  % Small ball in tray
+  \draw[thick, fill=gray!50] (0, 2.25) circle (0.25);
+\end{tikzpicture}

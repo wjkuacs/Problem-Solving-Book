@@ -1,0 +1,19 @@
+\begin{tikzpicture}
+  % Ground
+  \fill[ground] (-0.4, -0.3) rectangle (6.2, 0);
+  \draw[thick] (-0.4, 0) -- (6.2, 0);
+
+  % 10 identical blocks
+  \foreach \i in {1,...,10} {
+    \pgfmathsetmacro{\x}{0.2 + (\i-1)*0.55}
+    \draw[thick, fill=gray!12] (\x, 0) rectangle (\x+0.55, 0.55);
+    \node[font=\footnotesize] at (\x+0.275, 0.275) {\i};
+  }
+
+  % Lead block M on left end of block 1
+  \draw[thick, fill=gray!35] (0.22, 0.55) rectangle (0.58, 0.88);
+  \node[above] at (0.4, 0.88) {$M$};
+
+  % Initial velocity V0
+  \draw[vel] (0.58, 0.72) -- (1.45, 0.72) node[above] {$V_0$};
+\end{tikzpicture}

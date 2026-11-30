@@ -1,0 +1,16 @@
+\begin{tikzpicture}[scale=0.9]
+  % Horizontal rail
+  \draw[thick] (0,2.8) -- (5.5,2.8);
+  % Slider M
+  \draw[thick, fill=gray!25] (1.0,2.6) rectangle (1.9,3.0);
+  \node[above] at (1.45,3.0) {$M$};
+  % String at angle theta
+  \coordinate (S) at (1.45,2.6);
+  \coordinate (B) at ($(S)+(-40:2.4)$);
+  \draw[rope] (S) -- (B) node[midway, above right] {$l$};
+  \draw[thick, fill=gray!40] (B) circle (0.16);
+  \node[right] at ($(B)+(0.16,0)$) {$m$};
+  % Angle theta
+  \draw (2.25,2.8) arc (0:-40:0.8);
+  \node at (2.45,2.45) {$\theta$};
+\end{tikzpicture}

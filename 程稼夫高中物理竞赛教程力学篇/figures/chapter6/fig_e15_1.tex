@@ -1,0 +1,21 @@
+\begin{tikzpicture}[scale=1.0]
+  % Earth at center
+  \node[dot_node, minimum size=7pt, fill=blue!60!cyan, label=below:$E$] (E) at (0, 0) {};
+
+  % Circular orbits r_A = 1.4, r_B = 2.1
+  \draw[thin] (0, 0) circle (1.4);
+  \draw[thin] (0, 0) circle (2.1);
+
+  % Transfer ellipse: periapsis at (1.4, 0), apoapsis at (-2.1, 0)
+  % center at (-0.35, 0), a = 1.75, b = sqrt(1.4*2.1) = 1.715
+  \draw[thick, dashed, red!75!black] (-0.35, 0) ellipse (1.75 and 1.715);
+  \draw[->, >=Latex, red!75!black] (-0.35, 1.715) -- (-0.5, 1.715);
+
+  % Space station A and satellite B
+  \node[dot_node, minimum size=5pt, label=right:$A$] at (1.4, 0) {};
+  \node[dot_node, minimum size=5pt, label=left:$B$] at (-2.1, 0) {};
+
+  % Radii labels
+  \draw[dashed_line] (E) -- node[above right, inner sep=1pt] {$r_A$} (45:1.4);
+  \draw[dashed_line] (E) -- node[below right, inner sep=1pt] {$r_B$} (-45:2.1);
+\end{tikzpicture}

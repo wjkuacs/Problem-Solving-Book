@@ -1,0 +1,31 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\R{1.9}
+  \coordinate (O) at (0, 0);
+
+  % Vertical rotation axis
+  \draw[dashed_line] (0, -2.3) -- (0, 2.5);
+  \draw[->, >=Latex, thin] (-0.35, 2.25) arc (170:370:0.35 and 0.12);
+  \node[right] at (0.38, 2.25) {$\omega$};
+
+  % Circular ring of radius R
+  \draw[thick] (O) circle (\R);
+  \node[dot_node, label=left:$O$] at (O) {};
+
+  % Light rod of length L = R connecting two beads at -70 deg and -10 deg
+  % Central angle = 60 deg so chord length = R!
+  \coordinate (B1) at (-70:\R);
+  \coordinate (B2) at (-10:\R);
+  \coordinate (C) at ($(B1)!0.5!(B2)$);
+
+  \draw[very thick, brown!60!black] (B1) -- (B2);
+  \draw[dashed_line] (O) -- (C);
+
+  % Angle theta between OC and vertical axis
+  \draw (0, -0.55) arc (-90:-40:0.55);
+  \node at (-65:0.78) {$\theta$};
+
+  % Beads and midpoint C
+  \node[circle, fill=blue!70!black, inner sep=2.5pt, label=below:$m$] at (B1) {};
+  \node[circle, fill=blue!70!black, inner sep=2.5pt, label=right:$m$] at (B2) {};
+  \node[dot_node, label=above right:$C$] at (C) {};
+\end{tikzpicture}

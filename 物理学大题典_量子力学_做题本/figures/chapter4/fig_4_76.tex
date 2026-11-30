@@ -1,0 +1,17 @@
+\begin{tikzpicture}
+  % Vertical axis R-hat
+  \draw[dashed, thick] (0, -1.6) -- (0, 0.2);
+  \draw[-{Stealth[length=2.2mm]}, thick] (0, 0.2) -- (0, 1.6) node[right] {$\hat{R}$};
+
+  % Neutron emission line
+  \draw[{Stealth[length=2.2mm]}-{Stealth[length=2.2mm]}, thick]
+    (-1.5, 1.5) node[above left] {$n$} -- (1.5, -1.5) node[below right] {$n$};
+
+  % Angle theta
+  \draw[thick] (0, -0.65) arc (-90:-45:0.65);
+  \node at (0.28, -0.88) {$\theta$};
+
+  % Spin arrow on lower neutron
+  \draw[-{Stealth[length=2mm]}, thick] (0.9, -0.9) -- (0.9, -1.7);
+  \node[above right] at (0.9, -0.9) {自旋};
+\end{tikzpicture}

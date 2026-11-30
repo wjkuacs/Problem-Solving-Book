@@ -1,0 +1,16 @@
+\begin{tikzpicture}[scale=1]
+  % x-axis
+  \draw[axis] (-3.2,0) -- (3.2,0) node[right] {$x$};
+
+  % Reflecting wall BC at x = -d
+  \fill[wall] (-2.4,-1.0) rectangle (-2.1,1.0);
+  \draw[thick] (-2.1,-1.0) -- (-2.1,1.0);
+  \node[above] at (-2.1,1.0) {$B$};
+  \node[below] at (-2.1,-1.0) {$C$};
+  \node[below right] at (-2.1,0) {$-d$};
+
+  % Wave source at O
+  \node[dot_node, label=below:{$O$}] at (0,0) {};
+  \draw[vel] (-0.25,0.25) -- (-1.1,0.25) node[midway, above] {$v$};
+  \draw[vel] (0.25,0.25) -- (1.1,0.25) node[midway, above] {$v$};
+\end{tikzpicture}

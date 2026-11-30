@@ -1,0 +1,23 @@
+\begin{tikzpicture}[scale=0.95]
+  \def\R{1.6}
+  % Horizontal inelastic tabletop
+  \fill[ground] (-2.4, -0.3) rectangle (2.4, 0);
+  \draw[thick] (-2.4, 0) -- (2.4, 0);
+
+  % Spherical shell B (inner radius a, mass m)
+  \draw[thick] (0, \R) circle (\R);
+  \draw[thick] (0, \R) circle (\R+0.1);
+  \node[right] at (\R+0.15, \R) {$B\,(m)$};
+
+  % Radius a
+  \draw[dashed_line] (0, \R) -- ({\R*cos(35)}, {\R+\R*sin(35)}) node[midway, above left=-2pt] {$a$};
+  \node[dot_node] at (0, \R) {};
+
+  % Elastic light string from top (0, 2R) to ball A at bottom (0, 0.2)
+  \draw[spring] (0, 2*\R) -- (0, 0.25) node[midway, right=4pt] {$k$};
+  \node[dot_node] at (0, 2*\R) {};
+
+  % Ball A at lowest point
+  \draw[thick, fill=gray!50] (0, 0.14) circle (0.14);
+  \node[right=4pt] at (0.1, 0.25) {$A\,(m)$};
+\end{tikzpicture}

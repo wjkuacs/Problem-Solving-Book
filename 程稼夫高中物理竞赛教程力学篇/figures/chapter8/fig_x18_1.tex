@@ -1,0 +1,19 @@
+\begin{tikzpicture}[scale=0.9]
+  % Two rollers at distance 2l
+  \draw[thick, fill=gray!10] (-1.6, 0.5) circle (0.45);
+  \node[dot_node] at (-1.6, 0.5) {};
+  \draw[->, >=Latex, thin] (-1.85, 0.75) arc (140:20:0.35);
+
+  \draw[thick, fill=gray!10] (1.6, 0.5) circle (0.45);
+  \node[dot_node] at (1.6, 0.5) {};
+  \draw[->, >=Latex, thin] (1.85, 0.75) arc (40:160:0.35);
+
+  % Distance 2l
+  \draw[<->, >=Latex, thin] (-1.6, -0.4) -- (1.6, -0.4) node[midway, fill=white, inner sep=2pt] {$2l$};
+  \draw[dashed_line] (-1.6, 0.5) -- (-1.6, -0.5);
+  \draw[dashed_line] (1.6, 0.5) -- (1.6, -0.5);
+
+  % Uniform plank P slightly offset
+  \draw[thick, fill=gray!20] (-2.2, 0.95) rectangle (2.7, 1.35);
+  \node at (0.25, 1.15) {$P$};
+\end{tikzpicture}

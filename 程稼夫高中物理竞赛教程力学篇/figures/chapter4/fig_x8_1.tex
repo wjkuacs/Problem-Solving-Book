@@ -1,0 +1,16 @@
+\begin{tikzpicture}[scale=1]
+  % Scale base and pan
+  \draw[thick, fill=gray!20] (-1.2,-0.7) rectangle (1.2,-0.25);
+  \node at (0,-0.48) {\footnotesize 磅秤};
+  \draw[thick] (-0.2,-0.25) -- (-0.2,0) (0.2,-0.25) -- (0.2,0);
+  \draw[thick] (-1.1,0) -- (1.1,0);
+
+  % Coiled rope of length x on pan
+  \draw[very thick, brown!60!black] (-0.35,0.04) -- (0.35,0.04) (-0.25,0.12) -- (0.25,0.12);
+
+  % Hanging vertical rope
+  \draw[very thick, brown!60!black] (0,0.12) -- (0,2.8);
+  \draw[dashed_line] (0,2.8) -- (0,3.5);
+  \draw[<->, thin] (0.6,2.8) -- (0.6,3.5) node[midway, right] {$x$};
+  \draw[<->, thin] (-0.8,0.05) -- (-0.8,3.5) node[midway, left] {$l$};
+\end{tikzpicture}

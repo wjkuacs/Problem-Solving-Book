@@ -1,0 +1,21 @@
+\begin{tikzpicture}[scale=0.9]
+  % Straight line AB
+  \draw[thick] (-0.5,2.4) -- (4.5,2.4);
+  \node[left] at (-0.5,2.4) {$A$};
+  \node[right] at (4.5,2.4) {$B$};
+
+  % Fox F and Hound D
+  \coordinate (F) at (1.5,2.4);
+  \coordinate (D) at (1.5,0.2);
+
+  \node[dot_node, label=above:$F$] at (F) {};
+  \node[dot_node, label=below:$D$] at (D) {};
+
+  % Dashed line FD = L and right angle
+  \draw[dashed_line] (D) -- (F) node[midway, right, black, font=\small] {$L$};
+  \draw[thin] (1.5,2.18) -- (1.72,2.18) -- (1.72,2.4);
+
+  % Velocities
+  \draw[vel] (F) -- ++(1.3,0) node[above, midway] {$\vec{v}_1$};
+  \draw[vel] (D) -- ++(0,1.2) node[left, midway] {$\vec{v}_2$};
+\end{tikzpicture}

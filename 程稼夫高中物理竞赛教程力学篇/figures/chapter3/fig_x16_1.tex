@@ -1,0 +1,19 @@
+\begin{tikzpicture}
+  % Ground
+  \fill[ground] (-0.5, -0.3) rectangle (4.6, 0);
+  \draw[thick] (-0.5, 0) -- (4.6, 0);
+
+  % Wedge with top angle theta
+  \coordinate (A) at (0.5, 0);
+  \coordinate (B) at (3.8, 0);
+  \coordinate (C) at (3.8, 2.4);
+  \draw[thick, fill=gray!12] (A) -- (B) -- (C) -- cycle;
+  \node at (2.85, 0.75) {$m$};
+  \pic[draw, angle radius=0.55cm, "$\theta$", angle eccentricity=1.4] {angle = A--C--B};
+
+  % Block m on incline
+  \begin{scope}[shift={(A)}, rotate=36.03]
+    \draw[thick, fill=gray!28] (1.7, 0) rectangle (2.45, 0.45);
+    \node at (2.075, 0.225) {$m$};
+  \end{scope}
+\end{tikzpicture}

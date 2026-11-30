@@ -1,0 +1,35 @@
+\begin{tikzpicture}[scale=0.9]
+  % Ground
+  \draw[ground] (-2.6,-0.25) rectangle (3.2,0);
+  \draw[thick] (-2.6,0) -- (3.2,0);
+
+  % Hemicylinder of radius R
+  \def\R{1.6}
+  \coordinate (O) at (0,0);
+  \fill[gray!12] (\R,0) arc (0:180:\R) -- cycle;
+  \draw[thick] (\R,0) arc (0:180:\R) -- cycle;
+  \node[dot_node, label=below:$O$] at (O) {};
+
+  % Vertical radius and contact point B at angle theta = 35 deg
+  \draw[dashed_line] (O) -- (0,\R);
+  \coordinate (B) at (55:\R);
+  \draw[thin] (O) -- (B) node[midway, left, font=\small] {$R$};
+  \node[dot_node, label=above right:$B$] at (B) {};
+
+  % Tangent rod AD: tangent at 55 deg has direction -35 deg
+  % Intersection with ground y=0: x_A = R / cos(35) = 1.953? Wait:
+  % Normal is (cos 55, sin 55). Line is x cos 55 + y sin 55 = R.
+  % At y=0, x_A = R / cos 55 = 1.6 / 0.5736 = 2.79.
+  \coordinate (A) at (2.79,0);
+  \coordinate (D) at ($(B)!-0.45!(A)$);
+  \coordinate (C) at ($(A)!0.5!(B)$);
+
+  \draw[very thick] (A) -- (D);
+  \node[dot_node, label=above:$A$] at (A) {};
+  \node[dot_node, label=above right:$C$] at (C) {};
+  \node[above left] at (D) {$D$};
+
+  % Angle theta
+  \draw[thin] (0,0.65) arc (90:55:0.65);
+  \node[font=\small] at (72:0.92) {$\theta$};
+\end{tikzpicture}

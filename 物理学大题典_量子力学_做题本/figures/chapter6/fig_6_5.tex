@@ -1,0 +1,12 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % Well [0, l] with step -b on (0, l/2)
+  \draw (0,3.4) -- (0,0) -- (2.5,0) -- (2.5,1.1) -- (5.0,1.1) -- (5.0,3.5);
+  \draw[dashed] (5.0,1.1) -- (6.6,1.1) node[right] {$V=0$};
+  % Height b at step x=l/2
+  \draw[<->] (2.75,0) -- (2.75,1.1) node[midway, right=2pt] {$b$};
+  \draw (2.55,0) -- (2.9,0);
+  % Labels
+  \node[below] at (0,0) {$x=0$};
+  \node[below] at (5.0,1.1) {$x=l$};
+  \node[right] at (5.0,3.3) {$A$};
+\end{tikzpicture}

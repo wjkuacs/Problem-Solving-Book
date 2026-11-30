@@ -1,0 +1,29 @@
+\begin{tikzpicture}[scale=0.85]
+  \draw[thick] (-0.5,0) -- (6.2,0);
+  \fill[ground] (-0.5,-0.25) rectangle (6.2,0);
+  % Ramp from A to E
+  \coordinate (A) at (0.3,2.8);
+  \coordinate (E) at (3.2,0);
+  \draw[thick] (A) .. controls (1.2,1.0) and (2.0,0) .. (E);
+  \node[above] at (A) {$A$};
+  \node[below] at (E) {$E$};
+  \draw[<->, >=Latex, thin] (0.3,0) -- (0.3,2.8) node[midway, left] {$h$};
+  % Circular loop centered at O=(4.2,1.2), radius a=1.2, gap at top D to C
+  \coordinate (O) at (4.2,1.2);
+  \draw[thick] (E) -- (4.2,0);
+  \draw[thick] (4.2,0) arc (-90:50:1.2);
+  \draw[thick] (4.2,0) arc (-90:-230:1.2);
+  \coordinate (C) at ($(O)+(50:1.2)$);
+  \coordinate (D) at ($(O)+(130:1.2)$);
+  \draw[dashed_line] (C) arc (50:130:1.2);
+  \draw[dashed_line] (O) -- (C);
+  \draw[dashed_line] (O) -- (D);
+  \draw[dashed_line] (O) -- (4.2,2.4);
+  \node[dot_node] at (O) {};
+  \node[below] at (O) {$O$};
+  \node[above] at (4.2,2.4) {$B$};
+  \node[right] at (C) {$C$};
+  \node[left] at (D) {$D$};
+  \node at (4.45,1.8) {$\alpha$};
+  \node at (3.95,1.8) {$\alpha$};
+\end{tikzpicture}

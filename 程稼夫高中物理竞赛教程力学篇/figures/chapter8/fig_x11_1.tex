@@ -1,0 +1,24 @@
+\begin{tikzpicture}[scale=0.95]
+  % Smooth horizontal rail PP'
+  \draw[thick] (-3.2, 2.2) -- (3.2, 2.2);
+  \draw[thick] (-3.2, 2.0) -- (3.2, 2.0);
+  \node[left] at (-3.2, 2.1) {$P$};
+  \node[right] at (3.2, 2.1) {$P'$};
+
+  % Block M on rail
+  \draw[thick, fill=gray!20] (-0.7, 1.8) rectangle (0.7, 2.4);
+  \node[above] at (0, 2.4) {$M$};
+  \coordinate (O) at (0, 1.8);
+  \node[dot_node, label=above left:$O$] at (O) {};
+
+  % Vertical dashed line
+  \draw[dashed_line] (O) -- (0, 0);
+
+  % Pendulum of length l and bob m
+  \def\th{25}
+  \def\L{2.0}
+  \coordinate (Bob) at ({\L*sin(\th)}, {1.8-\L*cos(\th)});
+  \draw[rope] (O) -- (Bob) node[midway, right=2pt] {$l$};
+  \draw[thick, fill=gray!50] (Bob) circle (0.16);
+  \node[right=4pt] at (Bob) {$m$};
+\end{tikzpicture}

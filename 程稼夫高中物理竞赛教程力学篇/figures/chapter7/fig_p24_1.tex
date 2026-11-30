@@ -1,0 +1,31 @@
+\begin{tikzpicture}[scale=1.0]
+  % Panel (a): Sphere of radius R at depth H
+  \begin{scope}[shift={(0,0)}]
+    \fill[cyan!10] (-1.6, 0) rectangle (1.6, 3.0);
+    \draw[thick] (-1.6, 3.3) -- (-1.6, 0) -- (1.6, 0) -- (1.6, 3.3);
+    \draw[thick, blue!60!black] (-1.6, 3.0) -- (1.6, 3.0);
+
+    \coordinate (O) at (0, 1.3);
+    \draw[thick, dashed] (O) circle (0.95);
+    \draw[dashed_line] (-0.95, 1.3) -- (0.95, 1.3);
+    \node[dot_node, label=below left:$O$] at (O) {};
+    \draw[->, >=Latex, thin] (O) -- ++(40:0.95) node[midway, above left] {$R$};
+
+    \draw[<->, >=Latex, thin] (-1.25, 1.3) -- (-1.25, 3.0) node[midway, left] {$H$};
+    \node at (0, -0.4) {(a)};
+  \end{scope}
+
+  % Panel (b): Tilted plane at angle theta
+  \begin{scope}[shift={(4.2, 1.3)}]
+    \coordinate (O2) at (0, 0);
+    % Highlight upper-left hemisphere above tilted line at angle theta = 35 deg
+    \fill[blue!15] (35:1.1) arc (35:215:1.1) -- cycle;
+    \draw[thick] (O2) circle (1.1);
+    \draw[dashed_line] (-1.35, 0) -- (1.35, 0);
+    \draw[thick] (35:1.1) -- (215:1.1);
+    \node[dot_node, label=below:$O$] at (O2) {};
+    \draw (0.55, 0) arc (0:35:0.55);
+    \node at (18:0.75) {$\theta$};
+    \node at (0, -1.7) {(b)};
+  \end{scope}
+\end{tikzpicture}

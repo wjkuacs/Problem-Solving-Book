@@ -1,0 +1,31 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\r{0.9}
+  % Horizontal ground
+  \draw[ground] (-2.8, 0) rectangle (2.2, -0.25);
+  \draw[thick] (-2.8, 0) -- (2.2, 0);
+
+  % Cylinder resting on ground at D(0, 0), center at (0, r)
+  \coordinate (O) at (0, \r);
+  \coordinate (D) at (0, 0);
+  \draw[thick, fill=gray!18] (O) circle (\r);
+  \node[dot_node] at (O) {};
+  \node[below] at (D) {$D$};
+
+  % Tangent rod AB at angle alpha = 38 deg
+  % Distance from O(0, r) to line through A(-x0, 0) with angle alpha:
+  % x0*sin(alpha) - r*cos(alpha) = r -> x0 = r*(1 + cos(alpha))/sin(alpha)
+  % For alpha = 38 deg: cos=0.788, sin=0.616 -> x0 = 0.9*1.788/0.616 = 2.61
+  \coordinate (A) at (-2.61, 0);
+  \coordinate (Top) at ($(A)+(38:4.0)$);
+  \draw[very thick, brown!60!black] (A) -- (Top);
+
+  % Contact point B on cylinder: normal from O at angle 90+38 = 128 deg
+  \coordinate (B) at ($(O)+(128:\r)$);
+  \draw[dashed_line] (O) -- node[right] {$r$} (B);
+
+  % Labels A, B, alpha
+  \node[below] at (A) {$A$};
+  \node[above left] at (B) {$B$};
+  \draw ($(A)+(0.75,0)$) arc (0:38:0.75);
+  \node at ($(A)+(0.98,0.28)$) {$\alpha$};
+\end{tikzpicture}

@@ -1,0 +1,21 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % Energy levels (proportional spacing from -14.0 to -5.5 eV)
+  \draw[very thick] (0,0.0) -- (5.4,0.0);
+  \node[left] at (0,0.0) {$E_0 = -14.0\,\mathrm{eV}$};
+
+  \draw[very thick] (0,2.0) -- (5.4,2.0);
+  \node[left] at (0,2.0) {$E_1 = -9.0\,\mathrm{eV}$};
+
+  \draw[very thick] (0,2.8) -- (5.4,2.8);
+  \node[left] at (0,2.8) {$E_2 = -7.0\,\mathrm{eV}$};
+
+  \draw[very thick] (0,3.4) -- (5.4,3.4);
+  \node[left] at (0,3.4) {$E_3 = -5.5\,\mathrm{eV}$};
+
+  % Transitions (downward arrows)
+  \draw[->] (0.9,3.4) -- (0.9,0.0) node[midway, right, font=\footnotesize] {$A_{30}$};
+  \draw[->] (2.0,3.4) -- (2.0,2.8) node[midway, right, font=\footnotesize] {$A_{32}$};
+  \draw[->] (3.1,2.8) -- (3.1,0.0) node[midway, right, font=\footnotesize] {$A_{20}$};
+  \draw[->] (4.2,2.8) -- (4.2,2.0) node[midway, right, font=\footnotesize] {$A_{21}$};
+  \draw[->] (4.8,2.0) -- (4.8,0.0) node[midway, right, font=\footnotesize] {$A_{10}$};
+\end{tikzpicture}

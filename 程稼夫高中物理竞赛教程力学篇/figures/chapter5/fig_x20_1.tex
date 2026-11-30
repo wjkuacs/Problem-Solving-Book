@@ -1,0 +1,19 @@
+\begin{tikzpicture}[scale=0.9]
+  % Ground
+  \draw[thick] (-2.4,0) -- (2.4,0);
+  \fill[ground] (-2.4,-0.25) rectangle (2.4,0);
+  % Hemisphere with small hole at top
+  \draw[thick, fill=gray!15] (2.0,0) arc (0:84:2.0);
+  \draw[thick, fill=gray!15] (-2.0,0) arc (180:96:2.0);
+  \draw[thick] (-2.0,0) -- (2.0,0);
+  % Vertical dashed line and radius
+  \draw[dashed_line] (0,0) -- (0,2.2);
+  \draw[dashed_line] (0,0) -- (45:2.0) node[midway, below right] {$R$};
+  % Angle theta
+  \draw (0,0.75) arc (90:45:0.75);
+  \node at (0.3,0.95) {$\theta$};
+  % Small object on dome
+  \begin{scope}[shift={(45:2.0)}, rotate=-45]
+    \draw[thick, fill=gray!45] (-0.18,0) rectangle (0.18,0.25);
+  \end{scope}
+\end{tikzpicture}

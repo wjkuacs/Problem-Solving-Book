@@ -1,0 +1,13 @@
+\begin{tikzpicture}[scale=1]
+  % Fire hydrant nozzle of diameter D
+  \draw[thick, fill=gray!25] (-1.2,-0.35) -- (0,-0.35) -- (0.8,-0.18) -- (0.8,0.18) -- (0,0.35) -- (-1.2,0.35);
+  \draw[thick] (0.8,-0.18) -- (0.8,0.18);
+
+  % Water jet exiting at speed V
+  \draw[blue!70!cyan, thick] (0.8,0.15) -- (2.6,0.15);
+  \draw[blue!70!cyan, thick] (0.8,-0.15) -- (2.6,-0.15);
+  \draw[vel] (1.0,0) -- (2.2,0) node[above] {$V$};
+
+  % Diameter D
+  \draw[<->, thin] (0.95,-0.18) -- (0.95,0.18) node[midway, right] {\footnotesize $D$};
+\end{tikzpicture}

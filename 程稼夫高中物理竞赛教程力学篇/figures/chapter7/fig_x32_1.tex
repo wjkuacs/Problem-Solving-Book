@@ -1,0 +1,34 @@
+\begin{tikzpicture}[scale=1.0]
+  % 3D perspective square table ABCD with 4 legs 1, 2, 3, 4
+  \coordinate (A) at (-1.4, 1.0);
+  \coordinate (B) at (1.4, 1.0);
+  \coordinate (C) at (2.2, 1.9);
+  \coordinate (D) at (-0.6, 1.9);
+  \coordinate (O) at (0.4, 1.45);
+
+  % Table legs (1 at A, 2 at B, 3 at C, 4 at D)
+  \draw[very thick] (A) -- ++(0, -1.2) node[below] {$1$};
+  \draw[very thick] (B) -- ++(0, -1.2) node[below] {$2$};
+  \draw[very thick] (C) -- ++(0, -1.2) node[below] {$3$};
+  \draw[very thick] (D) -- ++(0, -1.2) node[below] {$4$};
+
+  % Table top
+  \fill[brown!18] (A) -- (B) -- (C) -- (D) -- cycle;
+  \draw[thick] (A) -- (B) -- (C) -- (D) -- cycle;
+
+  % Diagonals and center O
+  \draw[dashed_line] (A) -- (C);
+  \draw[dashed_line] (B) -- (D);
+  \node[dot_node, label=right:$O$] at (O) {};
+
+  % Point P on OA and downward force F
+  \coordinate (P) at ($(O)!0.55!(A)$);
+  \node[dot_node, label=below right:$P$] at (P) {};
+  \draw[force] ($(P)+(0,0.85)$) -- (P) node[midway, right] {$F$};
+
+  % Corner labels
+  \node[left] at (A) {$A$};
+  \node[right] at (B) {$B$};
+  \node[above right] at (C) {$C$};
+  \node[above left] at (D) {$D$};
+\end{tikzpicture}

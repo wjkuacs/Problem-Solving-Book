@@ -1,0 +1,16 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % Uniform electric field E (three upward arrows)
+  \draw[->] (0.5,-1.5) -- (0.5,2.0);
+  \draw[->] (2.0,-1.5) -- (2.0,2.0) node[right=2pt] {$E$};
+  \draw[->] (3.5,-1.5) -- (3.5,2.0);
+  % Dashed circle
+  \draw[dashed] (2.0,0.0) circle (1.05);
+  % Rotor / dipole p at angle phi
+  \coordinate (O) at (2.0,0.0);
+  \coordinate (Top) at (2.0,1.5);
+  \coordinate (P) at (3.25,1.25);
+  \draw (1.2,-0.8) -- (O);
+  \draw[->] (O) -- (P) node[above left=2pt] {$p$};
+  % Angle phi
+  \pic[draw, angle radius=0.55cm, angle eccentricity=1.35, "$\phi$"] {angle = P--O--Top};
+\end{tikzpicture}

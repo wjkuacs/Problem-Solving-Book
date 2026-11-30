@@ -1,0 +1,22 @@
+\begin{tikzpicture}[scale=1.0]
+  % Horizontal ground
+  \draw[ground] (-0.8, 0) rectangle (4.2, -0.25);
+  \draw[thick] (-0.8, 0) -- (4.2, 0);
+
+  % Rod AB at 45 deg
+  \coordinate (A) at (0, 0);
+  \coordinate (B) at (45:2.8);
+  \draw[very thick, brown!60!black] (A) -- (B);
+  \node[below] at (A) {$A$};
+  \node[above left] at (B) {$B$};
+
+  % Angle alpha = 45 deg
+  \draw (0.75, 0) arc (0:45:0.75);
+  \node at (0.98, 0.3) {$\alpha$};
+
+  % Rope at B at angle varphi to horizontal
+  \draw[dashed_line] (B) -- ++(1.4, 0);
+  \draw[rope] (B) -- ++(25:1.6);
+  \draw ($(B)+(0.65,0)$) arc (0:25:0.65);
+  \node at ($(B)+(0.9,0.18)$) {$\varphi$};
+\end{tikzpicture}

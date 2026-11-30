@@ -1,0 +1,17 @@
+\begin{tikzpicture}[scale=1]
+  % Axes
+  \draw[axis] (-0.4,0) -- (5.8,0) node[right] {$x$};
+  \draw[axis] (0,-1.35) -- (0,1.45) node[above] {$y$};
+  \node[below left] at (0,0) {$O$};
+
+  % Sinusoidal wave at t = 1s
+  \draw[thick, blue!70!black, domain=0:5.2, samples=100, smooth] plot (\x, {0.95*sin(deg(pi*\x/1.5))});
+
+  % Wave propagation arrow (-x direction)
+  \draw[vel] (3.8,1.25) -- (2.5,1.25) node[midway, above] {$v = 50\text{ m/s}$};
+
+  % Amplitude dashed line
+  \draw[dashed_line] (0,0.95) -- (0.75,0.95);
+  \node[left] at (0,0.95) {$A$};
+  \node[left] at (0,-0.95) {$-A$};
+\end{tikzpicture}

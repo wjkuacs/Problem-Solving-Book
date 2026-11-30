@@ -1,0 +1,21 @@
+\begin{tikzpicture}
+  % Table
+  \fill[ground] (-0.8, -0.3) rectangle (5.6, 0);
+  \draw[thick] (-0.8, 0) -- (5.6, 0);
+
+  % Block A (left) and Block B (right) with tilted interface
+  \draw[thick, fill=gray!18] (0.8, 0) -- (2.4, 0) -- (3.4, 1.4) -- (0.8, 1.4) -- cycle;
+  \node at (1.7, 0.7) {$A$};
+
+  \draw[thick, fill=gray!10] (2.4, 0) -- (4.8, 0) -- (4.8, 1.4) -- (3.4, 1.4) -- cycle;
+  \node at (4.0, 0.7) {$B$};
+
+  % Angle theta
+  \coordinate (I1) at (2.4, 0);
+  \coordinate (I2) at (4.8, 0);
+  \coordinate (I3) at (3.4, 1.4);
+  \pic[draw, angle radius=0.48cm, "$\theta$", angle eccentricity=1.4] {angle = I2--I1--I3};
+
+  % Force F on A
+  \draw[force] (-0.4, 0.7) -- (0.8, 0.7) node[midway, above] {$F$};
+\end{tikzpicture}

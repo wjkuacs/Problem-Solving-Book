@@ -1,0 +1,20 @@
+\begin{tikzpicture}
+  % Axle A (circle of radius r)
+  \draw[thick, fill=gray!15] (0, 0) circle (0.75);
+  \node at (0, 0) {$A$};
+  \draw[->, thin] (0, 0) -- (135:0.75) node[midway, below left] {$r$};
+  \draw[->, thin] (-0.35, 0.95) arc[start angle=110, end angle=40, x radius=0.8, y radius=0.8];
+  \node[above right] at (0.35, 0.95) {$\omega$};
+
+  % Tangent rope to block B
+  \coordinate (T) at (0, -0.75);
+  \coordinate (B) at (2.8, -0.75);
+  \draw[rope] (T) -- (B);
+
+  % Block B
+  \draw[thick, fill=gray!28] (2.8, -1.0) rectangle (3.35, -0.5);
+  \node[right=3pt] at (3.35, -0.75) {$B$};
+
+  % Dashed radius R from center to B
+  \draw[dashed_line] (0, 0) -- (3.07, -0.75) node[midway, above right] {$R$};
+\end{tikzpicture}

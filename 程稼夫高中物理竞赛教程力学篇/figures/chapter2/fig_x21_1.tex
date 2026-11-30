@@ -1,0 +1,38 @@
+\begin{tikzpicture}[scale=0.9]
+  % Upper and lower horizontal tracks separated by h = 1.6
+  \draw[thick] (-0.4,1.6) -- (5.5,1.6);
+  \draw[thick] (-0.4,0) -- (5.5,0);
+  \draw[<->, thin] (-0.2,0) -- (-0.2,1.6) node[midway, left, font=\small] {$h$};
+
+  % Object B on upper track, Pulley O on upper track, Object A on lower track
+  % h = 1.6, angle 30 deg -> horizontal distance = 1.6 / tan(30) = 2.771
+  \coordinate (B) at (0.5,1.6);
+  \coordinate (O) at (2.4,1.6);
+  \coordinate (A) at (5.171,0);
+  \coordinate (P) at ($(B)!0.5!(O)$);
+
+  % Block B
+  \draw[fill=gray!30, thick] ($(B)+(-0.22,0)$) rectangle ($(B)+(0.22,0.28)$);
+  \node[above, font=\small] at ($(B)+(0,0.28)$) {$B$};
+
+  % Block A
+  \draw[fill=gray!30, thick] ($(A)+(-0.22,0)$) rectangle ($(A)+(0.22,0.28)$);
+  \node[below, font=\small] at (A) {$A$};
+  \draw[vel] ($(A)+(0.22,0.14)$) -- ++(0.9,0) node[above, midway] {$v$};
+
+  % Rope BO and OA
+  \draw[rope] ($(B)+(0.22,0.14)$) -- (O);
+  \draw[rope] (O) -- ($(A)+(-0.22,0.14)$);
+
+  % Pulley O
+  \draw[thick, fill=white] (O) circle (0.14);
+  \node[dot_node] at (O) {};
+  \node[above, font=\small] at ($(O)+(0,0.14)$) {$O$};
+
+  % Droplet P at midpoint of BO
+  \node[dot_node, label=above:$P$] at ($(P)+(0,0.14)$) {};
+
+  % Angle 30 deg
+  \draw[thin] ($(A)+(-0.95,0)$) arc (180:150:0.95);
+  \node[font=\footnotesize] at ($(A)+(-1.3,0.22)$) {$30^\circ$};
+\end{tikzpicture}

@@ -1,0 +1,20 @@
+\begin{tikzpicture}[scale=1]
+  % Top-down view: A, B, C connected by taut strings AB and BC
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (2.2,0);
+  \coordinate (C) at (3.8,1.2);
+  \coordinate (Bext) at (3.5,0);
+
+  \draw[rope] (A) -- (B) -- (C);
+  \draw[dashed_line] (B) -- (Bext);
+
+  \node[dot_node, label=left:{$A(m_1)$}] at (A) {};
+  \node[dot_node, label=below:{$B(m_2)$}] at (B) {};
+  \node[dot_node, label=above left:{$C(m_3)$}] at (C) {};
+
+  % Angle alpha between extension of AB and BC
+  \pic[draw, angle radius=6mm, "$\alpha$"] {angle=Bext--B--C};
+
+  % Impulse I along BC direction
+  \draw[force] (C) -- ($(C) + (0.96,0.72)$) node[right] {$I$};
+\end{tikzpicture}

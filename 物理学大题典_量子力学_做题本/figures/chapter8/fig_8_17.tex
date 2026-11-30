@@ -1,0 +1,42 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % 3D coordinate axes on the left
+  \draw[->] (0,0) -- (0,1.6) node[above] {$z$};
+  \draw[->] (0,0) -- (1.0,-0.4) node[right] {$y$};
+  \draw[->] (0,0) -- (-0.8,-0.8) node[below left] {$x$};
+
+  % Incoming beam arrow
+  \draw[->] (1.2,0.7) -- (2.0,0.7);
+
+  % First Stern-Gerlach magnet (3D box)
+  % Front face
+  \draw (2.2,0.3) rectangle (4.0,0.8);
+  % Top face
+  \draw (2.2,0.8) -- (2.9,1.3) -- (4.7,1.3) -- (4.0,0.8);
+  % Right face
+  \draw (4.0,0.3) -- (4.7,0.8) -- (4.7,1.3);
+  % Magnetic field arrow on top face along +x (down-left)
+  \draw[->, very thick] (3.65,1.2) -- (3.25,0.9);
+
+  % Exiting beams from first SG
+  \draw[->] (4.35,0.85) -- (5.5,1.25) node[right] {$-1$};
+  \draw[->] (4.35,0.75) -- (5.5,0.75) node[right] {$0$};
+  \draw[->] (4.35,0.65) -- (5.5,0.25) node[right] {$1$};
+  \node[below] at (5.35,-0.15) {$M_s$};
+  \draw[->] (5.35,-0.12) -- (5.6,0.12);
+
+  % Constant magnetic field B along z between the two SG
+  \draw[->, very thick] (6.6,0.5) -- (6.6,1.3) node[above] {$\bm{B}$};
+
+  % Second Stern-Gerlach magnet (3D box)
+  \draw (7.0,0.3) rectangle (8.8,0.8);
+  \draw (7.0,0.8) -- (7.7,1.3) -- (9.5,1.3) -- (8.8,0.8);
+  \draw (8.8,0.3) -- (9.5,0.8) -- (9.5,1.3);
+  \draw[->, very thick] (8.45,1.2) -- (8.05,0.9);
+
+  % Exiting beams from second SG
+  \draw[->] (9.15,0.85) -- (10.3,1.25) node[right] {$-1$};
+  \draw[->] (9.15,0.75) -- (10.3,0.75) node[right] {$0$};
+  \draw[->] (9.15,0.65) -- (10.3,0.25) node[right] {$1$};
+  \node[below] at (10.15,-0.15) {$M_s$};
+  \draw[->] (10.15,-0.12) -- (10.4,0.12);
+\end{tikzpicture}

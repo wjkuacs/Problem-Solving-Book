@@ -1,0 +1,23 @@
+\begin{tikzpicture}[scale=1]
+  % High platform and ground
+  \fill[ground] (-0.5,-0.25) rectangle (2.5,0);
+  \draw[thick] (-0.5,0) -- (2.5,0) -- (2.5,-2.2) -- (6.2,-2.2);
+  \fill[ground] (2.5,-2.45) rectangle (6.2,-2.2);
+
+  % Ball m2 moving with v0
+  \draw[fill=gray!30, thick] (0.5,0.22) circle (0.22);
+  \node[above] at (0.5,0.44) {$m_2$};
+  \draw[vel] (0.75,0.22) -- (1.45,0.22) node[midway, above] {$v_0$};
+
+  % Ball m1 at edge
+  \draw[fill=gray!50, thick] (2.28,0.22) circle (0.22);
+  \node[above] at (2.28,0.44) {$m_1$};
+
+  % Parabolic trajectory (dashed)
+  \draw[dashed_line] (2.28,0.22) parabola (5.2,-2.02);
+  \draw[fill=gray!50, thick] (5.2,-2.02) circle (0.18);
+
+  % Height H and range S1
+  \draw[<->, thin] (2.8,0) -- (2.8,-2.2) node[midway, right] {$H$};
+  \draw[<->, thin] (2.5,-2.65) -- (5.2,-2.65) node[midway, below] {$S_1$};
+\end{tikzpicture}

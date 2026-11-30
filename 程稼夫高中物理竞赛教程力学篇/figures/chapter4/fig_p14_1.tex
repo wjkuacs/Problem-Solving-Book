@@ -1,0 +1,23 @@
+\begin{tikzpicture}[scale=1]
+  % Ground and nozzle
+  \draw[thick] (-1.8,0) -- (1.8,0);
+  \fill[ground] (-1.8,-0.2) rectangle (1.8,0);
+  \draw[thick, fill=gray!30] (-0.18,0) rectangle (0.18,0.25);
+
+  % Water jet
+  \draw[blue!70!cyan, line width=2pt] (0,0.25) -- (0,2.7);
+  \draw[vel] (0.35,0.4) -- (0.35,1.1) node[right] {$v_0$};
+
+  % Inverted trash can
+  \draw[thick, fill=gray!20] (-0.75,2.7) -- (-0.6,3.9) -- (0.6,3.9) -- (0.75,2.7);
+  \draw[thick] (-0.65,2.7) -- (0.65,2.7);
+  % Rebounding water splashes
+  \draw[->, blue!60!cyan, thin] (-0.15,2.65) .. controls (-0.35,2.3) .. (-0.45,1.8);
+  \draw[->, blue!60!cyan, thin] (0.15,2.65) .. controls (0.35,2.3) .. (0.45,1.8);
+
+  % Weight W
+  \draw[force] (0,3.3) -- (0,2.1) node[right] {};
+  \node[right] at (0.8,3.3) {$W$};
+  % Height h
+  \draw[<->, thin] (-1.2,0) -- (-1.2,2.7) node[midway, left] {$h$};
+\end{tikzpicture}

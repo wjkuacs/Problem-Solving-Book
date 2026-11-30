@@ -1,0 +1,27 @@
+\begin{tikzpicture}[scale=0.9]
+  % Wall on the left
+  \fill[wall] (-4.0, 0.2) rectangle (-3.7, 2.2);
+  \draw[thick] (-3.7, 0.2) -- (-3.7, 2.2);
+
+  % Two rollers
+  \draw[thick, fill=gray!10] (-1.5, 0.5) circle (0.45);
+  \node[dot_node] at (-1.5, 0.5) {};
+  \draw[->, >=Latex, thin] (-1.75, 0.72) arc (140:20:0.32);
+  \node[below] at (-1.5, 0.0) {$\mu$};
+
+  \draw[thick, fill=gray!10] (1.5, 0.5) circle (0.45);
+  \node[dot_node] at (1.5, 0.5) {};
+  \node[below] at (1.5, 0.0) {$\mu=0$};
+
+  % Distance l between roller axes
+  \draw[<->, >=Latex, thin] (-1.5, -0.55) -- (1.5, -0.55) node[midway, fill=white, inner sep=2pt] {$l$};
+  \draw[dashed_line] (-1.5, 0.5) -- (-1.5, -0.65);
+  \draw[dashed_line] (1.5, 0.5) -- (1.5, -0.65);
+
+  % Uniform plank of mass m
+  \draw[thick, fill=gray!20] (-2.3, 0.95) rectangle (2.3, 1.35);
+  \node at (0, 1.15) {$m$};
+
+  % Spring connecting wall to plank
+  \draw[spring] (-3.7, 1.15) -- (-2.3, 1.15) node[midway, above=4pt] {$k$};
+\end{tikzpicture}

@@ -1,0 +1,23 @@
+\begin{tikzpicture}[scale=1]
+  % Water container
+  \draw[thick] (-1.4,0) -- (-1.4,2.0) (1.4,0) -- (1.4,2.0) (-1.4,0) -- (1.4,0);
+  \fill[blue!12] (-1.38,0.02) rectangle (1.38,1.45);
+  \draw[thick, blue!60!cyan] (-1.38,1.45) -- (-0.28,1.45) (0.28,1.45) -- (1.38,1.45);
+
+  % Glass tube open at both ends
+  \draw[thick, fill=white] (-0.28,0.5) rectangle (0.28,3.6);
+  % Water inside tube
+  \fill[blue!12] (-0.26,0.5) rectangle (0.26,1.45);
+  \draw[thick, blue!60!cyan] (-0.26,1.45) -- (0.26,1.45);
+  % Open top and bottom edges
+  \draw[white, line width=1.5pt] (-0.26,3.6) -- (0.26,3.6);
+  \draw[white, line width=1.5pt] (-0.26,0.5) -- (0.26,0.5);
+
+  % Air column length L
+  \draw[<->, thin] (0.55,1.45) -- (0.55,3.6) node[midway, right] {$L$};
+
+  % Tuning fork above tube
+  \draw[thick] (-0.18,4.6) -- (-0.18,4.05) arc (180:360:0.18) -- (0.18,4.6);
+  \draw[thick] (0,3.87) -- (0,3.65);
+  \node[right] at (0.3,4.25) {$\nu$};
+\end{tikzpicture}

@@ -1,0 +1,21 @@
+\begin{tikzpicture}[scale=1.0]
+  % Vertical wall on left
+  \draw[wall] (-0.25, -0.3) rectangle (0, 3.2);
+  \draw[thick] (0, -0.3) -- (0, 3.2);
+
+  % Tilted square plate of side a = 1.4
+  \coordinate (C1) at (0, 0.7);
+  \coordinate (C2) at ($(C1)+(55:1.4)$);
+  \coordinate (C3) at ($(C2)+(-35:1.4)$);
+  \coordinate (C4) at ($(C1)+(-35:1.4)$);
+
+  \fill[blue!12] (C1) -- (C2) -- (C3) -- (C4) -- cycle;
+  \draw[thick] (C1) -- (C2) -- (C3) -- (C4) -- cycle;
+
+  % Rope of length a = 1.4 from C2 to wall
+  % C2 = (0.803, 1.847) -> wall point at y = 1.847 + 1.147 = 2.994
+  \coordinate (W) at (0, 2.994);
+  \draw[rope] (W) -- node[above right] {$a$} (C2);
+  \node[dot_node] at (W) {};
+  \node[below right] at ($(C1)!0.5!(C4)$) {$a$};
+\end{tikzpicture}

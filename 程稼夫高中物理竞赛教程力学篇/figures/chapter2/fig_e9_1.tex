@@ -1,0 +1,28 @@
+\begin{tikzpicture}[scale=0.9]
+  % Earth motion line EE'
+  \coordinate (E) at (0,0);
+  \coordinate (Ep) at (1.5,0);
+  \coordinate (O) at (2.1,2.4);
+  \coordinate (Op) at (3.6,2.4);
+
+  \draw[thick] (-0.6,0) -- (4.2,0);
+  \draw[vel] (E) -- (Ep) node[midway, below] {$v\tau$};
+  \node[below left] at (E) {$E$};
+  \node[below right] at (Ep) {$E'$};
+
+  % Telescope at E->O and E'->O' (angle atan2(2.4, 2.1) = 48.8 deg)
+  \draw[very thick] (E) -- (O) node[above left] {$O$};
+  \draw[very thick] (Ep) -- (Op) node[above right] {$O'$};
+
+  % True star direction E'O (light ray c\tau, angle atan2(2.4, 0.6) = 76 deg)
+  \draw[dashed_line, thick] (O) -- (Ep) node[midway, left, black, font=\small] {$c\tau$};
+  \draw[->, thin] (O) -- ++(76:0.9) node[above] {$P$};
+  \draw[->, thin] (Op) -- ++(48.8:0.9) node[above right] {$P'$};
+
+  % Angles theta, theta', alpha
+  \draw[thin] ($(Ep)+(0.65,0)$) arc (0:48.8:0.65);
+  \node[font=\footnotesize] at ($(Ep)+(24:0.88)$) {$\theta'$};
+  \draw[thin] ($(Ep)+(1.05,0)$) arc (0:76:1.05);
+  \node[font=\footnotesize] at ($(Ep)+(62:1.25)$) {$\theta$};
+  \node[font=\footnotesize] at ($(O)+(62:0.65)$) {$\alpha$};
+\end{tikzpicture}

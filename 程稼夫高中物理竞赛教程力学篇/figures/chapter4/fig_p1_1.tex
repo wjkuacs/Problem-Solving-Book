@@ -1,0 +1,13 @@
+\begin{tikzpicture}[scale=1]
+  % Outer circle O1 (radius R=2.0) and inner circle O2 (radius R/2=1.0) internally tangent
+  \fill[gray!25, even odd rule] (0,0) circle (2.0) (1.0,0) circle (1.0);
+  \draw[thick] (0,0) circle (2.0);
+  \draw[thick] (1.0,0) circle (1.0);
+  % Centers and diameter line
+  \draw[dashed_line] (-2.0,0) -- (2.0,0);
+  \node[dot_node, label=below left:{$O_1$}] (O1) at (0,0) {};
+  \node[dot_node, label=below:{$O_2$}] (O2) at (1.0,0) {};
+  % Radii annotations
+  \draw[->] (0,0) -- (135:2.0) node[midway, above right, inner sep=1pt] {$R$};
+  \draw[->] (1.0,0) -- ($(1.0,0) + (60:1.0)$) node[midway, left, inner sep=1pt] {$\frac{R}{2}$};
+\end{tikzpicture}

@@ -1,0 +1,18 @@
+\begin{tikzpicture}[scale=1.0]
+  % Three sides of a regular hexagon: A, B, C, D
+  \def\L{1.8}
+  \coordinate (B) at (0, 1.559);
+  \coordinate (C) at (\L, 1.559);
+  \coordinate (A) at (-0.5*\L, 0);
+  \coordinate (D) at (1.5*\L, 0);
+
+  \draw[rope] (A) -- (B) -- (C) -- (D);
+
+  \node[dot_node, minimum size=5pt, label=left:$A$] at (A) {};
+  \node[dot_node, minimum size=5pt, label=above left:$B$] at (B) {};
+  \node[dot_node, minimum size=5pt, label=above right:$C$] at (C) {};
+  \node[dot_node, minimum size=5pt, label=right:$D$] at (D) {};
+
+  % Velocity u at A along BA direction
+  \draw[vel] (A) -- ++(-0.55, -0.953) node[below left] {$u$};
+\end{tikzpicture}

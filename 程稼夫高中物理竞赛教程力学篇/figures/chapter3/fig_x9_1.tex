@@ -1,0 +1,22 @@
+\begin{tikzpicture}
+  % Ground
+  \fill[ground] (-0.8, -0.3) rectangle (5.2, 0);
+  \draw[thick] (-0.8, 0) -- (5.2, 0);
+
+  % Wedge M
+  \coordinate (A) at (0.6, 0);
+  \coordinate (B) at (4.4, 0);
+  \coordinate (C) at (4.4, 2.2);
+  \draw[thick, fill=gray!12] (A) -- (B) -- (C) -- cycle;
+  \node at (3.4, 0.7) {$M$};
+  \pic[draw, angle radius=0.6cm, "$\theta$", angle eccentricity=1.35] {angle = B--A--C};
+
+  % Block m on incline
+  \begin{scope}[shift={(A)}, rotate=30]
+    \draw[thick, fill=gray!28] (1.8, 0) rectangle (2.6, 0.5);
+    \node at (2.2, 0.25) {$m$};
+  \end{scope}
+
+  % Force F
+  \draw[force] (-0.5, 0.8) -- (0.6, 0.8) node[midway, above] {$F$};
+\end{tikzpicture}

@@ -1,0 +1,27 @@
+\begin{tikzpicture}[scale=0.85]
+  % Ground
+  \draw[ground] (-0.5,-0.25) rectangle (5.6,0);
+  \draw[thick] (-0.5,0) -- (5.6,0);
+
+  % Launch point O at height H
+  \coordinate (O) at (0,2.8);
+  \coordinate (B) at (4.9,0);
+  \draw[dashed_line] (0,0) -- (O);
+  \draw[<->, thin] (-0.3,0) -- (-0.3,2.8) node[midway, left, font=\small] {$H$};
+  \node[dot_node, label=above left:$O$] at (O) {};
+  \node[dot_node, label=below:$B$] at (B) {};
+
+  % Vertical barrier at x = 3.2, height h = 1.6
+  \draw[very thick] (3.2,0) -- (3.2,1.6);
+  \draw[<->, thin] (3.4,0) -- (3.4,1.6) node[midway, right, font=\small] {$h$};
+
+  % Ball 1: direct parabola from O(0,2.8) through (3.2,1.6) to B(4.9,0)
+  \draw[thick, blue!75!black, domain=0:4.9, samples=50, smooth] plot (\x, {2.8*(1 - (\x/4.9)^2)});
+  \node[font=\footnotesize, blue!75!black] at (2.1,2.6) {1};
+
+  % Ball 2: bounces at x=1.633, then reaches peak at x=3.267 (height 2.8) and lands at B(4.9,0)
+  %Wait: parabola from (0,2.8) to (1.633,0) then symmetric bounce peak at (3.267,2.8) to (4.9,0)
+  \draw[thick, red!75!black, domain=0:1.633, samples=30, smooth] plot (\x, {2.8*(1 - (\x/1.633)^2)});
+  \draw[thick, red!75!black, domain=1.633:4.9, samples=45, smooth] plot (\x, {2.8*(1 - ((\x-3.267)/1.633)^2)});
+  \node[font=\footnotesize, red!75!black] at (0.7,1.4) {2};
+\end{tikzpicture}

@@ -1,0 +1,35 @@
+\begin{tikzpicture}[scale=0.9]
+  % Triangle ABC
+  \coordinate (A) at (0,2.8);
+  \coordinate (B) at (0,0);
+  \coordinate (C) at (4.0,0);
+
+  % Midpoints D of BC and E of AC
+  \coordinate (D) at ($(B)!0.5!(C)$);
+  \coordinate (E) at ($(A)!0.5!(C)$);
+
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+
+  % Medians AD and BE
+  \draw[thin] (A) -- (D);
+  \draw[thin] (B) -- (E);
+
+  % Particle H on AD and projection F on AC
+  \coordinate (H) at ($(A)!0.42!(D)$);
+  % Line BH intersects AC at F
+  \path[name path=BH] (B) -- ($(B)!2.2!(H)$);
+  \path[name path=AC] (A) -- (C);
+  \path[name intersections={of=BH and AC, by=F}];
+
+  \draw[dashed_line, thick] (B) -- (F);
+  \draw[vel] (H) -- ($(H)!0.38!(D)$) node[right, font=\small] {$v$};
+
+  % Labels
+  \node[dot_node, label=above left:$A$] at (A) {};
+  \node[dot_node, label=below left:$B$] at (B) {};
+  \node[dot_node, label=below right:$C$] at (C) {};
+  \node[dot_node, label=below:$D$] at (D) {};
+  \node[dot_node, label=above right:$E$] at (E) {};
+  \node[dot_node, label=left:$H$] at (H) {};
+  \node[dot_node, label=above right:$F$] at (F) {};
+\end{tikzpicture}

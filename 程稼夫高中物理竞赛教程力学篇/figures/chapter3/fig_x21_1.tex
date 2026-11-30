@@ -1,0 +1,29 @@
+\begin{tikzpicture}
+  % Ceiling
+  \fill[wall] (-1.4, 4.4) rectangle (1.6, 4.65);
+  \draw[thick] (-1.4, 4.4) -- (1.6, 4.4);
+
+  % Fixed pulley
+  \coordinate (P1) at (0, 3.85);
+  \draw[thick] (0, 4.4) -- (P1);
+  \draw[thick, fill=white] (P1) circle (0.35);
+
+  % Left mass m1
+  \draw[rope] (-0.35, 3.85) -- (-0.35, 2.1);
+  \draw[thick, fill=gray!20] (-0.65, 1.55) rectangle (-0.05, 2.1);
+  \node at (-0.35, 1.825) {$m_1$};
+
+  % Right rope to movable pulley P2
+  \coordinate (P2) at (0.35, 2.35);
+  \draw[rope] (0.35, 3.85) -- (P2);
+  \draw[thick, fill=white] (P2) circle (0.3);
+
+  % Masses m2 and m3 on movable pulley
+  \draw[rope] (0.05, 2.35) -- (0.05, 1.15);
+  \draw[thick, fill=gray!20] (-0.2, 0.65) rectangle (0.3, 1.15);
+  \node at (0.05, 0.9) {$m_2$};
+
+  \draw[rope] (0.65, 2.35) -- (0.65, 0.95);
+  \draw[thick, fill=gray!20] (0.4, 0.45) rectangle (0.9, 0.95);
+  \node at (0.65, 0.7) {$m_3$};
+\end{tikzpicture}

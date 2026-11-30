@@ -1,0 +1,23 @@
+\begin{tikzpicture}
+  % Vertical thin tube
+  \draw[thick, fill=gray!15] (-0.09, 0.8) rectangle (0.09, 2.8);
+
+  % Hanging mass M below tube
+  \draw[rope] (0, 0.8) -- (0, 0.15);
+  \node[circle, draw, thick, fill=gray!30, minimum size=0.42cm, inner sep=0pt] at (0, -0.06) {};
+  \node[right=6pt] at (0, -0.06) {$M$};
+
+  % Orbiting mass m
+  \coordinate (O) at (0, 2.8);
+  \coordinate (M1) at (1.6, 1.5);
+  \draw[rope] (O) -- (M1) node[midway, above right] {$l$};
+  \node[circle, draw, thick, fill=gray!25, minimum size=0.32cm, inner sep=0pt] at (M1) {};
+  \node[right=4pt] at (M1) {$m$};
+
+  % Horizontal circular orbit
+  \draw[dashed_line] (0, 1.5) ellipse (1.6 and 0.35);
+
+  % Angle theta
+  \coordinate (D) at (0, 1.5);
+  \pic[draw, angle radius=0.55cm, "$\theta$", angle eccentricity=1.35] {angle = D--O--M1};
+\end{tikzpicture}

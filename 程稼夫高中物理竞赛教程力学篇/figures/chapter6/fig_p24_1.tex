@@ -1,0 +1,27 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\R{1.1}
+  % (a) Narrow tunnel from A to O
+  \begin{scope}[shift={(0,0)}]
+    \draw[thick, fill=gray!15] (0, 0) circle (\R);
+    \draw[fill=white, thin] (-0.06, 0) rectangle (0.06, \R);
+    \node[dot_node, label=below:$O$] at (0, 0) {};
+    \node[above] at (0, \R) {$A$};
+    \node at (0, -\R-0.4) {(a)};
+  \end{scope}
+
+  % (b) Spherical cavity with diameter AO
+  \begin{scope}[shift={(3.0,0)}]
+    \draw[thick, fill=gray!15] (0, 0) circle (\R);
+    \draw[thick, fill=white] (0, 0.5*\R) circle (0.5*\R);
+    \node[dot_node, label=below:$O$] at (0, 0) {};
+    \node[above] at (0, \R) {$A$};
+    \node at (0, -\R-0.4) {(b)};
+  \end{scope}
+
+  % (c) Half-planet (hemisphere)
+  \begin{scope}[shift={(6.0,0)}]
+    \draw[thick, fill=gray!15] (-\R, 0) arc (180:360:\R) -- cycle;
+    \node[dot_node, label=above:$O$] at (0, 0) {};
+    \node at (0, -\R-0.4) {(c)};
+  \end{scope}
+\end{tikzpicture}

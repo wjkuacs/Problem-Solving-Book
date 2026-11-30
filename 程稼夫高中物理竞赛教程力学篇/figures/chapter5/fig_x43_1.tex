@@ -1,0 +1,20 @@
+\begin{tikzpicture}[scale=0.85]
+  % Wall and ground
+  \draw[thick] (0,0) -- (6.0,0);
+  \draw[thick] (0,0) -- (0,2.2);
+  \fill[ground] (0,-0.25) rectangle (6.0,0);
+  \fill[wall] (-0.25,0) rectangle (0,2.2);
+  % Spring and cart M
+  \draw[spring, thick] (0,0.65) -- (1.8,0.65);
+  \draw[thick, fill=gray!20] (1.8,0.3) rectangle (3.0,1.0);
+  \draw[thick] (2.05,0.15) circle (0.15);
+  \draw[thick] (2.75,0.15) circle (0.15);
+  \node at (2.4,0.65) {$M$};
+  % Equilibrium O and dropper above O
+  \node[dot_node] at (3.8,0) {};
+  \node[below] at (3.8,-0.25) {$O$};
+  \draw[thick] (3.65,2.4) -- (3.95,2.4) -- (3.85,1.9) -- (3.75,1.9) -- cycle;
+  \draw[fill=blue!40] (3.8,1.5) circle (0.06);
+  \node[right] at (3.9,1.5) {$m$};
+  \draw[<->, >=Latex, thin] (2.4,-0.45) -- (3.8,-0.45) node[midway, below] {$l_0$};
+\end{tikzpicture}

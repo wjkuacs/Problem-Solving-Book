@@ -1,0 +1,26 @@
+\begin{tikzpicture}[scale=1.0]
+  % Panel (a): floating block
+  \begin{scope}[shift={(0,0)}]
+    \fill[cyan!12] (-1.1, 0) rectangle (1.1, 2.0);
+    \draw[thick] (-1.1, 2.4) -- (-1.1, 0) -- (1.1, 0) -- (1.1, 2.4);
+    \draw[thick, blue!60!black] (-1.1, 2.0) -- (1.1, 2.0);
+    \draw[thick, fill=orange!30] (-0.35, 1.75) rectangle (0.35, 2.25);
+    \node at (0, 2.0) {$\rho$};
+    \node[right] at (0.4, 1.2) {$\rho_0$};
+    \draw[acc] (1.35, 0.7) -- (1.35, 1.7) node[midway, right] {$a$};
+    \node at (0, -0.45) {(a)};
+  \end{scope}
+
+  % Panel (b): submerged tethered block
+  \begin{scope}[shift={(3.8,0)}]
+    \fill[cyan!12] (-1.1, 0) rectangle (1.1, 2.0);
+    \draw[thick] (-1.1, 2.4) -- (-1.1, 0) -- (1.1, 0) -- (1.1, 2.4);
+    \draw[thick, blue!60!black] (-1.1, 2.0) -- (1.1, 2.0);
+    \draw[rope] (0, 0) -- (0, 0.85);
+    \draw[thick, fill=orange!30] (-0.35, 0.85) rectangle (0.35, 1.35);
+    \node at (0, 1.1) {$\rho$};
+    \node[right] at (0.4, 1.65) {$\rho_0$};
+    \draw[acc] (1.35, 0.7) -- (1.35, 1.7) node[midway, right] {$a$};
+    \node at (0, -0.45) {(b)};
+  \end{scope}
+\end{tikzpicture}

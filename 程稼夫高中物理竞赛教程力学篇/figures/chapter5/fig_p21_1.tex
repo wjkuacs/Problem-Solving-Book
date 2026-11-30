@@ -1,0 +1,18 @@
+\begin{tikzpicture}[scale=0.9]
+  \coordinate (O) at (1.5,3.2);
+  % Ceiling
+  \draw[thick] (0.5,3.2) -- (2.5,3.2);
+  \fill[wall] (0.5,3.2) rectangle (2.5,3.45);
+  % Horizontal and vertical reference lines
+  \draw[dashed_line] (O) -- (4.5,3.2);
+  \draw[dashed_line] (O) -- (1.5,0.4);
+  % Initial horizontal ball
+  \draw[thick, dashed] (4.0,3.2) circle (0.18);
+  % Current position at angle theta below horizontal
+  \coordinate (B) at ($(O)+( -38:2.5)$);
+  \draw[rope] (O) -- (B);
+  \draw[thick, fill=gray!40] (B) circle (0.18);
+  % Angle theta
+  \draw (2.4,3.2) arc (0:-38:0.9);
+  \node at (2.65,2.85) {$\theta$};
+\end{tikzpicture}

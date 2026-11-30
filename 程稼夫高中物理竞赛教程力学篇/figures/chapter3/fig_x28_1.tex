@@ -1,0 +1,19 @@
+\begin{tikzpicture}
+  % Taut rope of length 2b
+  \draw[rope] (-2.2, 0) -- (2.2, 0);
+  \node[below=3pt] at (-1.1, 0) {$b$};
+  \node[below=3pt] at (1.1, 0) {$b$};
+
+  % End masses m and middle mass M
+  \node[circle, draw, thick, fill=gray!20, minimum size=0.36cm, inner sep=0pt] at (-2.2, 0) {};
+  \node[below=6pt] at (-2.2, 0) {$m$};
+
+  \node[circle, draw, thick, fill=gray!35, minimum size=0.46cm, inner sep=0pt] at (0, 0) {};
+  \node[below=8pt] at (0, 0) {$M$};
+
+  \node[circle, draw, thick, fill=gray!20, minimum size=0.36cm, inner sep=0pt] at (2.2, 0) {};
+  \node[below=6pt] at (2.2, 0) {$m$};
+
+  % Velocity V perpendicular to rope
+  \draw[vel] (0, 0.23) -- (0, 1.45) node[right] {$V$};
+\end{tikzpicture}

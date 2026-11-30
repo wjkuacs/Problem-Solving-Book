@@ -1,0 +1,24 @@
+\begin{tikzpicture}[scale=1.0]
+  % Container with liquid
+  \fill[cyan!12] (-1.4, 0) rectangle (1.4, 3.2);
+  \draw[thick] (-1.4, 3.5) -- (-1.4, 0) -- (1.4, 0) -- (1.4, 3.5);
+  \draw[thick, blue!60!black] (-1.4, 3.2) -- (1.4, 3.2);
+
+  % Depth H
+  \draw[<->, >=Latex, thin] (-1.7, 0) -- (-1.7, 3.2) node[midway, left] {$H$};
+
+  % Density labels
+  \node[right] at (1.5, 3.1) {$\rho_0$};
+  \node[right] at (1.5, 0.2) {$\rho$};
+
+  % Two spheres connected by string of length l
+  \coordinate (S1) at (0, 2.2);
+  \coordinate (S2) at (0, 0.9);
+  \draw[rope] (S1) -- (S2);
+  \node[right] at (0.08, 1.55) {$l$};
+
+  \draw[thick, fill=gray!30] (S1) circle (0.24);
+  \node[left=4pt] at (S1) {$\rho_1$};
+  \draw[thick, fill=gray!50] (S2) circle (0.24);
+  \node[left=4pt] at (S2) {$\rho_2$};
+\end{tikzpicture}

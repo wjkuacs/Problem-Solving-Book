@@ -1,0 +1,11 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % Vertical rotation axis
+  \draw (2.2,-1.2) -- (2.2,2.2);
+  % Tilted cylindrical rod
+  \draw[fill=white] (0.5,-0.55) -- (3.7,0.85) -- (3.85,0.55) -- (0.65,-0.85) -- cycle;
+  \draw[fill=white] (0.57,-0.7) ellipse (0.12 and 0.16);
+  % Electric dipole mu along rod
+  \draw[->] (3.85,0.75) -- (5.0,1.25) node[right] {$\mu$};
+  % Electric field epsilon in rotation plane
+  \draw[->] (2.2,0.0) -- (3.3,1.35) node[above left] {$\varepsilon$};
+\end{tikzpicture}

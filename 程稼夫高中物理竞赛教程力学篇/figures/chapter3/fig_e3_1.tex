@@ -1,0 +1,54 @@
+\begin{tikzpicture}
+  % Ground
+  \fill[ground] (-3.2, -0.3) rectangle (5.6, 0);
+  \draw[thick] (-3.2, 0) -- (5.6, 0);
+
+  % Left 60 deg incline and right 30 deg incline (same top height y=2.4)
+  \coordinate (L1) at (-2.59, 0);
+  \coordinate (L2) at (-1.2, 0);
+  \coordinate (L3) at (-1.2, 2.4);
+  \draw[thick, fill=gray!12] (L1) -- (L2) -- (L3) -- cycle;
+  \pic[draw, angle radius=0.42cm, "$60^\circ$", angle eccentricity=1.5] {angle = L2--L1--L3};
+
+  \coordinate (R1) at (5.36, 0);
+  \coordinate (R2) at (1.2, 0);
+  \coordinate (R3) at (1.2, 2.4);
+  \draw[thick, fill=gray!12] (R1) -- (R2) -- (R3) -- cycle;
+  \pic[draw, angle radius=0.6cm, "$30^\circ$", angle eccentricity=1.45] {angle = R3--R1--R2};
+
+  % Pulleys O1 and O2
+  \coordinate (O1) at (-1.2, 2.58);
+  \coordinate (O2) at (1.2, 2.58);
+  \draw[thick] (L3) -- (O1);
+  \draw[thick] (R3) -- (O2);
+  \draw[thick, fill=white] (O1) circle (0.18);
+  \draw[thick, fill=white] (O2) circle (0.18);
+  \node[above=5pt] at (O1) {$O_1$};
+  \node[above=5pt] at (O2) {$O_2$};
+
+  % Block A on 60 deg incline
+  \begin{scope}[shift={(L1)}, rotate=60]
+    \draw[thick, fill=gray!28] (1.1, 0) rectangle (1.7, 0.42);
+    \node at (1.4, 0.21) {$A$};
+  \end{scope}
+
+  % Block B on 30 deg incline
+  \begin{scope}[shift={(R1)}, rotate=150]
+    \draw[thick, fill=gray!28] (2.0, -0.42) rectangle (2.6, 0);
+    \node at (2.3, -0.21) {$B$};
+  \end{scope}
+
+  % Ropes to C
+  \coordinate (C) at (0, 1.55);
+  \draw[rope] (-1.92, 1.62) -- ($(O1)+(150:0.18)$);
+  \draw[rope] ($(O1)+(-40:0.18)$) -- (C);
+  \draw[rope] (3.15, 1.49) -- ($(O2)+(30:0.18)$);
+  \draw[rope] ($(O2)+(220:0.18)$) -- (C);
+
+  % Object C and hanging D
+  \draw[thick, fill=gray!25] (-0.25, 1.15) rectangle (0.25, 1.55);
+  \node at (0, 1.35) {$C$};
+  \draw[rope] (0, 1.15) -- (0, 0.78);
+  \draw[thick, dashed, fill=gray!15] (-0.22, 0.38) rectangle (0.22, 0.78);
+  \node at (0, 0.58) {$D$};
+\end{tikzpicture}

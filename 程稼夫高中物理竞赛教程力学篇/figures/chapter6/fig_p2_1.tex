@@ -1,0 +1,23 @@
+\begin{tikzpicture}[scale=1.0]
+  % Ceiling support
+  \draw[ground] (-1.2, 3.6) rectangle (1.2, 3.85);
+  \draw[thick] (-1.2, 3.6) -- (1.2, 3.6);
+  \node[dot_node, label=below right:$B$] (B) at (0, 3.6) {};
+
+  % Horizontal circular orbit (ellipse)
+  \draw[dashed_line] (0, 0.8) ellipse (1.8 and 0.52);
+  \node[dot_node, label=left:$A$] (A) at (0, 0.8) {};
+
+  % Vertical axis BA
+  \draw[dashed_line] (B) -- (A);
+
+  % Mass M on the right side of the ellipse
+  \node[dot_node, minimum size=5.5pt, label=right:$M$] (M) at (1.8, 0.8) {};
+
+  % Rope BM of length L and radius r
+  \draw[rope] (B) -- node[above right] {$L$} (M);
+  \draw[dashed_line] (A) -- node[below] {$r$} (M);
+
+  % Angular velocity omega
+  \draw[->, >=Latex, thin] (-0.35, 2.2) arc (190:350:0.35 and 0.14) node[right] {$\omega$};
+\end{tikzpicture}

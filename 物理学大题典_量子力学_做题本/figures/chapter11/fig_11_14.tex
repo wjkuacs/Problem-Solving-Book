@@ -1,0 +1,29 @@
+\begin{tikzpicture}[>=Latex]
+  % Source Q
+  \coordinate (Q) at (0, 1.6);
+  \node[above left] at (Q) {$Q$};
+
+  % Slit positions A and B
+  \coordinate (A) at (4.2, 2.8);
+  \coordinate (B) at (4.2, 0.4);
+
+  % Dashed rays
+  \draw[dashed, thick] (Q) -- (A) node[midway, above left] {$l_{\mathrm{A}}$};
+  \draw[dashed, thick] (Q) -- (B) node[midway, below left] {$l_{\mathrm{B}}$};
+
+  % Slits A and B
+  \draw[thick] (4.2, 3.25) -- (4.2, 2.92);
+  \draw[thick] (4.2, 2.68) -- (4.2, 2.35);
+  \node[above] at (4.2, 3.25) {A};
+
+  \draw[thick] (4.2, 0.85) -- (4.2, 0.52);
+  \draw[thick] (4.2, 0.28) -- (4.2, -0.05);
+  \node[above] at (4.2, 0.85) {B};
+
+  % Detectors behind slits
+  \draw[thick] (4.45, 2.68) rectangle (5.25, 2.92);
+  \draw[thick] (5.05, 2.68) -- (5.05, 2.92);
+
+  \draw[thick] (4.45, 0.28) rectangle (5.25, 0.52);
+  \draw[thick] (5.05, 0.28) -- (5.05, 0.52);
+\end{tikzpicture}

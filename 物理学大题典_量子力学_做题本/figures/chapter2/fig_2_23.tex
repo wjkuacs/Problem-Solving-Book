@@ -1,0 +1,11 @@
+\begin{tikzpicture}[scale=1.0]
+  \draw[-{Stealth}] (-3.8,0) -- (3.8,0) node[right] {$x$};
+  \draw[-{Stealth}] (0,0) -- (0,2.6) node[right] {$V(x)$};
+  \node[below] at (0,0) {$0$};
+  \draw[thick, smooth, domain=-2.7:-0.7, samples=60] plot (\x, {2.0*exp(-6*(\x+1.7)^2)});
+  \draw[thick, smooth, domain=0.7:2.7, samples=60] plot (\x, {2.0*exp(-6*(\x-1.7)^2)});
+  \draw (-1.7,0) -- (-1.7,0.08);
+  \node[below] at (-1.7,0) {$-a$};
+  \draw (1.7,0) -- (1.7,0.08);
+  \node[below] at (1.7,0) {$a$};
+\end{tikzpicture}

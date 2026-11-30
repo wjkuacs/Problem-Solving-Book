@@ -1,0 +1,13 @@
+\begin{tikzpicture}
+  % Square box of side b
+  \draw[thick] (0, 0) rectangle (3.2, 3.2);
+  \node[below] at (1.6, 0) {$b$};
+
+  % Horizontal beam of length b/2 at side midpoint
+  \draw[very thick] (0, 1.6) -- (1.6, 1.6) node[midway, above] {$b/2$};
+
+  % Pendulum of length L
+  \draw[dashed_line] (1.6, 1.6) -- (1.6, 0.4);
+  \draw[rope] (1.6, 1.6) -- (2.15, 0.6) node[midway, right] {$L$};
+  \node[circle, draw, thick, fill=gray!30, minimum size=0.28cm, inner sep=0pt] at (2.15, 0.6) {};
+\end{tikzpicture}

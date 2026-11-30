@@ -1,0 +1,22 @@
+\begin{tikzpicture}
+  % x-axis
+  \draw[-{Stealth[length=2.2mm]}, thick] (-2.9, 0) -- (3.0, 0) node[right] {$x$};
+
+  % Infinite potential walls at -L and L, divider at 0
+  \draw[very thick] (-2.4, -0.15) -- (-2.4, 1.8);
+  \draw[very thick] (2.4, -0.15) -- (2.4, 1.8);
+  \draw[dashed, thick] (0, 0) -- (0, 1.8);
+
+  % Labels on x-axis
+  \node[below] at (-2.4, -0.15) {$-L$};
+  \node[below] at (0, -0.05) {$0$};
+  \node[below] at (2.4, -0.15) {$L$};
+
+  % Region labels
+  \node at (-1.2, 1.45) {$\mathrm{I}$};
+  \node at (1.2, 1.45) {$\mathrm{II}$};
+
+  % Magnetic fields
+  \node at (-1.2, 0.45) {$\bm{B} = B_0 \bm{e}_z$};
+  \node at (1.2, 0.45) {$\bm{B} = B_0 \bm{e}_x$};
+\end{tikzpicture}

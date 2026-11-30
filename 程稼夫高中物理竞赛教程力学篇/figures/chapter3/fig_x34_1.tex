@@ -1,0 +1,23 @@
+\begin{tikzpicture}
+  % Vertical axis
+  \draw[dashed_line, thick] (0, -1.4) -- (0, 1.6);
+  \draw[->, thin] (-0.38, 1.25) arc[start angle=180, end angle=360, x radius=0.38, y radius=0.11];
+  \node[right] at (0.38, 1.25) {$\omega$};
+
+  % Rotating disk ED
+  \draw[thick, fill=gray!10] (0, 0) ellipse (3.2 and 0.85);
+  \node[left] at (-3.2, 0) {$E$};
+  \node[right] at (3.2, 0) {$D$};
+  \node[above left] at (0, 0.05) {$O$};
+
+  % Uniform rod AC of length d along radius
+  \draw[line width=3pt, brown!70!black] (1.1, 0) -- (2.9, 0);
+  \node[above] at (1.1, 0.05) {$A$};
+  \node[above] at (2.9, 0.05) {$C$};
+  \draw[<->, thin] (1.1, -0.35) -- (2.9, -0.35) node[midway, below] {$d$};
+
+  % Rope from A to O and down to hanging mass m
+  \draw[rope] (1.1, 0) -- (0, 0) -- (0, -1.0);
+  \draw[thick, fill=gray!30] (-0.22, -1.4) rectangle (0.22, -1.0);
+  \node[right=4pt] at (0.22, -1.2) {$m$};
+\end{tikzpicture}

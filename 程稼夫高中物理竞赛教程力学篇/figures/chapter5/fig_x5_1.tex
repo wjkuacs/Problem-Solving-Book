@@ -1,0 +1,21 @@
+\begin{tikzpicture}[scale=0.85]
+  % Inclined belt at 30 deg
+  \draw[thick] (-0.5,0) -- (5.2,0);
+  \fill[ground] (-0.5,-0.25) rectangle (5.2,0);
+  \begin{scope}[shift={(0.5,0)}, rotate=30]
+    \draw[thick] (0,0.25) -- (4.5,0.25);
+    \draw[thick] (0,-0.25) -- (4.5,-0.25);
+    \draw[thick, fill=gray!20] (0,0) circle (0.25);
+    \draw[thick, fill=gray!20] (4.5,0) circle (0.25);
+    % Block m
+    \draw[thick, fill=gray!40] (2.0,0.25) rectangle (2.7,0.75);
+    \node at (2.35,0.5) {$m$};
+    % Rope fixed at upper end
+    \draw[rope] (2.7,0.5) -- (4.5,0.5);
+    \draw[thick] (4.5,0.25) -- (4.5,0.9);
+    % Belt velocity v0
+    \draw[vel] (0.8,0.55) -- (1.7,0.55) node[midway, above] {$v_0$};
+  \end{scope}
+  \draw (1.6,0) arc (0:30:1.1);
+  \node at (1.9,0.25) {$\alpha$};
+\end{tikzpicture}

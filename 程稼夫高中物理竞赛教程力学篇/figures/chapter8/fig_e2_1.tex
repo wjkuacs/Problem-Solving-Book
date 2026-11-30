@@ -1,0 +1,25 @@
+\begin{tikzpicture}[scale=0.9]
+  % Ground
+  \fill[ground] (-2.0, -0.3) rectangle (2.0, 0);
+  \draw[thick] (-2.0, 0) -- (2.0, 0);
+
+  % Vertical tracks A and B
+  \fill[wall] (-1.05, 0) rectangle (-0.75, 4.2);
+  \draw[thick] (-0.75, 0) -- (-0.75, 4.2);
+  \node[left] at (-1.05, 3.8) {$A$};
+
+  \fill[wall] (0.75, 0) rectangle (1.05, 4.2);
+  \draw[thick] (0.75, 0) -- (0.75, 4.2);
+  \node[right] at (1.05, 3.8) {$B$};
+
+  % Light spring on ground
+  \draw[spring] (0, 0) -- (0, 1.5) node[midway, right=4pt] {$k$};
+  \draw[thick] (-0.35, 1.5) -- (0.35, 1.5);
+
+  % Object m at height d above spring
+  \draw[thick, fill=gray!20] (-0.73, 2.9) rectangle (0.73, 3.6);
+  \node at (0, 3.25) {$m$};
+
+  % Distance d
+  \draw[<->, >=Latex, thin] (0, 1.5) -- (0, 2.9) node[midway, right=2pt] {$d$};
+\end{tikzpicture}

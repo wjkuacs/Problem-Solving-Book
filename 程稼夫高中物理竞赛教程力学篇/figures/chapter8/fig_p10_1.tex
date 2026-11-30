@@ -1,0 +1,64 @@
+\begin{tikzpicture}[scale=0.9]
+  \def\R{1.6}
+  % (a) Symmetric masses A and B
+  \begin{scope}[xshift=-2.6cm]
+    \draw[thick] (0,0) circle (\R);
+    \coordinate (O) at (0,0);
+    \coordinate (P) at (0, \R);
+    \coordinate (Pp) at (0, -\R);
+    \coordinate (A) at ({\R*sin(-40)}, {-\R*cos(40)});
+    \coordinate (B) at ({\R*sin(40)}, {-\R*cos(40)});
+
+    \draw[dashed_line] (P) -- (Pp);
+    \draw[thin] (O) -- (A);
+    \draw[thin] (O) -- (B);
+
+    % Pivot at P
+    \draw[thick] (-0.25, \R+0.25) -- (0.25, \R+0.25);
+    \draw[thick] (-0.15, \R+0.25) -- (0, \R) -- (0.15, \R+0.25);
+    \node[dot_node] at (P) {};
+    \node[above right] at (P) {$P$};
+    \node[below] at (Pp) {$P'$};
+    \node[dot_node, label=right:$O$] at (O) {};
+
+    % Masses A and B
+    \fill (A) circle (0.1) node[below left] {$A\,(m)$};
+    \fill (B) circle (0.1) node[below right] {$B\,(m)$};
+
+    % Angles phi
+    \pic[draw, angle radius=0.45cm, "$\varphi$", angle eccentricity=1.35] {angle=A--O--Pp};
+    \pic[draw, angle radius=0.45cm, "$\varphi$", angle eccentricity=1.35] {angle=Pp--O--B};
+
+    \node at (0, -2.35) {(a)};
+  \end{scope}
+
+  % (b) Diameter AB at angle phi to PP'
+  \begin{scope}[xshift=2.6cm]
+    \draw[thick] (0,0) circle (\R);
+    \coordinate (O) at (0,0);
+    \coordinate (P) at (0, \R);
+    \coordinate (Pp) at (0, -\R);
+    \coordinate (A) at ({\R*sin(35)}, {\R*cos(35)});
+    \coordinate (B) at ({-\R*sin(35)}, {-\R*cos(35)});
+
+    \draw[dashed_line] (P) -- (Pp);
+    \draw[thin] (A) -- (B);
+
+    % Pivot at P
+    \draw[thick] (-0.25, \R+0.25) -- (0.25, \R+0.25);
+    \draw[thick] (-0.15, \R+0.25) -- (0, \R) -- (0.15, \R+0.25);
+    \node[dot_node] at (P) {};
+    \node[above right] at (P) {$P$};
+    \node[below] at (Pp) {$P'$};
+    \node[dot_node, label=left:$O$] at (O) {};
+
+    % Masses A and B
+    \fill (A) circle (0.1) node[above right] {$A\,(m)$};
+    \fill (B) circle (0.1) node[below left] {$B\,(m)$};
+
+    % Angle phi
+    \pic[draw, angle radius=0.45cm, "$\varphi$", angle eccentricity=1.35] {angle=A--O--P};
+
+    \node at (0, -2.35) {(b)};
+  \end{scope}
+\end{tikzpicture}

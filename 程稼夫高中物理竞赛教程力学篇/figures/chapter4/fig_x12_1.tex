@@ -1,0 +1,12 @@
+\begin{tikzpicture}[scale=1]
+  % Smooth horizontal plane
+  \draw[thick] (-1.2,0) -- (2.2,0);
+  \fill[ground] (-1.2,-0.22) rectangle (2.2,0);
+
+  % Initial vertical rod (dashed)
+  \draw[dashed_line] (0,0) -- (0,2.8);
+  % Tilted rod AB of length 2l
+  \draw[very thick] (-0.4,0) -- (0.9,2.5);
+  \node[dot_node, label=above left:{$A$}] at (-0.4,0) {};
+  \node[dot_node, label=above right:{$B$}] at (0.9,2.5) {};
+\end{tikzpicture}

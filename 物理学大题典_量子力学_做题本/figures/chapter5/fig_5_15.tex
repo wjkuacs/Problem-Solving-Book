@@ -1,0 +1,33 @@
+\begin{tikzpicture}
+  % Incoming neutron beam
+  \draw[thick] (-1.8, 0) -- (0, 0);
+  \draw[-{Stealth[length=2.2mm]}, thick] (-1.8, 0) -- (-0.8, 0);
+  \node[above] at (-1.2, 0.05) {$n$};
+
+  % Interferometer diamond A-B-D-C
+  \coordinate (A) at (0, 0);
+  \coordinate (B) at (1.8, 1.2);
+  \coordinate (C) at (1.8, -1.2);
+  \coordinate (D) at (4.8, 0);
+
+  \draw[thick] (A) -- (B) -- (D) -- (C) -- cycle;
+
+  % Crystal plates (short vertical bars) at A, B, C
+  \draw[thick] (0, -0.35) -- (0, 0.35);
+  \draw[thick] (1.8, 0.85) -- (1.8, 1.55);
+  \draw[thick] (1.8, -1.55) -- (1.8, -0.85);
+
+  % Magnetic field region along AC (coil/zigzag of length l)
+  \draw[thick, decorate, decoration={coil, aspect=0.45, segment length=4pt, amplitude=3.5pt}]
+    (0.45, -0.30) -- (1.35, -0.90);
+  \node[above right=2pt] at (0.85, -0.52) {$l$};
+  \node[below left=2pt] at (0.85, -0.68) {$B$};
+
+  % Labels
+  \node[above left] at (A) {$A$};
+  \node[above right] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \node[right] at (D) {$D$};
+  \node[above right] at (3.3, 0.6) {$1$};
+  \node[below right] at (3.3, -0.6) {$2$};
+\end{tikzpicture}

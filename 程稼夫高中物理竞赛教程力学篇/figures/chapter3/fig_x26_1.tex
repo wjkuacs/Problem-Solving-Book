@@ -1,0 +1,22 @@
+\begin{tikzpicture}
+  % Vertical symmetry axis
+  \draw[dashed_line, thick] (0, -0.3) -- (0, 3.7);
+  \draw[->, thin] (-0.38, 3.35) arc[start angle=180, end angle=360, x radius=0.38, y radius=0.11];
+  \node[right] at (0.38, 3.35) {$\omega$};
+
+  % Inverted cone
+  \coordinate (V) at (0, 0);
+  \coordinate (L) at (-2.0, 2.8);
+  \coordinate (R) at (2.0, 2.8);
+  \draw[thick] (L) -- (V) -- (R);
+  \draw[thick] (0, 2.8) ellipse (2.0 and 0.42);
+
+  % Half-apex angle alpha
+  \coordinate (T) at (0, 2.8);
+  \pic[draw, angle radius=0.6cm, "$\alpha$", angle eccentricity=1.38] {angle = R--V--T};
+
+  % Particle at radius r
+  \draw[dashed_line] (0, 1.68) ellipse (1.2 and 0.25);
+  \draw[<->, thin] (0, 1.68) -- (1.2, 1.68) node[midway, below] {$r$};
+  \node[circle, draw, thick, fill=gray!35, minimum size=0.24cm, inner sep=0pt] at (1.2, 1.68) {};
+\end{tikzpicture}

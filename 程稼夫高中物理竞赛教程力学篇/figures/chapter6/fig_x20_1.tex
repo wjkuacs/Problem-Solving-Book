@@ -1,0 +1,18 @@
+\begin{tikzpicture}[scale=1.0]
+  % Perspective horizontal table
+  \draw[thick, fill=gray!8] (-2.6, -0.7) -- (1.8, -0.7) -- (2.8, 0.8) -- (-1.6, 0.8) -- cycle;
+
+  % Smooth hole O
+  \draw[fill=white, thick] (0, 0.05) ellipse (0.14 and 0.07);
+  \node[above left] at (0, 0.1) {$O$};
+
+  % Mass P (m) on the table at distance a
+  \coordinate (Ppos) at (1.5, 0.25);
+  \draw[rope] (0.1, 0.06) -- node[above, inner sep=1pt] {$a$} (Ppos);
+  \node[dot_node, minimum size=5.5pt, label=below right:$P(m)$] at (Ppos) {};
+  \draw[vel] (Ppos) -- ++(0.35, 0.55) node[right] {$v_0$};
+
+  % Hanging mass Q (km) below O
+  \draw[rope] (0, 0.05) -- (0, -1.5);
+  \node[dot_node, minimum size=6pt, label=right:$Q(km)$] at (0, -1.5) {};
+\end{tikzpicture}

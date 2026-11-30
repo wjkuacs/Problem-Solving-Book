@@ -1,0 +1,9 @@
+\begin{tikzpicture}[scale=1.0]
+  \draw[-{Stealth}] (-1.6,0) -- (4.8,0) node[right] {$x$};
+  \draw[-{Stealth}] (0,0) -- (0,2.8) node[right] {$V(x)$};
+  \draw[thick, smooth, domain=-1.0:1.0, samples=50] plot (\x, {2.0*exp(-6*\x*\x)});
+  \draw[thick, smooth, domain=1.5:3.5, samples=50] plot (\x, {2.0*exp(-6*(\x-2.5)^2)});
+  \node[below] at (0,0) {$0$};
+  \node[below] at (2.5,0) {$a$};
+  \node[above left] at (0,2.0) {$V_0$};
+\end{tikzpicture}

@@ -1,0 +1,36 @@
+\begin{tikzpicture}[scale=0.85]
+  \def\R{1.1}
+  % Line MN at y = 2R
+  \draw[thick] (-3.8, 2*\R) -- (3.8, 2*\R);
+  \node[left] at (-3.8, 2*\R) {$M$};
+  \node[right] at (3.8, 2*\R) {$N$};
+
+  % Axes: origin O at lowest point (0,0), y upward
+  \draw[axis] (-3.8, 0) -- (3.8, 0) node[right] {$x$};
+  \draw[axis] (0, -0.4) -- (0, 2*\R+0.7) node[above] {$y$};
+  \node[below left] at (0,0) {$O$};
+
+  % Cycloid curve: x = R*(phi + sin(phi)), y = R*(1 - cos(phi)) for phi in [-pi, pi]
+  \draw[thick, blue!70!black, domain=-3.1416:3.1416, samples=80, smooth]
+    plot ({\R*(\x + sin(\x r))}, {\R*(1 - cos(\x r))});
+
+  % Rolling circle at phi = 1.1 rad (~63 deg)
+  \pgfmathsetmacro{\ph}{1.1}
+  \pgfmathsetmacro{\cx}{\R*\ph}
+  \pgfmathsetmacro{\cy}{\R}
+  \pgfmathsetmacro{\px}{\R*(\ph + sin(\ph r))}
+  \pgfmathsetmacro{\py}{\R*(1 - cos(\ph r))}
+
+  \draw[thin, gray!80!black] (\cx, \cy) circle (\R);
+  \node[dot_node] at (\cx, \cy) {};
+  \draw[thin] (\cx, \cy) -- (\cx, 2*\R);
+  \draw[thin] (\cx, \cy) -- (\px, \py) node[midway, below right=-2pt] {$R$};
+
+  % Angle phi
+  \draw[thin] (\cx, \cy+0.35) arc (90:-27:0.35);
+  \node at (\cx+0.42, \cy+0.28) {$\varphi$};
+
+  % Point P (bead)
+  \draw[fill=red!75!black] (\px, \py) circle (0.08);
+  \node[below right] at (\px, \py) {$P$};
+\end{tikzpicture}
