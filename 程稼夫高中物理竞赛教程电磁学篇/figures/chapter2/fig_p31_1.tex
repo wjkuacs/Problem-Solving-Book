@@ -1,0 +1,27 @@
+% fig_p31_1.tex (2-练31)
+\begin{tikzpicture}[scale=1.0]
+  % Bridge nodes
+  \coordinate (A) at (0, 1.6);
+  \coordinate (B) at (3.6, 1.6);
+  \coordinate (T) at (1.8, 2.6);
+  \coordinate (D) at (1.8, 0.6);
+
+  \node[dot_node] at (A) {}; \node[left] at (A) {$A$};
+  \node[dot_node] at (B) {}; \node[right] at (B) {$B$};
+
+  % Resistors R2 (A-T), R3 (T-B), R4 (A-D), R5 (D-B), R1 (T-D)
+  \draw[thick] (A) -- (T) node[midway, sloped, resistor_box] {} node[midway, above left=2pt] {$R_2$};
+  \draw[thick] (T) -- (B) node[midway, sloped, resistor_box] {} node[midway, above right=2pt] {$R_3$};
+  \draw[thick] (A) -- (D) node[midway, sloped, resistor_box] {} node[midway, below left=2pt] {$R_4$};
+  \draw[thick] (D) -- (B) node[midway, sloped, resistor_box] {} node[midway, below right=2pt] {$R_5$};
+  \draw[thick] (T) -- (D);
+  \draw[thick, fill=white] (1.66, 1.25) rectangle (1.94, 1.95);
+  \node[right] at (1.96, 1.6) {$R_1$};
+
+  % Bottom battery E
+  \draw[thick] (A) -- (0, 0) -- (1.7, 0);
+  \draw[thick] (1.7, -0.3) -- (1.7, 0.3);
+  \draw[very thick] (1.9, -0.15) -- (1.9, 0.15);
+  \node[below] at (1.8, -0.3) {$\mathcal{E}$};
+  \draw[thick] (1.9, 0) -- (3.6, 0) -- (B);
+\end{tikzpicture}

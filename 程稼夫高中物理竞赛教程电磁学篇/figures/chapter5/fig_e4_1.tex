@@ -1,0 +1,25 @@
+% ch5_e4_1: Ladder network equivalent impedance Z1, Z2, Z
+\begin{tikzpicture}[scale=1.0, thick]
+  \draw (0.3,2.0) -- (1.0,2.0);
+  \draw (1.7,2.0) -- (4.0,2.0);
+  \draw (0.3,0) -- (4.0,0);
+
+  \draw (0.25,2.0) circle (0.06) node[left=3pt] {$A$};
+  \draw (0.25,0) circle (0.06) node[left=3pt] {$B$};
+
+  % Z1
+  \draw (1.0,1.78) rectangle (1.7,2.22);
+  \node[above=2pt] at (1.35,2.22) {$\dot{Z}_1$};
+
+  % Z2
+  \draw (2.3,2.0) -- (2.3,1.35);
+  \draw (2.1,0.65) rectangle (2.5,1.35);
+  \node[left=2pt] at (2.1,1.0) {$\dot{Z}_2$};
+  \draw (2.3,0.65) -- (2.3,0);
+
+  % Z
+  \draw (4.0,2.0) -- (4.0,1.35);
+  \draw (3.8,0.65) rectangle (4.2,1.35);
+  \node[right=2pt] at (4.2,1.0) {$\dot{Z}$};
+  \draw (4.0,0.65) -- (4.0,0);
+\end{tikzpicture}

@@ -1,0 +1,31 @@
+% ch5_p5_1: RLC series circuit with AC source
+\begin{tikzpicture}[scale=1.0, thick]
+  % Left AC source
+  \draw (0,0) -- (0,1.9);
+  \draw (0,2.5) -- (0,4.4) -- (2.2,4.4);
+  \draw (0,0) -- (2.2,0);
+  \draw (0,2.2) circle (0.3);
+  \draw (0-0.16,2.2) sin (0-0.08,2.28) cos (0,2.2) sin (0+0.08,2.12) cos (0+0.16,2.2);
+  \node[left=4pt] at (-0.25,2.2) {$f$};
+  \node[below right=2pt] at (0.25,2.05) {$U$};
+
+  % Right branch: L, R, C in series
+  % Inductor L with iron core line
+  \draw (2.2,4.4) -- (2.2,3.9);
+  \draw[inductor_coil] (2.2,3.9) -- (2.2,2.7);
+  \draw (2.38,3.9) -- (2.38,2.7);
+  \node[right=4pt] at (2.38,3.3) {$L$};
+  \draw (2.2,2.7) -- (2.2,2.2);
+
+  % Resistor R
+  \draw (2.2,2.2) -- (2.2,2.0);
+  \draw (2.06,1.2) rectangle (2.34,2.0);
+  \node[right=4pt] at (2.34,1.6) {$R$};
+  \draw (2.2,1.2) -- (2.2,0.75);
+
+  % Capacitor C
+  \draw (1.9,0.75) -- (2.5,0.75);
+  \draw (1.9,0.55) -- (2.5,0.55);
+  \node[right=4pt] at (2.5,0.65) {$C$};
+  \draw (2.2,0.55) -- (2.2,0);
+\end{tikzpicture}

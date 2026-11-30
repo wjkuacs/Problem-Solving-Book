@@ -1,0 +1,24 @@
+% Figure 2-h19
+\begin{tikzpicture}[scale=0.95]
+  % Top resistor R
+  \draw[thick] (0, 2.2) -- (1.1, 2.2);
+  \node[resistor_box] (Rbox) at (1.6, 2.2) {};
+  \node[above=3pt] at (Rbox.north) {$R$};
+  \draw[thick] (2.1, 2.2) -- (3.2, 2.2);
+  % Left battery (E, R1)
+  \draw[thick] (0, 2.2) -- (0, 1.2);
+  \draw[thick] (-0.28, 1.2) -- (0.28, 1.2);
+  \draw[very thick] (-0.14, 1.05) -- (0.14, 1.05);
+  \node[left=5pt] at (0, 1.12) {$\mathcal{E}$};
+  \node[right=5pt] at (0, 1.12) {$R_1$};
+  \draw[thick] (0, 1.05) -- (0, 0);
+  % Right battery (E, R2)
+  \draw[thick] (3.2, 2.2) -- (3.2, 1.2);
+  \draw[very thick] (3.06, 1.2) -- (3.34, 1.2);
+  \draw[thick] (2.92, 1.05) -- (3.48, 1.05);
+  \node[left=5pt] at (3.2, 1.12) {$\mathcal{E}$};
+  \node[right=5pt] at (3.2, 1.12) {$R_2$};
+  \draw[thick] (3.2, 1.05) -- (3.2, 0);
+  % Bottom wire
+  \draw[thick] (0, 0) -- (3.2, 0);
+\end{tikzpicture}

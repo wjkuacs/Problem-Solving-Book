@@ -1,0 +1,22 @@
+% 1-习24: 均匀带电半球面轴线上的对称点 P、Q
+\begin{tikzpicture}[scale=1.0]
+  % Hemisphere ACB
+  \draw[thick] (0, 1.5) arc (90:270:1.5);
+  \node[above right=1pt] at (0, 1.45) {$A$};
+  \node[below right=1pt] at (0, -1.45) {$B$};
+
+  % Plus signs along inner arc
+  \foreach \ang in {105, 130, 155, 205, 230, 255} {
+    \node[font=\small] at (\ang:1.25) {$+$};
+  }
+  \node[font=\small] at (170:1.25) {$+$};
+
+  % Axis CD
+  \draw[thick] (-2.1, 0) -- (1.8, 0) node[right] {$D$};
+  \node[above left=2pt] at (-1.5, 0) {$C$};
+
+  % Points P, O, Q
+  \fill (-0.75, 0) circle (1.6pt) node[below=3pt] {$P$};
+  \fill (0, 0) circle (1.6pt) node[above=3pt] {$O$};
+  \fill (0.75, 0) circle (1.6pt) node[below=3pt] {$Q$};
+\end{tikzpicture}

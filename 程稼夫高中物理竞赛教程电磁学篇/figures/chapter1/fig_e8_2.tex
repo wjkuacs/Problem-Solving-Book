@@ -1,0 +1,37 @@
+% fig_e8_2.tex
+\begin{tikzpicture}[scale=1.0]
+  % Top branch with C1 and C2
+  \draw[thick] (0,0) -- (0,1.9) -- (0.95,1.9);
+  \draw[thick] (0.95,1.6) -- (0.95,2.2);
+  \draw[thick] (1.15,1.6) -- (1.15,2.2);
+  \node[above=2pt] at (1.05,2.2) {$C_1$};
+  \node[below=2pt] at (0.75,1.6) {$+$};
+  \node[below=2pt] at (1.35,1.6) {$-$};
+
+  \draw[thick] (1.15,1.9) -- (2.15,1.9);
+  \draw[thick] (2.15,1.6) -- (2.15,2.2);
+  \draw[thick] (2.35,1.6) -- (2.35,2.2);
+  \node[above=2pt] at (2.25,2.2) {$C_2$};
+  \node[below=2pt] at (1.95,1.6) {$+$};
+  \node[below=2pt] at (2.55,1.6) {$-$};
+
+  % Right branch with R
+  \draw[thick] (2.35,1.9) -- (3.4,1.9) -- (3.4,1.25);
+  \draw[resistor_box, thick] (3.25,0.55) rectangle (3.55,1.25);
+  \node[right=2pt] at (3.55,0.9) {$R$};
+  \draw[thick] (3.4,0.55) -- (3.4,0);
+
+  % Bottom branch with E and K
+  \draw[thick] (0,0) -- (1.45,0);
+  \draw[thick] (1.45,-0.35) -- (1.45,0.35);
+  \draw[very thick] (1.62,-0.18) -- (1.62,0.18);
+  \node[below left=2pt] at (1.45,-0.25) {$\mathcal{E}$};
+
+  \draw[thick] (1.62,0) -- (2.2,0);
+  \fill (2.2,0) circle (1.5pt);
+  \draw[thick] (2.2,0) -- (2.85,-0.3);
+  \node[above=2pt] at (2.55,0.05) {$K$};
+  \fill (2.85,0) circle (1.5pt);
+  \fill (2.85,-0.3) circle (1.5pt);
+  \draw[thick] (2.85,0) -- (3.4,0);
+\end{tikzpicture}

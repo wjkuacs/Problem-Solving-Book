@@ -1,0 +1,30 @@
+% 4-习1
+\begin{tikzpicture}[scale=0.95]
+  % Rails da and cb
+  \draw[thick] (0.8,2.0) node[left] {$d$} -- (5.0,2.0) node[above] {$a$};
+  \draw[thick] (0.8,0.6) node[left] {$c$} -- (5.0,0.6) node[below] {$b$};
+
+  % Fixed resistor R between a and b
+  \draw[thick] (5.0,2.0) -- (5.0,1.65);
+  \draw (5.0,1.65) node[resistor_box, rotate=90, anchor=east] (Rfix) {};
+  \node[right] at (5.18,1.3) {$R$};
+  \draw[thick] (5.0,0.85) -- (5.0,0.6);
+
+  % Slanted rod MN at angle theta
+  \draw[thick] (1.2,2.7) node[left] {$M$} -- (3.3,-0.1) node[left] {$N$};
+  \draw (2.1,2.0) arc[start angle=0, end angle=-53, radius=0.4];
+  \node at (2.3,1.72) {$\theta$};
+
+  % Velocity v arrow
+  \draw[vec] (2.4,1.3) -- (3.2,1.3) node[right] {$v$};
+
+  % Distance l
+  \draw[<->, >=Latex] (1.0,0.6) -- (1.0,2.0) node[midway, right] {$l$};
+
+  % Magnetic field crosses
+  \foreach \x in {0.3, 2.0, 3.8, 5.7} {
+    \foreach \y in {0.2, 1.3, 2.4} {
+      \node[teal!75!black] at (\x,\y) {$\times$};
+    }
+  }
+\end{tikzpicture}

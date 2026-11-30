@@ -1,0 +1,28 @@
+% ch4_p19_1: Sliding rod MN on V-shaped rail AOC in non-uniform B
+\begin{tikzpicture}[scale=0.95]
+  % Axes
+  \draw[axis] (0,0) -- (3.2,0) node[above] {$x$};
+  \draw[axis] (0,0) -- (0,2.5) node[left] {$y$};
+  \node[below left] at (0,0) {$O$};
+  \node[below] at (2.6, 0) {$C$};
+
+  % Rail OA
+  \coordinate (O) at (0,0);
+  \coordinate (Cpt) at (2.6,0);
+  \coordinate (Apt) at (2.7,2.3);
+  \draw[thick] (O) -- (Apt) node[below right] {$A$};
+  \pic[draw, angle radius=5mm, angle eccentricity=1.45, "$\varphi$"] {angle = Cpt--O--Apt};
+
+  % Sliding rod MN
+  \draw[thick] (1.9, -0.25) -- (1.9, 2.45);
+  \node[left=2pt] at (1.9, 2.3) {$M$};
+  \node[below left=1pt] at (1.65, 0) {$N$};
+
+  % Velocity V
+  \draw[vec] (1.9, 1.0) -- (2.5, 1.0) node[right] {$\boldsymbol{V}$};
+
+  % Magnetic field B out of page
+  \draw[teal!75!black, thick] (1.0, 1.7) circle (0.14);
+  \fill[teal!75!black] (1.0, 1.7) circle (1.3pt);
+  \node[teal!75!black, below left=2pt] at (0.95, 1.65) {$\boldsymbol{B}$};
+\end{tikzpicture}

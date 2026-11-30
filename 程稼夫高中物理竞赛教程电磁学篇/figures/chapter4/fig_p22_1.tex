@@ -1,0 +1,28 @@
+% ch4_p22_1: Circular loop with voltmeter at center connected to P and Q
+\begin{tikzpicture}[scale=0.95]
+  \def\R{1.45}
+  \coordinate (O) at (0,0);
+  \coordinate (P) at (90:\R);
+  \coordinate (Q) at (15:\R);
+
+  % Circle
+  \draw[thick] (O) circle (\R);
+
+  % Radial wires to voltmeter at center
+  \draw[thick] (P) -- (O) -- (Q);
+  \node[draw, circle, thick, fill=white, inner sep=1.5pt] at (O) {$\mathrm{V}$};
+
+  % Currents and EMFs
+  \draw[current] (48:\R) -- (54:\R) node[above right=-1pt, black] {$I_1$};
+  \draw[current] (0, 1.05) -- (0, 0.82) node[left=1pt, black] {$I_2$};
+  \draw[current] (180:\R) -- (186:\R) node[left=1pt, black] {$I_3$};
+
+  % Curved EMF arrows
+  \draw[->, >=Latex] (32:1.75) arc[start angle=32, end angle=62, radius=1.75] node[midway, right=2pt] {$\mathcal{E}_1$};
+  \draw[->, >=Latex] (125:1.75) arc[start angle=125, end angle=155, radius=1.75] node[midway, below left=1pt] {$\mathcal{E}_3$};
+  \draw[->, >=Latex] (0.2, 0.6) arc[start angle=170, end angle=280, radius=0.4] node[above=2pt] {$\mathcal{E}_2$};
+
+  % Labels P and Q
+  \node[above=2pt] at (P) {$P$};
+  \node[right=2pt] at (Q) {$Q$};
+\end{tikzpicture}

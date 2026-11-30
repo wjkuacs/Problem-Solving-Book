@@ -1,0 +1,17 @@
+% ch5_p11_1: Phasor diagram U_L, U_AB, I_C, I_L, I_R, U_RC
+\begin{tikzpicture}[scale=1.0, >=Latex]
+  \draw[vec] (0,0) -- (0,2.4) node[above] {$\dot{U}_{AB}$};
+  \draw[vec] (0,0) -- (-2.1,2.4) node[below left=2pt] {$\dot{U}_L$};
+  \draw[vec] (0,0) -- (2.1,0) node[right=2pt] {$\dot{U}_{RC}$};
+  \draw[vec] (0,0) -- (0,1.5) node[left=2pt] {$\dot{I}_C$};
+  \draw[vec] (0,0) -- (1.5,0) node[below=2pt] {$\dot{I}_R$};
+  \draw[vec] (0,0) -- (1.5,1.5) node[above right=2pt] {$\dot{I}_L$};
+
+  \draw[dashed] (-2.1,2.4) -- (0,2.4) -- (2.1,0);
+  \draw[dashed] (0,1.5) -- (1.5,1.5) -- (1.5,0);
+
+  \draw[thin] (0.55,0) arc (0:45:0.55);
+  \node at (0.85,0.3) {$\pi/4$};
+  \draw[thin] (0,0.6) arc (90:131.2:0.6);
+  \node at (-0.32,0.8) {$\varphi$};
+\end{tikzpicture}

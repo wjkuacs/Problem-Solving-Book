@@ -1,0 +1,22 @@
+% Figure 2-h2
+\begin{tikzpicture}[scale=0.95]
+  % Top terminals
+  \node[dot_node] (tL) at (-0.4, 3.2) {};
+  \node[dot_node] (tR) at (0.4, 3.2) {};
+  \draw[thick] (tL) -- (-1.6, 3.2) -- (-1.6, 0.4) -- (-1.2, 0.4);
+  \draw[thick] (tR) -- (1.8, 3.2) -- (1.8, 2.5);
+  % Heater resistor r inside dashed circle
+  \node[resistor_box, rotate=90, minimum width=9mm, minimum height=3.2mm] (rbox) at (1.8, 2.0) {};
+  \node[left=3pt] at (rbox.north) {$r$};
+  \draw[dashed, thick] (1.8, 2.0) circle (0.85);
+  \draw[thick] (1.8, 1.55) -- (1.8, 0.9) -- (-0.4, 0.9);
+  % Rheostat R
+  \draw[thick] (-1.2, 0.25) rectangle (0.9, 0.55);
+  \node[below=3pt] at (-0.15, 0.25) {$R$};
+  % Slider at A (rightmost)
+  \draw[thick, ->] (0.9, 0.9) -- (0.9, 0.55);
+  \node[right=3pt] at (0.9, 0.65) {$A$};
+  % Dashed slider at A1 (middle)
+  \draw[dashed, thick, ->] (-0.15, 0.9) -- (-0.15, 0.55);
+  \node[above left=2pt] at (-0.15, 0.55) {$A_1$};
+\end{tikzpicture}

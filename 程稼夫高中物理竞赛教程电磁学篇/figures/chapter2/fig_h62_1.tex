@@ -1,0 +1,33 @@
+% Figure 2-h62
+\begin{tikzpicture}[scale=0.95]
+  % Outer frame
+  \draw[thick] (0, 0) -- (0, 3.2) -- (3.4, 3.2) -- (3.4, 0) -- (0, 0);
+  % Top resistors 3R and 2R
+  \node[resistor_box] (R3) at (0.85, 3.2) {};
+  \node[above=3pt] at (R3.north) {$3R$};
+  \node[resistor_box] (R2) at (2.55, 3.2) {};
+  \node[above=3pt] at (R2.north) {$2R$};
+  % Middle vertical C
+  \draw[thick] (1.7, 3.2) -- (1.7, 1.2);
+  \fill[white] (1.45, 2.1) rectangle (1.95, 2.3);
+  \draw[thick] (1.45, 2.3) -- (1.95, 2.3);
+  \draw[thick] (1.45, 2.1) -- (1.95, 2.1);
+  \node[right=4pt] at (1.85, 2.2) {$C$};
+  % Middle horizontal branch: switch K, R, C
+  \draw[thick] (0, 1.2) -- (0.35, 1.2);
+  \draw[thick] (0.35, 1.2) -- (0.9, 1.45);
+  \draw[thick] (0.9, 1.2) -- (3.4, 1.2);
+  \node[resistor_box, minimum width=5.5mm] (Rm) at (1.35, 1.2) {};
+  \node[below=3pt] at (Rm.south) {$R$};
+  \fill[white] (2.45, 0.95) rectangle (2.65, 1.45);
+  \draw[thick] (2.45, 0.95) -- (2.45, 1.45);
+  \draw[thick] (2.65, 0.95) -- (2.65, 1.45);
+  \node[below=4pt] at (2.55, 1.0) {$C$};
+  % Bottom branch: E and R
+  \fill[white] (0.8, -0.25) rectangle (0.98, 0.25);
+  \draw[thick] (0.8, -0.28) -- (0.8, 0.28);
+  \draw[very thick] (0.95, -0.14) -- (0.95, 0.14);
+  \node[below=4pt] at (0.88, -0.15) {$\mathcal{E}$};
+  \node[resistor_box] (Rb) at (2.4, 0) {};
+  \node[below=3pt] at (Rb.south) {$R$};
+\end{tikzpicture}

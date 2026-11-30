@@ -1,0 +1,47 @@
+% ch3_e14_1
+\begin{tikzpicture}[scale=0.95]
+  % Axes
+  \draw[axis] (0, 0) -- (3.8, 0) node[right] {$x$};
+  \draw[axis] (0, 0) -- (0, 3.6) node[left] {$y$};
+  \node[below left] at (0, 0) {$O$};
+
+  % B field into page
+  \draw[thick] (2.9, 2.8) circle[radius=0.14];
+  \draw[thick] (2.9, 2.8) ++(45:0.14) -- ++(225:0.28);
+  \draw[thick] (2.9, 2.8) ++(135:0.14) -- ++(315:0.28);
+  \node[right] at (3.1, 2.8) {$\boldsymbol{B}$};
+
+  % Outer reference arc from P(0, 2.8) to Q(2.8, 0)
+  \coordinate (P) at (0, 2.8);
+  \coordinate (Q) at (2.8, 0);
+  \node[left] at (P) {$P$};
+  \node[left] at (0, 1.9) {$R_0$};
+  \node[below] at (Q) {$Q$};
+
+  \draw[thick, decoration={markings, mark=at position 0.16 with {\arrow{Latex}}}, postaction={decorate}]
+    (Q) arc[start angle=0, end angle=90, radius=2.8];
+  \node[above] at (0.5, 2.8) {$v_0$};
+
+  % Points P1, P2, P3
+  \node[above right] at (70:2.8) {$P_1$};
+  \node[above right] at (50:2.8) {$P_2$};
+  \node[above right] at (30:2.8) {$P_3$};
+
+  % Spiral trajectory from (0,0) curving to C? No, from O curving up and down to Q
+  \draw[thick] (0, 0) .. controls (0.25, 1.2) and (0.9, 1.25) .. (2.7, 0);
+  \coordinate (C) at (0.85, 0);
+  \node[dot_node] at (C) {};
+  \node[below] at (C) {$C$};
+  \node[above] at (0.42, 0.02) {$R$};
+  \node[left] at (0.05, 0.7) {$O_2$};
+  \node[left] at (0.05, 0.35) {$O_1$};
+
+  % Dashed radial lines from C and O1, O2
+  \draw[dashed, thick] (C) -- (70:2.8);
+  \draw[dashed, thick] (C) -- (50:2.8);
+  \draw[dashed, thick] (C) -- (30:2.8);
+  \draw[thick] (C) -- ++(62:0.95) node[midway, right] {$R$};
+  \draw[dashed, thick] (C) ++(0:0.75) arc[start angle=0, end angle=90, radius=0.75];
+  \node at ($(C)+(28:0.48)$) {$\theta$};
+  \node[below] at (0.45, -0.35) {$\Delta\theta$};
+\end{tikzpicture}

@@ -1,0 +1,37 @@
+% Figure 2-h55
+\begin{tikzpicture}[scale=0.95]
+  \coordinate (A) at (0, 1.3);
+  \coordinate (L) at (0.6, 1.3);
+  \coordinate (C) at (2.3, 1.3);
+  \coordinate (R) at (4.0, 1.3);
+  \coordinate (B) at (4.6, 1.3);
+  \coordinate (TL) at (1.45, 2.7);
+  \coordinate (TR) at (3.15, 2.7);
+  \coordinate (Bot) at (2.3, 0);
+
+  \draw[thick] (A) -- (B);
+  \draw[thick] (L) -- (TL) -- (TR) -- (R);
+  \draw[thick] (TL) -- (C) -- (TR);
+  \draw[thick] (L) -- (Bot) -- (R);
+  \draw[thick] (C) -- (Bot);
+
+  % Macro-like helper for inline capacitor
+  \foreach \p/\q/\lbl/\pos in {
+    L/TL/C_1/above left, TL/TR/C_1/above, TR/R/C_1/above right,
+    TL/C/C_2/below left, TR/C/C_2/below right,
+    L/C/C_2/below, C/R/C_2/below,
+    C/Bot/C_1/right, L/Bot/C_3/below left, R/Bot/C_3/below right%
+  } {
+    \path (\p) -- (\q) coordinate[midway] (M);
+    \pgfmathanglebetweenpoints{\pgfpointanchor{\p}{center}}{\pgfpointanchor{\q}{center}}
+    \let\ang\pgfmathresult
+    \begin{scope}[shift={(M)}, rotate=\ang]
+      \fill[white] (-0.09, -0.22) rectangle (0.09, 0.22);
+      \draw[thick] (-0.09, -0.22) -- (-0.09, 0.22);
+      \draw[thick] (0.09, -0.22) -- (0.09, 0.22);
+    \end{scope}
+    \node[\pos, inner sep=4pt] at (M) {$\lbl$};
+  }
+  \node[dot_node] at (A) {}; \node[left=2pt] at (A) {$A$};
+  \node[dot_node] at (B) {}; \node[right=2pt] at (B) {$B$};
+\end{tikzpicture}

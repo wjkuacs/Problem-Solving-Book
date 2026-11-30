@@ -1,0 +1,19 @@
+% fig_p31_1.tex
+\begin{tikzpicture}[scale=1.0]
+  \coordinate (O) at (0,0);
+  \draw[thick] (O) circle (0.85);
+  \draw[thick] (O) circle (1.35);
+  \draw[thick] (O) circle (1.85);
+
+  % Grounding on outer sphere
+  \draw (210:1.85) to[bend right=15] (-1.85,-1.4);
+  \draw (-2.1,-1.4) -- (-1.6,-1.4);
+  \draw (-2.0,-1.5) -- (-1.7,-1.5);
+  \draw (-1.92,-1.6) -- (-1.78,-1.6);
+
+  % Radii arrows
+  \draw[->, >=Latex, thick] (O) -- (-55:0.85) node[below right=-1pt] {$r_0$};
+  \draw[->, >=Latex, thick] (O) -- (-12:1.35) node[below right=-1pt] {$r_1$};
+  \draw[->, >=Latex, thick] (O) -- (32:1.85);
+  \node[above left=1pt] at (32:1.65) {$R$};
+\end{tikzpicture}

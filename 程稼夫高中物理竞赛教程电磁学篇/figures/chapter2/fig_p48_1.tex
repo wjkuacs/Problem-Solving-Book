@@ -1,0 +1,33 @@
+% fig_p48_1.tex (2-练48)
+\begin{tikzpicture}[scale=1.0]
+  \coordinate (A) at (0, 1.4);
+  \coordinate (L) at (0.7, 1.4);
+  \coordinate (T) at (2.3, 2.55);
+  \coordinate (D) at (2.3, 0.25);
+  \coordinate (R) at (3.9, 1.4);
+  \coordinate (B) at (4.6, 1.4);
+
+  \node[dot_node] at (A) {}; \node[left] at (A) {$A$};
+  \node[dot_node] at (B) {}; \node[right] at (B) {$B$};
+
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.55 with {\arrow{Latex}}}] (A) -- (L);
+  \node[below] at (0.35, 1.35) {$I$};
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.55 with {\arrow{Latex}}}] (R) -- (B);
+  \node[above] at (4.25, 1.45) {$I$};
+
+  % Bridge arms
+  \draw[thick] (L) -- (T) node[midway, sloped, resistor_box] {} node[midway, above left=2pt] {$R_1$};
+  \draw[thick] (T) -- (R) node[midway, sloped, resistor_box] {} node[midway, above right=2pt] {$R_2$};
+  \draw[thick] (L) -- (D) node[midway, sloped, resistor_box] {} node[midway, below left=2pt] {$R_2$};
+  \draw[thick] (D) -- (R) node[midway, sloped, resistor_box] {} node[midway, below right=2pt] {$R_1$};
+  \draw[thick] (T) -- (D);
+  \draw[thick, fill=white] (2.16, 1.05) rectangle (2.44, 1.75);
+  \node[right] at (2.46, 1.4) {$R_3$};
+
+  % Current arrows on arms
+  \draw[->, >=Latex, thick] (0.95, 1.58) -- (1.18, 1.74); \node[above left=-1pt] at (1.02, 1.68) {$I_1$};
+  \draw[->, >=Latex, thick] (0.95, 1.22) -- (1.18, 1.06); \node[below left=-1pt] at (1.02, 1.12) {$I_2$};
+  \draw[->, >=Latex, thick] (2.44, 1.75) -- (2.44, 2.05); \node[right=1pt] at (2.44, 1.85) {$I_3$};
+  \draw[->, >=Latex, thick] (2.55, 2.37) -- (2.78, 2.21); \node[above right=-1pt] at (2.68, 2.3) {$I_4$};
+  \draw[->, >=Latex, thick] (2.82, 0.62) -- (2.58, 0.46); \node[below right=-1pt] at (2.72, 0.52) {$I_5$};
+\end{tikzpicture}

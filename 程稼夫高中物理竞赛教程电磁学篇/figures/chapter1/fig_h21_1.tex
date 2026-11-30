@@ -1,0 +1,18 @@
+% 1-习21: 四个彼此内切的均匀带电薄球壳
+\begin{tikzpicture}[scale=1.0]
+  % O1(0,0) R=1.9; O2(0.95,0) R/2=0.95; O3(0.475,0) R/4=0.475; O4(0.7125,0) R/8=0.2375
+  \draw[thick] (0, 0) circle (1.9);
+  \draw[thick] (0.95, 0) circle (0.95);
+  \draw[thick] (0.475, 0) circle (0.475);
+  \draw[thick] (0.7125, 0) circle (0.2375);
+
+  % Centers
+  \fill (0, 0) circle (1.5pt) node[left=1pt] {$O_1$};
+  \fill (0.475, 0) circle (1.5pt) node[left=1pt, font=\small] {$O_3$};
+  \fill (0.7125, 0) circle (1.5pt);
+  \fill (0.95, 0) circle (1.5pt) node[right=1pt, font=\small] {$O_2$};
+
+  % Pointer to O4
+  \draw[->, >=Latex, thin] (1.05, 0.55) -- (0.74, 0.06);
+  \node[above right=-1pt, font=\small] at (1.0, 0.5) {$O_4$};
+\end{tikzpicture}

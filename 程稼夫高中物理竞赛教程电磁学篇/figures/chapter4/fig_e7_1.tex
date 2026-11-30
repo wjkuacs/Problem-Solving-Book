@@ -1,0 +1,59 @@
+% 4-例7
+\begin{tikzpicture}[scale=0.95]
+  % Left circuit: battery U, capacitor C, switch K
+  \coordinate (botL) at (0,0);
+  \coordinate (topL) at (0,2.8);
+  % Battery U
+  \draw (botL) -- (0,1.25);
+  \draw (0,1.55) -- (topL);
+  \draw[thick] (-0.3,1.55) -- (0.3,1.55);
+  \draw[very thick] (-0.15,1.25) -- (0.15,1.25);
+  \node[right] at (0.15,1.4) {$U$};
+
+  % Top wire to contact 1
+  \draw (topL) -- (0.9,2.8);
+  \node[dot_node] (k1) at (0.9,2.8) {};
+  \node[above] at (k1) {$1$};
+
+  % Capacitor C branch
+  \draw (0,0) -- (2.5,0);
+  \draw (1.2,0) -- (1.2,1.15);
+  \draw[thick] (0.95,1.15) -- (1.45,1.15);
+  \draw[thick] (0.95,1.35) -- (1.45,1.35);
+  \node[left] at (0.95,1.25) {$C$};
+  \draw (1.2,1.35) -- (1.2,2.0);
+  \node[dot_node] (k0) at (1.2,2.0) {};
+
+  % Contact 2 and switch blade
+  \node[dot_node] (k2) at (1.75,2.75) {};
+  \node[above right] at (1.75,2.75) {$2$};
+  \draw[thick] (k0) -- (1.9,2.95);
+  \node[left] at (1.35,2.55) {$K$};
+
+  % Connection from 2 to M, and bottom wire to P
+  \draw (k2) -- (2.5,2.75) -- (2.5,2.1);
+  \node[dot_node] (Mpt) at (2.5,2.1) {};
+  \node[above right] at (Mpt) {$M$};
+  \draw (2.5,0) -- (2.5,0.7);
+  \node[dot_node] (Ppt) at (2.5,0.7) {};
+  \node[below right] at (Ppt) {$P$};
+
+  % Rails MN and PQ
+  \draw[thick] (2.0,2.1) -- (6.5,2.1) node[above] {$N$};
+  \draw[thick] (2.0,0.7) -- (6.5,0.7) node[below] {$Q$};
+
+  % Rods l2 and l1
+  \draw[thick] (3.3,0.45) -- (3.3,2.35) node[above] {$l_2$};
+  \draw[thick] (4.5,0.45) -- (4.5,2.35) node[above] {$l_1$};
+
+  % Magnetic field B (crosses)
+  \foreach \x in {2.8, 3.9, 5.1, 5.9} {
+    \foreach \y in {1.05, 1.75} {
+      \node[teal!75!black] at (\x,\y) {$\times$};
+    }
+  }
+  \node[teal!75!black] at (5.5,1.4) {$\pmb{B}$};
+
+  % Distance L
+  \draw[<->, >=Latex] (6.8,0.7) -- (6.8,2.1) node[midway, right] {$L$};
+\end{tikzpicture}

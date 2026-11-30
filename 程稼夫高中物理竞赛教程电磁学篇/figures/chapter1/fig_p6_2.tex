@@ -1,0 +1,57 @@
+% fig_p6_2.tex
+\begin{tikzpicture}[scale=1.0]
+  \def\R{1.5}
+  \coordinate (O) at (0,0);
+  \coordinate (N) at (0.8,0);
+  \coordinate (M) at (2.8,0);
+  \coordinate (P) at (2.2,1.6);
+
+  % Sphere
+  \draw[thick] (O) circle (\R);
+  \fill (O) circle (1.2pt) node[left=2pt] {$O$};
+
+  % Grounding
+  \draw (225:\R) to[bend right=15] (-1.35,-1.55);
+  \draw (-1.6,-1.55) -- (-1.1,-1.55);
+  \draw (-1.5,-1.65) -- (-1.2,-1.65);
+  \draw (-1.42,-1.75) -- (-1.28,-1.75);
+
+  % z-axis
+  \draw[dashed] (O) -- (M);
+  \draw[->, >=Latex] (M) -- (4.0,0) node[right] {$z$};
+
+  \fill (N) circle (1.3pt) node[below=2pt] {$N,\,q'$};
+  \fill (M) circle (1.3pt) node[below=2pt] {$M,\,q$};
+  \fill (P) circle (1.3pt) node[right=2pt] {$P$};
+
+  % Dashed triangle lines
+  \draw[dashed] (O) -- (P) node[midway, above left=-1pt] {$r$};
+  \draw[dashed] (N) -- (P) node[pos=0.35, below right=-1pt] {$r_1$};
+  \draw[dashed] (M) -- (P) node[midway, right=-1pt] {$r_2$};
+
+  % Angles
+  \pic[draw, angle radius=5.5mm, "$\theta$", angle eccentricity=1.45] {angle = M--O--P};
+  \pic[draw, angle radius=4.5mm, "$\psi$", angle eccentricity=1.5] {angle = M--N--P};
+  \pic[draw, angle radius=4.5mm] {angle = P--M--O};
+  \pic[draw, angle radius=3.5mm] {angle = P--M--O};
+  \node at (2.24,0.36) {$\varphi$};
+
+  % Field vectors at P
+  \draw[vec] (P) -- ($ (P)!0.55!(N) $) node[above left=-1pt] {$E_1$};
+  \draw[vec] (P) -- ($ (M)!1.62!(P) $) node[above] {$E_2$};
+  \draw[->, >=Latex, very thick] (P) -- ($ (O)!1.38!(P) $) node[below right] {$E_r$};
+  \draw[->, >=Latex, very thick] (P) -- ++(-0.55, 0.76) node[left=2pt] {$E_\theta$};
+  \draw[dashed] (P) -- ++(-0.85, 1.17);
+
+  % Unit vectors r_hat, theta_hat
+  \coordinate (U) at (3.2, 2.2);
+  \draw[->, >=Latex] (U) -- ++(0.75, 0.54) node[above] {$\hat{\pmb{r}}$};
+  \draw[->, >=Latex] (U) -- ++(-0.54, 0.75) node[above] {$\hat{\pmb{\theta}}$};
+
+  % Dimensions x and d
+  \draw (0,-1.6) -- (0,-2.4);
+  \draw (0.8,-1.6) -- (0.8,-2.0);
+  \draw (2.8,-0.5) -- (2.8,-2.4);
+  \draw[<->, >=Latex] (0,-1.85) -- (0.8,-1.85) node[midway, fill=white, inner sep=1.5pt] {$x$};
+  \draw[<->, >=Latex] (0,-2.25) -- (2.8,-2.25) node[midway, fill=white, inner sep=1.5pt] {$d$};
+\end{tikzpicture}

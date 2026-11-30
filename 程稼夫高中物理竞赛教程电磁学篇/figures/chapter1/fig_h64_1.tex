@@ -1,0 +1,85 @@
+% 1-习64: 由 n 个单元组成的电容器网络
+\begin{tikzpicture}[scale=0.95]
+  % Terminals a, b on left
+  \draw[thick, fill=white] (0, 1.5) circle (1.6pt) node[left=3pt] {$a$};
+  \draw[thick, fill=white] (0, 0) circle (1.6pt) node[left=3pt] {$b$};
+
+  % Unit 1
+  \draw[thick] (0.05, 1.5) -- (0.55, 1.5);
+  \draw[thick] (0.55, 1.28) -- (0.55, 1.72);
+  \draw[thick] (0.70, 1.28) -- (0.70, 1.72);
+  \node[above=2pt, font=\small] at (0.625, 1.72) {$3C$};
+  \draw[thick] (0.70, 1.5) -- (1.25, 1.5);
+
+  \draw[thick] (0.05, 0) -- (0.55, 0);
+  \draw[thick] (0.55, -0.22) -- (0.55, 0.22);
+  \draw[thick] (0.70, -0.22) -- (0.70, 0.22);
+  \node[below=2pt, font=\small] at (0.625, -0.22) {$3C$};
+  \draw[thick] (0.70, 0) -- (1.25, 0);
+
+  \draw[thick] (1.25, 1.5) -- (1.25, 0.82);
+  \draw[thick] (1.03, 0.82) -- (1.47, 0.82);
+  \draw[thick] (1.03, 0.68) -- (1.47, 0.68);
+  \node[left=2pt, font=\small] at (1.03, 0.75) {$2C$};
+  \draw[thick] (1.25, 0.68) -- (1.25, 0);
+
+  % Unit 2
+  \draw[thick] (1.25, 1.5) -- (1.75, 1.5);
+  \draw[thick] (1.75, 1.28) -- (1.75, 1.72);
+  \draw[thick] (1.90, 1.28) -- (1.90, 1.72);
+  \node[above=2pt, font=\small] at (1.825, 1.72) {$3C$};
+  \draw[thick] (1.90, 1.5) -- (2.45, 1.5);
+
+  \draw[thick] (1.25, 0) -- (1.75, 0);
+  \draw[thick] (1.75, -0.22) -- (1.75, 0.22);
+  \draw[thick] (1.90, -0.22) -- (1.90, 0.22);
+  \node[below=2pt, font=\small] at (1.825, -0.22) {$3C$};
+  \draw[thick] (1.90, 0) -- (2.45, 0);
+
+  \draw[thick] (2.45, 1.5) -- (2.45, 0.82);
+  \draw[thick] (2.23, 0.82) -- (2.67, 0.82);
+  \draw[thick] (2.23, 0.68) -- (2.67, 0.68);
+  \node[left=2pt, font=\small] at (2.23, 0.75) {$2C$};
+  \draw[thick] (2.45, 0.68) -- (2.45, 0);
+
+  % Dashed middle
+  \draw[thick] (2.45, 1.5) -- (2.95, 1.5);
+  \draw[dashed, thick] (2.95, 1.5) -- (4.05, 1.5);
+  \draw[thick] (4.05, 1.5) -- (4.45, 1.5);
+
+  \draw[thick] (2.45, 0) -- (2.95, 0);
+  \draw[dashed, thick] (2.95, 0) -- (4.05, 0);
+  \draw[thick] (4.05, 0) -- (4.45, 0);
+
+  % Vertical 2C before last unit
+  \draw[thick] (4.45, 1.5) -- (4.45, 0.82);
+  \draw[thick] (4.23, 0.82) -- (4.67, 0.82);
+  \draw[thick] (4.23, 0.68) -- (4.67, 0.68);
+  \node[left=2pt, font=\small] at (4.23, 0.75) {$2C$};
+  \draw[thick] (4.45, 0.68) -- (4.45, 0);
+
+  % Last unit
+  \draw[thick] (4.45, 1.5) -- (4.95, 1.5);
+  \draw[thick] (4.95, 1.28) -- (4.95, 1.72);
+  \draw[thick] (5.10, 1.28) -- (5.10, 1.72);
+  \node[above=2pt, font=\small] at (5.025, 1.72) {$3C$};
+  \draw[thick] (5.10, 1.5) -- (5.65, 1.5);
+
+  \draw[thick] (4.45, 0) -- (4.95, 0);
+  \draw[thick] (4.95, -0.22) -- (4.95, 0.22);
+  \draw[thick] (5.10, -0.22) -- (5.10, 0.22);
+  \node[below=2pt, font=\small] at (5.025, -0.22) {$3C$};
+  \draw[thick] (5.10, 0) -- (5.65, 0);
+
+  \draw[thick] (5.65, 1.5) -- (5.65, 0.82);
+  \draw[thick] (5.43, 0.82) -- (5.87, 0.82);
+  \draw[thick] (5.43, 0.68) -- (5.87, 0.68);
+  \node[right=2pt, font=\small] at (5.87, 0.75) {$2C$};
+  \draw[thick] (5.65, 0.68) -- (5.65, 0);
+
+  % Output terminals a', b'
+  \draw[thick] (5.65, 1.5) -- (6.15, 1.5);
+  \draw[thick, fill=white] (6.2, 1.5) circle (1.6pt) node[right=3pt] {$a'$};
+  \draw[thick] (5.65, 0) -- (6.15, 0);
+  \draw[thick, fill=white] (6.2, 0) circle (1.6pt) node[right=3pt] {$b'$};
+\end{tikzpicture}

@@ -1,0 +1,33 @@
+% ch3_p28_1
+\begin{tikzpicture}[scale=0.95]
+  % Circle of radius R centered at (1.2, 0)
+  \coordinate (C) at (1.2, 0);
+  \coordinate (O) at (0, 0);
+  \draw[thick] (C) circle[radius=1.2];
+
+  % Axes: horizontal right, vertical y downward
+  \draw[axis] (O) -- (2.8, 0);
+  \draw[axis] (O) -- (0, -2.0) node[right] {$y$};
+
+  % Dashed line y = L
+  \draw[dashed, thick] (-1.0, -1.2) -- (2.8, -1.2);
+  \node[dot_node] at (0, -1.2) {};
+  \node[below left] at (-0.1, -1.25) {$L$};
+
+  % Velocity vectors at O
+  \draw[->, thick] (O) -- (-0.9, 0) node[above] {$v$};
+  \draw[->, thick] (O) -- (1.1, 0) node[above] {$v$};
+  \draw[->, thick] (O) -- (0, -0.8) node[right] {$v_0$};
+  \draw[->, thick] (O) -- (-0.9, -0.8);
+
+  % Dashed rectangle & radius R
+  \draw[dashed, thick] (-0.9, 0) -- (-0.9, -0.8) -- (0, -0.8);
+  \draw[dashed, thick] (O) -- (1.1, -0.75) -- (1.1, 0);
+
+  % Angle phi
+  \draw (O) ++(180:0.38) arc[start angle=180, end angle=222, radius=0.38];
+  \node at (-0.55, -0.22) {$\varphi$};
+  \draw (1.1, -0.75) ++(90:0.35) arc[start angle=90, end angle=145, radius=0.35];
+  \node at (0.88, -0.25) {$\varphi$};
+  \node[below] at (0.5, -0.38) {$R$};
+\end{tikzpicture}

@@ -1,0 +1,30 @@
+% ch5_h2_1: Rotating coil cross-section in uniform magnetic field B
+\begin{tikzpicture}[scale=1.0, >=Latex]
+  % Vertical B field lines
+  \draw[->, >=Latex, thin] (-1.6,-1.6) -- (-1.6,1.6);
+  \draw[->, >=Latex, thin] (0,-1.6) -- (0,1.6);
+  \draw[->, >=Latex, thin] (1.6,-1.6) -- (1.6,1.6) node[below left=2pt] {$B$};
+
+  % Dashed circle
+  \draw[dashed] (0,0) circle (1.2);
+
+  % Tilted coil (angle theta = 32 deg from vertical)
+  \begin{scope}[rotate=32]
+    \draw[thick] (-0.06,-1.12) -- (-0.06,1.12);
+    \draw[thick] (0.06,-1.12) -- (0.06,1.12);
+    \filldraw[fill=white, thick] (0,1.18) circle (0.08);
+    \filldraw[fill=white, thick] (0,-1.18) circle (0.08);
+    % Normal vector n
+    \draw[->, >=Latex, thick] (0.06,0) -- (0.85,0) node[above right=-1pt] {$\boldsymbol{n}$};
+  \end{scope}
+
+  % Angle theta
+  \draw[thin] (0,0.55) arc (90:122:0.55);
+  \node at (-0.18,0.75) {$\theta$};
+
+  % Rotation arrows omega
+  \draw[->, >=Latex, thin] (125:1.5) arc (125:158:1.5);
+  \node at (142:1.78) {$\omega$};
+  \draw[->, >=Latex, thin] (-55:1.5) arc (-55:-22:1.5);
+  \node at (-38:1.78) {$\omega$};
+\end{tikzpicture}

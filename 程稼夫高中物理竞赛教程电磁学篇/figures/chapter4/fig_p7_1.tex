@@ -1,0 +1,28 @@
+% ch4_p7_1: Rectangular coil abcd on horizontal table (N-S)
+\begin{tikzpicture}[scale=0.95]
+  % Table top
+  \draw[thick] (0,0) -- (3.0,0) -- (4.2, 2.2) -- (1.2, 2.2) -- cycle;
+  % Table legs
+  \draw[thick] (0,0) -- (0,-0.6);
+  \draw[thick] (3.0,0) -- (3.0,-0.6);
+  \draw[thick] (4.2,2.2) -- (4.2,1.6);
+
+  % Labels North and South
+  \node[above=2pt] at (2.7, 2.2) {北};
+  \node[below=2pt] at (1.5, 0) {南};
+
+  % Rectangular coil abcd (double line)
+  \coordinate (a) at (1.1, 0.5);
+  \coordinate (d) at (2.5, 0.5);
+  \coordinate (c) at (3.1, 1.65);
+  \coordinate (b) at (1.7, 1.65);
+  \draw[thick, double, double distance=2pt] (a) -- (b) -- (c) -- (d) -- cycle;
+
+  % Labels
+  \node[below left] at (a) {$a$};
+  \node[above left] at (b) {$b$};
+  \node[above right] at (c) {$c$};
+  \node[below right] at (d) {$d$};
+  \node[left=2pt] at ($(a)!0.5!(b)$) {$l_1$};
+  \node[above=2pt] at ($(b)!0.5!(c)$) {$l_2$};
+\end{tikzpicture}

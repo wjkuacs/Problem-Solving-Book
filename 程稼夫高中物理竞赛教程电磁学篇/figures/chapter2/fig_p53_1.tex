@@ -1,0 +1,31 @@
+% fig_p53_1.tex (2-练53)
+\begin{tikzpicture}[scale=0.95]
+  % Infinite capacitor ladder (4 rungs shown)
+  \draw[thick, dashed] (-0.6, 0.7) -- (0.2, 0.7);
+  \draw[thick, dashed] (4.6, 0.7) -- (5.4, 0.7);
+
+  % Top and bottom rails with horizontal capacitors
+  \foreach \x in {0, 1, 2, 3, 4} {
+    \draw[thick] (\x, 1.4) -- (\x+0.42, 1.4);
+    \draw[thick] (\x+0.42, 1.2) -- (\x+0.42, 1.6);
+    \draw[thick] (\x+0.58, 1.2) -- (\x+0.58, 1.6);
+    \draw[thick] (\x+0.58, 1.4) -- (\x+1.0, 1.4);
+
+    \draw[thick] (\x, 0) -- (\x+0.42, 0);
+    \draw[thick] (\x+0.42, -0.2) -- (\x+0.42, 0.2);
+    \draw[thick] (\x+0.58, -0.2) -- (\x+0.58, 0.2);
+    \draw[thick] (\x+0.58, 0) -- (\x+1.0, 0);
+  }
+
+  % Vertical capacitors at x=1, 2, 3, 4
+  \foreach \x in {1, 2, 3, 4} {
+    \draw[thick] (\x, 1.4) -- (\x, 0.78);
+    \draw[thick] (\x-0.2, 0.78) -- (\x+0.2, 0.78);
+    \draw[thick] (\x-0.2, 0.62) -- (\x+0.2, 0.62);
+    \draw[thick] (\x, 0.62) -- (\x, 0);
+  }
+
+  % Nodes A and B
+  \node[dot_node] at (2, 0) {}; \node[below] at (2, -0.1) {$A$};
+  \node[dot_node] at (3, 1.4) {}; \node[above] at (3, 1.5) {$B$};
+\end{tikzpicture}

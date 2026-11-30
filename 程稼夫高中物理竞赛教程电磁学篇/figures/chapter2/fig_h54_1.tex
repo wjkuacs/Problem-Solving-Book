@@ -1,0 +1,25 @@
+% Figure 2-h54
+\begin{tikzpicture}[scale=0.95]
+  % Horizontal rails at y=0, 1.2, 2.4
+  \foreach \y in {0, 1.2, 2.4} {
+    \draw[dashed, thick] (-0.7, \y) -- (0, \y);
+    \draw[thick] (0, \y) -- (3.6, \y);
+    \draw[dashed, thick] (3.6, \y) -- (4.3, \y);
+    \foreach \x in {0.5, 1.8, 3.1} {
+      \fill[white] (\x-0.09, \y-0.22) rectangle (\x+0.09, \y+0.22);
+      \draw[thick] (\x-0.09, \y-0.22) -- (\x-0.09, \y+0.22);
+      \draw[thick] (\x+0.09, \y-0.22) -- (\x+0.09, \y+0.22);
+    }
+  }
+  % Vertical columns at x=1.15, 2.45
+  \foreach \x in {1.15, 2.45} {
+    \draw[thick] (\x, 0) -- (\x, 2.4);
+    \foreach \y in {0.6, 1.8} {
+      \fill[white] (\x-0.22, \y-0.09) rectangle (\x+0.22, \y+0.09);
+      \draw[thick] (\x-0.22, \y-0.09) -- (\x+0.22, \y-0.09);
+      \draw[thick] (\x-0.22, \y+0.09) -- (\x+0.22, \y+0.09);
+    }
+  }
+  \node[dot_node] at (1.15, 1.2) {}; \node[below left=1pt] at (1.15, 1.2) {$A$};
+  \node[dot_node] at (2.45, 1.2) {}; \node[below right=1pt] at (2.45, 1.2) {$B$};
+\end{tikzpicture}

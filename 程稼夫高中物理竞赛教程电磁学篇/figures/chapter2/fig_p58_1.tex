@@ -1,0 +1,35 @@
+% fig_p58_1.tex (2-练58)
+\begin{tikzpicture}[scale=1.0]
+  % H-bridge with terminals x1, y1 (open circles) and x2, y2 (filled circles)
+  \coordinate (x1) at (0, 2.2);
+  \coordinate (y1) at (0, 0);
+  \coordinate (A) at (1.5, 2.2);
+  \coordinate (B) at (1.5, 0);
+  \coordinate (x2) at (3.0, 2.2);
+  \coordinate (y2) at (3.0, 0);
+
+  \draw[thick] (x1) -- (x2);
+  \draw[thick] (y1) -- (y2);
+  \draw[thick] (A) -- (B);
+
+  % Resistors
+  \draw[thick, fill=white] (0.45, 2.08) rectangle (1.05, 2.32);
+  \draw[thick, fill=white] (1.95, 2.08) rectangle (2.55, 2.32);
+  \draw[thick, fill=white] (0.45, -0.12) rectangle (1.05, 0.12);
+  \draw[thick, fill=white] (1.95, -0.12) rectangle (2.55, 0.12);
+  \draw[thick, fill=white] (1.38, 0.8) rectangle (1.62, 1.4);
+
+  % Terminal circles
+  \draw[thick, fill=white] (x1) circle (2pt); \node[left] at (-0.1, 2.2) {$x_1$};
+  \draw[thick, fill=white] (y1) circle (2pt); \node[left] at (-0.1, 0) {$y_1$};
+  \node[dot_node] at (x2) {}; \node[right] at (3.1, 2.2) {$x_2$};
+  \node[dot_node] at (y2) {}; \node[right] at (3.1, 0) {$y_2$};
+  \node[above] at (A) {$A$};
+  \node[below] at (B) {$B$};
+
+  % Voltage arrows U_{x1y1} and U_{x2y2}
+  \draw[<->, >=Latex, thick] (-0.15, 0.2) to[bend left=18] (-0.15, 2.0);
+  \node[left] at (-0.35, 1.1) {$U_{x_1y_1}$};
+  \draw[<->, >=Latex, thick] (3.15, 0.2) to[bend right=18] (3.15, 2.0);
+  \node[right] at (3.35, 1.1) {$U_{x_2y_2}$};
+\end{tikzpicture}

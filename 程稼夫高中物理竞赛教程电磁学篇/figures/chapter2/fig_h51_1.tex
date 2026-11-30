@@ -1,0 +1,21 @@
+% Figure 2-h51
+\begin{tikzpicture}[scale=0.95]
+  \draw[dashed, thick] (0, 1.6) -- (0.7, 1.6);
+  \draw[thick] (0.7, 1.6) -- (5.5, 1.6);
+  \draw[dashed, thick] (5.5, 1.6) -- (6.2, 1.6);
+  \draw[dashed, thick] (0, 0) -- (0.7, 0);
+  \draw[thick] (0.7, 0) -- (5.5, 0);
+  \draw[dashed, thick] (5.5, 0) -- (6.2, 0);
+  % Horizontal resistors
+  \foreach \x in {1.15, 2.15, 3.1, 4.05, 5.05} {
+    \node[resistor_box, minimum width=5.5mm] at (\x, 1.6) {};
+    \node[resistor_box, minimum width=5.5mm] at (\x, 0) {};
+  }
+  % Vertical resistors
+  \foreach \x in {1.65, 2.6, 3.6, 4.55} {
+    \draw[thick] (\x, 0) -- (\x, 1.6);
+    \node[resistor_box, rotate=90, minimum width=5.5mm] at (\x, 0.8) {};
+  }
+  \node[dot_node] at (2.6, 1.6) {}; \node[above=2pt] at (2.6, 1.6) {$A$};
+  \node[dot_node] at (3.6, 1.6) {}; \node[above=2pt] at (3.6, 1.6) {$B$};
+\end{tikzpicture}

@@ -1,0 +1,27 @@
+% ch3_e16_1
+\begin{tikzpicture}[scale=1.0]
+  % Axes z (up) and x (right)
+  \draw[axis] (0, 0) -- (0, 2.5) node[left] {$z$};
+  \draw[axis] (0, 0) -- (2.8, 0) node[right] {$x$};
+
+  % Rotated axes z' (60 deg) and x' (-30 deg)
+  \draw[axis] (0, 0) -- (60:2.6) node[right] {$z'$};
+  \draw[axis] (0, 0) -- (-30:2.6) node[right] {$x'$};
+
+  % Point (x, z) at (1.85, 1.35)
+  \coordinate (P) at (1.85, 1.35);
+  \draw[dashed, thick] (0, 1.35) node[left] {$z$} -- (P) -- (1.85, 0) node[below] {$x$};
+
+  % Projections onto z' and x'
+  \coordinate (Pz) at (60:1.56);
+  \coordinate (Px) at (-30:0.92);
+  \draw[dashed, thick] (P) -- ($(60:2.1)$) node[above left] {$z'$};
+  \draw[dashed, thick] (P) -- (Px) node[below left] {$x'$};
+  \draw[dashed, thick] (0, 1.35) -- (Pz) -- (Px);
+
+  % Angles alpha
+  \draw (0, 0.65) arc[start angle=90, end angle=60, radius=0.65];
+  \node at (75:0.88) {$\alpha$};
+  \draw (0.72, 0) arc[start angle=0, end angle=-30, radius=0.72];
+  \node at (-15:0.95) {$\alpha$};
+\end{tikzpicture}

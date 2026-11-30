@@ -1,0 +1,46 @@
+% fig_p30_1.tex (2-练30)
+\begin{tikzpicture}[scale=1.0]
+  % Top branch: battery E1, r1
+  \draw[thick] (0, 1.4) -- (0, 3.0) -- (1.7, 3.0);
+  \draw[thick] (1.7, 2.7) -- (1.7, 3.3);
+  \draw[very thick] (1.9, 2.85) -- (1.9, 3.15);
+  \node[above left] at (1.7, 3.05) {$\mathcal{E}_1$};
+  \node[above right] at (1.9, 3.05) {$r_1$};
+  \draw[thick] (1.9, 3.0) -- (3.6, 3.0) -- (3.6, 2.4);
+
+  % Left vertical resistor R3
+  \draw[thick] (0, 2.4) -- (0, 2.3);
+  \draw[thick] (-0.15, 1.65) rectangle (0.15, 2.35);
+  \node[right] at (0.18, 2.0) {$R_3$};
+  \draw[thick] (0, 1.65) -- (0, 1.4);
+
+  % Right vertical resistor R2
+  \draw[thick] (3.45, 1.65) rectangle (3.75, 2.35);
+  \node[right] at (3.78, 2.0) {$R_2$};
+  \draw[thick] (3.6, 1.65) -- (3.6, 0);
+
+  % Middle horizontal branch with R1
+  \draw[thick] (0, 1.4) -- (2.1, 1.4);
+  \draw[thick] (2.1, 1.25) rectangle (2.8, 1.55);
+  \node[above] at (2.45, 1.58) {$R_1$};
+  \draw[thick] (2.8, 1.4) -- (3.6, 1.4);
+
+  % Bottom branch with R4 and E2, r2
+  \draw[thick] (1.2, 1.4) -- (1.2, 1.0);
+  \draw[thick] (1.05, 0.3) rectangle (1.35, 1.0);
+  \node[left] at (1.02, 0.65) {$R_4$};
+  \draw[thick] (1.2, 0.3) -- (1.2, 0) -- (2.1, 0);
+  \draw[thick] (2.1, -0.3) -- (2.1, 0.3);
+  \draw[very thick] (2.3, -0.15) -- (2.3, 0.15);
+  \node[below left] at (2.1, -0.1) {$\mathcal{E}_2$};
+  \node[below right] at (2.3, -0.1) {$r_2$};
+  \draw[thick] (2.3, 0) -- (3.6, 0);
+
+  % Branch current arrows
+  \draw[->, >=Latex, thick] (1.2, 1.4) -- (0.65, 1.4);
+  \node[below] at (0.65, 1.35) {$I_1$};
+  \draw[->, >=Latex, thick] (1.9, 1.4) -- (1.5, 1.4);
+  \node[above] at (1.5, 1.45) {$I_3$};
+  \draw[->, >=Latex, thick] (1.2, 1.4) -- (1.2, 1.08);
+  \node[right] at (1.25, 1.12) {$I_2$};
+\end{tikzpicture}

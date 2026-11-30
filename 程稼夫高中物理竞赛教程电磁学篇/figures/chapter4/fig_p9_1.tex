@@ -1,0 +1,37 @@
+% ch4_p9_1: Rhombus loop rotating in uniform horizontal B
+\begin{tikzpicture}[scale=0.95]
+  % Magnetic field B arrows on the left
+  \foreach \y in {-1.2, -0.6, 0, 0.6, 1.2} {
+    \draw[bfield] (-2.2, \y) -- (-1.5, \y);
+  }
+  \node[teal!75!black] at (-1.85, -0.9) {$\boldsymbol{B}$};
+
+  % Rhombus vertices
+  \coordinate (a) at (0, 1.5);
+  \coordinate (d) at (0, 0);
+  \coordinate (c) at (1.1, 0);
+  \coordinate (e) at (-1.1, 0);
+  \coordinate (f) at (0, -1.5);
+
+  \draw[thick] (a) -- (c) -- (f) -- (e) -- cycle;
+  % Dashed diagonals / rotation axis
+  \draw[dashed] (0, -1.9) -- (0, 1.8);
+  \draw[dashed] (e) -- (c);
+
+  % Midpoint b on ac
+  \coordinate (b) at ($(a)!0.5!(c)$);
+  \draw[thick] (b) -- ++(35:0.1);
+  \node[above right] at (b) {$b$};
+
+  % Angle theta at c
+  \pic[draw, angle radius=4mm, angle eccentricity=1.55, "$\theta$"] {angle = a--c--d};
+
+  % Rotation arrow omega
+  \draw[->, >=Latex] (-0.25, -1.75) arc[start angle=160, end angle=380, x radius=0.25, y radius=0.1];
+  \node[right=2pt] at (0.25, -1.75) {$\omega$};
+
+  % Labels
+  \node[above right=-1pt] at (a) {$a$};
+  \node[right] at (c) {$c$};
+  \node[below left=-1pt] at (d) {$d$};
+\end{tikzpicture}

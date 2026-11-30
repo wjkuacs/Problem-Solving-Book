@@ -1,0 +1,16 @@
+% ch3_h4_1
+\begin{tikzpicture}[scale=1.0]
+  % Axis O'SO
+  \draw[thick] (-1.8, 0) -- (1.0, 0);
+  \draw[dashed, thick] (1.0, 0) -- (1.45, 0);
+  \node[dot_node] at (-1.8, 0) {};
+  \node[above] at (-1.8, 0.08) {$O'$};
+  \node[dot_node] at (0.3, 0) {};
+  \node[above] at (0.3, 0.08) {$S$};
+  \node[dot_node] at (1.45, 0) {};
+  \node[above] at (1.45, 0.08) {$O$};
+
+  % Circular screen
+  \draw[thick] (1.45, 0) ellipse[x radius=0.45, y radius=1.25];
+  \draw[->, thick] (1.45, 0) -- (1.1, -0.82) node[midway, right] {$R$};
+\end{tikzpicture}

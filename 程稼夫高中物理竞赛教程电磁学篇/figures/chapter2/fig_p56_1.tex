@@ -1,0 +1,41 @@
+% fig_p56_1.tex (2-练56)
+\begin{tikzpicture}[scale=1.0]
+  % Top rail: battery E
+  \draw[thick] (0, 0) -- (0, 3.0) -- (1.7, 3.0);
+  \draw[thick] (1.7, 2.7) -- (1.7, 3.3);
+  \draw[very thick] (1.9, 2.85) -- (1.9, 3.15);
+  \node[above] at (1.8, 3.3) {$\mathcal{E}$};
+  \draw[thick] (1.9, 3.0) -- (3.6, 3.0) -- (3.6, 0);
+
+  % Middle rail A-B-D with R1 and R2
+  \draw[thick] (0, 1.9) -- (0.45, 1.9);
+  \draw[thick] (0.45, 1.76) rectangle (1.15, 2.04); \node[above] at (0.8, 2.06) {$R_1$};
+  \draw[thick] (1.15, 1.9) -- (2.45, 1.9);
+  \draw[thick] (2.45, 1.76) rectangle (3.15, 2.04); \node[above] at (2.8, 2.06) {$R_2$};
+  \draw[thick] (3.15, 1.9) -- (3.6, 1.9);
+  \node[left] at (0, 1.9) {$A$};
+  \node[above] at (1.8, 1.95) {$B$};
+  \node[right] at (3.6, 1.9) {$D$};
+
+  % Vertical middle branch B-E with C3 and K
+  \draw[thick] (1.8, 1.9) -- (1.8, 1.38);
+  \draw[thick] (1.55, 1.38) -- (2.05, 1.38);
+  \draw[thick] (1.55, 1.22) -- (2.05, 1.22);
+  \node[left] at (1.53, 1.3) {$C_3$};
+  \draw[thick] (1.8, 1.22) -- (1.8, 0.85);
+  \draw[thick] (1.8, 0.85) -- (2.1, 0.35);
+  \node[right] at (2.05, 0.65) {$K$};
+  \draw[thick] (1.8, 0.35) -- (1.8, 0);
+
+  % Bottom rail with C1 and C2
+  \draw[thick] (0, 0) -- (0.72, 0);
+  \draw[thick] (0.72, -0.22) -- (0.72, 0.22);
+  \draw[thick] (0.88, -0.22) -- (0.88, 0.22);
+  \node[below] at (0.8, -0.24) {$C_1$};
+  \draw[thick] (0.88, 0) -- (2.72, 0);
+  \draw[thick] (2.72, -0.22) -- (2.72, 0.22);
+  \draw[thick] (2.88, -0.22) -- (2.88, 0.22);
+  \node[below] at (2.8, -0.24) {$C_2$};
+  \draw[thick] (2.88, 0) -- (3.6, 0);
+  \node[below] at (1.8, -0.05) {$E$};
+\end{tikzpicture}

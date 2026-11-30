@@ -1,0 +1,21 @@
+% Figure 2-h43
+\begin{tikzpicture}[scale=0.95]
+  % Capacitor plates
+  \draw[thick] (0, 1.8) rectangle (3.6, 2.0);
+  \draw[thick] (0, 0) rectangle (3.6, 0.2);
+  % Dielectric layers
+  \draw[thick] (0, 1.0) rectangle (3.6, 1.8);
+  \draw[thick] (0, 0.2) rectangle (3.6, 1.0);
+  \node at (0.9, 1.4) {$\varepsilon_{r1}$};
+  \node at (2.7, 1.4) {$\rho_1$};
+  \node at (0.9, 0.6) {$\varepsilon_{r2}$};
+  \node at (2.7, 0.6) {$\rho_2$};
+  \node[above left=2pt] at (1.6, 2.0) {$S$};
+  % Leads and voltage V
+  \draw[thick] (1.8, 2.0) -- (1.8, 2.8) -- (4.3, 2.8);
+  \draw[thick] (1.8, 0) -- (1.8, -0.8) -- (4.3, -0.8);
+  \node[dot_node] at (4.3, 2.8) {}; \node[right=3pt] at (4.3, 2.8) {$+$};
+  \node[dot_node] at (4.3, -0.8) {}; \node[right=3pt] at (4.3, -0.8) {$-$};
+  \draw[thick, <->] (4.3, -0.7) -- (4.3, 2.7);
+  \node[fill=white] at (4.3, 1.0) {$V$};
+\end{tikzpicture}

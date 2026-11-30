@@ -1,0 +1,24 @@
+% 1-习46: 静电计与带绝缘柄金属叉 K
+\begin{tikzpicture}[scale=1.0]
+  % Insulating base
+  \draw[thick, fill=gray!10] (-1.0, -1.55) -- (1.0, -1.55) -- (0.85, -1.35) -- (-0.85, -1.35) -- cycle;
+  \draw[thick] (-0.55, -1.35) -- (-0.42, -1.0);
+  \draw[thick] (0.55, -1.35) -- (0.42, -1.0);
+
+  % Metal shell (circle) with top opening
+  \draw[thick] (0.12, 1.09) arc (84:-264:1.1);
+  \draw[thick] (-0.12, 1.03) -- (-0.12, 1.15);
+  \draw[thick] (0.12, 1.03) -- (0.12, 1.15);
+
+  % Rod, sphere A, and pointer
+  \draw[thick] (0, -0.6) -- (0, 1.55);
+  \draw[thick, fill=white] (0, 1.55) circle (0.18);
+  \node[left=3pt] at (-0.15, 1.55) {$A$};
+  \draw[thick] (0, 0.15) -- (-0.5, -0.45);
+
+  % Curved metal fork K with insulating handle
+  \draw[thick] (0.55, 1.48) .. controls (1.45, 1.3) and (1.95, 0.25) .. (1.15, -0.75)
+    .. controls (1.65, 0.25) and (1.25, 1.15) .. (0.55, 1.48);
+  \draw[thick, fill=white] (1.63, 0.42) -- (2.25, 0.58) arc (90:-90:0.08) -- (1.63, 0.26);
+  \node[above right=1pt] at (1.55, 0.6) {$K$};
+\end{tikzpicture}

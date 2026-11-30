@@ -1,0 +1,40 @@
+% 4-例12 (a)
+\begin{tikzpicture}[scale=1.0]
+  % Battery E on left
+  \draw (0,0) -- (0,1.0);
+  \draw[thick] (-0.25,1.2) -- (0.25,1.2);
+  \draw[very thick] (-0.12,1.0) -- (0.12,1.0);
+  \node[left] at (-0.25,1.1) {$\mathcal{E}$};
+  \draw (0,1.2) -- (0,2.2) -- (0.9,2.2);
+
+  % Switch K1 (with contact S)
+  \node[dot_node] at (0.9,2.2) {};
+  \node[dot_node] at (1.6,2.2) {};
+  \draw[thick] (0.9,2.2) -- (1.65,2.25);
+  \node[above] at (1.25,2.28) {$K_1$};
+  \node[below] at (1.6,2.15) {$S$};
+  \draw (1.6,2.2) -- (2.4,2.2);
+
+  % Switch K2
+  \node[dot_node] at (2.4,2.2) {};
+  \node[dot_node] at (3.1,2.2) {};
+  \draw[thick] (2.4,2.2) -- (3.0,2.55);
+  \node[above] at (2.7,2.45) {$K_2$};
+  \draw (3.1,2.2) -- (4.5,2.2);
+
+  % Diode D branch (freewheeling diode across relay coil)
+  \draw (3.5,2.2) -- (3.5,1.35);
+  \draw[fill=gray!60, thick] (3.3,0.95) -- (3.7,0.95) -- (3.5,1.35) -- cycle;
+  \draw[thick] (3.25,1.35) -- (3.75,1.35);
+  \node[left] at (3.25,1.15) {$D$};
+  \draw (3.5,0.95) -- (3.5,0);
+
+  % Relay coil (L, R) on right branch
+  \draw (4.5,2.2) -- (4.5,1.75);
+  \draw[inductor_coil] (4.5,1.75) -- (4.5,0.95);
+  \node[right] at (4.7,1.35) {$L$};
+  \draw (4.5,0.95) -- (4.5,0.75);
+  \draw (4.5,0.75) node[resistor_box, rotate=90, anchor=east] (Rc) {};
+  \node[right] at (4.7,0.45) {$R$};
+  \draw (4.5,0.15) -- (4.5,0) -- (0,0);
+\end{tikzpicture}

@@ -1,0 +1,37 @@
+% ch4_e5_1: Circular ring being pulled out of uniform magnetic field
+\begin{tikzpicture}[scale=0.95]
+  \def\R{1.25}
+  \coordinate (O) at (0,0);
+  \coordinate (P) at (55:\R);
+  \coordinate (D) at ({1.25*cos(55)}, 0);
+  \coordinate (A) at (\R, 0);
+
+  % Magnetic field crosses on left of boundary
+  \foreach \x in {-1.5, -0.1} {
+    \foreach \y in {-1.4, 1.4} {
+      \node[teal!75!black] at (\x, \y) {$\times$};
+    }
+  }
+
+  % Circle
+  \draw[thick] (O) circle (\R);
+
+  % Magnetic field boundary through P and D
+  \draw[thick] (D |- 0, -1.7) -- (D |- 0, 1.8);
+
+  % Dashed radii
+  \draw[dashed, thick] (O) -- (P) node[midway, above left=-1pt] {$R$};
+  \draw[dashed, thick] (O) -- (A);
+
+  % Angle theta
+  \pic[draw, angle radius=4mm, angle eccentricity=1.55, "$\theta$"] {angle = A--O--P};
+
+  % Velocity v
+  \draw[vec] (A) -- ++(0.65, 0) node[right] {$\boldsymbol{v}$};
+
+  % Nodes and labels
+  \node[dot_node, label=below left:$O$] at (O) {};
+  \node[dot_node, label=above right:$P$] at (P) {};
+  \node[dot_node, label=above left:$A$] at (A) {};
+  \node[below left=-1pt] at (D) {$D$};
+\end{tikzpicture}

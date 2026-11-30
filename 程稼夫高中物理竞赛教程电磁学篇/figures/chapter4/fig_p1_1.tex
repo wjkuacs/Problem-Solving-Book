@@ -1,0 +1,36 @@
+% ch4_p1_1: Right triangle Oab rotating in uniform magnetic field
+\begin{tikzpicture}[scale=0.95]
+  % Magnetic field into page
+  \foreach \x in {-1.2, 0.4, 2.0} {
+    \foreach \y in {-0.8, 1.1, 3.0} {
+      \node[teal!75!black] at (\x, \y) {$\times$};
+    }
+  }
+  \node[teal!75!black] at (2.0, 3.35) {$\boldsymbol{B}$};
+
+  % Triangle vertices: Ob = l, Oa = sqrt(3)*l, angle b = 60 deg
+  \coordinate (O) at (0,0);
+  \coordinate (b) at (1.5,0);
+  \coordinate (a) at (0,2.598);
+  \coordinate (c) at ($(a)!0.5!(b)$);
+
+  % Insulating rods Oa and Ob
+  \draw[thick] (O) -- (a) (O) -- (b);
+  % Metal rod ab (double line)
+  \draw[thick, double, double distance=1.6pt] (a) -- (b);
+
+  % Dashed line Oc and rotation/velocity
+  \draw[dashed] (O) -- (c);
+  \draw[vec] (c) -- ++(-30:0.9) node[below right=-1pt] {$v_c$};
+  \draw[->, >=Latex] ($(c)+(70:0.35)$) arc[start angle=70, end angle=-35, radius=0.35];
+  \node[above right=1pt] at ($(c)+(55:0.36)$) {$\omega$};
+
+  % Angle 60 deg
+  \pic[draw, angle radius=4.5mm, angle eccentricity=1.55, "$60^\circ$"] {angle = a--b--O};
+
+  % Labels
+  \node[below left] at (O) {$O$};
+  \node[above] at (a) {$a$};
+  \node[below right] at (b) {$b$};
+  \node[below left=1pt] at ($(c)+(-0.06, 0.04)$) {$c$};
+\end{tikzpicture}

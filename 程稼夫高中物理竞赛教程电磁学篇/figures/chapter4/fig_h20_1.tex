@@ -1,0 +1,25 @@
+% 4-习20
+\begin{tikzpicture}[scale=1.0]
+  % Circle of radius 1.4
+  \def\R{1.4}
+  \draw[thick] (0,0) circle (\R);
+
+  % Points P, Q, M, N
+  \node[dot_node] at (0:\R) {};
+  \node[right] at (0:\R) {$P$};
+  \node[dot_node] at (180:\R) {};
+  \node[left] at (180:\R) {$Q$};
+  \node[dot_node] at (45:\R) {};
+  \node[above right] at (45:\R) {$M$};
+  \node[dot_node] at (135:\R) {};
+  \node[above left] at (135:\R) {$N$};
+
+  % Resistances R (top) and 2R (bottom)
+  \node at (0,1.0) {$R$};
+  \node at (0,-1.0) {$2R$};
+
+  % Magnetic field crosses inside circle
+  \foreach \x/\y in {-0.55/0.55, 0.55/0.55, -0.8/0, 0/0, 0.8/0, -0.55/-0.55, 0.55/-0.55} {
+    \node[teal!75!black] at (\x,\y) {$\times$};
+  }
+\end{tikzpicture}

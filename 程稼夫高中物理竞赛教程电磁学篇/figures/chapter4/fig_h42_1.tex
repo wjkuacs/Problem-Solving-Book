@@ -1,0 +1,47 @@
+% 4-习42
+\begin{tikzpicture}[scale=1.0]
+  % Two semicircular rails in perspective (front and back)
+  % Front center O1=(-0.4,0), back center O2=(0.4,0.45), radius R=1.6
+  \coordinate (O1) at (-0.4,0);
+  \coordinate (O2) at (0.4,0.45);
+  \def\R{1.6}
+
+  % Front semicircle
+  \draw[thick] (O1) ++(180:\R) arc[start angle=180, end angle=360, radius=\R];
+  % Back semicircle
+  \draw[thick] (O2) ++(180:\R) arc[start angle=180, end angle=360, radius=\R];
+
+  % Center O (on back or midpoint)
+  \node[above] at (0.15,0.45) {$O$};
+
+  % Initial rod at left end (theta=0)
+  \draw[thick, fill=white] (-2.05,-0.05) -- (-1.15,0.48) -- (-1.2,0.55) -- (-2.1,0.02) -- cycle;
+  % Width l dimension
+  \draw[<->, >=Latex] (-2.1,0.35) -- (-1.25,0.85) node[midway, above left=-2pt] {$l$};
+
+  % Displaced rod at angle theta (dashed)
+  \coordinate (P1) at ($(O1)+(-42:\R)$);
+  \coordinate (P2) at ($(O2)+(-42:\R)$);
+  \draw[thick, dashed] (P1) -- (P2);
+  \draw[thick, dashed] ($(P1)+(0,-0.08)$) -- ($(P2)+(0,-0.08)$);
+
+  % Dashed radii and angle theta
+  \draw[dashed, thick] (O2) -- (-2.0,0);
+  \draw[dashed, thick] (O2) -- (P1);
+  \node[below left] at (-1.1,-0.15) {$R$};
+  \draw (O2) ++(-162:0.55) arc[start angle=-162, end angle=-55, radius=0.55];
+  \node at (0.2,-0.35) {$\theta$};
+
+  % Inductor L connected to right ends of rails
+  \draw[thick] (1.2,0) -- (1.0,0) -- (1.0,1.65) -- (1.45,1.65);
+  \draw[thick] (2.0,0.45) -- (2.2,0.45) -- (2.2,1.65) -- (1.95,1.65);
+  \draw[inductor_coil] (1.45,1.65) -- (1.95,1.65);
+  \draw[thick] (1.4,1.82) -- (2.0,1.82);
+  \node[above] at (1.7,1.85) {$L$};
+
+  % Gravity g (down) and Magnetic field B (up)
+  \draw[vec] (-2.0,-0.8) -- (-2.0,-1.55);
+  \node[left] at (-2.0,-1.2) {$\pmb{g}$};
+  \draw[bfield] (1.5,-1.55) -- (1.5,-0.8);
+  \node[right] at (1.5,-1.2) {$\pmb{B}$};
+\end{tikzpicture}

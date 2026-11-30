@@ -1,0 +1,24 @@
+% fig_p42_1.tex (2-练42)
+\begin{tikzpicture}[scale=1.0]
+  \coordinate (A) at (0, 0.3);
+  \coordinate (P1) at (0.7, 0.3);
+  \coordinate (P2) at (1.8, 1.4);
+  \coordinate (P3) at (1.8, 0.3);
+  \coordinate (C) at (3.0, 2.5);
+  \coordinate (D) at (3.0, 1.4);
+
+  % Symmetry axis OO'
+  \draw[thick, dashed] (3.0, -0.3) -- (3.0, 3.2);
+  \node[right] at (3.0, 3.15) {$O$};
+  \node[right] at (3.0, -0.25) {$O'$};
+  \node[right] at (C) {$C$};
+  \node[right] at (D) {$D$};
+
+  \node[dot_node] at (A) {}; \node[below] at (A) {$A$};
+  \draw[thick] (A) -- (P1);
+  \draw[thick] (P1) -- (P2) node[midway, sloped, resistor_box, minimum width=6mm, minimum height=2.6mm] {};
+  \draw[thick] (P2) -- (C) node[midway, sloped, resistor_box, minimum width=6mm, minimum height=2.6mm] {};
+  \draw[thick] (P2) -- (D) node[midway, resistor_box, minimum width=6mm, minimum height=2.6mm] {};
+  \draw[thick] (P2) -- (P3) node[midway, resistor_box, rotate=90, minimum width=6mm, minimum height=2.6mm] {};
+  \draw[thick] (P3) -- (D) node[midway, sloped, resistor_box, minimum width=6mm, minimum height=2.6mm] {};
+\end{tikzpicture}

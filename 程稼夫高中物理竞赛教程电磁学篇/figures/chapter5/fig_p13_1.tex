@@ -1,0 +1,37 @@
+% ch5_p13_1: Pi-filter circuit (c)
+\begin{tikzpicture}[scale=1.0, thick]
+  % Input terminals
+  \draw (0,2.2) -- (1.4,2.2);
+  \draw (0,0) -- (4.0,0);
+  \fill (0,2.2) circle (1.8pt);
+  \fill (0,0) circle (1.8pt);
+  \node[align=center, left=3pt] at (0.15,1.1) {脉动\\直流电};
+
+  % Inductor L with iron core
+  \draw[inductor_coil] (1.4,2.2) -- (2.6,2.2);
+  \draw (1.4,2.42) -- (2.6,2.42);
+  \node[below=5pt] at (2.0,2.2) {$L$};
+  \draw (2.6,2.2) -- (4.0,2.2);
+
+  % Capacitor C1
+  \draw (1.2,2.2) -- (1.2,1.2);
+  \draw (0.9,1.2) -- (1.5,1.2);
+  \draw (0.9,1.0) -- (1.5,1.0);
+  \node[left=3pt] at (0.9,1.1) {$C_1$};
+  \draw (1.2,1.0) -- (1.2,0);
+
+  % Capacitor C2
+  \draw (2.8,2.2) -- (2.8,1.2);
+  \draw (2.5,1.2) -- (3.1,1.2);
+  \draw (2.5,1.0) -- (3.1,1.0);
+  \node[left=3pt] at (2.5,1.1) {$C_2$};
+  \draw (2.8,1.0) -- (2.8,0);
+
+  % Resistor R
+  \draw (4.0,2.2) -- (4.0,1.55);
+  \draw (3.88,0.65) rectangle (4.12,1.55);
+  \node[left=2pt] at (3.88,1.1) {$R$};
+  \draw (4.0,0.65) -- (4.0,0);
+
+  \node[below] at (2.0,-0.3) {(c)};
+\end{tikzpicture}

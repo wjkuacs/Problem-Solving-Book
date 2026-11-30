@@ -1,0 +1,23 @@
+% ch3_p23_1
+\begin{tikzpicture}[scale=1.0]
+  % Magnetic field crosses
+  \foreach \x in {0, 0.75, 1.5, 2.25, 3.0} {
+    \foreach \y in {0, 0.75, 1.5, 2.25} {
+      \node at (\x, \y) {$\times$};
+    }
+  }
+
+  % Points a, b and velocity v0
+  \draw[thick] (0.3, 1.12) circle[radius=0.04];
+  \node[left] at (0.22, 1.12) {$a$};
+  \draw[->, thick] (0.35, 1.12) -- (0.85, 1.12);
+  \node at (1.15, 1.12) {$v_0$};
+  \draw[dashed, thick] (1.45, 1.12) -- (2.65, 1.12);
+  \draw[thick] (2.7, 1.12) circle[radius=0.04];
+  \node[right] at (2.78, 1.12) {$b$};
+
+  % Dimension s
+  \draw[thick] (0.3, 0.25) -- (0.3, 0.65);
+  \draw[thick] (2.7, 0.25) -- (2.7, 0.65);
+  \draw[<->, thick] (0.3, 0.45) -- (2.7, 0.45) node[midway, fill=white, inner sep=3pt] {$s$};
+\end{tikzpicture}

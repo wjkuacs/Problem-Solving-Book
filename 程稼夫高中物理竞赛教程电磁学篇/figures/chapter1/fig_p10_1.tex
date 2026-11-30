@@ -1,0 +1,39 @@
+% fig_p10_1.tex
+\begin{tikzpicture}[scale=1.0]
+  \coordinate (O) at (0,0);
+  \def\rx{1.85}
+  \def\ry{0.62}
+
+  % Ellipse (ring)
+  \draw[thick] (O) ellipse (\rx cm and \ry cm);
+  \draw[dashed] (-\rx,0) -- (\rx,0);
+
+  % Axes
+  \draw[axis] (O) -- (0,3.2) node[right] {$z$};
+  \draw[axis] (O) -- (1.8,-1.0) node[right] {$x$};
+  \draw[axis] (O) -- (1.9,1.05) node[right] {$y$};
+
+  \node[below left=1pt] at (O) {$O$};
+  \node[above=2pt] at (-0.85,0) {$R$};
+  \node[right=2pt] at (\rx,0) {$\Delta l$};
+
+  % Angle phi
+  \draw (0.65,0) arc (0:-29:0.65);
+  \node at (0.95,-0.22) {$\varphi$};
+
+  % Point P on z-axis
+  \coordinate (P) at (0,1.45);
+  \node[left=2pt] at (0,0.72) {$h$};
+
+  % Dashed line from ring to P and vector Delta E
+  \coordinate (Qring) at (1.5, 0.35);
+  \draw[dashed] (Qring) -- (P);
+  \coordinate (Tip) at (-1.15, 2.65);
+  \draw[vec] (P) -- (Tip) node[above left] {$\Delta E$};
+
+  % Components
+  \draw[vec] (P) -- (0, 2.65) node[right] {$\Delta E_z$};
+  \draw[vec] (P) -- (-1.15, 1.45) node[left=2pt] {$\Delta E_\perp$};
+  \draw[dashed] (Tip) -- (0, 2.65);
+  \draw[dashed] (Tip) -- (-1.15, 1.45);
+\end{tikzpicture}

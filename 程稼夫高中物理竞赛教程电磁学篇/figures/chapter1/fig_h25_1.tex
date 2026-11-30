@@ -1,0 +1,19 @@
+% 1-习25: 竖直平行金属板间的带电质点运动
+\begin{tikzpicture}[scale=1.0]
+  % Plate A and Plate B
+  \draw[thick, fill=gray!12] (-0.08, -1.6) rectangle (0, 1.6);
+  \node[left=3pt] at (-0.08, 1.5) {$A$};
+  \node[right=2pt] at (0, 1.5) {$+$};
+
+  \draw[thick, fill=gray!12] (2.2, -1.6) rectangle (2.28, 1.6);
+  \node[right=3pt] at (2.28, 1.5) {$B$};
+  \node[left=2pt] at (2.2, 1.5) {$-$};
+
+  % Point M and upward v0
+  \fill (0.45, -1.1) circle (1.8pt) node[below=2pt] {$M$};
+  \draw[->, >=Latex, thick] (0.45, -1.1) -- (0.45, -0.45) node[midway, right=2pt] {$v_0$};
+
+  % Point N and horizontal v0
+  \fill (1.55, 0.8) circle (1.8pt) node[above=2pt] {$N$};
+  \draw[->, >=Latex, thick] (1.55, 0.8) -- (2.1, 0.8) node[midway, below=2pt] {$v_0$};
+\end{tikzpicture}

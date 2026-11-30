@@ -1,0 +1,25 @@
+% fig_p53_1.tex
+\begin{tikzpicture}[scale=1.0]
+  \coordinate (O) at (0,0);
+  \def\ra{0.9}
+  \def\rb{1.7}
+
+  % Hatched shell II
+  \fill[pattern=north east lines, pattern color=gray!65, even odd rule] (O) circle (\rb) (O) circle (\ra);
+  \draw[thick] (O) circle (\ra);
+  \draw[thick] (O) circle (\rb);
+
+  \node[below left=1pt] at (O) {$O$};
+  \node[fill=white, inner sep=1pt] at (-0.5,0) {I};
+  \node[fill=white, inner sep=1pt] at (-1.35,0) {II};
+  \node at (-2.1,0) {III};
+  \node[fill=white, inner sep=1pt] at (-0.65,-1.2) {$\varepsilon_{\mathrm{r}}$};
+
+  % Radii R1, R2
+  \draw[->, >=Latex, thick] (O) -- (225:\ra) node[below right=-1pt] {$R_1$};
+  \draw[->, >=Latex, thick] (O) -- (-45:\rb) node[below right] {$R_2$};
+
+  % Normal vectors n
+  \draw[->, >=Latex, thick] (15:\ra) -- (15:0.45) node[above=2pt] {$\pmb{n}$};
+  \draw[->, >=Latex, thick] (15:\rb) -- (15:2.2) node[right] {$\pmb{n}$};
+\end{tikzpicture}

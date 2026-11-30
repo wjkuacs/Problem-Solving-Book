@@ -1,0 +1,20 @@
+% ch3_p15_1
+\begin{tikzpicture}[scale=1.0]
+  \def\Rin{1.1}
+  \def\Rout{1.22}
+  % Semicircular ring
+  \draw[thick] (90:\Rout) arc[start angle=90, end angle=-90, radius=\Rout]
+    -- (-90:\Rin) arc[start angle=-90, end angle=90, radius=\Rin] -- cycle;
+
+  % Radius R
+  \draw[->, thick] (0, 0) -- (45:\Rin) node[midway, below right] {$R$};
+
+  % Tension T arrows
+  \draw[->, thick] (0, 1.16) -- (-0.9, 1.16) node[midway, above] {$T$};
+  \draw[->, thick] (0, -1.16) -- (-0.9, -1.16) node[midway, below] {$T$};
+
+  % Radial outward force arrows
+  \foreach \ang in {-90, -60, -30, 0, 30, 60, 90} {
+    \draw[->, thick] (\ang:\Rout+0.05) -- (\ang:\Rout+0.68);
+  }
+\end{tikzpicture}

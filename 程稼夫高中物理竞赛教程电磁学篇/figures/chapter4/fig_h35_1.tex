@@ -1,0 +1,32 @@
+% 4-习35
+\begin{tikzpicture}[scale=1.0]
+  % Primary coil N
+  \draw[thick] (-1.2,2.8) -- (0,2.8);
+  \draw[thick, fill=white] (-1.2,2.8) circle (1.5pt);
+  \draw[inductor_coil] (0,2.8) -- (0,0);
+  \draw[thick] (0,0) -- (-1.2,0);
+  \draw[thick, fill=white] (-1.2,0) circle (1.5pt);
+  \node[left] at (-0.35,1.4) {$N$};
+
+  % Core line
+  \draw[thick] (0.25,-0.1) -- (0.25,2.9);
+
+  % Secondary coil N1 + N2 with center tap
+  \draw[inductor_coil] (0.5,2.4) -- (0.5,1.4);
+  \draw[inductor_coil] (0.5,1.4) -- (0.5,0.4);
+  \node[right] at (0.7,1.9) {$N_1$};
+  \node[right] at (0.7,0.9) {$N_2$};
+
+  % Output terminals: 8 ohm, 3.5 ohm, 0
+  \draw[thick] (0.5,2.4) -- (2.0,2.4);
+  \draw[thick, fill=white] (2.0,2.4) circle (1.5pt);
+  \node[right] at (2.1,2.4) {$8\,\Omega$};
+
+  \draw[thick] (0.5,1.4) -- (2.0,1.4);
+  \draw[thick, fill=white] (2.0,1.4) circle (1.5pt);
+  \node[right] at (2.1,1.4) {$3.5\,\Omega$};
+
+  \draw[thick] (0.5,0.4) -- (2.0,0.4);
+  \draw[thick, fill=white] (2.0,0.4) circle (1.5pt);
+  \node[right] at (2.1,0.4) {$0$};
+\end{tikzpicture}

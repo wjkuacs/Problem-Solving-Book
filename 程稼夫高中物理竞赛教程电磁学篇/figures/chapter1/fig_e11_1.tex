@@ -1,0 +1,33 @@
+% 1-例11(a): 两个固定的均匀带电球面（内切）
+\begin{tikzpicture}[scale=0.95]
+  % Big sphere R=1.6, center O(0,0)
+  \draw[thick] (0, 0) circle (1.6);
+  \node[above left] at (-1.15, 1.15) {$Q$};
+
+  % Small sphere R/2=0.8, center O'(0, 0.8), tangent at C(0, 1.6)
+  \draw[thick] (0, 0.8) circle (0.8);
+  \node[below left] at (-0.55, 0.25) {$-Q$};
+
+  % Vertical axis MN
+  \draw[dash dot, thin] (0, -3.85) -- (0, 2.35);
+  \draw[->, >=Latex, thick] (0, -3.2) -- (0, -2.5);
+  \node[left] at (0, 2.25) {$M$};
+  \node[left] at (0, -3.75) {$N$};
+
+  % Points C, O', O, B, A
+  \node[above left] at (0, 1.6) {$C$};
+  \fill (0, 0.8) circle (1.8pt) node[left=2pt] {$O'$};
+  \fill (0, 0) circle (1.8pt) node[below left=1pt] {$O$};
+  \fill (0, -1.6) circle (1.8pt) node[above left=1pt] {$B$};
+  \fill (0, -3.2) circle (1.8pt) node[left=2pt] {$A$};
+
+  % Dimension lines on the right
+  \draw[thin] (0.15, 0.8) -- (1.1, 0.8);
+  \draw[thin] (0.15, 0) -- (1.1, 0);
+  \draw[thin] (0.15, -1.6) -- (1.1, -1.6);
+  \draw[thin] (0.15, -3.2) -- (1.1, -3.2);
+
+  \draw[<->, >=Latex, thin] (0.95, 0) -- (0.95, 0.8) node[midway, right=2pt] {$R/2$};
+  \draw[<->, >=Latex, thin] (0.95, -1.6) -- (0.95, 0) node[midway, right=2pt] {$R$};
+  \draw[<->, >=Latex, thin] (0.95, -3.2) -- (0.95, -1.6) node[midway, right=2pt] {$R$};
+\end{tikzpicture}

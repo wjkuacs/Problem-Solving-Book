@@ -1,0 +1,21 @@
+% 1-习23: 一端相连的平行金属板间置入带电塑料薄片
+\begin{tikzpicture}[scale=1.0]
+  % Top, bottom plates and left connecting strip
+  \draw[thick, fill=gray!15] (0, 1.8) rectangle (3.6, 1.9);
+  \draw[thick, fill=gray!15] (0, 0) rectangle (3.6, 0.1);
+  \draw[thick, fill=gray!15] (-0.1, 0) rectangle (0, 1.9);
+
+  % Charged plastic sheet at y = 1.23 (distance d/3 from top plate inner surface y=1.8)
+  \draw[thick, dashed] (0.2, 1.23) -- (3.6, 1.23);
+  \node[right=2pt] at (3.6, 1.23) {$\sigma$};
+
+  % E1 and E2 labels
+  \node at (1.5, 1.52) {$E_1$};
+  \node at (1.5, 0.65) {$E_2$};
+
+  % Dimensions d/3 and d
+  \draw[<->, >=Latex, thin] (2.6, 1.23) -- (2.6, 1.8) node[midway, right=2pt] {$d/3$};
+  \draw[<->, >=Latex, thin] (4.2, 0.1) -- (4.2, 1.8) node[midway, right=2pt] {$d$};
+  \draw[thin] (3.7, 1.8) -- (4.35, 1.8);
+  \draw[thin] (3.7, 0.1) -- (4.35, 0.1);
+\end{tikzpicture}

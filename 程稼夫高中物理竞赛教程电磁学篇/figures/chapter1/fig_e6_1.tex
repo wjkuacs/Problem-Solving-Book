@@ -1,0 +1,18 @@
+% fig_e6_1.tex
+\begin{tikzpicture}[scale=1.0]
+  \def\h{3.2}
+  \def\w{0.18}
+  \def\dx{1.35}
+
+  \foreach \i/\x in {1/0, 2/\dx, 3/2*\dx} {
+    \draw[thick] (\x,0) rectangle (\x+\w, \h);
+    \node[above=3pt] at (\x+0.5*\w, \h) {$Q_{\i}$};
+  }
+
+  \node[left=2pt] at (0, 0.5) {$q_1$};
+  \node[right=2pt] at (\w, 0.5) {$q_2$};
+  \node[left=2pt] at (\dx, 0.5) {$q_3$};
+  \node[right=2pt] at (\dx+\w, 0.5) {$q_4$};
+  \node[left=2pt] at (2*\dx, 0.5) {$q_5$};
+  \node[right=2pt] at (2*\dx+\w, 0.5) {$q_6$};
+\end{tikzpicture}

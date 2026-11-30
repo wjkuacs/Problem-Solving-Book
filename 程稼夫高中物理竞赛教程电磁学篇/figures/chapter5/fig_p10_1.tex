@@ -1,0 +1,61 @@
+% ch5_p10_1: Tetrahedron RLC network with AC source and mesh currents
+\begin{tikzpicture}[scale=1.0, thick]
+  \coordinate (T) at (2.6,4.1);
+  \coordinate (L) at (0,1.6);
+  \coordinate (R) at (5.2,1.6);
+  \coordinate (C) at (2.6,2.2);
+
+  % Top-left edge with capacitor
+  \draw (L) -- ($(L)!0.46!(T)$);
+  \draw ($(L)!0.54!(T)$) -- (T);
+  \draw ($(L)!0.46!(T)!0.22cm!90:(T)$) -- ($(L)!0.46!(T)!0.22cm!-90:(T)$);
+  \draw ($(L)!0.54!(T)!0.22cm!90:(T)$) -- ($(L)!0.54!(T)!0.22cm!-90:(T)$);
+
+  % Top-right edge with inductor
+  \draw (T) -- ($(T)!0.32!(R)$);
+  \draw[inductor_coil] ($(T)!0.32!(R)$) -- ($(T)!0.68!(R)$);
+  \draw ($(T)!0.68!(R)$) -- (R);
+
+  % Top-center vertical edge with resistor
+  \draw (T) -- (2.6,3.50);
+  \draw (2.48,2.85) rectangle (2.72,3.50);
+  \draw (2.6,2.85) -- (C);
+
+  % Left-center edge with inductor
+  \draw (L) -- ($(L)!0.28!(C)$);
+  \draw[inductor_coil] ($(L)!0.28!(C)$) -- ($(L)!0.72!(C)$);
+  \draw ($(L)!0.72!(C)$) -- (C);
+
+  % Right-center edge with capacitor
+  \draw (C) -- ($(C)!0.46!(R)$);
+  \draw ($(C)!0.54!(R)$) -- (R);
+  \draw ($(C)!0.46!(R)!0.22cm!90:(R)$) -- ($(C)!0.46!(R)!0.22cm!-90:(R)$);
+  \draw ($(C)!0.54!(R)!0.22cm!90:(R)$) -- ($(C)!0.54!(R)!0.22cm!-90:(R)$);
+
+  % Curved bottom edge L-R with resistor
+  \draw (L) .. controls (1.2,1.20) and (1.9,1.15) .. (2.25,1.15);
+  \draw (2.25,1.05) rectangle (2.95,1.25);
+  \draw (2.95,1.15) .. controls (3.3,1.15) and (4.0,1.20) .. (R);
+
+  % Outer bottom loop with AC source e
+  \draw (L) -- (0,0) -- (2.3,0);
+  \draw (2.9,0) -- (5.2,0) -- (R);
+  \draw (2.6,0) circle (0.3);
+  \draw (2.44,0) sin (2.52,0.08) cos (2.6,0) sin (2.68,-0.08) cos (2.76,0);
+  \node at (2.12,-0.25) {$-$};
+  \node at (3.08,-0.25) {$+$};
+  \node at (2.6,-0.52) {$e$};
+
+  % Mesh current arrows
+  \draw[->, >=Latex, thin] (1.85,2.68) ++(110:0.30 and 0.25) arc (110:370:0.30 and 0.25);
+  \node at (1.85,2.68) {$\dot{I}_2$};
+
+  \draw[->, >=Latex, thin] (3.35,2.68) ++(110:0.30 and 0.25) arc (110:370:0.30 and 0.25);
+  \node at (3.35,2.68) {$\dot{I}_3$};
+
+  \draw[->, >=Latex, thin] (2.6,1.66) ++(60:0.50 and 0.22) arc (60:330:0.50 and 0.22);
+  \node at (2.6,1.66) {$\dot{I}_1$};
+
+  \draw[->, >=Latex, thin] (2.6,0.58) ++(70:0.65 and 0.22) arc (70:350:0.65 and 0.22);
+  \node at (2.6,0.58) {$\dot{I}_4$};
+\end{tikzpicture}

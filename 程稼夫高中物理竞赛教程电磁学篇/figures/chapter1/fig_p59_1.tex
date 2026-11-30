@@ -1,0 +1,55 @@
+% fig_p59_1.tex
+\begin{tikzpicture}[scale=1.0]
+  \coordinate (O) at (0,0);
+  \def\ra{0.55}
+  \def\rb{0.95}
+  \def\rc{1.35}
+  \def\rd{1.75}
+
+  % Shading
+  \fill[gray!15] (O) circle (\ra);
+  \fill[gray!15, even odd rule] (O) circle (\rc) (O) circle (\rb);
+
+  \draw[thick] (O) circle (\ra);
+  \draw[thick] (O) circle (\rb);
+  \draw[thick] (O) circle (\rc);
+  \draw[thick] (O) circle (\rd);
+
+  \fill (O) circle (1.4pt);
+  \fill (0,\rd) circle (1.6pt);
+  \fill (0,-\ra) circle (1.6pt);
+
+  \node[font=\footnotesize] at (0.26,-0.16) {$+Q$};
+  \node[above right=1pt] at (45:\rd) {$-Q$};
+
+  % External circuit on left
+  \draw[thick] (0,\rd) -- (0,2.35) -- (-1.05,2.35);
+  \draw[thick] (-1.05,2.1) -- (-1.05,2.6);
+  \draw[thick] (-1.22,2.1) -- (-1.22,2.6);
+  \node[below=2pt] at (-1.13,2.1) {$C_0$};
+
+  \draw[thick] (-1.22,2.35) -- (-2.2,2.35) -- (-2.2,0.12);
+  % Battery V (- top, + bottom)
+  \draw[very thick] (-2.35,0.12) -- (-2.05,0.12);
+  \draw[thick] (-2.5,-0.02) -- (-1.9,-0.02);
+  \node[left=2pt] at (-2.35,0.05) {$V$};
+  \node[right=2pt] at (-2.05,0.22) {$-$};
+  \node[right=2pt] at (-2.05,-0.18) {$+$};
+
+  \draw[thick] (-2.2,-0.02) -- (-2.2,-2.25) -- (0,-2.25) -- (0,-1.83);
+  % Hop over outer shell
+  \draw[thick] (0,-1.83) arc (-90:-270:0.08);
+  \draw[dashed, thick] (0,-1.67) -- (0,-\ra);
+
+  % Radius arrows R1, R2, R3, R4
+  \draw (0,-\ra) -- (0,-2.65);
+  \draw (\ra,0) -- (\ra,-2.65);
+  \draw (\rb,0) -- (\rb,-2.4);
+  \draw (\rc,0) -- (\rc,-2.15);
+  \draw (\rd,0) -- (\rd,-1.9);
+
+  \draw[->, >=Latex] (0,-2.5) -- (\ra,-2.5) node[midway, fill=white, inner sep=1pt, font=\footnotesize] {$R_1$};
+  \draw[->, >=Latex] (0,-2.25) -- (\rb,-2.25) node[pos=0.68, fill=white, inner sep=1pt, font=\footnotesize] {$R_2$};
+  \draw[->, >=Latex] (0,-2.0) -- (\rc,-2.0) node[pos=0.78, fill=white, inner sep=1pt, font=\footnotesize] {$R_3$};
+  \draw[->, >=Latex] (0,-1.75) -- (\rd,-1.75) node[pos=0.84, fill=white, inner sep=1pt, font=\footnotesize] {$R_4$};
+\end{tikzpicture}

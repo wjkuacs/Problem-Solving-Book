@@ -1,0 +1,38 @@
+% Figure 2-h40
+\begin{tikzpicture}[scale=0.88]
+  % Nodes along main horizontal line: A(0) -> 1(0.55) -> 2(1.95) -> 3(3.35) ... n-2(5.2) -> n-1(6.6) -> n(8.0) -> B(8.55)
+  \draw[thick] (0, 1.2) -- (3.8, 1.2);
+  \draw[thick, dash dot] (3.8, 1.2) -- (4.75, 1.2);
+  \draw[thick] (4.75, 1.2) -- (8.55, 1.2);
+  \node[dot_node] at (0, 1.2) {}; \node[left=2pt] at (0, 1.2) {$A$};
+  \node[dot_node] at (8.55, 1.2) {}; \node[right=2pt] at (8.55, 1.2) {$B$};
+  % Horizontal 1 Ohm resistors
+  \foreach \x/\lbl in {1.25/1\,\Omega, 2.65/1\,\Omega, 5.9/1\,\Omega, 7.3/1\,\Omega} {
+    \node[resistor_box, minimum width=5.5mm] at (\x, 1.2) {};
+    \node[below=3pt] at (\x, 1.04) {\scriptsize $\lbl$};
+  }
+  % Vertical 2 Ohm branches up to V1..Vn
+  \foreach \x/\idx in {0.55/1, 1.95/2, 3.35/3, 5.2/n-2, 6.6/n-1, 8.0/n} {
+    \draw[thick] (\x, 1.2) -- (\x, 2.5);
+    \node[dot_node] at (\x, 1.2) {};
+    \node[below=3pt] at (\x, 1.15) {\scriptsize $\idx$};
+    \node[resistor_box, rotate=90, minimum width=5.5mm] at (\x, 1.85) {};
+    \node[left=3pt] at (\x, 1.85) {\small $2\,\Omega$};
+    \node[dot_node] at (\x, 2.5) {};
+    \node[above=2pt] at (\x, 2.5) {$V_{\idx}$};
+  }
+  % Left & right ground resistors 2 Ohm
+  \draw[thick] (0, 1.2) -- (0, 0.1);
+  \node[resistor_box, rotate=90, minimum width=5.5mm] at (0, 0.65) {};
+  \node[left=3pt] at (0, 0.65) {\small $2\,\Omega$};
+  \draw[thick] (-0.22, 0.1) -- (0.22, 0.1);
+  \draw[thick] (-0.14, 0.0) -- (0.14, 0.0);
+  \draw[thick] (-0.06, -0.1) -- (0.06, -0.1);
+
+  \draw[thick] (8.55, 1.2) -- (8.55, 0.1);
+  \node[resistor_box, rotate=90, minimum width=5.5mm] at (8.55, 0.65) {};
+  \node[right=3pt] at (8.55, 0.65) {\small $2\,\Omega$};
+  \draw[thick] (8.33, 0.1) -- (8.77, 0.1);
+  \draw[thick] (8.41, 0.0) -- (8.69, 0.0);
+  \draw[thick] (8.49, -0.1) -- (8.61, -0.1);
+\end{tikzpicture}

@@ -1,0 +1,76 @@
+% Figure 2-h28
+\begin{tikzpicture}[scale=0.82]
+  % (a) Black box
+  \begin{scope}[shift={(-4.6, 2.8)}]
+    \draw[thick] (0,0) rectangle (1.6, 1.4);
+    \draw[thick] (-0.5, 1.1) -- (0, 1.1);
+    \draw[thick] (-0.5, 0.3) -- (0, 0.3);
+    \draw[thick] (1.6, 1.1) -- (2.1, 1.1);
+    \draw[thick] (1.6, 0.3) -- (2.1, 0.3);
+    \node[dot_node] at (-0.5, 1.1) {}; \node[left=2pt] at (-0.5, 1.1) {$1$};
+    \node[dot_node] at (-0.5, 0.3) {}; \node[left=2pt] at (-0.5, 0.3) {$1'$};
+    \node[dot_node] at (2.1, 1.1) {}; \node[right=2pt] at (2.1, 1.1) {$2$};
+    \node[dot_node] at (2.1, 0.3) {}; \node[right=2pt] at (2.1, 0.3) {$2'$};
+    \node[below] at (0.8, -0.2) {(a)};
+  \end{scope}
+
+  % (b) 2-2' shorted, U1 at 1-1'
+  \begin{scope}[shift={(0, 2.8)}]
+    \draw[thick] (0,0) rectangle (1.6, 1.4);
+    \draw[thick] (-0.5, 1.1) -- (0, 1.1);
+    \draw[thick] (-0.5, 0.3) -- (0, 0.3);
+    \draw[thick] (1.6, 1.1) -- (2.1, 1.1) -- (2.1, 0.3) -- (1.6, 0.3);
+    \draw[thick, ->] (-0.4, 1.1) -- (-0.15, 1.1);
+    \node[above=2pt] at (-0.28, 1.1) {$I_1$};
+    \draw[thick, ->] (1.7, 1.1) -- (1.95, 1.1);
+    \node[above=2pt] at (1.85, 1.1) {$I_2$};
+    \node[dot_node] at (-0.5, 1.1) {}; \node[left=2pt] at (-0.5, 1.1) {$1$};
+    \node[dot_node] at (-0.5, 0.3) {}; \node[left=2pt] at (-0.5, 0.3) {$1'$};
+    \node[dot_node] at (2.1, 1.1) {}; \node[right=2pt] at (2.1, 1.1) {$2$};
+    \node[dot_node] at (2.1, 0.3) {}; \node[right=2pt] at (2.1, 0.3) {$2'$};
+    \node at (-0.5, 0.9) {\small $+$};
+    \node at (-0.5, 0.7) {$U_1$};
+    \node at (-0.5, 0.5) {\small $-$};
+    \node[below] at (0.8, -0.2) {(b)};
+  \end{scope}
+
+  % (c) 1-1' shorted, U2 at 2-2'
+  \begin{scope}[shift={(-4.6, 0)}]
+    \draw[thick] (0,0) rectangle (1.6, 1.4);
+    \draw[thick] (0, 1.1) -- (-0.5, 1.1) -- (-0.5, 0.3) -- (0, 0.3);
+    \draw[thick] (1.6, 1.1) -- (2.1, 1.1);
+    \draw[thick] (1.6, 0.3) -- (2.1, 0.3);
+    \draw[thick, ->] (-0.1, 1.1) -- (-0.35, 1.1);
+    \node[above=2pt] at (-0.25, 1.1) {$I_1'$};
+    \draw[thick, ->] (2.0, 1.1) -- (1.75, 1.1);
+    \node[above=2pt] at (1.85, 1.1) {$I_2'$};
+    \node[dot_node] at (-0.5, 1.1) {}; \node[left=2pt] at (-0.5, 1.1) {$1$};
+    \node[dot_node] at (-0.5, 0.3) {}; \node[left=2pt] at (-0.5, 0.3) {$1'$};
+    \node[dot_node] at (2.1, 1.1) {}; \node[right=2pt] at (2.1, 1.1) {$2$};
+    \node[dot_node] at (2.1, 0.3) {}; \node[right=2pt] at (2.1, 0.3) {$2'$};
+    \node at (2.1, 0.9) {\small $+$};
+    \node at (2.1, 0.7) {$U_2$};
+    \node at (2.1, 0.5) {\small $-$};
+    \node[below] at (0.8, -0.2) {(c)};
+  \end{scope}
+
+  % (d) Source at 1-1', RL at 2-2'
+  \begin{scope}[shift={(0, 0)}]
+    \draw[thick] (0,0) rectangle (1.6, 1.4);
+    \draw[thick] (-0.8, 1.1) -- (0, 1.1);
+    \draw[thick] (-0.8, 0.3) -- (0, 0.3);
+    \draw[thick] (-0.8, 1.1) -- (-0.8, 0.78);
+    \draw[thick] (-1.02, 0.78) -- (-0.58, 0.78);
+    \draw[very thick] (-0.91, 0.65) -- (-0.69, 0.65);
+    \draw[thick] (-0.8, 0.65) -- (-0.8, 0.3);
+    \node[left=4pt] at (-0.8, 0.7) {$\mathcal{E},r$};
+    \draw[thick] (1.6, 1.1) -- (2.3, 1.1) -- (2.3, 0.3) -- (1.6, 0.3);
+    \node[resistor_box, rotate=90, minimum width=6mm] (RL) at (2.3, 0.7) {};
+    \node[right=2pt] at (RL.south) {$R_L$};
+    \node[dot_node] at (-0.4, 1.1) {}; \node[above=1pt] at (-0.4, 1.1) {$1$};
+    \node[dot_node] at (-0.4, 0.3) {}; \node[below=1pt] at (-0.4, 0.3) {$1'$};
+    \node[dot_node] at (1.9, 1.1) {}; \node[above=1pt] at (1.9, 1.1) {$2$};
+    \node[dot_node] at (1.9, 0.3) {}; \node[below=1pt] at (1.9, 0.3) {$2'$};
+    \node[below] at (0.8, -0.2) {(d)};
+  \end{scope}
+\end{tikzpicture}

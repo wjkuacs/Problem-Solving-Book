@@ -1,0 +1,26 @@
+% ch3_e11_1
+\begin{tikzpicture}[scale=0.95]
+  % Outer hatched region outside radius b
+  \fill[wall, even odd rule] (-2.2, -2.2) rectangle (2.2, 2.2) (0, 0) circle[radius=1.55];
+  \draw[thick] (0, 0) circle[radius=1.55];
+
+  % Inner conductor circle radius a with hatching
+  \fill[pattern=north west lines, pattern color=gray!70] (0, 0) circle[radius=0.52];
+  \draw[thick] (0, 0) circle[radius=0.52];
+
+  % B field dot out of page
+  \draw[thick] (0, 1.05) circle[radius=0.14];
+  \fill (0, 1.05) circle[radius=0.04];
+  \node[right] at (0.16, 1.05) {$\boldsymbol{B}$};
+
+  % Radii a and b
+  \draw[->, thick] (0, 0) -- (150:0.52) node[above left] {$a$};
+  \draw[->, thick] (0, 0) -- (225:1.55) node[below left] {$b$};
+
+  % Dashed critical orbit circle of radius R
+  \draw[dashed, thick] (0.92, 0) circle[radius=0.63];
+  \draw[thick] (0, 0) -- (0.92, 0);
+  \draw[dashed, thick] (0.92, 0) -- (1.55, 0);
+  \draw[thick] (0, 0) -- (45:0.75) -- (0.92, 0);
+  \node[above] at (0.92, 0.65) {$R$};
+\end{tikzpicture}

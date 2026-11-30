@@ -1,0 +1,23 @@
+% 1-例12(a): 浮于液体上的导电球
+\begin{tikzpicture}[scale=1.0]
+  % Liquid surface
+  \draw[thick] (-2.2, -0.6) -- (2.2, -0.6);
+
+  % Liquid dashed lines
+  \draw[thin] (-1.8, -0.85) -- (-0.8, -0.85);
+  \draw[thin] (-0.5, -0.85) -- (0.6, -0.85);
+  \draw[thin] (0.9, -0.85) -- (1.9, -0.85);
+  \draw[thin] (-1.5, -1.15) -- (0.1, -1.15);
+  \draw[thin] (0.4, -1.15) -- (1.7, -1.15) node[right=2pt] {$\varepsilon$};
+  \draw[thin] (-1.7, -1.45) -- (-0.4, -1.45);
+  \draw[thin] (-0.1, -1.45) -- (1.5, -1.45);
+  \draw[thin] (-1.1, -1.75) -- (1.1, -1.75);
+
+  % Sphere
+  \draw[thick] (0, 0) circle (1.45);
+  \node[below right=1pt] at (0, 0) {$O$};
+
+  % z axis and radius R
+  \draw[->, >=Latex, thick] (0, 0) -- (0, 2.0) node[right] {$z$};
+  \draw[->, >=Latex, thick] (0, 0) -- (145:1.45) node[midway, below left=2pt] {$R$};
+\end{tikzpicture}

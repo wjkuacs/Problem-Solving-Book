@@ -1,0 +1,28 @@
+% Figure 2-h27
+\begin{tikzpicture}[scale=0.95]
+  % Top wire with R1 and R2
+  \node[dot_node] (n1) at (0, 1.6) {};
+  \node[left=3pt] at (n1) {$1$};
+  \node[dot_node] (n2) at (3.6, 1.6) {};
+  \node[right=3pt] at (n2) {$2$};
+  \draw[thick] (n1) -- (n2);
+  \node[resistor_box] (R1) at (0.9, 1.6) {};
+  \node[above=3pt] at (R1.north) {$R_1$};
+  \node[resistor_box] (R2) at (2.7, 1.6) {};
+  \node[above=3pt] at (R2.north) {$R_2$};
+  % Junction A
+  \node[dot_node] (A) at (1.8, 1.6) {};
+  \node[above=3pt] at (A) {$A$};
+  % Vertical R3
+  \draw[thick] (1.8, 1.6) -- (1.8, 0);
+  \node[resistor_box, rotate=90] (R3) at (1.8, 0.8) {};
+  \node[right=3pt] at (R3.south) {$R_3$};
+  % Bottom wire 1' to 2'
+  \node[dot_node] (n1p) at (0, 0) {};
+  \node[left=3pt] at (n1p) {$1'$};
+  \node[dot_node] (n2p) at (3.6, 0) {};
+  \node[right=3pt] at (n2p) {$2'$};
+  \draw[thick] (n1p) -- (n2p);
+  \node[dot_node] (B) at (1.8, 0) {};
+  \node[below=3pt] at (B) {$B$};
+\end{tikzpicture}

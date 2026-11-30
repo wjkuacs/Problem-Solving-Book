@@ -1,0 +1,33 @@
+% Figure 2-h30
+\begin{tikzpicture}[scale=0.95]
+  \coordinate (T) at (1.5, 3.0);
+  \coordinate (L) at (0, 0.8);
+  \coordinate (R) at (3.2, 2.2);
+  \coordinate (B) at (2.7, 0.6);
+  % Edges
+  \draw[thick] (T) -- (L);
+  \draw[thick] (T) -- (B);
+  \draw[thick] (T) -- (R);
+  \draw[thick] (L) -- (B);
+  \draw[thick] (R) -- (B);
+  % L to R with bridge hop over T-B
+  \path[name path=LR] (L) -- (R);
+  \path[name path=TB] (T) -- (B);
+  \path[name intersections={of=LR and TB, by=X}];
+  \draw[thick] (L) -- ($(X)!0.18cm!(L)$) arc[start angle=200, end angle=20, radius=0.18cm] -- (R);
+  % Voltmeters 1..6
+  \node[draw, circle, fill=white, minimum size=5.5mm, inner sep=0pt, thick] at ($(T)!0.5!(L)$) {\small 1};
+  \node[draw, circle, fill=white, minimum size=5.5mm, inner sep=0pt, thick] at ($(T)!0.38!(B)$) {\small 2};
+  \node[draw, circle, fill=white, minimum size=5.5mm, inner sep=0pt, thick] at ($(T)!0.5!(R)$) {\small 3};
+  \node[draw, circle, fill=white, minimum size=5.5mm, inner sep=0pt, thick] at ($(L)!0.42!(R)$) {\small 4};
+  \node[draw, circle, fill=white, minimum size=5.5mm, inner sep=0pt, thick] at ($(L)!0.5!(B)$) {\small 5};
+  \node[draw, circle, fill=white, minimum size=5.5mm, inner sep=0pt, thick] at ($(R)!0.5!(B)$) {\small 6};
+  % Leads down to U
+  \draw[thick] (L) -- (0, 0);
+  \draw[thick] (B) -- (2.7, 0);
+  \node[dot_node] at (0, 0) {};
+  \node[dot_node] at (2.7, 0) {};
+  \draw[thick, ->] (1.0, 0) -- (0.1, 0);
+  \draw[thick, ->] (1.7, 0) -- (2.6, 0);
+  \node at (1.35, 0) {$U$};
+\end{tikzpicture}

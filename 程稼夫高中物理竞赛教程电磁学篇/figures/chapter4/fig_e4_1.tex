@@ -1,0 +1,27 @@
+% ch4_e4_1: Equilateral triangle ABC rotating about AB in uniform B
+\begin{tikzpicture}[scale=0.95]
+  % Magnetic field into page
+  \foreach \x in {-0.8, 0.8, 2.2} {
+    \foreach \y in {-0.6, 0.8, 2.2} {
+      \node[teal!75!black] at (\x, \y) {$\times$};
+    }
+  }
+  \node[teal!75!black] at (1.5, 2.35) {$\boldsymbol{B}$};
+
+  % Equilateral triangle ABC
+  \coordinate (A) at (0, 1.7);
+  \coordinate (B) at (0, -0.1);
+  \coordinate (C) at (1.56, 0.8);
+
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+
+  % Rotation axis along AB
+  \draw[dashed, thick] (0, -0.7) -- (0, 2.65);
+  \draw[->, >=Latex] (-0.22, 2.35) arc[start angle=160, end angle=380, x radius=0.22, y radius=0.09];
+  \node[right=2pt] at (0.22, 2.45) {$\omega$};
+
+  % Labels
+  \node[left=2pt] at (A) {$A$};
+  \node[left=2pt] at (B) {$B$};
+  \node[right=2pt] at (C) {$C$};
+\end{tikzpicture}

@@ -1,0 +1,23 @@
+% Figure 2-h34
+\begin{tikzpicture}[scale=0.95]
+  % Left & bottom rails
+  \draw[thick] (0, 0) -- (0, 2.4) -- (3.2, 2.4) -- (3.2, 0);
+  \node[resistor_box] (Rbox) at (0.8, 2.4) {};
+  \node[below=3pt] at (Rbox.south) {$R$};
+  % Ammeter branch
+  \node[draw, circle, fill=white, minimum size=6.5mm, inner sep=0pt, thick] at (2.4, 2.4) {A};
+  % Shunt r
+  \draw[thick] (1.6, 2.4) -- (1.6, 1.3) -- (3.2, 1.3);
+  \node[resistor_box] (rbox) at (2.4, 1.3) {};
+  \node[above=3pt] at (rbox.north) {$r$};
+  % Bottom: switch K and battery
+  \draw[thick] (0, 0) -- (0.6, 0);
+  \node[dot_node] (ka) at (0.6, 0) {};
+  \node[dot_node] (kb) at (1.3, 0) {};
+  \draw[thick] (ka) -- (1.25, 0.28);
+  \node[above=6pt] at (0.95, 0.05) {$K$};
+  \draw[thick] (kb) -- (2.2, 0);
+  \draw[thick] (2.2, -0.28) -- (2.2, 0.28);
+  \draw[very thick] (2.35, -0.14) -- (2.35, 0.14);
+  \draw[thick] (2.35, 0) -- (3.2, 0);
+\end{tikzpicture}

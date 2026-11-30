@@ -1,0 +1,34 @@
+% ch4_p6_1: Sliding rod on inclined parallel rails in perpendicular B
+\begin{tikzpicture}[scale=0.95]
+  % Inclined rails
+  \coordinate (a) at (0, 1.5);
+  \coordinate (b) at (1.5, 2.4);
+  \coordinate (a_end) at (3.2, -0.4);
+  \coordinate (b_end) at (4.7, 0.5);
+
+  \draw[thick] (a) -- (a_end);
+  \draw[thick] (b) -- (b_end);
+  % Top wire with resistor R
+  \draw[thick] (a) -- (b);
+  \node[resistor_box, rotate=31, label=above left:$R$] at ($(a)!0.5!(b)$) {};
+
+  \node[below left] at (a) {$a$};
+  \node[above] at (b) {$b$};
+
+  % Rod of mass m
+  \coordinate (r1) at ($(a)!0.65!(a_end)$);
+  \coordinate (r2) at ($(b)!0.65!(b_end)$);
+  \draw[thick, double, double distance=2pt] ($(r1)!-0.18!(r2)$) -- ($(r2)!-0.18!(r1)$);
+  \node[above left=2pt] at ($(r1)!0.5!(r2)$) {$m$};
+
+  % Sliding direction arrow
+  \draw[vec] ($(r1)!0.5!(r2)+(0.3,-0.18)$) -- ++(-31:0.75);
+
+  % Magnetic field B perpendicular to plane
+  \draw[bfield] (1.8, 1.2) -- ++(59:1.4) node[above right] {$\boldsymbol{B}$};
+
+  % Angle alpha
+  \draw[dashed] (a_end) ++(-1.5, 0) -- (a_end);
+  \draw (a_end) ++(-0.7, 0) arc[start angle=180, end angle=149, radius=0.7];
+  \node at ($(a_end)+(-0.95, 0.22)$) {$\alpha$};
+\end{tikzpicture}

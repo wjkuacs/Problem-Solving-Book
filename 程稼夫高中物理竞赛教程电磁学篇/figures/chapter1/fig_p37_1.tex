@@ -1,0 +1,49 @@
+% fig_p37_1.tex
+\begin{tikzpicture}[scale=1.0]
+  \def\R{1.45}
+  \coordinate (O) at (0,0);
+  \coordinate (qp) at (0.62,0);
+  \coordinate (P) at (48:\R);
+  \coordinate (D) at (0.97,0);
+  \coordinate (A) at (2.6,0);
+
+  \draw[thick] (O) circle (\R);
+
+  % Grounding
+  \draw (205:\R) to[bend right=15] (-1.55,-0.95);
+  \draw (-1.8,-0.95) -- (-1.3,-0.95);
+  \draw (-1.7,-1.05) -- (-1.4,-1.05);
+  \draw (-1.62,-1.15) -- (-1.48,-1.15);
+
+  \draw[dashed, thick] (O) -- (A);
+  \draw[dashed, thick] (P) -- (D);
+  \draw[thick] (O) -- (P) node[midway, above left=-1pt] {$R$};
+  \draw[thick] (qp) -- (P);
+  \draw[thick] (A) -- (P) node[midway, above right=-1pt] {$r_2$};
+
+  \fill (O) circle (1.5pt) node[left=1pt] {$O$};
+  \fill (A) circle (1.5pt) node[below=2pt] {$A$};
+  \node[right=2pt] at (A) {$q$};
+  \node[above=2pt] at (P) {$P$};
+  \node[below=2pt] at (D) {$D$};
+  \node[below=2pt] at (0.45,-0.1) {$q'$};
+
+  % Angles
+  \pic[draw, angle radius=4mm, "$\theta$", angle eccentricity=1.45] {angle = A--O--P};
+  \pic[draw, angle radius=3.0mm] {angle = A--qp--P};
+  \node at (0.83,0.16) {$\psi$};
+  \pic[draw, angle radius=5mm, "$\varphi$", angle eccentricity=1.45] {angle = P--A--O};
+
+  % Pointer for r1
+  \draw[<-, >=Latex, thin] ($ (qp)!0.48!(P) $) -- ++(0.35,-0.35) -- ++(-0.1,-0.1) -- ++(0.45,-0.5) node[below] {$r_1$};
+
+  % Dimensions x and d
+  \draw (0,-0.45) -- (0,-2.1);
+  \draw (0.62,-0.45) -- (0.62,-1.1);
+  \draw[->, >=Latex] (-0.35,-0.85) -- (0,-0.85);
+  \draw[->, >=Latex] (0.97,-0.85) -- (0.62,-0.85);
+  \node at (0.31,-0.85) {$x$};
+
+  \draw (2.6,-0.45) -- (2.6,-2.1);
+  \draw[<->, >=Latex] (0,-1.85) -- (2.6,-1.85) node[midway, fill=white, inner sep=2pt] {$d$};
+\end{tikzpicture}

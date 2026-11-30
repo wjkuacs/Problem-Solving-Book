@@ -1,0 +1,16 @@
+% 1-习28: 同心导电薄球壳及 U-r 坐标示意图
+\begin{tikzpicture}[scale=1.0]
+  % Left: concentric shells
+  \draw[thick] (0, 0) circle (0.75);
+  \draw[thick] (0, 0) circle (1.45);
+  \draw[->, >=Latex, thick] (0, 0) -- (140:0.75) node[midway, above right=-2pt] {$a$};
+  \draw[->, >=Latex, thick] (0, 0) -- (215:1.45) node[midway, above left=-1pt] {$b$};
+
+  % Right: U-r axes
+  \begin{scope}[shift={(2.7, -0.5)}]
+    \draw[->, >=Latex, thick] (0, 0) -- (2.2, 0) node[right] {$r$};
+    \draw[->, >=Latex, thick] (0, 0) -- (0, 1.5) node[left] {$U$};
+    \fill (0.65, 0) circle (1.3pt) node[below=2pt] {$a$};
+    \fill (1.45, 0) circle (1.3pt) node[below=2pt] {$b$};
+  \end{scope}
+\end{tikzpicture}

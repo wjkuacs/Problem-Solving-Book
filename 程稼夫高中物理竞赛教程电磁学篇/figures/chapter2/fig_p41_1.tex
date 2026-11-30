@@ -1,0 +1,43 @@
+% fig_p41_1.tex (2-练41(c))
+\begin{tikzpicture}[scale=0.95]
+  % Left terminal A and right terminal B
+  \coordinate (A) at (0, 1.5);
+  \coordinate (B) at (5.0, 1.5);
+  \node[dot_node] at (A) {}; \node[left] at (A) {$A$};
+  \node[dot_node] at (B) {}; \node[right] at (B) {$B$};
+
+  \draw[thick] (A) -- (0.7, 1.5);
+  \draw[thick] (4.3, 1.5) -- (B);
+
+  % Vertical busbars
+  \draw[thick] (0.7, 0.6) -- (0.7, 2.4);
+  \draw[thick] (1.8, 0.0) -- (1.8, 3.0);
+  \draw[thick] (3.2, 0.0) -- (3.2, 3.0);
+  \draw[thick] (4.3, 0.6) -- (4.3, 2.4);
+
+  % Three r1 on left
+  \foreach \y in {0.6, 1.5, 2.4} {
+    \draw[thick] (0.7, \y) -- (1.8, \y);
+    \draw[thick, fill=white] (1.0, \y-0.12) rectangle (1.5, \y+0.12);
+    \node[above] at (1.25, \y+0.12) {$r_1$};
+  }
+
+  % Three r2 on right
+  \foreach \y in {0.6, 1.5, 2.4} {
+    \draw[thick] (3.2, \y) -- (4.3, \y);
+    \draw[thick, fill=white] (3.5, \y-0.12) rectangle (4.0, \y+0.12);
+    \node[above] at (3.75, \y+0.12) {$r_2$};
+  }
+
+  % Three r3 (top) and three r4 (bottom) in middle
+  \foreach \y in {1.8, 2.4, 3.0} {
+    \draw[thick] (1.8, \y) -- (3.2, \y);
+    \draw[thick, fill=white] (2.25, \y-0.12) rectangle (2.75, \y+0.12);
+    \node[above] at (2.5, \y+0.12) {$r_3$};
+  }
+  \foreach \y in {0.0, 0.6, 1.2} {
+    \draw[thick] (1.8, \y) -- (3.2, \y);
+    \draw[thick, fill=white] (2.25, \y-0.12) rectangle (2.75, \y+0.12);
+    \node[below] at (2.5, \y-0.12) {$r_4$};
+  }
+\end{tikzpicture}

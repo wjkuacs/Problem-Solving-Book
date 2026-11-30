@@ -1,0 +1,25 @@
+% Figure 2-h20
+\begin{tikzpicture}[scale=0.95]
+  % Top branch: battery1 (E1, r1) and battery2 (E2, r2)
+  \draw[thick] (0, 2.2) -- (0.85, 2.2);
+  \draw[thick] (0.85, 1.92) -- (0.85, 2.48);
+  \draw[very thick] (1.0, 2.06) -- (1.0, 2.34);
+  \node[above left=2pt] at (0.85, 2.35) {$\mathcal{E}_1$};
+  \node[above right=2pt] at (1.0, 2.35) {$r_1$};
+  \draw[thick] (1.0, 2.2) -- (2.5, 2.2);
+  \draw[very thick] (2.5, 2.06) -- (2.5, 2.34);
+  \draw[thick] (2.65, 1.92) -- (2.65, 2.48);
+  \node[above left=2pt] at (2.5, 2.35) {$\mathcal{E}_2$};
+  \node[above right=2pt] at (2.65, 2.35) {$r_2$};
+  \draw[thick] (2.65, 2.2) -- (3.6, 2.2);
+  % Middle branch: R1
+  \draw[thick] (0, 1.1) -- (0.5, 1.1);
+  \node[resistor_box] (R1) at (1.0, 1.1) {};
+  \node[below=3pt] at (R1.south) {$R_1$};
+  \draw[thick] (1.4, 1.1) -- (1.85, 1.1) -- (1.85, 2.2);
+  % Bottom branch: R2
+  \draw[thick] (0, 2.2) -- (0, 0) -- (1.35, 0);
+  \node[resistor_box] (R2) at (1.85, 0) {};
+  \node[below=3pt] at (R2.south) {$R_2$};
+  \draw[thick] (2.3, 0) -- (3.6, 0) -- (3.6, 2.2);
+\end{tikzpicture}

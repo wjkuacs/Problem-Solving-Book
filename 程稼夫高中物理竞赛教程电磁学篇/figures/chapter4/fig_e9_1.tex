@@ -1,0 +1,52 @@
+% 4-例9
+\begin{tikzpicture}[scale=0.95]
+  % Axes
+  \draw[axis] (-4.5,0) -- (2.5,0) node[below] {$x$};
+  \draw[axis] (0,-0.3) -- (0,2.6) node[above] {$y$};
+  \node[below right] at (0,0) {$O$};
+
+  % Square ladder network P Q Q_n P_n
+  \def\s{0.9}
+  \def\ybot{0.6}
+  \def\ytop{1.5}
+  % Left part: P_n, P_{n-1}
+  \draw[thick] (-3.8,\ybot) -- (-2.4,\ybot);
+  \draw[thick] (-3.8,\ytop) -- (-2.4,\ytop);
+  \draw[thick, dashed] (-2.4,\ybot) -- (-1.6,\ybot);
+  \draw[thick, dashed] (-2.4,\ytop) -- (-1.6,\ytop);
+  \draw[thick] (-1.6,\ybot) -- (1.4,\ybot);
+  \draw[thick] (-1.6,\ytop) -- (1.4,\ytop);
+
+  % Vertical bars
+  \draw[thick] (-3.8,\ybot) -- (-3.8,\ytop);
+  \draw[thick] (-2.9,\ybot) -- (-2.9,\ytop);
+  \draw[thick] (-1.4,\ybot) -- (-1.4,\ytop);
+  \draw[thick] (-0.5,\ybot) -- (-0.5,\ytop);
+  \draw[thick] (0.5,\ybot) -- (0.5,\ytop);
+  \draw[thick] (1.4,\ybot) -- (1.4,\ytop);
+
+  % Labels
+  \node[below] at (-3.8,\ybot) {$P_n$};
+  \node[above] at (-3.8,\ytop) {$Q_n$};
+  \node[below] at (-2.9,\ybot) {$P_{n-1}$};
+  \node[above] at (-2.9,\ytop) {$Q_{n-1}$};
+  \node[below] at (-1.4,\ybot) {$P_3$};
+  \node[above] at (-1.4,\ytop) {$Q_3$};
+  \node[below] at (-0.5,\ybot) {$P_2$};
+  \node[above] at (-0.5,\ytop) {$Q_2$};
+  \node[below right] at (0.5,\ybot) {$P_1$};
+  \node[above right] at (0.5,\ytop) {$Q_1$};
+  \node[below] at (1.4,\ybot) {$P$};
+  \node[above] at (1.4,\ytop) {$Q$};
+
+  % Velocity v
+  \draw[vec] (1.6,1.05) -- (2.3,1.05) node[above] {$v$};
+
+  % Magnetic field for x > 0
+  \foreach \x in {0.95, 1.9, 2.45} {
+    \foreach \y in {0.25, 1.05, 1.85, 2.45} {
+      \node[teal!75!black, scale=0.85] at (\x,\y) {$\times$};
+    }
+  }
+  \node[teal!75!black] at (2.2, 2.15) {$\boldsymbol{B}$};
+\end{tikzpicture}

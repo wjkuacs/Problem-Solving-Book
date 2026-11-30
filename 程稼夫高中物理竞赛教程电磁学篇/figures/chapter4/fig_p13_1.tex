@@ -1,0 +1,41 @@
+% ch4_p13_1: Rectangular loop falling into bounded magnetic field
+\begin{tikzpicture}[scale=0.95]
+  % Rectangular loop abcd
+  \draw[thick] (0, 2.2) rectangle (1.8, 3.0);
+  \node[above left=-1pt] at (0, 3.0) {$a$};
+  \node[above right=-1pt] at (1.8, 3.0) {$b$};
+  \node[below right=-1pt] at (1.8, 2.2) {$c$};
+  \node[below left=-1pt] at (0, 2.2) {$d$};
+
+  % Dimension l1
+  \draw[thin] (0, 3.15) -- (0, 3.55);
+  \draw[thin] (1.8, 3.15) -- (1.8, 3.55);
+  \draw[<->, >=Latex] (0, 3.35) -- (1.8, 3.35) node[midway, fill=white, inner sep=1.5pt] {$l_1$};
+
+  % Dimension l2
+  \draw[thin] (1.9, 3.0) -- (2.45, 3.0);
+  \draw[thin] (1.9, 2.2) -- (2.45, 2.2);
+  \draw[<->, >=Latex] (2.25, 2.2) -- (2.25, 3.0) node[midway, right=2pt] {$l_2$};
+
+  % Dimension h
+  \draw[<->, >=Latex] (2.25, 1.1) -- (2.25, 2.2) node[midway, right=2pt] {$h$};
+
+  % Magnetic field region PP' to QQ'
+  \draw[thick] (-0.9, 1.1) -- (2.7, 1.1);
+  \draw[thick] (-0.9, -0.3) -- (2.7, -0.3);
+  \node[above left] at (-0.9, 1.1) {$P$};
+  \node[above right] at (2.7, 1.1) {$P'$};
+  \node[above left] at (-0.9, -0.3) {$Q$};
+  \node[above right] at (2.7, -0.3) {$Q'$};
+
+  % Magnetic field crosses
+  \foreach \x in {-0.2, 0.55, 1.3, 2.05} {
+    \foreach \y in {0.1, 0.7} {
+      \node[teal!75!black] at (\x, \y) {$\times$};
+    }
+  }
+  \node[teal!75!black, fill=white, inner sep=1pt] at (0.9, 0.4) {$\boldsymbol{B}$};
+
+  % Dimension H
+  \draw[<->, >=Latex] (2.15, -0.3) -- (2.15, 1.1) node[midway, right=2pt] {$H$};
+\end{tikzpicture}

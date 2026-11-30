@@ -1,0 +1,28 @@
+% fig_p14_1.tex
+\begin{tikzpicture}[scale=1.0]
+  \coordinate (Q) at (0,2.2);
+  \coordinate (a) at (0,0);
+  \coordinate (b) at (3.2,2.9);
+  \coordinate (q0) at (2.15,1.0);
+  \coordinate (q1) at (2.48,1.52);
+
+  % Curved path from a to b
+  \draw[thick] (a) .. controls (1.2,0.2) and (2.2,0.8) .. (b);
+
+  % Position vectors
+  \draw[->, >=Latex] (Q) -- (a) node[midway, left=2pt] {$r_a$};
+  \draw[->, >=Latex] (Q) -- (b) node[midway, above left] {$r_b$};
+  \draw[->, >=Latex] (Q) -- (q0) node[midway, below left=-1pt] {$r$};
+  \draw[->, >=Latex] (Q) -- (q1) node[midway, above=1pt] {$r+\Delta r$};
+
+  % Force F and displacement Delta l
+  \draw[vec] (q0) -- ($ (Q)!1.42!(q0) $) node[right] {$\pmb{F}$};
+  \draw[->, >=Latex, thick] (q0) -- (q1) node[midway, right=2pt] {$\Delta\pmb{l}$};
+
+  % Charge Q
+  \draw[fill=white, thick] (Q) circle (2pt);
+  \node[above left=1pt] at (Q) {$Q$};
+  \node[below] at (a) {$a$};
+  \node[right=2pt] at (b) {$b$};
+  \node[below=3pt] at (q0) {$q_0$};
+\end{tikzpicture}

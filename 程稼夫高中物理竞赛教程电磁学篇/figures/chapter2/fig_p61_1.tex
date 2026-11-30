@@ -1,0 +1,32 @@
+% fig_p61_1.tex (2-练61)
+\begin{tikzpicture}[scale=1.0]
+  % Top rail: diode pointing right
+  \draw[thick] (0, 0.8) -- (0, 2.2) -- (1.45, 2.2);
+  \draw[thick, fill=gray!70] (1.45, 1.98) -- (1.45, 2.42) -- (1.82, 2.2) -- cycle;
+  \draw[thick] (1.82, 1.98) -- (1.82, 2.42);
+  \draw[thick] (1.82, 2.2) -- (3.6, 2.2) -- (3.6, 1.0);
+
+  % Middle rail: U0, C (10uF), switch K
+  \draw[thick] (0, 0.8) -- (0.7, 0.8);
+  \draw[thick] (0.7, 0.52) -- (0.7, 1.08);
+  \draw[very thick] (0.88, 0.65) -- (0.88, 0.95);
+  \node[above] at (0.79, 1.08) {$U_0$};
+  \draw[thick] (0.88, 0.8) -- (2.22, 0.8);
+  \draw[thick] (2.22, 0.55) -- (2.22, 1.05);
+  \draw[thick] (2.38, 0.55) -- (2.38, 1.05);
+  \node[above] at (2.3, 1.05) {$C$};
+  \node[below] at (2.3, 0.52) {$10\,\mu\mathrm{F}$};
+  \draw[thick] (2.38, 0.8) -- (3.0, 0.8);
+  \node[dot_node] at (3.0, 0.8) {};
+
+  % Switch K between 1 (3.6, 1.0) and 2 (3.6, 0.5)
+  \node[dot_node] at (3.6, 1.0) {}; \node[above right] at (3.6, 1.0) {$1$};
+  \node[dot_node] at (3.6, 0.5) {}; \node[below right] at (3.6, 0.5) {$2$};
+  \draw[thick] (3.0, 0.8) -- (3.72, 0.98);
+  \node[below] at (3.45, 0.68) {$K$};
+
+  % Bottom galvanometer G
+  \draw[thick] (1.5, 0.8) -- (1.5, -0.3) -- (2.25, -0.3);
+  \draw[thick] (2.5, -0.3) circle (0.25); \node at (2.5, -0.3) {$\mathrm{G}$};
+  \draw[thick] (2.75, -0.3) -- (3.6, -0.3) -- (3.6, 0.5);
+\end{tikzpicture}

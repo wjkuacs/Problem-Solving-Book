@@ -1,0 +1,44 @@
+% fig_e8_1.tex
+\begin{tikzpicture}[scale=1.0]
+  \coordinate (O) at (0,0);
+  \coordinate (Qm) at (-0.95,0);
+  \coordinate (Qp) at (0.95,0);
+  \coordinate (P3) at (2.2,2.2);
+
+  % Axes
+  \draw[axis, thick] (-1.2,0) -- (2.9,0) node[right] {$z$};
+  \draw[axis, thick] (O) -- (0,2.7) node[right] {$y$};
+  \node[below=2pt] at (O) {$O$};
+
+  % Charges -q and +q
+  \fill (Qm) circle (1.4pt) node[below=2pt] {$-q$};
+  \fill (Qp) circle (1.4pt) node[below=2pt] {$+q$};
+
+  % Dimension l
+  \draw (-0.95,-0.45) -- (-0.95,-0.9);
+  \draw (0.95,-0.45) -- (0.95,-0.9);
+  \draw[<->, >=Latex] (-0.95,-0.7) -- (0.95,-0.7) node[midway, fill=white, inner sep=2pt] {$l$};
+
+  % Ray O -> P3 and parallel ray from -q
+  \draw[dashed, thick] (O) -- (P3) node[midway, below right=1pt] {$r$};
+  \node[below right=1pt] at (P3) {$P_3$};
+
+  % Projection from +q perpendicular to O-P3
+  \coordinate (P3p) at (1.53, 2.87);
+  \draw[dashed, thick] (Qm) -- (P3p);
+  \node[above right=1pt] at (P3p) {$P_3'$};
+
+  % Perpendicular dashed line from +q to Qm-P3p
+  \coordinate (Qproj) at (0.0, 0.95);
+  \draw[dashed, thick] (Qp) -- (Qproj);
+  \node[above left=1pt] at (0,0.95) {$+q$};
+  \node at (0.28,0.52) {$-q$};
+
+  % Angle theta
+  \draw (1.25,0) arc (0:45:1.25);
+  \node at (22:1.5) {$\theta$};
+
+  % Field vectors Er and Etheta
+  \draw[vec] (P3) -- ++(0.95,0.95) node[right] {$E_r$};
+  \draw[vec] (P3) -- ++(-1.1,1.1) node[above left] {$E_\theta$};
+\end{tikzpicture}

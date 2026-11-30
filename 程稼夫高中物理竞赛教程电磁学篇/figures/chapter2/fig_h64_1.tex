@@ -1,0 +1,63 @@
+% Figure 2-h64
+\begin{tikzpicture}[scale=0.95]
+  \coordinate (a) at (2.8, 2.8);
+  \coordinate (b) at (0, 2.8);
+  \coordinate (c) at (0, 0);
+  \coordinate (d) at (2.8, 0);
+  \coordinate (f) at (2.8, 1.5);
+  \coordinate (g) at (1.4, 0);
+  \draw[thick] (a) -- (b) -- (c) -- (d) -- (a) -- (c);
+  % Top: E1 and R1
+  \fill[white] (0.65, 2.55) rectangle (0.85, 3.05);
+  \draw[very thick] (0.68, 2.66) -- (0.68, 2.94);
+  \draw[thick] (0.82, 2.52) -- (0.82, 3.08);
+  \node[above=4pt] at (0.75, 2.95) {$\mathcal{E}_1$};
+  \node[resistor_box] (R1) at (1.8, 2.8) {};
+  \node[above=3pt] at (R1.north) {$R_1$};
+  % Left: R2 and E2
+  \node[resistor_box, rotate=90] (R2) at (0, 2.0) {};
+  \node[left=3pt] at (R2.north) {$R_2$};
+  \fill[white] (-0.25, 0.9) rectangle (0.25, 1.1);
+  \draw[thick] (-0.28, 1.07) -- (0.28, 1.07);
+  \draw[very thick] (-0.14, 0.93) -- (0.14, 0.93);
+  \node[left=4pt] at (-0.15, 1.0) {$\mathcal{E}_2$};
+  % Diagonal: R5
+  \node[resistor_box, rotate=45] (R5) at (1.4, 1.4) {};
+  \node[above left=2pt] at (R5.north) {$R_5$};
+  % Bottom: R3 and E3
+  \node[resistor_box] (R3) at (0.7, 0) {};
+  \node[below=3pt] at (R3.south) {$R_3$};
+  \fill[white] (1.95, -0.25) rectangle (2.15, 0.25);
+  \draw[thick] (1.98, -0.28) -- (1.98, 0.28);
+  \draw[very thick] (2.12, -0.14) -- (2.12, 0.14);
+  \node[below=4pt] at (2.05, -0.15) {$\mathcal{E}_3$};
+  % Right: R4 and E4
+  \node[resistor_box, rotate=90] (R4) at (2.8, 2.15) {};
+  \node[right=3pt] at (R4.south) {$R_4$};
+  \fill[white] (2.55, 0.85) rectangle (3.05, 1.05);
+  \draw[thick] (2.52, 1.02) -- (3.08, 1.02);
+  \draw[very thick] (2.66, 0.88) -- (2.94, 0.88);
+  \node[right=4pt] at (2.95, 0.95) {$\mathcal{E}_4$};
+  % Ground at a (horizontal right)
+  \draw[thick] (a) -- (3.3, 2.8);
+  \draw[thick] (3.3, 2.55) -- (3.3, 3.05);
+  \draw[thick] (3.4, 2.65) -- (3.4, 2.95);
+  \draw[thick] (3.5, 2.73) -- (3.5, 2.87);
+  % Ground at e below d with E5
+  \draw[thick] (d) -- (2.8, -0.9);
+  \fill[white] (2.55, -0.5) rectangle (3.05, -0.35);
+  \draw[thick] (2.52, -0.35) -- (3.08, -0.35);
+  \draw[very thick] (2.66, -0.49) -- (2.94, -0.49);
+  \node[right=4pt] at (2.95, -0.42) {$\mathcal{E}_5$};
+  \draw[thick] (2.55, -0.9) -- (3.05, -0.9);
+  \draw[thick] (2.65, -1.0) -- (2.95, -1.0);
+  \draw[thick] (2.73, -1.1) -- (2.87, -1.1);
+  % Node labels
+  \node[dot_node] at (a) {}; \node[above=2pt] at (a) {$a$};
+  \node[dot_node] at (b) {}; \node[left=2pt] at (b) {$b$};
+  \node[dot_node] at (c) {}; \node[below left=1pt] at (c) {$c$};
+  \node[dot_node] at (d) {}; \node[right=2pt] at (d) {$d$};
+  \node[dot_node] at (f) {}; \node[left=2pt] at (f) {$f$};
+  \node[dot_node] at (g) {}; \node[below=2pt] at (g) {$g$};
+  \node[right=4pt] at (3.0, -0.9) {$e$};
+\end{tikzpicture}

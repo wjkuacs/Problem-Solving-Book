@@ -1,0 +1,24 @@
+% fig_p40_1.tex (2-练40)
+\begin{tikzpicture}[scale=1.0]
+  \def\R{1.45}
+  \draw[thick] (0, 0) circle (\R);
+  \draw[thick] (-\R, 0) -- (\R, 0);
+  \draw[thick] (0, -\R) -- (0, \R);
+
+  % Nodes A and B
+  \node[dot_node] at (-\R, 0) {}; \node[left] at (-\R, 0) {$A$};
+  \node[dot_node] at (0, -\R) {}; \node[below] at (0, -\R) {$B$};
+
+  % Labels r on outer arcs
+  \node[above left] at (-1.05, 1.05) {$r$};
+  \node[above right] at (1.05, 1.05) {$r$};
+  \node[below left] at (-1.05, -1.05) {$r$};
+  \node[below right] at (1.05, -1.05) {$r$};
+
+  % Labels r/2 on inner radii
+  \node[above] at (0.72, 0.05) {$r/2$};
+  \node[below] at (-0.72, -0.05) {$r/2$};
+  \node[left] at (-0.05, 0.72) {$r/2$};
+  \node[right] at (0.05, -0.72) {$r/2$};
+  \node at (0, -2.05) {(b)};
+\end{tikzpicture}

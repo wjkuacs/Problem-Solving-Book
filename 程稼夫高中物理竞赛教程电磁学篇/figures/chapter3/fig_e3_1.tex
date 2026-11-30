@@ -1,0 +1,47 @@
+% ch3_e3_1
+\begin{tikzpicture}[scale=0.95]
+  \def\R{1.45}
+  \coordinate (O) at (0, 0);
+  \coordinate (S) at (-1.45, 0);
+  \coordinate (D) at (1.45, 0);
+
+  % Outer circle arc
+  \draw[thick] (125:\R) arc[start angle=125, end angle=350, radius=\R];
+  \draw[thick] (S) -- (D) node[right] {$D$};
+  \node[left] at (S) {$S$};
+  \node[above] at (O) {$O$};
+
+  % Center O' of trajectory
+  \coordinate (Op) at (-1.95, -1.95);
+  \node[below left] at (Op) {$O'$};
+
+  % Point P on circle
+  \coordinate (P) at (-82:\R);
+  \node[below] at (P) {$P$};
+
+  % Lines O'S, O'O, O'P, OP
+  \draw[thick] (Op) -- (S);
+  \draw[thick] (Op) -- (O);
+  \draw[thick] (Op) -- (P) node[midway, below right] {$r$};
+  \draw[thick] (O) -- (P) node[midway, right] {$R$};
+
+  % Right angle at S
+  \draw (S) ++(0:0.18) -- ++(-104:0.18) -- ++(180:0.18);
+
+  % Trajectory arc from S to P (dashed) and initial tangent
+  \draw[thick] (S) -- ++(-12:0.95);
+  \draw[dashed, thick] (S) to[bend left=22] (P);
+
+  % Angles alpha and beta
+  \draw (O) ++(180:0.35) arc[start angle=180, end angle=228, radius=0.35];
+  \node at (-0.52, -0.18) {$\alpha$};
+  \draw (O) ++(228:0.42) arc[start angle=228, end angle=278, radius=0.42];
+  \node at (-0.12, -0.58) {$\alpha$};
+  \node at (-1.15, 0.18) {$i$};
+
+  \draw (Op) ++(48:0.45) arc[start angle=48, end angle=76, radius=0.45];
+  \node at (-1.6, -1.25) {$\beta$};
+  \draw (Op) ++(20:0.52) arc[start angle=20, end angle=48, radius=0.52];
+  \node at (-1.28, -1.55) {$\beta$};
+  \node at (0, -2.5) {(b)};
+\end{tikzpicture}

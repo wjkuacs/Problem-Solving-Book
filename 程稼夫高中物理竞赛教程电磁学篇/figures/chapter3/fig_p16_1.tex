@@ -1,0 +1,50 @@
+% ch3_p16_1
+\begin{tikzpicture}[scale=1.0]
+  % Horizontal ground
+  \draw[thick] (-1.0, 0) -- (2.2, 0);
+  \foreach \x in {-0.9, -0.7, ..., 2.0} {
+    \draw (\x, 0) -- (\x-0.12, -0.15);
+  }
+
+  % Vertical dashed axis NN'
+  \draw[dash dot, thick] (0, -0.9) node[right] {$N'$} -- (0, 2.7) node[left] {$N$};
+
+  % Rod at angle theta
+  \def\ang{62}
+  \def\len{2.4}
+  \coordinate (P) at (0, 0);
+  \coordinate (Q) at (\ang:\len);
+  \coordinate (M) at (\ang:1.2);
+  \draw[thick] (P) -- (Q);
+  \node[midway, above left] at (M) {};
+  \node[above left] at (\ang:1.65) {$L_2$};
+
+  % Hinge / current cross at P'
+  \fill[white] (P) circle[radius=0.16];
+  \draw[thick] (P) circle[radius=0.16];
+  \draw[thick] (P) ++(45:0.16) -- ++(225:0.32);
+  \draw[thick] (P) ++(135:0.16) -- ++(315:0.32);
+  \node[below right] at (0.08, -0.05) {$P'$};
+
+  % Current dot at Q'
+  \fill[white] (Q) circle[radius=0.16];
+  \draw[thick] (Q) circle[radius=0.16];
+  \fill (Q) circle[radius=0.045];
+  \node[right] at ($(Q)+(0.16, 0)$) {$Q'$};
+
+  % Gravity mg at midpoint
+  \node[dot_node] at (M) {};
+  \draw[->, thick] (M) -- ++(0, -0.68) node[midway, right] {$mg$};
+
+  % Magnetic force at Q'
+  \draw[->, thick] ($(Q)+(0, 0.16)$) -- ++(0, 0.72) node[above] {$F_{QQ'}$};
+  \draw[->, thick] ($(Q)+(-0.14, 0.1)$) -- ++(-0.5, 0.35);
+
+  % Magnetic field B
+  \draw[->, thick] (1.3, 1.3) -- (2.15, 1.3);
+  \node[above] at (1.72, 1.35) {$\boldsymbol{B}$};
+
+  % Angle theta
+  \draw (0.45, 0) arc[start angle=0, end angle=\ang, radius=0.45];
+  \node at (30:0.65) {$\theta$};
+\end{tikzpicture}

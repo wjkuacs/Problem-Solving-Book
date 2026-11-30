@@ -1,0 +1,27 @@
+% ch3_h1_1
+\begin{tikzpicture}[scale=1.0]
+  % Horizontal axis OO'
+  \draw[dashed, thick] (-1.8, 0) node[above] {$O$} -- (2.4, 0) node[above] {$O'$};
+  \draw[thick] (-1.1, 0) node[above] {$M$} -- (-0.25, 0) node[above] {$A$};
+  \draw[thick] (0.95, 0) node[above] {$D$} -- (1.8, 0) node[above] {$N$};
+
+  % Square loop tilted at angle theta
+  \coordinate (A) at (-0.25, 0);
+  \coordinate (D) at (0.95, 0);
+  \coordinate (B) at (-0.8, -1.15);
+  \coordinate (C) at (0.4, -1.15);
+
+  \draw[thick] (A) -- (B) node[below] {$B$};
+  \draw[thick, decoration={markings, mark=at position 0.55 with {\arrow{Latex}}}, postaction={decorate}]
+    (B) -- (C) node[below] {$C$};
+  \node[below] at (-0.2, -1.25) {$I$};
+  \draw[thick] (C) -- (D);
+
+  % Vertical dashed line from D and angle theta
+  \draw[dashed, thick] (D) -- (0.95, -1.7);
+  \draw (0.95, -0.5) arc[start angle=-90, end angle=-116, radius=0.5];
+  \node at (0.8, -0.68) {$\theta$};
+
+  % B field upward
+  \draw[->, thick] (0.2, -0.65) -- (0.2, 0.75) node[right] {$\boldsymbol{B}$};
+\end{tikzpicture}

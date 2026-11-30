@@ -1,0 +1,38 @@
+% fig_p41_1.tex
+\begin{tikzpicture}[scale=1.0]
+  % Plates A1, B1B2, A2
+  \draw[thick] (0,0.4) -- (0,2.5) node[above=2pt] {$A_1$};
+  \draw[thick] (0.5,0.4) rectangle (1.1,2.5);
+  \node[above=2pt] at (0.5,2.5) {$B_1$};
+  \node[above=2pt] at (1.1,2.5) {$B_2$};
+  \draw[thick] (1.6,0.4) -- (1.6,2.5) node[above=2pt] {$A_2$};
+
+  % Left branch (+150V)
+  \draw[thick] (0,1.45) -- (-0.85,1.45) -- (-0.85,0.35);
+  \node[above=2pt] at (-0.75,1.5) {$150\mathrm{V}$};
+  \draw[thick] (-1.1,0.35) -- (-0.6,0.35);
+  \draw[very thick] (-0.98,0.23) -- (-0.72,0.23);
+  \draw[thick] (-0.85,0.23) -- (-0.85,-0.6);
+
+  % Middle branch (50V, E)
+  \draw[thick] (0.8,0.4) -- (0.8,-0.05);
+  \node[right=2pt] at (0.8,0.18) {$50\mathrm{V}$};
+  \draw[thick] (0.55,-0.05) -- (1.05,-0.05);
+  \draw[very thick] (0.67,-0.17) -- (0.93,-0.17);
+  \node[left=4pt] at (0.55,-0.15) {$E$};
+  \draw[thick] (0.8,-0.17) -- (0.8,-0.6);
+
+  % Right branch (-150V)
+  \draw[thick] (1.6,1.45) -- (2.45,1.45) -- (2.45,0.35);
+  \node[above=2pt] at (2.45,1.5) {$-150\mathrm{V}$};
+  \draw[very thick] (2.32,0.35) -- (2.58,0.35);
+  \draw[thick] (2.2,0.23) -- (2.7,0.23);
+  \draw[thick] (2.45,0.23) -- (2.45,-0.6);
+
+  % Bottom ground bus
+  \draw[thick] (-0.85,-0.6) -- (2.45,-0.6);
+  \draw[thick] (2.45,-0.6) -- (2.45,-0.95);
+  \draw[thick] (2.1,-0.95) -- (2.8,-0.95);
+  \draw[thick] (2.22,-1.05) -- (2.68,-1.05);
+  \draw[thick] (2.34,-1.15) -- (2.56,-1.15);
+\end{tikzpicture}

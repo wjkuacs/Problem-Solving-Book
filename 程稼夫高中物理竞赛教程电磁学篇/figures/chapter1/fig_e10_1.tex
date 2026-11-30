@@ -1,0 +1,22 @@
+% 1-例10: 竖直细管内带电粒子与另一点电荷
+\begin{tikzpicture}[scale=1.0]
+  % Vertical tube
+  \draw[thick] (-0.09, -0.3) -- (-0.09, 2.5);
+  \draw[thick] (0.09, -0.3) -- (0.09, 2.5);
+  \draw[dashed, thin] (0, -0.3) -- (0, 2.5);
+
+  % Charges
+  \fill (0, 0) circle (2.2pt);
+  \node[below left=2pt] at (-0.05, 0) {$O$};
+  \draw[thick, fill=white] (0, 2.1) circle (2.2pt) node[above right=2pt] {$q$};
+  \fill (3.2, 0) circle (2.2pt) node[above=4pt] {$q$};
+
+  % Triangle lines
+  \draw[thick] (0, 0) -- (3.2, 0) node[midway, below=2pt] {$r_0$};
+  \draw[thick] (0, 2.1) -- (3.2, 0) node[midway, above right=1pt] {$r$};
+
+  % Vertical dimension x
+  \draw[thin] (-0.7, 0) -- (-0.15, 0);
+  \draw[thin] (-0.7, 2.1) -- (-0.15, 2.1);
+  \draw[<->, >=Latex, thin] (-0.5, 0) -- (-0.5, 2.1) node[midway, fill=white, inner sep=2pt] {$x$};
+\end{tikzpicture}

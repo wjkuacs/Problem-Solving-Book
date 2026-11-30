@@ -1,0 +1,41 @@
+% ch4_p15_1: Rectangular duct with mercury flow in upward B
+\begin{tikzpicture}[scale=0.95]
+  % 3D rectangular duct
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (1.5,-0.4);
+  \coordinate (C) at (1.5,0.2);
+  \coordinate (D) at (0,0.6);
+
+  \coordinate (A2) at (2.0, 1.4);
+  \coordinate (B2) at (3.5, 1.0);
+  \coordinate (C2) at (3.5, 1.6);
+  \coordinate (D2) at (2.0, 2.0);
+
+  % Front face
+  \draw[thick] (A) -- (B) -- (C) -- (D) -- cycle;
+  % Visible edges
+  \draw[thick] (D) -- (D2) -- (C2) -- (C);
+  \draw[thick] (B) -- (B2) -- (C2);
+  % Hidden edges
+  \draw[dashed, thick] (A) -- (A2) -- (D2);
+  \draw[dashed, thick] (A2) -- (B2);
+
+  % Flow velocity v
+  \draw[vec] (-0.3, -0.45) -- (0.75, 0.15) node[midway, below right] {$v$};
+
+  % Magnetic field B upward
+  \draw[bfield] (1.75, 0.8) -- (1.75, 2.4) node[left] {$\boldsymbol{B}$};
+
+  % Dimensions a, b, l
+  \node[left=1pt] at (0, 0.3) {$b$};
+  \node at (0.75, 0.12) {$a$};
+  \draw[thin] (1.5, -0.55) -- (1.5, -0.95);
+  \draw[thin] (3.5, 0.85) -- (3.5, 0.45);
+  \draw[<->, >=Latex] (1.55, -0.75) -- (3.45, 0.65) node[midway, fill=white, inner sep=1.5pt] {$l$};
+
+  % External circuit with R
+  \node[dot_node] (t1) at (1.75, 1.45) {};
+  \node[dot_node] (t2) at (3.5, 1.3) {};
+  \draw[thick] (t1) -- (2.55, 2.25) -- (4.3, 1.8) -- (t2);
+  \node[resistor_box, rotate=-14, label=above:$R$] at (3.42, 2.02) {};
+\end{tikzpicture}

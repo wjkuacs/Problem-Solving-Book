@@ -1,0 +1,17 @@
+% ch3_h15_1
+\begin{tikzpicture}[scale=1.0]
+  \draw[axis] (0, 0) -- (2.1, 0) node[right] {$x$};
+  \draw[axis] (0, 0) -- (0, 2.3) node[left] {$y$};
+  \draw[axis] (0, 0) -- (-1.0, -1.0) node[left] {$z$};
+  \node[left] at (-0.08, 0.05) {$O$};
+  \node[above right] at (0.08, 0.08) {$Q$};
+
+  % Circular orbit around O' on y-axis
+  \coordinate (Op) at (0, 1.25);
+  \draw[dashed, thick] (Op) ellipse[x radius=0.95, y radius=0.32];
+  \node[right=3pt] at (0.05, 1.25) {$O'$};
+
+  % Magnetic field B upward and gravity g downward
+  \draw[->, thick] (0.65, 1.75) -- (0.65, 2.35) node[right] {$B$};
+  \draw[->, thick] (1.45, 2.0) -- (1.45, 0.7) node[midway, right] {$\boldsymbol{g}$};
+\end{tikzpicture}

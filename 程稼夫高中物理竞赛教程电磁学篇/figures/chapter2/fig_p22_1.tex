@@ -1,0 +1,31 @@
+% fig_p22_1.tex (2-练22)
+\begin{tikzpicture}[scale=1.0]
+  % Left branch: battery E, r
+  \draw[thick] (0, 0) -- (0, 1.0);
+  \draw[very thick] (-0.15, 1.0) -- (0.15, 1.0);
+  \draw[thick] (-0.3, 1.2) -- (0.3, 1.2);
+  \node[above right] at (0.05, 1.2) {$\mathcal{E}$};
+  \node[below right] at (0.05, 0.98) {$r$};
+  \draw[thick] (0, 1.2) -- (0, 2.2) -- (3.6, 2.2);
+  \draw[thick] (0, 0) -- (3.6, 0);
+
+  % Current I
+  \draw[->, >=Latex, thick] (0.5, 2.2) -- (1.1, 2.2) node[midway, above] {$I$};
+
+  % Middle branch: R_1
+  \draw[thick] (1.8, 2.2) -- (1.8, 1.45);
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.55 with {\arrow{Latex}}}] (1.8, 2.2) -- (1.8, 1.45);
+  \node[right] at (1.82, 1.8) {$I_1$};
+  \draw[thick] (1.62, 0.75) rectangle (1.98, 1.45);
+  \node[right] at (2.0, 1.1) {$R_1$};
+  \draw[thick] (1.8, 0.75) -- (1.8, 0);
+
+  % Right branch: sliding resistor R_2
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.55 with {\arrow{Latex}}}] (3.6, 2.2) -- (3.6, 1.45);
+  \node[right] at (3.62, 1.8) {$I_2$};
+  \draw[thick] (3.42, 0.75) rectangle (3.78, 1.45);
+  \node[below right] at (3.75, 0.75) {$R_2$};
+  \draw[thick] (3.6, 0.75) -- (3.6, 0);
+  % Slider from top of R_2 to middle
+  \draw[->, >=Latex, thick] (3.6, 1.55) -- (4.2, 1.55) -- (4.2, 1.1) -- (3.78, 1.1);
+\end{tikzpicture}

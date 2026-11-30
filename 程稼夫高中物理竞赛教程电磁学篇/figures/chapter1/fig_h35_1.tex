@@ -1,0 +1,16 @@
+% 1-习35: 导体球与同轴均匀带电细圆环
+\begin{tikzpicture}[scale=1.0]
+  % Conductor sphere radius R=1.15
+  \draw[thick] (0, 0) circle (1.15);
+  \fill (0, 0) circle (1.3pt) node[above left=1pt] {$O$};
+  \draw[->, >=Latex, thick] (0, 0) -- (-140:1.15) node[midway, below right=1pt] {$R$};
+
+  % Axis line
+  \draw[dashed, thick] (0, 0) -- (2.9, 0);
+  \node[below=2pt] at (1.75, -0.1) {$a$};
+
+  % Thin ring at x=2.9, Rx=0.25, Ry=0.72
+  \draw[thick] (2.9, 0) ellipse (0.25 and 0.72);
+  \fill (2.9, 0) circle (1.3pt);
+  \draw[->, >=Latex, thick] (2.9, 0) -- (3.02, 0.65) node[pos=0.55, left=0pt, font=\footnotesize] {$r$};
+\end{tikzpicture}

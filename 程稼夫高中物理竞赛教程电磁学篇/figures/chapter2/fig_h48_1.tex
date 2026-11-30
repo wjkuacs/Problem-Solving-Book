@@ -1,0 +1,19 @@
+% Figure 2-h48
+\begin{tikzpicture}[scale=0.95]
+  % Infinite horizontal rails
+  \draw[dashed, thick] (-0.8, 1.6) -- (0, 1.6);
+  \draw[thick] (0, 1.6) -- (4.8, 1.6);
+  \draw[dashed, thick] (4.8, 1.6) -- (5.6, 1.6);
+  \draw[dashed, thick] (-0.8, 0) -- (0, 0);
+  \draw[thick] (0, 0) -- (4.8, 0);
+  \draw[dashed, thick] (4.8, 0) -- (5.6, 0);
+  % Middle dashed symmetry line
+  \draw[dashed, thick] (-0.8, 0.8) -- (5.6, 0.8);
+  % Vertical rungs and dashed V-branches
+  \foreach \x in {0.6, 1.8, 3.0, 4.2} {
+    \draw[thick] (\x, 0) -- (\x, 1.6);
+    \draw[dashed, thick] (\x, 1.6) -- (\x+0.6, 0.8) -- (\x, 0);
+  }
+  \node[above=2pt] at (1.8, 1.6) {$B$};
+  \node[below=2pt] at (1.8, 0) {$A$};
+\end{tikzpicture}

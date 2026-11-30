@@ -1,0 +1,23 @@
+% Figure 2-h47
+\begin{tikzpicture}[scale=0.95]
+  \coordinate (A) at (0, 1.3);
+  \coordinate (L) at (0.6, 1.3);
+  \coordinate (T) at (2.2, 2.1);
+  \coordinate (R) at (3.8, 1.3);
+  \coordinate (B) at (4.4, 1.3);
+  \coordinate (BL) at (1.5, 0);
+  \coordinate (BR) at (2.9, 0);
+  \draw[thick] (A) -- (L) -- (T) -- (R) -- (B);
+  \draw[thick] (L) -- (BL) -- (BR) -- (R);
+  \draw[thick] (T) -- (BL);
+  \draw[thick] (T) -- (BR);
+  \node[resistor_box, rotate=26.6, minimum width=6mm] at ($(L)!0.5!(T)$) {};
+  \node[resistor_box, rotate=-26.6, minimum width=6mm] at ($(T)!0.5!(R)$) {};
+  \node[resistor_box, rotate=-55.3, minimum width=6mm] at ($(L)!0.5!(BL)$) {};
+  \node[resistor_box, rotate=55.3, minimum width=6mm] at ($(R)!0.5!(BR)$) {};
+  \node[resistor_box, rotate=71.6, minimum width=6mm] at ($(T)!0.5!(BL)$) {};
+  \node[resistor_box, rotate=-71.6, minimum width=6mm] at ($(T)!0.5!(BR)$) {};
+  \node[resistor_box, minimum width=6mm] at ($(BL)!0.5!(BR)$) {};
+  \node[dot_node] at (A) {}; \node[left=2pt] at (A) {$A$};
+  \node[dot_node] at (B) {}; \node[right=2pt] at (B) {$B$};
+\end{tikzpicture}

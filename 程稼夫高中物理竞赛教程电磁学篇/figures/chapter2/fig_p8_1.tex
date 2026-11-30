@@ -1,0 +1,32 @@
+% fig_p8_1.tex (2-练8)
+\begin{tikzpicture}[scale=1.0]
+  % Surface and irregular resistive block
+  \draw[thick] (-2.3, 0) -- (2.3, 0);
+  \draw[thick] (-2.3, 0) .. controls (-1.8, -0.6) and (-1.4, -1.6) .. (-0.6, -1.7)
+    .. controls (0.2, -1.8) and (0.5, -0.9) .. (1.4, -0.75)
+    .. controls (2.0, -0.65) and (2.2, -0.25) .. (2.3, 0);
+
+  % Four needles 1, 2, 3, 4
+  \foreach \x/\lbl in {-1.2/1, -0.4/2, 0.4/3, 1.2/4} {
+    \draw[thick] (\x, 0) -- (\x, 1.0);
+    \node[below] at (\x, -0.05) {\lbl};
+  }
+
+  % Current wires to 1 and 4
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.55 with {\arrow{Latex}}}] (-2.6, 1.2) to[bend right=20] (-1.2, 0.65);
+  \node[left] at (-2.5, 1.3) {$I$};
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.55 with {\arrow{Latex}}}] (1.2, 0.65) to[bend right=20] (2.6, 1.2);
+  \node[right] at (2.5, 1.3) {$I$};
+
+  % Voltmeter loop between 2 and 3
+  \draw[->, >=Latex, thick] (-0.15, 1.7) .. controls (-0.8, 1.6) and (-0.8, 1.15) .. (-0.42, 1.05);
+  \draw[->, >=Latex, thick] (0.15, 1.7) .. controls (0.8, 1.6) and (0.8, 1.15) .. (0.42, 1.05);
+  \node at (0, 1.72) {$U$};
+
+  % Distance d between 1 and 2
+  \draw[thin] (-1.2, -0.55) -- (-1.2, -0.95);
+  \draw[thin] (-0.4, -0.55) -- (-0.4, -0.95);
+  \draw[->, >=Latex, thin] (-1.6, -0.75) -- (-1.2, -0.75);
+  \draw[->, >=Latex, thin] (0.0, -0.75) -- (-0.4, -0.75);
+  \node at (-0.8, -0.75) {$d$};
+\end{tikzpicture}

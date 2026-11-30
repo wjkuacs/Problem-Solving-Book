@@ -1,0 +1,33 @@
+% fig_p45_1.tex (2-练45)
+\begin{tikzpicture}[scale=1.0]
+  \coordinate (M) at (0, 0);
+  \coordinate (Mp) at (3.8, 0);
+  \node[dot_node] at (M) {}; \node[below] at (M) {$M$};
+  \node[dot_node] at (Mp) {}; \node[below] at (Mp) {$M'$};
+
+  % Left and right vertical rails
+  \draw[thick] (M) -- (0, 2.7);
+  \draw[thick] (Mp) -- (3.8, 2.7);
+
+  % Top Y-shape: R7, R10, R12, R11, R5
+  \draw[thick] (0, 2.7) -- (1.45, 2.7);
+  \draw[thick, fill=white] (0.45, 2.58) rectangle (1.0, 2.82); \node[above] at (0.725, 2.84) {$R_7$};
+  \coordinate (Y) at (2.6, 2.15);
+  \draw[thick] (1.45, 2.7) -- (Y) node[midway, sloped, resistor_box] {} node[midway, sloped, above=2pt] {$R_{10}$};
+  \draw[thick] (Y) -- (3.8, 2.7) node[midway, sloped, resistor_box] {} node[midway, sloped, above=2pt] {$R_{12}$};
+
+  % Vertical stem: R11 and R5
+  \draw[thick] (Y) -- (2.6, 0.85);
+  \draw[thick, fill=white] (2.48, 1.58) rectangle (2.72, 2.0); \node[right] at (2.74, 1.79) {$R_{11}$};
+  \draw[thick, fill=white] (2.48, 0.98) rectangle (2.72, 1.4); \node[right] at (2.74, 1.19) {$R_5$};
+
+  % Middle horizontal rail at y=0.85: resistor on left, r/2 on right
+  \draw[thick] (0, 0.85) -- (3.8, 0.85);
+  \draw[thick, fill=white] (0.85, 0.73) rectangle (1.4, 0.97);
+  \draw[thick, fill=white] (2.95, 0.73) rectangle (3.45, 0.97);
+  \node[below] at (3.2, 0.7) {$r/2$};
+
+  % Bottom horizontal rail at y=0.35: R6
+  \draw[thick] (0, 0.35) -- (3.8, 0.35);
+  \draw[thick, fill=white] (1.65, 0.23) rectangle (2.2, 0.47); \node[below] at (1.925, 0.2) {$R_6$};
+\end{tikzpicture}

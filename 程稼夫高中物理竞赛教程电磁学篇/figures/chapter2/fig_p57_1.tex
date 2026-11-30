@@ -1,0 +1,46 @@
+% fig_p57_1.tex (2-练57)
+\begin{tikzpicture}[scale=1.0]
+  % Left branch: U and K
+  \draw[thick] (0, 0) -- (0, 1.0);
+  \draw[very thick] (-0.15, 1.0) -- (0.15, 1.0);
+  \draw[thick] (-0.3, 1.15) -- (0.3, 1.15);
+  \node[left] at (-0.25, 0.9) {$U$};
+  \draw[thick] (0, 1.15) -- (0, 1.65);
+  \draw[thick] (0.25, 1.65) -- (0, 2.15) -- (0, 2.8) -- (3.2, 2.8);
+  \node[left] at (-0.1, 1.9) {$K$};
+
+  % Bottom rail
+  \draw[thick] (0, 0) -- (3.2, 0);
+
+  % Branch A -> B -> C1
+  \draw[thick] (1.6, 2.8) -- (1.6, 2.35);
+  \draw[thick] (1.46, 1.65) rectangle (1.74, 2.35); \node[right] at (1.76, 2.0) {$R_1$};
+  \draw[thick] (1.6, 1.65) -- (1.6, 0.78);
+  \draw[thick] (1.35, 0.78) -- (1.85, 0.78);
+  \draw[thick] (1.35, 0.62) -- (1.85, 0.62);
+  \node[left] at (1.33, 0.7) {$C_1$};
+  \draw[thick] (1.6, 0.62) -- (1.6, 0);
+
+  % Branch D -> C -> C2
+  \draw[thick] (3.2, 2.8) -- (3.2, 2.35);
+  \draw[thick] (3.06, 1.65) rectangle (3.34, 2.35); \node[right] at (3.36, 2.0) {$R_2$};
+  \draw[thick] (3.2, 1.65) -- (3.2, 0.78);
+  \draw[thick] (2.95, 0.78) -- (3.45, 0.78);
+  \draw[thick] (2.95, 0.62) -- (3.45, 0.62);
+  \node[right] at (3.47, 0.7) {$C_2$};
+  \draw[thick] (3.2, 0.62) -- (3.2, 0);
+
+  % Bridge resistor R3 between B and C
+  \draw[thick] (1.6, 1.25) -- (2.05, 1.25);
+  \draw[thick] (2.05, 1.11) rectangle (2.75, 1.39); \node[above] at (2.4, 1.41) {$R_3$};
+  \draw[thick] (2.75, 1.25) -- (3.2, 1.25);
+
+  % Labels A, D, B, C and currents i1, i2, i3
+  \node[above] at (1.6, 2.8) {$A$};
+  \node[above] at (3.2, 2.8) {$D$};
+  \node[left] at (1.58, 1.25) {$B$};
+  \node[right] at (3.22, 1.25) {$C$};
+  \draw[->, >=Latex, thick] (1.6, 2.8) -- (1.6, 2.45); \node[left] at (1.55, 2.6) {$i_1$};
+  \draw[->, >=Latex, thick] (3.2, 2.8) -- (3.2, 2.45); \node[left] at (3.15, 2.6) {$i_2$};
+  \draw[->, >=Latex, thick] (2.0, 1.0) -- (2.8, 1.0) node[midway, below] {$i_3$};
+\end{tikzpicture}

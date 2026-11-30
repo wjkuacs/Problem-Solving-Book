@@ -1,0 +1,13 @@
+% 4-习15
+\begin{tikzpicture}[scale=1.0]
+  % 3D metal slab (cube perspective)
+  \draw[thick] (0,0) rectangle (2.2,2.0);
+  \draw[thick] (0,2.0) -- (0.65,2.55) -- (2.85,2.55) -- (2.2,2.0);
+  \draw[thick] (2.2,0) -- (2.85,0.55) -- (2.85,2.55);
+
+  % Magnetic field B upward from top face
+  \draw[bfield] (1.42,2.28) -- (1.42,3.3) node[right] {$\pmb{B}$};
+
+  % Velocity v rightward from right face
+  \draw[vec] (2.52,1.28) -- (3.5,1.28) node[midway, below=2pt] {$\pmb{v}$};
+\end{tikzpicture}

@@ -1,0 +1,54 @@
+% 1-练1：球壳内非球心 P 处双锥微元（按原图重绘）
+\begin{tikzpicture}[scale=0.95]
+  \def\R{2.2}
+  \coordinate (O) at (0,0);
+  \draw[thick] (O) circle (\R);
+
+  % 直径 MN（倾斜，M 在左上，N 在右下）
+  \coordinate (M) at (114:\R);
+  \coordinate (N) at (-66:\R);
+  \draw[dashed, thick] (M) -- (N);
+  \node[above left=1pt] at (M) {$M$};
+  \node[below right=1pt] at (N) {$N$};
+  \node[below left=2pt] at (O) {$O$};
+
+  % P 点在 OM 上
+  \coordinate (P) at (114:1.10);
+  \node[above right=1pt] at (P) {$P$};
+
+  % 过 P 的两条弦（水平弦 y = y_P，以及倾斜约 18 度的弦）
+  % 1. 水平弦
+  \path[name path=circle] (O) circle (\R);
+  \path[name path=horiz] ($(P)+(-3.5,0)$) -- ($(P)+(3.5,0)$);
+  \path[name intersections={of=circle and horiz, by={H2,H1}}];
+  % 2. 倾斜弦（+17度）
+  \path[name path=tilt] ($(P)+(-163:3.5)$) -- ($(P)+(17:3.5)$);
+  \path[name intersections={of=circle and tilt, by={T2,T1}}];
+  % 3. 角平分虚线（+8.5度）
+  \path[name path=bisec] ($(P)+(-171.5:3.5)$) -- ($(P)+(8.5:3.5)$);
+  \path[name intersections={of=circle and bisec, by={S2,S1}}];
+
+  % 绘制两条实线弦与虚线角平分线
+  \draw[thick] (H1) -- (H2);
+  \draw[thick] (T1) -- (T2);
+  \draw[dashed, thick] (S1) -- (S2);
+
+  % 半径 O-S1 与 O-S2（虚线）
+  \draw[dashed, thick] (O) -- (S1);
+  \draw[dashed, thick] (O) -- (S2);
+
+  % 弧面微元标注 \Delta S_1, \Delta S_2
+  \node[left=3pt] at (S1) {$\Delta S_1$};
+  \node[above right=2pt] at (S2) {$\Delta S_2$};
+
+  % 两个夹角 \theta
+  \pic[draw, angle radius=7.5mm, angle eccentricity=1.35, "$\theta$"] {angle = O--S1--P};
+  \pic[draw, angle radius=7.5mm, angle eccentricity=1.35, "$\theta$"] {angle = P--S2--O};
+
+  % 折线引出箭头标注 r_1 和 r_2
+  \coordinate (M1) at ($(P)!0.48!(S1)$);
+  \draw[->, >=Latex] (-2.05, 2.05) node[above left=-1pt] {$r_1$} -- (-1.65, 1.75) -- (-1.78, 1.58) -- ($(M1)+(0,0.06)$);
+
+  \coordinate (M2) at ($(P)!0.55!(S2)$);
+  \draw[->, >=Latex] (1.15, 2.45) node[above=1pt] {$r_2$} -- (1.00, 1.95) -- (1.18, 1.85) -- ($(M2)+(0,0.08)$);
+\end{tikzpicture}

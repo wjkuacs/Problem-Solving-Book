@@ -1,0 +1,25 @@
+% ch3_p35_1
+\begin{tikzpicture}[scale=1.0]
+  % Cylinder
+  \draw[thick] (0, 0) ellipse[x radius=0.28, y radius=0.95];
+  \draw[thick] (0, 0.95) -- (2.8, 0.95);
+  \draw[thick] (0, -0.95) -- (2.8, -0.95);
+  \draw[thick] (2.8, -0.95) arc[start angle=-90, end angle=90, x radius=0.28, y radius=0.95];
+  \draw[dashed, thick] (2.8, 0.95) arc[start angle=90, end angle=270, x radius=0.28, y radius=0.95];
+
+  % Particle beam arrows entering
+  \node[above] at (-0.65, 0.72) {粒子束};
+  \foreach \y in {0.52, 0, -0.52} {
+    \draw[->, thick] (-1.1, \y) -- (0.05, \y);
+    \draw[->, thick] (0.5, \y) -- (1.25, \y);
+    \draw[->, thick] (1.6, \y) -- (2.35, \y);
+  }
+
+  % z-axis arrow
+  \draw[axis] (2.8, 0) -- (3.8, 0) node[right] {$z$};
+
+  % Length L
+  \draw[thick] (0, -1.05) -- (0, -1.65);
+  \draw[thick] (2.8, -1.05) -- (2.8, -1.65);
+  \draw[<->, thick] (0, -1.35) -- (2.8, -1.35) node[midway, fill=white, inner sep=3pt] {$L$};
+\end{tikzpicture}

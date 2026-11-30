@@ -1,0 +1,21 @@
+% 4-例15
+\begin{tikzpicture}[scale=1.0]
+  % Square frame ABCD in horizontal xy-plane
+  \coordinate (A) at (-1.8,-0.8);
+  \coordinate (B) at (1.0,-0.8);
+  \coordinate (C) at (2.0,0.8);
+  \coordinate (D) at (-0.8,0.8);
+  \coordinate (O) at (0.1,0);
+
+  \draw[thick] (A) -- (B) -- (C) -- (D) -- cycle;
+  \node[below left] at (A) {$A$};
+  \node[below right] at (B) {$B$};
+  \node[above right] at (C) {$C$};
+  \node[above left] at (D) {$D$};
+
+  % Axes O-x, O-y, O-z
+  \draw[axis] (O) -- (-0.9,-1.6) node[below left] {$x$};
+  \draw[axis] (O) -- (2.6,0) node[right] {$y$};
+  \draw[axis] (O) -- (0.1,2.0) node[above] {$z$};
+  \node[above left] at (O) {$O$};
+\end{tikzpicture}

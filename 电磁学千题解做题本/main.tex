@@ -1,13 +1,13 @@
-\documentclass[12pt,a4paper,openany]{book}
-\usepackage{ctex}
+\documentclass[UTF8,a4paper,12pt,oneside,openany]{ctexbook}
 \usepackage{amsmath,amssymb,amsthm}
 \usepackage{esint}
 \usepackage{geometry}
-\geometry{left=2.2cm,right=2.2cm,top=2cm,bottom=2cm}
+\geometry{left=22mm,right=22mm,top=20mm,bottom=20mm,headheight=16pt}
 \usepackage{graphicx}
 \usepackage{adjustbox}
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta,decorations.markings,patterns}
+\tikzset{every picture/.append style={execute at begin picture={\everymath{\textstyle}}}}
 \input{tikzfigs/chapter1/style.tex}
 \input{tikzfigs/chapter2/style.tex}
 \input{tikzfigs/chapter4/style.tex}
@@ -31,12 +31,17 @@
 }
 \usepackage{caption}
 \usepackage{fancyhdr}
-\setlength{\headheight}{15pt}
 \pagestyle{fancy}
 \fancyhf{}
-\fancyhead[LE,RO]{\small\slshape 电磁学千题解 做题本}
+\fancyhead[L]{\small 电磁学千题解做题本}
+\fancyhead[R]{\small\nouppercase{\leftmark}}
 \fancyfoot[C]{\thepage}
 \renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\chaptermark}[1]{\markboth{第\thechapter 章\quad #1}{}}
+\usepackage[unicode,hidelinks]{hyperref}
+
+\ctexset{chapter={beforeskip=8pt,afterskip=16pt}}
+\linespread{1.12}
 \setlength{\parindent}{0pt}
 \setlength{\parskip}{2pt}
 \setlength{\abovedisplayskip}{4pt}
@@ -44,17 +49,31 @@
 \allowdisplaybreaks
 \raggedbottom
 
+\newcommand{\prob}[1]{%
+  \par\phantomsection\pdfbookmark[1]{题 #1}{problem-#1}%
+  \noindent\textbf{#1.}%
+}
+
 \begin{document}
-\thispagestyle{empty}
 \begin{titlepage}
-\centering
-\vspace*{3cm}
-{\Huge\bfseries 电磁学千题解 做题本}\\
-\vspace{1cm}
-\vspace{3cm}
+  \centering
+  \vspace*{.24\textheight}
+  {\Huge\bfseries 《电磁学千题解》\\[0.6em]做题本\par}
+  \vspace{1.8cm}
+  {\Large 习题整理与作答空间\par}
+  \vspace{0.8cm}
+  {\large 第一至十二章\quad 共 996 题\quad 每页一至两题\par}
+  \vfill
+  {\large 姓名：\underline{\hspace{4cm}}\quad 日期：\underline{\hspace{3cm}}\par}
 \end{titlepage}
 
-\newpage
+\frontmatter
+\phantomsection\pdfbookmark[0]{目录}{toc}
+\tableofcontents
+\clearpage
+
+\mainmatter
+\everymath{\displaystyle}
 
 \input{chapters/chapter1.tex}
 \input{chapters/chapter2.tex}

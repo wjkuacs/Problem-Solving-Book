@@ -1,0 +1,30 @@
+% ch3_p7_1
+\begin{tikzpicture}[scale=1.0]
+  \coordinate (O1) at (0, 0);
+  \coordinate (O2) at (1.0, -0.45);
+  \coordinate (P) at (1.45, 0);
+
+  \draw[thick] (O1) circle[radius=2.1];
+  \draw[thick] (O2) circle[radius=0.72];
+
+  % Current symbol out of page
+  \draw[thick] (-1.0, 1.0) circle[radius=0.14];
+  \fill (-1.0, 1.0) circle[radius=0.04];
+  \node[right] at (-0.8, 1.0) {$\boldsymbol{j}$};
+
+  % Radii
+  \draw[->, thick] (O1) -- (235:2.1) node[left] {$R_1$};
+  \draw[->, thick] (O2) -- ++(240:0.72) node[below left] {$R_2$};
+
+  % Vectors a, r1, r2
+  \draw[->, thick] (O1) -- (O2) node[midway, below left] {$\boldsymbol{a}$};
+  \draw[->, thick] (O1) -- (P);
+  \draw[->, thick] (O2) -- (P) node[pos=0.42, right=-1pt] {$\boldsymbol{r}_2$};
+
+  % Callout for r1
+  \draw (0.7, 0) .. controls (0.7, 0.5) and (0.9, 0.7) .. (1.1, 0.9) node[above] {$\boldsymbol{r}_1$};
+
+  \node[above left] at (O1) {$O_1$};
+  \node[below right] at (O2) {$O_2$};
+  \node[above right] at (P) {$P$};
+\end{tikzpicture}

@@ -1,0 +1,23 @@
+% ch4_p24_1: Charged rotating cylinder with concentric insulating ring and bead
+\begin{tikzpicture}[scale=0.95]
+  % Inner shaded cylinder
+  \fill[gray!15] (0,0) circle (0.85);
+  \draw[thick] (0,0) circle (0.85);
+
+  % Outer ring
+  \draw[thick] (0,0) circle (1.55);
+
+  % Radii r and R
+  \draw[->, >=Latex] (0,0) -- (-135:0.85) node[midway, right=1pt] {$r$};
+  \draw[->, >=Latex] (0,0) -- (150:1.55) node[midway, above right=-2pt] {$R$};
+
+  % Angular acceleration beta
+  \draw[->, >=Latex] (-35:1.08) arc[start angle=-35, end angle=-85, radius=1.08];
+  \node[below=2pt] at (-65:1.1) {$\beta$};
+
+  % Bead m, q and induced electric field E_vortex
+  \coordinate (bead) at (20:1.55);
+  \draw[vec] (bead) -- ++(110:0.95) node[above right=-2pt] {$E_{\text{涡}}$};
+  \filldraw[fill=white, thick] (bead) circle (2pt);
+  \node[right=3pt] at (bead) {$m, q$};
+\end{tikzpicture}

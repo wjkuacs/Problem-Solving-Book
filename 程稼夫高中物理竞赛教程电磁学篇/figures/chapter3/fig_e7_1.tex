@@ -1,0 +1,58 @@
+% ch3_e7_1
+\begin{tikzpicture}[scale=1.0]
+  \node at (0.2, 1.35) {(c)};
+
+  % Wire I1 at (-1.5, 0) (cross into page)
+  \coordinate (W1) at (-1.5, 0);
+  % Center O1 of coil at (0.8, 0)
+  \coordinate (O1) at (0.8, 0);
+  % Coil edges at angle theta = 42 deg around O1, half-length a = 1.05
+  \coordinate (C1) at ($(O1)+(-138:1.05)$);
+  \coordinate (C2) at ($(O1)+(42:1.05)$);
+
+  % Dashed lines
+  \draw[dashed, thick] (W1) -- (O1) node[midway, above] {$b$};
+  \draw[dashed, thick] (W1) -- (C2) node[midway, above] {$r_2$};
+  \draw[dashed, thick] (W1) -- ($(W1)!1.35!(C1)$);
+  \node[below left] at ($(W1)!0.38!(C1)$) {$r_1$};
+
+  % Coil rod
+  \draw[thick] (C1) -- (C2);
+  \node[dot_node] at (O1) {};
+  \node[right] at ($(O1)+(0.08, -0.05)$) {$O_1$};
+
+  % Perpendiculars h1, h2 from O1
+  \coordinate (H1) at ($(W1)!(O1)!(C1)$);
+  \coordinate (H2) at ($(W1)!(O1)!(C2)$);
+  \draw[thick] (O1) -- (H1) node[midway, below right] {$h_1$};
+  \draw[thick] (O1) -- (H2) node[midway, left] {$h_2$};
+
+  % Crosses and dots
+  \fill[white] (W1) circle[radius=0.16];
+  \draw[thick] (W1) circle[radius=0.16];
+  \draw[thick] (W1) ++(45:0.16) -- ++(225:0.32);
+  \draw[thick] (W1) ++(135:0.16) -- ++(315:0.32);
+
+  \fill[white] (C1) circle[radius=0.15];
+  \draw[thick] (C1) circle[radius=0.15];
+  \draw[thick] (C1) ++(45:0.15) -- ++(225:0.3);
+  \draw[thick] (C1) ++(135:0.15) -- ++(315:0.3);
+
+  \fill[white] (C2) circle[radius=0.15];
+  \draw[thick] (C2) circle[radius=0.15];
+  \fill (C2) circle[radius=0.045];
+
+  % Force arrows f1, f2
+  \draw[->, thick] (C1) ++(145:0.15) -- ++(145:0.48) node[above left=-2pt] {$f_1$};
+  \draw[->, thick] (C2) ++(15:0.15) -- ++(15:0.75) node[above] {$f_2$};
+
+  % Angles
+  \draw (W1) ++(0:0.7) arc[start angle=0, end angle=-24.7, radius=0.7];
+  \node at ($(W1)+(-12:0.92)$) {$\varphi$};
+  \draw (O1) ++(180:0.42) arc[start angle=180, end angle=222, radius=0.42];
+  \node at (0.28, -0.16) {$\theta$};
+  \draw (C1) ++(145:0.32) arc[start angle=145, end angle=42, radius=0.32];
+  \node at (-0.28, -0.35) {$\beta$};
+  \draw (C2) ++(195:0.42) arc[start angle=195, end angle=222, radius=0.42];
+  \node at (1.08, 0.42) {$\delta$};
+\end{tikzpicture}

@@ -1,0 +1,21 @@
+% Figure 2-h46
+\begin{tikzpicture}[scale=0.95]
+  \coordinate (A) at (0, 0);
+  \coordinate (B) at (4.0, 0);
+  \coordinate (C) at (60:4.0);
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+  \node[below left] at (A) {$A$};
+  \node[below right] at (B) {$B$};
+  % First inscribed triangle
+  \coordinate (M1) at ($(A)!0.5!(B)$);
+  \coordinate (M2) at ($(B)!0.5!(C)$);
+  \coordinate (M3) at ($(C)!0.5!(A)$);
+  \draw[thick] (M1) -- (M2) -- (M3) -- cycle;
+  % Second inscribed triangle
+  \coordinate (N1) at ($(M1)!0.5!(M2)$);
+  \coordinate (N2) at ($(M2)!0.5!(M3)$);
+  \coordinate (N3) at ($(M3)!0.5!(M1)$);
+  \draw[thick] (N1) -- (N2) -- (N3) -- cycle;
+  % Vertical dashed line inside innermost triangle
+  \draw[dashed, thick] (N2) -- ($(N1)!0.5!(N3)$);
+\end{tikzpicture}

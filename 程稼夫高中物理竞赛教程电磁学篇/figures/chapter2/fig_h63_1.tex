@@ -1,0 +1,37 @@
+% Figure 2-h63
+\begin{tikzpicture}[scale=0.95]
+  % Left & bottom wires
+  \draw[thick] (0, 0) -- (0, 2.6) -- (1.4, 2.6);
+  \draw[thick] (0, 0) -- (3.8, 0) -- (3.8, 2.6) -- (2.4, 2.6);
+  % E1 on top left
+  \fill[white] (0.7, 2.35) rectangle (0.88, 2.85);
+  \draw[thick] (0.7, 2.32) -- (0.7, 2.88);
+  \draw[very thick] (0.85, 2.46) -- (0.85, 2.74);
+  \node[above=4pt] at (0.78, 2.75) {$\mathcal{E}_1$};
+  % E2 on top right
+  \fill[white] (2.9, 2.35) rectangle (3.08, 2.85);
+  \draw[very thick] (2.9, 2.46) -- (2.9, 2.74);
+  \draw[thick] (3.05, 2.32) -- (3.05, 2.88);
+  \node[above=4pt] at (2.98, 2.75) {$\mathcal{E}_2$};
+  % Switch 1 and 2
+  \node[dot_node] (s1) at (1.4, 2.6) {}; \node[above=2pt] at (s1) {$1$};
+  \node[dot_node] (s2) at (2.4, 2.6) {}; \node[above=2pt] at (s2) {$2$};
+  \node[dot_node] (sc) at (1.9, 1.9) {};
+  \draw[thick] (sc) -- (s1);
+  % Middle branch: R1 and C2
+  \draw[thick] (sc) -- (1.9, 0);
+  \node[resistor_box, rotate=90] (R1) at (1.9, 1.25) {};
+  \node[right=3pt] at (R1.south) {$R_1$};
+  \fill[white] (1.65, 0.45) rectangle (2.15, 0.65);
+  \draw[thick] (1.65, 0.65) -- (2.15, 0.65);
+  \draw[thick] (1.65, 0.45) -- (2.15, 0.45);
+  \node[right=4pt] at (2.05, 0.55) {$C_2$};
+  % Bottom-left C1
+  \fill[white] (0.85, -0.25) rectangle (1.05, 0.25);
+  \draw[thick] (0.85, -0.25) -- (0.85, 0.25);
+  \draw[thick] (1.05, -0.25) -- (1.05, 0.25);
+  \node[left=4pt] at (0.85, 0.15) {$C_1$};
+  % Right R2
+  \node[resistor_box, rotate=90] (R2) at (3.8, 1.3) {};
+  \node[right=3pt] at (R2.south) {$R_2$};
+\end{tikzpicture}

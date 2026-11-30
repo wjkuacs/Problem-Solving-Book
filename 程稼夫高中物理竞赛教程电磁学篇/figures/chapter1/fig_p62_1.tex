@@ -1,0 +1,31 @@
+% fig_p62_1.tex
+\begin{tikzpicture}[scale=1.0]
+  \def\a{1.25}
+  \coordinate (O) at (0,0);
+  \coordinate (A) at (\a,0);
+  \coordinate (B) at (-\a,0);
+
+  % Axes
+  \draw[axis, thick] (-2.1,0) -- (2.3,0) node[above] {$x$};
+  \draw[axis, thick] (0,-0.4) -- (0,2.0) node[right] {$y$};
+  \node[below=2pt] at (O) {$O$};
+
+  % Semicircle
+  \draw[thick] (A) arc (0:180:\a);
+  \draw[->, >=Latex, thick] (O) -- (45:\a);
+  \node[above left=-1pt] at (45:0.75) {$a$};
+
+  % Region labels
+  \node[left=2pt] at (0,1.65) {真空};
+  \node[left=2pt] at (0,0.55) {$\varepsilon_2$};
+  \node at (-0.35,-0.65) {$\varepsilon_1$};
+
+  % Charges A (+lambda) and B (-lambda)
+  \draw[fill=white, thick] (A) circle (3.5pt) node {\scriptsize $+$};
+  \node[below=4pt] at (A) {$A$};
+  \node[above right=2pt] at (A) {$+\lambda$};
+
+  \draw[fill=white, thick] (B) circle (3.5pt) node {\scriptsize $-$};
+  \node[below=4pt] at (B) {$B$};
+  \node[above left=2pt] at (B) {$-\lambda$};
+\end{tikzpicture}

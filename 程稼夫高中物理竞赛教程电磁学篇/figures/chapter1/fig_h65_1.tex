@@ -1,0 +1,33 @@
+% 1-习65: 100 块平行放置的正方形大导体板
+\begin{tikzpicture}[scale=1.0]
+  % Plates 1, 2, 3, 4, 99, 100
+  \foreach \x/\lbl in {0/1, 0.65/2, 1.3/3, 1.95/4, 3.35/99, 4.0/100} {
+    \draw[thick, pattern=north east lines, pattern color=gray!65] (\x, 0) rectangle (\x+0.12, 2.0);
+    \node[below=3pt, font=\small] at (\x+0.06, 0) {\lbl};
+  }
+
+  % Dashed continuation
+  \draw[dashed, thick] (2.25, 1.0) -- (3.15, 1.0);
+
+  % Ground on plate 1
+  \draw[thick] (0, 0.3) to[out=190, in=90] (-0.35, -0.2);
+  \draw[thick] (-0.55, -0.2) -- (-0.15, -0.2);
+  \draw[thick] (-0.48, -0.3) -- (-0.22, -0.3);
+  \draw[thick] (-0.40, -0.4) -- (-0.30, -0.4);
+
+  % Ground on plate 100
+  \draw[thick] (4.12, 0.3) to[out=-10, in=90] (4.47, -0.2);
+  \draw[thick] (4.27, -0.2) -- (4.67, -0.2);
+  \draw[thick] (4.34, -0.3) -- (4.60, -0.3);
+  \draw[thick] (4.42, -0.4) -- (4.52, -0.4);
+
+  % Dimension d
+  \draw[thin] (0.12, 2.1) -- (0.12, 2.6);
+  \draw[thin] (0.65, 2.1) -- (0.65, 2.6);
+  \draw[<->, >=Latex, thin] (0.12, 2.38) -- (0.65, 2.38) node[midway, fill=white, inner sep=1.5pt] {$d$};
+
+  % Dimension L
+  \draw[thin] (4.3, 2.0) -- (4.85, 2.0);
+  \draw[thin] (4.3, 0) -- (4.85, 0);
+  \draw[<->, >=Latex, thin] (4.65, 0) -- (4.65, 2.0) node[midway, fill=white, inner sep=2pt] {$L$};
+\end{tikzpicture}

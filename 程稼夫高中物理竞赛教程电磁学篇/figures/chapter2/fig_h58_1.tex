@@ -1,0 +1,21 @@
+% Figure 2-h58
+\begin{tikzpicture}[scale=0.95]
+  \node[dot_node] (Q) at (0, 3.8) {}; \node[above=2pt] at (Q) {$Q$};
+  \node[dot_node] (P) at (0, 0) {}; \node[below=2pt] at (P) {$P$};
+  \draw[thick] (Q) -- (0, 3.2);
+  % Diode D pointing down
+  \filldraw[thick, fill=gray!50] (-0.22, 3.2) -- (0.22, 3.2) -- (0, 2.8) -- cycle;
+  \draw[thick] (-0.22, 2.8) -- (0.22, 2.8);
+  \node[right=4pt] at (0.22, 3.0) {$D$};
+  \draw[thick] (0, 2.8) -- (0, 2.0);
+  % Battery E, r
+  \draw[very thick] (-0.15, 2.0) -- (0.15, 2.0);
+  \draw[thick] (-0.3, 1.85) -- (0.3, 1.85);
+  \node[left=4pt] at (-0.2, 1.92) {$r$};
+  \node[right=4pt] at (0.2, 1.92) {$\mathcal{E}$};
+  \draw[thick] (0, 1.85) -- (0, 1.2);
+  % Resistor R'
+  \node[resistor_box, rotate=90] (Rp) at (0, 0.8) {};
+  \node[right=3pt] at (Rp.south) {$R'$};
+  \draw[thick] (0, 0.4) -- (P);
+\end{tikzpicture}

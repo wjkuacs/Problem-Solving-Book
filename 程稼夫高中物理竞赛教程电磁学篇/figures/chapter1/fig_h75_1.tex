@@ -1,0 +1,24 @@
+% 1-习75: 平行板电容器间抽出厚导体板 bc
+\begin{tikzpicture}[scale=1.0]
+  % Plates a and d
+  \draw[thick] (0, 1.4) -- (2.2, 1.4);
+  \node[left=3pt] at (0, 1.4) {$a$};
+  \draw[thick] (0, 0) -- (2.2, 0);
+  \node[left=3pt] at (0, 0) {$d$};
+
+  % Thick conductor plate bc
+  \draw[thick, fill=gray!15] (0, 0.35) rectangle (2.2, 1.05);
+  \node[left=3pt] at (0, 1.05) {$b$};
+  \node[left=3pt] at (0, 0.35) {$c$};
+
+  % Circuit with battery E and resistor R
+  \draw[thick] (1.1, 1.4) -- (1.1, 2.0) -- (3.1, 2.0) -- (3.1, 1.45);
+  \draw[thick] (2.8, 1.45) -- (3.4, 1.45);
+  \draw[very thick] (2.98, 1.32) -- (3.22, 1.32);
+  \node[above right=2pt] at (3.2, 1.45) {$\mathcal{E}$};
+
+  \draw[thick] (3.1, 1.32) -- (3.1, 0.95);
+  \draw[thick] (2.96, 0.25) rectangle (3.24, 0.95);
+  \node[right=3pt] at (3.24, 0.6) {$R$};
+  \draw[thick] (3.1, 0.25) -- (3.1, -0.5) -- (1.1, -0.5) -- (1.1, 0);
+\end{tikzpicture}

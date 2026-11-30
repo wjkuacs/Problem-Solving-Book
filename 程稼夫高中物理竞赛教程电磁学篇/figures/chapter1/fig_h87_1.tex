@@ -1,0 +1,19 @@
+% 1-习87: 均匀介质中点电荷电场内的导体球
+\begin{tikzpicture}[scale=1.0]
+  % Conductor sphere radius R=1.1
+  \draw[thick] (0, 0) circle (1.1);
+  \node[left=4pt, align=center] at (-1.1, 0.15) {$Q$\\$(\phi_0)$};
+  \node[right=4pt] at (1.55, 0) {$\varepsilon$};
+
+  % Radius R
+  \draw[->, >=Latex, thick] (0, 0) -- (-45:1.1) node[midway, below left=0pt] {$R$};
+
+  % Vertical axis e_z and charge q at a
+  \draw[->, >=Latex, thick] (0, 0) -- (0, 2.3) node[right] {$\boldsymbol{e}_z$};
+  \fill (0, 1.65) circle (1.8pt) node[left=3pt] {$a$} node[right=3pt] {$q$};
+
+  % Radial vector r at angle theta
+  \draw[->, >=Latex, thick] (0, 0) -- (45:2.1) node[pos=0.75, below right=1pt] {$r$};
+  \draw[thin] (0, 0.45) arc (90:45:0.45);
+  \node[font=\small] at (0.2, 0.58) {$\theta$};
+\end{tikzpicture}

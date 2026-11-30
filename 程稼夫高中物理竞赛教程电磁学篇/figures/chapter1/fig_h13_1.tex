@@ -1,0 +1,37 @@
+% 1-习13: 半导体 p-n 结实变结模型
+\begin{tikzpicture}[scale=1.0]
+  % Vertical boundaries
+  \draw[thick] (-1.2, -1.6) -- (-1.2, 1.6);
+  \draw[thick] (0, -1.6) -- (0, 1.6);
+  \draw[thick] (1.4, -1.6) -- (1.4, 1.6);
+
+  % x axis
+  \draw[->, >=Latex, thick] (-2.0, 0) -- (2.3, 0) node[above] {$x$};
+  \fill (-1.2, 0) circle (1.6pt) node[below left=1pt] {$-x_n$};
+  \node[above left=1pt] at (0, 0) {$O$};
+  \fill (1.4, 0) circle (1.6pt) node[below right=1pt] {$x_p$};
+
+  % + charges in n region (-1.2 to 0)
+  \foreach \y in {1.25, 0.5, -0.5, -1.25} {
+    \node at (-0.85, \y) {$+$};
+    \node at (-0.35, \y) {$+$};
+  }
+  \foreach \y in {0.88, -0.88} {
+    \node at (-0.6, \y) {$+$};
+  }
+
+  % - charges in p region (0 to 1.4)
+  \foreach \y in {1.25, 0.5, -0.5, -1.25} {
+    \node at (0.35, \y) {$-$};
+    \node at (0.7, \y) {$-$};
+    \node at (1.05, \y) {$-$};
+  }
+  \foreach \y in {0.88, -0.88} {
+    \node at (0.52, \y) {$-$};
+    \node at (0.88, \y) {$-$};
+  }
+
+  % Region labels
+  \node[below] at (-0.6, -1.65) {n区};
+  \node[below] at (0.7, -1.65) {p区};
+\end{tikzpicture}

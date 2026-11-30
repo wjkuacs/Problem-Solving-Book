@@ -1,0 +1,22 @@
+% ch3_p30_1
+\begin{tikzpicture}[scale=0.95]
+  % Axes: y horizontal right, x vertical down
+  \draw[axis] (-1.6, 0) -- (2.0, 0) node[right] {$y$};
+  \draw[axis] (0, 0) -- (0, -2.8) node[right] {$x$};
+  \node[above] at (0, 0.05) {$O$};
+
+  % Circle centered at (0, -1.1) with radius 1.1
+  \coordinate (C) at (0, -1.1);
+  \draw[thick] (C) circle[radius=1.1];
+
+  % Radius r at angle omega_0 t from +x? Wait: from upward vertical (towards O)
+  \coordinate (P) at ($(C)+(52:1.1)$);
+  \draw[thick] (C) -- (P) node[midway, below right] {$r$};
+
+  % Angle omega_0 t
+  \draw[->, thick] (C) ++(90:0.42) arc[start angle=90, end angle=52, radius=0.42];
+  \node[above right] at ($(C)+(75:0.45)$) {$\omega_0 t$};
+
+  % Tangent velocity v_{0y2}
+  \draw[->, thick] (P) -- ++(-38:0.85) node[right] {$v_{0y2}$};
+\end{tikzpicture}

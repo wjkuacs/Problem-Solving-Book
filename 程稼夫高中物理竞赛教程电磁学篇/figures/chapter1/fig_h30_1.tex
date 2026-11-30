@@ -1,0 +1,16 @@
+% 1-习30: 正方形四个顶点上的四个相同导体球
+\begin{tikzpicture}[scale=1.0]
+  \draw[thick] (0, 0) rectangle (2.2, 2.2);
+
+  % Nodes 1, 2, 3, 4
+  \draw[thick, fill=white] (0, 2.2) circle (2.2pt) node[above left=2pt] {1};
+  \draw[thick, fill=white] (2.2, 2.2) circle (2.2pt) node[above right=2pt] {2};
+  \draw[thick, fill=white] (2.2, 0) circle (2.2pt) node[below right=2pt] {3};
+  \draw[thick, fill=white] (0, 0) circle (2.2pt) node[below left=2pt] {4};
+
+  % Side labels r
+  \node[above=2pt] at (1.1, 2.2) {$r$};
+  \node[below=2pt] at (1.1, 0) {$r$};
+  \node[left=2pt] at (0, 1.1) {$r$};
+  \node[right=2pt] at (2.2, 1.1) {$r$};
+\end{tikzpicture}

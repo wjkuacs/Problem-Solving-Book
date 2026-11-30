@@ -1,0 +1,33 @@
+% ch4_e3_1: Square loop entering bounded magnetic field strip of width S
+\begin{tikzpicture}[scale=0.95]
+  % Magnetic field boundaries x=0 and x=S
+  \draw[thick] (0, -0.5) -- (0, 2.5);
+  \draw[thick] (0.85, -0.5) -- (0.85, 2.5);
+
+  % x-axis
+  \draw[axis] (0, 0) -- (1.8, 0) node[above] {$x$};
+  \node[below left=1pt] at (0, 0) {$O$};
+  \node[below right=1pt] at (0.85, 0) {$S$};
+
+  % Magnetic field crosses
+  \foreach \y in {-0.25, 0.25, 0.75, 1.25, 1.75, 2.25} {
+    \node[teal!75!black] at (0.28, \y) {$\times$};
+    \node[teal!75!black] at (0.57, \y) {$\times$};
+  }
+  \node[teal!75!black, right=2pt] at (0.85, 2.0) {$\boldsymbol{B}$};
+
+  % Square loop abcd
+  \draw[thick] (-1.8, 0.45) rectangle (0, 2.05);
+  \node[above left=-1pt] at (-1.8, 2.05) {$a$};
+  \node[above left=-1pt] at (0, 2.05) {$b$};
+  \node[below left=-1pt] at (0, 0.45) {$c$};
+  \node[below left=-1pt] at (-1.8, 0.45) {$d$};
+
+  % Velocity v0
+  \draw[vec] (0, 1.25) -- (0.65, 1.25) node[right=12pt] {$v_0$};
+
+  % Dimension l
+  \draw[thin] (-1.95, 2.05) -- (-2.45, 2.05);
+  \draw[thin] (-1.95, 0.45) -- (-2.45, 0.45);
+  \draw[<->, >=Latex] (-2.2, 0.45) -- (-2.2, 2.05) node[midway, fill=white, inner sep=1.5pt] {$l$};
+\end{tikzpicture}

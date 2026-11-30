@@ -1,0 +1,64 @@
+% ch4_p21_1: Equivalent circuit of ring and three voltmeters around solenoid
+\begin{tikzpicture}[scale=0.9]
+  \coordinate (A) at (0, 2.2);
+  \coordinate (B) at (0, -2.2);
+
+  % Center branch A - V0 - B
+  \draw[thick] (A) -- (B);
+  \draw[dashed, thick] (0,0) circle (0.7);
+  \node[resistor_box, rotate=90] at (0, 0.1) {};
+  \node[right=4pt] at (0, 0.1) {$R_{V0}$};
+  \draw[current] (0, 1.75) -- (0, 1.45);
+  \node[right=2pt] at (0, 1.6) {$I_0$};
+
+  % Inner left arc (R1, E0/2)
+  \draw[thick] (A) .. controls (-1.8, 1.9) and (-1.8, -1.9) .. (B);
+  \node[resistor_box, rotate=42] at (-1.18, 1.12) {};
+  \node[below right=2pt] at (-1.18, 1.12) {$R_1$};
+  \draw[current] (-0.65, 1.92) -- (-0.38, 2.04);
+  \node[below=2pt] at (-0.52, 1.92) {$I_1$};
+  % Battery on inner left arc
+  \fill[white] (-1.48, -0.45) rectangle (-1.22, -0.20);
+  \draw[thick] (-1.50, -0.25) -- (-1.20, -0.25);
+  \draw[very thick] (-1.43, -0.37) -- (-1.27, -0.37);
+  \node[right=3pt] at (-1.22, -0.31) {$\mathcal{E}_0/2$};
+
+  % Outer left arc (RV1, E0/2)
+  \draw[thick] (A) .. controls (-3.0, 2.8) and (-3.0, -2.8) .. (B);
+  \node[resistor_box, rotate=46] at (-1.95, 1.52) {};
+  \node[above left=2pt] at (-1.95, 1.52) {$R_{V1}$};
+  \draw[current] (-1.2, 2.35) -- (-0.9, 2.38);
+  \node[above=2pt] at (-1.08, 2.36) {$I_1'$};
+  % Battery on outer left arc
+  \fill[white] (-2.38, -0.45) rectangle (-2.12, -0.20);
+  \draw[thick] (-2.40, -0.25) -- (-2.10, -0.25);
+  \draw[very thick] (-2.33, -0.37) -- (-2.17, -0.37);
+  \node[left=3pt] at (-2.38, -0.31) {$\mathcal{E}_0/2$};
+
+  % Inner right arc (R2, E0/2)
+  \draw[thick] (A) .. controls (1.8, 1.9) and (1.8, -1.9) .. (B);
+  \node[resistor_box, rotate=-42] at (1.18, 1.12) {};
+  \node[below left=2pt] at (1.18, 1.12) {$R_2$};
+  \draw[current] (0.38, 2.04) -- (0.65, 1.92);
+  \node[below=2pt] at (0.52, 1.92) {$I_2$};
+  % Battery on inner right arc
+  \fill[white] (1.22, -0.45) rectangle (1.48, -0.20);
+  \draw[thick] (1.20, -0.25) -- (1.50, -0.25);
+  \draw[very thick] (1.27, -0.37) -- (1.43, -0.37);
+  \node[left=3pt] at (1.22, -0.31) {$\mathcal{E}_0/2$};
+
+  % Outer right arc (RV2, E0/2)
+  \draw[thick] (A) .. controls (3.0, 2.8) and (3.0, -2.8) .. (B);
+  \node[resistor_box, rotate=-46] at (1.95, 1.52) {};
+  \node[above right=2pt] at (1.95, 1.52) {$R_{V2}$};
+  \draw[current] (0.9, 2.38) -- (1.2, 2.35);
+  \node[above=2pt] at (1.08, 2.36) {$I_2'$};
+  % Battery on outer right arc
+  \fill[white] (2.12, -0.45) rectangle (2.38, -0.20);
+  \draw[thick] (2.10, -0.25) -- (2.40, -0.25);
+  \draw[very thick] (2.17, -0.37) -- (2.33, -0.37);
+  \node[right=3pt] at (2.38, -0.31) {$\mathcal{E}_0/2$};
+
+  \node[above=2pt] at (A) {$A$};
+  \node[below=2pt] at (B) {$B$};
+\end{tikzpicture}

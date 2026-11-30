@@ -1,0 +1,54 @@
+% 4-习41
+\begin{tikzpicture}[scale=0.95]
+  % Left: battery V0, capacitor C, switch S (1, 2)
+  \draw (0,0) -- (0,1.0);
+  \draw[very thick] (-0.15,1.0) -- (0.15,1.0);
+  \draw[thick] (-0.3,1.2) -- (0.3,1.2);
+  \node[left] at (-0.25,1.0) {$V_0$};
+  \draw (0,1.2) -- (0,2.2) -- (0.7,2.2);
+
+  \draw[thick, fill=white] (0.7,2.2) circle (1.5pt);
+  \node[above] at (0.7,2.3) {$1$};
+
+  % Capacitor C
+  \draw (0,0) -- (2.0,0);
+  \draw (1.0,0) -- (1.0,0.9);
+  \draw[thick] (0.75,0.9) -- (1.25,0.9);
+  \draw[thick] (0.75,1.1) -- (1.25,1.1);
+  \node[right] at (1.3,1.0) {$C$};
+  \draw (1.0,1.1) -- (1.0,1.65);
+  \draw[thick, fill=white] (1.0,1.65) circle (1.5pt);
+
+  % Switch S blade to 2
+  \draw[thick, fill=white] (1.55,2.2) circle (1.5pt);
+  \node[above right] at (1.45,2.3) {$2$};
+  \draw[thick] (1.0,1.65) -- (1.65,2.55);
+  \node[above] at (1.15,2.7) {$S$};
+
+  % Horizontal rails (double line rails)
+  \draw[thick] (1.55,2.2) -- (5.5,2.2);
+  \draw[thick] (1.55,2.1) -- (5.5,2.1);
+  \draw[thick, dashed] (5.5,2.15) -- (6.1,2.15);
+
+  \draw[thick] (2.0,0) -- (5.5,0);
+  \draw[thick] (2.0,0.1) -- (5.5,0.1);
+  \draw[thick, dashed] (5.5,0.05) -- (6.1,0.05);
+
+  % Conducting rod (hatched) of mass m, resistance R
+  \draw[thick, fill=white] (3.85,-0.25) rectangle (4.0,2.45);
+  \foreach \y in {-0.2,-0.05,...,2.4} {
+    \draw (3.85,\y) -- (4.0,\y+0.1);
+  }
+  \node[above] at (3.92,2.45) {$m$};
+  \node[right] at (4.05,1.1) {$R$};
+
+  % Spacing l
+  \draw[<->, >=Latex] (5.8,0.05) -- (5.8,2.15) node[midway, fill=white, inner sep=2pt] {$l$};
+
+  % Magnetic field crosses
+  \foreach \x in {2.8, 4.9} {
+    \foreach \y in {-0.4, 1.1, 2.7} {
+      \node[teal!75!black] at (\x,\y) {$\times$};
+    }
+  }
+\end{tikzpicture}

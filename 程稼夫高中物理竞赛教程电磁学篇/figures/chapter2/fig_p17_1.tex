@@ -1,0 +1,35 @@
+% fig_p17_1.tex (2-练17)
+\begin{tikzpicture}[scale=1.0]
+  % Top branch: battery with internal resistance r
+  \draw[thick] (0, 0) -- (0, 2.4) -- (1.25, 2.4);
+  \draw[thick] (1.25, 2.1) -- (1.25, 2.7); % long plate (+)
+  \draw[very thick] (1.45, 2.25) -- (1.45, 2.55); % short plate (-)
+  \node[above] at (1.35, 2.7) {$r$};
+  \draw[thick] (1.45, 2.4) -- (2.8, 2.4) -- (2.8, 1.85);
+
+  % Variable resistor R on right vertical branch
+  \draw[thick] (2.58, 1.15) rectangle (3.02, 1.85);
+  \draw[->, >=Latex, thick] (2.25, 1.1) -- (3.35, 1.9);
+  \node[left] at (2.52, 1.5) {$R$};
+  \draw[thick] (2.8, 1.15) -- (2.8, 0);
+
+  % Middle branch: bulb 1 between A(0,0.8) and B(2.8,0.8)
+  \draw[thick] (0, 0.8) -- (1.15, 0.8);
+  \draw[thick] (1.4, 0.8) circle (0.25);
+  \draw[thick] (1.22, 0.62) -- (1.58, 0.98);
+  \draw[thick] (1.22, 0.98) -- (1.58, 0.62);
+  \draw[thick] (1.65, 0.8) -- (2.8, 0.8);
+  \node[left] at (0, 0.8) {$A$};
+  \node[right] at (2.8, 0.8) {$B$};
+
+  % Bottom branch: bulb 2 and switch K
+  \draw[thick] (0, 0) -- (1.15, 0);
+  \draw[thick] (1.4, 0) circle (0.25);
+  \draw[thick] (1.22, -0.18) -- (1.58, 0.18);
+  \draw[thick] (1.22, 0.18) -- (1.58, -0.18);
+  \draw[thick] (1.65, 0) -- (2.0, 0);
+  \node[dot_node] at (2.0, 0) {};
+  \draw[thick] (2.0, 0) -- (2.45, 0.25);
+  \draw[thick] (2.48, 0) -- (2.8, 0);
+  \node[below] at (2.25, -0.1) {$K$};
+\end{tikzpicture}

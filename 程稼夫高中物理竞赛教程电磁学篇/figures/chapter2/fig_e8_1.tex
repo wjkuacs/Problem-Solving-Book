@@ -1,0 +1,38 @@
+% fig_e8_1.tex (2-例8)
+\begin{tikzpicture}[scale=1.15]
+  \coordinate (B) at (2.4, 0);
+  \coordinate (D) at (2.4, 1.0);
+  \coordinate (C) at (2.4, 2.0);
+  \coordinate (E) at (2.4, 4.0);
+  \coordinate (A1) at (1.55, 1.0);
+  \coordinate (A2) at (0.8, 2.0);
+  \coordinate (A3) at (0, 0);
+
+  \draw[thick] (A3) -- (B) -- (E) -- cycle;
+  \draw[thick] (A2) -- (C) -- (A1);
+  \draw[thick] (A1) -- (D);
+
+  % Resistors
+  \draw (A3) -- (B) node[midway, resistor_box] {};
+  \draw (A3) -- (A2) node[midway, sloped, resistor_box] {};
+  \draw (A2) -- (E) node[midway, sloped, resistor_box] {};
+  \draw (A2) -- (C) node[midway, resistor_box] {};
+  \draw (A2) -- (A1) node[midway, sloped, resistor_box] {};
+  \draw (A1) -- (B) node[midway, sloped, resistor_box] {};
+  \draw (A1) -- (D) node[midway, resistor_box] {};
+  \draw (A1) -- (C) node[pos=0.32, sloped, resistor_box] {} node[pos=0.72, sloped, resistor_box] {};
+
+  % Labels
+  \node[below left] at (A3) {$A_3$};
+  \node[left] at (A2) {$A_2$};
+  \node[left=2pt] at (A1) {$A_1$};
+  \node[below right] at (B) {$B$};
+  \node[right] at (D) {$D$};
+  \node[right] at (C) {$C$};
+  \node[above] at (E) {$E$};
+  \node[right] at (2.95, 1.65) {$r_1$};
+  \draw[->, >=Latex, thin] (2.93, 1.65) -- (2.28, 1.65);
+  \node[font=\small] at (2.12, 1.25) {$1$};
+  \node[font=\small] at (2.15, 0.7) {$1$};
+  \node[font=\small] at (1.55, 0.35) {$1$};
+\end{tikzpicture}

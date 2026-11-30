@@ -1,0 +1,27 @@
+% fig_p5_1.tex (2-练5(b))
+\begin{tikzpicture}[scale=1.0]
+  \def\R{1.5}
+  % Outer sphere
+  \draw[thick] (0,0) circle (\R);
+  % Horizontal great circle
+  \draw[thick] (-\R, 0) arc[start angle=180, end angle=360, x radius=\R, y radius=0.45];
+  \draw[thick, dashed] (\R, 0) arc[start angle=0, end angle=180, x radius=\R, y radius=0.45];
+  % Vertical great circle
+  \draw[thick] (0, \R) arc[start angle=90, end angle=270, x radius=0.45, y radius=\R];
+  \draw[thick, dashed] (0, -\R) arc[start angle=-90, end angle=90, x radius=0.45, y radius=\R];
+  % Axes OA and OB
+  \draw[thick, dashed] (0, \R) -- (0, 0) -- (\R, 0);
+  \node[below left] at (0, 0) {$O$};
+  % Current leads
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.55 with {\arrow{Latex}}}] (0, \R+0.75) -- (0, \R);
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.55 with {\arrow{Latex}}}] (0, -\R) -- (0, -\R-0.75);
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.55 with {\arrow{Latex}}}] (-\R-0.75, 0) -- (-\R, 0);
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.55 with {\arrow{Latex}}}] (\R, 0) -- (\R+0.75, 0);
+  % Labels
+  \node[above right] at (0, \R) {$A$};
+  \node[right] at (0, -\R-0.35) {$A'$};
+  \node[above right] at (\R, 0) {$B$};
+  \node[above left] at (-\R, 0) {$B'$};
+  \node[below left] at (-0.42, -0.45) {$C$};
+  \node at (0.85, -1.7) {(b)};
+\end{tikzpicture}

@@ -1,0 +1,49 @@
+% ch3_p27_1
+\begin{tikzpicture}[scale=0.95]
+  % Axes
+  \draw[axis] (-2.1, 0) -- (2.1, 0) node[right] {$x$};
+  \draw[axis] (0, -0.2) -- (0, 3.3) node[right] {$y$};
+  \node[below] at (0, -0.05) {$O$};
+
+  % Points P(-a, 0) and R(a, 0)
+  \coordinate (P) at (-1.6, 0);
+  \coordinate (R) at (1.6, 0);
+  \node[below] at (P) {$P$};
+  \node[below] at (R) {$R$};
+
+  % Dashed vertical lines at x = +-r
+  \draw[dashed, thick] (-1.2, 0) -- (-1.2, 3.0);
+  \draw[dashed, thick] (1.2, 0) -- (1.2, 3.0);
+
+  % Curved magnetic field boundary
+  \draw[thick] (-1.1, 3.0) .. controls (-1.0, 0.5) and (-0.5, 0.05) .. (0, 0)
+    .. controls (0.5, 0.05) and (1.0, 0.5) .. (1.1, 3.0);
+
+  % Sample ion trajectory from P to R
+  \draw[thick, decoration={markings, mark=at position 0.55 with {\arrow{Latex}}}, postaction={decorate}]
+    (P) -- (-0.9, 1.05);
+  \draw[thick] (-0.9, 1.05) arc[start angle=150, end angle=30, radius=1.04];
+  \draw[thick] (0.9, 1.05) -- (R);
+
+  % Dashed circle
+  \draw[dashed, thick] (0, 1.65) circle[radius=1.18];
+
+  % Angle theta at P
+  \draw (P) ++(0:0.4) arc[start angle=0, end angle=50, radius=0.4];
+  \node at (-1.05, 0.25) {$\theta$};
+
+  % Label 磁场
+  \node at (-0.55, 2.85) {磁};
+  \node at (0.55, 2.85) {场};
+
+  % Dimensions r and a
+  \draw (0, -0.4) -- (0, -1.3);
+  \draw (-1.2, -0.4) -- (-1.2, -0.8);
+  \draw (1.2, -0.4) -- (1.2, -0.8);
+  \draw (1.6, -0.4) -- (1.6, -1.3);
+  \draw (-1.6, -0.4) -- (-1.6, -1.3);
+  \draw[<->, thick] (-1.2, -0.6) -- (0, -0.6) node[midway, fill=white, inner sep=2pt] {$r$};
+  \draw[<->, thick] (0, -0.6) -- (1.2, -0.6) node[midway, fill=white, inner sep=2pt] {$r$};
+  \draw[<->, thick] (-1.6, -1.1) -- (0, -1.1) node[midway, fill=white, inner sep=2pt] {$a$};
+  \draw[<->, thick] (0, -1.1) -- (1.6, -1.1) node[midway, fill=white, inner sep=2pt] {$a$};
+\end{tikzpicture}

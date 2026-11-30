@@ -1,0 +1,17 @@
+% 1-习7: X 轴上的三个点电荷
+\begin{tikzpicture}[scale=1.0]
+  % X axis
+  \draw[->, >=Latex, thick] (-2.2, 0) -- (2.4, 0) node[right] {$X$};
+
+  % Points A, O, B
+  \fill (-1.6, 0) circle (1.8pt) node[below=3pt] {$A$};
+  \fill (0, 0) circle (1.8pt) node[below=3pt] {$O$};
+  \fill (1.6, 0) circle (1.8pt) node[below=3pt] {$B$};
+
+  % Dimension lines r and r
+  \draw[thin] (-1.6, 0.2) -- (-1.6, 0.75);
+  \draw[thin] (0, 0.2) -- (0, 0.75);
+  \draw[thin] (1.6, 0.2) -- (1.6, 0.75);
+  \draw[<->, >=Latex, thin] (-1.6, 0.52) -- (0, 0.52) node[midway, fill=white, inner sep=2pt] {$r$};
+  \draw[<->, >=Latex, thin] (0, 0.52) -- (1.6, 0.52) node[midway, fill=white, inner sep=2pt] {$r$};
+\end{tikzpicture}

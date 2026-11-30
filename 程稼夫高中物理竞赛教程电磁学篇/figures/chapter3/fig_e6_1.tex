@@ -1,0 +1,36 @@
+% ch3_e6_1
+\begin{tikzpicture}[scale=0.95]
+  % Axes: x right, y down
+  \draw[axis] (-1.2, 0) -- (3.2, 0) node[right] {$x$};
+  \draw[axis] (0, 0) -- (0, -2.5) node[right] {$y$};
+  \node[above] at (0, 0.05) {$O$};
+
+  % Magnetic field boundary at y = L
+  \draw[thick] (-1.0, -1.7) -- (3.0, -1.7);
+
+  % Circle centered at O' = (1.05, -0.82), radius ~1.22 passing through O
+  \coordinate (Op) at (1.05, -0.82);
+  \node[below right] at (Op) {$O'$};
+  % Arc from O(142 deg) around bottom to x-axis(38 deg)
+  \draw[thick] (0, 0) arc[start angle=142, end angle=398, radius=1.33];
+
+  % Velocity vectors at O
+  \draw[->, thick] (0, 0) -- (-0.82, 0) node[above] {$v_0$};
+  \draw[->, thick] (0, 0) -- (0.65, 0) node[above] {$v_0$};
+  \draw[->, thick] (0, 0) -- (0, -0.82) node[right=2pt] {$v_1$};
+  \draw[->, thick] (0, 0) -- (-0.82, -0.82) node[below left] {$v$};
+  \draw[dashed, thick] (-0.82, 0) -- (-0.82, -0.82) -- (0, -0.82);
+
+  % Radius OO' and vertical dashed line
+  \draw[thick] (0, 0) -- (Op);
+  \draw[dashed, thick] (1.05, 0) -- (Op);
+
+  % Angles theta
+  \draw (-0.4, 0) arc[start angle=180, end angle=225, radius=0.4];
+  \node at (-0.56, -0.21) {$\theta$};
+  \draw (Op) ++(90:0.42) arc[start angle=90, end angle=142, radius=0.42];
+  \node at (0.86, -0.25) {$\theta$};
+
+  % Exit velocity v at (0, -1.7)
+  \draw[->, thick] (0, -1.7) -- (0.65, -2.2) node[right] {$v$};
+\end{tikzpicture}

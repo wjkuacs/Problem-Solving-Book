@@ -1,0 +1,28 @@
+% ch4_p18_1: Eccentric cylinders with B in annular region
+\begin{tikzpicture}[scale=0.95]
+  % Outer circle centered at O1
+  \coordinate (O1) at (0,0);
+  \draw[thick] (O1) circle (1.7);
+
+  % Inner circle centered at O2
+  \coordinate (O2) at (0.45, -0.45);
+  \draw[thick] (O2) circle (0.9);
+
+  % Magnetic field crosses in outer region
+  \node[teal!75!black] at (-0.55, 1.0) {$\times$};
+  \node[teal!75!black] at (0.65, 1.0) {$\times$};
+  \node[teal!75!black] at (-1.1, 0.0) {$\times$};
+  \node[teal!75!black] at (1.45, 0.0) {$\times$};
+  \node[teal!75!black] at (-0.6, -1.1) {$\times$};
+  \node[teal!75!black] at (-1.05, 0.75) {$\boldsymbol{B}$};
+
+  % Vectors d, r1, r2 inside small circle
+  \coordinate (P) at (0.0, -1.05);
+  \draw[vec] (O1) -- (O2) node[midway, above right=-1pt] {$\boldsymbol{d}$};
+  \draw[vec] (O1) -- (P) node[midway, left] {$\boldsymbol{r}_1$};
+  \draw[vec] (O2) -- (P) node[midway, below right=-1pt] {$\boldsymbol{r}_2$};
+
+  \node[above left=-2pt] at (O1) {$O_1$};
+  \node[right] at (O2) {$O_2$};
+  \node[below] at (P) {$P$};
+\end{tikzpicture}

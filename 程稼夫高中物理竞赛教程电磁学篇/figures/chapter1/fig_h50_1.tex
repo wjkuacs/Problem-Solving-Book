@@ -1,0 +1,25 @@
+% 1-习50: 接地导体球与对称放置的两个正点电荷
+\begin{tikzpicture}[scale=1.0]
+  % Grounded sphere at origin, radius r=0.7
+  \draw[thick] (0, 0) circle (0.7);
+  \draw[->, >=Latex, thick] (0, 0) -- (45:0.7) node[midway, below right=-1pt] {$r$};
+
+  % Ground on bottom left
+  \draw[thick] (-0.65, -0.25) to[out=200, in=90] (-0.9, -0.65);
+  \draw[thick] (-1.1, -0.65) -- (-0.7, -0.65);
+  \draw[thick] (-1.03, -0.75) -- (-0.77, -0.75);
+  \draw[thick] (-0.95, -0.85) -- (-0.85, -0.85);
+
+  % Two +q charges at (-2.3, 0) and (2.3, 0)
+  \draw[dashed, thick] (-2.3, 0) -- (-0.7, 0);
+  \draw[dashed, thick] (0.7, 0) -- (2.3, 0);
+  \fill (-2.3, 0) circle (1.6pt) node[left=2pt] {$+q$};
+  \fill (2.3, 0) circle (1.6pt) node[right=2pt] {$+q$};
+
+  % Dimension arrows d and d
+  \draw[thin] (-2.3, -1.0) -- (-2.3, -1.45);
+  \draw[thin] (0, -1.0) -- (0, -1.45);
+  \draw[thin] (2.3, -1.0) -- (2.3, -1.45);
+  \draw[<->, >=Latex, thin] (-2.3, -1.25) -- (0, -1.25) node[midway, fill=white, inner sep=2pt] {$d$};
+  \draw[<->, >=Latex, thin] (0, -1.25) -- (2.3, -1.25) node[midway, fill=white, inner sep=2pt] {$d$};
+\end{tikzpicture}

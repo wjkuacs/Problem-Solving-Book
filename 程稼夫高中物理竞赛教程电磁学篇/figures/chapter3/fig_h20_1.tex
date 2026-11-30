@@ -1,0 +1,35 @@
+% ch3_h20_1
+\begin{tikzpicture}[scale=1.0]
+  % Front rectangular face of duct
+  \coordinate (A) at (0, 0.85);
+  \coordinate (B) at (1.2, 0.85);
+  \coordinate (C) at (1.2, 0);
+  \coordinate (D) at (0, 0);
+
+  % Back shifted by (1.9, 1.35)
+  \coordinate (A1) at (1.9, 2.2);
+  \coordinate (B1) at (3.1, 2.2);
+  \coordinate (C1) at (3.1, 1.35);
+
+  \draw[thick] (A) -- (B) -- (C) -- (D) -- cycle;
+  \draw[thick] (A) -- (A1) -- (B1) -- (B);
+  \draw[thick] (B1) -- (C1) -- (C);
+
+  % Dimension a on front face
+  \draw[thick] (-0.1, 0.85) -- (-0.6, 0.85);
+  \draw[thick] (-0.1, 0) -- (-0.6, 0);
+  \draw[<->, thick] (-0.35, 0) -- (-0.35, 0.85) node[midway, fill=white, inner sep=2pt] {$a$};
+
+  % Flow arrows out of front face
+  \foreach \x in {0.25, 0.55, 0.85} {
+    \foreach \y in {0.2, 0.42, 0.64} {
+      \draw[->, thick] (\x+0.12, \y+0.08) -- (\x, \y);
+    }
+  }
+
+  % B field upward
+  \draw[->, thick] (1.5, 1.55) -- (1.5, 2.95) node[left] {$B$};
+
+  % Current I rightward
+  \draw[->, thick] (1.9, 1.1) -- (3.65, 1.1) node[below] {$I$};
+\end{tikzpicture}

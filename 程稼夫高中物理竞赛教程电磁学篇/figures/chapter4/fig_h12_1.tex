@@ -1,0 +1,31 @@
+% 4-习12
+\begin{tikzpicture}[scale=0.95]
+  % Square loop of side L
+  \draw[thick] (-0.6,2.1) rectangle (0.6,3.3);
+
+  % Dimension L for loop
+  \draw (0.75,2.1) -- (1.15,2.1);
+  \draw (0.75,3.3) -- (1.15,3.3);
+  \draw[<->, >=Latex] (0.95,2.1) -- (0.95,3.3) node[midway, fill=white, inner sep=2pt] {$L$};
+
+  % Dimension h above MN
+  \draw[<->, >=Latex] (0.95,1.0) -- (0.95,2.1) node[midway, fill=white, inner sep=2pt] {$h$};
+
+  % Magnetic field region MN (height L)
+  \draw[thick] (-1.6,1.0) -- (1.6,1.0);
+  \draw[thick] (-1.6,-0.2) -- (1.6,-0.2);
+  \node[above left] at (-1.4,1.0) {$M$};
+  \node[above right] at (1.4,1.0) {$N$};
+
+  % Dimension L for field region
+  \draw (-1.7,1.0) -- (-2.1,1.0);
+  \draw (-1.7,-0.2) -- (-2.1,-0.2);
+  \draw[<->, >=Latex] (-1.9,-0.2) -- (-1.9,1.0) node[midway, fill=white, inner sep=2pt] {$L$};
+
+  % Crosses inside field region
+  \foreach \x in {-1.0, 0, 1.0} {
+    \foreach \y in {0.15, 0.65} {
+      \node[teal!75!black] at (\x,\y) {$\times$};
+    }
+  }
+\end{tikzpicture}

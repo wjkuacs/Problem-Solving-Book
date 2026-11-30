@@ -1,0 +1,31 @@
+% ch5_e2_1: Oscilloscope trace with 0.7V diode dead-zone
+\begin{tikzpicture}[scale=0.95]
+  % Grid 5x2
+  \draw[thin] (0,-1.1) rectangle (5.0,1.1);
+  \foreach \x in {1,2,3,4} {
+    \draw[thin] (\x,-1.1) -- (\x,1.1);
+  }
+  \draw[thin] (0,0) -- (5.0,0);
+  \draw[dashed] (0,0.4) -- (5.0,0.4);
+  \draw[dashed] (0,-0.4) -- (5.0,-0.4);
+
+  % Y-axis labels
+  \node[left] at (0,0.4) {$0.7$};
+  \node[left] at (0,0) {$0$};
+  \node[left] at (0,-0.4) {$-0.7$};
+
+  % Slanted segments and thick horizontal segments on y=0
+  \draw[thick] (0,0) -- (0.28,0.4);
+  \draw[ultra thick] (0.22,0) -- (1.65,0);
+  \draw[thick] (1.65,0.4) -- (2.3,0) -- (2.3,-0.4);
+  \draw[ultra thick] (2.35,0) -- (3.6,0);
+  \draw[thick] (3.65,-0.4) -- (4.25,0.4);
+  \draw[ultra thick] (4.3,0) -- (5.0,0);
+
+  % 4V range on right
+  \draw[thin] (5.15,1.1) -- (5.65,1.1);
+  \draw[thin] (5.15,-1.1) -- (5.65,-1.1);
+  \draw[->, >=Latex, thin] (5.4,0.35) -- (5.4,1.05);
+  \draw[->, >=Latex, thin] (5.4,-0.35) -- (5.4,-1.05);
+  \node at (5.4,0) {$4\mathrm{V}$};
+\end{tikzpicture}

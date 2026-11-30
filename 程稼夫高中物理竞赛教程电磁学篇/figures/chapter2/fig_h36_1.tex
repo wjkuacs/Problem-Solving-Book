@@ -1,0 +1,21 @@
+% Figure 2-h36
+\begin{tikzpicture}[scale=0.95]
+  \coordinate (A) at (0, 2.6);
+  \coordinate (B) at (-2.0, 0);
+  \coordinate (C) at (2.0, 0);
+  \coordinate (D) at (0, 0.9);
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+  \draw[thick] (A) -- (D);
+  \draw[thick] (B) -- (D);
+  \draw[thick] (C) -- (D);
+  \node[resistor_box, rotate=52.4, minimum width=6.5mm] at ($(A)!0.5!(B)$) {};
+  \node[resistor_box, rotate=-52.4, minimum width=6.5mm] at ($(A)!0.5!(C)$) {};
+  \node[resistor_box, minimum width=6.5mm] at ($(B)!0.5!(C)$) {};
+  \node[resistor_box, rotate=90, minimum width=6.5mm] at ($(A)!0.5!(D)$) {};
+  \node[resistor_box, rotate=24.2, minimum width=6.5mm] at ($(B)!0.5!(D)$) {};
+  \node[resistor_box, rotate=-24.2, minimum width=6.5mm] at ($(C)!0.5!(D)$) {};
+  \node[above=2pt] at (A) {$A$};
+  \node[below left=1pt] at (B) {$B$};
+  \node[below right=1pt] at (C) {$C$};
+  \node[above right=2pt] at (D) {$D$};
+\end{tikzpicture}

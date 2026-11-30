@@ -1,0 +1,46 @@
+% 4-习10
+\begin{tikzpicture}[scale=1.0]
+  % Inclined rails at angle alpha = 30 deg
+  % Left rail: (0,2.2) to (3.2,0.35)
+  % Right rail: (1.5,3.0) to (4.7,1.15)
+  \coordinate (Ltop) at (0,2.2);
+  \coordinate (Lbot) at (3.2,0.35);
+  \coordinate (Rtop) at (1.5,3.0);
+  \coordinate (Rbot) at (4.7,1.15);
+
+  \draw[thick] (Ltop) -- (Lbot);
+  \draw[thick] (Rtop) -- (Rbot);
+
+  % Horizontal reference and angle alpha
+  \draw[dashed, thick] (2.0,0.35) -- (3.2,0.35);
+  \draw (2.55,0.35) arc[start angle=180, end angle=150, radius=0.65];
+  \node[left] at (2.5,0.52) {$\alpha$};
+
+  % Top circuit: battery (E, r) and variable resistor R
+  \draw[thick] (Ltop) -- (0.4,2.41);
+  \draw[thick] (0.3,2.58) -- (0.5,2.24); % short thick?
+  \draw[very thick] (0.36,2.52) -- (0.48,2.32);
+  \draw[thick] (0.45,2.68) -- (0.7,2.25); % long thin
+  \node[left] at (0.3,2.55) {$\mathcal{E}$};
+  \node[below right] at (0.5,2.3) {$r$};
+  \draw[thick] (0.58,2.47) -- (0.75,2.56);
+
+  % Resistor R along top edge
+  \draw[thick, fill=white] (0.7,2.63) -- (1.15,2.87) -- (1.25,2.71) -- (0.8,2.47) -- cycle;
+  \node[below right] at (1.0,2.6) {$R$};
+  \draw[thick] (1.2,2.79) -- (Rtop);
+
+  % Sliding contact arrow on R
+  \draw[->, >=Latex, thick] (1.35,2.9) -- (1.05,3.25) -- (0.65,3.03) -- (0.92,2.75);
+
+  % Metal rod ab across rails
+  \coordinate (a) at (1.9,1.1);
+  \coordinate (b) at (3.4,1.9);
+  \draw[thick, fill=white] (1.82,1.06) -- (3.32,1.86) -- (3.46,1.94) -- (1.96,1.14) -- cycle;
+  \draw[thick, fill=white] (a) ++(-0.1,-0.06) -- ++(1.5,0.8) -- ++(0.08,-0.13) -- ++(-1.5,-0.8) -- cycle;
+  \node[below left] at (1.85,1.05) {$a$};
+  \node[above left] at (3.35,1.95) {$b$};
+
+  % Magnetic field B perpendicular upward from rail plane
+  \draw[bfield] (1.8,1.75) -- (2.65,3.2) node[above right] {$\pmb{B}$};
+\end{tikzpicture}

@@ -1,0 +1,26 @@
+% 1-习89: 填充两种均匀电介质的球形电容器
+\begin{tikzpicture}[scale=1.0]
+  % Right half shaded (epsilon2)
+  \begin{scope}
+    \clip (0, -1.55) rectangle (1.55, 1.55);
+    \fill[gray!18] (0, 0) circle (1.5);
+  \end{scope}
+  \begin{scope}
+    \clip (0, -0.8) rectangle (0.8, 0.8);
+    \fill[white] (0, 0) circle (0.75);
+  \end{scope}
+
+  % Inner and outer spheres
+  \draw[thick] (0, 0) circle (0.75);
+  \draw[thick] (0, 0) circle (1.5);
+  \draw[thick] (0, -1.5) -- (0, 1.5);
+
+  % Center O and radii a, b
+  \node[left=1pt] at (0, 0) {$O$};
+  \draw[->, >=Latex, thick] (0, 0) -- (38:0.75) node[right=1pt] {$a$};
+  \draw[->, >=Latex, thick] (0, 0) -- (-22:1.5) node[below right=0pt] {$b$};
+
+  % Dielectric labels
+  \node at (-1.12, 0) {$\varepsilon_1$};
+  \node at (1.12, 0) {$\varepsilon_2$};
+\end{tikzpicture}

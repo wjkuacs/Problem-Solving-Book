@@ -1,0 +1,28 @@
+% ch6_p2_1: Alternating voltage waveform U(t) with intervals dt1, dt2
+\begin{tikzpicture}[scale=1.0, >=Latex]
+  \draw[axis] (0,-1.5) -- (0,1.8) node[right] {$U$};
+  \draw[axis] (0,0) -- (5.4,0) node[below] {$t$};
+  \node[left] at (0,0) {$O$};
+
+  % Dashed U1 and U2 lines
+  \draw[dashed] (0,1.0) -- (4.8,1.0);
+  \node[left] at (0,1.0) {$U_1$};
+  \draw[dashed] (0,-1.0) -- (4.8,-1.0);
+  \node[left] at (0,-1.0) {$U_2$};
+
+  % Waveform: dt1 = 1.2, dt2 = 0.7
+  \draw[thick, domain=0.6:1.8, samples=40, smooth] plot (\x, {1.0*sin(deg((\x-0.6)*pi/1.2))});
+  \draw[thick, domain=1.8:2.5, samples=40, smooth] plot (\x, {-1.0*sin(deg((\x-1.8)*pi/0.7))});
+  \draw[thick, domain=2.5:3.7, samples=40, smooth] plot (\x, {1.0*sin(deg((\x-2.5)*pi/1.2))});
+  \draw[thick, domain=3.7:4.4, samples=40, smooth] plot (\x, {-1.0*sin(deg((\x-3.7)*pi/0.7))});
+
+  % Vertical dashed lines
+  \foreach \x in {0.6, 1.8, 2.5, 3.7, 4.4} {
+    \draw[dashed] (\x,0) -- (\x,-1.5);
+  }
+
+  \node at (1.2,-1.35) {$\Delta t_1$};
+  \node at (2.15,-1.35) {$\Delta t_2$};
+  \node at (3.1,-1.35) {$\Delta t_1$};
+  \node at (4.05,-1.35) {$\Delta t_2$};
+\end{tikzpicture}

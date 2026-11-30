@@ -1,0 +1,29 @@
+% ch3_h26_1
+\begin{tikzpicture}[scale=1.0]
+  % Outer and inner toroidal rings
+  \draw[thick] (0, 0) circle[radius=1.7];
+  \draw[thick] (0, 0) circle[radius=1.28];
+
+  % Mean radius R dashed circle with arrows
+  \draw[dashed, thick, decoration={markings,
+    mark=at position 0.2 with {\arrow{Latex}},
+    mark=at position 0.48 with {\arrow{Latex}},
+    mark=at position 0.76 with {\arrow{Latex}}}, postaction={decorate}]
+    (0, 0) circle[radius=1.49];
+
+  % Radius R arrow
+  \draw[->, thick] (0, 0) -- (220:1.49) node[midway, above left] {$R$};
+
+  % Point source P at angle -10 deg
+  \coordinate (P) at (-10:1.49);
+  \node[dot_node] at (P) {};
+  \node[right] at (1.82, -0.25) {$P$};
+
+  % Tangent dashed line and cone of angle 2 alpha
+  \draw[dashed, thick] (P) -- ++(80:1.45);
+  \draw[thick] (P) -- ++(90:1.45);
+  \draw[thick] (P) -- ++(70:1.45);
+  \draw (P) ++(70:0.85) arc[start angle=70, end angle=90, radius=0.85];
+  \draw (P) ++(70:0.92) arc[start angle=70, end angle=90, radius=0.92];
+  \node[above] at ($(P)+(80:1.52)$) {$2\alpha$};
+\end{tikzpicture}

@@ -1,0 +1,18 @@
+% Figure 2-h18
+\begin{tikzpicture}[scale=0.95]
+  \def\R{1.45}
+  \draw[thick] (0,0) circle (\R);
+  % Draw 6 battery symbols around the circle (with gaps)
+  \foreach \ang in {35, 130, 165, 240, 295, 345} {
+    \begin{scope}[rotate=\ang]
+      \fill[white] (\R-0.1, -0.08) rectangle (\R+0.1, 0.08);
+      \draw[thick] (\R-0.24, 0.06) -- (\R+0.24, 0.06);
+      \draw[very thick] (\R-0.12, -0.06) -- (\R+0.12, -0.06);
+    \end{scope}
+  }
+  % Nodes A and B
+  \node[dot_node] (A) at (85:\R) {};
+  \node[above] at (A) {$A$};
+  \node[dot_node] (B) at (195:\R) {};
+  \node[left] at (B) {$B$};
+\end{tikzpicture}

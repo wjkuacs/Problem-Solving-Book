@@ -1,0 +1,32 @@
+% fig_p42_1.tex
+\begin{tikzpicture}[scale=1.0]
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (3.9,0);
+
+  % Wire and three capacitors
+  \draw[thick] (A) -- (0.8,0);
+  \draw[thick] (0.8,-0.35) -- (0.8,0.35);
+  \draw[thick] (1.0,-0.35) -- (1.0,0.35);
+  \node[above=2pt] at (0.9,0.35) {$C_1$};
+  \node[below=2pt] at (0.9,-0.35) {$+q_1',-q_1'$};
+
+  \draw[thick] (1.0,0) -- (1.85,0);
+  \draw[thick] (1.85,-0.35) -- (1.85,0.35);
+  \draw[thick] (2.05,-0.35) -- (2.05,0.35);
+  \node[above=2pt] at (1.95,0.35) {$C_2$};
+  \node[below=2pt] at (1.95,-0.7) {$+q_2',-q_2'$};
+
+  \draw[thick] (2.05,0) -- (2.9,0);
+  \draw[thick] (2.9,-0.35) -- (2.9,0.35);
+  \draw[thick] (3.1,-0.35) -- (3.1,0.35);
+  \node[above=2pt] at (3.0,0.35) {$C_3$};
+  \node[below=2pt] at (3.0,-0.35) {$+q_3',-q_3'$};
+
+  \draw[thick] (3.1,0) -- (B);
+
+  \fill (A) circle (1.5pt) node[left=2pt] {$A$};
+  \fill (B) circle (1.5pt) node[right=2pt] {$B$};
+
+  % Dashed loop below
+  \draw[dashed, thick] (A) -- (0,-1.55) -- (3.9,-1.55) -- (B);
+\end{tikzpicture}

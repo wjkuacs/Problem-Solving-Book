@@ -1,0 +1,36 @@
+% ch5_p13_2: Diode clipper circuit with DC bias E
+\begin{tikzpicture}[scale=1.0, thick]
+  % Left AC source u
+  \draw (0,0) -- (0,1.1);
+  \draw (0,1.7) -- (0,2.8) -- (0.65,2.8);
+  \draw (0,1.4) circle (0.3);
+  \draw (-0.16,1.4) sin (-0.08,1.48) cos (0,1.4) sin (0.08,1.32) cos (0.16,1.4);
+  \node[below right=2pt] at (0.2,1.1) {$u$};
+
+  % Top resistor R
+  \draw (0.65,2.68) rectangle (1.55,2.92);
+  \node[above=2pt] at (1.1,2.92) {$R$};
+  \draw (1.55,2.8) -- (2.95,2.8);
+  \draw (3.0,2.8) circle (0.06) node[above=2pt] {$A$};
+
+  % Bottom rail
+  \draw (0,0) -- (2.95,0);
+  \draw (3.0,0) circle (0.06) node[below=2pt] {$B$};
+
+  % Nodes a and b
+  \node[above=2pt] at (2.1,2.8) {$a$};
+  \node[below=2pt] at (2.1,0) {$b$};
+
+  % Middle vertical branch: battery E (long top, short bottom) and diode D pointing up
+  \draw (2.1,2.8) -- (2.1,2.15);
+  \draw (1.8,2.15) -- (2.4,2.15);
+  \draw[line width=1.6pt] (1.96,1.98) -- (2.24,1.98);
+  \node[left=4pt] at (1.9,2.06) {$\mathcal{E}$};
+  \draw (2.1,1.98) -- (2.1,1.15);
+
+  % Diode D pointing up
+  \draw (1.82,1.15) -- (2.38,1.15);
+  \filldraw[fill=black!75] (2.1,1.15) -- (1.85,0.72) -- (2.35,0.72) -- cycle;
+  \node[left=4pt] at (1.85,0.95) {$D$};
+  \draw (2.1,0.72) -- (2.1,0);
+\end{tikzpicture}

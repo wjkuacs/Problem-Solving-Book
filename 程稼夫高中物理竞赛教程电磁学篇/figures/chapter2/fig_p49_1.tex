@@ -1,0 +1,27 @@
+% fig_p49_1.tex (2-练49)
+\begin{tikzpicture}[scale=1.0]
+  % Three squares side by side: x = 0..1.4, 1.4..2.4, 2.4..3.8; y = 0..1.4
+  \draw[thick] (0, 0) -- (3.8, 0) -- (3.8, 1.4) -- (0, 1.4) -- cycle;
+  \draw[thick] (1.4, 0) -- (1.4, 1.4);
+  \draw[thick] (2.4, 0) -- (2.4, 1.4);
+
+  % Horizontal resistors
+  \foreach \x in {0.7, 1.9, 3.1} {
+    \draw[thick, fill=white] (\x-0.25, 1.28) rectangle (\x+0.25, 1.52);
+    \draw[thick, fill=white] (\x-0.25, -0.12) rectangle (\x+0.25, 0.12);
+  }
+  % Vertical resistors
+  \foreach \x in {0, 1.4, 2.4, 3.8} {
+    \draw[thick, fill=white] (\x-0.12, 0.45) rectangle (\x+0.12, 0.95);
+  }
+
+  % Dashed boxes
+  \draw[thick, dashed, rounded corners=4pt] (-0.28, -0.28) rectangle (1.68, 1.68);
+  \draw[thick, dashed, rounded corners=4pt] (2.12, -0.28) rectangle (4.08, 1.68);
+
+  % Terminals A and B
+  \draw[thick] (-0.4, -0.5) to[bend left=20] (0, 0);
+  \node[below] at (-0.4, -0.5) {$A$};
+  \draw[thick] (3.8, 1.4) to[bend left=20] (4.3, 1.75);
+  \node[above] at (4.1, 1.75) {$B$};
+\end{tikzpicture}

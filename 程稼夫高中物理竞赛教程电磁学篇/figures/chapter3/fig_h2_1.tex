@@ -1,0 +1,15 @@
+% ch3_h2_1
+\begin{tikzpicture}[scale=1.0]
+  % Vertical axis
+  \draw[dashed, thick] (0, -1.2) -- (0, 1.5);
+  \draw[->, thick] (-0.22, 1.15) arc[start angle=160, end angle=380, x radius=0.22, y radius=0.08];
+  \node[above right] at (0.22, 1.18) {$\omega$};
+
+  % Horizontal ring in perspective
+  \draw[thick] (0, 0) ellipse[x radius=1.1, y radius=0.32];
+  \draw[->, thick] (0, 0) -- (-0.75, -0.21) node[midway, above left] {$R$};
+
+  % Magnetic field B upward
+  \draw[->, thick] (-1.5, -1.05) -- (-1.5, 0.95) node[above left] {$\boldsymbol{B}$};
+  \draw[->, thick] (1.5, -1.05) -- (1.5, 0.95);
+\end{tikzpicture}

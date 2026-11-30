@@ -1,0 +1,37 @@
+% 4-习7
+\begin{tikzpicture}[scale=1.0]
+  % Wheel: outer rim, inner rim, axle, 4 spokes
+  \def\Rout{1.3}
+  \def\Rin{1.12}
+  \def\Rax{0.28}
+  \draw[thick] (0,0) circle (\Rout);
+  \draw[thick, fill=white] (0,0) circle (\Rin);
+  \draw[thick, fill=white] (0,0) circle (\Rax);
+
+  % 4 spokes (top, bottom, left, right)
+  \draw[thick, fill=white] (-0.07,\Rax) rectangle (0.07,\Rin);
+  \draw[thick, fill=white] (-0.07,-\Rin) rectangle (0.07,-\Rax);
+  \draw[thick, fill=white] (-\Rin,-0.07) rectangle (-\Rax,0.07);
+  \draw[thick, fill=white] (\Rax,-0.07) rectangle (\Rin,0.07);
+  % Re-draw axle and inner rim cleanly
+  \draw[thick, fill=white] (0,0) circle (\Rax);
+
+  % Clockwise rotation arrow omega
+  \draw[->, >=Latex, thick] (165:1.55) arc[start angle=165, end angle=115, radius=1.55];
+  \node[above left] at (140:1.55) {$\omega$};
+
+  % Magnetic field B into page
+  \draw[thick] (-0.45,-0.55) circle (0.15);
+  \draw[thick] (-0.56,-0.66) -- (-0.34,-0.44);
+  \draw[thick] (-0.56,-0.44) -- (-0.34,-0.66);
+  \node[below left] at (-1.15,-1.1) {$\pmb{B}$};
+
+  % Brushes and external resistor R
+  \draw[thick] (-0.25,1.45) .. controls (-0.1,1.3) and (0.1,1.3) .. (0.25,1.45) -- (2.3,1.45) -- (2.3,0.95);
+  \draw[thick] (-0.25,0.42) .. controls (-0.1,0.28) and (0.1,0.28) .. (0.25,0.42) -- (2.3,0.42) -- (2.3,0.55);
+  \draw (2.3,0.95) node[resistor_box, rotate=90, anchor=east] (Rw) {};
+  \node[right] at (2.5,0.75) {$R$};
+  % Extend bottom wire to R
+  \draw[thick] (2.3,0.42) -- (2.3,0.15);
+  \draw[thick] (0.25,1.45) -- (2.3,1.45) -- (2.3,1.15);
+\end{tikzpicture}

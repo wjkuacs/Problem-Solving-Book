@@ -1,0 +1,47 @@
+% fig_p2_1.tex
+\begin{tikzpicture}[scale=1.0]
+  \def\R{2.2}
+  \coordinate (O) at (0,0);
+  \coordinate (Q1) at (0,\R);
+  \coordinate (Q2) at (0,-\R);
+  \def\ang{-38}
+  \coordinate (P) at (\ang:\R);
+
+  % Semicircle
+  \draw[thick] (Q1) arc (90:-90:\R);
+
+  % Vertical diameter
+  \draw[dashed] (Q1) -- (Q2);
+  \fill (O) circle (1.5pt) node[left=2pt] {$O$};
+  \fill (Q1) circle (1.5pt) node[above left=1pt] {$Q_1$};
+  \fill (Q2) circle (1.5pt) node[below left=1pt] {$Q_2$};
+  \node[left=2pt] at (0,0.55*\R) {$R$};
+
+  % Dashed lines to P
+  \draw[dashed] (O) -- (P);
+  \draw[dashed] (Q1) -- (P);
+  \draw[dashed] (Q2) -- (P);
+
+  % Tangent at P (angle = \ang + 90 = 52 deg)
+  \draw[dashed] ($ (P) + (\ang+90:1.6) $) -- ($ (P) + (\ang-90:1.9) $);
+
+  % Force vectors F1 and F2
+  \draw[vec] (P) -- ($ (Q1)!1.42!(P) $) node[below right] {$\pmb{F}_1$};
+  \draw[vec] (P) -- ($ (Q2)!1.55!(P) $) node[right] {$\pmb{F}_2$};
+
+  % Open circle for P
+  \draw[fill=white, thick] (P) circle (2.2pt);
+  \node[right=4pt] at (P) {$P$};
+  \node[below left=4pt] at (P) {$q$};
+
+  % Angle theta at O
+  \draw[->, >=Latex] (0,-0.75) arc (-90:\ang:0.75);
+  \node at (-65:1.0) {$\theta$};
+
+  % Angle theta/2 at P
+  \coordinate (Tup) at ($ (P) + (\ang+90:1.2) $);
+  \coordinate (F2tip) at ($ (Q2)!1.5!(P) $);
+  \pic[draw, angle radius=7mm] {angle = F2tip--P--Tup};
+  \pic[draw, angle radius=6mm] {angle = F2tip--P--Tup};
+  \node at ($ (P) + (39:1.38) $) {$\theta/2$};
+\end{tikzpicture}

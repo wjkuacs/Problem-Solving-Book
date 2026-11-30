@@ -1,0 +1,20 @@
+% fig_p61_1.tex
+\begin{tikzpicture}[scale=1.0]
+  \coordinate (O) at (0,0);
+  \draw[axis, thick] (O) -- (0,1.6) node[right] {$z$};
+  \draw[axis, thick] (O) -- (2.8,0) node[above] {$y$};
+  \draw[axis, thick] (O) -- (-0.9,-1.2) node[below] {$x$};
+  \node[left=2pt] at (O) {$O$};
+
+  % Conductor 1 (+Q)
+  \draw[thick] (0.25,-0.55) .. controls (0.15,-0.3) and (0.45,-0.25) .. (0.7,-0.35)
+    .. controls (0.95,-0.45) and (0.95,-0.75) .. (0.65,-0.8)
+    .. controls (0.35,-0.85) and (0.15,-0.75) .. (0.25,-0.55);
+  \node[below=2pt] at (0.55,-0.8) {$+Q$};
+
+  % Conductor 2 (-Q)
+  \draw[thick] (1.7,-0.75) .. controls (1.65,-0.4) and (2.05,-0.15) .. (2.25,-0.3)
+    .. controls (2.4,-0.45) and (2.15,-0.9) .. (1.9,-0.95)
+    .. controls (1.7,-1.0) and (1.65,-0.85) .. (1.7,-0.75);
+  \node[below right=1pt] at (1.95,-0.9) {$-Q$};
+\end{tikzpicture}

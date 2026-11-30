@@ -1,0 +1,26 @@
+% fig_p18_1.tex (2-练18)
+\begin{tikzpicture}[scale=1.0]
+  % Left vertical branch: battery E, r
+  \draw[thick] (0, 0) -- (0, 1.0);
+  \draw[very thick] (-0.15, 1.0) -- (0.15, 1.0);
+  \draw[thick] (-0.3, 1.2) -- (0.3, 1.2);
+  \node[above right] at (0.05, 1.2) {$\mathcal{E}$};
+  \node[below right] at (0.05, 1.0) {$r$};
+  \draw[thick] (0, 1.2) -- (0, 2.2) -- (0.7, 2.2);
+
+  % Line resistance R_0
+  \draw[thick] (0.7, 2.02) rectangle (1.35, 2.38);
+  \node[above] at (1.025, 2.4) {$R_0$};
+  \draw[thick] (1.35, 2.2) -- (4.2, 2.2);
+  \draw[thick] (0, 0) -- (4.2, 0);
+
+  % Parallel bulbs
+  \foreach \x in {1.8, 2.7, 3.6} {
+    \draw[thick] (\x, 2.2) -- (\x, 1.35);
+    \draw[thick] (\x, 1.1) circle (0.25);
+    \draw[thick] (\x-0.18, 0.92) -- (\x+0.18, 1.28);
+    \draw[thick] (\x-0.18, 1.28) -- (\x+0.18, 0.92);
+    \draw[thick] (\x, 0.85) -- (\x, 0);
+  }
+  \draw[thick, dashed] (3.95, 1.1) -- (4.55, 1.1);
+\end{tikzpicture}

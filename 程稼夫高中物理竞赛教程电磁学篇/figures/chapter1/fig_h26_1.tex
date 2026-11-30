@@ -1,0 +1,27 @@
+% 1-习26: 均匀带电半球薄壳与点电荷移动
+\begin{tikzpicture}[scale=1.0]
+  % Base ellipse (Rx=1.7, Ry=0.45)
+  \draw[dashed, thick] (1.7, 0) arc (0:180:1.7 and 0.45);
+  \draw[thick] (-1.7, 0) arc (180:360:1.7 and 0.45);
+
+  % Hemisphere arc
+  \draw[thick] (1.7, 0) arc (0:180:1.7);
+
+  % Axes
+  \draw[->, >=Latex, thick] (0, 0) -- (0, 2.2) node[left] {$z$};
+  \draw[->, >=Latex, thick] (0, 0) -- (2.3, 0) node[above] {$y$};
+  \draw[->, >=Latex, thick] (0, 0) -- (-1.15, -0.85) node[below left] {$x$};
+  \draw[dashed, thick] (0, 0) -- (-1.7, 0);
+  \draw[dashed, thick] (0, 0) -- (0.75, 0.35);
+  \draw[dashed, thick] (0, 0) -- (0, -1.35);
+
+  % Labels A, B, C, D, O, T, E, P
+  \fill (-1.7, 0) circle (1.5pt) node[below left=1pt] {$A$};
+  \node[below right=1pt] at (-0.65, -0.42) {$B$};
+  \fill (1.7, 0) circle (1.5pt) node[below right=1pt] {$C$};
+  \fill (0.75, 0.35) circle (1.5pt) node[above=1pt] {$D$};
+  \fill (0, 0) circle (1.4pt) node[above left=-1pt] {$O$};
+  \node[above right=1pt] at (0, 1.7) {$T$};
+  \fill (0.85, 0) circle (1.6pt) node[below=3pt, font=\small] {$E$};
+  \fill (0, -1.35) circle (1.6pt) node[right=2pt] {$P$};
+\end{tikzpicture}

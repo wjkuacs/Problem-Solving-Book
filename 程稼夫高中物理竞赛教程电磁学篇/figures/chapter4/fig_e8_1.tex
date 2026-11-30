@@ -1,0 +1,31 @@
+% 4-例8
+\begin{tikzpicture}[scale=1.0]
+  % Two identical intersecting rings of radius R
+  \def\R{1.4}
+  \def\d{1.0} % distance from center to chord AC? Let's use d = 1.15 so overlap is clear
+  \coordinate (O1) at (-1.15,0);
+  \coordinate (O2) at (1.15,0);
+
+  \draw[thick] (O1) circle (\R);
+  \draw[thick] (O2) circle (\R);
+
+  % Intersection points A and C: x=0, y = +-sqrt(1.4^2 - 1.15^2) = +-0.798
+  \coordinate (A) at (0,0.798);
+  \coordinate (C) at (0,-0.798);
+  \node[dot_node] at (A) {};
+  \node[dot_node] at (C) {};
+  \node[above] at (0,0.88) {$A$};
+  \node[below] at (0,-0.88) {$C$};
+
+  % Angle alpha at A or central angle
+  \draw[dashed_line] (O1) -- (A);
+  \draw[dashed_line] (O2) -- (A);
+  \draw (0,-0.2) arc[start angle=-90, end angle=-55, radius=0.5];
+  % Magnetic field crosses
+  \foreach \x in {-1.9,-1.2,-0.5,0.5,1.2,1.9} {
+    \foreach \y in {-0.6,0,0.6} {
+      \node[teal!75!black, scale=0.85] at (\x,\y) {$\times$};
+    }
+  }
+  \node[teal!75!black] at (2.1,1.1) {$B_0$};
+\end{tikzpicture}

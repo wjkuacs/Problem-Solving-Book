@@ -1,0 +1,48 @@
+% ch4_p39_1: Wire loops along edges of a cube
+\begin{tikzpicture}[scale=0.95]
+  % Cube vertices
+  \coordinate (p7) at (0, 0);
+  \coordinate (p4) at (1.8, 0);
+  \coordinate (p3) at (1.8, 1.8);
+  \coordinate (p2) at (0, 1.8);
+
+  \coordinate (p6) at (0.75, 0.55);
+  \coordinate (p5) at (2.55, 0.55);
+  \coordinate (p8) at (2.55, 2.35);
+  \coordinate (p1) at (0.75, 2.35);
+
+  % Solid cube edges
+  \draw[thick] (p7) -- (p4) -- (p3) -- (p2) -- cycle;
+  \draw[thick] (p2) -- (p1) -- (p8) -- (p3);
+  \draw[thick] (p4) -- (p5) -- (p8);
+
+  % Hidden cube edges
+  \draw[dashed, thick] (p7) -- (p6) -- (p1);
+  \draw[dashed, thick] (p6) -- (p5);
+
+  % Dashed inner loop on front face
+  \draw[dashed, thick] (0.25, 0.35) rectangle (1.55, 1.55);
+  \draw[->, >=Latex] (0.25, 0.8) -- (0.25, 1.05);
+  \draw[->, >=Latex] (0.8, 1.55) -- (1.05, 1.55) node[below=2pt] {$I$};
+  \draw[->, >=Latex] (1.55, 1.05) -- (1.55, 0.8);
+  \draw[->, >=Latex] (1.05, 0.35) -- (0.8, 0.35);
+
+  % Dashed inner loop on left face
+  \draw[dashed, thick] (0.12, 0.25) -- (0.65, 0.65) -- (0.65, 2.1) -- (0.12, 1.7) -- cycle;
+
+  % Dashed inner loop on bottom face
+  \draw[dashed, thick] (0.28, 0.15) -- (1.7, 0.15) -- (2.25, 0.5) -- (0.8, 0.5) -- cycle;
+
+  % External current arrows I
+  \draw[->, >=Latex] (0.55, 2.38) -- (0.05, 2.02) node[midway, above left=-1pt] {$I$};
+  \draw[->, >=Latex] (2.05, 0.02) -- (2.55, 0.38) node[midway, below right=-1pt] {$I$};
+
+  % Vertex labels
+  \node[above left=-1pt] at (p1) {$1$};
+  \node[left] at (p2) {$2$};
+  \node[right] at (p3) {$3$};
+  \node[below] at (p4) {$4$};
+  \node[right] at (p5) {$5$};
+  \node[above right=-1pt] at (p6) {$6$};
+  \node[below left=-1pt] at (p7) {$7$};
+\end{tikzpicture}

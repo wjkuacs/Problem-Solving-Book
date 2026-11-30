@@ -1,0 +1,37 @@
+% 4-习33
+\begin{tikzpicture}[scale=1.0]
+  % Left: battery E
+  \draw (0,0) -- (0,1.1);
+  \draw[very thick] (-0.15,1.1) -- (0.15,1.1);
+  \draw[thick] (-0.3,1.3) -- (0.3,1.3);
+  \node[left] at (-0.25,1.1) {$\mathcal{E}$};
+  \draw (0,1.3) -- (0,2.2) -- (0.7,2.2);
+
+  % Top: R1 and Ammeter A
+  \draw (0.7,2.2) node[resistor_box, anchor=west] (R1) {};
+  \node[below] at (R1.south) {$R_1$};
+  \draw (R1.east) -- (1.9,2.2);
+  \draw[thick] (2.2,2.2) circle (0.3);
+  \node at (2.2,2.2) {$\mathrm{A}$};
+  \draw (2.5,2.2) -- (4.2,2.2);
+
+  % Parallel R2 and L
+  \draw (3.1,2.2) -- (3.1,1.6);
+  \draw (3.1,1.6) node[resistor_box, rotate=90, anchor=east] (R2) {};
+  \node[left] at (R2.north) {$R_2$};
+  \draw (R2.west) -- (3.1,0);
+
+  \draw (4.2,2.2) -- (4.2,1.8);
+  \draw[inductor_coil] (4.2,1.8) -- (4.2,0.4);
+  \draw[thick] (4.38,1.8) -- (4.38,0.4);
+  \node[left] at (4.05,1.1) {$L$};
+  \draw (4.2,0.4) -- (4.2,0);
+
+  % Bottom: switch K
+  \draw (0,0) -- (1.4,0);
+  \node[dot_node] at (1.4,0) {};
+  \node[dot_node] at (2.1,0) {};
+  \draw[thick] (1.4,0) -- (2.0,0.3);
+  \node[below] at (1.75,0) {$K$};
+  \draw (2.1,0) -- (4.2,0);
+\end{tikzpicture}

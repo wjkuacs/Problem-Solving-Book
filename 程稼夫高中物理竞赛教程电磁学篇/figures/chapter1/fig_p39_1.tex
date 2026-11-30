@@ -1,0 +1,30 @@
+% fig_p39_1.tex
+\begin{tikzpicture}[scale=1.0]
+  \coordinate (O) at (0,0);
+  \def\ra{0.75}
+  \def\rb{1.5}
+  \coordinate (q) at (3.2,0);
+
+  \draw[thick] (O) circle (\ra);
+  \draw[thick] (O) circle (\rb);
+
+  % Grounding inside inner sphere
+  \draw (0.35,-0.66) -- (0.35,-0.95);
+  \draw (0.1,-0.95) -- (0.6,-0.95);
+  \draw (0.2,-1.05) -- (0.5,-1.05);
+  \draw (0.28,-1.15) -- (0.42,-1.15);
+
+  % Radii arrows
+  \draw[->, >=Latex, thick] (O) -- (215:\ra) node[below left] {$a$};
+  \draw[->, >=Latex, thick] (O) -- (135:\rb);
+  \node[above right=1pt] at (135:1.15) {$b$};
+
+  % Dashed line to q
+  \draw[dashed, thick] (O) -- (q);
+  \fill (q) circle (1.5pt) node[above=2pt] {$q$};
+
+  % Dimension d below
+  \draw (0,-1.7) -- (0,-2.3);
+  \draw (3.2,-0.5) -- (3.2,-2.3);
+  \draw[<->, >=Latex] (0,-2.05) -- (3.2,-2.05) node[midway, fill=white, inner sep=2pt] {$d$};
+\end{tikzpicture}

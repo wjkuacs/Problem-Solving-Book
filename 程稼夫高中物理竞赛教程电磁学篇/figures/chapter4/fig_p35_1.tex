@@ -1,0 +1,35 @@
+% ch4_p35_1: Elastic helical coil carrying current I0
+\begin{tikzpicture}[scale=0.95]
+  % Horizontal guide lines
+  \draw[thick] (-0.3, 1.2) -- (3.4, 1.2);
+  \draw[thick] (-0.3, 0.0) -- (3.4, 0.0);
+
+  % Coil turns
+  \foreach \x in {0.2, 0.65, 1.1, 1.55, 2.0, 2.45, 2.9} {
+    \draw[thick] (\x-0.12, 0.0) .. controls (\x-0.05, 0.6) and (\x+0.05, 0.9) .. (\x+0.12, 1.2);
+    \draw[thick] (\x-0.16, 0.0) arc[start angle=180, end angle=360, radius=0.04];
+    \draw[thick] (\x+0.16, 1.2) arc[start angle=0, end angle=180, radius=0.04];
+  }
+
+  % Leads and current I0
+  \draw[thick] (0.04, 0.0) -- (0.04, -0.55);
+  \filldraw[fill=white, thick] (0.04, -0.55) circle (1.5pt);
+  \draw[current] (0.04, -0.7) -- (0.04, -1.05);
+  \node[left=2pt] at (0.04, -0.88) {$I_0$};
+
+  \draw[thick] (3.02, 0.0) -- (3.02, -0.55);
+  \filldraw[fill=white, thick] (3.02, -0.55) circle (1.5pt);
+  \draw[current] (3.02, -1.05) -- (3.02, -0.7);
+  \node[right=2pt] at (3.02, -0.88) {$I_0$};
+
+  % Dimension x0
+  \draw[thin] (0.12, 1.4) -- (0.12, 1.85);
+  \draw[thin] (3.02, 1.4) -- (3.02, 1.85);
+  \draw[<->, >=Latex] (0.12, 1.65) -- (3.02, 1.65) node[midway, fill=white, inner sep=2pt] {$x_0$};
+
+  % Dimension 2R
+  \draw[<->, >=Latex] (-0.15, 0.0) -- (-0.15, 1.2) node[midway, fill=white, inner sep=1.5pt] {$2R$};
+
+  % Label N
+  \node[below=4pt] at (1.5, -0.1) {$N$};
+\end{tikzpicture}

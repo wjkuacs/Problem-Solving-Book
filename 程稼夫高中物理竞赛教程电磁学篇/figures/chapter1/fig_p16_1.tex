@@ -1,0 +1,32 @@
+% fig_p16_1.tex
+\begin{tikzpicture}[scale=1.0]
+  \coordinate (O) at (0,0);
+  \coordinate (Qp) at (0,0.6);
+  \coordinate (Qm) at (0,-0.6);
+  \coordinate (P) at (2.3,1.85);
+
+  % Axes
+  \draw[axis] (0,-1.2) -- (0,2.6) node[right] {$z$};
+  \draw[axis] (O) -- (2.9,0) node[right] {$y$};
+
+  % Dipole charges and moment arrow
+  \fill (Qp) circle (1.3pt) node[left=2pt] {$+q$};
+  \fill (Qm) circle (1.3pt) node[left=2pt] {$-q$};
+  \draw[->, >=Latex, thick] (O) -- (0,0.45);
+  \node[below left=1pt] at (O) {$O$};
+
+  % Distance l
+  \draw (-0.75,0.6) -- (-1.05,0.6);
+  \draw (-0.75,-0.6) -- (-1.05,-0.6);
+  \draw[<->, >=Latex] (-0.9,0.6) -- (-0.9,-0.6) node[midway, left=1pt] {$l$};
+
+  % Lines to P
+  \draw[thick] (O) -- (P) node[midway, below right=-1pt] {$r$};
+  \draw[dashed] (Qp) -- (P) node[midway, above left=-1pt] {$r_+$};
+  \draw[dashed] (Qm) -- (P) node[midway, below right=2pt] {$r_-$};
+  \node[right=2pt] at (P) {$P$};
+
+  % Angle theta
+  \draw (0,0.42) arc (90:38.8:0.42);
+  \node at (0.24,0.42) {$\theta$};
+\end{tikzpicture}

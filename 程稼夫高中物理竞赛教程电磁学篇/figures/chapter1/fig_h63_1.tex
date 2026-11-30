@@ -1,0 +1,13 @@
+% 1-习63: 四片金属片构成的空气电容器（同 1-习62(b)）
+\begin{tikzpicture}[scale=1.0]
+  % Four horizontal plates: 3 (top), 1, 2, 4 (bottom)
+  \draw[thick] (0, 1.35) -- (3.6, 1.35);
+  \draw[thick] (0, 0.90) -- (3.6, 0.90) node[right=3pt] {$1$};
+  \draw[thick] (0, 0.45) -- (3.6, 0.45) node[right=3pt] {$2$};
+  \draw[thick] (0, 0.00) -- (3.6, 0.00);
+
+  % Labels 3 and 4 on left, connected by wire
+  \node[left=6pt] at (-0.25, 1.2) {$3$};
+  \node[left=3pt] at (0, 0.1) {$4$};
+  \draw[thick] (0, 1.35) .. controls (-0.65, 0.75) and (-0.65, -0.35) .. (0, 0.00);
+\end{tikzpicture}

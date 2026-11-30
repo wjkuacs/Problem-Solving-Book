@@ -1,0 +1,20 @@
+% Figure 2-h44
+\begin{tikzpicture}[scale=0.95]
+  % Left & right vertical rails
+  \draw[thick] (0, 0) -- (0, 2.2) -- (3.8, 2.2) -- (3.8, 0);
+  \draw[thick] (0, 0.6) -- (3.8, 0.6);
+  \node[dot_node] (A) at (0, 0) {}; \node[below=2pt] at (A) {$A$};
+  \node[dot_node] (B) at (3.8, 0) {}; \node[below=2pt] at (B) {$B$};
+  % Resistors
+  \node[resistor_box] (R1) at (0.95, 2.2) {};
+  \node[above=3pt] at (R1.north) {$100\,\Omega$};
+  \node[resistor_box] (R2) at (2.85, 2.2) {};
+  \node[above=3pt] at (R2.north) {$200\,\Omega$};
+  \draw[thick] (1.9, 2.2) -- (1.9, 0.6);
+  \node[resistor_box, rotate=90] (R3) at (1.9, 1.4) {};
+  \node[right=3pt] at (R3.south) {$100\,\Omega$};
+  \node[resistor_box] (R4) at (0.95, 0.6) {};
+  \node[below=3pt] at (R4.south) {$500\,\Omega$};
+  \node[resistor_box] (R5) at (2.85, 0.6) {};
+  \node[below=3pt] at (R5.south) {$300\,\Omega$};
+\end{tikzpicture}

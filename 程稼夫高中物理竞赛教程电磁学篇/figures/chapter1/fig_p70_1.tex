@@ -1,0 +1,19 @@
+% fig_p70_1.tex
+\begin{tikzpicture}[scale=1.0]
+  % Dielectric surface
+  \draw[thick] (-1.8,0) -- (2.2,0);
+  \foreach \x in {-1.7,-1.5,...,2.0} {
+    \draw (\x,0) -- (\x-0.18,-0.22);
+  }
+  \node[below=2pt] at (-1.35,-0.15) {$\varepsilon_{\mathrm{r}}$};
+  \node[below=2pt] at (0,-0.1) {$O$};
+
+  % z-axis and charge q
+  \draw[axis, thick] (0,0) -- (0,1.95) node[right] {$z$};
+  \fill (0,1.25) circle (1.8pt) node[left=2pt] {$q$};
+  \node[right=2pt] at (0,0.65) {$a$};
+
+  % Point at distance r
+  \fill (1.45,0) circle (1.8pt);
+  \node[above=2pt] at (0.85,0) {$r$};
+\end{tikzpicture}

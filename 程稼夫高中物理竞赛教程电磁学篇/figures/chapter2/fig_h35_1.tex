@@ -1,0 +1,40 @@
+% Figure 2-h35
+\begin{tikzpicture}[scale=0.95]
+  % (a) Voltmeter across 100kOhm
+  \begin{scope}[shift={(-2.2, 0)}]
+    \node[dot_node] (tA) at (0, 3.0) {};
+    \node[left=3pt] at (tA) {$12\,\mathrm{V}$};
+    \node[dot_node] (tC) at (0, 0) {};
+    \node[left=3pt] at (tC) {$0\,\mathrm{V}$};
+    \draw[thick] (tA) -- (0.7, 3.0) -- (0.7, 0) -- (tC);
+    \node[above=2pt] at (0.7, 3.0) {$A$};
+    \node[below=2pt] at (0.7, 0) {$C$};
+    \node[resistor_box, rotate=90] (R200) at (0.7, 2.25) {};
+    \node[left=3pt] at (R200.north) {$200\,\mathrm{k}\Omega$};
+    \node[above right=2pt] at (0.7, 1.5) {$B$};
+    \node[resistor_box, rotate=90] (R100) at (0.7, 0.75) {};
+    \node[left=3pt] at (R100.north) {$100\,\mathrm{k}\Omega$};
+    \draw[thick] (0.7, 1.5) -- (1.7, 1.5) -- (1.7, 0) -- (0.7, 0);
+    \node[draw, circle, fill=white, minimum size=6mm, inner sep=0pt, thick] at (1.7, 0.75) {V};
+    \node[below] at (0.8, -0.5) {(a)};
+  \end{scope}
+
+  % (b) Voltmeter across 200kOhm
+  \begin{scope}[shift={(1.8, 0)}]
+    \node[dot_node] (tA) at (0, 3.0) {};
+    \node[left=3pt] at (tA) {$12\,\mathrm{V}$};
+    \node[dot_node] (tC) at (0, 0) {};
+    \node[left=3pt] at (tC) {$0\,\mathrm{V}$};
+    \draw[thick] (tA) -- (0.7, 3.0) -- (0.7, 0) -- (tC);
+    \node[above=2pt] at (0.7, 3.0) {$A$};
+    \node[below=2pt] at (0.7, 0) {$C$};
+    \node[resistor_box, rotate=90] (R200) at (0.7, 2.25) {};
+    \node[left=3pt] at (R200.north) {$200\,\mathrm{k}\Omega$};
+    \node[above right=2pt] at (0.7, 1.5) {$B$};
+    \node[resistor_box, rotate=90] (R100) at (0.7, 0.75) {};
+    \node[left=3pt] at (R100.north) {$100\,\mathrm{k}\Omega$};
+    \draw[thick] (0.7, 3.0) -- (1.7, 3.0) -- (1.7, 1.5) -- (0.7, 1.5);
+    \node[draw, circle, fill=white, minimum size=6mm, inner sep=0pt, thick] at (1.7, 2.25) {V};
+    \node[below] at (0.8, -0.5) {(b)};
+  \end{scope}
+\end{tikzpicture}

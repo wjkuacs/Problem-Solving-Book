@@ -1,0 +1,18 @@
+% 1-习45: 带电导体小球与接地导体柱的静电感应
+\begin{tikzpicture}[scale=1.0]
+  % Charged small sphere -Q
+  \draw[thick] (0, 0) circle (0.38);
+  \node[above=2pt] at (0, 0.42) {$-Q$};
+
+  % Conductor cylinder (capsule shape)
+  \draw[thick] (1.2, 0.35) -- (3.4, 0.35) arc (90:-90:0.35) -- (1.2, -0.35) arc (270:90:0.35);
+  \node[above=2pt] at (1.15, 0.42) {$+Q_2$};
+  \node at (1.1, 0.14) {$+$};
+  \node at (1.1, -0.14) {$+$};
+
+  % Ground at far end
+  \draw[thick] (3.4, -0.35) to[out=-60, in=90] (3.55, -0.75);
+  \draw[thick] (3.3, -0.75) -- (3.8, -0.75);
+  \draw[thick] (3.38, -0.86) -- (3.72, -0.86);
+  \draw[thick] (3.46, -0.97) -- (3.64, -0.97);
+\end{tikzpicture}

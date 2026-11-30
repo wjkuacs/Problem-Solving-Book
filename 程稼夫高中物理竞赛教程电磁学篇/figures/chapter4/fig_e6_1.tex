@@ -1,0 +1,44 @@
+% ch4_e6_1: Circular ring with sliding rod AA' in uniform magnetic field
+\begin{tikzpicture}[scale=0.95]
+  \def\R{1.4}
+  \coordinate (O) at (0,0);
+  \coordinate (A) at (115:\R);
+  \coordinate (Ap) at (-115:\R);
+
+  % Circle
+  \draw[thick] (O) circle (\R);
+
+  % Chord AA' with resistor R
+  \draw[thick] (A) -- (Ap);
+  \node[resistor_box, rotate=90] at ({1.4*cos(115)}, 0) {};
+  \node[left=5pt] at ({1.4*cos(115)}, 0) {$R$};
+
+  % Resistors RD and RC on arcs
+  \node[resistor_box, rotate=60, label=above left:$R_D$] at (145:\R) {};
+  \node[resistor_box, rotate=-45, label=above right:$R_C$] at (40:\R) {};
+
+  % Batteries E on bottom arcs
+  \coordinate (E1) at (220:\R);
+  \fill[white] ($(E1)+(-0.15,-0.15)$) rectangle ($(E1)+(0.15,0.15)$);
+  \draw[thick] ($(E1)+(220:-0.18)+(-40:-0.05)$) -- ($(E1)+(220:0.18)+(-40:-0.05)$);
+  \draw[very thick] ($(E1)+(220:-0.1)+(-40:0.05)$) -- ($(E1)+(220:0.1)+(-40:0.05)$);
+  \node[below left=4pt] at (E1) {$\mathcal{E}$};
+
+  \coordinate (E2) at (320:\R);
+  \fill[white] ($(E2)+(-0.15,-0.15)$) rectangle ($(E2)+(0.15,0.15)$);
+  \draw[thick] ($(E2)+(320:-0.18)+(40:-0.05)$) -- ($(E2)+(320:0.18)+(40:-0.05)$);
+  \draw[very thick] ($(E2)+(320:-0.1)+(40:0.05)$) -- ($(E2)+(320:0.1)+(40:0.05)$);
+  \node[below right=4pt] at (E2) {$\mathcal{E}$};
+
+  % Currents ID, IC, I2
+  \draw[current] (130:\R) -- (124:\R) node[above left=1pt, black] {$I_D$};
+  \draw[current] (75:\R) -- (83:\R) node[above=2pt, black] {$I_C$};
+  \draw[current] ({1.4*cos(115)}, 0.9) -- ({1.4*cos(115)}, 0.68) node[right=2pt, black] {$I_2$};
+
+  % Nodes and labels
+  \node[dot_node, label=right:$O$] at (O) {};
+  \node[dot_node, label=above:$A$] at (A) {};
+  \node[dot_node, label=below:$A'$] at (Ap) {};
+  \node[dot_node, label=right:$D$] at (180:\R) {};
+  \node[dot_node, label=right:$C$] at (0:\R) {};
+\end{tikzpicture}

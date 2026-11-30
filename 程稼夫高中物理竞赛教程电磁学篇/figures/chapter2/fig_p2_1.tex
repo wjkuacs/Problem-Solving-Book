@@ -1,0 +1,48 @@
+% fig_p2_1.tex (2-练2)
+\begin{tikzpicture}[scale=1.0]
+  % Oblique parallelepiped
+  % Front-left vertical face (area S): A(0,0), B(1.2,-0.55), C(1.2,0.85), D(0,1.4)
+  % Shifted by (1.6, 0.45) for back-right face
+  \coordinate (A) at (0, 0);
+  \coordinate (B) at (1.1, -0.55);
+  \coordinate (C) at (1.1, 0.85);
+  \coordinate (D) at (0, 1.4);
+  \coordinate (A2) at (1.7, 0.35);
+  \coordinate (B2) at (2.8, -0.2);
+  \coordinate (C2) at (2.8, 1.2);
+  \coordinate (D2) at (1.7, 1.75);
+
+  % Dashed back edges
+  \draw[thick, dashed] (A) -- (A2) -- (B2);
+  \draw[thick, dashed] (A2) -- (D2);
+  % Rectangular projection box (dashed)
+  \draw[thick, dashed] (0, 1.4) -- (0, 1.75) -- (1.7, 1.75);
+  \draw[thick, dashed] (0, 1.75) -- (1.1, 1.2);
+  \draw[thick, dashed] (0, 0.35) -- (1.7, 0.35);
+  \draw[thick, dashed] (1.1, -0.2) -- (2.8, -0.2);
+  \draw[thick, dashed] (1.1, -0.55) -- (1.1, -0.2);
+
+  % Solid front and visible edges
+  \draw[thick] (A) -- (B) -- (C) -- (D) -- cycle;
+  \draw[thick] (D) -- (D2) -- (C2) -- (C);
+  \draw[thick] (B) -- (B2) -- (C2);
+
+  % Dimension u*Delta t*cos(theta) at top
+  \draw[thin] (0, 1.85) -- (0, 2.35);
+  \draw[thin] (1.7, 1.85) -- (1.7, 2.35);
+  \draw[<->, >=Latex, thin] (0, 2.15) -- (1.7, 2.15) node[midway, above] {$u\Delta t\cos\theta$};
+
+  % Dimension u*Delta t at bottom
+  \draw[thin] (1.1, -0.62) -- (1.1, -1.05);
+  \draw[thin] (2.8, -0.27) -- (2.8, -0.75);
+  \draw[<->, >=Latex, thin] (1.1, -0.85) -- (2.8, -0.5) node[midway, below right=-2pt] {$u\Delta t$};
+
+  % Angle theta
+  \draw (2.25, -0.2) arc[start angle=180, end angle=193, radius=0.55];
+  \node[font=\scriptsize] at (1.68, -0.32) {$\theta$};
+
+  % Vectors u and S
+  \coordinate (M) at (2.1, 0.65);
+  \draw[->, >=Latex, thick] (M) -- (3.4, 1.05) node[right] {$\boldsymbol{u}$};
+  \draw[->, >=Latex, thick] (M) -- (3.4, 0.65) node[right] {$\boldsymbol{S}$};
+\end{tikzpicture}

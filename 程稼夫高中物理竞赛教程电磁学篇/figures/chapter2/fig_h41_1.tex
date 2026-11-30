@@ -1,0 +1,140 @@
+% Figure 2-h41
+\begin{tikzpicture}[scale=0.85]
+  % Grid coordinates: x in {0, 2.5, 5.0, 7.6}, y in {0, 2.4, 5.0, 7.2}
+  \def\xa{0} \def\xb{2.5} \def\xc{5.0} \def\xd{7.6}
+  \def\ya{0} \def\yb{2.4} \def\yc{5.0} \def\yd{7.2}
+
+  % Outer frame & horizontal/vertical wires
+  \draw[thick] (\xa,\ya) -- (\xa,\yd) -- (\xd,\yd) -- (\xd,\ya) -- (\xa,\ya);
+  \draw[thick] (\xb,\ya) -- (\xb,\yd);
+  \draw[thick] (\xc,\ya) -- (\xc,\yd);
+  \draw[thick] (\xb,\yc) -- (\xd,\yc);
+  \draw[thick] (\xa,\yb) -- (\xb,\yb);
+  \draw[thick] (\xc,\yb) -- (\xd,\yb);
+
+  % Main diagonal and top-right diagonal
+  \draw[thick] (\xa,\yd) -- (\xd,\ya);
+  \draw[thick] (6.3,\yd) -- (\xd,\yc);
+
+  % Ground at bottom-right
+  \draw[thick] (\xd,\ya) -- (\xd,-0.32);
+  \draw[thick] (\xd-0.25,-0.32) -- (\xd+0.25,-0.32);
+  \draw[thick] (\xd-0.15,-0.42) -- (\xd+0.15,-0.42);
+  \draw[thick] (\xd-0.07,-0.52) -- (\xd+0.07,-0.52);
+
+  % Left column (x=0)
+  \node[resistor_box, rotate=90, minimum width=6.5mm] (Rx) at (\xa, 5.4) {};
+  \node[right=3pt] at (Rx.south) {\small $R_x$};
+  \node[resistor_box, rotate=90, minimum width=6.5mm] at (\xa, 1.2) {};
+
+  % Second column (x=2.5)
+  \node[resistor_box, rotate=90, minimum width=6mm] at (\xb, 6.1) {};
+  % U1=7V, 10Ohm, 5Ohm, U3=7V
+  \fill[white] (\xb-0.15, 4.35) rectangle (\xb+0.15, 4.5);
+  \draw[thick] (\xb-0.22, 4.5) -- (\xb+0.22, 4.5);
+  \draw[very thick] (\xb-0.11, 4.37) -- (\xb+0.11, 4.37);
+  \node[left=4pt] at (\xb, 4.44) {\small $U_1{=}7\mathrm{V}$};
+  \node[resistor_box, rotate=90, minimum width=5.5mm] at (\xb, 3.85) {};
+  \node[left=4pt] at (\xb, 3.85) {\small $10\Omega$};
+  \node[resistor_box, rotate=90, minimum width=5.5mm] at (\xb, 3.2) {};
+  \node[left=4pt] at (\xb, 3.2) {\small $5\Omega$};
+  \fill[white] (\xb-0.15, 2.65) rectangle (\xb+0.15, 2.8);
+  \draw[very thick] (\xb-0.11, 2.78) -- (\xb+0.11, 2.78);
+  \draw[thick] (\xb-0.22, 2.65) -- (\xb+0.22, 2.65);
+  \node[right=4pt] at (\xb, 2.72) {\small $U_3{=}7\mathrm{V}$};
+  \node[below left=2pt] at (\xb, \yb) {\small $5\mathrm{V}$};
+  % Lower part of x=2.5
+  \node[resistor_box, rotate=90, minimum width=5.5mm] at (\xb, 1.55) {};
+  \fill[white] (\xb-0.15, 0.6) rectangle (\xb+0.15, 0.75);
+  \draw[very thick] (\xb-0.11, 0.73) -- (\xb+0.11, 0.73);
+  \draw[thick] (\xb-0.22, 0.6) -- (\xb+0.22, 0.6);
+  \node[left=4pt] at (\xb, 0.68) {\small $U_5{=}2\mathrm{V}$};
+
+  % Third column (x=5.0)
+  \draw[thick, ->] (\xc-0.22, 5.75) -- (\xc-0.22, 6.45);
+  \node[left=4pt] at (\xc-0.22, 6.1) {\small $I_2{=}6\mathrm{A}$};
+  \node[above left=2pt] at (\xc, \yc) {\small $10\mathrm{V}$};
+  % C2=4uF
+  \fill[white] (\xc-0.2, 3.85) rectangle (\xc+0.2, 4.0);
+  \draw[thick] (\xc-0.2, 4.0) -- (\xc+0.2, 4.0);
+  \draw[thick] (\xc-0.2, 3.85) -- (\xc+0.2, 3.85);
+  \node[right=4pt] at (\xc, 3.92) {\small $C_2{=}4\mu\mathrm{F}$};
+  \node[above left=2pt] at (\xc, \yb) {\small $6\mathrm{V}$};
+  % 1Ohm and U6=10V
+  \node[resistor_box, rotate=90, minimum width=5.5mm] at (\xc, 1.65) {};
+  \node[left=4pt] at (\xc, 1.65) {\small $1\Omega$};
+  \fill[white] (\xc-0.15, 0.7) rectangle (\xc+0.15, 0.85);
+  \draw[thick] (\xc-0.22, 0.85) -- (\xc+0.22, 0.85);
+  \draw[very thick] (\xc-0.11, 0.72) -- (\xc+0.11, 0.72);
+  \node[left=4pt] at (\xc, 0.78) {\small $U_6{=}10\mathrm{V}$};
+  \node[below=3pt] at (\xc, 0) {\small $2\mathrm{V}$};
+
+  % Right column (x=7.6)
+  \node[resistor_box, rotate=90, minimum width=5.5mm] at (\xd, 6.1) {};
+  \node[right=3pt] at (\xd, \yc) {\small $7\mathrm{V}$};
+  \fill[white] (\xd-0.15, 4.3) rectangle (\xd+0.15, 4.45);
+  \draw[thick] (\xd-0.22, 4.45) -- (\xd+0.22, 4.45);
+  \draw[very thick] (\xd-0.11, 4.32) -- (\xd+0.11, 4.32);
+  \node[resistor_box, rotate=90, minimum width=5.5mm] at (\xd, 3.7) {};
+  \fill[white] (\xd-0.15, 2.9) rectangle (\xd+0.15, 3.05);
+  \draw[thick] (\xd-0.22, 3.05) -- (\xd+0.22, 3.05);
+  \draw[very thick] (\xd-0.11, 2.92) -- (\xd+0.11, 2.92);
+  \node[right=3pt] at (\xd, \yb) {\small $6\mathrm{V}$};
+  \fill[white] (\xd-0.15, 1.65) rectangle (\xd+0.15, 1.8);
+  \draw[thick] (\xd-0.22, 1.8) -- (\xd+0.22, 1.8);
+  \draw[very thick] (\xd-0.11, 1.67) -- (\xd+0.11, 1.67);
+  \node[resistor_box, rotate=90, minimum width=5.5mm] at (\xd, 0.95) {};
+
+  % Top row (y=7.2)
+  \draw[thick, ->] (4.1, 7.0) -- (3.4, 7.0);
+  \node[above=2pt] at (3.75, \yd) {\small $I_1{=}3\mathrm{A}$};
+  \node[resistor_box, minimum width=5.5mm] at (5.65, \yd) {};
+  \node[resistor_box, minimum width=5.5mm] at (6.95, \yd) {};
+  % Top-right diagonal 10Ohm
+  \node[resistor_box, rotate=-59.4, minimum width=6mm] at (6.95, 6.1) {};
+  \node[below left=2pt] at (6.9, 6.1) {\small $10\Omega$};
+
+  % Row y=5.0
+  \fill[white] (3.1, \yc-0.15) rectangle (3.25, \yc+0.15);
+  \draw[thick] (3.1, \yc-0.22) -- (3.1, \yc+0.22);
+  \draw[very thick] (3.23, \yc-0.11) -- (3.23, \yc+0.11);
+  \node[resistor_box, minimum width=5.5mm] at (4.1, \yc) {};
+  % C1=5uF
+  \fill[white] (6.2, \yc-0.2) rectangle (6.35, \yc+0.2);
+  \draw[thick] (6.2, \yc-0.2) -- (6.2, \yc+0.2);
+  \draw[thick] (6.35, \yc-0.2) -- (6.35, \yc+0.2);
+  \node[below=4pt] at (6.27, \yc-0.12) {\small $C_1{=}5\mu\mathrm{F}$};
+
+  % Row y=2.4
+  \fill[white] (1.2, \yb-0.15) rectangle (1.35, \yb+0.15);
+  \draw[thick] (1.2, \yb-0.22) -- (1.2, \yb+0.22);
+  \draw[very thick] (1.33, \yb-0.11) -- (1.33, \yb+0.11);
+  \fill[white] (5.75, \yb-0.15) rectangle (5.9, \yb+0.15);
+  \draw[thick] (5.75, \yb-0.22) -- (5.75, \yb+0.22);
+  \draw[very thick] (5.88, \yb-0.11) -- (5.88, \yb+0.11);
+  \node[above=4pt] at (5.82, \yb+0.12) {\small $U_2{=}10\mathrm{V}$};
+  \node[resistor_box, minimum width=5.5mm] at (6.85, \yb) {};
+  \node[below=4pt] at (6.95, \yb-0.12) {\small $10\Omega$};
+
+  % Row y=0
+  \fill[white] (3.15, \ya-0.15) rectangle (3.3, \ya+0.15);
+  \draw[thick] (3.15, \ya-0.22) -- (3.15, \ya+0.22);
+  \draw[very thick] (3.28, \ya-0.11) -- (3.28, \ya+0.11);
+  \node[below=4pt] at (3.22, \ya-0.12) {\small $U_4{=}2\mathrm{V}$};
+  \node[resistor_box, minimum width=5.5mm] at (4.15, \ya) {};
+  \fill[white] (5.75, \ya-0.15) rectangle (5.9, \ya+0.15);
+  \draw[thick] (5.75, \ya-0.22) -- (5.75, \ya+0.22);
+  \draw[very thick] (5.88, \ya-0.11) -- (5.88, \ya+0.11);
+  \node[resistor_box, minimum width=5.5mm] at (6.85, \ya) {};
+
+  % Main diagonal elements: line from (0, 7.2) to (7.6, 0), angle = -43.45 deg
+  \node[resistor_box, rotate=-43.45, minimum width=5.5mm] at (1.25, 6.02) {};
+  \node[resistor_box, rotate=-43.45, minimum width=5.5mm] at (3.75, 3.65) {};
+  \node[below left=3pt] at (3.75, 3.65) {\small $0.2\Omega$};
+  \node[resistor_box, rotate=-43.45, minimum width=5.5mm] at (5.75, 1.75) {};
+  \draw[thick, ->] (5.4, 1.75) -- (5.8, 1.37);
+  \node[above right=2pt] at (5.85, 1.78) {\small $I_3{=}2\mathrm{A}$};
+  \fill[white, rotate around={-43.45:(6.7,0.85)}] (6.62, 0.65) rectangle (6.78, 1.05);
+  \draw[thick, rotate around={-43.45:(6.62,0.85)}] (6.62, 0.65) -- (6.62, 1.05);
+  \draw[thick, rotate around={-43.45:(6.76,0.85)}] (6.76, 0.65) -- (6.76, 1.05);
+\end{tikzpicture}

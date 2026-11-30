@@ -1,0 +1,28 @@
+% Figure 2-h29
+\begin{tikzpicture}[scale=0.95]
+  % Top branch R1
+  \draw[thick] (0, 0) -- (0, 3.0) -- (3.4, 3.0) -- (3.4, 0) -- (0, 0);
+  \node[resistor_box] (R1) at (1.7, 3.0) {};
+  \node[above=3pt] at (R1.north) {$R_1$};
+  % Middle branch a-b-c with R2, R3
+  \draw[thick] (0, 1.8) -- (3.4, 1.8);
+  \node[resistor_box] (R2) at (0.85, 1.8) {};
+  \node[above=3pt] at (R2.north) {$R_2$};
+  \node[resistor_box] (R3) at (2.55, 1.8) {};
+  \node[above=3pt] at (R3.north) {$R_3$};
+  \node[left=3pt] at (0, 1.8) {$a$};
+  \node[above=3pt] at (1.7, 1.8) {$b$};
+  \node[right=3pt] at (3.4, 1.8) {$c$};
+  \node[below=3pt] at (1.7, 0) {$d$};
+  % Left battery E (on lower left vertical wire)
+  \fill[white] (-0.25, 0.75) rectangle (0.25, 1.05);
+  \draw[thick] (-0.28, 0.98) -- (0.28, 0.98);
+  \draw[very thick] (-0.14, 0.83) -- (0.14, 0.83);
+  \node[left=5pt] at (0, 0.9) {$\mathcal{E}$};
+  % Middle ammeter A
+  \draw[thick] (1.7, 1.8) -- (1.7, 0);
+  \node[draw, circle, fill=white, minimum size=6.5mm, inner sep=0pt, thick] at (1.7, 0.9) {A};
+  % Right R4
+  \node[resistor_box, rotate=90] (R4) at (3.4, 0.9) {};
+  \node[right=3pt] at (R4.south) {$R_4$};
+\end{tikzpicture}

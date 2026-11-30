@@ -1,0 +1,24 @@
+% fig_p32_1.tex
+\begin{tikzpicture}[scale=1.0]
+  \coordinate (O) at (0,0);
+  \def\ra{0.65}
+  \def\rb{1.05}
+  \def\rc{1.45}
+
+  \draw[thick] (O) circle (\ra);
+  \draw[thick] (O) circle (\rb);
+  \draw[thick] (O) circle (\rc);
+
+  % Perspective cable lines (angle ~30 deg, tangent at 120 and -60 deg)
+  \draw[thick] (120:\rc) -- ++(30:3.2);
+  \draw[thick] (-60:\rc) -- ++(30:3.2);
+
+  % Radii arrows
+  \draw[->, >=Latex, thick] (O) -- (-75:\ra) node[below=2pt] {$a$};
+  \draw[->, >=Latex, thick] (O) -- (0:\rb) node[right=2pt] {$b$};
+  \draw[->, >=Latex, thick] (O) -- (62:\rc) node[above right=-1pt] {$c$};
+
+  % Labels eps1, eps2
+  \node at (130:0.85) {$\varepsilon_1$};
+  \node at (108:1.25) {$\varepsilon_2$};
+\end{tikzpicture}

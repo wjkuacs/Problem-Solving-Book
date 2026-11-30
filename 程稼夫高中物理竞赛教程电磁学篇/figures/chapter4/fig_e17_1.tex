@@ -1,0 +1,39 @@
+% 4-例17
+\begin{tikzpicture}[scale=0.95]
+  % Cylinder of radius R, length l
+  \def\Rx{0.9}
+  \def\Ry{0.25}
+  \def\H{3.4}
+
+  % Bottom ellipse (front solid, back dashed)
+  \draw[thick] (-\Rx,0) arc[start angle=180, end angle=360, x radius=\Rx, y radius=\Ry];
+  \draw[thick, dashed] (\Rx,0) arc[start angle=0, end angle=180, x radius=\Rx, y radius=\Ry];
+
+  % Vertical sides
+  \draw[thick] (-\Rx,0) -- (-\Rx,\H);
+  \draw[thick] (\Rx,0) -- (\Rx,\H);
+
+  % Top ellipse
+  \draw[thick] (0,\H) ellipse (\Rx cm and \Ry cm);
+
+  % Radius R arrow on top face
+  \draw[->, >=Latex, thick] (0,\H) -- (-140:\Rx cm and \Ry cm) ++(0,\H) node[pos=0.5, above left=-2pt] {};
+  \draw[->, >=Latex, thick] (0,\H) -- (-0.65,\H-0.17) node[midway, above left=-2pt] {$R$};
+
+  % z-axis
+  \draw[thick] (0,-0.6) -- (0,0);
+  \draw[thick, dashed] (0,0) -- (0,\H);
+  \draw[axis] (0,\H) -- (0,\H+1.0) node[left] {$z$};
+
+  % Rotation arrow beta (counterclockwise looking down +z)
+  \draw[->, >=Latex, thick] (-0.3,\H+0.55) arc[start angle=150, end angle=410, x radius=0.35, y radius=0.12];
+  \node[right] at (0.35,\H+0.45) {$\beta$};
+
+  % Charge density +rho
+  \node at (-0.35,0.8) {$+\rho$};
+
+  % Length l dimension
+  \draw (\Rx+0.3,0) -- (\Rx+0.7,0);
+  \draw (\Rx+0.3,\H) -- (\Rx+0.7,\H);
+  \draw[<->, >=Latex] (\Rx+0.5,0) -- (\Rx+0.5,\H) node[midway, fill=white, inner sep=2pt] {$l$};
+\end{tikzpicture}

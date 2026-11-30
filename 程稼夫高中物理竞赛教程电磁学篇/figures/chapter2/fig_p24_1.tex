@@ -1,0 +1,35 @@
+% fig_p24_1.tex (2-练24(a))
+\begin{tikzpicture}[scale=1.0]
+  % Left battery E
+  \draw[thick] (0, 0) -- (0, 0.8);
+  \draw[very thick] (-0.15, 0.8) -- (0.15, 0.8);
+  \draw[thick] (-0.3, 1.0) -- (0.3, 1.0);
+  \node[left] at (-0.2, 0.65) {$\mathcal{E}$};
+  \draw[thick] (0, 1.0) -- (0, 1.8);
+
+  % Top rail with R1, R3, R5, ..., R99
+  \draw[thick] (0, 1.8) -- (0.35, 1.8);
+  \draw[thick] (0.35, 1.66) rectangle (0.9, 1.94); \node[above] at (0.625, 1.96) {$R_1$};
+  \draw[thick] (0.9, 1.8) -- (1.45, 1.8);
+  \draw[thick] (1.45, 1.66) rectangle (2.0, 1.94); \node[above] at (1.725, 1.96) {$R_3$};
+  \draw[thick] (2.0, 1.8) -- (2.55, 1.8);
+  \draw[thick] (2.55, 1.66) rectangle (3.1, 1.94); \node[above] at (2.825, 1.96) {$R_5$};
+  \draw[thick] (3.1, 1.8) -- (3.55, 1.8);
+  \draw[thick, dashed] (3.55, 1.8) -- (4.55, 1.8);
+  \draw[thick] (4.55, 1.8) -- (4.85, 1.8);
+  \draw[thick] (4.85, 1.66) rectangle (5.4, 1.94); \node[above] at (5.125, 1.96) {$R_{99}$};
+  \draw[thick] (5.4, 1.8) -- (5.9, 1.8);
+
+  % Vertical resistors R2, R4, R6, R98, R100
+  \foreach \x/\lbl in {1.175/R_2, 2.275/R_4, 3.35/R_6, 4.7/R_{98}, 5.9/R_{100}} {
+    \draw[thick] (\x, 1.8) -- (\x, 1.25);
+    \draw[thick] (\x-0.14, 0.55) rectangle (\x+0.14, 1.25);
+    \node[right] at (\x+0.14, 0.9) {$\lbl$};
+    \draw[thick] (\x, 0.55) -- (\x, 0);
+  }
+
+  % Bottom rail
+  \draw[thick] (0, 0) -- (3.55, 0);
+  \draw[thick, dashed] (3.55, 0) -- (4.55, 0);
+  \draw[thick] (4.55, 0) -- (5.9, 0);
+\end{tikzpicture}

@@ -1,0 +1,20 @@
+% ch3_h10_1
+\begin{tikzpicture}[scale=1.0]
+  \draw[axis] (0, 0) -- (2.5, 0) node[right] {$x$};
+  \draw[axis] (0, 0) -- (0, 2.2) node[right] {$y$};
+  \draw[axis] (0, 0) -- (-1.35, -1.15) node[below right] {$z$};
+  \node[above left] at (0, 0) {$O$};
+
+  % E along y, B along z
+  \draw[->, thick] (0, 0) -- (0, 1.45) node[right] {$E$};
+  \draw[->, thick] (0, 0) -- (-0.9, -0.77) node[above left] {$B$};
+
+  % Velocity v in xz plane at angle phi with x-axis
+  \coordinate (V) at (1.05, -0.58);
+  \draw[->, thick] (0, 0) -- (V) node[below] {$v$};
+  \draw[dashed, thick] (1.65, 0) -- (V) -- (-0.68, -0.58);
+
+  % Angle phi
+  \draw (0.55, 0) arc[start angle=0, end angle=-29, radius=0.55];
+  \node at (0.68, -0.18) {$\varphi$};
+\end{tikzpicture}

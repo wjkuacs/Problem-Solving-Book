@@ -1,0 +1,31 @@
+% ch4_p37_1: Transformer core with test turn connected to voltmeter
+\begin{tikzpicture}[scale=0.95]
+  % Iron core
+  \draw[thick] (0,0) rectangle (2.6, 2.2);
+  \draw[thick] (0.45, 0.45) rectangle (2.15, 1.75);
+
+  % Primary coil (left)
+  \draw[thick] (-0.6, 1.65) -- (0, 1.65);
+  \draw[thick] (-0.6, 0.55) -- (0, 0.55);
+  \filldraw[fill=white] (-0.6, 1.65) circle (1.3pt);
+  \filldraw[fill=white] (-0.6, 0.55) circle (1.3pt);
+  \foreach \y in {0.65, 1.0, 1.35} {
+    \draw[thick] (0.45, \y+0.1) .. controls (0.15, \y+0.05) and (-0.15, \y-0.05) .. (0, \y-0.1);
+  }
+  \node[left=2pt] at (-0.05, 1.1) {$100\,\mathrm{V}$};
+
+  % Secondary coil (right)
+  \draw[thick] (2.6, 1.65) -- (3.2, 1.65);
+  \draw[thick] (2.6, 0.55) -- (3.2, 0.55);
+  \filldraw[fill=white] (3.2, 1.65) circle (1.3pt);
+  \filldraw[fill=white] (3.2, 0.55) circle (1.3pt);
+  \foreach \y in {0.65, 0.9, 1.15, 1.4} {
+    \draw[thick] (2.15, \y+0.15) .. controls (2.4, \y+0.1) and (2.7, \y) .. (2.6, \y-0.05);
+  }
+  \node[right=2pt] at (2.65, 1.1) {$3300\,\mathrm{V}$};
+
+  % Test loop and voltmeter V
+  \draw[thick] (1.1, 0.45) .. controls (1.1, 1.1) and (1.5, 1.1) .. (1.5, 0.0) -- (1.3, -0.5);
+  \draw[thick] (1.1, 0.0) .. controls (0.9, -0.25) and (0.95, -0.45) .. (1.15, -0.5);
+  \node[draw, circle, thick, fill=white, inner sep=1.5pt] at (1.3, -0.6) {$\mathrm{V}$};
+\end{tikzpicture}

@@ -1,0 +1,11 @@
+% Figure 2-h15
+\begin{tikzpicture}[scale=0.95]
+  \draw[axis] (0, 0) -- (4.8, 0) node[right] {$t(\mathrm{s})$};
+  \draw[axis] (0, 0) -- (0, 2.5) node[right] {$I(\mathrm{A})$};
+  \node[below left] at (0, 0) {$O$};
+  \node[left] at (0, 1.8) {$10^{-12}$};
+  \draw[thick] (0, 1.8) -- (2.2, 1.8);
+  \draw[thick, smooth] plot coordinates {(2.2,1.8) (2.6,1.74) (2.9,1.45) (3.2,0.8) (3.5,0.35) (4.0,0)};
+  \draw[dashed] (2.2, 1.8) -- (2.2, 0) node[below] {$t_1$};
+  \node[below] at (4.0, 0) {$t_2$};
+\end{tikzpicture}

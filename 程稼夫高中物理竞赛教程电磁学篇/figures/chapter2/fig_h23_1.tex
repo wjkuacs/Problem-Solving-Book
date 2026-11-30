@@ -1,0 +1,31 @@
+% Figure 2-h23
+\begin{tikzpicture}[scale=0.95]
+  % Left terminal A
+  \node[dot_node] (A) at (0, 0.9) {};
+  \node[below=3pt] at (A) {$A$};
+  \draw[thick] (A) -- (0.7, 0.9);
+  \draw[thick] (0.7, 0) -- (0.7, 1.8);
+  % Top branch R1, R2
+  \draw[thick] (0.7, 1.8) -- (3.9, 1.8);
+  \node[resistor_box] (R1) at (1.5, 1.8) {};
+  \node[above=3pt] at (R1.north) {$R_1$};
+  \node[resistor_box] (R2) at (3.1, 1.8) {};
+  \node[above=3pt] at (R2.north) {$R_2$};
+  % Bottom branch R3, R4
+  \draw[thick] (0.7, 0) -- (3.9, 0);
+  \node[resistor_box] (R3) at (1.5, 0) {};
+  \node[below=3pt] at (R3.south) {$R_3$};
+  \node[resistor_box] (R4) at (3.1, 0) {};
+  \node[below=3pt] at (R4.south) {$R_4$};
+  % Vertical bridge CD
+  \draw[thick] (2.3, 1.8) -- (2.3, 0);
+  \node[dot_node] (C) at (2.3, 1.8) {};
+  \node[above=3pt] at (C) {$C$};
+  \node[dot_node] (D) at (2.3, 0) {};
+  \node[below=3pt] at (D) {$D$};
+  % Right terminal B
+  \draw[thick] (3.9, 0) -- (3.9, 1.8);
+  \draw[thick] (3.9, 0.9) -- (4.6, 0.9);
+  \node[dot_node] (B) at (4.6, 0.9) {};
+  \node[below=3pt] at (B) {$B$};
+\end{tikzpicture}

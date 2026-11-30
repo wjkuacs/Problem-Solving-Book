@@ -1,0 +1,22 @@
+% 1-习38: 对称分布的非匀强与匀强电场中的电子运动
+\begin{tikzpicture}[scale=1.0]
+  % Axes
+  \draw[->, >=Latex, thick] (-2.4, 0) -- (3.1, 0) node[below] {$x$};
+  \draw[->, >=Latex, thick] (0, -1.6) -- (0, 2.1) node[left] {$y$};
+  \node[below left=1pt] at (0, 0) {$O$};
+
+  % Dashed boundaries x=-d and x=d
+  \draw[dashed, thick] (-1.0, -1.6) -- (-1.0, 2.0);
+  \draw[dashed, thick] (1.0, -1.6) -- (1.0, 2.0);
+  \node[below left=1pt] at (-1.0, 0) {$-d$};
+  \node[below right=1pt] at (1.0, 0) {$d$};
+
+  % Initial position x = 5/2 d and velocity v0
+  \fill (2.1, 0) circle (1.5pt) node[below=3pt] {$\frac{5}{2}d$};
+  \draw[->, >=Latex, thick] (2.1, 0) -- (2.1, 0.7) node[above=1pt] {$v_0$};
+
+  % Region field labels
+  \node[font=\small] at (-1.75, -1.1) {$E=-bd$};
+  \node[font=\small, fill=white, inner sep=1.5pt] at (0.0, -1.1) {$E=bx$};
+  \node[font=\small] at (1.95, -1.1) {$E=bd$};
+\end{tikzpicture}

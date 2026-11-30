@@ -1,0 +1,31 @@
+% fig_e3_1.tex (2-例3)
+\begin{tikzpicture}[scale=1.0]
+  \coordinate (a) at (0, 2.0);
+  \coordinate (b) at (0, 1.0);
+  \node[dot_node] at (a) {}; \node[left] at (a) {$a$};
+  \node[dot_node] at (b) {}; \node[left] at (b) {$b$};
+
+  % Top rail with A1
+  \draw[thick] (a) -- (1.45, 2.0);
+  \draw[thick] (1.7, 2.0) circle (0.25); \node at (1.7, 2.0) {$\mathrm{A}_1$};
+  \draw[thick] (1.95, 2.0) -- (3.4, 2.0) -- (3.4, 1.85);
+
+  % Vertical resistor R1
+  \draw[thick] (3.26, 1.15) rectangle (3.54, 1.85); \node[right] at (3.56, 1.5) {$R_1$};
+  \draw[thick] (3.4, 1.15) -- (3.4, 1.0);
+
+  % Middle rail with Rx
+  \draw[thick] (b) -- (1.6, 1.0);
+  \draw[thick] (1.6, 0.86) rectangle (2.3, 1.14); \node[above] at (1.95, 1.16) {$R_x$};
+  \draw[thick] (2.3, 1.0) -- (3.4, 1.0);
+
+  % Bottom branch with A2, R2, K
+  \draw[thick] (0.8, 1.0) -- (0.8, 0.1) -- (1.45, 0.1);
+  \draw[thick] (1.7, 0.1) circle (0.25); \node at (1.7, 0.1) {$\mathrm{A}_2$};
+  \draw[thick] (1.95, 0.1) -- (2.3, 0.1);
+  \draw[thick] (2.3, -0.04) rectangle (3.0, 0.24); \node[below] at (2.65, -0.06) {$R_2$};
+  \draw[thick] (3.0, 0.1) -- (3.4, 0.1) -- (3.4, 0.35);
+  \draw[thick] (3.4, 0.35) -- (3.28, 0.8);
+  \draw[thick] (3.4, 0.8) -- (3.4, 1.0);
+  \node[right] at (3.42, 0.6) {$K$};
+\end{tikzpicture}

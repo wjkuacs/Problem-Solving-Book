@@ -1,0 +1,36 @@
+% Figure 2-h3
+\begin{tikzpicture}[scale=0.95]
+  % Left & right vertical rails
+  \draw[thick] (0, 0.5) -- (0, 2.6);
+  \draw[thick] (4.2, 0.5) -- (4.2, 2.6);
+  % Top branch: R1 and K2
+  \draw[thick] (0, 2.6) -- (0.7, 2.6);
+  \node[resistor_box] (R1) at (1.2, 2.6) {};
+  \node[above=3pt] at (R1.north) {$R_1$};
+  \draw[thick] (1.6, 2.6) -- (2.6, 2.6);
+  \node[dot_node] (k2a) at (2.6, 2.6) {};
+  \node[dot_node] (k2b) at (3.4, 2.6) {};
+  \draw[thick] (k2a) -- (3.35, 2.85);
+  \node[above=6pt] at (3.0, 2.65) {$K_2$};
+  \draw[thick] (k2b) -- (4.2, 2.6);
+  % Middle vertical branch: R2
+  \draw[thick] (2.1, 2.6) -- (2.1, 2.1);
+  \node[resistor_box, rotate=90] (R2) at (2.1, 1.65) {};
+  \node[left=3pt] at (R2.north) {$R_2$};
+  \draw[thick] (2.1, 1.2) -- (2.1, 0.7);
+  % Bottom branch: K1 and R3
+  \draw[thick] (0, 0.7) -- (0.7, 0.7);
+  \node[dot_node] (k1a) at (0.7, 0.7) {};
+  \node[dot_node] (k1b) at (1.5, 0.7) {};
+  \draw[thick] (k1a) -- (1.45, 0.95);
+  \node[below=5pt] at (1.1, 0.65) {$K_1$};
+  \draw[thick] (k1b) -- (2.6, 0.7);
+  \node[resistor_box] (R3) at (3.1, 0.7) {};
+  \node[above=3pt] at (R3.north) {$R_3$};
+  \draw[thick] (3.5, 0.7) -- (4.2, 0.7);
+  % Bottom terminals
+  \draw[thick] (0, 0.5) -- (0, 0) -- (1.7, 0);
+  \draw[thick] (4.2, 0.5) -- (4.2, 0) -- (2.5, 0);
+  \node[dot_node] at (1.7, 0) {};
+  \node[dot_node] at (2.5, 0) {};
+\end{tikzpicture}

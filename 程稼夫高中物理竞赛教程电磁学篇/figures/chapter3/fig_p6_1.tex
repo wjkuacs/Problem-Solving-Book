@@ -1,0 +1,11 @@
+% ch3_p6_1
+\begin{tikzpicture}[scale=1.0]
+  \draw[axis] (0, 0) -- (3.2, 0) node[right] {$r$};
+  \draw[axis] (0, 0) -- (0, 2.4) node[left] {$B$};
+  \node[below left] at (0, 0) {$O$};
+
+  \draw[thick] (0, 0) -- (1.0, 1.45);
+  \draw[thick] plot[smooth, domain=1.0:2.8, samples=40] (\x, {1.45/\x});
+  \draw[dashed, thick] (1.0, 0) node[below] {$R$} -- (1.0, 2.2);
+  \node[dot_node] at (1.0, 1.45) {};
+\end{tikzpicture}

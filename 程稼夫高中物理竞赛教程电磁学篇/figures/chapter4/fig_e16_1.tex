@@ -1,0 +1,12 @@
+% 4-例16
+\begin{tikzpicture}[scale=1.0]
+  % Concentric circles: inner R2, dashed r, outer R1
+  \draw[thick] (0,0) circle (0.9);
+  \draw[thick, dashed] (0,0) circle (1.35);
+  \draw[thick] (0,0) circle (2.0);
+
+  % Radius arrows
+  \draw[->, >=Latex, thick] (0,0) -- (120:0.9) node[midway, below left=-1pt] {$R_2$};
+  \draw[->, >=Latex, thick] (0,0) -- (-10:1.35) node[right] {$r$};
+  \draw[->, >=Latex, thick] (0,0) -- (225:2.0) node[midway, above left=-1pt] {$R_1$};
+\end{tikzpicture}

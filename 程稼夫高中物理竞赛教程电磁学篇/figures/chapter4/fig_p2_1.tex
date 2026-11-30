@@ -1,0 +1,36 @@
+% ch4_p2_1: Circular arc wire sliding on conducting plate with voltmeter
+\begin{tikzpicture}[scale=0.95]
+  \def\R{1.6}
+  \coordinate (O) at (0,0);
+  \coordinate (a) at (225:\R);
+  \coordinate (d) at (315:\R);
+  \coordinate (e) at (180:\R);
+  \coordinate (b) at (135:\R);
+  \coordinate (c) at (45:\R);
+  \coordinate (f) at (0:\R);
+
+  % Circular arc from d (-45 deg) counter-clockwise to a (225 deg)
+  \draw[thick] (d) arc[start angle=-45, end angle=225, radius=\R];
+
+  % Bottom conducting plate
+  \draw[thick] ($(a)+(0,0)$) rectangle ($(d)+(0,-0.18)$);
+  \node[above=1pt] at (0, -1.13) {$L$};
+
+  % Voltmeter at center O
+  \draw[thick] (b) -- (O) -- (c);
+  \node[draw, circle, thick, fill=white, inner sep=1.5pt] at (O) {$\mathrm{V}$};
+
+  % Nodes
+  \node[dot_node] at (e) {};
+  \node[dot_node] at (b) {};
+  \node[dot_node] at (c) {};
+  \node[dot_node] at (f) {};
+
+  % Labels
+  \node[below left] at (a) {$a$};
+  \node[below right] at (d) {$d$};
+  \node[left] at (e) {$e$};
+  \node[above left] at (b) {$b$};
+  \node[above right] at (c) {$c$};
+  \node[right] at (f) {$f$};
+\end{tikzpicture}

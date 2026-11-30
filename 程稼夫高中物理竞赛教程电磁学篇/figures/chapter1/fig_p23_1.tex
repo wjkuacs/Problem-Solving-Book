@@ -1,0 +1,18 @@
+% fig_p23_1.tex
+\begin{tikzpicture}[scale=1.0]
+  % Axes
+  \draw[axis] (-0.4,0) -- (4.2,0) node[above] {$x$};
+  \draw[axis] (0,-1.3) -- (0,2.4) node[left] {$U$};
+  \node[above left=1pt] at (0,0) {$O$};
+
+  % Curve U(x) ~ 1/x^2 - 1/x
+  \draw[thick, smooth, domain=0.33:3.5, samples=60] plot (\x, {0.42/(\x*\x) - 0.92/\x + 0.08});
+
+  % x0 dot
+  \fill (0.56,0) circle (1.6pt) node[above right=1pt] {$x_0$};
+
+  % Minimum at alpha x0
+  \draw[dashed] (1.6,0) -- (1.6,-0.58) -- (0,-0.58);
+  \node[above=2pt] at (1.6,0) {$\alpha x_0$};
+  \node[left=2pt] at (0,-0.58) {$-U_0$};
+\end{tikzpicture}

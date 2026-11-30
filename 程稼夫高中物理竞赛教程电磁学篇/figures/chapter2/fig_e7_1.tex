@@ -1,0 +1,35 @@
+% fig_e7_1.tex (2-例7)
+\begin{tikzpicture}[scale=0.95]
+  % Symmetric grid A, B, C, D, D', B', E
+  \draw[thick] (0, 0) -- (2.8, 0) -- (2.8, 2.8) -- (0, 2.8) -- cycle;
+  \draw[thick] (0, 1.4) -- (2.8, 1.4);
+
+  % Horizontal resistors
+  \foreach \y in {0, 1.4, 2.8} {
+    \draw[thick, fill=white] (0.45, \y-0.1) rectangle (0.95, \y+0.1);
+    \draw[thick, fill=white] (1.85, \y-0.1) rectangle (2.35, \y+0.1);
+  }
+  % Vertical resistors
+  \foreach \x in {0, 2.8} {
+    \draw[thick, fill=white] (\x-0.1, 0.45) rectangle (\x+0.1, 0.95);
+    \draw[thick, fill=white] (\x-0.1, 1.85) rectangle (\x+0.1, 2.35);
+  }
+
+  % Dots and labels
+  \node[dot_node] at (1.4, 0) {}; \node[below] at (1.4, -0.05) {$D$};
+  \node[dot_node] at (1.4, 1.4) {}; \node[below] at (1.4, 1.35) {$E$};
+  \node[dot_node] at (1.4, 2.8) {}; \node[above] at (1.4, 2.85) {$D'$};
+  \node[dot_node] at (0, 1.4) {}; \node[left] at (-0.05, 1.4) {$B'$};
+  \node[dot_node] at (2.8, 1.4) {}; \node[right] at (2.85, 1.4) {$B$};
+  \node[left] at (-0.05, 0) {$A$};
+  \node[right] at (2.85, 0) {$C$};
+
+  % Current arrows
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.55 with {\arrow{Latex}}}] (-0.5, -0.5) to[bend left=15] (0, 0);
+  \node[below right] at (-0.4, -0.4) {$I$};
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.55 with {\arrow{Latex}}}] (2.8, 0) to[bend right=15] (3.3, -0.5);
+  \node[below left] at (3.2, -0.4) {$I$};
+  \draw[->, >=Latex, thick] (0, 0) -- (0.35, 0); \node[below] at (0.35, -0.05) {$I_1$};
+  \draw[->, >=Latex, thick] (2.8, 1.4) -- (2.8, 1.05); \node[left] at (2.75, 1.15) {$I_2$};
+  \node at (1.4, -0.8) {(b)};
+\end{tikzpicture}

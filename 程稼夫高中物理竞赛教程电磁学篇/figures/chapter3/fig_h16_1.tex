@@ -1,0 +1,28 @@
+% ch3_h16_1
+\begin{tikzpicture}[scale=1.0]
+  % Left plate A1 with gap
+  \draw[thick] (0, 0) -- (0, 0.45);
+  \draw[thick] (0, 0.72) -- (0, 2.55);
+  \node[above] at (0, 2.6) {$A_1$};
+  \foreach \y in {0.1, 0.35, 0.6, 0.85, 1.1, 1.35, 1.6, 1.85, 2.1, 2.35} {
+    \node[left] at (-0.05, \y) {$-$};
+  }
+
+  % Right plate A2
+  \draw[thick] (2.0, 0) -- (2.0, 2.55);
+  \node[above] at (2.0, 2.6) {$A_2$};
+  \foreach \y in {0.1, 0.35, 0.6, 0.85, 1.1, 1.35, 1.6, 1.85, 2.1, 2.35} {
+    \node[right] at (2.05, \y) {$+$};
+  }
+
+  % B field dots out of page
+  \foreach \x in {0.42, 1.0, 1.58} {
+    \foreach \y in {0.25, 0.9, 1.55, 2.2} {
+      \node[dot_node] at (\x, \y) {};
+    }
+  }
+
+  % Electron entering through hole
+  \node[dot_node] at (-0.42, 0.58) {};
+  \draw[->, thick] (-0.38, 0.58) -- (0.35, 0.58);
+\end{tikzpicture}

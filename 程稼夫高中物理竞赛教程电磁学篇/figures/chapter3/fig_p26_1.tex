@@ -1,0 +1,43 @@
+% ch3_p26_1
+\begin{tikzpicture}[scale=0.95]
+  \def\a{2.1}
+  \coordinate (O) at (0, 0);
+  \draw[thick] (O) circle[radius=\a];
+  \node[dot_node] at (O) {};
+  \node[above right, fill=white, inner sep=1pt] at (O) {$O$};
+
+  % Equilateral triangle DEF inside circle
+  \coordinate (F) at (90:1.95);
+  \coordinate (D) at (210:1.95);
+  \coordinate (E) at (330:1.95);
+  \draw[thick] (D) -- (E) -- (F) -- cycle;
+
+  % Radius a to D
+  \draw[thick] (O) -- (D) node[midway, above left] {$a$};
+
+  % Magnetic field crosses
+  \foreach \x in {-1.45, -0.55, 0.65, 1.45} {
+    \foreach \y in {-1.5, -0.55, 0.6, 1.35} {
+      \node at (\x, \y) {$\times$};
+    }
+  }
+
+  % Point S on DE (DS = L/4)
+  \coordinate (S) at ($(D)!0.25!(E)$);
+  \draw[->, thick] (S) -- ++(0, -0.75) node[left] {$v_4$};
+
+  % Small arcs/bounces along DE
+  \draw[thick] (D) circle[radius=0.1];
+  \draw[thick] (E) circle[radius=0.1];
+  \foreach \t in {0.0, 0.1, ..., 0.9} {
+    \coordinate (P1) at ($(D)!\t!(E)$);
+    \coordinate (P2) at ($(D)!{\t+0.1}!(E)$);
+    \draw[thick] (P1) to[out=-60, in=-120] (P2);
+  }
+
+  \node[above left] at (F) {$F$};
+  \node[above] at (D) {$D$};
+  \node[below left] at ($(D)+(-0.15, -0.1)$) {$M$};
+  \node[above left] at (E) {$E$};
+  \node[above] at (S) {$S$};
+\end{tikzpicture}

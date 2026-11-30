@@ -1,0 +1,25 @@
+% ch4_p14_1: Copper ring rotating in Earth's magnetic field
+\begin{tikzpicture}[scale=0.95]
+  % Magnetic field B arrows
+  \foreach \y in {-0.9, 0, 0.9} {
+    \draw[bfield] (-2.6, \y) -- (-1.6, \y);
+  }
+  \node[teal!75!black] at (-2.1, 1.25) {$B$};
+
+  % Circle
+  \def\R{1.2}
+  \draw[thick] (0,0) circle (\R);
+
+  % Vertical rotation axis
+  \draw[dash dot, thick] (0, -1.6) -- (0, 1.85);
+  \draw[->, >=Latex] (-0.22, 1.55) arc[start angle=160, end angle=380, x radius=0.22, y radius=0.09];
+  \node[right=2pt] at (0.22, 1.65) {$\omega$};
+
+  % Angle theta and element
+  \coordinate (O) at (0,0);
+  \coordinate (Top) at (0,\R);
+  \coordinate (Rad) at (45:\R);
+  \draw[thick] (O) -- (Rad);
+  \draw[line width=2.2pt] (40:\R) arc[start angle=40, end angle=50, radius=\R];
+  \pic[draw, angle radius=5mm, angle eccentricity=1.45, "$\theta$"] {angle = Rad--O--Top};
+\end{tikzpicture}

@@ -1,0 +1,114 @@
+% Figure 2-h52
+\begin{tikzpicture}[scale=0.85]
+  % Helper macro for Sierpinski triangle (up to depth 3)
+  % (a) Solid triangle
+  \begin{scope}[shift={(0, 2.8)}]
+    \coordinate (A) at (1.2, 2.08);
+    \coordinate (B) at (0, 0);
+    \coordinate (C) at (2.4, 0);
+    \fill[gray!55] (A) -- (B) -- (C) -- cycle;
+    \draw[thick] (A) -- (B) -- (C) -- cycle;
+    \node[above] at (A) {\small $A$};
+    \node[left] at (B) {\small $B$};
+    \node[right] at (C) {\small $C$};
+    \draw[thin] (0, -0.1) -- (0, -0.45);
+    \draw[thin] (2.4, -0.1) -- (2.4, -0.45);
+    \draw[thick, ->] (0.8, -0.28) -- (0, -0.28);
+    \draw[thick, ->] (1.6, -0.28) -- (2.4, -0.28);
+    \node at (1.2, -0.28) {\small $L_0$};
+    \node[below] at (1.2, -0.55) {(a)};
+  \end{scope}
+
+  % (b) 1st subdivision
+  \begin{scope}[shift={(3.8, 2.8)}]
+    \coordinate (A) at (1.2, 2.08);
+    \coordinate (B) at (0, 0);
+    \coordinate (C) at (2.4, 0);
+    \coordinate (D) at (0.6, 1.04);
+    \coordinate (E) at (1.8, 1.04);
+    \coordinate (F) at (1.2, 0);
+    \fill[gray!55] (A) -- (B) -- (C) -- cycle;
+    \fill[white] (D) -- (E) -- (F) -- cycle;
+    \draw[thick] (A) -- (B) -- (C) -- cycle;
+    \draw[thick] (D) -- (E) -- (F) -- cycle;
+    \node[above] at (A) {\small $A$};
+    \node[left] at (B) {\small $B$};
+    \node[right] at (C) {\small $C$};
+    \node[left] at (D) {\small $D$};
+    \node[right] at (E) {\small $E$};
+    \node[below] at (F) {\small $F$};
+    \node[below] at (1.2, -0.55) {(b)};
+  \end{scope}
+
+  % (c) 2nd subdivision
+  \begin{scope}[shift={(-1.5, 0)}]
+    \coordinate (A) at (1.2, 2.08);
+    \coordinate (B) at (0, 0);
+    \coordinate (C) at (2.4, 0);
+    \coordinate (D) at (0.6, 1.04);
+    \coordinate (E) at (1.8, 1.04);
+    \coordinate (F) at (1.2, 0);
+    \fill[gray!55] (A) -- (B) -- (C) -- cycle;
+    \fill[white] (D) -- (E) -- (F) -- cycle;
+    \draw[thick] (A) -- (B) -- (C) -- cycle;
+    \draw[thick] (D) -- (E) -- (F) -- cycle;
+    \foreach \p/\q/\r in {A/D/E, D/B/F, E/F/C} {
+      \fill[white] ($(\p)!0.5!(\q)$) -- ($(\q)!0.5!(\r)$) -- ($(\r)!0.5!(\p)$) -- cycle;
+      \draw[thin] ($(\p)!0.5!(\q)$) -- ($(\q)!0.5!(\r)$) -- ($(\r)!0.5!(\p)$) -- cycle;
+    }
+    \node[above] at (A) {\small $A$};
+    \node[left] at (B) {\small $B$};
+    \node[right] at (C) {\small $C$};
+    \node[left] at (D) {\small $D$};
+    \node[right] at (E) {\small $E$};
+    \node[below] at (F) {\small $F$};
+    \node[below] at (1.2, -0.45) {(c)};
+  \end{scope}
+
+  % (d) 3rd subdivision
+  \begin{scope}[shift={(2.0, 0)}]
+    \coordinate (A) at (1.2, 2.08);
+    \coordinate (B) at (0, 0);
+    \coordinate (C) at (2.4, 0);
+    \coordinate (D) at (0.6, 1.04);
+    \coordinate (E) at (1.8, 1.04);
+    \coordinate (F) at (1.2, 0);
+    \fill[gray!55] (A) -- (B) -- (C) -- cycle;
+    \fill[white] (D) -- (E) -- (F) -- cycle;
+    \draw[thick] (A) -- (B) -- (C) -- cycle;
+    \draw[thick] (D) -- (E) -- (F) -- cycle;
+    \foreach \p/\q/\r in {A/D/E, D/B/F, E/F/C} {
+      \coordinate (m1) at ($(\p)!0.5!(\q)$);
+      \coordinate (m2) at ($(\q)!0.5!(\r)$);
+      \coordinate (m3) at ($(\r)!0.5!(\p)$);
+      \fill[white] (m1) -- (m2) -- (m3) -- cycle;
+      \draw[thin] (m1) -- (m2) -- (m3) -- cycle;
+      \foreach \u/\v/\w in {\p/m1/m3, m1/\q/m2, m3/m2/\r} {
+        \fill[white] ($(\u)!0.5!(\v)$) -- ($(\v)!0.5!(\w)$) -- ($(\w)!0.5!(\u)$) -- cycle;
+        \draw[very thin] ($(\u)!0.5!(\v)$) -- ($(\v)!0.5!(\w)$) -- ($(\w)!0.5!(\u)$) -- cycle;
+      }
+    }
+    \node[above] at (A) {\small $A$};
+    \node[left] at (B) {\small $B$};
+    \node[right] at (C) {\small $C$};
+    \node[left] at (D) {\small $D$};
+    \node[right] at (E) {\small $E$};
+    \node[below] at (F) {\small $F$};
+    \node[left] at (0.3, 0.52) {\small $K$};
+    \node[left] at (0.15, 0.26) {\small $G$};
+    \node[below] at (0.3, 0) {\small $I$};
+    \node[below] at (0.6, 0) {\small $J$};
+    \node[below] at (1.2, -0.45) {(d)};
+  \end{scope}
+
+  % (e) Rectangular block a, b, c
+  \begin{scope}[shift={(5.85, 0.2)}]
+    \draw[thick] (0, 0) rectangle (1.3, 1.3);
+    \draw[thick] (0, 1.3) -- (0.5, 1.8) -- (1.8, 1.8) -- (1.3, 1.3);
+    \draw[thick] (1.3, 0) -- (1.8, 0.5) -- (1.8, 1.8);
+    \node[above] at (1.15, 1.8) {\small $a$};
+    \node[above left] at (0.25, 1.55) {\small $b$};
+    \node[left] at (0, 0.65) {\small $c$};
+    \node[below] at (0.9, -0.65) {(e)};
+  \end{scope}
+\end{tikzpicture}

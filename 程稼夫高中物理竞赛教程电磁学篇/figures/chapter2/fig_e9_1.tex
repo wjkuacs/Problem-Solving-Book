@@ -1,0 +1,20 @@
+% fig_e9_1.tex (2-例9(a))
+\begin{tikzpicture}[scale=1.0]
+  % Left open terminals for E
+  \draw[thick] (0, 1.5) -- (0, 2.5) -- (2.4, 2.5) -- (2.4, 1.85);
+  \draw[thick] (0, 0.9) -- (0, 0) -- (2.4, 0) -- (2.4, 0.45);
+  \node[dot_node] at (0, 1.5) {};
+  \node[dot_node] at (0, 0.9) {};
+  \node[left] at (-0.05, 1.2) {$\mathcal{E}$};
+
+  % Arc lamp symbol
+  \draw[thick] (2.4, 1.75) circle (0.38);
+  \node[dot_node] at (2.4, 1.85) {};
+  \node[dot_node] at (2.4, 1.62) {};
+  \draw[thick] (2.4, 1.62) -- (2.4, 1.15);
+  \node[above right] at (2.75, 1.85) {$U_A$};
+
+  % Resistor R
+  \draw[thick] (2.26, 0.45) rectangle (2.54, 1.15);
+  \node[left] at (2.22, 0.8) {$R$};
+\end{tikzpicture}

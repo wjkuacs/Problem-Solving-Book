@@ -1,0 +1,19 @@
+% Figure 2-h50
+\begin{tikzpicture}[scale=0.95]
+  \draw[thick] (0, 2.4) -- (4.8, 2.4);
+  \draw[thick] (0, 0) -- (4.8, 0);
+  \node[dot_node] at (0, 2.4) {}; \node[left=2pt] at (0, 2.4) {$A$};
+  \node[dot_node] at (4.8, 2.4) {}; \node[right=2pt] at (4.8, 2.4) {$B$};
+  \node[dot_node] at (0, 0) {}; \node[left=2pt] at (0, 0) {$C$};
+  \node[dot_node] at (4.8, 0) {}; \node[right=2pt] at (4.8, 0) {$D$};
+  \foreach \x/\idx in {0.6/1, 1.55/2, 2.5/3, 4.2/100} {
+    \draw[thick] (\x, 0) -- (\x, 2.4);
+    \node[resistor_box, rotate=90, minimum width=5.5mm] at (\x, 1.8) {};
+    \node[left=2pt] at (\x, 1.8) {\small $R_{\idx}$};
+    \node[dot_node] at (\x, 1.2) {};
+    \node[right=2pt] at (\x, 1.2) {\small $P$};
+    \node[resistor_box, rotate=90, minimum width=5.5mm] at (\x, 0.6) {};
+    \node[left=2pt] at (\x, 0.6) {\small $r_{\idx}$};
+  }
+  \draw[dashed, thick] (2.95, 1.2) -- (3.75, 1.2);
+\end{tikzpicture}

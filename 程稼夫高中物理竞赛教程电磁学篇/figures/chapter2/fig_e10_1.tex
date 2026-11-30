@@ -1,0 +1,25 @@
+% fig_e10_1.tex (2-例10)
+\begin{tikzpicture}[scale=1.0]
+  % Coaxial cable perspective
+  \def\a{0.55}
+  \def\b{1.1}
+  % Shaded inner cylinder cross-section
+  \fill[gray!18] (0, 0) circle (\a);
+  \draw[thick] (0, 0) circle (\a);
+  \draw[thick] (0, 0) circle (\b);
+
+  % Extending cylinder walls
+  \draw[thick] (105:\b) -- ++(2.3, 0.65);
+  \draw[thick] (-75:\b) -- ++(2.3, 0.65);
+  \draw[thick, dashed] (105:\a) -- ++(2.3, 0.65);
+  \draw[thick, dashed] (-75:\a) -- ++(2.3, 0.65);
+
+  % Radii a, b, r
+  \draw[->, >=Latex, thick] (0, 0) -- (25:\a) node[right] {$a$};
+  \draw[->, >=Latex, thick] (0, 0) -- (130:\b) node[above left=-2pt] {$b$};
+  \draw[->, >=Latex, thick] (0, 0) -- (-125:0.85) node[left] {$r$};
+
+  % Current density vector j
+  \draw[->, >=Latex, thick] (2.5, 0.65) -- (1.4, 0.35);
+  \node[right] at (2.5, 0.65) {$j$};
+\end{tikzpicture}

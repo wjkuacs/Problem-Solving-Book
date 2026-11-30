@@ -1,0 +1,20 @@
+% ch3_h25_1
+\begin{tikzpicture}[scale=1.0]
+  % Boundary MN
+  \draw[dashed, thick] (1.9, -1.35) node[below right] {$N$} -- (1.9, 1.85) node[right] {$M$};
+
+  % Magnetic field crosses
+  \foreach \x in {-0.6, 0.4, 1.4} {
+    \foreach \y in {-0.9, -0.1, 0.7, 1.5} {
+      \node at (\x, \y) {$\times$};
+    }
+  }
+  \node[above] at (0.4, 1.75) {$B$};
+
+  % Source S and distance l
+  \coordinate (S) at (0.3, 0.35);
+  \draw[thick, fill=white] (S) circle[radius=0.05];
+  \node[left] at (0.2, 0.35) {$S$};
+  \draw[dashed, thick] (0.36, 0.35) -- (1.9, 0.35);
+  \node[above] at (1.15, 0.4) {$l$};
+\end{tikzpicture}

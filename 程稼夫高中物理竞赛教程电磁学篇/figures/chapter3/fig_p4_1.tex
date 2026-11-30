@@ -1,0 +1,54 @@
+% ch3_p4_1
+\begin{tikzpicture}[scale=0.95]
+  \def\a{1.2}
+  \def\h{2.5}
+  \coordinate (L) at (-\a, 0);
+  \coordinate (R) at (\a, 0);
+  \coordinate (O) at (0, 0);
+  \coordinate (P) at (0, \h);
+
+  % Dashed lines
+  \draw[dashed, thick] (-\a-0.4, 0) -- (\a+0.4, 0);
+  \draw[dashed, thick] (0, -0.5) -- (0, \h+0.8);
+  \draw[dashed, thick] (L) -- (P) -- (R);
+
+  % Wires (dot out of page)
+  \fill[white] (L) circle[radius=0.18];
+  \draw[thick] (L) circle[radius=0.18];
+  \fill (L) circle[radius=0.05];
+  \node[below left] at (-\a-0.1, -0.15) {$I_1$};
+
+  \fill[white] (R) circle[radius=0.18];
+  \draw[thick] (R) circle[radius=0.18];
+  \fill (R) circle[radius=0.05];
+  \node[below right] at (\a+0.1, -0.15) {$I_2$};
+
+  \node[dot_node] at (O) {};
+  \node[above right] at (O) {$O$};
+  \node[dot_node] at (P) {};
+  \node[above right] at (P) {$P$};
+
+  % Angle theta at P
+  \draw (P) ++(-90:0.45) arc[start angle=-90, end angle=-64, radius=0.45];
+  \draw (P) ++(-90:0.52) arc[start angle=-90, end angle=-64, radius=0.52];
+  \node at (0.28, \h-0.7) {$\theta$};
+
+  % B1, B2, B vectors at P
+  \draw[->, thick] (P) -- ++(154:0.85) node[above] {$\boldsymbol{B}_1$};
+  \draw[->, thick] (P) -- ++(206:0.85) node[below] {$\boldsymbol{B}_2$};
+  \draw[->, thick] (P) -- ++(180:1.53) node[left] {$\boldsymbol{B}$};
+  \draw[dashed] (P) ++(154:0.85) -- ++(206:0.85);
+  \draw[dashed] (P) ++(206:0.85) -- ++(154:0.85);
+  \draw (P) ++(180:0.45) arc[start angle=180, end angle=206, radius=0.45];
+  \draw (P) ++(180:0.52) arc[start angle=180, end angle=206, radius=0.52];
+
+  % Dimension x
+  \draw (0.3, \h) -- (2.1, \h);
+  \draw (1.5, 0) -- (2.1, 0);
+  \draw[<->, thick] (1.9, 0) -- (1.9, \h) node[midway, fill=white, inner sep=2pt] {$x$};
+
+  % Dimension 2a
+  \draw (-\a, -0.5) -- (-\a, -1.0);
+  \draw (\a, -0.5) -- (\a, -1.0);
+  \draw[<->, thick] (-\a, -0.8) -- (\a, -0.8) node[midway, fill=white, inner sep=2pt] {$2a$};
+\end{tikzpicture}

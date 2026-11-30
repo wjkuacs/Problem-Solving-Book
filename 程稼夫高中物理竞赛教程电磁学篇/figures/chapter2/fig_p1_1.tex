@@ -1,0 +1,24 @@
+% fig_p1_1.tex (2-练1)
+\begin{tikzpicture}[scale=1.0]
+  % Wire walls
+  \draw[thick] (-2.2, 0.85) -- (2.2, 0.85);
+  \draw[thick] (-2.2, -0.85) -- (2.2, -0.85);
+  % Current arrow
+  \draw[->, >=Latex, thick] (-2.2, 0) -- (-1.5, 0) node[right] {$I$};
+  % Cross-section Delta S_0 (vertical ellipse)
+  \draw[thick] (0, 0.85) arc[start angle=90, end angle=270, x radius=0.22, y radius=0.85];
+  \draw[thick, dashed] (0, -0.85) arc[start angle=-90, end angle=90, x radius=0.22, y radius=0.85];
+  \node[below] at (0, -0.9) {$\Delta S_0$};
+  % Tilted cross-section Delta S
+  \begin{scope}[rotate around={-48:(0,0)}]
+    \draw[thick] (0, 1.25) arc[start angle=90, end angle=270, x radius=0.26, y radius=1.25];
+    \draw[thick, dashed] (0, -1.25) arc[start angle=-90, end angle=90, x radius=0.26, y radius=1.25];
+  \end{scope}
+  \node[above] at (0.65, 0.92) {$\Delta S$};
+  % Normal vectors
+  \draw[->, >=Latex, thick] (0, 0) -- (1.6, 0) node[right] {$\hat{\boldsymbol{n}}$};
+  \draw[->, >=Latex, thick] (0, 0) -- (1.05, -1.18) node[right] {$\Delta\boldsymbol{S}$};
+  % Angle theta
+  \draw (0.55, 0) arc[start angle=0, end angle=-48, radius=0.55];
+  \node at (0.72, -0.3) {$\theta$};
+\end{tikzpicture}

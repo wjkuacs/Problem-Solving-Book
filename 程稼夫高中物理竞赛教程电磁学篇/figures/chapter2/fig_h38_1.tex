@@ -1,0 +1,50 @@
+% Figure 2-h38
+\begin{tikzpicture}[scale=0.95]
+  % Station Yi on left, Jia on middle
+  \draw[thick] (0, 0.8) -- (0, 2.0) -- (2.4, 2.0);
+  \draw[thick] (0, 0.8) -- (2.4, 0.8);
+  \node[dot_node] at (0, 2.0) {};
+  \node[dot_node] at (0, 0.8) {};
+  \node[left=3pt, align=center] at (0, 1.4) {乙\\站};
+  \node[dot_node] at (2.4, 2.0) {};
+  \node[dot_node] at (2.4, 0.8) {};
+  \node[align=center] at (2.4, 1.4) {甲\\站};
+  % 50km dimension above
+  \draw[thin] (0, 2.2) -- (0, 2.75);
+  \draw[thin] (2.4, 2.2) -- (2.4, 2.75);
+  \draw[thick, ->] (0.7, 2.55) -- (0, 2.55);
+  \draw[thick, ->] (1.7, 2.55) -- (2.4, 2.55);
+  \node at (1.2, 2.55) {\small $50\,\mathrm{km}$};
+  % Fault ground at x from Jia
+  \draw[thick] (1.4, 0.8) -- (1.4, 0.3);
+  \draw[thick] (1.15, 0.3) -- (1.65, 0.3);
+  \draw[thick] (1.25, 0.2) -- (1.55, 0.2);
+  \draw[thick] (1.33, 0.1) -- (1.47, 0.1);
+  \draw[thin] (1.4, -0.05) -- (1.4, -0.45);
+  \draw[thin] (2.4, 0.6) -- (2.4, -0.45);
+  \draw[thick, ->] (1.7, -0.3) -- (1.4, -0.3);
+  \draw[thick, ->] (2.1, -0.3) -- (2.4, -0.3);
+  \node at (1.9, -0.3) {$x$};
+  % Wheatstone bridge on right
+  \coordinate (T) at (3.3, 2.7);
+  \coordinate (B) at (3.3, 0.1);
+  \coordinate (Rnode) at (4.4, 1.4);
+  \draw[thick] (2.4, 2.0) -- (T) -- (Rnode) -- (B) -- (2.4, 0.8);
+  \draw[thick] (T) -- (B);
+  \node[draw, circle, fill=white, minimum size=6mm, inner sep=0pt, thick] at (3.3, 1.4) {G};
+  \node[resistor_box, rotate=-49.8, minimum width=6.5mm] (R1) at ($(T)!0.5!(Rnode)$) {};
+  \node[above right=2pt] at (R1.north) {$R$};
+  \node[resistor_box, rotate=49.8, minimum width=6.5mm] (R2) at ($(B)!0.5!(Rnode)$) {};
+  \node[below right=2pt] at (R2.south) {$R$};
+  \node[resistor_box, rotate=-38, minimum width=6.5mm] (rbox) at ($(2.4, 0.8)!0.5!(B)$) {};
+  \draw[thick, ->] (2.6, 0.2) -- (3.0, 0.7);
+  \node[below left=2pt] at (rbox.south) {$r$};
+  % Battery and ground from Rnode
+  \draw[thick] (Rnode) -- (4.9, 1.4) -- (4.9, 0.9);
+  \draw[thick] (4.65, 0.9) -- (5.15, 0.9);
+  \draw[very thick] (4.77, 0.77) -- (5.03, 0.77);
+  \draw[thick] (4.9, 0.77) -- (4.9, 0.3);
+  \draw[thick] (4.65, 0.3) -- (5.15, 0.3);
+  \draw[thick] (4.75, 0.2) -- (5.05, 0.2);
+  \draw[thick] (4.83, 0.1) -- (4.97, 0.1);
+\end{tikzpicture}

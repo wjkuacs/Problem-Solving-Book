@@ -1,0 +1,24 @@
+% Figure 2-h6
+\begin{tikzpicture}[scale=0.95]
+  % Battery on left
+  \draw[thick] (0, 0) -- (0, 1.0);
+  \draw[very thick] (-0.15, 1.0) -- (0.15, 1.0);
+  \draw[thick] (-0.3, 1.15) -- (0.3, 1.15);
+  \draw[thick] (0, 1.15) -- (0, 2.2) -- (2.2, 2.2);
+  \node[above right=2pt] at (0, 1.15) {$r$};
+  % Middle branch R1
+  \draw[thick] (1.8, 2.2) -- (1.8, 1.55);
+  \node[resistor_box, rotate=90] (R1) at (1.8, 1.1) {};
+  \node[right=3pt] at (R1.south) {$R_1$};
+  \draw[thick] (1.8, 0.65) -- (1.8, 0);
+  % Switch K on top right
+  \node[dot_node] (ka) at (2.2, 2.2) {};
+  \node[dot_node] (kb) at (2.9, 2.2) {};
+  \draw[thick] (ka) -- (2.85, 2.45);
+  \node[above=6pt] at (2.55, 2.2) {$K$};
+  % Right branch R2
+  \draw[thick] (kb) -- (3.6, 2.2) -- (3.6, 1.55);
+  \node[resistor_box, rotate=90] (R2) at (3.6, 1.1) {};
+  \node[right=3pt] at (R2.south) {$R_2$};
+  \draw[thick] (3.6, 0.65) -- (3.6, 0) -- (0, 0);
+\end{tikzpicture}

@@ -1,0 +1,31 @@
+% fig_p35_1.tex
+\begin{tikzpicture}[scale=1.0]
+  \def\R{1.45}
+  \coordinate (O) at (0,0);
+  \coordinate (B) at (-\R,0);
+  \coordinate (A) at (\R,0);
+  \coordinate (qp) at (0.75,0);
+  \coordinate (q) at (2.8,0);
+
+  \draw[thick] (O) circle (\R);
+  \draw[dashed, thick] (B) -- (q);
+
+  \fill (B) circle (1.5pt) node[above left=1pt] {$B$};
+  \fill (O) circle (1.5pt) node[above=2pt] {$O$};
+  \node[below=4pt] at (O) {$Q-q'$};
+  \fill (qp) circle (1.5pt) node[below=4pt] {$q'$};
+  \fill (A) circle (1.5pt) node[above right=1pt] {$A$};
+  \fill (q) circle (1.5pt) node[below=2pt] {$q$};
+
+  % Dimension x above
+  \draw (0,0.45) -- (0,0.9);
+  \draw (0.75,0.45) -- (0.75,0.9);
+  \draw[->, >=Latex] (-0.45,0.75) -- (0,0.75);
+  \draw[->, >=Latex] (1.2,0.75) -- (0.75,0.75);
+  \node at (0.375,0.75) {$x$};
+
+  % Dimension d below
+  \draw (0,-1.6) -- (0,-2.1);
+  \draw (2.8,-0.5) -- (2.8,-2.1);
+  \draw[<->, >=Latex] (0,-1.9) -- (2.8,-1.9) node[midway, fill=white, inner sep=2pt] {$d$};
+\end{tikzpicture}

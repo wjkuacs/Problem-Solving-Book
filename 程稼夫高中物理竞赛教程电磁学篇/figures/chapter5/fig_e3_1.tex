@@ -1,0 +1,23 @@
+% ch5_e3_1: Half-wave rectified current i(t) vs omega t
+\begin{tikzpicture}[scale=1.0, >=Latex]
+  \draw[axis] (0,0) -- (0,2.2) node[right] {$i(t)$};
+  \draw[axis] (0,0) -- (5.6,0) node[right] {$\omega t$};
+  \node[below left] at (0,0) {$O$};
+
+  % Dashed peak line
+  \draw[dashed] (0,1.5) -- (5.1,1.5);
+  \node[left] at (0,1.5) {$i_{\mathrm{m}}-i_0$};
+
+  % First pulse: pi/6 to 5pi/6 -> x from 0.25 to 1.25
+  \draw[thick, domain=0.25:1.25, samples=60, smooth] plot (\x, {1.5*sin(deg((\x-0.25)*pi/1.0))});
+  % Second pulse: 2pi+pi/6 to 2pi+5pi/6 -> x from 3.25 to 4.25
+  \draw[thick, domain=3.25:4.25, samples=60, smooth] plot (\x, {1.5*sin(deg((\x-3.25)*pi/1.0))});
+
+  % Dots and labels
+  \fill (0.25,0) circle (1.5pt) node[below=3pt] {$\frac{\pi}{6}$};
+  \fill (1.25,0) circle (1.5pt) node[below=3pt] {$\frac{5\pi}{6}$};
+  \fill (3.0,0) circle (1.5pt);
+  \fill (3.25,0) circle (1.5pt) node[below=3pt] {$2\pi+\frac{\pi}{6}$};
+  \fill (4.25,0) circle (1.5pt);
+  \fill (4.65,0) circle (1.5pt) node[below=3pt, xshift=4pt] {$2\pi+\frac{5\pi}{6}$};
+\end{tikzpicture}

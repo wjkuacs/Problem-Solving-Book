@@ -1,0 +1,22 @@
+% 1-习14: 均匀带电球体内挖去一个偏心小球形空腔
+\begin{tikzpicture}[scale=1.0]
+  % Outer sphere
+  \draw[thick] (0, 0) circle (1.65);
+
+  % Plus signs outside cavity
+  \foreach \x/\y in {
+    -1.1/0.6, -0.55/0.95, 0/1.25, 0.6/1.05,
+    -1.25/0, -0.6/0.35, 0/0.65,
+    -1.1/-0.6, -0.55/-0.35, 0/-0.65, 0.6/-1.05,
+    -0.55/-1.05, 0/-1.25, 1.05/0.65, 1.05/-0.65
+  } {
+    \node[font=\small] at (\x, \y) {$+$};
+  }
+
+  % Cavity circle at (0.85, 0), radius 0.58
+  \draw[thick, fill=white] (0.85, 0) circle (0.58);
+
+  % Center O and vector a
+  \fill (0, 0) circle (1.6pt) node[below left=1pt] {$O$};
+  \draw[->, >=Latex, thick] (0, 0) -- (0.85, 0) node[midway, above=2pt] {$\boldsymbol{a}$};
+\end{tikzpicture}

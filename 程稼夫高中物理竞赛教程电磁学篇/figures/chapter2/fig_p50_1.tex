@@ -1,0 +1,38 @@
+% fig_p50_1.tex (2-练50)
+\begin{tikzpicture}[scale=1.0]
+  % Outer diamond ABCD (radius 1.8)
+  \coordinate (A) at (-1.8, 0);
+  \coordinate (B) at (0, -1.8);
+  \coordinate (C) at (1.8, 0);
+  \coordinate (D) at (0, 1.8);
+  \draw[thick] (A) -- (B) -- (C) -- (D) -- cycle;
+
+  % Midpoints E, F, G, H
+  \coordinate (E) at (-0.9, -0.9);
+  \coordinate (F) at (0.9, -0.9);
+  \coordinate (G) at (0.9, 0.9);
+  \coordinate (H) at (-0.9, 0.9);
+  \draw[thick] (E) -- (F) -- (G) -- (H) -- cycle;
+
+  % Inner diamond (radius 0.9)
+  \coordinate (J) at (-0.9, 0);
+  \coordinate (I) at (0.9, 0);
+  \draw[thick] (J) -- (0, -0.9) -- (I) -- (0, 0.9) -- cycle;
+
+  % Innermost square (radius 0.45)
+  \draw[thick] (-0.45, -0.45) rectangle (0.45, 0.45);
+  \draw[thick, dashed] (-0.45, 0) -- (0.45, 0);
+  \draw[thick, dashed] (0, -0.45) -- (0, 0.45);
+
+  % Labels
+  \node[left] at (A) {$A$};
+  \node[below] at (B) {$B$};
+  \node[right] at (C) {$C$};
+  \node[above] at (D) {$D$};
+  \node[below left] at (E) {$E$};
+  \node[below right] at (F) {$F$};
+  \node[above right] at (G) {$G$};
+  \node[above left] at (H) {$H$};
+  \node[left] at (-1.0, 0) {$J$};
+  \node[right] at (0.92, 0) {$I$};
+\end{tikzpicture}

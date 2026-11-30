@@ -1,0 +1,24 @@
+% ch5_h5_1: Parallel C and (L, R) between terminals A and B
+\begin{tikzpicture}[scale=1.0, thick]
+  % Left terminal A
+  \draw (0.15,0.9) circle (0.06) node[below left=2pt] {$A$};
+  \draw (0.21,0.9) -- (0.8,0.9);
+
+  % Right terminal B
+  \draw (4.15,0.9) circle (0.06) node[below right=2pt] {$B$};
+  \draw (3.5,0.9) -- (4.09,0.9);
+
+  % Top branch with C
+  \draw (0.8,0.9) -- (0.8,1.8) -- (2.05,1.8);
+  \draw (2.25,1.8) -- (3.5,1.8) -- (3.5,0.9);
+  \draw (2.05,1.5) -- (2.05,2.1);
+  \draw (2.25,1.5) -- (2.25,2.1);
+  \node[above left=1pt] at (2.05,1.95) {$C$};
+
+  % Bottom branch with L, R
+  \draw (0.8,0.9) -- (0.8,0) -- (1.4,0);
+  \draw[inductor_coil] (1.4,0) -- (2.9,0);
+  \draw (1.4,0.22) -- (2.9,0.22);
+  \node[above=2pt] at (2.15,0.22) {$L,\ R$};
+  \draw (2.9,0) -- (3.5,0) -- (3.5,0.9);
+\end{tikzpicture}

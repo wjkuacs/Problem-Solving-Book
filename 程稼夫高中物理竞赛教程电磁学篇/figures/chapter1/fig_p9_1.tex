@@ -1,0 +1,53 @@
+% fig_p9_1.tex
+\begin{tikzpicture}[scale=1.0]
+  \def\R{1.65}
+  \def\d{0.28}
+  \coordinate (O1) at (-\d/2, 0);
+  \coordinate (O2) at (\d/2, 0);
+
+  % Two overlapping spheres
+  \draw[thick] (O1) circle (\R);
+  \draw[thick] (O2) circle (\R);
+
+  % z-axis to the left
+  \draw[dotted, thick] (O1) -- (-\R-\d/2, 0);
+  \draw[->, >=Latex, thick] (-\R-\d/2, 0) -- (-2.8, 0) node[left] {$z$};
+
+  % Lower element Delta S on z-axis
+  \coordinate (A1) at (-\R-\d/2, 0.22);
+  \coordinate (A2) at (-\R+\d/2, 0.22);
+  \coordinate (B1) at (-\R-\d/2, -0.22);
+  \coordinate (B2) at (-\R+\d/2, -0.22);
+  \draw[thick] (A1) -- (A2) (B1) -- (B2);
+  \node[above left=2pt] at (-\R-\d/2, 0.1) {$\Delta S$};
+
+  % Dimension d at bottom
+  \draw[dashed] (-\R-\d/2, -0.25) -- (-\R-\d/2, -2.0);
+  \draw[dashed] (-\R+\d/2, -0.25) -- (-\R+\d/2, -2.0);
+  \draw[->, >=Latex] (-\R-\d/2-0.45, -1.9) -- (-\R-\d/2, -1.9);
+  \draw[->, >=Latex] (-\R+\d/2+0.45, -1.9) -- (-\R+\d/2, -1.9);
+  \node[below=2pt] at (-\R, -1.9) {$d$};
+
+  % Upper element Delta S at angle theta
+  \def\ang{135}
+  \coordinate (P1) at ($ (O1) + (\ang:\R) $);
+  \coordinate (P2) at ($ (O2) + (\ang:\R) $);
+  \draw[dashed] (O1) -- (P1);
+  \draw[dashed] ($ (P1)!0.5!(P2) $) -- ++(1.0,0);
+
+  % Small patch lines
+  \draw[thick] ($ (O1) + (128:\R) $) -- ($ (O2) + (128:\R) $);
+  \draw[thick] ($ (O1) + (142:\R) $) -- ($ (O2) + (142:\R) $);
+
+  % Dimension d at top
+  \draw[dashed] (P1) -- ++(0, 1.0);
+  \draw[dashed] (P2) -- ++(0, 1.0);
+  \draw[->, >=Latex] ($ (P1) + (-0.45, 0.9) $) -- ($ (P1) + (0, 0.9) $);
+  \draw[->, >=Latex] ($ (P2) + (0.45, 0.9) $) -- ($ (P2) + (0, 0.9) $);
+  \node[above=2pt] at ($ (P1)!0.5!(P2) + (0,0.9) $) {$d$};
+
+  % Angle theta labels
+  \coordinate (Zleft) at (-\R,0);
+  \pic[draw, angle radius=6mm, "$\theta$", angle eccentricity=1.35] {angle = P1--O1--Zleft};
+  \node at ($ (P1) + (0.55,-0.22) $) {$\theta$};
+\end{tikzpicture}

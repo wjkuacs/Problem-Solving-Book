@@ -1,0 +1,51 @@
+% ch4_p32_1: Circuit with battery E, switch K, inductor L, and resistors
+\begin{tikzpicture}[scale=0.95]
+  % Left branch: battery E
+  \draw[thick] (0, 0) -- (0, 0.95);
+  \draw[very thick] (-0.15, 0.95) -- (0.15, 0.95);
+  \draw[thick] (-0.28, 1.1) -- (0.28, 1.1);
+  \node[right=4pt] at (0.1, 0.9) {$\mathcal{E}$};
+  \draw[thick] (0, 1.1) -- (0, 2.2) -- (0.65, 2.2);
+
+  % Switch K
+  \draw[thick] (0.65, 2.2) -- (1.2, 2.42);
+  \fill (0.65, 2.2) circle (1.3pt);
+  \fill (1.25, 2.2) circle (1.3pt);
+  \node[below=2pt] at (0.95, 2.2) {$K$};
+  \draw[thick] (1.25, 2.2) -- (3.1, 2.2);
+
+  % Bottom rail
+  \draw[thick] (0, 0) -- (3.1, 0);
+
+  % Middle vertical branch (R top, L bottom)
+  \draw[thick] (1.7, 2.2) -- (1.7, 1.1);
+  \node[resistor_box, rotate=90] at (1.7, 1.65) {};
+  \draw[current] (1.7, 1.95) -- (1.7, 2.15) node[right=2pt, black] {$i_3$};
+
+  \draw[thick, inductor_coil] (1.7, 1.1) -- (1.7, 0.15);
+  \draw[thick] (1.52, 1.1) -- (1.52, 0.15);
+  \node[left=4pt] at (1.52, 0.62) {$L$};
+  \draw[thick] (1.7, 0.15) -- (1.7, 0);
+  \draw[current] (1.7, 0.05) -- (1.7, 0.25);
+
+  % Right vertical branch (R top, R bottom)
+  \draw[thick] (3.1, 2.2) -- (3.1, 0);
+  \node[resistor_box, rotate=90] at (3.1, 1.65) {};
+  \draw[current] (3.1, 1.95) -- (3.1, 2.15) node[left=2pt, black] {$i_4$};
+  \node[resistor_box, rotate=90] at (3.1, 0.62) {};
+  \draw[current] (3.1, 0.05) -- (3.1, 0.25) node[left=2pt, black] {$i_1$};
+
+  % Horizontal wire ab
+  \draw[thick] (1.7, 1.1) -- (3.1, 1.1);
+  \draw[current] (2.55, 1.1) -- (2.25, 1.1) node[above=2pt, black] {$i$};
+
+  % Loop current i2
+  \draw[->, >=Latex] (2.15, 0.72) arc[start angle=150, end angle=-90, radius=0.3];
+  \node[below=2pt] at (2.15, 0.4) {$i_2$};
+
+  % Labels a, b, c, d
+  \node[left=2pt] at (1.7, 1.1) {$a$};
+  \node[right=2pt] at (3.1, 1.1) {$b$};
+  \node[below=2pt] at (3.1, 0) {$c$};
+  \node[below=2pt] at (1.7, 0) {$d$};
+\end{tikzpicture}

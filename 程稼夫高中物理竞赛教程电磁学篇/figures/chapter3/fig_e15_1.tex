@@ -1,0 +1,28 @@
+% ch3_e15_1
+\begin{tikzpicture}[scale=1.0]
+  % Horizontal boundary and bottom line
+  \draw[thick] (-1.8, 0) -- (2.2, 0);
+  \draw[thick] (-1.5, -1.2) -- (2.0, -1.2);
+
+  % Trajectory entering from upper left, curving into arc and exiting up-right
+  \draw[thick] (-1.4, 0.7) -- (-1.0, 0) .. controls (-0.4, -0.85) and (0.9, -0.85) .. (1.6, 0);
+
+  % Dashed triangle above
+  \coordinate (A) at (-1.0, 0);
+  \coordinate (B) at (1.6, 0);
+  \coordinate (C) at (0.3, 0.95);
+  \draw[dashed, thick] (A) -- (C) -- (B);
+  \draw[dashed, thick] (0.3, 0) -- (C);
+
+  % Velocity vectors at entry
+  \draw[->, thick] (A) -- ++(0:0.65) node[below] {$v_x$};
+  \draw[->, thick] (A) -- ++(-55:0.95) node[below] {$v_n$};
+  \draw[dashed, thick] ($(A)+(0.55, 0)$) -- ($(A)+(0.55, -0.78)$);
+
+  % Angles theta and phi
+  \draw (A) ++(0:0.55) arc[start angle=0, end angle=36, radius=0.55];
+  \node at ($(A)+(18:0.75)$) {$\theta$};
+  \draw (C) ++(-144:0.35) arc[start angle=-144, end angle=-36, radius=0.35];
+  \node at (0.05, 0.52) {$\varphi$};
+  \node[below right] at (1.0, -0.55) {$s$};
+\end{tikzpicture}

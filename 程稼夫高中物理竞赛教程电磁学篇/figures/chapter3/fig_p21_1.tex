@@ -1,0 +1,20 @@
+% ch3_p21_1
+\begin{tikzpicture}[scale=0.95]
+  % Magnetic field crosses
+  \foreach \x in {0, 1.2, 2.4, 3.6} {
+    \foreach \y in {0, 1.0, 2.0} {
+      \node at (\x, \y) {$\times$};
+    }
+  }
+  \node[below] at (3.6, 0.7) {$\boldsymbol{B}$};
+
+  % Electric field lines E downward
+  \draw[->, thick] (0.7, 2.4) -- (0.7, -0.2);
+  \draw[->, thick] (2.6, 2.4) -- (2.6, -0.2) node[below] {$\boldsymbol{E}$};
+
+  % Circular orbit and lower arc
+  \draw[thick] (1.65, 1.1) circle[radius=0.65];
+  \draw[thick] (0.2, 1.25) .. controls (0.9, 0.2) and (2.4, 0.2) .. (3.1, 1.25);
+  \node[dot_node] at (1.65, 0.45) {};
+  \node[below] at (1.65, 0.35) {$A$};
+\end{tikzpicture}

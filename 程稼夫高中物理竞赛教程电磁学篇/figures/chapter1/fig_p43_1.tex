@@ -1,0 +1,12 @@
+% fig_p43_1.tex
+\begin{tikzpicture}[scale=1.0]
+  \def\h{2.8}
+  \def\w{0.15}
+  \def\dx{1.05}
+
+  \foreach \i/\x in {1/0, 2/\dx, 3/2*\dx, 4/3*\dx} {
+    \draw[thick] (\x,0) rectangle (\x+\w, \h);
+    \node[above=3pt] at (\x+0.5*\w, \h) {$Q_{\i}$};
+    \node[below=3pt] at (\x+0.5*\w, 0) {$\i$};
+  }
+\end{tikzpicture}

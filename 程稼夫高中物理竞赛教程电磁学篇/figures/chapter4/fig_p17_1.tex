@@ -1,0 +1,23 @@
+% ch4_p17_1: Circular region of changing B with points a and b
+\begin{tikzpicture}[scale=0.95]
+  \def\R{1.4}
+  % Axes
+  \draw[axis] (-1.8, 0) -- (1.9, 0) node[right] {$x$};
+  \draw[axis] (0, -1.7) -- (0, 1.9) node[left] {$y$};
+  \node[below left] at (0, 0) {$O$};
+
+  % Circle
+  \draw[thick] (0,0) circle (\R);
+
+  % Magnetic field crosses
+  \foreach \x in {-0.48, 0.48} {
+    \foreach \y in {-0.48, 0.48} {
+      \node[teal!75!black] at (\x, \y) {$\times$};
+    }
+  }
+  \node[teal!75!black] at (-0.95, 0.48) {$\boldsymbol{B}$};
+
+  % Points a and b
+  \node[dot_node, label=below:$a$] at (0.95, 0) {};
+  \node[dot_node, label=left:$b$] at (0, 0.95) {};
+\end{tikzpicture}

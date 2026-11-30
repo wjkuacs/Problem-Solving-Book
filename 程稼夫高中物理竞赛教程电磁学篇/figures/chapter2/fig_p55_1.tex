@@ -1,0 +1,90 @@
+% fig_p55_1.tex (2-练55(a))
+\begin{tikzpicture}[scale=1.0]
+  % Outer square: A(0,0), E(4.0,0), H(4.0,4.0), D(0,4.0)
+  % Inner square: B(1.2,1.2), F(2.8,1.2), G(2.8,2.8), O(1.2,2.8)
+  \coordinate (A) at (0, 0); \coordinate (E) at (4.0, 0);
+  \coordinate (H) at (4.0, 4.0); \coordinate (D) at (0, 4.0);
+  \coordinate (B) at (1.2, 1.2); \coordinate (F) at (2.8, 1.2);
+  \coordinate (G) at (2.8, 2.8); \coordinate (O) at (1.2, 2.8);
+
+  \node[below left] at (A) {$A$}; \node[below right] at (E) {$E$};
+  \node[above right] at (H) {$H$}; \node[above left] at (D) {$D$};
+  \node[below right] at (B) {$B$}; \node[below left] at (F) {$F$};
+  \node[above left] at (G) {$G$}; \node[below right] at (O) {$O$};
+
+  % Outer edges:
+  % D-H: U3 (battery, long left)
+  \draw[thick] (D) -- (1.92, 4.0);
+  \draw[thick] (1.92, 3.75) -- (1.92, 4.25);
+  \draw[very thick] (2.08, 3.87) -- (2.08, 4.13);
+  \draw[thick] (2.08, 4.0) -- (H);
+  \node[above] at (2.0, 4.25) {$U_3$};
+
+  % A-E: U4 (battery, long left)
+  \draw[thick] (A) -- (1.92, 0);
+  \draw[thick] (1.92, -0.25) -- (1.92, 0.25);
+  \draw[very thick] (2.08, -0.13) -- (2.08, 0.13);
+  \draw[thick] (2.08, 0) -- (E);
+  \node[below] at (2.0, -0.25) {$U_4$};
+
+  % D-A: C4
+  \draw[thick] (D) -- (0, 2.08);
+  \draw[thick] (-0.22, 2.08) -- (0.22, 2.08);
+  \draw[thick] (-0.22, 1.92) -- (0.22, 1.92);
+  \draw[thick] (0, 1.92) -- (A);
+  \node[left] at (-0.24, 2.0) {$C_4$};
+
+  % H-E: R
+  \draw[thick] (H) -- (4.0, 2.35);
+  \draw[thick] (3.88, 1.65) rectangle (4.12, 2.35);
+  \draw[thick] (4.0, 1.65) -- (E);
+  \node[right] at (4.14, 2.0) {$R$};
+
+  % Inner edges:
+  % O-G: U1 (long left)
+  \draw[thick] (O) -- (1.92, 2.8);
+  \draw[thick] (1.92, 2.58) -- (1.92, 3.02);
+  \draw[very thick] (2.08, 2.68) -- (2.08, 2.92);
+  \draw[thick] (2.08, 2.8) -- (G);
+  \node[below] at (2.0, 2.58) {$U_1$};
+
+  % B-F: U2 (long left)
+  \draw[thick] (B) -- (1.92, 1.2);
+  \draw[thick] (1.92, 0.98) -- (1.92, 1.42);
+  \draw[very thick] (2.08, 1.08) -- (2.08, 1.32);
+  \draw[thick] (2.08, 1.2) -- (F);
+  \node[above] at (2.0, 1.42) {$U_2$};
+
+  % O-B: R
+  \draw[thick] (O) -- (1.2, 2.35);
+  \draw[thick] (1.08, 1.65) rectangle (1.32, 2.35);
+  \draw[thick] (1.2, 1.65) -- (B);
+  \node[left] at (1.06, 2.0) {$R$};
+
+  % G-F: C1
+  \draw[thick] (G) -- (2.8, 2.08);
+  \draw[thick] (2.6, 2.08) -- (3.0, 2.08);
+  \draw[thick] (2.6, 1.92) -- (3.0, 1.92);
+  \draw[thick] (2.8, 1.92) -- (F);
+  \node[right] at (3.02, 2.0) {$C_1$};
+
+  % Diagonal edges:
+  % D-O: C3
+  \draw[thick] (D) -- (0.54, 3.46);
+  \draw[thick] (0.39, 3.31) -- (0.69, 3.61);
+  \draw[thick] (0.51, 3.19) -- (0.81, 3.49);
+  \draw[thick] (0.66, 3.34) -- (O);
+  \node[above right] at (0.66, 3.48) {$C_3$};
+
+  % F-E: C2
+  \draw[thick] (F) -- (3.34, 0.66);
+  \draw[thick] (3.19, 0.51) -- (3.49, 0.81);
+  \draw[thick] (3.31, 0.39) -- (3.61, 0.69);
+  \draw[thick] (3.46, 0.54) -- (E);
+  \node[above right] at (3.46, 0.68) {$C_2$};
+
+  % G-H: R
+  \draw[thick] (G) -- (H) node[midway, sloped, resistor_box] {} node[midway, above left=2pt] {$R$};
+  % A-B: R
+  \draw[thick] (A) -- (B) node[midway, sloped, resistor_box] {} node[midway, above left=2pt] {$R$};
+\end{tikzpicture}

@@ -1,0 +1,31 @@
+% fig_p67_1.tex
+\begin{tikzpicture}[scale=1.0]
+  \coordinate (O) at (0,0);
+  \def\ra{1.0}
+  \def\rb{1.5}
+  \coordinate (P) at (0.62,0);
+  \coordinate (qp) at (2.25,0);
+
+  \draw[thick] (O) circle (\ra);
+  \draw[thick] (O) circle (\rb);
+
+  \node[left=2pt] at (O) {$O$};
+  \node[above right=1pt] at (0.0,0.02) {$q''$};
+
+  % Radii r1, r2
+  \draw[thick] (O) -- (135:\ra);
+  \node[left=1pt] at (135:0.7) {$r_1$};
+  \draw[->, >=Latex, thick] (O) -- (212:\rb);
+  \node[below=2pt] at (212:1.15) {$r_2$};
+
+  % Dashed line O - P - q'
+  \draw[dashed, thick] (O) -- (qp);
+  \fill (P) circle (1.5pt) node[above=2pt] {$q$} node[below=2pt] {$P$};
+  \node[below=2pt] at (0.31,0) {$a$};
+  \fill (qp) circle (1.5pt) node[above=2pt] {$q'$};
+
+  % Dimension b below
+  \draw (0,-1.65) -- (0,-2.2);
+  \draw (2.25,-0.55) -- (2.25,-2.2);
+  \draw[<->, >=Latex] (0,-1.95) -- (2.25,-1.95) node[midway, fill=white, inner sep=2pt] {$b$};
+\end{tikzpicture}

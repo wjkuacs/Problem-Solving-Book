@@ -1,0 +1,18 @@
+% 1-习33: 带正电金属球与同心球形金属细网
+\begin{tikzpicture}[scale=1.0]
+  % Inner sphere r1=0.95, outer net r2=1.65
+  \draw[thick] (0, 0) circle (0.95);
+  \draw[thick] (0, 0) circle (1.65);
+
+  % Labels +q1, +q2
+  \node at (-150:1.28) {$+q_1$};
+  \node[below right=1pt] at (1.15, -1.15) {$+q_2$};
+
+  % Radii r1 and r2
+  \draw[->, >=Latex, thick] (0, 0) -- (-45:0.95) node[midway, below left=0pt] {$r_1$};
+  \draw[->, >=Latex, thick] (0, 0) -- (1.65, 0) node[pos=0.78, below=2pt] {$r_2$};
+
+  % Tangential velocity v0 at (0.95, 0)
+  \fill (0.95, 0) circle (1.6pt);
+  \draw[->, >=Latex, thick] (0.95, 0) -- (0.95, 0.85) node[midway, right=2pt] {$v_0$};
+\end{tikzpicture}

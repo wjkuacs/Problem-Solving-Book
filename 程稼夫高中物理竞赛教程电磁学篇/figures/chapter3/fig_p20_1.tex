@@ -1,0 +1,31 @@
+% ch3_p20_1
+\begin{tikzpicture}[scale=0.95]
+  % Axes
+  \draw[axis] (-2.0, 0) -- (3.1, 0) node[right] {$x$};
+  \draw[axis] (0, -2.0) -- (0, 1.8) node[right] {$y$};
+
+  % B field into page
+  \draw[thick] (-1.05, 1.1) circle[radius=0.15];
+  \draw[thick] (-1.05, 1.1) ++(45:0.15) -- ++(225:0.3);
+  \draw[thick] (-1.05, 1.1) ++(135:0.15) -- ++(315:0.3);
+  \node[left] at (-1.25, 1.1) {$\boldsymbol{B}$};
+
+  % Incoming u1
+  \draw[->, thick] (-1.8, 0.05) -- (-0.5, 0.05) node[above] {$\boldsymbol{u}_1$};
+
+  % Outgoing u2 at 45 deg
+  \draw[->, thick] (0, 0) -- (45:1.4) node[right] {$\boldsymbol{u}_2$};
+  \draw (0.45, 0) arc[start angle=0, end angle=45, radius=0.45];
+  \node[right] at (22:0.52) {$45^\circ$};
+
+  % Proton circle 1 (radius r1, center at (0, -0.82))
+  \draw[dashed, thick] (0, -0.82) circle[radius=0.82];
+  \draw[->, thick] (0, -0.82) -- ++(210:0.82) node[midway, above left] {$r_1$};
+  % Arrows on circle 1
+  \draw[->, thick] (0, -0.82) ++(-5:0.82) -- ++(85:0.05);
+  \draw[->, thick] (0, -0.82) ++(295:0.82) -- ++(25:0.05);
+
+  % Proton circle 2 (radius r2, center at (1.35, 0))
+  \draw[dashed, thick] (1.35, 0) circle[radius=1.35];
+  \draw[->, thick] (1.35, 0) -- ++(-55:1.35) node[midway, below left] {$r_2$};
+\end{tikzpicture}

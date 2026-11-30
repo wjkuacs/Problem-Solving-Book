@@ -1,0 +1,28 @@
+% fig_p35_1.tex (2-练35(b))
+\begin{tikzpicture}[scale=1.0]
+  % Three parallel branches: r1 | (r2 + E2) | R
+  \draw[thick] (0, 2.4) -- (3.6, 2.4);
+  \draw[thick] (0, 0) -- (3.6, 0);
+
+  % Left branch: r1
+  \draw[thick] (0, 2.4) -- (0, 1.55);
+  \draw[thick] (-0.14, 0.85) rectangle (0.14, 1.55);
+  \node[right] at (0.16, 1.2) {$r_1$};
+  \draw[thick] (0, 0.85) -- (0, 0);
+
+  % Middle branch: r2 and E2
+  \draw[thick] (1.8, 2.4) -- (1.8, 1.95);
+  \draw[thick] (1.66, 1.25) rectangle (1.94, 1.95);
+  \node[left] at (1.64, 1.6) {$r_2$};
+  \draw[thick] (1.8, 1.25) -- (1.8, 0.8);
+  \draw[thick] (1.5, 0.8) -- (2.1, 0.8);
+  \draw[very thick] (1.65, 0.65) -- (1.95, 0.65);
+  \node[below right] at (1.9, 0.65) {$\mathcal{E}_2$};
+  \draw[thick] (1.8, 0.65) -- (1.8, 0);
+
+  % Right branch: R
+  \draw[thick] (3.6, 2.4) -- (3.6, 1.55);
+  \draw[thick] (3.46, 0.85) rectangle (3.74, 1.55);
+  \node[left] at (3.44, 1.2) {$R$};
+  \draw[thick] (3.6, 0.85) -- (3.6, 0);
+\end{tikzpicture}

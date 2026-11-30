@@ -1,0 +1,23 @@
+% 1-例16(a): 平行板电容器与悬挂木髓小球
+\begin{tikzpicture}[scale=1.0]
+  % Plate A (left) and Plate B (right)
+  \draw[thick, fill=gray!12] (-0.08, 0) rectangle (0, 3.6);
+  \node[left=3pt] at (-0.08, 3.2) {$A$};
+  \draw[thick, fill=gray!12] (2.0, 0) rectangle (2.08, 3.6);
+  \node[right=3pt] at (2.08, 3.2) {$B$};
+
+  % Ground on B
+  \draw (2.08, 0.25) to[out=0, in=90] (2.35, 0);
+  \draw (2.15, 0) -- (2.55, 0);
+  \draw (2.22, -0.11) -- (2.48, -0.11);
+  \draw (2.29, -0.22) -- (2.41, -0.22);
+
+  % Suspension point and pith ball
+  \fill (0.04, 3.0) circle (2pt);
+  \draw[thick] (0.04, 3.0) -- (0.24, 0.55);
+  \draw[thick, fill=white] (0.24, 0.55) circle (5.5pt);
+  \fill (0.24, 0.55) circle (1.5pt);
+
+  % Distance d
+  \draw[<->, >=Latex, thin] (0, -0.2) -- (2.0, -0.2) node[midway, below=2pt] {$d$};
+\end{tikzpicture}

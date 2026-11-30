@@ -1,0 +1,28 @@
+% 4-习5
+\begin{tikzpicture}[scale=1.0]
+  % Horizontal insulating ground
+  \draw[thick] (-2.2,0) -- (2.2,0);
+  \foreach \x in {-2.0,-1.8,...,2.0} {
+    \draw (\x,0) -- (\x-0.12,-0.18);
+  }
+
+  % Rolling ring with small gap \Delta l on left
+  \def\R{1.2}
+  \draw[thick] (0,\R) ++(190:\R) arc[start angle=190, end angle=530, radius=\R];
+  \node[left] at (-1.35,\R) {$\Delta l$};
+
+  % Center velocity v0
+  \node[dot_node] at (0,\R) {};
+  \draw[vec] (0,\R) -- (0.75,\R) node[midway, above] {$v_0$};
+
+  % Clockwise rotation omega
+  \draw[->, >=Latex, thick] (0.55,\R+1.25) arc[start angle=68, end angle=25, radius=1.4];
+  \node[right] at (1.15,\R+0.95) {$\omega$};
+
+  % Magnetic field B crosses
+  \node[teal!75!black] at (-1.8,2.6) {$\times$};
+  \node[teal!75!black] at (1.8,2.6) {$\times$};
+  \node[teal!75!black] at (-1.8,0.35) {$\times$};
+  \node[teal!75!black] at (1.8,0.35) {$\times$};
+  \node[teal!75!black] at (-1.55,1.95) {$\pmb{B}$};
+\end{tikzpicture}

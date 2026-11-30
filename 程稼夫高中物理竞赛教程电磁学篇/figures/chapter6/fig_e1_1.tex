@@ -1,0 +1,53 @@
+% ch6_e1_1: Three-capacitor and inductor circuit with switch K
+\begin{tikzpicture}[scale=1.0, thick]
+  % Left branch: battery E
+  \draw (0,0) -- (0,1.45);
+  \draw (-0.14,1.45) -- (0.14,1.45);
+  \draw (-0.3,1.62) -- (0.3,1.62);
+  \node[right=4pt] at (0.15,1.48) {$\mathcal{E}$};
+  \draw (0,1.62) -- (0,2.8) -- (0.75,2.8);
+
+  % Resistor R
+  \draw (0.75,2.68) rectangle (1.45,2.92);
+  \node[above=2pt] at (1.1,2.92) {$R$};
+  \draw (1.45,2.8) -- (1.8,2.8);
+
+  % Switch K: A at (1.8,2.8), B at (2.4,2.8), pivot at (2.1,2.2)
+  \fill (1.8,2.8) circle (1.5pt) node[below left=1pt] {$A$};
+  \fill (2.4,2.8) circle (1.5pt) node[below right=1pt] {$B$};
+  \fill (2.1,2.2) circle (1.5pt);
+  \draw (2.1,2.2) -- (1.72,3.02);
+  \node[above=2pt] at (2.05,2.95) {$K$};
+
+  % Capacitor C1
+  \draw (2.1,2.2) -- (2.1,1.35);
+  \draw (1.8,1.35) -- (2.4,1.35);
+  \draw (1.8,1.15) -- (2.4,1.15);
+  \node[left=4pt] at (1.8,1.25) {$C_1$};
+  \node[above right=0pt] at (2.25,1.35) {$+$};
+  \node[below right=0pt] at (2.25,1.15) {$-$};
+  \draw (2.1,1.15) -- (2.1,0);
+
+  % Bottom-left capacitor C2
+  \draw (0,0) -- (0.95,0);
+  \draw (0.95,-0.3) -- (0.95,0.3);
+  \draw (1.15,-0.3) -- (1.15,0.3);
+  \node[below=4pt] at (1.05,-0.25) {$C_2$};
+  \draw (1.15,0) -- (2.1,0);
+
+  % Bottom-right capacitor C3
+  \draw (2.1,0) -- (3.0,0);
+  \draw (3.0,-0.3) -- (3.0,0.3);
+  \draw (3.2,-0.3) -- (3.2,0.3);
+  \node[below=4pt] at (3.1,-0.25) {$C_3$};
+  \node[above left=0pt] at (3.0,0.25) {$-$};
+  \node[above right=0pt] at (3.2,0.25) {$+$};
+  \draw (3.2,0) -- (4.0,0);
+
+  % Right branch: L with iron core
+  \draw (2.4,2.8) -- (4.0,2.8) -- (4.0,2.2);
+  \draw[inductor_coil] (4.0,2.2) -- (4.0,0.6);
+  \draw (4.2,2.2) -- (4.2,0.6);
+  \node[right=4pt] at (4.2,1.4) {$L$};
+  \draw (4.0,0.6) -- (4.0,0);
+\end{tikzpicture}

@@ -1,0 +1,42 @@
+% ch3_p24_1
+\begin{tikzpicture}[scale=0.95]
+  % Vertical axis at x=0, screen at x=4.6
+  \draw[thick] (0, -2.5) -- (0, 2.0);
+  \draw[dash dot, thick] (1.2, -1.3) -- (1.2, 1.6);
+  \draw[dash dot, thick] (4.6, -2.5) -- (4.6, 1.8);
+
+  % Parallel plates
+  \draw[thick] (0, 0.45) -- (1.2, 0.45);
+  \draw[thick] (0, 0.0) -- (1.2, 0.0);
+  \node[left] at (-0.1, 0.22) {$D$};
+
+  % Center line DO
+  \draw[dashed, thick] (0, 0.22) -- (4.6, 0.22) node[right] {$O$};
+
+  % Center of curvature (0, -2.1)
+  \coordinate (Q) at (0, -2.1);
+  \draw[thick] (0, 0.22) arc[start angle=90, end angle=62, radius=2.32];
+  \coordinate (Exit) at ($(Q)+(62:2.32)$);
+  \coordinate (C) at (0.65, 0.22);
+  \node[above] at (C) {$C$};
+
+  % Radii and tangent
+  \draw[dashed, thick] (Q) -- (C);
+  \draw[dashed, thick] (Q) -- (Exit) node[pos=0.32, right=2pt] {$R$};
+  \draw[thick] (C) -- (4.6, -1.65) node[right] {$O'$};
+
+  % Angles
+  \draw (Q) ++(90:1.05) arc[start angle=90, end angle=74.35, radius=1.05];
+  \draw (Q) ++(74.35:1.22) arc[start angle=74.35, end angle=62, radius=1.22];
+  \node at ($(Q)+(82.5:1.38)$) {$\frac{\theta}{2}$};
+  \node at ($(Q)+(67.5:1.54)$) {$\frac{\theta}{2}$};
+  \draw (1.7, 0.22) arc[start angle=0, end angle=-25, radius=1.05];
+  \node[right] at (1.85, -0.05) {$\theta$};
+
+  % Dimensions
+  \draw[<->, thick] (0, 1.75) -- (4.6, 1.75) node[midway, fill=white, inner sep=2pt] {$L+l$};
+  \draw[<->, thick] (0, 1.3) -- (1.2, 1.3) node[midway, fill=white, inner sep=2pt] {$l$};
+  \draw[<->, thick] (1.2, 1.3) -- (4.6, 1.3) node[midway, fill=white, inner sep=2pt] {$L$};
+  \draw[<->, thick] (0.65, 0.85) -- (1.2, 0.85) node[midway, fill=white, inner sep=2pt] {$s$};
+  \node[right] at (4.65, -0.7) {$h$};
+\end{tikzpicture}

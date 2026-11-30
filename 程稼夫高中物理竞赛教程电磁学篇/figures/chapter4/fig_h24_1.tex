@@ -1,0 +1,25 @@
+% 4-习24
+\begin{tikzpicture}[scale=1.0]
+  % Circular magnetic field region of radius R=1.4
+  \def\R{1.4}
+  \draw[thick] (0,0) circle (\R);
+
+  % Chord ab of length R (angle 60 deg chord at y = -R*cos(30) = -1.212, x = +-0.7)
+  \coordinate (a) at (-0.7,-1.212);
+  \coordinate (b) at (0.7,-1.212);
+  \coordinate (c) at (2.1,-1.212);
+  \draw[thick] (a) -- (c);
+  \node[dot_node] at (a) {};
+  \node[dot_node] at (b) {};
+  \node[below] at (a) {$a$};
+  \node[below] at (b) {$b$};
+  \node[below] at (c) {$c$};
+  \node[above] at (0,-1.2) {$R$};
+  \node[above] at (1.4,-1.2) {$R$};
+
+  % Magnetic field crosses and B
+  \foreach \x/\y in {-0.55/0.55, 0.55/0.55, -0.55/-0.55, 0.55/-0.55} {
+    \node[teal!75!black] at (\x,\y) {$\times$};
+  }
+  \node[teal!75!black] at (0,0.4) {$\pmb{B}$};
+\end{tikzpicture}

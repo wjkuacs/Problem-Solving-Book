@@ -1,0 +1,29 @@
+% Figure 2-h16
+\begin{tikzpicture}[scale=0.95]
+  % Left terminals and voltage U
+  \node[dot_node] (tTop) at (0, 3.2) {};
+  \node[dot_node] (tBot) at (0, 0) {};
+  \draw[thick] (tTop) -- (1.2, 3.2) -- (1.2, 2.9);
+  \draw[thick] (tBot) -- (2.6, 0) -- (2.6, 0.3);
+  \draw[thick] (1.2, 0) -- (1.2, 0.3);
+  % Long vertical rheostat R2 (upper) and R1 (lower)
+  \draw[thick] (1.08, 0.3) rectangle (1.32, 2.9);
+  \node[left=4pt] at (1.08, 2.3) {$R_2$};
+  \node[left=4pt] at (1.08, 0.9) {$R_1$};
+  % Slider at y=2.0
+  \draw[thick, ->] (2.6, 2.0) -- (1.32, 2.0);
+  \draw[thick] (2.6, 2.0) -- (2.6, 1.6);
+  % Load R0
+  \node[resistor_box, rotate=90, minimum width=10mm] (R0) at (2.6, 1.0) {};
+  \node[left=3pt] at (R0.north) {$R_0$};
+  \draw[thick] (2.6, 0.5) -- (2.6, 0.3);
+  % Voltage arrows U and U0
+  \draw[thick, ->] (0, 1.8) -- (0, 3.15);
+  \draw[thick, ->] (0, 1.35) -- (0, 0.05);
+  \node at (0, 1.58) {$U$};
+  \draw[thick] (2.9, 2.0) -- (3.3, 2.0);
+  \draw[thick] (2.9, 0) -- (3.3, 0);
+  \draw[thick, ->] (3.1, 1.25) -- (3.1, 2.0);
+  \draw[thick, ->] (3.1, 0.75) -- (3.1, 0);
+  \node at (3.1, 1.0) {$U_0$};
+\end{tikzpicture}

@@ -1,0 +1,23 @@
+% fig_p57_1.tex
+\begin{tikzpicture}[scale=1.0]
+  \coordinate (O) at (0,0);
+  \def\R{0.9}
+
+  \draw[thick] (O) circle (\R);
+  \draw[thick] (O) circle (2*\R);
+  \node[below=1pt] at (O) {$O$};
+
+  % Radii R and 2R
+  \draw[->, >=Latex, thick] (O) -- (28:\R);
+  \node[below right=-1pt] at (25:0.48) {$R$};
+  \draw[->, >=Latex, thick] (O) -- (118:2*\R) node[above left] {$2R$};
+
+  % Labels eps_r=2 and Q
+  \node at (10:1.45*\R) {$\varepsilon_{\mathrm{r}}=2$};
+  \node at (-0.65,-1.35) {$Q$};
+
+  % Plus signs in shell
+  \foreach \ang in {45, 90, 145, 180, 225, 270, 315, 355} {
+    \node[font=\small] at (\ang:1.45*\R) {$+$};
+  }
+\end{tikzpicture}

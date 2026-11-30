@@ -1,0 +1,41 @@
+% ch3_p32_1
+\begin{tikzpicture}[scale=0.95]
+  \def\R{1.45}
+  \coordinate (O) at (0, 0);
+  \coordinate (A) at (-1.45, 0);
+
+  % Outer circle with small gap at A
+  \draw[thick] (174:\R) arc[start angle=174, end angle=-174, radius=\R];
+  \draw[thick] (-1.45, 0.15) -- (-1.45, 2.0);
+  \draw[thick] (-1.45, -0.15) -- (-1.45, -2.0);
+
+  % Incoming particle at A
+  \draw[thick] (-2.05, 0) circle[radius=0.04];
+  \draw[->, thick] (-1.98, 0) -- (-1.52, 0);
+  \node[above left] at (-1.55, 0.08) {$A$};
+  \node[below left] at (-1.75, -0.05) {$v$};
+
+  % Center O and radius R
+  \draw[dashed, thick] (A) -- (O) node[midway, below] {$R$};
+  \node[below right] at (O) {$O$};
+
+  % Points B and C on circle
+  \coordinate (B) at (70:\R);
+  \coordinate (C) at (-35:\R);
+  \node[above right] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+
+  % Center of circular arc at (-1.45, 1.75)
+  \coordinate (Q) at (-1.45, 1.75);
+  \draw[dashed, thick] (Q) -- (O);
+  \draw[dashed, thick] (Q) -- (B);
+  \draw[dashed, thick] (A) to[bend right=25] (B);
+  \draw[dashed, thick] (B) to[bend right=25] (C);
+
+  % Angle theta and phi
+  \draw (Q) ++(-90:0.52) arc[start angle=-90, end angle=-50, radius=0.52];
+  \node at ($(Q)+(-70:0.75)$) {$\theta$};
+  \draw (O) ++(180:0.52) arc[start angle=180, end angle=130, radius=0.52];
+  \node at (155:0.74) {$\varphi$};
+  \node[left] at (-1.55, 1.2) {$r$};
+\end{tikzpicture}

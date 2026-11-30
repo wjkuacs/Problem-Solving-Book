@@ -1,0 +1,39 @@
+% fig_p5_1.tex
+\begin{tikzpicture}[scale=1.0]
+  \coordinate (A) at (0,0);
+  \coordinate (P4) at (-1.3,1.3);
+  \coordinate (Bp) at (0,1.3);
+  \coordinate (Cp) at (-1.3,2.6);
+
+  % Axes & Wire
+  \draw[dashed] (-1.8,0) -- (A);
+  \draw[thick] (A) -- (1.0,0);
+  \draw[dashed, ->, >=Latex] (1.0,0) -- (1.8,0) node[above] {$x$};
+
+  \draw[thick] (A) -- (0,1.9);
+  \draw[dashed, ->, >=Latex] (0,1.9) -- (0,3.1) node[right] {$y$};
+
+  \node[below] at (A) {$A$};
+  \node[below] at (1.3,-0.15) {$B$};
+  \node[right] at (0.15,2.5) {$C$};
+
+  % Construction dashed lines
+  \draw[dashed] (P4) -- (A);
+  \draw[dashed] (P4) -- (Cp) node[above] {$C'$};
+  \draw[dashed] (-1.9,1.3) -- (Bp) node[right] {$B'$};
+
+  % Arc C' B' A'
+  \draw[thick] (Cp) arc (90:-45:1.3);
+  \node[below left] at ($ (P4) + (-45:1.3) $) {$A'$};
+  \node[below left=1pt] at (P4) {$P_4$};
+
+  % Electric field E4
+  \draw[vec] (P4) -- ++(-1.7,-0.35) node[below] {$\pmb{E}_4$};
+
+  % Angle theta4'
+  \coordinate (LeftH) at (-2.5,1.3);
+  \coordinate (E4dir) at ($ (P4) + (-1.7,-0.35) $);
+  \pic[draw, angle radius=7.5mm] {angle = LeftH--P4--E4dir};
+  \pic[draw, angle radius=6.5mm] {angle = LeftH--P4--E4dir};
+  \node[above left] at ($ (P4) + (-0.85,0.1) $) {$\theta_4'$};
+\end{tikzpicture}

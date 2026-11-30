@@ -1,0 +1,19 @@
+% Figure 2-h14
+\begin{tikzpicture}[scale=0.95]
+  \draw[axis] (0, 0) -- (4.8, 0) node[right] {$U(\mathrm{V})$};
+  \draw[axis] (0, 0) -- (0, 3.2) node[right] {$I(\mathrm{A})$};
+  \foreach \u/\x in {40/0.7, 80/1.4, 120/2.1, 160/2.8, 200/3.5, 240/4.2} {
+    \draw (\x, 0) -- (\x, 0.08);
+    \node[below] at (\x, 0) {\small $\u$};
+  }
+  \foreach \i/\y in {0.1/0.55, 0.2/1.1, 0.3/1.65, 0.4/2.2, 0.5/2.75} {
+    \draw (0, \y) -- (0.08, \y);
+    \ifdim \i pt = 0.1pt \else \node[left] at (0, \y) {\small $\i$}; \fi
+  }
+  % 220V 100W curve (A)
+  \draw[thick, smooth] plot coordinates {(0,0) (0.7,0.95) (1.4,1.45) (2.1,1.88) (2.8,2.22) (3.5,2.52) (3.85,2.67)};
+  \node[right, align=left] at (3.95, 2.65) {\small $220\mathrm{V}$\\\small $100\mathrm{W}$};
+  % 220V 60W curve (B)
+  \draw[thick, smooth] plot coordinates {(0,0) (0.7,0.6) (1.4,0.98) (2.1,1.22) (2.8,1.38) (3.5,1.52) (3.85,1.62)};
+  \node[right, align=left] at (3.95, 1.62) {\small $220\mathrm{V}$\\\small $60\mathrm{W}$};
+\end{tikzpicture}

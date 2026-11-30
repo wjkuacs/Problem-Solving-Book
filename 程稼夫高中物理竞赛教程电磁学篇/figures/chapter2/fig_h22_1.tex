@@ -1,0 +1,23 @@
+% Figure 2-h22
+\begin{tikzpicture}[scale=0.95]
+  \coordinate (O) at (0,0);
+  \node[below left=2pt] at (O) {$O$};
+  % Left branch: 1
+  \draw[thick] (O) -- (-2.0, 0);
+  \node[resistor_box] (R1) at (-1.0, 0) {};
+  \node[above=3pt] at (R1.north) {$R_1$};
+  \node[dot_node] (n1) at (-2.0, 0) {};
+  \node[below left=2pt] at (n1) {$1$};
+  % Upper-right branch: 2
+  \draw[thick] (O) -- (60:2.0);
+  \node[resistor_box, rotate=60] (R2) at (60:1.0) {};
+  \node[below right=2pt] at (R2.south) {$R_2$};
+  \node[dot_node] (n2) at (60:2.0) {};
+  \node[right=2pt] at (n2) {$2$};
+  % Lower-right branch: 3
+  \draw[thick] (O) -- (-60:2.0);
+  \node[resistor_box, rotate=-60] (R3) at (-60:1.0) {};
+  \node[above right=2pt] at (R3.north) {$R_3$};
+  \node[dot_node] (n3) at (-60:2.0) {};
+  \node[right=2pt] at (n3) {$3$};
+\end{tikzpicture}

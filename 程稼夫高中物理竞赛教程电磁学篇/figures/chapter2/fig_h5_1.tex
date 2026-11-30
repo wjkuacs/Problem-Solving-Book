@@ -1,0 +1,20 @@
+% Figure 2-h5
+\begin{tikzpicture}[scale=0.95]
+  % Battery on left
+  \draw[thick] (0, 0) -- (0, 1.0);
+  \draw[very thick] (-0.15, 1.0) -- (0.15, 1.0);
+  \draw[thick] (-0.3, 1.15) -- (0.3, 1.15);
+  \draw[thick] (0, 1.15) -- (0, 2.2) -- (1.1, 2.2);
+  \node[left=5pt] at (0, 1.05) {$\mathcal{E}$};
+  \node[right=5pt] at (0, 1.05) {$r$};
+  % R1 variable resistor on top
+  \node[resistor_box] (R1) at (1.6, 2.2) {};
+  \draw[thick, ->] (1.25, 1.85) -- (1.95, 2.55);
+  \node[below=4pt] at (R1.south) {$R_1$};
+  \draw[thick] (2.0, 2.2) -- (3.2, 2.2) -- (3.2, 1.5);
+  % R2 variable resistor on right
+  \node[resistor_box, rotate=90] (R2) at (3.2, 1.1) {};
+  \draw[thick, ->] (2.85, 0.75) -- (3.55, 1.45);
+  \node[right=4pt] at (R2.south) {$R_2$};
+  \draw[thick] (3.2, 0.7) -- (3.2, 0) -- (0, 0);
+\end{tikzpicture}

@@ -1,0 +1,14 @@
+% fig_p34_1.tex
+\begin{tikzpicture}[scale=1.0]
+  \coordinate (O) at (0,0);
+  \draw[thick] (O) circle (0.95);
+  \draw[thick] (O) circle (1.75);
+
+  % Vertical axis
+  \draw[thick] (0,-2.25) -- (0,2.25);
+
+  % Radial line at angle theta
+  \draw[thick] (O) -- (38:1.75);
+  \draw (0,0.5) arc (90:38:0.5);
+  \node at (64:0.75) {$\theta$};
+\end{tikzpicture}

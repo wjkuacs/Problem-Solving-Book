@@ -1,0 +1,41 @@
+% 4-习3
+\begin{tikzpicture}[scale=1.0]
+  % Cone vertex O at (0,0)
+  \coordinate (O) at (0,0);
+  \node[above] at (O) {$O$};
+
+  % Cone base ellipse centered at (0,-2.3)
+  \def\Rx{1.3}
+  \def\Ry{0.35}
+  \def\H{-2.3}
+  \draw[thick] (-\Rx,\H) arc[start angle=180, end angle=360, x radius=\Rx, y radius=\Ry];
+  \draw[thick, dashed] (\Rx,\H) arc[start angle=0, end angle=180, x radius=\Rx, y radius=\Ry];
+
+  % Cone sides
+  \draw[thick] (O) -- (-\Rx,\H);
+  \draw[thick] (O) -- (\Rx,\H);
+
+  % Generator OP
+  \coordinate (P) at (0.65,\H-0.30);
+  \draw[thick] (O) -- (P) node[below right] {$P$};
+
+  % Axes O-X, O-Y, O-Z
+  \draw[axis] (O) -- (1.2,0) node[above left] {$X$};
+  \draw[axis] (O) -- (-1.3,-1.2) node[below left] {$Y$};
+  \draw[thick, dashed] (O) -- (0,\H);
+  \draw[axis] (0,\H) -- (0,-3.1) node[right] {$Z$};
+
+  % Half-cone angle theta
+  \draw (0,-0.8) arc[start angle=-90, end angle=-119, radius=0.8];
+  \node at (-0.25,-1.05) {$\theta$};
+
+  % Rotation omega arrow
+  \draw[->, >=Latex, thick] (-0.95,\H-0.35) arc[start angle=220, end angle=275, x radius=1.2, y radius=0.4];
+  \node[below left] at (-0.65,\H-0.45) {$\omega$};
+
+  % Magnetic field B arrows on right
+  \foreach \y in {0.3, -0.1, -0.5, -0.9, -1.3, -1.7, -2.1, -2.5} {
+    \draw[bfield] (1.6,\y) -- (2.2,\y);
+  }
+  \node[right, teal!75!black] at (2.2,-0.1) {$\pmb{B}$};
+\end{tikzpicture}

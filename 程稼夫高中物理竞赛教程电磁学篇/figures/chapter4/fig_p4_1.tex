@@ -1,0 +1,29 @@
+% ch4_p4_1: Two sliding rods on parallel horizontal rails in upward B
+\begin{tikzpicture}[scale=0.95]
+  % Magnetic field dots (out of page)
+  \foreach \x in {-1.5, 0.0, 1.5} {
+    \foreach \y in {-0.55, 0.65, 1.85} {
+      \fill[teal!75!black] (\x, \y) circle (1.3pt);
+    }
+  }
+  \node[teal!75!black] at (-0.7, 2.05) {$\boldsymbol{B}$};
+
+  % Parallel rails MM' and NN'
+  \draw[thick] (-1.8, 1.3) -- (2.0, 1.3);
+  \draw[thick] (-1.8, 0.0) -- (2.0, 0.0);
+  \node[left] at (-1.8, 1.3) {$M$};
+  \node[right] at (2.0, 1.3) {$M'$};
+  \node[left] at (-1.8, 0.0) {$N$};
+  \node[right] at (2.0, 0.0) {$N'$};
+
+  % Rods cd and ab
+  \draw[thick] (-0.75, -0.25) -- (-0.75, 1.55);
+  \draw[thick] (0.75, -0.25) -- (0.75, 1.55);
+  \node[above left=-1pt] at (-0.75, 1.3) {$c$};
+  \node[below left=-1pt] at (-0.75, 0.0) {$d$};
+  \node[above right=-1pt] at (0.75, 1.3) {$a$};
+  \node[below right=-1pt] at (0.75, 0.0) {$b$};
+
+  % Force F on ab
+  \draw[vec] (0.75, 0.65) -- (1.45, 0.65) node[right] {$F$};
+\end{tikzpicture}

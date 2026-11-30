@@ -1,0 +1,30 @@
+% ch4_p8_1: Sliding rod on rails with R and C in series
+\begin{tikzpicture}[scale=0.95]
+  % Magnetic field into page
+  \foreach \x in {-0.8, 0.7, 2.2, 3.7} {
+    \foreach \y in {-0.5, 0.8, 2.1} {
+      \node[teal!75!black] at (\x, \y) {$\times$};
+    }
+  }
+  \node[teal!75!black] at (0.3, 2.3) {$\boldsymbol{B}$};
+
+  % Rails
+  \draw[thick] (0, 1.6) -- (3.8, 1.6);
+  \draw[thick] (0, 0.0) -- (3.8, 0.0);
+
+  % Left branch with R and C
+  \draw[thick] (0, 1.6) -- (0, 0.50);
+  \node[resistor_box, rotate=90, label=left:$R$] at (0, 1.15) {};
+  \draw[thick] (-0.25, 0.50) -- (0.25, 0.50);
+  \draw[thick] (-0.25, 0.36) -- (0.25, 0.36);
+  \node[left=5pt] at (0, 0.43) {$C$};
+  \draw[thick] (0, 0.36) -- (0, 0.0);
+
+  % Sliding rod ab
+  \draw[thick] (2.0, -0.25) -- (2.0, 1.85);
+  \node[above right=-1pt] at (2.0, 1.6) {$a$};
+  \node[below right=-1pt] at (2.0, 0.0) {$b$};
+
+  % Distance l
+  \draw[<->, >=Latex] (3.3, 0.0) -- (3.3, 1.6) node[midway, right=2pt] {$l$};
+\end{tikzpicture}

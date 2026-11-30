@@ -1,0 +1,46 @@
+% ch6_p4_1: SPDT switch circuit with E, R, C1, C2, L
+\begin{tikzpicture}[scale=1.0, thick]
+  % Left branch: battery E and resistor R
+  \draw (0,0) -- (0,0.45);
+  \draw (-0.12,0.45) rectangle (0.12,1.15);
+  \node[right=2pt] at (0.12,0.8) {$R$};
+  \draw (0,1.15) -- (0,1.98);
+  \draw (-0.15,1.98) -- (0.15,1.98);
+  \draw (-0.3,2.15) -- (0.3,2.15);
+  \node[right=4pt] at (0.18,2.05) {$\mathcal{E}$};
+  \draw (0,2.15) -- (0,2.9) -- (1.3,2.9);
+
+  % Bottom rail
+  \draw (0,0) -- (4.3,0);
+
+  % SPDT switch K: 2 at (1.3,2.9), 3 at (1.9,2.9), 1 at (1.6,2.3)
+  \fill (1.3,2.9) circle (1.5pt) node[below left=1pt] {$2$};
+  \fill (1.9,2.9) circle (1.5pt) node[below right=1pt] {$3$};
+  \fill (1.6,2.3) circle (1.5pt) node[right=2pt] {$1$};
+  \draw (1.6,2.3) -- (1.2,3.12);
+  \node[above=2pt] at (1.45,3.1) {$K$};
+
+  % Capacitor C1 below 1
+  \draw (1.6,2.3) -- (1.6,1.3);
+  \draw (1.3,1.3) -- (1.9,1.3);
+  \draw (1.3,1.1) -- (1.9,1.1);
+  \node[right=4pt] at (1.85,1.2) {$C_1$};
+  \draw (1.6,1.1) -- (1.6,0);
+
+  % Top rail from 3 to C2 and L
+  \draw (1.9,2.9) -- (4.3,2.9);
+
+  % Capacitor C2
+  \draw (3.0,2.9) -- (3.0,1.3);
+  \draw (2.7,1.3) -- (3.3,1.3);
+  \draw (2.7,1.1) -- (3.3,1.1);
+  \node[right=4pt] at (3.25,1.2) {$C_2$};
+  \draw (3.0,1.1) -- (3.0,0);
+
+  % Inductor L with iron core
+  \draw (4.3,2.9) -- (4.3,2.35);
+  \draw[inductor_coil] (4.3,2.35) -- (4.3,0.55);
+  \draw (4.5,2.35) -- (4.5,0.55);
+  \node[left=4pt] at (4.2,2.45) {$L$};
+  \draw (4.3,0.55) -- (4.3,0);
+\end{tikzpicture}

@@ -1,0 +1,42 @@
+% fig_p43_1.tex (2-练43(a))
+\begin{tikzpicture}[scale=0.9]
+  % Terminals A and B
+  \coordinate (A) at (-0.4, 1.6);
+  \coordinate (B) at (5.4, 1.6);
+  \node[dot_node] at (A) {}; \node[below] at (A) {$A$};
+  \node[dot_node] at (B) {}; \node[below] at (B) {$B$};
+  \draw[thick] (A) -- (0, 1.6);
+  \draw[thick] (5.0, 1.6) -- (B);
+
+  % Main loop rectangle: x=0..5.0, y=1.1..2.1
+  \draw[thick] (0, 1.1) -- (0, 2.1);
+  \draw[thick] (5.0, 1.1) -- (5.0, 2.1);
+  \draw[thick] (0, 2.1) -- (5.0, 2.1);
+  \draw[thick] (0, 1.1) -- (5.0, 1.1);
+  \foreach \x in {0.42, 1.25, 2.08, 2.92, 3.75, 4.58} {
+    \draw[thick, fill=white] (\x-0.22, 2.0) rectangle (\x+0.22, 2.2);
+    \draw[thick, fill=white] (\x-0.22, 1.0) rectangle (\x+0.22, 1.2);
+  }
+
+  % Top outer loop: x=0.83..4.17, y=2.1..3.2
+  \draw[thick] (0.83, 2.1) -- (0.83, 3.2) -- (4.17, 3.2) -- (4.17, 2.1);
+  \foreach \x in {1.25, 2.08, 2.92, 3.75} {
+    \draw[thick, fill=white] (\x-0.22, 3.1) rectangle (\x+0.22, 3.3);
+  }
+  % Top inner sub-loop: x=1.67..3.33, y=2.65..3.2
+  \draw[thick] (1.67, 3.2) -- (1.67, 2.65) -- (3.33, 2.65) -- (3.33, 3.2);
+  \foreach \x in {2.08, 2.92} {
+    \draw[thick, fill=white] (\x-0.22, 2.55) rectangle (\x+0.22, 2.75);
+  }
+
+  % Bottom outer loop: x=0.83..4.17, y=0.0..1.1
+  \draw[thick] (0.83, 1.1) -- (0.83, 0.0) -- (4.17, 0.0) -- (4.17, 1.1);
+  \foreach \x in {1.25, 2.08, 2.92, 3.75} {
+    \draw[thick, fill=white] (\x-0.22, -0.1) rectangle (\x+0.22, 0.1);
+  }
+  % Bottom inner sub-loop: x=1.67..3.33, y=0.0..0.55
+  \draw[thick] (1.67, 0.0) -- (1.67, 0.55) -- (3.33, 0.55) -- (3.33, 0.0);
+  \foreach \x in {2.08, 2.92} {
+    \draw[thick, fill=white] (\x-0.22, 0.45) rectangle (\x+0.22, 0.65);
+  }
+\end{tikzpicture}

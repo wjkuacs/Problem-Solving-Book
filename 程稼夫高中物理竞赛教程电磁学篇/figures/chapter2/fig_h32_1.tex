@@ -1,0 +1,17 @@
+% Figure 2-h32
+\begin{tikzpicture}[scale=0.95]
+  % Battery on left
+  \draw[thick] (0, 0) -- (0, 0.9);
+  \draw[very thick] (-0.15, 0.9) -- (0.15, 0.9);
+  \draw[thick] (-0.3, 1.05) -- (0.3, 1.05);
+  \draw[thick] (0, 1.05) -- (0, 2.0) -- (3.8, 2.0);
+  \draw[thick] (0, 0) -- (3.8, 0);
+  % Series V and mA on top
+  \node[draw, circle, fill=white, minimum size=6.5mm, inner sep=0pt, thick] at (1.0, 2.0) {V};
+  \node[draw, circle, fill=white, minimum size=6.5mm, inner sep=0pt, thick] at (2.0, 2.0) {\small mA};
+  % Parallel V and mA on right
+  \draw[thick] (2.9, 2.0) -- (2.9, 0);
+  \node[draw, circle, fill=white, minimum size=6.5mm, inner sep=0pt, thick] at (2.9, 1.0) {V};
+  \draw[thick] (3.8, 2.0) -- (3.8, 0);
+  \node[draw, circle, fill=white, minimum size=6.5mm, inner sep=0pt, thick] at (3.8, 1.0) {\small mA};
+\end{tikzpicture}

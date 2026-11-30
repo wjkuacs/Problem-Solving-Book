@@ -1,0 +1,21 @@
+% ch3_p25_1
+\begin{tikzpicture}[scale=1.0]
+  \draw[axis] (-1.8, 0) -- (2.1, 0) node[right] {$Y$};
+  \draw[axis] (0, -1.8) -- (0, 2.0) node[above] {$X$};
+
+  % B2 region (y < 0, left) - denser crosses
+  \foreach \x in {-1.4, -0.9, -0.4} {
+    \foreach \y in {-1.3, -0.8, -0.3, 0.3, 0.8, 1.3} {
+      \node at (\x, \y) {$\times$};
+    }
+  }
+  \node[left] at (-1.55, 1.5) {$B_2$};
+
+  % B1 region (y > 0, right) - sparser crosses
+  \foreach \x in {0.45, 1.35} {
+    \foreach \y in {-1.3, -0.4, 0.4, 1.3} {
+      \node at (\x, \y) {$\times$};
+    }
+  }
+  \node[right] at (1.5, 1.5) {$B_1$};
+\end{tikzpicture}

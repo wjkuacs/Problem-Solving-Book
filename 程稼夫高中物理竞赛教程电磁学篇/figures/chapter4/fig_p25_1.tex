@@ -1,0 +1,22 @@
+% ch4_p25_1: Betatron simplified model with B1 and B2 regions
+\begin{tikzpicture}[scale=0.95]
+  % Concentric circles
+  \draw[thick] (0,0) circle (1.65);
+  \draw[thick] (0,0) circle (0.9);
+
+  % Radius r0
+  \draw[->, >=Latex, thick] (0,0) -- (15:0.9) node[midway, above=1pt] {$r_0$};
+
+  % B1 crosses inside inner circle
+  \foreach \x in {-0.45, 0, 0.45} {
+    \node[teal!75!black] at (\x, 0.45) {$\times$};
+    \node[teal!75!black] at (\x, -0.45) {$\times$};
+  }
+  \node[teal!75!black] at (-0.45, -0.05) {$B_1$};
+
+  % B2 crosses in annular region
+  \foreach \ang in {55, 125, 180, 235, 305, 0} {
+    \node[teal!75!black] at (\ang:1.28) {$\times$};
+  }
+  \node[teal!75!black] at (150:1.28) {$B_2$};
+\end{tikzpicture}

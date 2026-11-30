@@ -1,0 +1,11 @@
+% ch5_p4_1: Parallel circuit phasor diagram I_C, I_L, I_R, U, I
+\begin{tikzpicture}[scale=1.0, >=Latex]
+  \draw[vec] (0,0) -- (0,1.6) node[right] {$I_C$};
+  \draw[vec] (0,0) -- (0,-2.0) node[right] {$I_L$};
+  \draw[vec] (0,0) -- (1.8,0) node[above] {$I_R$};
+  \draw[vec] (1.8,0) -- (2.6,0) node[above] {$U$};
+  \draw[vec] (0,0) -- (1.8,-1.35) node[right=2pt] {$I$};
+  \draw[dashed] (0,-1.35) -- (1.8,-1.35) -- (1.8,0);
+  \draw[->, >=Latex, thin] (0.72,-0.54) arc (-36.9:0:0.9);
+  \node at (1.05,-0.32) {$\varphi$};
+\end{tikzpicture}

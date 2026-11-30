@@ -1,0 +1,19 @@
+% 4-习43
+\begin{tikzpicture}[scale=1.0]
+  % Common axis
+  \draw[dashed, thick] (-1.2,0) -- (3.8,0);
+
+  % Coil C1 (left)
+  \draw[thick] (-0.05,-1.0) .. controls (-0.4,-0.85) and (-0.4,1.0) .. (0,1.0)
+                     .. controls (0.4,1.0) and (0.4,-0.85) .. (0.05,-1.0);
+  \draw[thick] (-0.05,-1.0) -- (-0.05,-1.45) node[below left=-2pt] {$a$};
+  \draw[thick] (0.05,-1.0) -- (0.05,-1.45) node[below right=-2pt] {$b$};
+  \node[above] at (0,1.1) {$C_1$};
+
+  % Coil C2 (right)
+  \draw[thick] (2.45,-1.0) .. controls (2.1,-0.85) and (2.1,1.0) .. (2.5,1.0)
+                     .. controls (2.9,1.0) and (2.9,-0.85) .. (2.55,-1.0);
+  \draw[thick] (2.45,-1.0) -- (2.45,-1.45) node[below left=-2pt] {$a'$};
+  \draw[thick] (2.55,-1.0) -- (2.55,-1.45) node[below right=-2pt] {$b'$};
+  \node[above] at (2.5,1.1) {$C_2$};
+\end{tikzpicture}

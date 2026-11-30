@@ -1,0 +1,14 @@
+% fig_p47_1.tex (2-练47)
+\begin{tikzpicture}[scale=1.0]
+  % 2D infinite square grid (4 vertical lines, 3 horizontal lines)
+  \foreach \x in {0, 1, 2, 3} {
+    \draw[thick] (\x, -0.5) -- (\x, 2.5);
+  }
+  \foreach \y in {0, 1, 2} {
+    \draw[thick] (-0.5, \y) -- (3.5, \y);
+  }
+  % Thick segment AB
+  \draw[line width=2.2pt] (1, 1) -- (2, 1);
+  \node[below left] at (1, 1) {$A$};
+  \node[below right] at (2, 1) {$B$};
+\end{tikzpicture}

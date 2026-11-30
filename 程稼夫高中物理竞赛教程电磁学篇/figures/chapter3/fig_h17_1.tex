@@ -1,0 +1,16 @@
+% ch3_h17_1
+\begin{tikzpicture}[scale=1.0]
+  \draw[axis] (0, 0) -- (3.8, 0) node[right] {$x$};
+  \draw[axis] (0, 0) -- (0, 1.9) node[left] {$y$};
+  \draw[axis] (0, 0) -- (-1.1, -1.1) node[left] {$z$};
+  \node[above left] at (0, 0) {$O$};
+
+  \draw[->, thick] (0, 0) -- (0, 1.15);
+  \node[right] at (0.12, 1.1) {$E$};
+  \draw[->, thick] (0, 0) -- (-0.55, -0.55);
+  \node[below right] at (-0.4, -0.4) {$B$};
+
+  % Cycloid trajectory: x(t) = a(t - sin t), y(t) = a(1 - cos t)
+  \draw[thick] plot[smooth, domain=0:6.2832, samples=60] ({0.405*(\x - sin(\x r))}, {0.45*(1 - cos(\x r))});
+  \draw[thick] plot[smooth, domain=0:2.2, samples=30] ({2.545 + 0.405*(\x - sin(\x r))}, {0.45*(1 - cos(\x r))});
+\end{tikzpicture}

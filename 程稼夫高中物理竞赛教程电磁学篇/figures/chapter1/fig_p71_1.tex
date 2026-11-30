@@ -1,0 +1,26 @@
+% fig_p71_1.tex
+\begin{tikzpicture}[scale=1.0]
+  % Plates
+  \draw[thick] (0,0.6) rectangle (0.15,2.5);
+  \draw[thick] (1.15,0.6) rectangle (1.3,2.5);
+  \node[above=2pt] at (0.075,2.5) {$-Q$};
+  \node[above=2pt] at (1.225,2.5) {$+Q$};
+  \node[left=2pt] at (1.15,1.55) {$S$};
+
+  % Dimension x
+  \draw[<->, >=Latex] (0.15,0.55) -- (1.15,0.55) node[midway, below=1pt] {$x$};
+
+  % Circuit
+  \draw[thick] (0,1.55) -- (-1.1,1.55) -- (-1.1,-0.3) -- (0.35,-0.3);
+  % Battery V
+  \draw[very thick] (0.35,-0.5) -- (0.35,-0.1);
+  \draw[thick] (0.52,-0.7) -- (0.52,0.1);
+  \node[below left=2pt] at (0.35,-0.45) {$V$};
+
+  % Switch K
+  \draw[thick] (0.52,-0.3) -- (1.35,-0.3);
+  \fill (1.35,-0.3) circle (1.5pt);
+  \draw[thick] (1.35,-0.3) -- (1.95,0.0);
+  \node[below=3pt] at (1.65,-0.35) {$K$};
+  \draw[thick] (1.95,-0.3) -- (2.5,-0.3) -- (2.5,1.55) -- (1.3,1.55);
+\end{tikzpicture}

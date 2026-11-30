@@ -1,0 +1,23 @@
+% fig_p15_1.tex
+\begin{tikzpicture}[scale=1.0]
+  \coordinate (A) at (0,3.0);
+  \coordinate (C) at (0,1.5);
+  \coordinate (B) at (0,0);
+
+  \draw[thick] (B) -- (A);
+
+  \draw[vec] (A) -- ++(0.95,0) node[right] {$\pmb{v}_1$};
+  \draw[vec] (C) -- ++(-0.95,0) node[above left=-1pt] {$\pmb{v}_3$};
+  \draw[vec] (B) -- ++(0.95,0) node[right] {$\pmb{v}_2$};
+
+  \draw[fill=white, thick] (A) circle (2pt);
+  \draw[fill=white, thick] (C) circle (2pt);
+  \draw[fill=white, thick] (B) circle (2pt);
+
+  \node[left=3pt] at (A) {$A$};
+  \node[below right=2pt] at (A) {$1$};
+  \node[below left=2pt] at (C) {$C$};
+  \node[right=3pt] at (C) {$3$};
+  \node[left=3pt] at (B) {$B$};
+  \node[above right=2pt] at (B) {$2$};
+\end{tikzpicture}

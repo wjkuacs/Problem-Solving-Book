@@ -1,0 +1,32 @@
+% ch4_p30_1: Parallel L and R connected to battery E, r via switch K
+\begin{tikzpicture}[scale=0.95]
+  % Left branch: switch K and battery E, r
+  \draw[thick] (0, 2.2) -- (0, 1.75);
+  \draw[thick] (0, 1.2) -- (-0.22, 1.73);
+  \fill (0, 1.75) circle (1.3pt);
+  \fill (0, 1.2) circle (1.3pt);
+  \node[right=3pt] at (0, 1.5) {$K$};
+  \draw[thick] (0, 1.2) -- (0, 0.72);
+  \draw[thick] (-0.25, 0.72) -- (0.25, 0.72);
+  \draw[very thick] (-0.13, 0.59) -- (0.13, 0.59);
+  \node[left=5pt] at (0, 0.65) {$\mathcal{E}$};
+  \node[right=4pt] at (0, 0.55) {$r$};
+  \draw[thick] (0, 0.59) -- (0, 0);
+
+  % Middle branch: inductor L
+  \draw[thick] (1.3, 2.2) -- (1.3, 1.65);
+  \draw[thick, inductor_coil] (1.3, 1.65) -- (1.3, 0.55);
+  \draw[thick] (1.48, 1.65) -- (1.48, 0.55);
+  \node[right=4pt] at (1.45, 1.1) {$L$};
+  \draw[thick] (1.3, 0.55) -- (1.3, 0);
+  \draw[current] (1.3, 2.05) -- (1.3, 1.8) node[right=2pt, black] {$i_1$};
+
+  % Right branch: resistor R
+  \draw[thick] (2.6, 2.2) -- (2.6, 0);
+  \node[resistor_box, rotate=90, label=left:$R$] at (2.6, 1.1) {};
+  \draw[current] (2.6, 2.05) -- (2.6, 1.8) node[right=2pt, black] {$i_2$};
+
+  % Top and bottom rails
+  \draw[thick] (0, 2.2) -- (2.6, 2.2);
+  \draw[thick] (0, 0) -- (2.6, 0);
+\end{tikzpicture}

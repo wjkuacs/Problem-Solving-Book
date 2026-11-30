@@ -1,0 +1,48 @@
+% ch4_p3_1: DC generator and motor lifting mass m
+\begin{tikzpicture}[scale=0.9]
+  % Subfigure (a)
+  \begin{scope}[shift={(0,0)}]
+    \draw[thick] (-1.2, 0) -- (-1.2, 1.4) -- (1.2, 1.4) -- (1.2, 0) -- (0.4, 0);
+    \draw[thick] (-1.2, 0) -- (-0.4, 0);
+    \node[resistor_box, label=above:$R$] at (0, 1.4) {};
+
+    % Armature and shaft
+    \draw[thick, fill=white] (0,0) circle (0.55);
+    \draw[thick, fill=white] (0,0) circle (0.35);
+    \draw[thin] (0,0) -- (-0.65, -0.75) node[below] {\small 电枢的轴};
+
+    % Rope and mass m
+    \draw[thick] (0.35, 0) -- (0.35, -1.65);
+    \draw[thick] (0.1, -1.65) rectangle (0.6, -2.25);
+    \node at (0.35, -1.95) {$m$};
+    \draw[vec] (0.6, -0.8) -- (0.6, -1.35) node[midway, right=1pt] {$v_1$};
+
+    \node at (0, -2.7) {(a)};
+  \end{scope}
+
+  % Subfigure (b)
+  \begin{scope}[shift={(4.2,0)}]
+    \draw[thick] (-1.2, 0) -- (-1.2, 1.4) -- (0.35, 1.4);
+    \draw[thick] (0.48, 1.4) -- (1.2, 1.4) -- (1.2, 0) -- (0.4, 0);
+    \draw[thick] (-1.2, 0) -- (-0.4, 0);
+    \node[resistor_box, label=above:$R$] at (-0.45, 1.4) {};
+
+    % Battery E
+    \draw[thick] (0.35, 1.15) -- (0.35, 1.65);
+    \draw[very thick] (0.48, 1.27) -- (0.48, 1.53);
+    \node[above=4pt] at (0.42, 1.4) {$\mathcal{E}$};
+
+    % Armature and shaft
+    \draw[thick, fill=white] (0,0) circle (0.55);
+    \draw[thick, fill=white] (0,0) circle (0.35);
+    \draw[thin] (0,0) -- (-0.65, -0.75) node[below] {\small 电枢的轴};
+
+    % Rope and mass m
+    \draw[thick] (0.35, 0) -- (0.35, -1.65);
+    \draw[thick] (0.1, -1.65) rectangle (0.6, -2.25);
+    \node at (0.35, -1.95) {$m$};
+    \draw[vec] (0.6, -1.35) -- (0.6, -0.8) node[midway, right=1pt] {$v_2$};
+
+    \node at (0, -2.7) {(b)};
+  \end{scope}
+\end{tikzpicture}

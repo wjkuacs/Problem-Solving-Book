@@ -1,0 +1,47 @@
+% ch5_p9_1: LC bridge circuit with ammeter A
+\begin{tikzpicture}[scale=1.0, thick]
+  % Top and bottom rails
+  \draw (0,3.2) -- (3.6,3.2);
+  \draw (0,0) -- (3.6,0);
+
+  % Left vertical branch: L (top) and C (bottom), node P at y=1.6
+  \draw (1.2,3.2) -- (1.2,2.8);
+  \draw[inductor_coil] (1.2,2.8) -- (1.2,1.9);
+  \draw (1.2,1.9) -- (1.2,1.6);
+  \node[dot_node] (P) at (1.2,1.6) {};
+  \node[left=3pt] at (1.2,1.5) {$P$};
+
+  % Current arrows on left branch
+  \draw[->, >=Latex, thin] (1.2,3.15) -- (1.2,2.85) node[right=2pt] {$i_L$};
+  \draw[->, >=Latex, thin] (1.2,1.55) -- (1.2,1.2) node[right=2pt] {$i_C$};
+
+  % Capacitor C (bottom left)
+  \draw (1.2,1.6) -- (1.2,0.95);
+  \draw (0.9,0.95) -- (1.5,0.95);
+  \draw (0.9,0.75) -- (1.5,0.75);
+  \node[right=4pt] at (1.45,0.85) {$C$};
+  \draw (1.2,0.75) -- (1.2,0);
+
+  % Voltage label on left
+  \draw (0.4,1.6) -- (0.9,1.6);
+  \draw[<->, >=Latex, thin] (0.55,1.6) -- (0.55,3.2);
+  \node[left=2pt] at (0.55,2.4) {$\frac{U_0}{2}\sin\omega t$};
+
+  % Middle horizontal branch with ammeter A
+  \draw (1.2,1.6) -- (2.1,1.6);
+  \draw[->, >=Latex, thin] (1.35,1.6) -- (1.75,1.6) node[above=2pt] {$i_A$};
+  \draw (2.4,1.6) circle (0.3) node {$\mathrm{A}$};
+  \draw (2.7,1.6) -- (3.6,1.6);
+
+  % Right vertical branch: C (top) and L (bottom)
+  \draw (3.6,3.2) -- (3.6,2.5);
+  \draw (3.3,2.5) -- (3.9,2.5);
+  \draw (3.3,2.3) -- (3.9,2.3);
+  \node[right=4pt] at (3.85,2.4) {$C$};
+  \draw (3.6,2.3) -- (3.6,1.6);
+
+  \draw (3.6,1.6) -- (3.6,1.25);
+  \draw[inductor_coil] (3.6,1.25) -- (3.6,0.35);
+  \draw (3.6,0.35) -- (3.6,0);
+  \node[right=4pt] at (3.7,0.8) {$L$};
+\end{tikzpicture}

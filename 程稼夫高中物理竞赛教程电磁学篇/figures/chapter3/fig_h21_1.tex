@@ -1,0 +1,47 @@
+% ch3_h21_1
+\begin{tikzpicture}[scale=0.9]
+  % Axes origin O
+  \coordinate (O) at (0, 0);
+  \draw[axis] (O) -- (-2.2, -1.55) node[left] {$x$};
+  \draw[axis] (O) -- (1.35, -0.61) node[above right=-1pt] {$y$};
+  \draw[axis] (O) -- (0, 2.35) node[left] {$z$};
+  \node[below right=1pt, fill=white, inner sep=1pt] at (0.02, -0.02) {$O$};
+
+  % Bottom plate N (3D slab)
+  \draw[thick, fill=white] (-1.2, -0.85) -- (-0.25, -1.25) -- (0.9, -0.45) -- (-0.05, -0.05) -- cycle;
+  \draw[thick, fill=white] (-1.2, -0.85) -- (-1.2, -1.05) -- (-0.25, -1.45) -- (-0.25, -1.25) -- cycle;
+  \draw[thick, fill=white] (-0.25, -1.25) -- (-0.25, -1.45) -- (0.9, -0.65) -- (0.9, -0.45) -- cycle;
+  \node at (-0.15, -0.65) {$N$};
+
+  % Top plate M (3D slab)
+  \draw[thick, fill=white] (-1.2, 0.75) -- (-0.25, 0.35) -- (0.9, 1.15) -- (-0.05, 1.55) -- cycle;
+  \draw[thick, fill=white] (-1.2, 0.75) -- (-1.2, 0.55) -- (-0.25, 0.15) -- (-0.25, 0.35) -- cycle;
+  \draw[thick, fill=white] (-0.25, 0.35) -- (-0.25, 0.15) -- (0.9, 0.95) -- (0.9, 1.15) -- cycle;
+  \node at (-0.25, 0.9) {$M$};
+
+  % Velocity v entering from left
+  \draw[->, thick] (-2.1, 0.35) -- (-1.15, -0.05) node[below] {$v$};
+
+  % B field along -x (into back-right)
+  \draw[->, thick] (-0.8, -0.65) -- (1.1, 0.95) node[below right] {$\boldsymbol{B}$};
+
+  % Dimensions c, d, a, b
+  \draw[<->, thick] (-1.55, 0.55) -- (-1.55, 0.75);
+  \node[left] at (-1.55, 0.65) {$c$};
+  \draw[dashed, thick] (-1.2, -0.85) -- (-2.5, -0.85);
+  \draw[<->, thick] (-2.35, -0.85) -- (-2.35, 0.55) node[midway, left=1pt] {$d$};
+  \draw[<->, thick] (-1.2, -1.35) -- (-0.25, -1.75) node[midway, below] {$a$};
+  \draw[<->, thick] (-0.25, -1.75) -- (0.9, -0.95) node[midway, below right] {$b$};
+
+  % External circuit with Ammeter A and Resistor R
+  \draw[thick] (0.25, 1.1) -- (0.25, 2.25) -- (1.85, 2.25) node[right] {$P$} -- (1.85, 1.25);
+  \draw[thick] (1.85, 1.05) circle[radius=0.2];
+  \node at (1.85, 1.05) {\small A};
+  \draw[thick] (1.85, 0.85) -- (1.85, 0.25);
+  \node[dot_node] at (1.85, 0.4) {};
+  \node[right] at (1.95, 0.4) {$Q$};
+  \draw[thick] (1.72, -0.45) rectangle (1.98, 0.25);
+  \node[right] at (2.02, -0.1) {$R$};
+  \draw[thick] (1.85, -0.45) -- (1.85, -1.45) -- (0.25, -1.45) -- (0.25, -1.0);
+  \draw[dashed, thick] (0.25, -1.0) -- (0.25, -0.65);
+\end{tikzpicture}

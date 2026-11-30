@@ -1,0 +1,30 @@
+% ch3_p17_1
+\begin{tikzpicture}[scale=1.0]
+  % Axes
+  \draw[axis] (0, 0) -- (0, 2.7) node[left] {$z$};
+  \draw[axis] (0, 0) -- (2.9, 0) node[right] {$y$};
+  \draw[axis] (0, 0) -- (-1.3, -1.3) node[right] {$x$};
+  \node[above left] at (0, 0) {$O$};
+
+  % Wire I1 along -x direction (into page)
+  \draw[thick, decoration={markings, mark=at position 0.65 with {\arrow{Latex}}}, postaction={decorate}]
+    (0, 0) -- (1.8, 1.8);
+  \node[above left] at (1.3, 1.4) {$I_1$};
+
+  % Wire I2 parallel to z at y = 2.0
+  \def\ya{2.0}
+  \draw[thick, decoration={markings, mark=at position 0.85 with {\arrow{Latex}}}, postaction={decorate}]
+    (\ya, -0.7) -- (\ya, 2.7);
+  \node[right] at (\ya+0.05, 2.4) {$I_2$};
+
+  % Highlighted segment [-l/2, l/2]
+  \draw[very thick] (\ya, -0.45) -- (\ya, 0.45);
+  \draw[thick] (\ya-0.06, 0.5) -- (\ya, 0.45) -- (\ya+0.06, 0.4);
+  \draw[thick] (\ya-0.06, -0.4) -- (\ya, -0.45) -- (\ya+0.06, -0.5);
+  \node[right] at (\ya+0.1, 0.65) {$\frac{l}{2}$};
+  \node[right] at (\ya+0.1, -0.65) {$-\frac{l}{2}$};
+  \node[below left] at (\ya, 0) {$O'$};
+
+  % Distance a
+  \draw[<->, thick] (0, -0.6) -- (\ya, -0.6) node[midway, fill=white, inner sep=2pt] {$a$};
+\end{tikzpicture}

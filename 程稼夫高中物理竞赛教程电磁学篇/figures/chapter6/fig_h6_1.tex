@@ -1,0 +1,33 @@
+% ch6_h6_1: Parallel C1, (K+L), C2 oscillation circuit
+\begin{tikzpicture}[scale=1.0, thick]
+  % Top and bottom rails
+  \draw (0,3.0) -- (3.0,3.0);
+  \draw (0,0) -- (3.0,0);
+
+  % Left branch: C1
+  \draw (0,3.0) -- (0,1.6);
+  \draw (-0.3,1.6) -- (0.3,1.6);
+  \draw (-0.3,1.4) -- (0.3,1.4);
+  \node[above left=1pt] at (-0.1,1.65) {$C_1$};
+  \draw (0,1.4) -- (0,0);
+
+  % Middle branch: K and L
+  \draw (1.5,3.0) -- (1.5,2.65);
+  \fill (1.5,2.65) circle (1.5pt);
+  \fill (1.5,2.05) circle (1.5pt);
+  \draw (1.5,2.05) -- (1.78,2.68);
+  \node[left=4pt] at (1.42,2.35) {$K$};
+
+  \draw (1.5,2.05) -- (1.5,1.75);
+  \draw[inductor_coil] (1.5,1.75) -- (1.5,0.45);
+  \draw (1.7,1.75) -- (1.7,0.45);
+  \node[left=4pt] at (1.4,1.1) {$L$};
+  \draw (1.5,0.45) -- (1.5,0);
+
+  % Right branch: C2
+  \draw (3.0,3.0) -- (3.0,1.6);
+  \draw (2.7,1.6) -- (3.3,1.6);
+  \draw (2.7,1.4) -- (3.3,1.4);
+  \node[right=4pt] at (3.25,1.5) {$C_2$};
+  \draw (3.0,1.4) -- (3.0,0);
+\end{tikzpicture}

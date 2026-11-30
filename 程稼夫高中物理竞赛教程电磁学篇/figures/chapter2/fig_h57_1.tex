@@ -1,0 +1,15 @@
+% Figure 2-h57
+\begin{tikzpicture}[scale=0.95]
+  \draw[axis] (0, 0) -- (4.2, 0) node[right] {$U(\mathrm{V})$};
+  \draw[axis] (0, 0) -- (0, 2.6) node[right] {$I(\mathrm{A})$};
+  \foreach \x in {1,2,3,4,5} {
+    \draw (0.7*\x, 0) -- (0.7*\x, 0.08);
+    \node[below] at (0.7*\x, 0) {\small $\x$};
+  }
+  \foreach \i/\y in {0.2/0.6, 0.4/1.2, 0.6/1.8} {
+    \draw (0, \y) -- (0.08, \y);
+    \node[left] at (0, \y) {\small $\i$};
+  }
+  \draw[thick, smooth] plot coordinates {(0,0) (0.7,0.8) (1.4,1.25) (2.1,1.55) (2.8,1.78) (3.5,1.98)};
+  \node[below] at (2.0, -0.5) {(b)};
+\end{tikzpicture}

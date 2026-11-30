@@ -1,0 +1,24 @@
+% fig_p5_2.tex (2-练5(c))
+\begin{tikzpicture}[scale=1.0]
+  \def\R{1.5}
+  % Outer sphere
+  \draw[thick] (0,0) circle (\R);
+  % Horizontal great circle
+  \draw[thick] (-\R, 0) arc[start angle=180, end angle=360, x radius=\R, y radius=0.45];
+  \draw[thick, dashed] (\R, 0) arc[start angle=0, end angle=180, x radius=\R, y radius=0.45];
+  % Vertical great circle
+  \draw[thick] (0, \R) arc[start angle=90, end angle=270, x radius=0.45, y radius=\R];
+  \draw[thick, dashed] (0, -\R) arc[start angle=-90, end angle=90, x radius=0.45, y radius=\R];
+  % Center dot
+  \node[dot_node] at (0,0) {};
+  % Current leads
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.55 with {\arrow{Latex}}}] (0, \R+0.75) -- (0, \R);
+  \node[left] at (0, \R+0.4) {$I_0$};
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.55 with {\arrow{Latex}}}] (0, -\R) -- (0, -\R-0.75);
+  \node[left] at (0, -\R-0.45) {$I_0$};
+  % Labels
+  \node[above right] at (0, \R) {$A$};
+  \node[right] at (0.1, -\R-0.35) {$A'$};
+  \node[below left] at (-0.42, -0.45) {$C$};
+  \node at (0.85, -1.7) {(c)};
+\end{tikzpicture}

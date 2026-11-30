@@ -1,0 +1,21 @@
+% ch3_h19_1
+\begin{tikzpicture}[scale=1.0]
+  % Smooth horizontal insulating surface
+  \draw[thick] (-1.2, 0) -- (2.8, 0);
+  \foreach \x in {-1.05, -0.85, ..., 2.65} {
+    \draw (\x, 0) -- (\x-0.12, -0.15);
+  }
+
+  % Sphere A
+  \draw[thick, fill=white] (-0.65, 0.16) circle[radius=0.15];
+  \node[above left] at (-0.82, 0.16) {$A$};
+
+  % Magnetic field crosses
+  \node at (0.0, 0.7) {$\times$};
+  \node at (1.5, 0.7) {$\times$};
+  \node[right] at (1.85, 0.7) {$B$};
+
+  % Electric field E rightward
+  \draw[->, thick] (-1.1, 1.25) -- (2.5, 1.25);
+  \node[above] at (1.95, 1.35) {$E$};
+\end{tikzpicture}

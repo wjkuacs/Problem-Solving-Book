@@ -1,0 +1,20 @@
+% ch3_p34_1
+\begin{tikzpicture}[scale=0.95]
+  % Axes
+  \draw[axis] (0, 0) -- (4.8, 0) node[right] {$t$};
+  \draw[axis] (0, -1.3) -- (0, 1.7) node[left] {$B$};
+
+  % Square wave with break zigzags on t-axis
+  \def\h{1.05}
+  \draw[thick] (0, \h) -- (1.25, \h) -- (1.25, -\h) -- (2.5, -\h) -- (2.5, \h) -- (3.75, \h) -- (3.75, -\h) -- (4.4, -\h);
+
+  % Break zigzags on t-axis
+  \draw[thick, decorate, decoration={zigzag, segment length=3pt, amplitude=1.6pt}] (0.55, 0) -- (0.95, 0);
+  \draw[thick, decorate, decoration={zigzag, segment length=3pt, amplitude=1.6pt}] (1.8, 0) -- (2.2, 0);
+  \draw[thick, decorate, decoration={zigzag, segment length=3pt, amplitude=1.6pt}] (3.05, 0) -- (3.45, 0);
+
+  % Period dimension
+  \draw[thick] (2.5, -1.2) -- (2.5, -1.7);
+  \draw[<->, thick] (0, -1.45) -- (2.5, -1.45) node[below, midway] {$T=2T_0=4T'$};
+  \node at (3.95, -1.45) {(c)};
+\end{tikzpicture}

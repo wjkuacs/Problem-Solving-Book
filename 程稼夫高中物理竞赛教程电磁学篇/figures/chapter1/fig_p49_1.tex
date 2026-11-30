@@ -1,0 +1,25 @@
+% fig_p49_1.tex
+\begin{tikzpicture}[scale=1.0]
+  % Top and bottom plates
+  \draw[thick] (0,1.4) rectangle (3.2,1.65);
+  \draw[thick] (0,-0.25) rectangle (3.2,0);
+
+  % Top dielectric (eps1, d1)
+  \fill[pattern=north east lines, pattern color=gray!70] (0,0.7) rectangle (3.2,1.4);
+  \draw[thick] (0,0.7) rectangle (3.2,1.4);
+  \node[fill=white, inner sep=1.5pt] at (1.6,1.05) {$\varepsilon_1$};
+
+  % Bottom dielectric (eps2, d2)
+  \fill[pattern=north west lines, pattern color=gray!70] (0,0) rectangle (3.2,0.7);
+  \draw[thick] (0,0) rectangle (3.2,0.7);
+  \node[fill=white, inner sep=1.5pt] at (1.6,0.35) {$\varepsilon_2$};
+
+  % Dimensions d1 and d2
+  \draw (3.35,1.4) -- (3.85,1.4);
+  \draw (3.35,0.7) -- (3.85,0.7);
+  \draw (3.35,0) -- (3.85,0);
+  \draw[->, >=Latex] (3.6,1.9) -- (3.6,1.4);
+  \draw[<->, >=Latex] (3.6,0) -- (3.6,0.7);
+  \node[right=2pt] at (3.6,1.05) {$d_1$};
+  \node[right=2pt] at (3.6,0.35) {$d_2$};
+\end{tikzpicture}

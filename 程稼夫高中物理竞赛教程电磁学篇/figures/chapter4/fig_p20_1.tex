@@ -1,0 +1,28 @@
+% ch4_p20_1: Square loop A1A2A3A4 with uniform B inside
+\begin{tikzpicture}[scale=0.95]
+  % Square A2 (top-left), A1 (top-right), A4 (bottom-right), A3 (bottom-left)
+  \coordinate (A2) at (0, 2.0);
+  \coordinate (A1) at (2.0, 2.0);
+  \coordinate (A4) at (2.0, 0);
+  \coordinate (A3) at (0, 0);
+
+  \draw[thick] (A2) -- (A1) -- (A4) -- (A3) -- cycle;
+
+  % Resistors R1 on A4A1 and R2 on A2A3
+  \node[resistor_box, rotate=90, label=right:$R_1$] at (2.0, 1.0) {};
+  \node[resistor_box, rotate=90, label=left:$R_2$] at (0, 1.0) {};
+
+  % Magnetic field into page inside square
+  \foreach \x in {0.6, 1.4} {
+    \foreach \y in {0.6, 1.4} {
+      \node[teal!75!black] at (\x, \y) {$\times$};
+    }
+  }
+  \node[teal!75!black] at (1.0, 1.0) {$\boldsymbol{B}$};
+
+  % Labels
+  \node[above right] at (A1) {$A_1$};
+  \node[above left] at (A2) {$A_2$};
+  \node[below left] at (A3) {$A_3$};
+  \node[below right] at (A4) {$A_4$};
+\end{tikzpicture}

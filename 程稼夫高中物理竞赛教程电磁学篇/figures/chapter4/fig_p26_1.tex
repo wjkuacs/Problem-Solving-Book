@@ -1,0 +1,37 @@
+% ch4_p26_1: Circular loop with three chords AB, BC, CD in changing B
+\begin{tikzpicture}[scale=0.95]
+  \def\R{1.45}
+  \coordinate (O) at (0,0);
+  \coordinate (A) at (135:\R);
+  \coordinate (B) at (225:\R);
+  \coordinate (C) at (315:\R);
+  \coordinate (D) at (45:\R);
+
+  % Circle and three chords AB, BC, CD
+  \draw[thick] (O) circle (\R);
+  \draw[thick] (A) -- (B) -- (C) -- (D);
+
+  % Center O
+  \node[dot_node, label=above:$O$] at (O) {};
+
+  % Vertex nodes and labels
+  \node[dot_node] at (A) {}; \node[above left=3pt] at (A) {$A$};
+  \node[dot_node] at (B) {}; \node[below left=3pt] at (B) {$B$};
+  \node[dot_node] at (C) {}; \node[below right=3pt] at (C) {$C$};
+  \node[dot_node] at (D) {}; \node[above right=3pt] at (D) {$D$};
+
+  % Current arrows
+  \draw[current] (95:\R) -- (88:\R) node[above=1pt, black] {$I_1$};
+  \draw[current] (183:\R) -- (177:\R) node[left=1pt, black] {$I_2$};
+  \draw[current] (357:\R) -- (351:\R) node[right=1pt, black] {$I_2$};
+  \draw[current] (273:\R) -- (267:\R) node[below=1pt, black] {$I_4$};
+  \draw[current] (-1.025, -0.1) -- (-1.025, 0.1) node[right=1pt, black] {$I_5$};
+  \draw[current] (1.025, 0.1) -- (1.025, -0.1) node[left=1pt, black] {$I_5$};
+  \draw[current] (0.1, -1.025) -- (-0.1, -1.025) node[above=1pt, black] {$I_3$};
+
+  % Magnetic field crosses at corners
+  \node[teal!75!black] at (-1.4, 1.35) {$\times$};
+  \node[teal!75!black] at (1.4, 1.35) {$\times$};
+  \node[teal!75!black] at (-1.4, -1.35) {$\times$};
+  \node[teal!75!black] at (1.4, -1.35) {$\times$};
+\end{tikzpicture}

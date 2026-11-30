@@ -1,0 +1,24 @@
+% fig_p40_1.tex
+\begin{tikzpicture}[scale=1.0]
+  \coordinate (O) at (0,0);
+  \coordinate (B) at (-3.1,-1.1);
+
+  % Thin spherical shell
+  \draw[thick] (O) circle (0.72);
+  \draw[thick] (O) circle (0.85);
+  \fill (O) circle (1.2pt) node[right=2pt] {$O$};
+
+  % Point B
+  \fill (B) circle (1.4pt) node[right=3pt] {$B$};
+
+  % Wire to battery and ground
+  \draw[thick] (-18:0.85) .. controls (1.2,-0.2) and (1.35,-0.5) .. (1.35,-0.85);
+  % Battery (positive on top)
+  \draw[thick] (1.05,-0.85) -- (1.65,-0.85);
+  \draw[very thick] (1.2,-0.98) -- (1.5,-0.98);
+  % Ground
+  \draw[thick] (1.35,-0.98) -- (1.35,-1.55);
+  \draw[thick] (1.0,-1.55) -- (1.7,-1.55);
+  \draw[thick] (1.12,-1.65) -- (1.58,-1.65);
+  \draw[thick] (1.24,-1.75) -- (1.46,-1.75);
+\end{tikzpicture}

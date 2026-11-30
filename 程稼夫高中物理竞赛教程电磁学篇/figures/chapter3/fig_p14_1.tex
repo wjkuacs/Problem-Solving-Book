@@ -1,0 +1,17 @@
+% ch3_p14_1
+\begin{tikzpicture}[scale=1.0]
+  \def\R{1.45}
+  \draw[thick] (0, 0) circle[radius=\R];
+  \draw[thick] (0, 0) circle[radius=0.82];
+  \draw[thick] (0, 0) circle[radius=0.62];
+
+  % Center O and r arrow
+  \node[dot_node] at (0, 0) {};
+  \node[below left] at (0, 0) {$O$};
+  \draw[->, thick] (0, 0) -- (15:0.62) node[midway, above] {$r$};
+  \draw[<-, thick] (15:0.82) -- (15:1.18) node[above] {$\Delta r$};
+
+  % Rotation arrow omega
+  \draw[->, thick] (155:1.75) arc[start angle=155, end angle=195, radius=1.75];
+  \node[left] at (175:1.75) {$\omega$};
+\end{tikzpicture}

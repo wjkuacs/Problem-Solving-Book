@@ -1,0 +1,16 @@
+% 1-习42: 绝缘细线悬挂的两带电小球
+\begin{tikzpicture}[scale=1.0]
+  % Ceiling
+  \draw[thick] (-0.4, 0) -- (0.4, 0);
+  \foreach \x in {-0.3, -0.15, 0, 0.15, 0.3} {
+    \draw[thin] (\x, 0) -- (\x+0.12, 0.15);
+  }
+
+  % Vertical strings OA and AB
+  \draw[thick] (0, 0) -- (0, -1.35) -- (0, -2.7);
+  \node[below left=1pt] at (0, 0) {$O$};
+
+  % Nodes A and B
+  \draw[thick, fill=white] (0, -1.35) circle (2pt) node[left=3pt] {$A$} node[right=6pt] {$-2q$};
+  \draw[thick, fill=white] (0, -2.7) circle (2pt) node[left=3pt] {$B$} node[right=6pt] {$+q$};
+\end{tikzpicture}

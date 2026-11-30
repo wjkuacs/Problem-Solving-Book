@@ -1,0 +1,24 @@
+% Figure 2-h7
+\begin{tikzpicture}[scale=0.95]
+  % Left resistor r
+  \draw[thick] (0, 0.5) -- (0, 0.9);
+  \node[resistor_box, rotate=90] (rbox) at (0, 1.35) {};
+  \node[right=3pt] at (rbox.south) {$r$};
+  \draw[thick] (0, 1.8) -- (0, 2.4) -- (1.2, 2.4);
+  % Furnace circle with 3 parallel coils
+  \draw[thick] (2.2, 2.4) circle (1.05);
+  \draw[thick, decorate, decoration={snake, amplitude=1.5pt, segment length=4pt}] (1.6, 2.8) -- (2.8, 2.8);
+  \draw[thick, decorate, decoration={snake, amplitude=1.5pt, segment length=4pt}] (1.2, 2.4) -- (3.2, 2.4);
+  \draw[thick, decorate, decoration={snake, amplitude=1.5pt, segment length=4pt}] (1.6, 2.0) -- (2.8, 2.0);
+  \draw[thick] (1.2, 2.4) -- (1.6, 2.8);
+  \draw[thick] (1.2, 2.4) -- (1.6, 2.0);
+  \draw[thick] (3.2, 2.4) -- (2.8, 2.8);
+  \draw[thick] (3.2, 2.4) -- (2.8, 2.0);
+  \node[above=2pt] at (2.2, 2.85) {$R$};
+  \node[below=2pt] at (2.2, 1.95) {$R$};
+  % Right wire and bottom terminals
+  \draw[thick] (3.2, 2.4) -- (4.0, 2.4) -- (4.0, 0) -- (2.3, 0);
+  \draw[thick] (0, 0.5) -- (0, 0) -- (1.6, 0);
+  \node[dot_node] at (1.6, 0) {};
+  \node[dot_node] at (2.3, 0) {};
+\end{tikzpicture}

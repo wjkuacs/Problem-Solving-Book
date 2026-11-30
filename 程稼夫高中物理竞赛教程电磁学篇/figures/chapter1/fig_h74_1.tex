@@ -1,0 +1,26 @@
+% 1-习74: 从平行板电容器中平行抽出厚为 t 的介质片
+\begin{tikzpicture}[scale=1.0]
+  % Top and bottom plates
+  \draw[thick] (0, 1.05) rectangle (2.2, 1.23);
+  \node[above=1pt] at (0.65, 1.23) {$Q$};
+  \node[above=1pt] at (1.55, 1.23) {$S$};
+
+  \draw[thick] (0, 0) rectangle (2.2, 0.18);
+  \node[below=1pt] at (0.65, 0) {$-Q$};
+
+  % Dielectric slab pulled out
+  \draw[thick, fill=gray!15] (0.65, 0.45) rectangle (2.85, 0.78);
+  \node[above=1pt] at (2.5, 0.78) {$\varepsilon_{\mathrm{r}}$};
+
+  % Force arrow F
+  \draw[->, >=Latex, thick] (2.9, 0.615) -- (3.55, 0.615) node[right] {$F$};
+
+  % Dimensions d and t
+  \draw[thin] (-0.65, 1.05) -- (-0.1, 1.05);
+  \draw[thin] (-0.65, 0.18) -- (-0.1, 0.18);
+  \draw[<->, >=Latex, thin] (-0.45, 0.18) -- (-0.45, 1.05) node[midway, fill=white, inner sep=2pt] {$d$};
+
+  \draw[->, >=Latex, thin] (0.35, 1.02) -- (0.35, 0.78);
+  \draw[->, >=Latex, thin] (0.35, 0.21) -- (0.35, 0.45);
+  \node at (0.35, 0.615) {$t$};
+\end{tikzpicture}

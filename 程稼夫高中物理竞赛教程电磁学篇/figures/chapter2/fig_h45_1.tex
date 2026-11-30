@@ -1,0 +1,21 @@
+% Figure 2-h45
+\begin{tikzpicture}[scale=0.95]
+  \draw[thick] (0, 0) rectangle (2.6, 1.2);
+  \node[resistor_box] (r1) at (0.65, 1.2) {};
+  \node[below=3pt] at (r1.south) {$r_1$};
+  \node[resistor_box] (r2) at (1.95, 1.2) {};
+  \node[below=3pt] at (r2.south) {$r_2$};
+  \node[resistor_box] (r3) at (0.65, 0) {};
+  \node[below=3pt] at (r3.south) {$r_3$};
+  \node[resistor_box] (r4) at (1.95, 0) {};
+  \node[below=3pt] at (r4.south) {$r_4$};
+  % Terminals 1, 2, 3, 4
+  \draw[thick] (1.3, 1.2) -- (1.3, 1.9);
+  \node[dot_node] (t1) at (1.3, 1.9) {}; \node[above=2pt] at (t1) {$1$};
+  \draw[thick] (1.3, 0) -- (1.3, -0.7);
+  \node[dot_node] (t2) at (1.3, -0.7) {}; \node[below=2pt] at (t2) {$2$};
+  \draw[thick] (0, 0.6) -- (-0.7, 0.6);
+  \node[dot_node] (t3) at (-0.7, 0.6) {}; \node[left=2pt] at (t3) {$3$};
+  \draw[thick] (2.6, 0.6) -- (3.3, 0.6);
+  \node[dot_node] (t4) at (3.3, 0.6) {}; \node[right=2pt] at (t4) {$4$};
+\end{tikzpicture}

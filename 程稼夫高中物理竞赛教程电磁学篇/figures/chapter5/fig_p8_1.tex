@@ -1,0 +1,32 @@
+% ch5_p8_1: Two sinusoidal oscilloscope waveforms I and II
+\begin{tikzpicture}[scale=1.0, thick]
+  % Horizontal axis
+  \draw (-0.5,0) -- (6.2,0);
+
+  % Wave II (shifted left)
+  \draw[domain=-0.3:5.5, samples=120, smooth] plot (\x, {1.05*sin(deg((\x-0.3)*pi/1.5))});
+  % Wave I (shifted right)
+  \draw[domain=0.3:6.1, samples=120, smooth] plot (\x, {1.05*sin(deg((\x-1.05)*pi/1.5))});
+
+  % Dots on axis: at x=0.3, 1.05, 1.5, 2.05, 2.55, 3.3? Let's match image:
+  % Wave II crosses up at 0.3, crosses down at 2.55 (actually half period = 1.5, let's check:
+  % In image: 5 dots on the axis: 1st at Wave II zero-up, 2nd at Wave I zero-up, 3rd & 4th equally spaced between Wave I zero-up and Wave II zero-down?
+  % Wait: 5 dots: 0.3, 1.05, 1.5, 2.05, 2.55, 3.3 -> 6 dots? No, in image there are 5 dots:
+  % 1st dot: Wave II up-crossing
+  % 2nd dot: Wave I up-crossing (labeled A)
+  % 3rd dot: middle
+  % 4th dot: middle
+  % 5th dot: Wave II down-crossing (labeled B)
+  % 6th dot: Wave I down-crossing (labeled D)
+  \fill (0.3,0) circle (1.8pt);
+  \fill (1.05,0) circle (1.8pt) node[below=3pt] {$A$};
+  \fill (1.55,0) circle (1.8pt);
+  \fill (2.05,0) circle (1.8pt);
+  \fill (2.55,0) circle (1.8pt) node[below=3pt] {$B$};
+  \fill (3.3,0) circle (1.8pt) node[above right=2pt] {$D$};
+
+  \node at (0.7,1.4) {II};
+  \node at (2.15,1.4) {I};
+  \node at (2.65,1.05) {$ad$};
+  \node at (5.3,1.05) {$bd$};
+\end{tikzpicture}

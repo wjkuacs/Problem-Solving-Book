@@ -1,0 +1,27 @@
+% 1-例9(a): 两块接地的无限大平行导体板间的 +Q 和 -Q
+\begin{tikzpicture}[scale=1.0]
+  % Left grounded plate
+  \draw[thick, fill=gray!15] (-0.08, -1.8) rectangle (0, 1.8);
+  \draw (-0.08, -1.5) to[out=180, in=90] (-0.35, -1.8);
+  \draw (-0.55, -1.8) -- (-0.15, -1.8);
+  \draw (-0.48, -1.92) -- (-0.22, -1.92);
+  \draw (-0.40, -2.04) -- (-0.30, -2.04);
+
+  % Right grounded plate
+  \draw[thick, fill=gray!15] (3.2, -1.8) rectangle (3.28, 1.8);
+  \draw (3.28, -1.5) to[out=0, in=90] (3.55, -1.8);
+  \draw (3.35, -1.8) -- (3.75, -1.8);
+  \draw (3.42, -1.92) -- (3.68, -1.92);
+  \draw (3.50, -2.04) -- (3.60, -2.04);
+
+  % Point charges +Q and -Q
+  \fill (0.8, 0.2) circle (2pt) node[above=4pt] {$+Q$};
+  \draw[thick, fill=white] (2.4, 0.2) circle (2.2pt) node[above=4pt] {$-Q$};
+
+  % Dimension ticks and arrows
+  \draw[thin] (0.8, -1.25) -- (0.8, -1.65);
+  \draw[thin] (2.4, -1.25) -- (2.4, -1.65);
+  \draw[<->, >=Latex, thin] (0, -1.45) -- (0.8, -1.45) node[midway, below=2pt] {$d$};
+  \draw[<->, >=Latex, thin] (0.8, -1.45) -- (2.4, -1.45) node[midway, below=2pt] {$2d$};
+  \draw[<->, >=Latex, thin] (2.4, -1.45) -- (3.2, -1.45) node[midway, below=2pt] {$d$};
+\end{tikzpicture}

@@ -1,0 +1,25 @@
+% Figure 2-h53
+\begin{tikzpicture}[scale=0.95]
+  % Main horizontal line A to B with 3 capacitors C0
+  \node[dot_node] (A) at (0, 1.0) {}; \node[left=2pt] at (A) {$A$};
+  \node[dot_node] (B) at (4.4, 1.0) {}; \node[right=2pt] at (B) {$B$};
+  \draw[thick] (A) -- (4.4, 1.0);
+  \foreach \x in {1.05, 2.2, 3.35} {
+    \fill[white] (\x-0.1, 0.75) rectangle (\x+0.1, 1.25);
+    \draw[thick] (\x-0.1, 0.75) -- (\x-0.1, 1.25);
+    \draw[thick] (\x+0.1, 0.75) -- (\x+0.1, 1.25);
+    \node[above=2pt] at (\x, 1.25) {$C_0$};
+  }
+  % Upper bypass C0
+  \draw[thick] (1.6, 1.0) -- (1.6, 2.1) -- (3.9, 2.1) -- (3.9, 1.0);
+  \fill[white] (2.65, 1.85) rectangle (2.85, 2.35);
+  \draw[thick] (2.65, 1.85) -- (2.65, 2.35);
+  \draw[thick] (2.85, 1.85) -- (2.85, 2.35);
+  \node[above=2pt] at (2.75, 2.35) {$C_0$};
+  % Lower bypass C0
+  \draw[thick] (0.5, 1.0) -- (0.5, -0.1) -- (2.8, -0.1) -- (2.8, 1.0);
+  \fill[white] (1.55, -0.35) rectangle (1.75, 0.15);
+  \draw[thick] (1.55, -0.35) -- (1.55, 0.15);
+  \draw[thick] (1.75, -0.35) -- (1.75, 0.15);
+  \node[above=2pt] at (1.65, 0.15) {$C_0$};
+\end{tikzpicture}

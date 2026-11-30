@@ -1,0 +1,76 @@
+% ch4_p38_1: Toroidal transformer with resistive ring and AC ammeter G
+\begin{tikzpicture}[scale=0.9]
+  % Subfigure (a)
+  \begin{scope}[shift={(0,0)}]
+    \draw[thick] (0,0) circle (1.1);
+    \draw[thick] (0,0) circle (0.72);
+
+    % Primary coil on left
+    \draw[thick] (-1.9, 0.55) -- (-0.95, 0.55);
+    \draw[thick] (-1.9, -0.55) -- (-0.95, -0.55);
+    \draw[thick] (-1.9, 0.55) -- (-1.9, -0.55);
+    \draw[thick, fill=white] (-1.9, 0) circle (0.24);
+    \draw[thick] (-2.02, 0) sin (-1.96, 0.07) cos (-1.9, 0) sin (-1.84, -0.07) cos (-1.78, 0);
+    \node[above=2pt] at (-1.9, 0.25) {$\mathcal{E}$};
+    \foreach \y in {-0.3, 0.1} {
+      \draw[thick] (-0.72, \y+0.2) .. controls (-1.0, \y+0.15) and (-1.2, \y-0.05) .. (-1.08, \y-0.1);
+    }
+
+    % Secondary resistive ring with a, b, c
+    \coordinate (a) at (0, 0);
+    \coordinate (b) at (1.1, 0);
+    \coordinate (c) at (0.85, -0.45);
+    \draw[thick] (0,0) .. controls (0.5, 0.5) and (1.4, 0.25) .. (1.4, -0.15) .. controls (1.4, -0.55) and (0.5, -0.5) .. (0,0);
+    \node[dot_node, label=left:$a$] at (a) {};
+    \node[dot_node] at (b) {}; \node[above right=1pt] at (b) {$b$};
+    \node[dot_node, label=left:$c$] at (c) {};
+
+    % Currents I1, I2
+    \draw[current] (1.35, -0.05) -- (1.38, -0.22) node[right=1pt, black] {$I_1$};
+    \draw[current] (0.5, -0.34) -- (0.35, -0.28) node[below=1pt, black] {$I_2$};
+
+    % Ammeter G connecting a and c at bottom
+    \draw[thick] (a) .. controls (0.1, -0.9) and (0.4, -1.55) .. (0.8, -1.55) .. controls (1.3, -1.55) and (1.5, -0.9) .. (c);
+    \node[draw, circle, thick, fill=white, inner sep=1.2pt] at (0.85, -1.55) {$\mathrm{G}$};
+    \draw[current] (1.38, -1.1) -- (1.32, -1.25) node[right=1pt, black] {$I_{\mathrm{G}}$};
+
+    \node at (0, -2.1) {(a)};
+  \end{scope}
+
+  % Subfigure (b)
+  \begin{scope}[shift={(5.0,0)}]
+    \draw[thick] (0,0) circle (1.1);
+    \draw[thick] (0,0) circle (0.72);
+
+    % Primary coil on left
+    \draw[thick] (-1.9, 0.55) -- (-0.95, 0.55);
+    \draw[thick] (-1.9, -0.55) -- (-0.95, -0.55);
+    \draw[thick] (-1.9, 0.55) -- (-1.9, -0.55);
+    \draw[thick, fill=white] (-1.9, 0) circle (0.24);
+    \draw[thick] (-2.02, 0) sin (-1.96, 0.07) cos (-1.9, 0) sin (-1.84, -0.07) cos (-1.78, 0);
+    \node[above=2pt] at (-1.9, 0.25) {$\mathcal{E}$};
+    \foreach \y in {-0.3, 0.1} {
+      \draw[thick] (-0.72, \y+0.2) .. controls (-1.0, \y+0.15) and (-1.2, \y-0.05) .. (-1.08, \y-0.1);
+    }
+
+    % Secondary resistive ring with a, b, c
+    \coordinate (a) at (0, 0);
+    \coordinate (b) at (1.1, 0);
+    \coordinate (c) at (0.85, -0.45);
+    \draw[thick] (0,0) .. controls (0.5, 0.5) and (1.4, 0.25) .. (1.4, -0.15) .. controls (1.4, -0.55) and (0.5, -0.5) .. (0,0);
+    \node[dot_node, label=left:$a$] at (a) {};
+    \node[dot_node] at (b) {}; \node[above right=1pt] at (b) {$b$};
+    \node[dot_node, label=left:$c$] at (c) {};
+
+    % Currents I1, I2
+    \draw[current] (1.35, -0.05) -- (1.38, -0.22) node[right=1pt, black] {$I_1$};
+    \draw[current] (0.5, -0.34) -- (0.35, -0.28) node[below=1pt, black] {$I_2$};
+
+    % Ammeter G connecting a and c via top-right
+    \draw[thick] (a) .. controls (0.2, 0.8) and (1.0, 1.35) .. (1.45, 1.2) .. controls (1.85, 1.0) and (1.9, -0.5) .. (c);
+    \node[draw, circle, thick, fill=white, inner sep=1.2pt] at (1.45, 1.2) {$\mathrm{G}$};
+    \draw[current] (1.82, 0.3) -- (1.82, 0.1) node[right=1pt, black] {$I_{\mathrm{G}}$};
+
+    \node at (0, -2.1) {(b)};
+  \end{scope}
+\end{tikzpicture}

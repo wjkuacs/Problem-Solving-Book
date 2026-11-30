@@ -1,0 +1,37 @@
+% fig_p19_1.tex
+\begin{tikzpicture}[scale=1.0]
+  % Axes
+  \draw[axis] (0,-2.0) -- (0,1.6) node[right] {$I/nev$};
+  \draw[axis] (-0.2,0) -- (5.2,0) node[above left] {$x/\mathrm{s}$};
+
+  \node[below left=1pt] at (0,0) {$O$};
+
+  % y-ticks
+  \foreach \y/\lbl in {1.4/4, 0.7/2, -0.7/-2, -1.4/-4} {
+    \draw (0,\y) -- (-0.08,\y) node[left] {$\lbl$};
+  }
+
+  % x-ticks (scale: 1 unit = 1.15 cm)
+  \def\sx{1.15}
+  \foreach \x in {1,2,3,4} {
+    \draw (\x*\sx, 0) -- (\x*\sx, -0.07);
+    \node[below=1pt, font=\footnotesize] at (\x*\sx, 0) {$\x$};
+  }
+
+  % Special x labels
+  \draw[dashed] (0.83*\sx, 0.08) -- (0.83*\sx, -0.7);
+  \node[above=2pt] at (0.75*\sx, 0.02) {$0.83$};
+  \draw[dashed] (1.17*\sx, 0.08) -- (1.17*\sx, -0.7);
+  \node[above=2pt] at (1.35*\sx, 0.02) {$1.17$};
+  \draw[dashed] (2.83*\sx, 0.08) -- (2.83*\sx, -0.7);
+  \node[above=2pt] at (2.83*\sx, 0.02) {$2.83$};
+
+  % Curves
+  % I = -1 from x=0 to x=2
+  \draw[thick] (0, -0.35) -- (2*\sx, -0.35);
+  % I = -2 segments
+  \draw[dashed] (0, -0.7) -- (0.83*\sx, -0.7);
+  \draw[thick] (0.83*\sx, -0.7) -- (1.17*\sx, -0.7);
+  \draw[dashed] (1.17*\sx, -0.7) -- (2.83*\sx, -0.7);
+  \draw[thick] (2.83*\sx, -0.7) -- (4.15*\sx, -0.7);
+\end{tikzpicture}

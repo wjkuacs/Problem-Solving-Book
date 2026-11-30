@@ -1,0 +1,33 @@
+% 4-习25
+\begin{tikzpicture}[scale=1.0]
+  % Circle of radius a=1.5
+  \def\R{1.5}
+  \draw[thick] (0,0) circle (\R);
+
+  % Inscribed equilateral triangle ABC
+  \coordinate (A) at (90:\R);
+  \coordinate (B) at (-30:\R);
+  \coordinate (C) at (210:\R);
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+
+  \node[above] at (A) {$A$};
+  \node[below right] at (B) {$B$};
+  \node[below left] at (C) {$C$};
+
+  % Center O
+  \node[dot_node] at (0,0) {};
+  \node[below left] at (0,0) {$O$};
+
+  % Resistances
+  \node[above left] at (130:\R) {$r_1$};
+  \node[above right] at (50:\R) {$r_1$};
+  \node[below] at (-90:\R) {$r_1$};
+  \node[left] at (-0.15,0.35) {$r_2$};
+  \node[right] at (0.15,0.35) {$r_2$};
+  \node[below] at (0,-0.8) {$2r_2$};
+
+  % Magnetic field crosses
+  \foreach \x/\y in {-0.85/0.85, 0.85/0.85, -1.15/0.25, 1.15/0.25, 0/0.4, -0.75/-0.45, 0/-0.45, 0.75/-0.45, -0.45/-1.1, 0.45/-1.1} {
+    \node[teal!75!black, scale=0.85] at (\x,\y) {$\times$};
+  }
+\end{tikzpicture}

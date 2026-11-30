@@ -1,0 +1,45 @@
+% fig_p73_1.tex
+\begin{tikzpicture}[scale=1.0]
+  % Container
+  \draw[thick] (-0.1,2.6) -- (0,2.5) -- (0,0) -- (3.8,0) -- (3.8,2.5) -- (3.9,2.6);
+
+  % Liquid level outside
+  \draw[thick] (0,0.95) -- (1.35,0.95);
+  \draw[thick] (2.45,0.95) -- (3.8,0.95);
+  % Liquid level inside
+  \draw[thick] (1.47,2.05) -- (2.33,2.05);
+
+  % Dashed liquid ripples
+  \foreach \y in {0.2, 0.45, 0.7} {
+    \draw[dashed] (0.2,\y) -- (1.2,\y);
+    \draw[dashed] (2.6,\y) -- (3.6,\y);
+  }
+  \foreach \y in {1.15, 1.4, 1.65, 1.85} {
+    \draw[dashed] (1.55,\y) -- (2.25,\y);
+  }
+
+  % Capacitor plates
+  \draw[thick, fill=white] (1.35,0.5) rectangle (1.47,2.55);
+  \draw[thick, fill=white] (2.33,0.5) rectangle (2.45,2.55);
+
+  % Top battery U
+  \draw[thick] (1.35,2.35) -- (0.95,2.35) -- (0.95,3.25) -- (1.82,3.25);
+  \draw[very thick] (1.82,3.1) -- (1.82,3.4);
+  \draw[thick] (1.98,2.95) -- (1.98,3.55);
+  \node[above=2pt] at (1.9,3.55) {$U$};
+  \draw[thick] (1.98,3.25) -- (2.85,3.25) -- (2.85,2.35) -- (2.45,2.35);
+
+  % Dimensions d, b2, h, b1
+  \draw (1.47,2.58) -- (1.47,2.92);
+  \draw (2.33,2.58) -- (2.33,2.92);
+  \draw[<->, >=Latex] (1.47,2.8) -- (2.33,2.8) node[midway, fill=white, inner sep=1pt] {$d$};
+
+  \draw (2.55,2.55) -- (3.6,2.55);
+  \draw (2.45,2.05) -- (3.6,2.05);
+  \draw (2.45,0.95) -- (2.95,0.95);
+  \draw (2.55,0.5) -- (3.6,0.5);
+
+  \draw[<->, >=Latex] (3.1,2.05) -- (3.1,2.55) node[midway, fill=white, inner sep=1pt] {$b_2$};
+  \draw[<->, >=Latex] (2.75,0.95) -- (2.75,2.05) node[midway, fill=white, inner sep=1pt] {$h$};
+  \draw[<->, >=Latex] (3.45,0.5) -- (3.45,2.05) node[midway, right=2pt] {$b_1$};
+\end{tikzpicture}

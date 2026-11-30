@@ -1,0 +1,31 @@
+% 4-习8
+\begin{tikzpicture}[scale=0.95]
+  % Helper macro for wheel at (cx, 0)
+  \foreach \cx/\ang/\lbl in {0/20/1, 4.0/-15/2} {
+    \begin{scope}[shift={(\cx,0)}]
+      \draw[thick] (0,0) circle (1.2);
+      \draw[thick] (0,0) circle (1.08);
+      \foreach \a in {0,90,180,270} {
+        \draw[thick, rotate=\ang+\a] (-0.05,0.18) -- (-0.05,1.08);
+        \draw[thick, rotate=\ang+\a] (0.05,0.18) -- (0.05,1.08);
+      }
+      \draw[thick, fill=white] (0,0) circle (0.18);
+      \node at (0,-0.65) {$\lbl$};
+    \end{scope}
+  }
+
+  % Brushes and connecting wires
+  \draw[thick] (-0.1,1.35) .. controls (-0.05,1.2) and (0.05,1.2) .. (0.1,1.35) -- (3.9,1.35) .. controls (3.95,1.2) and (4.05,1.2) .. (4.1,1.35);
+  \draw[thick] (0,0) -- (0.15,0.28) -- (3.85,0.28) -- (4.0,0);
+
+  % Brake A on right of wheel 2
+  \draw[thick, fill=gray!25] (5.15,-0.7) .. controls (5.25,-0.3) and (5.25,0.3) .. (5.15,0.7) -- (5.55,1.0) -- (5.4,0) -- (5.55,-1.0) -- cycle;
+  \foreach \y in {-0.6,-0.45,...,0.6} {
+    \draw (5.22,\y) -- (5.42,\y);
+  }
+  \node[above] at (5.55,1.02) {$A$};
+
+  % Magnetic field B
+  \node[teal!75!black] at (1.7,1.1) {$\times$};
+  \node[teal!75!black] at (2.0,0.65) {$\pmb{B}$};
+\end{tikzpicture}

@@ -1,0 +1,35 @@
+% ch4_p33_1: Capacitor C discharging into two parallel inductors L1 and L2
+\begin{tikzpicture}[scale=0.95]
+  % Left branch: switch K and capacitor C
+  \draw[thick] (0, 2.4) -- (0, 1.95);
+  \draw[thick] (0, 1.4) -- (0.2, 1.93);
+  \fill (0, 1.95) circle (1.3pt);
+  \fill (0, 1.4) circle (1.3pt);
+  \node[right=3pt] at (0.05, 1.7) {$K$};
+
+  \draw[thick] (0, 1.4) -- (0, 0.85);
+  \draw[thick] (-0.28, 0.85) -- (0.28, 0.85);
+  \draw[thick] (-0.28, 0.7) -- (0.28, 0.7);
+  \node[above right=2pt] at (0.1, 0.85) {$C$};
+  \draw[thick] (0, 0.7) -- (0, 0);
+
+  % Top and bottom rails to parallel inductors
+  \draw[thick] (0, 2.4) -- (1.75, 2.4) -- (1.75, 2.0);
+  \draw[thick] (0, 0) -- (1.75, 0) -- (1.75, 0.4);
+  \draw[thick] (1.25, 2.0) -- (2.25, 2.0);
+  \draw[thick] (1.25, 0.4) -- (2.25, 0.4);
+
+  % Inductor L1
+  \draw[thick] (1.25, 2.0) -- (1.25, 1.75);
+  \draw[thick, inductor_coil] (1.25, 1.75) -- (1.25, 0.65);
+  \draw[thick] (1.42, 1.75) -- (1.42, 0.65);
+  \node[right=3pt] at (1.42, 1.2) {$L_1$};
+  \draw[thick] (1.25, 0.65) -- (1.25, 0.4);
+
+  % Inductor L2
+  \draw[thick] (2.25, 2.0) -- (2.25, 1.75);
+  \draw[thick, inductor_coil] (2.25, 1.75) -- (2.25, 0.65);
+  \draw[thick] (2.42, 1.75) -- (2.42, 0.65);
+  \node[right=3pt] at (2.42, 1.2) {$L_2$};
+  \draw[thick] (2.25, 0.65) -- (2.25, 0.4);
+\end{tikzpicture}

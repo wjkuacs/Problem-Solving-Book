@@ -1,0 +1,29 @@
+% ch3_p39_1
+\begin{tikzpicture}[scale=1.0]
+  % Axes
+  \draw[axis] (-3.0, 0) -- (3.0, 0) node[right] {$z$};
+  \draw[axis] (0, -1.5) -- (0, 1.7) node[left] {$P$};
+  \node[below] at (0, -1.5) {$P$};
+  \node[below left] at (0, 0) {$O$};
+
+  % Magnetic mirror field lines (symmetric about z and P-P)
+  \foreach \y/\ym in {0.22/0.35, 0.42/0.65, 0.62/0.95} {
+    \draw[thick, decoration={markings, mark=at position 0.25 with {\arrow{Latex}}}, postaction={decorate}]
+      (-2.2, \y) .. controls (-1.0, \ym) and (1.0, \ym) .. (2.2, \y);
+    \draw[thick, decoration={markings, mark=at position 0.25 with {\arrow{Latex}}}, postaction={decorate}]
+      (-2.2, -\y) .. controls (-1.0, -\ym) and (1.0, -\ym) .. (2.2, -\y);
+  }
+  \node[above] at (-2.2, 0.72) {$M$};
+  \node[above] at (2.2, 0.72) {$M$};
+
+  % Velocity v0 at angle alpha0
+  \draw[->, thick] (0, 0) -- (22:1.05) node[midway, above left=-1pt] {$v_0$};
+  \draw (0.55, 0) arc[start angle=0, end angle=22, radius=0.55];
+  \node[right] at (11:0.58) {$\alpha_0$};
+
+  % Force components f, f_perp, f_parallel
+  \coordinate (F) at (1.5, 0.78);
+  \draw[->, thick] (F) -- ++(180:0.45) node[above] {$f_{\parallel}$};
+  \draw[->, thick] (F) -- ++(-90:1.65) node[below] {$f_{\perp}$};
+  \draw[->, thick] (F) -- ++(-105:1.72) node[below] {$f$};
+\end{tikzpicture}

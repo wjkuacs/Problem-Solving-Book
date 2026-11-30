@@ -1,0 +1,30 @@
+% 1-例13(a): 含偏心空腔的导体球与内外点电荷
+\begin{tikzpicture}[scale=1.0]
+  % Conductor sphere O1, radius R1=1.75
+  \draw[thick, fill=gray!12] (0, 0) circle (1.75);
+  % Eccentric cavity O2 at (-0.45, 0.15), radius R2=0.78
+  \draw[thick, fill=white] (-0.45, 0.15) circle (0.78);
+
+  % Centers O1 and O2
+  \fill (0, 0) circle (1.6pt) node[below=2pt] {$O_1$};
+  \fill (-0.45, 0.15) circle (1.6pt) node[below left=1pt] {$O_2$};
+
+  % Radius R1 and R2
+  \draw[->, >=Latex, thin] (0, 0) -- (70:1.75) node[pos=0.65, right=2pt] {$R_1$};
+  \draw[->, >=Latex, thin] (-0.45, 0.15) -- ++(138:0.78) node[pos=0.58, above right=-1pt] {$R_2$};
+
+  % Outside charge Q1 at distance d from O1
+  \draw[dashed, thin] (0, 0) -- (3.1, 0);
+  \fill (3.1, 0) circle (2pt) node[above=3pt] {$Q_1$};
+  \draw[thin] (0, -1.9) -- (0, -2.25);
+  \draw[thin] (3.1, -0.2) -- (3.1, -2.25);
+  \draw[<->, >=Latex, thin] (0, -2.1) -- (3.1, -2.1) node[midway, fill=white, inner sep=2pt] {$d$};
+
+  % Inside charge Q2 at distance r from O2, angle alpha
+  \draw[dashed, thin] (-0.45, 0.15) -- (0.2, 0.15);
+  \coordinate (Q2) at ($(-0.45, 0.15) + (28:0.50)$);
+  \draw[thin] (-0.45, 0.15) -- (Q2) node[midway, above left=-1pt] {$r$};
+  \fill (Q2) circle (2pt) node[right=2pt] {$Q_2$};
+  \draw[thin] (-0.45, 0.15) ++(0:0.25) arc (0:28:0.25);
+  \node[font=\footnotesize] at ($(-0.45, 0.15) + (14:0.38)$) {$\alpha$};
+\end{tikzpicture}

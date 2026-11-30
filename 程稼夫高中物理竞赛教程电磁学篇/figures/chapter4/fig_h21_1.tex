@@ -1,0 +1,23 @@
+% 4-习21
+\begin{tikzpicture}[scale=1.0]
+  % Outer circle adbc of radius 1.4
+  \def\R{1.4}
+  \draw[thick] (0,0) circle (\R);
+  \draw[thick] (0,\R) -- (0,-\R);
+  \node[above left] at (0,\R) {$a$};
+  \node[below left] at (0,-\R) {$b$};
+  \node[left] at (-\R,0) {$c$};
+  \node[right] at (\R,0) {$d$};
+
+  % Inner dashed circle tangent at c and ab
+  \draw[thick, dashed] (-0.7,0) circle (0.7);
+  \foreach \x/\y in {-0.95/0.25, -0.45/0.25, -0.95/-0.25, -0.45/-0.25} {
+    \node[teal!75!black] at (\x,\y) {$\times$};
+  }
+
+  % Galvanometer G connected to a and b
+  \draw (0,\R) .. controls (0.6,2.0) and (1.5,2.0) .. (1.85,1.65);
+  \draw[thick] (2.1,1.5) circle (0.28);
+  \node at (2.1,1.5) {$\mathrm{G}$};
+  \draw (2.38,1.5) .. controls (3.3,1.5) and (3.3,-1.2) .. (0,-\R);
+\end{tikzpicture}

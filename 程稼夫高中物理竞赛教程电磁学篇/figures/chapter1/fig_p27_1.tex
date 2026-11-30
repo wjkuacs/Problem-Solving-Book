@@ -1,0 +1,42 @@
+% fig_p27_1.tex
+\begin{tikzpicture}[scale=1.0]
+  % Electron beam axis
+  \draw[->, >=Latex, thick] (-0.8,1.5) -- (-0.2,1.5);
+  \node[above] at (-0.5,1.5) {$v_0$};
+  \draw[dashed, thick] (-0.2,1.5) -- (4.8,1.5);
+  \draw[->, >=Latex, thick] (4.8,1.5) -- (5.3,1.5);
+
+  % Input cavity plates (x=0 and x=0.6)
+  \draw[thick] (0,1.6) -- (0,2.2);
+  \draw[thick] (0,1.4) -- (0,0.4) -- (-0.3,0.4) -- (-0.3,-0.3) -- (2.5,-0.3);
+  \draw[thick] (0.6,1.6) -- (0.6,2.2);
+  \draw[thick] (0.6,1.4) -- (0.6,0.7) -- (2.5,0.7);
+
+  % Output cavity plates (x=4.0 and x=4.6)
+  \draw[thick] (4.0,1.6) -- (4.0,2.2);
+  \draw[thick] (4.0,1.4) -- (4.0,-0.3) -- (3.1,-0.3);
+  \draw[thick] (4.6,1.6) -- (4.6,2.2);
+  \draw[thick] (4.6,1.4) -- (4.6,0.7) -- (3.1,0.7);
+
+  % AC source
+  \draw (1.2,0.7) -- (1.2,0.4);
+  \draw (1.2,0.2) circle (0.22);
+  \draw (1.07,0.2) sin (1.135,0.27) cos (1.2,0.2) sin (1.265,0.13) cos (1.33,0.2);
+  \draw (1.2,-0.02) -- (1.2,-0.3);
+
+  % Phase shifter box
+  \draw[thick] (2.5,-0.45) rectangle (3.1,0.85);
+  \node[align=center, font=\small] at (2.8,0.2) {相\\移\\器};
+
+  % Dimensions a, b, a
+  \draw[<->, >=Latex] (0,2.05) -- (0.6,2.05) node[midway, above] {$a$};
+  \draw[<->, >=Latex] (0.6,2.05) -- (4.0,2.05) node[midway, above] {$b$};
+  \draw[<->, >=Latex] (4.0,2.05) -- (4.6,2.05) node[midway, above] {$a$};
+
+  % Cavity labels with pointers
+  \draw[->, >=Latex, thin] (-0.55,1.1) -- (-0.25,1.1) -- (-0.15,1.22) -- (0.3,1.35);
+  \node[align=center, font=\small] at (-0.75,0.9) {输\\入\\腔};
+
+  \draw[->, >=Latex, thin] (4.95,1.15) -- (4.7,1.15) -- (4.6,1.25) -- (4.3,1.32);
+  \node[align=center, font=\small] at (5.15,0.9) {输\\出\\腔};
+\end{tikzpicture}

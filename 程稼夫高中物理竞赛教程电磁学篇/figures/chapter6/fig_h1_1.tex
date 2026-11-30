@@ -1,0 +1,33 @@
+% ch6_h1_1: LC circuit with battery E, resistor R, switch K
+\begin{tikzpicture}[scale=1.0, thick]
+  % Top rail: battery E and resistor R
+  \draw (0,0) -- (0,2.2) -- (0.7,2.2);
+  \draw (0.7,1.9) -- (0.7,2.5);
+  \draw (0.88,2.05) -- (0.88,2.35);
+  \node[above=2pt] at (0.79,2.45) {$\mathcal{E}$};
+  \draw (0.88,2.2) -- (1.6,2.2);
+  \draw (1.6,2.08) rectangle (2.35,2.32);
+  \node[above=2pt] at (1.98,2.32) {$R$};
+  \draw (2.35,2.2) -- (2.9,2.2) -- (2.9,1.85);
+
+  % Switch K on right vertical rail
+  \fill (2.9,1.85) circle (1.5pt);
+  \fill (2.9,1.35) circle (1.5pt);
+  \draw (2.9,1.35) -- (3.12,1.95);
+  \node[right=4pt] at (3.05,1.6) {$K$};
+  \draw (2.9,1.35) -- (2.9,0);
+
+  % Middle branch: capacitor C
+  \draw (0,1.1) -- (1.35,1.1);
+  \draw (1.35,0.8) -- (1.35,1.4);
+  \draw (1.55,0.8) -- (1.55,1.4);
+  \node[above left=1pt] at (1.35,1.25) {$C$};
+  \draw (1.55,1.1) -- (2.9,1.1);
+
+  % Bottom branch: inductor L with iron core
+  \draw (0,0) -- (0.9,0);
+  \draw[inductor_coil] (0.9,0) -- (2.1,0);
+  \draw (0.9,0.22) -- (2.1,0.22);
+  \node[below=4pt] at (1.5,-0.05) {$L$};
+  \draw (2.1,0) -- (2.9,0);
+\end{tikzpicture}

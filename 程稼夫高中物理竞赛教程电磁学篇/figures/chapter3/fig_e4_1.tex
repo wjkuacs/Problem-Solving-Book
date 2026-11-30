@@ -1,0 +1,36 @@
+% ch3_e4_1
+\begin{tikzpicture}[scale=0.95]
+  % Magnetic field crosses
+  \foreach \x in {-1.8, -0.1, 1.6} {
+    \foreach \y in {-1.8, -0.2, 1.5} {
+      \node at (\x, \y) {$\times$};
+    }
+  }
+  \node[right] at (1.55, 1.15) {$\boldsymbol{B}$};
+
+  % Gravity g
+  \draw[->, thick] (-2.0, 0.7) -- (-2.0, -0.6) node[below] {$\boldsymbol{g}$};
+
+  % Circle
+  \def\R{1.25}
+  \coordinate (O) at (0, 0);
+  \draw[thick] (O) circle[radius=\R];
+  \draw[dashed, thick] (0, \R) -- (0, -\R);
+
+  % Points A, O, B
+  \node[dot_node] at (0, \R) {};
+  \node[below left] at (0, \R-0.02) {$A$};
+  \node[above right] at (0, \R) {$m,q$};
+  \node[dot_node] at (O) {};
+  \node[right] at (0.05, 0) {$O$};
+  \node[dot_node] at (0, -\R) {};
+  \node[above left] at (0, -\R+0.02) {$B$};
+
+  % Velocity v0 at A
+  \draw[->, thick] (0, \R) -- (-0.95, \R) node[above] {$v_0$};
+
+  % Radius R at angle theta
+  \draw[thick] (O) -- (215:\R) node[midway, above left] {$R$};
+  \draw (0, -0.45) arc[start angle=-90, end angle=-145, radius=0.45];
+  \node at (-0.28, -0.62) {$\theta$};
+\end{tikzpicture}
