@@ -1,0 +1,422 @@
+\bookchapter{11}{第33届国际物理奥林匹克竞赛}
+
+\begin{problem}{33-1}
+
+穿地雷达
+
+穿地雷达(GPR)通过向地下发射电磁波并接收地下物体反射回来的电磁波来探测和定位近地表面处的物体.天线和探测器直接放在地面上,并放在同一位置.
+
+角频率为 $\displaystyle \omega$ ，沿 $\displaystyle z$ 方向传播的线偏振平面电磁波的电场由下式表示
+
+
+\[
+E = E _ {0} \mathrm{e} ^ {- \alpha z} \cos (\omega t - \beta z)
+\]
+
+
+其中 $\displaystyle E_0$ 为常数. $\displaystyle \alpha$ 为衰减常数， $\displaystyle \beta$ 为波数，分别由下式表示
+
+
+\[
+\alpha = \omega \left\{\frac {\mu \varepsilon}{2} \left[ \left(1 + \frac {\sigma^ {2}}{\varepsilon^ {2} \omega^ {2}}\right) ^ {1 / 2} - 1 \right] \right\} ^ {1 / 2}
+\]
+
+
+
+\[
+\beta = \omega \left\{\frac {\mu \varepsilon}{2} \left[ \left(1 + \frac {\sigma^ {2}}{\varepsilon^ {2} \omega^ {2}}\right) ^ {1 / 2} + 1 \right] \right\} ^ {1 / 2}
+\]
+
+
+其中 $\displaystyle \mu$ 、 $\displaystyle \varepsilon$ 和 $\displaystyle \sigma$ 分别为磁导率、介电常量和电导率.
+
+当到达物体时的雷达信号振幅下降为初始值的 $\displaystyle 1 / \mathrm{e}(\approx 37\%)$ 时，将无法被探测到.常用频率在 $\displaystyle (10\mathrm{MHz}\sim 1000\mathrm{MHz})$ 之间的电磁波进行探测，以便调节探测范围和分辨率
+
+GPR 的性能取决于它的分辨率. 分辨率由两个相邻的被测反射体的最小间距决定, 最小间距对应于两个反射波在探测器处的最小相位差为 $\displaystyle 180^{\circ}$ .
+
+[问题]
+
+(已知: $\displaystyle \mu = 4\pi \times 10^{-7}$ H/m, $\displaystyle \varepsilon_{0} = 8.85 \times 10^{-12}$ F/m)
+
+(1) 假定大地为非磁性物质 $\displaystyle (\mu = \mu_{0})$ ，并满足条件 $\displaystyle \left(\frac{\sigma}{\omega\varepsilon}\right)^{2} \ll 1$ ，利用方程(1)和(2)导出传播速率 v 的表达式(用 $\displaystyle \mu$ 和 $\displaystyle \varepsilon$ 表示).(1.0 分)
+
+(2) 确定地下被探测物体的最大深度, 设大地的电导率为 $\displaystyle 1.0 \, mS/m$ , 介电常量为 $\displaystyle 9 \varepsilon_{0}$ , 并满足条件 $\displaystyle \left(\frac{\sigma}{\omega \varepsilon}\right)^{2} \ll 1$ . (2.0 分)
+
+(1 S = $\displaystyle \Omega^{-1}$ , $\displaystyle \mu = \mu_{0}$ ) 
+
+(3) 考虑两根水平方向平行埋在地下的导电杆, 两杆深 $\displaystyle 4 \mathrm{~m}$ , 已知大地的电导率为 $\displaystyle 1.0 \mathrm{~mS} / \mathrm{m}$ , 介电常量为 $\displaystyle 9 \varepsilon_0$ , 假设 GPR 就在其中一根导电杆的所在位置的上方进行测量, 并假设探测器为点状. 试确定使横向分辨率达 $\displaystyle 50 \mathrm{~cm}$ 所需要的最低频率. (3.5 分)
+
+
+
+\questionfigure{figures/chapter11/fig_33_1_1.tex}
+
+
+
+
+(4) 为确定埋在与上问 2 中同样条件的地层中的导体杆的深度 $\displaystyle d$ , 考虑沿垂直于导体杆方向进行的测量. 测量结果可用图 1 表示为电磁波传播时间 $\displaystyle t$ 和探测位置 $\displaystyle x$ 的关系. 取 $\displaystyle t_{\min} = 100 \mathrm{~ns}$ . 试
+
+传播时间 $\displaystyle t$ 和探测位置 $\displaystyle x$ 的关系图. $\displaystyle t_{\mathrm{min}} = 100~\mathrm{ns}$ 
+
+导出 t 与 x 的函数关系, 并确定 d. (3.5 分)
+
+\end{problem}
+
+\begin{problem}{33-2}
+
+感知电信号
+
+某些海洋动物能探测到离它一定距离的其他动物,因为这些动物呼吸或包括肌肉收缩在内的其他过程会产生电流.某些食肉动物(捕食者)利用这种电信号确定猎物的位置(即使猎物埋在海底沙中也行).
+
+猎物的发电机制和捕食者的探测机制可以用图1的模型表示. 猎物体内的电流在分别带有正负电位的两球体之间流动, 假设两球体距离为 $\displaystyle l_{s}$ , 每个球的半径为 $\displaystyle r_{s}, r_{s}$ 远小于 $\displaystyle l_{s}$ , 海水电阻率为 $\displaystyle \rho$ .
+
+假设猎物身体的电阻率和它周围的海水一样，因而图中猎物身体的边界可以忽略.
+
+
+
+\questionfigure{figures/chapter11/fig_33_2_1.tex}
+
+
+
+
+
+
+\questionfigure{figures/chapter11/fig_33_2_2.tex}
+
+
+
+
+
+描述捕食者探测来自猎物电信号的模型
+
+
+
+
+\questionfigure{figures/chapter11/fig_33_2_3.tex}
+
+
+
+
+
+包括捕食者、猎物和周围海水在内的等效闭合回路
+
+
+为了描述捕食者对猎物产生的电信号的探测过程,探测器可以类似地简化为捕食者身上的两个球,并和周围的海水相接触,和猎物的一对电极相平行,两球相距 $\displaystyle l_{d}$ ,每个球体的半径为 $\displaystyle r_{d},r_{d}$ 远小于 $\displaystyle l_{d}$ .在所考察的情形,探测器中心在信号源正上方y处,两个球的连线和电场相平行,如图1所示.源和探测器中两球的距离 $\displaystyle l_{s}$ 和 $\displaystyle l_{d}$ 都远小于y.假定电场强度在连接探测器两球的连线上为常数,因此探测器与猎物、周围的海水以及捕食者连成一个闭合回路,如图2所示.图中的V是由猎物感应产生的电场在探测器两个球间造成的电位差(由于捕食者的生物效应,这里的V等效于电动势——译者注), $\displaystyle R_{m}$ 是半径为 $\displaystyle r_{d}$ 的两个球被周围海水包围时所产生的电阻(内阻).另外, $\displaystyle V_{d}$ 和 $\displaystyle R_{d}$ 分别是捕食者体内两探测球之间的电位差和电阻.
+
+[问题]
+
+(1) 确定放在无限大导电媒质中的点电流源 $\displaystyle I_{s}$ 产生的离点电流源 r 处的电流密度矢量 j (通过单位面积的电流). (1.5 分)
+
+(2) 基于定律 $\displaystyle E = \rho j$ ，确定探测器两球连线中点 P 的场强 $\displaystyle E_{P}$ ，设猎物体内两球间的电流为 $\displaystyle I_{s}$ .
+(2.0 分)
+
+(3) 确定猎物体内两源球间的电位差 $\displaystyle V_{s}(1.5 \text{ \text{分}})$ ，确定两源球间的电阻 $\displaystyle R_{s}(0.5 \text{ \text{分}})$ 和源产生的电功率 $\displaystyle P_{s}(0.5 \text{ \text{分}})$ .
+
+(4) 确定图 2 中两探测球间的电阻 $\displaystyle R_{m}(0.5 \text{ \text{分}})$ 和两探测球间的电位差 $\displaystyle V_{d}(1.0 \text{ \text{分}})$ .
+
+计算探测器的电功率(0.5分).(原文为由源传输给探测器的电功率——译者注)
+
+(5) 确定使探测到的电功率达最大时的最佳 $\displaystyle R_{d}$ 值 (1.5 分) 并确定此最大电功率 (0.5 分).
+
+\end{problem}
+
+\begin{problem}{33-3}
+
+重车在倾斜道路上的运动
+
+图1是重车(压路机)的简化模型,该车前后各有一圆柱体作为轮子,在倾斜角为 $\displaystyle \theta$ 的道路上运动.每个圆柱轮总质量为 $\displaystyle m_{2} = m_{3} = M$ , 由外半径为 $\displaystyle R_{0}$ , 内半径为 $\displaystyle R_{i} = 0.8R_{0}$ 的圆柱壳及8根辐条组成,8根辐条的总质量为 $\displaystyle 0.2M$ , 支撑车体的下架的质量可以忽略.圆柱轮的模型如图2所示.现重车在重力和摩擦力的作用下沿道路运动.
+
+
+
+\questionfigure{figures/chapter11/fig_33_3_1.tex}
+
+
+
+
+
+重车在倾斜道路上运动的简化模型
+
+
+
+
+\questionfigure{figures/chapter11/fig_33_3_2.tex}
+
+
+
+
+
+圆柱轮的简化模型
+
+
+已知圆柱轮与地面的静摩擦系数和动摩擦系数分别是 $\displaystyle \mu_{\mathrm{s}}$ 和 $\displaystyle \mu_{\mathrm{k}}$ ，车身质量为 $\displaystyle m_{1} = 5M$ ，长为 $\displaystyle L$ 厚为 $\displaystyle t$ ，前后轮之间距离为2l.圆柱轮中心到车身底的距离为 $\displaystyle h$ .设圆柱轮和它的轴之间的摩擦可以忽略.
+
+[问题]
+
+(1) 计算每个圆柱轮的转动惯量. (1.5)
+
+(2) 画出作用在车身、前轮和后轮上的作用力. 写出每一部分的运动方程. (2.5 分)
+
+(3) 设车子从静止开始在重力和摩擦力作用下自由运动. 描述系统所有可能的运动形式, 并导出相应的车的加速度, 用题中所给的物理量表示. (4.0 分)
+
+(4) 假定重车从静止开始以纯滚动行进距离 $\displaystyle d$ 米后, 进入道路的另一部分, 这时所有的摩擦系数降为较小的常数 $\displaystyle \mu_{\mathrm{s}}^{\prime}$ 和 $\displaystyle \mu_{\mathrm{k}}^{\prime}$ , 使得两个圆柱轮开始滑动, 计算重车行进总距离 $\displaystyle s$ 米后, 每个圆柱轮的线速度和角速度. 假定 $\displaystyle d$ 和 $\displaystyle s$ 均比车的线度大得多. (2.0 分)
+
+\end{problem}
+
+\begin{problem}{33-4}
+
+用电解法测定 $\displaystyle e / k_{\text{B}}$ 
+
+[背景理论]
+
+水的电解用下列反应来描述
+
+
+\[
+\begin{array}{r l} & \mathrm {H_ {2} O\longrightarrow 2 H ^ {+} + O^ {2 - }} \\ & 2 \mathrm {H^ {+} + 2 e ^ {-} \longrightarrow H_ {2} ; O^ {2 - } \longrightarrow \frac {1}{2} O_ {2} + 2 e ^ {-}} \end{array}
+\]
+
+
+当浸在水中的一对电极间有电流通过时, 就发生上述反应. 假定在反应中产生的两种气体都是理想气体.
+
+反应产生的一种气体收集在刻有任意标度的试管中,如果知道总的转移电荷和试管中的气体体积, $\displaystyle e/k_{B}$ 就能确定,这里e是电子的电荷, $\displaystyle k_{B}$ 是玻耳兹曼常量.
+
+为了上述目的,本实验分成两部分.
+
+A 部分 用动力学方法对试管上的任意标度进行定标. 这一结果将在 B 部分中应用.
+
+B 部分 用水的电解法测定物理量 $\displaystyle e/k_{B}$ .
+
+A 和 B 两部分实验的进行次序可以颠倒.
+
+设下列物理量为已知：
+
+重力加速度 $\displaystyle g = (9.78 \pm 0.01) \, \text{m/s}^2$ ; 试管的内外半径比为 $\displaystyle \alpha = 0.82 \pm 0.01$ 
+
+实验室的温度 T 和压强 p 由考场提供.
+
+[实验器材]
+
+(1) 一任意标度的试管.
+
+(2) 3 种不同直径的绝缘铜线: 粗褐色线, 细褐色线, 蓝色线.
+
+(3) 可调电源(0\textasciitilde{}60 V, 最大输出电流 1 A).
+
+(4) 1 个塑料容器和 1 瓶水.
+
+(5) 带有塑料螺丝钳夹的铜块,用来保持电极位置不动,以防止破坏导线的绝缘性.
+
+(6) 数字式秒表.
+
+(7) 万用表(注意正确的使用步骤).
+
+(8) 本质试管夹, 使试管保持竖直.
+
+(9) 多用途小滴管.
+
+(10) 垂直支座.
+
+(11) 用于做标记的 1 瓶白色改正液.
+
+(12) 割刀.
+
+(13) 1 把剪刀.
+
+(14) 1 卷透明胶带.
+
+(15) 1 个钢球.
+
+(16) 1 片用作电极的不锈钢片.
+
+(17) 作图纸.
+
+[注意]
+
+所有作图纸上和仪器(例如试管)上的刻度都以同一单位标度,但并不是以毫米为单位标度.
+
+[实验内容]
+
+A部分 试管上任意标度的定标
+
+(1) 确定能将任意长度标度转换为常用标度的动力学方法.
+
+(2) 写出你的实验测量量与试管的任意标尺刻度的关系式, 并画出实验装置草图.
+
+(3) 采集和分析实验数据, 计算并标定未知长度的标度.
+
+B 部分 物理量 $\displaystyle e / k_{B}$ 的测定
+
+(1) 建立具有适当试管安置的电解实验, 以收集在反应过程中产生的一种气体.
+
+(2) 导出实验中待测量时间 $\displaystyle t$ , 电流 $\displaystyle I$ 和试管中水平面的高度差 $\displaystyle \Delta h$ 的关系式.
+
+(3) 采集和分析实验数据,作为简化,你可以假定试管内的气体压强在实验过程中始终为常量.
+
+(4) 确定 $\displaystyle e/k_{B}$ 的值.
+
+[问题]
+
+A 部分 试管上任意标度的定标
+
+(1) 说明你选定的方法, 并画出此方法的实验装置草图. (1.0 分)
+
+(2) 写出你所选方法中测量量的关系式, 说明得到该表达式所用的所有近似. (1.0 分)
+
+(3) 按下列顺序采集并整理数据: 物理量, 数值, 单位. (1.0 分)
+
+(4) 用两种独立测出量的关系图来说明定标的优劣, 并指出该定标可用范围. (0.5 分)
+
+(5) 用毫米确定任意标度的最小单位, 并估计测量引起的误差. (1.5 分)
+
+B 部分 物理意 $\displaystyle e/k_{B}$ 的测定
+
+(1) 画出实验装置的草图. (1.0 分)
+
+(2) 导出下列表达式. (1.5 分)
+
+
+\[
+I \Delta t = \frac {e}{k _ {B}} \frac {2 p (\pi r ^ {2})}{T} \Delta h
+\]
+
+
+(3) 按下列格式采集并整理数据: (1.0 分)
+
+物理量(数值,单位).
+
+(4) 确定 $\displaystyle e/k_{B}$ 的值并估计其误差。(1.5 分)
+
+\end{problem}
+
+\begin{problem}{33-5}
+
+光学黑盒子
+
+[描述]
+
+在本题中, 学生必须判定方盒内的未知光学元件, 该方盒子是密封的, 仅有两个狭长的开孔, 由红色塑料纸覆盖. 盒中的光学元件应通过实验中观察到的光学现象予以判定, 忽略塑料覆盖层的小的厚度效应.
+
+定义通过两缝中心的线为盒子的轴线.除了红塑料覆盖纸外,方盒中有下列光学元件中的3个元件(其中可以是同种的,也可以是不同的):
+
+(1) 反射镜, 可以是平面的或球面的.
+
+(2) 透镜, 可以是凸透镜或凹透镜.
+
+(3) 两表面平行的透明平板(所谓平面平行板).
+
+(4) 棱镜.
+
+(5) 衍射光栅.
+
+各种透明元件的材料在所用波长光下的折射率 n 为 1.47.
+
+[使用仪器]
+
+(1) 波长为 670 nm 的激光笔. 注意不要直接看激光.
+
+(2) 光具座.
+
+(3) 可沿光具座移动的安放黑盒子的平台.
+
+(4) 光屏, 可装在光具座的一端, 在做其他测量时该屏可以拆下.
+
+(5) 可用胶带粘在屏上的作图纸.
+
+(6) 带有正反夹的竖直支架.
+
+[注意] 所有标在图纸和实验仪器上的标尺都以同一单位标度,但并不以毫米为单位标度.
+
+[问题]
+
+(1) 判断 3 个元件各是什么, 给出它们各自的特性.
+
+
+题5表1
+
+
+
+
+\par\smallskip
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{|l|l|}\hline
+元件类型 & 元件特性 \\ \hline
+反射镜 & 曲率半径,镜轴和盒子轴线的夹角 \\ \hline
+透镜* & 焦距,凸或凹以及它们在盒中的位置 \\ \hline
+平面平行板 & 厚度,平板与盒子轴的夹角 \\ \hline
+棱镜 & 顶角,一个折射面与盒子轴的夹角 \\ \hline
+衍射光栅* & 刻线的间距和方向及它在盒中的位置 \\ \hline
+\end{tabular}
+\end{adjustbox}
+
+
+
+
+* 设透镜主平面和光栅平面与盒的轴线垂直.
+
+
+每个元件的特征参数(如焦距、曲率半径)的最终答案用毫米、微米或作图纸表尺表示.你不必确定结果的准确度.
+
+(2) 写出盒中的光学元件名称
+
+No.1 (0.5分)  
+No.2 (0.5分)  
+No.3 (0.5分)
+
+(3) 下面是盒子的截面图, 在图中画出 3 个元件在盒内的位置的草图, 并将各元件按答案 1 中的编号标出. (每个正确位置 0.5 分)
+
+(4) 重画答案2的图,在其上标出详细信息,如元件角度、元件到缝的距离和元件的方位或方向.(1.0分)
+
+(5) 综合观察到的数据(0.5分); 借助于图的帮助, 导出适当的公式, 确定光学元件 No.1 的特性(1.0分); 计算所求的特性并将答案填入下表(0.5分).
+
+
+题5表2
+
+
+
+
+\par\smallskip
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{|l|l|}\hline
+No. 1 元件的名称 & 特性 \\ \hline
+ &  \\ \hline
+\end{tabular}
+\end{adjustbox}
+
+
+
+(6) 综合观察到的数据(0.5分); 借助于图的帮助, 导出适当的公式, 确定光学元件 No.2 的特性(1.0分); 计算所求的特性并将答案填入下表(0.5分).
+
+
+题5表3
+
+
+
+
+\par\smallskip
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{|l|l|}\hline
+No.2 元件的名称 & 特性 \\ \hline
+ &  \\ \hline
+\end{tabular}
+\end{adjustbox}
+
+
+
+(7) 综合观察到的数据(0.5分); 借助于图的帮助, 导出适当的公式, 确定光学元件 No.3 的特性(1.0分); 计算所求的特性并将答案填入下表(0.5分).
+
+
+题5表4
+
+
+
+
+\par\smallskip
+\begin{adjustbox}{max width=\linewidth}
+\begin{tabular}{|l|l|}\hline
+No.3 元件的名称 & 特性 \\ \hline
+ &  \\ \hline
+\end{tabular}
+\end{adjustbox}
+
+
+
+\end{problem}

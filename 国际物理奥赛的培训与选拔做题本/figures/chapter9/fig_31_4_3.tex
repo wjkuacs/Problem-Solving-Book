@@ -1,0 +1,13 @@
+% Semantic TikZ reconstruction: 31_4_3
+\begin{tikzpicture}[>=Latex,line width=.65pt,font=\small]
+
+\begin{scope}[x=.0018cm,y=.035cm]
+\draw[->] (0,0)--(3650,0) node[right] {$T/\mathrm K$};\draw[->] (0,0)--(0,125) node[above] {$\rho/(\mu\Omega\cdot\mathrm{cm})$};
+\foreach \x in {0,500,...,3500}{\draw (\x,0)--(\x,-2);\node[below,font=\scriptsize] at (\x,-2) {$\x$};}
+\foreach \y in {20,40,...,120}{\draw (0,\y)--(-35,\y);\node[left,font=\scriptsize] at (-35,\y) {$\y$};}
+% Axis-calibrated readings of the supplied curve, not invented measurements.
+\draw[thick,smooth] plot coordinates {(300,5.6)(500,10.3)(750,17.1)(1000,24.2)(1250,32.1)(1500,40.2)(1750,48)(2000,56.1)(2250,64.8)(2500,73.4)(2750,82.3)(3000,91)(3250,99.4)(3500,107.1)};
+\fill (300,5.6) circle(1pt);\draw[->] (650,22)--(300,5.6);\node[above] at (650,22) {$(300,5.6)$};
+\end{scope}
+
+\end{tikzpicture}

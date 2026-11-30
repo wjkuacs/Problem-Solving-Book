@@ -1,0 +1,12 @@
+% Shared styles for semantic, editable physical diagrams.
+\tikzset{
+  spring/.style={decorate,decoration={coil,aspect=.45,segment length=4pt,amplitude=3pt}},
+  dim/.style={<->,thin},
+  rod/.style={double distance=1.6pt,line width=.45pt},
+  pivot/.style={circle,draw,fill=white,inner sep=1.25pt},
+  particle/.style={circle,draw,fill=white,inner sep=2.4pt},
+  block/.style={draw,fill=white,minimum width=.6cm,minimum height=.5cm,inner sep=2pt}
+}
+\newcommand{\Ground}[3]{%
+  \fill[pattern=north east lines] (#1,{#3-.13}) rectangle (#2,#3);%
+  \draw (#1,#3)--(#2,#3);}

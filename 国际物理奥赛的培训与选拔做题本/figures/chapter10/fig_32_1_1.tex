@@ -1,0 +1,10 @@
+% Semantic TikZ reconstruction: 32_1_1
+\begin{tikzpicture}[>=Latex,line width=.65pt,font=\small]
+
+\draw[->] (-1.2,0)--(5,0);\node[above] at (-.9,0) {$v_0$};
+\foreach \x in {0,.7,3.4,4.1}{\draw[very thick] (\x,-.2)--(\x,-.8) (\x,.2)--(\x,.8);}
+\draw (0,-.8)--(0,-1.8) to[sV] (.7,-1.8)--(.7,-.8);\draw (3.4,-.8)--(3.4,-1.8) to[sV] (4.1,-1.8)--(4.1,-.8);
+\draw[->,dashed] (1.1,-1.8)--(3,-1.8);\node[fill=white] at (2.05,-1.8) {相移器};\node[above] at (.35,.8) {输入腔};\node[above] at (3.75,.8) {输出腔};
+\draw[dim] (0,1.2)--node[above] {$a$}(.7,1.2);\draw[dim] (.7,1.2)--node[above] {$b$}(3.4,1.2);\draw[dim] (3.4,1.2)--node[above] {$a$}(4.1,1.2);
+
+\end{tikzpicture}

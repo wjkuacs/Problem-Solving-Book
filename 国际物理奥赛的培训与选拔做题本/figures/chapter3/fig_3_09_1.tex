@@ -1,0 +1,12 @@
+% Semantic TikZ reconstruction: 3_09_1
+\begin{tikzpicture}[>=Latex,line width=.65pt,font=\small]
+
+\draw (-.7,3)--(-.7,2.4)--(.7,2.4)--(.7,3);\node[above] at (0,3) {贮水器};
+\draw (0,2.4)--(0,2)--(-1.3,2)--(-1.3,1.4) (0,2)--(1.3,2)--(1.3,1.4);\node[right] at (0,2.2) {阀门};
+\foreach \x/\n in {-1.3/1,1.3/2}{\draw (\x,1.1) ellipse(.3 and .1);\draw (\x-.3,1.1)--(\x-.3,.6) (\x+.3,1.1)--(\x+.3,.6);\draw (\x,.6) ellipse(.3 and .1);\node[left] at (\x-.3,.9) {$A_\n$};
+\draw (\x-.5,-.3)--(\x-.5,-.8)--(\x+.5,-.8)--(\x+.5,-.3);\node at (\x,-.55) {$B_\n$};\foreach \y in {.3,0,-.25}\fill (\x,\y) circle(1pt);}
+\draw (-1.6,.8)--(-1.85,.8)--(-1.85,.25)--(1.8,-.1)--(1.8,-.55);
+\draw (1.6,.8)--(1.9,.8)--(1.9,.25)--(-1.8,-.1)--(-1.8,-.55);
+\fill[pattern=north east lines] (-2.1,-1) rectangle (2.1,-.85);\node[below] at (0,-1) {绝缘板};
+
+\end{tikzpicture}

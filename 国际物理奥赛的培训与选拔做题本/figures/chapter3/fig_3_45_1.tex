@@ -1,0 +1,9 @@
+% Semantic TikZ reconstruction: 3_45_1
+\begin{tikzpicture}[>=Latex,line width=.65pt,font=\small]
+
+\draw[->] (0,0)--(5.5,0) node[right] {$z$};\draw[->] (0,0)--(0,2.2) node[above] {$y$};
+\foreach \h in {-1.6,-.8,.8,1.6}\draw[->] (0,\h)..controls(2,.6*\h) and (3,.4*\h)..(5.4,.3*\h);
+\draw[domain=0:720,samples=150] plot ({\x/144},{(1-\x/1050)*sin(\x)});
+\draw[->] (0,0)--(.7,1.6) node[above] {$v_0$};\node at (.42,.6) {$\varphi_0$};\node[below] at (1,-1.7) {$B_1$};\node[below] at (5,-.6) {$B_2$};
+
+\end{tikzpicture}

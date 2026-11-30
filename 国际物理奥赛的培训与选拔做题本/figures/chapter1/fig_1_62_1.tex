@@ -1,0 +1,9 @@
+% Semantic TikZ reconstruction: 1_62_1
+\begin{tikzpicture}[>=Latex,line width=.65pt,font=\small]
+
+\Ground{-1}{4}{0}\draw (0,.6) circle(.6) (0,2.8) circle(.6);
+\draw[dashed] (0,.6)--(0,2.2);\draw[dim] (-.9,.6)--node[left] {$h$}(-.9,2.2);
+\draw (0,2.8)--node[above] {$R$}(.45,2.4);\draw[->] (.8,3.2) arc(25:-55:.85) node[right] {$\omega_0$};
+\draw[dashed,domain=0:3.5,samples=50] plot(\x,{.6+.9*\x-.26*\x*\x});\draw[dashed] (0,.6)--(3.6,.6);\draw (0,.6)--(.45,1.0) node[above] {$\theta$};
+
+\end{tikzpicture}

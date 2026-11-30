@@ -1,0 +1,7 @@
+% Semantic TikZ reconstruction: 1_51_1
+\begin{tikzpicture}[>=Latex,line width=.65pt,font=\small]
+
+\Ground{-1}{6.2}{0}\foreach \x/\n/\m/\i in {0/A/m/1,2.6/B/M/2,5.2/C/m/3}{\node[block,label=above:{$\n$}] (\n) at (\x,.3) {$\m$};\draw[->] (\x,-.35)--++(.9,0) node[right] {$x_{\i}$};}
+\draw[spring] (A.east)--node[above=5pt] {$k$}(B.west);\draw[spring] (B.east)--node[above=5pt] {$k$}(C.west);\draw[->] (-.3,1.1)--(.8,1.1) node[right] {$v_0$};
+
+\end{tikzpicture}

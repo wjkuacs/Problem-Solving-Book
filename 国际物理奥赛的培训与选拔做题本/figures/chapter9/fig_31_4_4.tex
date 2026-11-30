@@ -1,0 +1,8 @@
+% Semantic TikZ reconstruction: 31_4_4
+\begin{tikzpicture}[>=Latex,line width=.65pt,font=\small]
+
+\draw (0,0)--(0,4.4);\foreach \y/\n in {0/0,.7/2,1.4/4,2.1/6,2.8/8,3.5/10,4.2/12}{\draw (-.08,\y)--(.08,\y);\node[left] at (0,\y) {$\n\,\mathrm V$};}\node[above] at (0,4.4) {交流电源};
+\draw (0,0)--(4.8,0) (0,2.1)--(4.8,2.1) to[vR] (4.8,.8) to[lamp,l_={灯泡 C}] (2.8,.8)--(2.8,0);
+\draw (0,.7)--(1.6,.7) to[lamp,l={灯泡 B}] (1.6,0);\draw[dashed] (1.6,.35)--(2.8,.8);\node[below] at (3.5,-.3) {交叠观察灯丝};
+
+\end{tikzpicture}

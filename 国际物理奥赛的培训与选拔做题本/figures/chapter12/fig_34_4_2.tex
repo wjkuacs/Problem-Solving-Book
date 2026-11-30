@@ -1,0 +1,9 @@
+% Semantic TikZ reconstruction: 34_4_2
+\begin{tikzpicture}[>=Latex,line width=.65pt,font=\small]
+
+\draw[rounded corners] (0,0) rectangle (7,3.2);\draw (.4,2) rectangle (2.8,2.8);\node at (1.6,2.4) {频率显示};\node at (4.8,2.7) {频率范围};
+\foreach \x in {3.5,4.1,...,6.5}\draw (\x,2) rectangle +(0.4,.3);
+\foreach \x/\t in {1/{粗调频率},2.9/{细调频率},4.8/{输出振幅}}{\draw (\x,1.3) circle(.28);\draw (\x,1.3)--+(60:.25);\node[below,font=\scriptsize] at (\x,.9) {\t};}
+\draw (6.3,1.3) circle(.12);\node[below,font=\scriptsize] at (6.3,.9) {输出};\draw (.4,.15) rectangle (.8,.4);\node[right,font=\scriptsize] at (.8,.27) {电源开关};\node[font=\scriptsize] at (4.8,.27) {波形选择（方波）};
+
+\end{tikzpicture}

@@ -1,0 +1,8 @@
+% Semantic TikZ reconstruction: 31_2_5
+\begin{tikzpicture}[>=Latex,line width=.65pt,font=\small]
+
+\draw (0,-.8) rectangle (6,.8);\draw (0,0)--(6,0);\draw[domain=0:180,samples=60] plot({\x/30},{.42*sin(\x)});\draw[domain=0:180,samples=60] plot({\x/30},{-.42*sin(\x)});
+\foreach \x/\t in {0/0,3/90,6/180}{\draw (\x,.8)--(\x,1.1);\node[above] at (\x,1.1) {$\varphi=\t^\circ$};}
+\draw[dim] (1.2,0)--node[right] {$y$}(1.2,.25);\draw[dim] (0,-1.1)--node[below] {$\varphi$}(1.2,-1.1);
+
+\end{tikzpicture}

@@ -1,0 +1,12 @@
+% Semantic TikZ reconstruction: 1_09_1
+\begin{tikzpicture}[>=Latex,line width=.65pt,font=\small]
+
+\draw[->] (-.3,0)--(6.6,0) node[right] {$x$};\draw[->] (0,-1.4)--(0,1.7) node[above] {$y$};
+\fill[pattern=north east lines] (-.15,-1) rectangle (0,1);
+\foreach \i in {0,1,2}{\pgfmathsetmacro{\a}{2*\i}\pgfmathsetmacro{\b}{2*\i+1}\pgfmathtruncatemacro{\j}{\i+1}
+\draw[rod] (\a,0)--(\b,1.2)--(\a+2,0)--(\b,-1.2)--cycle;
+\node[pivot,label=above:{$A_{\j}$}] at (\b,1.2) {};\node[pivot,label=below:{$B_{\j}$}] at (\b,-1.2) {};}
+\foreach \i in {0,...,3}\node[pivot,label=below right:{$O_{\i}$}] at (2*\i,0) {};
+\draw[->] (6,0)--(6.7,0) node[above] {$v$};\draw (.55,0) arc(0:50:.55) node[midway,right] {$\theta$};
+
+\end{tikzpicture}

@@ -1,0 +1,7 @@
+% Semantic TikZ reconstruction: 33_1_1
+\begin{tikzpicture}[>=Latex,line width=.65pt,font=\small]
+
+\draw[->] (-2.5,0)--(2.7,0) node[right] {$x$};\draw[->] (0,0)--(0,-3.2) node[below] {$t$};\node[above] at (0,.15) {天线（探测器）位置};
+\draw[thick,domain=-2.2:2.2,samples=70] plot(\x,{-sqrt(1+\x*\x)});\draw[dashed] (-2.4,-1)--(0,-1);\node[left] at (-2.4,-1) {$t_{\min}=100\,\mathrm{ns}$};
+
+\end{tikzpicture}

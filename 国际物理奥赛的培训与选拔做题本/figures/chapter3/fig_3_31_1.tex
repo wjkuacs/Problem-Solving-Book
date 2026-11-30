@@ -1,0 +1,9 @@
+% Semantic TikZ reconstruction: 3_31_1
+\begin{tikzpicture}[>=Latex,line width=.65pt,font=\small]
+
+\draw (0,0)--(0,2) to[R,l=$2R$] (1.6,2) to[R,l=$R$] (3.2,2)--(4,2);
+\draw (4.7,2) to[R,l=$R$] (6.3,2)--(7,2) node[right] {$A$};\draw (0,0)--(7,0) node[right] {$B$};
+\foreach \x/\n in {1.6/n,3.2/{n-1},4.7/2,6.3/1}{\draw (\x,2) to[R,l_=$2R$] (\x,1) to[battery1,l_=$V_{\n}$] (\x,0);\node[above] at (\x,2.5) {$A_{\n}$};}
+\node at (4.1,2) {$\cdots$};\node[fill=white] at (4.1,0) {$\cdots$};\draw (6.3,0) node[ground] {};
+
+\end{tikzpicture}

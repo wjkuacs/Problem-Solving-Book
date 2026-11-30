@@ -1,0 +1,9 @@
+% Semantic TikZ reconstruction: 1_48_1
+\begin{tikzpicture}[>=Latex,line width=.65pt,font=\small]
+
+\draw[->] (-2.8,0)--(2.8,0) node[right] {$x$};\draw[->] (0,-.3)--(0,2.7) node[above] {$y$};
+\draw (0,1) circle(1);\draw (-2.6,2)--(2.6,2);\node[above right] at (0,2) {$2R$};
+\draw[thick,domain=-180:180,samples=80] plot ({\x/180*pi+sin(\x)},{1-cos(\x)});
+\fill (-2.1,.75) circle(2pt);\node[below left] at (0,0) {$O$};
+
+\end{tikzpicture}

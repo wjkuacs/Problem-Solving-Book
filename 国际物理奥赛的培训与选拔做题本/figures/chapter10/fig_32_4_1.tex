@@ -1,0 +1,10 @@
+% Semantic TikZ reconstruction: 32_4_1
+\begin{tikzpicture}[>=Latex,line width=.65pt,font=\small]
+
+\draw[->] (-2.6,0)--(2.8,0) node[right] {$x$};\draw[->] (0,0)--(0,3.7) node[above] {$y$};\draw (-2.1,0)--(-2.1,2.9) (2.1,0)--(2.1,2.9);
+\draw[thick,domain=-2.1:2.1,samples=60] plot(\x,{.8+.3*\x*\x});\draw[dashed] (-2.1,1.45)--(2.1,1.45);\node[left] at (-2.1,1.45) {$h_0$};
+\fill (0,.8) circle(1pt) node[below left] {$V(0,y_0)$};\fill (0,1.633) circle(1pt) node[above left] {$F(0,y_0+C)$};
+\coordinate (P) at (1.4,1.388);\fill (P) circle(1pt) node[right] {$P(x,y)$};\draw (.7,.8)--(2.1,1.976);\node[right] at (1.9,1.85) {$\theta$};
+\draw[dim] (0,-.4)--node[below] {$R$}(2.1,-.4);\draw[->] (.3,3.2) arc(0:300:.3 and .12) node[right] {$\omega$};
+
+\end{tikzpicture}

@@ -1,0 +1,7 @@
+% Semantic TikZ reconstruction: 3_28_1
+\begin{tikzpicture}[>=Latex,line width=.65pt,font=\small]
+
+\foreach \i in {0,...,7}{\pgfmathsetmacro{\s}{2*pow(.7071,\i)}\begin{scope}[rotate={45*\i}]\draw (-\s,-\s) rectangle (\s,\s);\end{scope}}
+\node[above right] at (2,2) {$L$};
+
+\end{tikzpicture}

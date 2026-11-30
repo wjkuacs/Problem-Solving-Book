@@ -1,0 +1,11 @@
+% Semantic TikZ reconstruction: 4_09_1
+\begin{tikzpicture}[>=Latex,line width=.65pt,font=\small]
+
+\draw (-1,0)--(8,0);\fill (-.5,0) circle(1.5pt) node[above] {$S$};
+\draw (1,-1.1)..controls(.6,-.4) and (.6,.4)..(1,1.1)..controls(1.4,.4) and (1.4,-.4)..cycle;
+\draw (2.65,-1.1)--(2.65,-.35) (2.65,.35)--(2.65,1.1);\draw[dim] (2.65,-.35)--node[right] {$d$}(2.65,.35);
+\draw (4,-1.1)..controls(4.3,-.4) and (4.3,.4)..(4,1.1)--(4.6,1.1)..controls(4.3,.4) and (4.3,-.4)..(4.6,-1.1)--cycle;
+\draw[very thick] (7.6,-1.2)--(7.6,1.2);\foreach \x/\n in {1/L_1,2.65/P,4.3/L_2,7.6/Q}\node[above] at (\x,1.2) {$\n$};
+\draw[dim] (-.5,-1.6)--node[below] {$u$}(1,-1.6);\draw[dim] (1,-2.1)--node[below] {$f$}(4.3,-2.1);\draw[dim] (4.3,-2.1)--node[below] {$f$}(7.6,-2.1);
+
+\end{tikzpicture}

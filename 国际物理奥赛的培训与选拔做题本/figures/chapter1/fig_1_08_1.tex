@@ -1,0 +1,11 @@
+% Semantic TikZ reconstruction: 1_08_1
+\begin{tikzpicture}[>=Latex,line width=.65pt,font=\small]
+
+\Ground{-2}{3.3}{0}\draw (1.5,0) arc (0:180:1.5);
+\coordinate (P) at (.9,1.2);\draw[rod] (-.5,2.25)--(2.5,0);
+\node[above] at (-.5,2.25) {$B$};\node[above right] at (2.5,0) {$A$};\node[above right] at (P) {$P$};
+\draw (0,0)--(P);\draw[dim] (0,0)--node[left] {$R$}(0,1.5);
+\draw (0,.55) arc (90:53:.55) node[midway,above] {$\theta$};\draw (2,0) arc (180:143:.5) node[midway,left] {$\theta$};
+\draw[->] (2.5,-.35)--(3.3,-.35) node[right] {$v$};
+
+\end{tikzpicture}

@@ -1,0 +1,8 @@
+% Semantic TikZ reconstruction: 4_20_1
+\begin{tikzpicture}[>=Latex,line width=.65pt,font=\small]
+
+\foreach \x/\w/\n/\d in {0/.6/1/d,1/1.2/2/{2d},2.6/2.4/3/{4d}}{\draw (\x,0) rectangle (\x+\w,1.5);\node at (\x+\w/2,.75) {$C_\n$};\draw[dim] (\x,1.85)--node[above] {$\d$}(\x+\w,1.85);}
+\foreach \x/\n in {-.15/1,.85/2,2.45/3,5.15/4}{\draw[very thick] (\x,-.1)--(\x,1.6);\node[below] at (\x,-.1) {$P_\n$};}
+\draw[->] (-1.2,.75)--(-.3,.75);\draw[->] (5.3,.75)--(6.3,.75);\node[above] at (-.8,.8) {光线};\node[above] at (5.8,.8) {光线};
+
+\end{tikzpicture}

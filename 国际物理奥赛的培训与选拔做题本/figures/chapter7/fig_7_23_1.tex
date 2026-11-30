@@ -1,0 +1,8 @@
+% Semantic TikZ reconstruction: 7_23_1
+\begin{tikzpicture}[>=Latex,line width=.65pt,font=\small]
+
+\draw[->] (-2.4,0)--(2.5,0) node[right] {$H$};\draw[->] (0,-2)--(0,2.2) node[above] {$B$};
+\foreach \a in {1.8,1.25,.75,.35}{\draw[smooth] plot coordinates {(-\a,-\a) (-.45*\a,-.7*\a) (.5*\a,.1*\a) (\a,\a) (.45*\a,.7*\a) (-.5*\a,-.1*\a) (-\a,-\a)};}
+\node[below right] at (0,0) {$O$};\draw[->] (1.8,1.8)--(1.4,1.6);\draw[->] (-1.8,-1.8)--(-1.4,-1.6);
+
+\end{tikzpicture}
