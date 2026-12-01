@@ -1,28 +1,15 @@
-% fig_p35_1.tex (2-练35(b))
-\begin{tikzpicture}[scale=1.0]
-  % Three parallel branches: r1 | (r2 + E2) | R
-  \draw[thick] (0, 2.4) -- (3.6, 2.4);
-  \draw[thick] (0, 0) -- (3.6, 0);
-
-  % Left branch: r1
-  \draw[thick] (0, 2.4) -- (0, 1.55);
-  \draw[thick] (-0.14, 0.85) rectangle (0.14, 1.55);
-  \node[right] at (0.16, 1.2) {$r_1$};
-  \draw[thick] (0, 0.85) -- (0, 0);
-
-  % Middle branch: r2 and E2
-  \draw[thick] (1.8, 2.4) -- (1.8, 1.95);
-  \draw[thick] (1.66, 1.25) rectangle (1.94, 1.95);
-  \node[left] at (1.64, 1.6) {$r_2$};
-  \draw[thick] (1.8, 1.25) -- (1.8, 0.8);
-  \draw[thick] (1.5, 0.8) -- (2.1, 0.8);
-  \draw[very thick] (1.65, 0.65) -- (1.95, 0.65);
-  \node[below right] at (1.9, 0.65) {$\mathcal{E}_2$};
-  \draw[thick] (1.8, 0.65) -- (1.8, 0);
-
-  % Right branch: R
-  \draw[thick] (3.6, 2.4) -- (3.6, 1.55);
-  \draw[thick] (3.46, 0.85) rectangle (3.74, 1.55);
-  \node[left] at (3.44, 1.2) {$R$};
-  \draw[thick] (3.6, 0.85) -- (3.6, 0);
+% 2-练35：按题干及原图核对修正
+\begin{tikzpicture}[scale=0.9,thick]
+\draw (0,0)--(5.2,0) (0,3)--(4,3);\draw (0,1)--(0.0,1.4);
+\draw (-0.14,1.4)--(0.14,1.4);
+\draw (0,2)--(0.0,1.6);
+\draw (-0.28,1.6)--(0.28,1.6);
+\node[above right] at (0.1,1.62) {$\mathcal E_1,\ r_1$};
+\draw (0,0)--(0,1) (0,2)--(0,3);\draw (1.6,1)--(1.6,1.4);
+\draw (1.46,1.4)--(1.7400000000000002,1.4);
+\draw (1.6,2)--(1.6,1.6);
+\draw (1.32,1.6)--(1.8800000000000001,1.6);
+\node[above right] at (1.7000000000000002,1.62) {$\mathcal E_2,\ r_2$};
+\draw (1.6,0)--(1.6,1) (1.6,2)--(1.6,3);\draw (3.2,3)--(3.2,1.78) (3.2,1.22)--(3.2,0);\draw (3.2,1.5) circle (.28);\node at (3.2,1.5) {$V$};\fill (3.2,3) circle (.045) node[above] {$A$};\fill (3.2,0) circle (.045) node[below] {$B$};\draw (5.2,0.5)--(5.2,2.5) node[midway,sloped,fill=white,draw,minimum width=8mm,minimum height=3mm] {};\node[above right] at (5.32,1.6) {$R$};
+\draw (4.55,3)--(5.2,3)--(5.2,2.5) (5.2,.5)--(5.2,0);\draw (4,3)--(4.5,3.3);\fill (4,3) circle (.045);\fill (4.55,3) circle (.045);\node[above] at (4.2,3.3) {$K$};
 \end{tikzpicture}

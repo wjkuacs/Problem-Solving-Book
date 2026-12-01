@@ -1,0 +1,28 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % Top and bottom wires
+  \draw (0,2.2) -- (3.8,2.2);
+  \draw (0,0) -- (3.8,0);
+
+  % Resistor R on left
+  \draw (0,2.2) -- (0,1.65);
+  \draw[decorate, decoration={zigzag, segment length=6pt, amplitude=2.8pt}] (0,1.65) -- (0,0.55);
+  \draw (0,0.55) -- (0,0);
+  \node[right] at (0.18,1.1) {$R$};
+
+  % Capacitor C in middle
+  \draw (1.8,2.2) -- (1.8,1.25);
+  \draw (1.45,1.25) -- (2.15,1.25);
+  \draw (1.45,0.95) -- (2.15,0.95);
+  \draw (1.8,0.95) -- (1.8,0);
+  \node[right] at (2.2,1.1) {$C$};
+
+  % Junction dots
+  \fill (1.8,2.2) circle (2.2pt);
+  \fill (1.8,0) circle (2.2pt);
+
+  % Inductor L on right
+  \draw (3.8,2.2) -- (3.8,1.7);
+  \draw[decorate, decoration={coil, segment length=5pt, amplitude=3.2pt, aspect=0.6}] (3.8,1.7) -- (3.8,0.5);
+  \draw (3.8,0.5) -- (3.8,0);
+  \node[right] at (4.0,1.1) {$L$};
+\end{tikzpicture}

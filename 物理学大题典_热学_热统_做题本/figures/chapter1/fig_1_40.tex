@@ -1,0 +1,19 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % Blackbody sphere surface (left wall with hatching)
+  \fill[pattern=north east lines] (-0.25,0) rectangle (0,3.2);
+  \draw (0,0) -- (0,3.2);
+  \node[align=center, font=\small] at (-0.65,1.8) {黑\\[2pt]体\\[2pt]球};
+
+  % Film (middle vertical line)
+  \draw (1.6,0) -- (1.6,3.2);
+  \node[font=\small] at (2.1,2.5) {膜};
+
+  % Outer space label
+  \node[align=center, font=\small] at (3.25,1.6) {外\\[2pt]部\\[2pt]空\\[2pt]间};
+
+  % Flux arrows
+  \draw[->] (0,2.1) -- node[above=2pt] {$J$} (1.05,2.1);
+  \draw[<->] (0.7,0.85) -- (2.5,0.85);
+  \node[above=2pt] at (1.15,0.85) {$J_1$};
+  \node[above=2pt] at (2.05,0.85) {$J_1$};
+\end{tikzpicture}

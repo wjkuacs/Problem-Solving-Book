@@ -1,0 +1,20 @@
+\begin{tikzpicture}[>=Stealth]
+  \coordinate (O) at (0,0);
+  \coordinate (L) at (3.2,0);
+  \coordinate (Ltop) at (2.9,0.95);
+  \coordinate (Q) at (7.6,2.35);
+  \coordinate (Qbot) at (8.2,0);
+
+  \draw[thick] (O) -- (L) -- (Q) -- (Ltop) -- cycle;
+  \draw[thick] (L) -- (Ltop) node[midway,right] {$r$};
+  \draw[dashed,thick] (L) -- (Qbot);
+  \draw[dashed,thick] (Q) -- (Qbot);
+  \draw (1.2,0) arc[start angle=0,end angle=17,radius=1.2];
+  \node at (1.5,0.22) {$\theta$};
+  \draw (3.9,0) arc[start angle=0,end angle=28,radius=0.7];
+  \node at (4.15,0.22) {$\phi$};
+
+  \node[left] at (O) {\footnotesize 观察者};
+  \node[above left] at (Ltop) {\footnotesize $\rho_1$ 星系};
+  \node[above] at (Q) {\footnotesize $\rho_2$ 类星体};
+\end{tikzpicture}

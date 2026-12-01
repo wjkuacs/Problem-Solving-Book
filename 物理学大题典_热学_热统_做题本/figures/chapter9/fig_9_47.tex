@@ -1,0 +1,11 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % Axes
+  \draw[->] (0,0) -- (4.8,0) node[below] {$E$};
+  \draw[->] (0,0) -- (0,2.7) node[left] {$D(E)$};
+
+  % Density of states curve
+  \draw plot[domain=0:4.1, samples=60] (\x, {1.05*sqrt(\x)});
+
+  % Fermi energy vertical line
+  \draw (2.7,0) node[below] {$E_{\mathrm{F}}$} -- (2.7,{1.05*sqrt(2.7)});
+\end{tikzpicture}

@@ -1,0 +1,57 @@
+\begin{tikzpicture}[>=Stealth]
+  % Binding energy axis (downward)
+  \draw[->,thick] (0,5.5) -- (0,0);
+  \foreach \y/\lbl in {5.5/0, 4.5/2, 3.5/4, 2.5/6, 1.5/8, 0.5/10} {
+    \draw (0,\y) -- (0.12,\y);
+    \node[left] at (0,\y) {\footnotesize $\lbl$};
+  }
+  \node[rotate=90] at (-0.75,2.8) {\footnotesize 结合能 ($\mathrm{MeV}$)};
+
+  % Neutron levels (left)
+  \def\xl{1.2}
+  \def\xr{2.8}
+  \foreach \yl/\yr/\lbl in {
+    5.35/4.85/$\mathrm{d}_{3/2}$,
+    5.2/4.7/$\mathrm{g}_{7/2}$,
+    4.9/4.5/$\mathrm{s}_{1/2}$,
+    4.65/4.3/$\mathrm{j}_{15/2}$,
+    4.5/4.15/$\mathrm{d}_{5/2}$,
+    3.85/3.7/$\mathrm{i}_{11/2}$,
+    3.4/3.25/$\mathrm{g}_{9/2}$,
+    2.1/2.05/$\mathrm{p}_{1/2}$,
+    1.55/1.65/$\mathrm{f}_{5/2}$,
+    1.4/1.45/$\mathrm{p}_{3/2}$,
+    1.15/0.9/$\mathrm{i}_{13/2}$,
+    0.35/0.6/$\mathrm{f}_{7/2}$,
+    0.1/0.25/$\mathrm{h}_{9/2}$
+  } {
+    \draw[thick] (\xl,\yl) -- (\xl+0.6,\yl) -- (\xl+1.0,\yr) -- (\xr,\yr);
+    \node[left] at (\xl,\yl) {\scriptsize \lbl};
+  }
+  \node[below] at (1.5,-0.2) {\footnotesize 计算值};
+  \node[below] at (2.5,-0.2) {\footnotesize 观测值};
+  \node[below] at (2.0,-0.6) {\footnotesize 中子能级};
+
+  % Gap dashed line
+  \draw[dashed,thick] (1.2,2.75) -- (6.0,2.75) node[above left] {\footnotesize ${}^{208}\mathrm{Pb}$};
+
+  % Proton levels (right)
+  \def\pxl{4.2}
+  \def\pxr{5.8}
+  \foreach \yl/\yr/\lbl in {
+    4.3/4.35/$\mathrm{i}_{13/2}$,
+    4.05/3.9/$\mathrm{f}_{7/2}$,
+    3.65/3.45/$\mathrm{h}_{9/2}$,
+    2.25/1.8/$\mathrm{s}_{1/2}$,
+    1.85/1.45/$\mathrm{d}_{3/2}$,
+    1.3/1.0/$\mathrm{h}_{11/2}$,
+    0.9/0.75/$\mathrm{d}_{5/2}$,
+    0.25/0.05/$\mathrm{g}_{7/2}$
+  } {
+    \draw[thick] (\pxl,\yl) -- (\pxl+0.6,\yl) -- (\pxl+1.0,\yr) -- (\pxr,\yr);
+    \node[left] at (\pxl,\yl) {\scriptsize \lbl};
+  }
+  \node[below] at (4.5,-0.2) {\footnotesize 计算值};
+  \node[below] at (5.5,-0.2) {\footnotesize 观测值};
+  \node[below] at (5.0,-0.6) {\footnotesize 质子能级};
+\end{tikzpicture}

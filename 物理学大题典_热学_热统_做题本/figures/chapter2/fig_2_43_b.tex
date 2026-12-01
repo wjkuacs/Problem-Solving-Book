@@ -1,0 +1,24 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % Outer container
+  \draw[line width=1pt] (0, 0) rectangle (6.4, 2.1);
+
+  % Two semipermeable membranes near center
+  \draw[line width=1pt] (2.9, 0) -- (2.9, 2.1);
+  \draw[line width=1pt] (3.5, 0) -- (3.5, 2.1);
+
+  % Horizontal rod and pulling arrows
+  \draw[line width=0.9pt] (0, 1.05) -- (6.4, 1.05);
+  \draw[->] (-0.15, 1.05) -- (-0.85, 1.05);
+  \draw[->] (6.55, 1.05) -- (7.25, 1.05);
+
+  % Gas labels inside
+  \node at (1.45, 1.35) {气体 $A$};
+  \node at (4.95, 1.35) {气体 $B$};
+
+  % Membrane annotations above
+  \node[align=center, anchor=south] (mA) at (1.45, 2.55) {$A$ 可渗透的\\半透膜};
+  \draw[->] (mA.south east) -- (2.88, 1.45);
+
+  \node[align=center, anchor=south] (mB) at (4.95, 2.55) {$B$ 可渗透的\\半透膜};
+  \draw[->] (mB.south west) -- (3.52, 1.45);
+\end{tikzpicture}

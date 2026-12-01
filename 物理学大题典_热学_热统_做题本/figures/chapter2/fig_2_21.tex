@@ -1,0 +1,33 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % Axes
+  \draw[->] (0,0) -- (5.6,0) node[right] {$V$};
+  \draw[->] (0,0) -- (0,4.0) node[left] {$p$};
+
+  % Coordinates (V1=1.4, V2=4.2, pA=3.3, pC=1.9, pB=0.63)
+  \coordinate (A) at (1.4, 3.3);
+  \coordinate (B) at (4.2, 0.7);
+  \coordinate (C) at (1.4, 1.9);
+
+  % Dashed volume lines
+  \draw[dashed, thin] (C) -- (1.4, 0) node[below] {$V_1$};
+  \draw[dashed, thin] (B) -- (4.2, 0) node[below] {$V_2$};
+
+  % Cycle paths with mid-arrows
+  % A -> B: polytropic (n > 1, steeper)
+  \draw[line width=1.1pt, postaction={decorate},
+        decoration={markings, mark=at position 0.5 with {\arrow{Stealth}}}]
+        (A) .. controls (2.0, 1.8) and (2.9, 1.05) .. (B);
+  % B -> C: isothermal compression (less steep)
+  \draw[line width=1.1pt, postaction={decorate},
+        decoration={markings, mark=at position 0.5 with {\arrow{Stealth}}}]
+        (B) .. controls (2.9, 0.95) and (2.0, 1.35) .. (C);
+  % C -> A: isochoric heating
+  \draw[line width=1.1pt, postaction={decorate},
+        decoration={markings, mark=at position 0.55 with {\arrow{Stealth}}}]
+        (C) -- (A);
+
+  % Vertex labels
+  \node[above right] at (A) {$A$};
+  \node[right] at (B) {$B$};
+  \node[left] at (C) {$C$};
+\end{tikzpicture}

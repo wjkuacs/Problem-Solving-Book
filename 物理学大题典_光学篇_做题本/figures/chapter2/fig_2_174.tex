@@ -1,0 +1,17 @@
+% TikZ vector diagram; given geometry only.
+\begin{tikzpicture}[line width=.65pt,>=Latex,font=\small,ray/.style={postaction={decorate},decoration={markings,mark=at position .56 with {\arrow{Latex}}}}]
+\draw[->] (0,0) -- (3,0);
+\draw[->] (0,0) -- (0,1.8);
+\node[right] at (3,0) {$z$};
+\node[above] at (0,1.8) {$x$};
+\draw[dashed] (-1.5,0) -- (0,0);
+\draw[ray] (-1.4,1.2) -- (0,0);
+\draw[ray] (-1.4,-1.2) -- (0,0);
+\draw[thin] (0,0) -- (0,-1.7);
+\node[above] at (-0.7,0.3) {$\theta_1$};
+\node[below] at (-0.7,-0.3) {$\theta_2$};
+\draw[very thick] (0,-1.7) -- (0,1.7);
+\node[above] at (0,1.7) {底片};
+
+
+\end{tikzpicture}

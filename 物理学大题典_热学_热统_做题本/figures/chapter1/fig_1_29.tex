@@ -1,0 +1,65 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % Bottom: Steel yoke + solenoid cross-section
+  \begin{scope}[yshift=0cm]
+    % Outer and inner steel frame (hatched)
+    \fill[pattern=north east lines] (0,0) rectangle (6.0,3.8);
+    \fill[white] (0.65,0.55) rectangle (5.35,3.25);
+    \draw (0,0) rectangle (6.0,3.8);
+    \draw (0.65,0.55) rectangle (5.35,3.25);
+    \node[fill=white, inner sep=1.5pt, font=\small] at (4.55,3.52) {钢};
+
+    % Top and bottom coils (multiple small turns)
+    \foreach \x in {0.65,0.80,...,5.20} {
+      \draw[thin, fill=white] (\x,2.75) rectangle (\x+0.15,2.95);
+      \draw[thin, fill=white] (\x,0.85) rectangle (\x+0.15,1.05);
+    }
+    \draw (0.65,2.75) rectangle (5.35,2.95);
+    \draw (0.65,0.85) rectangle (5.35,1.05);
+
+    % Dimensions inside solenoid
+    \draw[<->, thin] (1.15,1.05) -- (1.15,2.75) node[midway, fill=white, inner sep=1pt, font=\small] {$3\mathrm{m}$};
+    \draw[<->, dashed, thin] (0.65,0.68) -- (5.35,0.68) node[midway, fill=white, inner sep=1pt, font=\small] {$4\mathrm{m}$};
+
+    % Field arrow
+    \draw[->] (1.9,1.5) -- (2.9,1.5);
+    \node[font=\small] at (2.8,2.15) {场};
+
+    % Coil label and arrows
+    \node[font=\small] (coil) at (3.95,1.85) {线圈};
+    \draw[->, thin] (coil.north east) -- (4.55,2.72);
+    \draw[->, thin] (coil.south east) -- (4.55,1.08);
+
+    % Dashed zoom box on top coil
+    \draw[dashed, thin] (2.25,2.45) rectangle (3.35,3.15);
+  \end{scope}
+
+  % Top: Zoomed-in coil detail
+  \begin{scope}[yshift=4.4cm]
+    \draw[dashed] (-0.3,0) rectangle (6.3,2.35);
+
+    % Detail windings (4 blocks across)
+    \foreach \i in {0,1,2,3} {
+      \pgfmathsetmacro{\x}{0.15 + \i*1.5}
+      \draw (\x,0.7) rectangle (\x+1.5,1.4);
+      \draw (\x+0.35,0.87) rectangle (\x+1.15,1.23);
+    }
+
+    % 4cm dimension
+    \draw[thin] (1.65,1.48) -- (1.65,1.95);
+    \draw[thin] (3.15,1.48) -- (3.15,1.95);
+    \draw[<->, thin] (1.65,1.75) -- (3.15,1.75) node[midway, fill=white, inner sep=1pt, font=\small] {$4\mathrm{cm}$};
+
+    % 2cm dimension
+    \draw[dashed, thin] (6.15,1.4) -- (6.8,1.4);
+    \draw[dashed, thin] (6.15,0.7) -- (6.8,0.7);
+    \draw[<->, thin] (6.65,0.7) -- (6.65,1.4) node[right=2pt, midway, font=\small] {$2\mathrm{cm}$};
+
+    % Water cooling hole label
+    \node[font=\small] (hole) at (5.3,2.0) {冷水孔};
+    \draw[->, thin] (hole.south) -- (4.15,1.1);
+
+    % Detail title
+    \node[font=\small] (det) at (2.5,0.32) {线圈细部};
+    \draw[->, thin] (2.5,-1.25) -- (det.south);
+  \end{scope}
+\end{tikzpicture}

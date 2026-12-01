@@ -1,0 +1,35 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % Axes
+  \draw[->] (0,0) -- (5.5,0) node[below] {$V$};
+  \draw[->] (0,0) -- (0,4.2) node[left] {$p$};
+
+  % Upper isotherm T
+  \draw[line width=1.1pt, name path=isoT]
+    (0.85, 3.55) .. controls (1.6, 3.25) and (2.4, 3.0) .. (3.2, 2.85) node[right] {$T$};
+
+  % Lower isotherm T'
+  \draw[line width=1.1pt, name path=isoTp]
+    (2.9, 1.1) node[left] {$T'$} .. controls (3.6, 0.92) and (4.4, 0.78) .. (5.3, 0.70);
+
+  % Adiabat 1 (less steep, passing through A, O, D)
+  \draw[line width=1.1pt, name path=ad1]
+    (1.2, 3.8) .. controls (1.95, 2.65) and (2.95, 1.65) .. (5.2, 0.55);
+
+  % Adiabat 2 (steeper, passing through B, O, C)
+  \draw[line width=1.1pt, name path=ad2]
+    (2.1, 4.0) .. controls (2.35, 2.7) and (2.8, 1.75) .. (3.85, 0.6);
+
+  % Find intersections A, B, C, D, O
+  \path[name intersections={of=isoT and ad1, by=A}];
+  \path[name intersections={of=isoT and ad2, by=B}];
+  \path[name intersections={of=isoTp and ad2, by=C}];
+  \path[name intersections={of=isoTp and ad1, by=D}];
+  \path[name intersections={of=ad1 and ad2, by=O}];
+
+  % Labels
+  \node[below left] at (A) {$A$};
+  \node[above right] at (B) {$B$};
+  \node[below left] at (C) {$C$};
+  \node[above] at (D) {$D$};
+  \node[right] at (O) {$O$};
+\end{tikzpicture}

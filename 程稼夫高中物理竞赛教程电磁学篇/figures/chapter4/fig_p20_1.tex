@@ -1,28 +1,20 @@
-% ch4_p20_1: Square loop A1A2A3A4 with uniform B inside
-\begin{tikzpicture}[scale=0.95]
-  % Square A2 (top-left), A1 (top-right), A4 (bottom-right), A3 (bottom-left)
-  \coordinate (A2) at (0, 2.0);
-  \coordinate (A1) at (2.0, 2.0);
-  \coordinate (A4) at (2.0, 0);
-  \coordinate (A3) at (0, 0);
+% 4-练20：按题干及原图核对修正
+\begin{tikzpicture}[scale=.9,thick,font=\small]
+\begin{scope}[shift={(0.0,0)}]
+\draw (0,0)--(2.2,0) (0,2.2)--(2.2,2.2);\draw (0,0)--(0,2.2) node[midway,sloped,fill=white,draw,minimum width=8mm,minimum height=3mm] {};\node[above right] at (0.12,1.2000000000000002) {$R_2$};
+\draw (2.2,0)--(2.2,2.2) node[midway,sloped,fill=white,draw,minimum width=8mm,minimum height=3mm] {};\node[above right] at (2.3200000000000003,1.2000000000000002) {$R_1$};
+\node at (0.6,0.55) {$\times$};\node at (0.6,1.1) {$\times$};\node at (0.6,1.65) {$\times$};\node at (1.2,0.55) {$\times$};\node at (1.2,1.1) {$\times$};\node at (1.2,1.65) {$\times$};\node at (1.8,0.55) {$\times$};\node at (1.8,1.1) {$\times$};\node at (1.8,1.65) {$\times$};\node[above left] at (0,2.2) {$A_2$};\node[above right] at (2.2,2.2) {$A_1$};\node[below left] at (0,0) {$A_3$};\node[below right] at (2.2,0) {$A_4$};\node at (1.1,-1.65) {(a)};\end{scope}
+\begin{scope}[shift={(6,0)}]
+\draw (0,0)--(2.2,0) (0,2.2)--(2.2,2.2);\draw (0,0)--(0,2.2) node[midway,sloped,fill=white,draw,minimum width=8mm,minimum height=3mm] {};\node[above right] at (0.12,1.2000000000000002) {$R_2$};
+\draw (2.2,0)--(2.2,2.2) node[midway,sloped,fill=white,draw,minimum width=8mm,minimum height=3mm] {};\node[above right] at (2.3200000000000003,1.2000000000000002) {$R_1$};
+\node at (0.6,0.55) {$\times$};\node at (0.6,1.1) {$\times$};\node at (0.6,1.65) {$\times$};\node at (1.2,0.55) {$\times$};\node at (1.2,1.1) {$\times$};\node at (1.2,1.65) {$\times$};\node at (1.8,0.55) {$\times$};\node at (1.8,1.1) {$\times$};\node at (1.8,1.65) {$\times$};\node[above left] at (0,2.2) {$A_2$};\node[above right] at (2.2,2.2) {$A_1$};\node[below left] at (0,0) {$A_3$};\node[below right] at (2.2,0) {$A_4$};\draw (2.2,2.2)--(3.2,2.2)--(3.2,1.35) (3.2,.85)--(3.2,0)--(2.2,0);\draw (3.2,1.1) circle (.25);\node at (3.2,1.1) {$V_1$};\node[right] at (3.45,1.55) {$-$};\node[right] at (3.45,.65) {$+$};\node at (1.1,-1.65) {(b)};\end{scope}
+\begin{scope}[shift={(0,-4.6)}]
+\draw (0,0)--(2.2,0) (0,2.2)--(2.2,2.2);\draw (0,0)--(0,2.2) node[midway,sloped,fill=white,draw,minimum width=8mm,minimum height=3mm] {};\node[above right] at (0.12,1.2000000000000002) {$R_2$};
+\draw (2.2,0)--(2.2,2.2) node[midway,sloped,fill=white,draw,minimum width=8mm,minimum height=3mm] {};\node[above right] at (2.3200000000000003,1.2000000000000002) {$R_1$};
+\node at (0.6,0.55) {$\times$};\node at (0.6,1.1) {$\times$};\node at (0.6,1.65) {$\times$};\node at (1.2,0.55) {$\times$};\node at (1.2,1.1) {$\times$};\node at (1.2,1.65) {$\times$};\node at (1.8,0.55) {$\times$};\node at (1.8,1.1) {$\times$};\node at (1.8,1.65) {$\times$};\node[above left] at (0,2.2) {$A_2$};\node[above right] at (2.2,2.2) {$A_1$};\node[below left] at (0,0) {$A_3$};\node[below right] at (2.2,0) {$A_4$};\draw (0,2.2)--(-.9,2.2)--(-.9,1.35) (-.9,.85)--(-.9,0)--(0,0);\draw (-.9,1.1) circle (.25);\node at (-.9,1.1) {$V_2$};\node[left] at (-1.15,1.55) {$+$};\node[left] at (-1.15,.65) {$-$};\node at (1.1,-1.65) {(c)};\end{scope}
+\begin{scope}[shift={(6,-4.6)}]
+\draw (0,0)--(2.2,0) (0,2.2)--(2.2,2.2);\draw (0,0)--(0,2.2) node[midway,sloped,fill=white,draw,minimum width=8mm,minimum height=3mm] {};\node[above right] at (0.12,1.2000000000000002) {$R_2$};
+\draw (2.2,0)--(2.2,2.2) node[midway,sloped,fill=white,draw,minimum width=8mm,minimum height=3mm] {};\node[above right] at (2.3200000000000003,1.2000000000000002) {$R_1$};
+\node at (0.6,0.55) {$\times$};\node at (0.6,1.1) {$\times$};\node at (0.6,1.65) {$\times$};\node at (1.2,0.55) {$\times$};\node at (1.2,1.1) {$\times$};\node at (1.2,1.65) {$\times$};\node at (1.8,0.55) {$\times$};\node at (1.8,1.1) {$\times$};\node at (1.8,1.65) {$\times$};\node[above left] at (0,2.2) {$A_2$};\node[above right] at (2.2,2.2) {$A_1$};\node[below left] at (0,0) {$A_3$};\node[below right] at (2.2,0) {$A_4$};\draw (0,0)--(0,-.9)--(.85,-.9) (1.35,-.9)--(2.2,-.9)--(2.2,0);\draw (1.1,-.9) circle (.25);\node at (1.1,-.9) {$V_3$};\node[below] at (.55,-1.15) {$+$};\node[below] at (1.65,-1.15) {$-$};\node at (1.1,-1.65) {(d)};\end{scope}
 
-  \draw[thick] (A2) -- (A1) -- (A4) -- (A3) -- cycle;
-
-  % Resistors R1 on A4A1 and R2 on A2A3
-  \node[resistor_box, rotate=90, label=right:$R_1$] at (2.0, 1.0) {};
-  \node[resistor_box, rotate=90, label=left:$R_2$] at (0, 1.0) {};
-
-  % Magnetic field into page inside square
-  \foreach \x in {0.6, 1.4} {
-    \foreach \y in {0.6, 1.4} {
-      \node[teal!75!black] at (\x, \y) {$\times$};
-    }
-  }
-  \node[teal!75!black] at (1.0, 1.0) {$\boldsymbol{B}$};
-
-  % Labels
-  \node[above right] at (A1) {$A_1$};
-  \node[above left] at (A2) {$A_2$};
-  \node[below left] at (A3) {$A_3$};
-  \node[below right] at (A4) {$A_4$};
 \end{tikzpicture}

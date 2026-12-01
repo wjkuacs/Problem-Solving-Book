@@ -46,8 +46,8 @@
   % Lower part of x=2.5
   \node[resistor_box, rotate=90, minimum width=5.5mm] at (\xb, 1.55) {};
   \fill[white] (\xb-0.15, 0.6) rectangle (\xb+0.15, 0.75);
-  \draw[very thick] (\xb-0.11, 0.73) -- (\xb+0.11, 0.73);
-  \draw[thick] (\xb-0.22, 0.6) -- (\xb+0.22, 0.6);
+  \draw[very thick] (\xb-0.22, 0.73) -- (\xb+0.22, 0.73);
+  \draw[thick] (\xb-0.11, 0.6) -- (\xb+0.11, 0.6);
   \node[left=4pt] at (\xb, 0.68) {\small $U_5{=}2\mathrm{V}$};
 
   % Third column (x=5.0)
@@ -73,12 +73,12 @@
   \node[resistor_box, rotate=90, minimum width=5.5mm] at (\xd, 6.1) {};
   \node[right=3pt] at (\xd, \yc) {\small $7\mathrm{V}$};
   \fill[white] (\xd-0.15, 4.3) rectangle (\xd+0.15, 4.45);
-  \draw[thick] (\xd-0.22, 4.45) -- (\xd+0.22, 4.45);
-  \draw[very thick] (\xd-0.11, 4.32) -- (\xd+0.11, 4.32);
+  \draw[thick] (\xd-0.11, 4.45) -- (\xd+0.11, 4.45);
+  \draw[very thick] (\xd-0.22, 4.32) -- (\xd+0.22, 4.32);
   \node[resistor_box, rotate=90, minimum width=5.5mm] at (\xd, 3.7) {};
   \fill[white] (\xd-0.15, 2.9) rectangle (\xd+0.15, 3.05);
-  \draw[thick] (\xd-0.22, 3.05) -- (\xd+0.22, 3.05);
-  \draw[very thick] (\xd-0.11, 2.92) -- (\xd+0.11, 2.92);
+  \draw[thick] (\xd-0.11, 3.05) -- (\xd+0.11, 3.05);
+  \draw[very thick] (\xd-0.22, 2.92) -- (\xd+0.22, 2.92);
   \node[right=3pt] at (\xd, \yb) {\small $6\mathrm{V}$};
   \fill[white] (\xd-0.15, 1.65) rectangle (\xd+0.15, 1.8);
   \draw[thick] (\xd-0.22, 1.8) -- (\xd+0.22, 1.8);
@@ -96,8 +96,8 @@
 
   % Row y=5.0
   \fill[white] (3.1, \yc-0.15) rectangle (3.25, \yc+0.15);
-  \draw[thick] (3.1, \yc-0.22) -- (3.1, \yc+0.22);
-  \draw[very thick] (3.23, \yc-0.11) -- (3.23, \yc+0.11);
+  \draw[thick] (3.1, \yc-0.11) -- (3.1, \yc+0.11);
+  \draw[very thick] (3.23, \yc-0.22) -- (3.23, \yc+0.22);
   \node[resistor_box, minimum width=5.5mm] at (4.1, \yc) {};
   % C1=5uF
   \fill[white] (6.2, \yc-0.2) rectangle (6.35, \yc+0.2);
@@ -134,7 +134,11 @@
   \node[resistor_box, rotate=-43.45, minimum width=5.5mm] at (5.75, 1.75) {};
   \draw[thick, ->] (5.4, 1.75) -- (5.8, 1.37);
   \node[above right=2pt] at (5.85, 1.78) {\small $I_3{=}2\mathrm{A}$};
-  \fill[white, rotate around={-43.45:(6.7,0.85)}] (6.62, 0.65) rectangle (6.78, 1.05);
-  \draw[thick, rotate around={-43.45:(6.62,0.85)}] (6.62, 0.65) -- (6.62, 1.05);
-  \draw[thick, rotate around={-43.45:(6.76,0.85)}] (6.76, 0.65) -- (6.76, 1.05);
+
+  % Diagonal source: long plate on the upper-left side, as in the original.
+  \begin{scope}[shift={(6.7,.85)},rotate=-43.45]
+    \fill[white] (-.18,-.35) rectangle (.18,.35);
+    \draw[thick] (-.23,0)--(-.08,0) (.08,0)--(.23,0);
+    \draw[thick] (-.08,-.3)--(-.08,.3) (.08,-.15)--(.08,.15);
+  \end{scope}
 \end{tikzpicture}

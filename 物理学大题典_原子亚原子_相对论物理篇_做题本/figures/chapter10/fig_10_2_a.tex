@@ -1,0 +1,20 @@
+\begin{tikzpicture}[>=Stealth]
+  \draw[thick] (0,0) rectangle (6.2,3.8);
+  \node[below] at (3.1,-0.5) {$(q/\hbar)^2\,(10^{26}\,\mathrm{cm}^{-2})$};
+  \node[rotate=90] at (-0.85,1.9) {$F(\bm{q}^2)$};
+  \foreach \x/\lbl in {0/0, 0.65/2, 1.3/4, 1.95/6, 2.6/8, 3.25/10, 3.9/12, 4.55/14, 5.2/16, 5.85/18} {
+    \draw (\x,0) -- (\x,0.1); \draw (\x,3.8) -- (\x,3.7);
+    \node[below] at (\x,0) {\footnotesize \lbl};
+  }
+  \foreach \y/\lbl in {0/0, 0.63/0.2, 1.26/0.4, 1.9/0.6, 2.53/0.8, 3.16/1.0, 3.8/1.2} {
+    \draw (0,\y) -- (0.1,\y); \draw (6.2,\y) -- (6.1,\y);
+    \node[left] at (0,\y) {\footnotesize \lbl};
+  }
+  \foreach \px/\py in {
+    0.05/3.10, 0.12/3.05, 0.2/2.95, 0.25/2.82, 0.32/2.72, 0.42/2.68, 0.5/2.50, 0.6/2.62,
+    1.35/1.96, 2.1/1.55, 2.5/1.40, 2.95/1.25, 3.4/1.12, 3.7/1.08, 4.25/0.98, 4.9/0.86, 5.55/0.78
+  } {
+    \draw (\px,\py-0.12) -- (\px,\py+0.12);
+    \draw[fill=white] (\px,\py) circle (1.6pt);
+  }
+\end{tikzpicture}

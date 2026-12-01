@@ -1,0 +1,28 @@
+\begin{tikzpicture}[>=Stealth, scale=1.0]
+  % Cylinder walls
+  \draw[thick] (0,0) -- (5.2,0) -- (5.2,2.4) -- (0,2.4);
+
+  % Piston
+  \draw[thick, pattern=north east lines] (1.1,0) rectangle (1.45,2.4);
+
+  % Gas dots inside cylinder
+  \foreach \x/\y in {
+    1.7/0.4, 2.0/1.2, 1.8/2.0, 2.3/0.7, 2.5/1.7, 2.7/0.3, 2.8/2.1,
+    3.1/1.1, 3.2/0.5, 3.4/1.8, 3.6/0.9, 3.7/2.2, 3.9/0.3, 4.1/1.4,
+    4.3/0.7, 4.5/2.0, 4.7/1.1, 4.9/0.4, 4.8/1.8, 2.2/1.4, 2.9/1.5,
+    3.5/1.3, 4.2/1.9, 4.6/0.6, 1.9/0.8, 2.6/1.0, 3.8/1.6, 4.9/2.1
+  } {
+    \fill (\x,\y) circle (1.2pt);
+  }
+
+  % Force arrow on piston
+  \draw[->, thick] (0.1,1.2) -- (1.1,1.2);
+  \node[below] at (0.6,1.12) {力};
+
+  % Piston label with pointer
+  \draw[thick] (1.4,1.3) -- (2.6,2.7) node[above] {活塞};
+
+  % x-axis and L dimension
+  \draw[->, thick] (5.2,0) -- (6.0,0) node[right] {$x$};
+  \draw[<->, thick] (1.45,-0.35) -- (5.2,-0.35) node[midway, fill=white, inner sep=2pt] {$L$};
+\end{tikzpicture}

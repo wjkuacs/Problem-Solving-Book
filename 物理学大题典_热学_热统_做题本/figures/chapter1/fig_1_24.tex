@@ -1,0 +1,16 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % Cylinder double-line walls (open on right)
+  \draw (6.4,2.6) -- (0,2.6) -- (0,0) -- (6.4,0);
+  \draw (6.4,2.4) -- (0.2,2.4) -- (0.2,0.2) -- (6.4,0.2);
+
+  % Hatched piston
+  \fill[pattern=north east lines] (3.4,0.2) rectangle (3.75,2.4);
+  \draw (3.4,0.2) rectangle (3.75,2.4);
+
+  % Labels inside and outside
+  \node at (1.8,1.3) {$p_0,\, V_0,\, T_0$};
+  \node[below=3pt] at (3.575,0) {$A$};
+
+  \node at (4.7,1.65) {$p_0$};
+  \draw[<-, thick] (3.8,1.15) -- (5.2,1.15) node[right=2pt] {$F$};
+\end{tikzpicture}

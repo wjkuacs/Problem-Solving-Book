@@ -1,0 +1,21 @@
+\begin{tikzpicture}[>=Stealth]
+  \draw[->,thick] (0,0) -- (6.2,0) node[right] {$A$};
+  \draw[->,thick] (0,0) -- (0,3.6) node[above] {$\varepsilon\,(\mathrm{MeV})$};
+  % Curve of binding energy per nucleon
+  \draw[thick] (0.15,0.4) -- (0.3,2.3) -- (0.42,1.8) -- (0.58,2.5) -- (0.72,2.4)
+    .. controls (1.1,2.85) and (1.4,2.92) .. (1.8,2.92)
+    .. controls (2.8,2.90) and (4.2,2.68) .. (5.6,2.45);
+  % Key markers
+  \fill (0.3,2.3) circle (1.3pt) node[above left] {\scriptsize ${}^4\mathrm{He}$};
+  \fill (1.8,2.92) circle (1.3pt) node[above] {\scriptsize ${}^{56}\mathrm{Fe}$};
+  \fill (5.5,2.47) circle (1.3pt) node[above right] {\scriptsize ${}^{238}\mathrm{U}$};
+  % Axis ticks
+  \foreach \y/\lbl in {0.8/2, 1.5/4, 2.2/6, 2.9/8} {
+    \draw (0,\y) -- (0.1,\y);
+    \node[left] at (0,\y) {\footnotesize $\lbl$};
+  }
+  \foreach \x/\lbl in {1.8/60, 3.3/120, 4.7/180, 5.7/240} {
+    \draw (\x,0) -- (\x,0.1);
+    \node[below] at (\x,0) {\footnotesize $\lbl$};
+  }
+\end{tikzpicture}

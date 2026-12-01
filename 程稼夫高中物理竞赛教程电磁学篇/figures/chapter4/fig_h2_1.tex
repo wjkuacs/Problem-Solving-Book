@@ -1,27 +1,17 @@
-% 4-习2
-\begin{tikzpicture}[scale=1.0]
-  % Dashed rectangular region of B
-  \draw[dashed, thick] (-1.2,0) rectangle (1.2,3.1);
+% 4-习2：按题干及原图核对修正
+\begin{tikzpicture}[scale=.95,thick]
 
-  % Vertical insulating rod Oc (hatched)
-  \draw[thick, pattern=north east lines] (-0.06,0) rectangle (0.06,1.7);
-  \node[below] at (0,-0.05) {$O$};
-  \node[right] at (0.12,1.6) {$c$};
+\draw[pattern=north east lines] (-.055,0) rectangle (.055,2);
+\coordinate (a) at (-.707,1.293);\coordinate (b) at (.707,2.707);\coordinate (c) at (0,2);
+\draw[very thick] (a)--(b);\node[below] at (0,0) {$O$};\node[right] at (c) {$c$};\node[left] at (a) {$a$};\node[right] at (b) {$b$};
+\draw (0,1.55) arc (-90:-135:.45);\node[left] at (-.2,1.5) {$45^\circ$};\node[right] at (.1,.7) {$l_0$};\node[above left] at (-.4,1.6) {$l_0/2$};\node at (0,-.6) {(a)};
+\foreach \x in {-1.2,1.2}\foreach \y in {0,1,2,3}\node at (\x,\y) {$\times$};\node at (-1.2,3.5) {$B$};
+\begin{scope}[shift={(5,0)},x={(1cm,0cm)},y={(-.5cm,.3cm)},z={(0cm,1cm)}]
+\draw[very thick] (0,0,0)--(0,0,2) node[midway,right] {$l_0$};
+\draw[dashed] (-.707,0,1.293)--(.707,0,2.707);
+\draw[very thick] (-.354,-.612,1.293) node[left] {$a$}--(.354,.612,2.707) node[right] {$b$};
+\node[right] at (0,0,2) {$c$};\node[below] at (0,0,0) {$O$};
+\draw[->,domain=0:60,variable=\t,samples=25] plot ({.7*cos(\t)},{.7*sin(\t)},2);\node[right] at (.8,0,2.2) {$\theta_2=60^\circ$};
+\end{scope}\node at (5,-.6) {(b)};
 
-  % Metal rod ab attached at c at angle theta1 = 45 deg
-  \draw[thick] (-1.2,0.7) -- (1.2,2.9);
-  \draw[thick] (-1.2,0.8) -- (1.2,3.0);
-  \node[left] at (-1.25,0.75) {$a$};
-  \node[above] at (1.2,3.05) {$b$};
-
-  % Angle theta1
-  \draw (0,1.25) arc[start angle=-90, end angle=-138, radius=0.45];
-  \node[left] at (-0.2,1.18) {$\theta_1$};
-
-  % Magnetic field crosses at corners
-  \node[teal!75!black] at (-1.5,3.05) {$\times$};
-  \node[teal!75!black] at (1.5,3.05) {$\times$};
-  \node[teal!75!black] at (-1.5,0) {$\times$};
-  \node[teal!75!black] at (1.5,0) {$\times$};
-  \node[teal!75!black] at (1.9,3.25) {$\pmb{B}$};
 \end{tikzpicture}

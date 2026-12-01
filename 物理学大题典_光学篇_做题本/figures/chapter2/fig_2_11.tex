@@ -1,0 +1,11 @@
+% TikZ vector diagram; given geometry only.
+\begin{tikzpicture}[line width=.65pt,>=Latex,font=\small,ray/.style={postaction={decorate},decoration={markings,mark=at position .56 with {\arrow{Latex}}}}]
+\begin{scope}[shift={(0,0)}]
+\draw (0,-1.3) .. controls (-.8,0) .. (0,1.3) .. controls (.8,0) .. cycle;\fill[pattern=north east lines] (-.4,-.2) rectangle (.4,.2);\draw[<->,thin] (0.7,-0.2) -- node[fill=white,inner sep=1pt] {$a$} (0.7,0.2);
+\node[below] at (0,-1.6) {切去中央部分};
+\end{scope}
+\begin{scope}[shift={(3,0)}]
+\draw (0,-1.05) .. controls (-.9,0) .. (0,1.05) .. controls (.9,0) .. cycle;\draw (-.45,0)--(.45,0);\node[below] at (0,-1.6) {贴合后};
+\end{scope}
+
+\end{tikzpicture}

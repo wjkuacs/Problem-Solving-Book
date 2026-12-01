@@ -1,0 +1,15 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % Cylinder
+  \draw (0,0) rectangle (6.2,2.1);
+
+  % Movable piston
+  \fill[pattern=north east lines] (2.95,0) rectangle (3.25,2.1);
+  \draw (2.95,0) rectangle (3.25,2.1);
+
+  % Gas labels
+  \node at (1.47,1.05) {氖};
+  \node at (4.72,1.05) {氩};
+
+  % Dynamic label below piston
+  \node[below=4pt, font=\small] at (3.1,0) {动态};
+\end{tikzpicture}

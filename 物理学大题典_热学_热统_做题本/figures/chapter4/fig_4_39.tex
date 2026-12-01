@@ -1,0 +1,15 @@
+\begin{tikzpicture}[>=Stealth, scale=1.0]
+  % Axes
+  \draw[->, thick] (0,0) -- (5.5,0) node[below left] {$T$};
+  \draw[->, thick] (0,0) -- (0,3.8) node[below left] {$p$};
+
+  % Phase boundary curve p_{a-f}(T)
+  \draw[very thick] (0.8,0.5) .. controls (1.8,0.8) and (2.2,1.6) .. (2.6,2.1)
+    .. controls (3.0,2.6) and (3.4,2.85) .. (3.9,3.0);
+
+  % Labels
+  \node at (2.1,2.1) {$a$};
+  \node at (2.9,1.35) {$f$};
+  \draw[->, thick] (3.45,2.3) -- (2.9,2.3);
+  \node[right] at (3.45,2.3) {$p_{a-f}(T)$};
+\end{tikzpicture}

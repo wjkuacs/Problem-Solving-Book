@@ -1,0 +1,9 @@
+% TikZ vector diagram; given geometry only.
+\begin{tikzpicture}[line width=.65pt,>=Latex,font=\small,ray/.style={postaction={decorate},decoration={markings,mark=at position .56 with {\arrow{Latex}}}}]
+\draw[->] (0,0) -- (3,0);
+\draw[->] (0,0) -- (0,2);
+\node[right] at (3,0) {$i$};
+\node[above] at (0,2) {$\delta$};
+\draw plot[smooth] coordinates {(.4,1.7)(.75,1)(1.2,.7)(1.7,.87)(2.2,1.2)(2.7,1.65)};\draw[dashed,thin] (0,.7) node[left] {$30^\circ$} -| (1.2,0) node[below] {$45^\circ$};
+
+\end{tikzpicture}

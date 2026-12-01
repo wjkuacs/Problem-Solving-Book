@@ -1,37 +1,10 @@
-% ch3_e8_1
-\begin{tikzpicture}[scale=0.9]
-  % Axes
-  \draw[axis] (0, 0) -- (5.2, 0) node[right] {$x$};
-  \draw[axis] (0, -1.2) -- (0, 1.8) node[left] {$y$};
-  \node[below left] at (0, 0) {$O$};
+% 3-例8：按题干及原图核对修正
+\begin{tikzpicture}[scale=0.9,thick]
 
-  % Point P and v0
-  \coordinate (P) at (0, 1.15);
-  \node[left] at (P) {$P$};
-  \draw[->, thick] (P) -- (0.75, 1.15) node[right] {$v_0$};
+\draw[->] (-.5,0)--(5,0) node[right] {$x$};\draw[->] (0,-1.8)--(0,2.3) node[above] {$y$};
+\fill (0,1.5) circle (.05) node[left] {$P$};\node[below left] at (0,0) {$O$};\fill (4,0) circle (.05) node[above] {$D$};
+\draw[<->] (-.7,0)--node[left] {$h$}(-.7,1.5);\draw[<->] (0,-.45)--node[below] {$d$}(4,-.45);
+\foreach \x in {1,2,3,4}\foreach \y in {-.9,-1.5}\node at (\x,\y) {$\times$};\node at (4.7,-1.2) {$B$};
+\foreach \x in {1,2,3,4}\draw[->] (\x,.6)--(\x,1.8);\node at (4.7,1.4) {$E$};
 
-  % Loop 1: parabola P -> D1(1.3,0) -> semicircle -> D2(0.3,0) -> parabola peak
-  \draw[thick] (P) parabola (1.3, 0);
-  \draw[thick] (1.3, 0) arc[start angle=0, end angle=-180, radius=0.5];
-  \draw[thick] (0.3, 0) .. controls (0.6, 0.85) and (1.15, 1.15) .. (1.6, 1.15)
-    .. controls (2.05, 1.15) and (2.6, 0.85) .. (2.9, 0);
-
-  % Loop 2: semicircle D2->D4? D4(1.9,0) to D3(2.9,0)
-  \draw[thick] (2.9, 0) arc[start angle=0, end angle=-180, radius=0.5];
-  \draw[thick] (1.9, 0) .. controls (2.1, 0.55) and (2.4, 0.88) .. (2.75, 1.04);
-  \draw[dashed, thick] (2.75, 1.04) .. controls (3.0, 1.15) and (3.5, 1.15) .. (4.0, 0.9);
-  \draw[thick] (4.0, 0.9) .. controls (4.25, 0.72) and (4.65, 0.35) .. (4.8, 0);
-  \draw[thick] (4.8, 0) arc[start angle=0, end angle=-180, radius=0.5];
-
-  % Labels D1, D2, D3, D4, D
-  \node[above left=-1pt] at (1.28, 0) {$D_1$};
-  \node[below left=-1pt] at (0.3, 0) {$D_2$};
-  \node[above left=-1pt] at (2.88, 0) {$D_3$};
-  \node[above right=-1pt] at (1.92, 0) {$D_4$};
-  \node[above right=1pt] at (3.8, 0) {$D$};
-
-  % Dimension d
-  \draw[thick] (4.0, 1.2) -- (4.0, 1.7);
-  \draw[<->, thick] (0, 1.45) -- (4.0, 1.45) node[midway, fill=white, inner sep=4pt] {$d$};
-  \node at (2.4, -1.35) {(f)};
 \end{tikzpicture}

@@ -1,0 +1,48 @@
+\begin{tikzpicture}[>=Stealth, scale=1.0]
+  % Left and right boundary walls
+  \draw[thick] (0,-0.45) -- (0,1.55);
+  \draw[thick] (8.0,-0.45) -- (8.0,1.55);
+
+  % Helper style for molecule circle
+  \tikzset{mol/.style={circle, draw=black, thick, minimum size=0.44cm, inner sep=0pt, fill=black!18}}
+
+  % Molecules and directed bonds (0 deg or 180 deg)
+  \node[mol] (m1) at (1.0,0.85) {};
+  \draw[->, thick] (0.5,0.85) -- (m1.west);
+
+  \node[mol] (m2) at (2.1,0.55) {};
+  \draw[->, thick] (m1.east) -- (m2.west);
+
+  \node[mol] (m3) at (2.1,1.05) {};
+  \node[mol] (m4) at (3.5,1.05) {};
+  \draw[->, thick] (m3.east) -- (m4.west);
+
+  \node[mol] (m5) at (3.5,0.55) {};
+  \draw[->, thick] (m2.east) -- (m5.west);
+
+  \draw[->, thick] (3.5,0.8) -- (2.35,0.8);
+
+  \node[mol] (m6) at (4.0,0.75) {};
+  \node[mol] (m7) at (5.0,0.95) {};
+  \draw[->, thick] (m4.east) -- (m7.north west);
+
+  \node[mol] (m8) at (5.0,0.45) {};
+  \draw[->, thick] (m7.west) -- (4.22,0.85);
+  \draw[->, thick] (4.22,0.6) -- (m8.west);
+
+  \node[mol] (m9) at (4.0,0.25) {};
+  \draw[->, thick] (m8.south west) -- (m9.east);
+
+  \node[mol] (m10) at (5.3,0.05) {};
+  \draw[->, thick] (m9.east) -- (m10.west);
+
+  \node[mol] (m11) at (6.7,0.05) {};
+  \draw[->, thick] (m10.east) -- (m11.west);
+  \draw[->, thick] (m11.east) -- (8.0,0.05);
+
+  % Annotations
+  \node[anchor=west, align=left] at (5.6,1.25) {$N$ 个分子（$N$ 为常数）\\$L=\text{链长}$};
+
+  % Total length L arrow
+  \draw[<->, thick] (0,-0.25) -- (8.0,-0.25) node[midway, fill=white, inner sep=2pt] {$L$};
+\end{tikzpicture}

@@ -1,0 +1,18 @@
+\begin{tikzpicture}[>=Stealth, scale=1.0]
+  % Axes
+  \draw[->, thick] (0,0) -- (5.5,0) node[below left] {$T$};
+  \draw[->, thick] (0,0) -- (0,3.8) node[below left] {$p$};
+
+  % Triple point
+  \coordinate (TP) at (3.2,1.3);
+
+  % Phase boundaries
+  \draw[very thick] (1.6,0.7) -- (TP); % Sublimation
+  \draw[very thick] (TP) -- (1.5,2.8); % Melting
+  \draw[very thick] (TP) -- (4.0,3.5); % Vaporization
+
+  % Phase labels
+  \node at (1.8,1.65) {固};
+  \node at (2.9,2.8) {液};
+  \node at (3.9,1.3) {气};
+\end{tikzpicture}

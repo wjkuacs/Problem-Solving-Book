@@ -1,32 +1,12 @@
-\begin{tikzpicture}[scale=0.95]
-  % Left wall with hinge A
-  \fill[wall] (-2.8, 0.8) rectangle (-2.5, 2.4);
-  \draw[thick] (-2.5, 0.8) -- (-2.5, 2.4);
+% 8-习7：按题干及原图核对修正
+\begin{tikzpicture}[scale=0.9,thick]
 
-  % Ceiling for spring
-  \fill[wall] (-1.4, 3.0) rectangle (0.2, 3.3);
-  \draw[thick] (-1.4, 3.0) -- (0.2, 3.0);
+\draw (0,0)--(4,0);\draw (-.2,-.25)--(0,0)--(.2,-.25)--cycle;
+\node[left] at (0,0) {$A$};\node[right] at (4,0) {$B$};\node[above left] at (1.6,0) {$C$};
+\draw[spring] (4,0)--(4,1.8) node[midway,right] {$k_2$};\draw (3.6,1.8)--(4.4,1.8);
+\draw[spring] (1.6,0)--(1.6,-1.5) node[midway,right] {$k_1$};
+\draw[fill=gray!10] (1.25,-2.1) rectangle (1.95,-1.5) node[midway] {$m$};
+\draw[<->] (0,.55)--node[above] {$a$}(1.6,.55);
+\draw[<->] (0,1.1)--node[above] {$b$}(4,1.1);
 
-  % Rod AB (horizontal)
-  \coordinate (A) at (-2.5, 1.6);
-  \coordinate (B) at (1.8, 1.6);
-  \coordinate (C) at (-0.6, 1.6);
-
-  \draw[very thick] (A) -- (B);
-  \node[dot_node, label=left:$A$] at (A) {};
-  \node[above right] at (B) {$B$};
-
-  % Spring k attached at C
-  \draw[spring] (-0.6, 3.0) -- (C) node[midway, right=4pt] {$k$};
-  \node[dot_node] at (C) {};
-
-  % Mass m at B
-  \draw[thick, fill=gray!45] (B) circle (0.22);
-  \node[right=6pt] at (B) {$m$};
-
-  % Dimensions l1 and l (or a and l)
-  \draw[<->, >=Latex, thin] (-2.5, 1.15) -- (-0.6, 1.15) node[midway, fill=white, inner sep=1.5pt] {$l_1$};
-  \draw[<->, >=Latex, thin] (-2.5, 0.65) -- (1.8, 0.65) node[midway, fill=white, inner sep=1.5pt] {$l$};
-  \draw[dashed_line] (-0.6, 1.6) -- (-0.6, 1.05);
-  \draw[dashed_line] (1.8, 1.6) -- (1.8, 0.55);
 \end{tikzpicture}

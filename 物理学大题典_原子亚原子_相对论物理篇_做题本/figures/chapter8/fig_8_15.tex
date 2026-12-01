@@ -1,0 +1,24 @@
+\begin{tikzpicture}[>=Stealth]
+  % Left: 164Dy
+  \node[above] at (0.7,2.85) {\footnotesize $\mu\,(\text{n.m.})$};
+  \node[above] at (0.1,2.4) {\footnotesize $E\,(\mathrm{keV})$};
+  \node[above] at (1.5,2.4) {\footnotesize $T_{1/2}\,(10^{-12}\mathrm{s})$};
+  \foreach \y/\e/\t in {0/0/, 0.55/73.9/, 1.1/242.3/170, 1.65/501.3/30, 2.2/844.2/} {
+    \draw[thick] (0.4,\y) -- (1.4,\y);
+    \node[left] at (0.4,\y) {\footnotesize \e};
+    \ifx\t\empty\else \node[right] at (1.4,\y) {\footnotesize \t}; \fi
+  }
+  \node at (1.05,0.82) {\scriptsize $0.71\pm0.02$};
+  \node at (1.05,1.38) {\scriptsize $1.36\pm0.11$};
+  \node[below] at (0.9,-0.2) {${}^{164}_{66}\mathrm{Dy}$};
+
+  \draw[thick] (2.5,-0.3) -- (2.5,2.6);
+
+  % Right: 163Ho
+  \node[above] at (3.1,2.1) {\footnotesize $E\,(\mathrm{keV})$};
+  \foreach \y/\e in {0/0, 0.5/100.0, 1.0/222.2, 1.5/366.6, 2.0/531.8} {
+    \draw[thick] (3.3,\y) -- (4.3,\y);
+    \node[left] at (3.3,\y) {\footnotesize \e};
+  }
+  \node[below] at (3.8,-0.2) {${}^{163}_{67}\mathrm{Ho}$};
+\end{tikzpicture}

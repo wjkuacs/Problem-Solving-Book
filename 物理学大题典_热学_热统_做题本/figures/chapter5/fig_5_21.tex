@@ -1,0 +1,45 @@
+\begin{tikzpicture}[>=Stealth, scale=1.0]
+  % Ceiling support
+  \draw[thick] (-0.9,5.4) -- (0.9,5.4);
+  \foreach \x in {-0.75,-0.45,-0.15,0.15,0.45,0.75} {
+    \draw[thick] (\x,5.4) -- (\x+0.2,5.65);
+  }
+  % Suspension wire and mirror M
+  \draw[thick] (0,5.4) -- (0,5.05);
+  \draw[thick] (0,4.9) circle (0.15);
+  \node[right] at (0.2,4.9) {M};
+  \draw[thick] (-0.08,4.77) -- (-0.8,4.0);
+  \draw[thick] (0.08,4.77) -- (0.8,4.0);
+
+  % Outer cylinder top & sides
+  \draw[thick] (0,4.0) ellipse (1.8 and 0.52);
+  \draw[thick] (-1.8,4.0) -- (-1.8,0.6);
+  \draw[thick] (1.8,4.0) -- (1.8,0.6);
+  % Outer cylinder bottom (front solid, back dashed)
+  \draw[thick] (-1.8,0.6) arc (180:360:1.8 and 0.52);
+  \draw[dashed, thick] (-1.8,0.6) arc (180:0:1.8 and 0.52);
+
+  % Inner cylinder top & dashed walls/bottom
+  \draw[thick] (0,4.0) ellipse (0.8 and 0.24);
+  \draw[dashed, thick] (-0.8,4.0) -- (-0.8,0.9);
+  \draw[dashed, thick] (0.8,4.0) -- (0.8,0.9);
+  \draw[dashed, thick] (0,0.9) ellipse (0.8 and 0.24);
+
+  % Centerline
+  \draw[dash dot, thick] (0,4.0) -- (0,-0.2);
+
+  % Radii a and b
+  \draw[thick] (0,4.0) -- (0.55,3.82);
+  \node[below left] at (0.4,3.85) {$a$};
+  \draw[thick] (0,4.0) -- (1.8,4.0);
+  \node[above] at (1.25,4.02) {$b$};
+
+  % Length L dimension
+  \draw[thick] (1.8,4.0) -- (2.45,4.0);
+  \draw[thick] (1.8,0.6) -- (2.45,0.6);
+  \draw[<->, thick] (2.25,0.6) -- (2.25,4.0) node[midway, right] {$L$};
+
+  % Rotating shaft at bottom
+  \draw[thick] (-0.12,0.08) -- (-0.12,-0.35) arc (180:360:0.12) -- (0.12,0.08);
+  \draw[->, thick] (-0.55,-0.15) .. controls (-0.2,-0.28) and (0.2,-0.28) .. (0.55,-0.15) node[right] {$\omega$};
+\end{tikzpicture}

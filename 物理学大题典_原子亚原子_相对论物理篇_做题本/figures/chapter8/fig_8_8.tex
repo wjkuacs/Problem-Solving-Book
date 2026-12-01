@@ -1,0 +1,5 @@
+\begin{tikzpicture}[>=Stealth]
+  \draw[->,thick] (-0.4,0) -- (3.2,0) node[right] {$r$};
+  \draw[->,thick] (0,-2.1) -- (0,0.6) node[above] {$V(r)$};
+  \draw[thick,domain=0:2.6,samples=60] plot (\x, {-1.8/(1+exp(4*(\x-1.0)))});
+\end{tikzpicture}

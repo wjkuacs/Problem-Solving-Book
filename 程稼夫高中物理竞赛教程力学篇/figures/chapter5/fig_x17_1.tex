@@ -1,13 +1,11 @@
-\begin{tikzpicture}[scale=0.85]
-  % Roof
-  \draw[thick] (0,0.8) -- (3.8,2.8) -- (3.8,0.8);
-  \draw[dashed_line] (0,0.8) -- (3.8,0.8);
-  % Angle theta
-  \draw (0.9,0.8) arc (0:27.7:0.9);
-  \node at (1.2,1.02) {$\theta$};
-  % Chain on roof + hanging part a
-  \draw[very thick, dashed] (1.3,1.52) -- (3.8,2.84);
-  \draw[very thick, dashed] (3.8,2.84) -- (3.8,1.6);
-  \node[right] at (3.8,2.2) {$a$};
-  \node[above left] at (2.5,2.2) {$L-a$};
+% 5-习17：按题干及原图核对修正
+\begin{tikzpicture}[scale=0.9,thick]
+
+\draw (0,2.5)--(4,.5)--(4,-1.8);
+\draw[line width=2pt] (.3,2.35)--(4,.5)--(4,-1.3);
+\draw[dashed] (2.5,.5)--(4,.5);
+\draw (3.2,.5) arc (180:153.435:.8) node[left] {$\theta$};
+\draw[<->] (4.5,.5)--node[right] {$a$}(4.5,-1.3);
+\node[above,rotate=-26.565] at (2,1.5) {$L-a$};
+
 \end{tikzpicture}

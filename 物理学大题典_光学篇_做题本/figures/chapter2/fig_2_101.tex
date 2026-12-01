@@ -1,0 +1,14 @@
+% TikZ vector diagram; given geometry only.
+\begin{tikzpicture}[line width=.65pt,>=Latex,font=\small,ray/.style={postaction={decorate},decoration={markings,mark=at position .56 with {\arrow{Latex}}}}]
+\draw[thin,dashed] (-3,0) -- (4,0);
+\draw (0,-.1)--(0,-1.2)--(3,-1.2)--(3,1.2)--(0,1.2)--(0,.1);\draw[->] (-2.5,0) -- (-2.5,0.8);
+\draw[very thick] (3,-1.2) -- (3,1.2);
+\node[above] at (3,1.2) {胶片};
+\draw[ray] (-2.5,0.8) -- (0,0);
+\draw[ray] (0,0) -- (3,-0.96);
+\draw[<->,thin] (-2.5,-1.7) -- node[fill=white,inner sep=1pt] {$L$} (0,-1.7);
+\draw[<->,thin] (0,-1.7) -- node[fill=white,inner sep=1pt] {$P$} (3,-1.7);
+\node[right] at (0.2,0.1) {$d$};
+
+
+\end{tikzpicture}

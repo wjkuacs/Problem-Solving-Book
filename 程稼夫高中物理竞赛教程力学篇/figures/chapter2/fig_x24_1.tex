@@ -1,23 +1,13 @@
-\begin{tikzpicture}[scale=0.9]
-  % Axes
-  \draw[axis] (-0.3,0) -- (3.8,0) node[right] {$x$};
-  \draw[axis] (0,-0.3) -- (0,3.2) node[above] {$y$};
-  \node[below left] at (0,0) {$O$};
+% 2-习24：按题干及原图核对修正
+\begin{tikzpicture}[scale=0.9,thick]
 
-  % Rod AB of length l
-  \coordinate (A) at (3.0,0);
-  \coordinate (B) at (0,2.2);
-  \coordinate (P) at ($(B)!0.38!(A)$);
+\draw[->] (0,0)--(4.6,0) node[right] {$x$};
+\draw[->] (0,0)--(0,3.8) node[above] {$y$};
+\coordinate (A) at (4,0);\coordinate (B) at (0,3);\coordinate (P) at (2.4,1.2);
+\draw (A)--(B); \foreach \p in {A,B,P}\fill (\p) circle (.055) node[above right] {$\p$};
+\node[below left] at (0,0) {$O$};
+\draw (0,2.35) arc (-90:-36.87:.65) node[below right] {$\theta$};
+\draw[->] (-.35,3)--(-.35,2.05) node[left] {$v_B$};
+\node[above right] at (2.1,1.6) {$BP=\alpha AB$};
 
-  \draw[very thick] (A) -- (B);
-  \node[dot_node, label=below:$A$] at (A) {};
-  \node[dot_node, label=left:$B$] at (B) {};
-  \node[dot_node, label=above right:$P$] at (P) {};
-
-  % Velocity v_B downward
-  \draw[vel] (B) -- ++(0,-0.95) node[left, midway] {$\vec{v}_B$};
-
-  % Angle theta at A
-  \draw[thin] (2.3,0) arc (180:143.7:0.7);
-  \node[font=\small] at (2.05,0.26) {$\theta$};
 \end{tikzpicture}

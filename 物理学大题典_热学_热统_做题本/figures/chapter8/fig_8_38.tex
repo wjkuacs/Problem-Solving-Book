@@ -1,0 +1,22 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % Top ellipse
+  \draw (0,3.2) ellipse (1.15 and 0.35);
+
+  % Sides and bottom arc
+  \draw (-1.15,0) -- (-1.15,3.2);
+  \draw (1.15,0) -- (1.15,3.2);
+  \draw (-1.15,0) arc (180:360:1.15 and 0.35);
+
+  % Axis and rotation arrow
+  \draw (0,3.2) -- (0,4.1);
+  \draw[->] (-0.45,3.88) arc (210:330:0.52 and 0.16) node[right] {$\omega$};
+
+  % Radius R
+  \draw (0,3.2) -- (1.15,3.2);
+  \node[above] at (0.62,3.18) {$R$};
+
+  % Dimension L
+  \draw[thin] (1.15,3.2) -- (1.95,3.2);
+  \draw[thin] (1.25,0) -- (1.95,0);
+  \draw[thin, <->] (1.75,0) -- (1.75,3.2) node[midway, fill=white, inner sep=2pt] {$L$};
+\end{tikzpicture}

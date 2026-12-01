@@ -1,0 +1,22 @@
+\begin{tikzpicture}[>=Stealth, scale=1.0]
+  % Baseline
+  \draw[thick] (0,0) -- (7.4,0);
+
+  % Mountain profile
+  \draw[thick] (0.6,0) .. controls (2.2,1.4) and (3.2,2.9) .. (4.2,2.9)
+    .. controls (5.0,2.9) and (5.8,1.5) .. (6.8,0);
+
+  % Points H0, H1, H2, H3
+  \node[above left] at (0.6,0.05) {$H_0$};
+  \node[above left] at (2.3,1.5) {$H_1$};
+  \node[above] at (4.2,2.98) {$H_2$};
+  \node[above right] at (6.8,0.05) {$H_3$};
+
+  % Airflow arrows ascending
+  \draw[->, thick] (1.0,0.9) .. controls (1.25,1.2) and (1.4,1.35) .. (1.65,1.5);
+  \draw[->, thick] (2.7,2.45) .. controls (3.0,2.7) and (3.2,2.85) .. (3.5,3.0);
+
+  % Airflow arrows descending
+  \draw[->, thick] (5.1,2.85) .. controls (5.3,2.55) and (5.45,2.3) .. (5.65,2.05);
+  \draw[->, thick] (6.1,1.35) .. controls (6.3,1.05) and (6.45,0.8) .. (6.65,0.55);
+\end{tikzpicture}

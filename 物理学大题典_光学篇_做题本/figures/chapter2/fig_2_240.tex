@@ -1,0 +1,25 @@
+% TikZ vector diagram; given geometry only.
+\begin{tikzpicture}[line width=.65pt,>=Latex,font=\small,ray/.style={postaction={decorate},decoration={markings,mark=at position .56 with {\arrow{Latex}}}}]
+\begin{scope}[shift={(0,0)}]
+\draw[thin,dashed] (-2,0) -- (3,0);
+\draw[fill=gray!10] (-.5,-1) rectangle (.5,1);\draw[very thick] (2,-1) -- (2,1);
+\node[above] at (2,1) {偏振片};
+\draw[ray] (-2,0) -- (-0.6,0);
+\draw[->] (0,-0.7) -- (0,0.7);
+\node[right] at (0,0.7) {$E$};
+\draw[<->,thin] (-0.5,1.4) -- node[fill=white,inner sep=1pt] {$l$} (0.5,1.4);
+\node[below] at (0,-1.4) {图1};
+\end{scope}
+\begin{scope}[shift={(6,0)}]
+\draw[thin,dashed] (-2,0) -- (3,0);
+\draw[fill=gray!10] (-.5,-1) rectangle (.5,1);\draw (-.5,0)--(.5,0);\draw[very thick] (2,-1.2) -- (2,1.2);
+\node[above] at (2,1.2) {幕};
+\node[above] at (0,0.4) {$E$};
+\node[above] at (0,-0.4) {$E=0$};
+\draw[ray] (-2,0.5) -- (-0.6,0.5);
+\draw[ray] (-2,-0.5) -- (-0.6,-0.5);
+\node[below] at (0,-1.4) {图2};
+\end{scope}
+
+
+\end{tikzpicture}

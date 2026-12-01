@@ -18,14 +18,16 @@
   % Tangent point P on inner cylinder and pulley Q
   % Rope angle phi = 30 deg -> normal at 120 deg
   \coordinate (P) at ($(O)+(120:\r)$);
-  \coordinate (Q) at (3.6,{1.4+0.7*sin(120)+(3.6+0.7*cos(60))*tan(30)});
-  \coordinate (Q) at (3.6,3.7);
-  \draw[rope] (P) -- (Q);
+
+  \coordinate (T) at ($(P)+(30:3.5)$);
+  \coordinate (Q) at ($(T)+(-60:.2)$);
+  \draw[rope] (P) -- (T);
+  \draw[rope] (T) arc (120:0:.2);
   \node[dot_node, label=above left:$P$] at (P) {};
 
   % Horizontal reference at P for angle varphi
   \draw[dashed_line] (P) -- ++(1.6,0);
-  \draw[thin] ($(P)+(0.8,0)$) arc (0:26.5:0.8);
+  \draw[thin] ($(P)+(0.8,0)$) arc (0:30:0.8);
   \node[font=\small] at ($(P)+(1.08,0.22)$) {$\varphi$};
 
   % Pulley Q

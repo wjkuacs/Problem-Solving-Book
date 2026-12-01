@@ -1,45 +1,10 @@
-% fig_p24_1.tex
-\begin{tikzpicture}[scale=1.0]
-  % Top part (a): two coaxial rings
-  \def\a{0.62}
-  \def\ya{2.2}
-  \draw[thick] (-2.2,\ya) -- (-\a,\ya);
-  \draw[thick] (-\a,\ya) -- (\a,\ya);
-  \draw[thick] (\a,\ya) -- (2.2,\ya);
+% 1-练24：按题干及原图核对修正
+\begin{tikzpicture}[scale=0.9,thick]
 
-  % Rings
-  \draw[thick] (-\a,\ya) ellipse (0.22cm and 0.65cm);
-  \draw[thick] (\a,\ya) ellipse (0.22cm and 0.65cm);
-  \node[above left=1pt] at (-\a-0.1,\ya+0.6) {$-$};
-  \node[above left=1pt] at (\a-0.1,\ya+0.6) {$+$};
+\draw[dashed,->] (-3,0)--(3.5,0);
+\draw (-.8,0) ellipse (.25 and .9) (.8,0) ellipse (.25 and .9);
+\node[above] at (-.8,.9) {$-q$};\node[above] at (.8,.9) {$+q$};
+\fill (3,0) circle (.06) node[above] {$+Q$};\draw[->] (2.9,0)--(2,0) node[above] {$v_0$};
+\node[below] at (-.8,-.9) {$-a$};\node[below] at (.8,-.9) {$a$};\node[below] at (0,0) {$O$};
 
-  % Incoming positive particle
-  \fill (2.9,\ya) circle (1.6pt) node[above=2pt] {$+$};
-  \draw[->, >=Latex, thick] (2.75,\ya) -- (2.35,\ya);
-  \node at (3.0, 1.35) {(a)};
-
-  % Vertical dashed lines connecting rings to r-axis
-  \draw[dashed] (-\a,\ya+0.85) -- (-\a,-1.2);
-  \draw[dashed] (\a,\ya+0.85) -- (\a,-1.2);
-
-  % Bottom part: U(r) vs r
-  \draw[axis] (-3.0,0) -- (3.0,0) node[below] {$r$};
-  \draw[axis] (0,-1.35) -- (0,1.25) node[right] {$U(r)$};
-  \node[below right=1pt] at (0,0) {$O$};
-
-  % Potential curve: odd function peaking at +/- rm
-  \draw[thick, smooth, domain=-2.8:2.8, samples=80] plot (\x, {1.45*\x / (1 + \x*\x)^1.2});
-
-  % Labels -a, a, -rm, rm, Um, -Um
-  \node[below left=-1pt] at (-\a,0) {$-a$};
-  \node[below=1pt] at (\a,0) {$a$};
-
-  \def\rm{1.22}
-  \def\Um{0.68}
-  \draw[dashed] (\rm,0) -- (\rm,\Um) -- (0,\Um);
-  \draw[dashed] (-\rm,0) -- (-\rm,-\Um) -- (0,-\Um);
-  \node[below=1pt] at (\rm,0) {$r_{\mathrm{m}}$};
-  \node[above=1pt] at (-\rm,0) {$-r_{\mathrm{m}}$};
-  \node[right=2pt] at (0,\Um) {$U_{\mathrm{m}}$};
-  \node[left=2pt] at (0,-\Um) {$-U_{\mathrm{m}}$};
 \end{tikzpicture}

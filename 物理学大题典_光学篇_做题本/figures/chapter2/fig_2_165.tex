@@ -1,0 +1,56 @@
+% TikZ vector diagram; given geometry only.
+\begin{tikzpicture}[line width=.65pt,>=Latex,font=\small,ray/.style={postaction={decorate},decoration={markings,mark=at position .56 with {\arrow{Latex}}}}]
+\begin{scope}[shift={(0,2.8)}]
+\draw[->] (0,0) -- (5,0);
+\draw[->] (0,0) -- (0,1.3);
+\node[right] at (5,0) {$x$};
+\node[above] at (0,1.3) {$f(x)$};
+\draw[] (0.0,0) -- (0.0,1) -- (0.3,1) -- (0.3,0);
+\draw[] (0.65,0) -- (0.65,1) -- (0.95,1) -- (0.95,0);
+\draw[] (1.3,0) -- (1.3,1) -- (1.6,1) -- (1.6,0);
+\draw[] (1.9500000000000002,0) -- (1.9500000000000002,1) -- (2.25,1) -- (2.25,0);
+\draw[] (2.6,0) -- (2.6,1) -- (2.9,1) -- (2.9,0);
+\draw[] (3.25,0) -- (3.25,1) -- (3.55,1) -- (3.55,0);
+\draw[] (3.9000000000000004,0) -- (3.9000000000000004,1) -- (4.2,1) -- (4.2,0);
+\draw[<->,thin] (1.3,-0.3) -- node[fill=white,inner sep=1pt] {$a$} (1.6,-0.3);
+\draw[<->,thin] (1.3,-0.65) -- node[fill=white,inner sep=1pt] {$\tau$} (1.95,-0.65);
+\node[above] at (2.3,1.6) {图1};
+\end{scope}
+\begin{scope}[shift={(6,2.8)}]
+\draw[->] (0,0) -- (5,0);
+\draw[->] (0,0) -- (0,1.3);
+\node[right] at (5,0) {$x$};
+\node[above] at (0,1.3) {$f(x)$};
+\draw[] (0.0,0) -- (0.0,1) -- (0.3,1) -- (0.3,0);
+\draw[] (0.65,0) -- (0.65,1) -- (0.95,1) -- (0.95,0);
+\draw[] (1.3,0) -- (1.3,1) -- (1.6,1) -- (1.6,0);
+\draw[] (1.9500000000000002,0) -- (1.9500000000000002,1) -- (2.25,1) -- (2.25,0);
+\draw[] (2.6,0) -- (2.6,1) -- (2.9,1) -- (2.9,0);
+\draw[] (3.25,0) -- (3.25,1) -- (3.55,1) -- (3.55,0);
+\draw[] (3.9000000000000004,0) -- (3.9000000000000004,1) -- (4.2,1) -- (4.2,0);
+\draw[<->,thin] (1.3,-0.3) -- node[fill=white,inner sep=1pt] {$a$} (1.6,-0.3);
+\draw[<->,thin] (1.3,-0.65) -- node[fill=white,inner sep=1pt] {$\tau$} (1.95,-0.65);
+\node[above] at (2.3,1.6) {图2};
+\draw[<->,thin] (0,-1) -- node[fill=white,inner sep=1pt] {$b$} (4.2,-1);
+\end{scope}
+\begin{scope}[shift={(2,0)}]
+\draw[thin,dashed] (-1,0) -- (7,0);
+\draw[very thick] (0,-1.1) -- (0,1.1);
+\node[above] at (0,1.1) {$O$};
+\draw[<->] (1.5,-1.2) -- (1.5,1.2);
+\node[above] at (1.5,1.2) {$L_1$};
+\draw[very thick] (3,-1.1) -- (3,1.1);
+\node[above] at (3,1.1) {$T$};
+\draw[<->] (4.5,-1.2) -- (4.5,1.2);
+\node[above] at (4.5,1.2) {$L_2$};
+\draw[very thick] (6,-1.1) -- (6,1.1);
+\node[above] at (6,1.1) {$I$};
+\draw[<->,thin] (0,-1.6) -- node[fill=white,inner sep=1pt] {$F$} (1.5,-1.6);
+\draw[<->,thin] (1.5,-1.6) -- node[fill=white,inner sep=1pt] {$F$} (3.0,-1.6);
+\draw[<->,thin] (3,-1.6) -- node[fill=white,inner sep=1pt] {$F$} (4.5,-1.6);
+\draw[<->,thin] (4.5,-1.6) -- node[fill=white,inner sep=1pt] {$F$} (6.0,-1.6);
+\node[below] at (3,-2) {图3};
+\end{scope}
+
+
+\end{tikzpicture}

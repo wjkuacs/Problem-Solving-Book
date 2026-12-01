@@ -1,0 +1,721 @@
+\bookchapter{8}{麦克斯韦-玻尔兹曼统计}
+
+\begin{problem}{8.1}
+已知经典理想气体的分子按速度的分布函数为
+
+\[
+f \left(v _ {x}, v _ {y}, v _ {z}\right) = \exp \left\{a - b \left[ \left(v _ {x} - v _ {0 x}\right) ^ {2} + \left(v _ {y} - v _ {0 y}\right) ^ {2} + \left(v _ {z} - v _ {0 z}\right) ^ {2} \right] \right\}
+\]
+
+式中， $\displaystyle v_{x}$ 、 $\displaystyle v_{y}$ 、 $\displaystyle v_{z}$ 是分子速度的三个分量；a、b、 $\displaystyle v_{0x}$ 、 $\displaystyle v_{0y}$ 、 $\displaystyle v_{0z}$ 是待定参数．试用如下条件确定待定参数：
+
+\[
+n = \iiint f (v _ {x}, v _ {y}, v _ {z}) \mathrm{d} v _ {x} \mathrm{d} v _ {y} \mathrm{d} v _ {z}
+\]
+
+\[
+\bar {v} _ {x} = \frac {1}{n} \iiint v _ {x} f (v _ {x}, v _ {y}, v _ {z}) \mathrm{d} v _ {x} \mathrm{d} v _ {y} \mathrm{d} v _ {z}
+\]
+
+\[
+\bar {v} _ {y} = \frac {1}{n} \iiint v _ {y} f (v _ {x}, v _ {y}, v _ {z}) \mathrm{d} v _ {x} \mathrm{d} v _ {y} \mathrm{d} v _ {z}
+\]
+
+\[
+\bar {v} _ {z} = \frac {1}{n} \iiint v _ {z} f (v _ {x}, v _ {y}, v _ {z}) d v _ {x} d v _ {y} d v _ {z}
+\]
+
+\[
+\begin{array}{r l} \bar {\varepsilon} & = \frac {1}{n} \iiint \frac {1}{2} m (v _ {x} ^ {2} + v _ {y} ^ {2} + v _ {z} ^ {2}) f (v _ {x}, v _ {y}, v _ {z}) \mathrm{d} v _ {x} \mathrm{d} v _ {y} \mathrm{d} v _ {z} \\ & = \frac {3}{2} k T + \frac {1}{2} m (\bar {v} _ {x} ^ {2} + \bar {v} _ {y} ^ {2} + \bar {v} _ {z} ^ {2}) \end{array}
+\]
+
+式中， $\displaystyle n = N / V, N, V, n$ 分别为气体的粒子数、体积、粒子数密度， $\displaystyle \bar{v}_x, \bar{v}_y, \bar{v}_z$ 为分子平均速度的三个分量， $\displaystyle \bar{\epsilon}$ 是分子的平均动能， $\displaystyle m$ 是分子的质量， $\displaystyle k$ 是玻尔兹曼常量。
+\end{problem}
+
+\begin{problem}{8.2}
+设经典理想气体中速率小于最概然速率 $\displaystyle v_{\mathrm{p}}$ 的分子数为 $\displaystyle N_{\mathrm{p}}$ ，气体分子总数为 $\displaystyle N$ . 试证明：比值 $\displaystyle r \equiv N_{\mathrm{p}} / N$ 和气体的温度 $\displaystyle T$ 无关．求这个比值．
+\end{problem}
+
+\begin{problem}{8.3}
+已知经典理想气体的分子的动能为 $\displaystyle \varepsilon$ . 试证明
+
+(1) $\displaystyle \overline{(\varepsilon - \bar{\varepsilon})^2} = \overline{\varepsilon^2} - \bar{\varepsilon}^2$ ; 
+
+(2) $\displaystyle \bar{\varepsilon} = \frac{3}{2} kT;$ 
+
+(3) $\displaystyle \overline{\varepsilon^2} = \frac{15}{4} k^2 T^2;$ 
+
+\[
+(4) \sqrt {(\varepsilon - \bar {\varepsilon}) ^ {2}} = \sqrt {\frac {2}{3} \bar {\varepsilon}} = \sqrt {\frac {3}{2}} k T;
+\]
+
+(5) $\displaystyle \varepsilon_{\mathrm{m}} = \frac{1}{2} kT.$ 
+
+式中， $\displaystyle \varepsilon_{\mathrm{m}}$ 是分子能量的最概然值，即当 $\displaystyle \varepsilon = \varepsilon_{\mathrm{m}}$ 时，气体分子按分子动能 $\displaystyle \varepsilon$ 的分布函数 $\displaystyle g(\varepsilon)$ 取极大值。
+\end{problem}
+
+\begin{problem}{8.4}
+从处于热力学平衡态的经典理想气体中任取两个分子.
+
+(1) 试求两个分子的总能量 $\displaystyle \varepsilon = \varepsilon_{1} + \varepsilon_{2}$ 处在 $\displaystyle \varepsilon$ 与 $\displaystyle \varepsilon + d\varepsilon$ 之间的概率 $\displaystyle \psi(\varepsilon)d\varepsilon$ ;
+
+(2) 证明两个分子的总能量的平均值 $\displaystyle \bar{\varepsilon}=3kT$ .
+\end{problem}
+
+\begin{problem}{8.5}
+由于多普勒效应,高温火炉中的气体的发射光谱线被加宽了.
+
+(1) 证明光谱线的强度 I 与波长 $\displaystyle \lambda$ 间有如下关系：
+
+\[
+I (\lambda) \propto \exp \left[ - \frac {m c ^ {2} (\lambda - \lambda_ {0}) ^ {2}}{2 \lambda_ {0} ^ {2} k T} \right]
+\]
+
+式中， $\displaystyle m$ 为分子质量， $\displaystyle c$ 为光速， $\displaystyle \lambda_0$ 为静止分子发射的光谱线的波长， $\displaystyle k$ 为玻尔兹曼常量， $\displaystyle T$ 为气体温度。如果分子在 $\displaystyle x$ 方向运动，则 $\displaystyle \lambda = \lambda_0(1 + v_x / c), -c < v_x < c$ ；
+
+(2) 求光谱线的波长的平均值 $\displaystyle \bar{\lambda}$ 及弥散宽度 $\displaystyle \Delta\lambda=\sqrt{(\lambda-\bar{\lambda})^{2}}$ .
+\end{problem}
+
+\begin{problem}{8.6}
+若分子在 $\displaystyle n$ 维空间中的平动能量与动量的 $\displaystyle s$ 次方成正比．证明：关系式 $\displaystyle pV = sU / n$ 适用于所有理想气体，式中 $\displaystyle p$ 是气体压强， $\displaystyle V$ 是气体在 $\displaystyle n$ 维空间中的“体积”， $\displaystyle U$ 是体系的与分子平动相关联的能量．
+\end{problem}
+
+\begin{problem}{8.7}
+假设气体分子与器壁的碰撞是非弹性碰撞。在碰撞时，分子只能把能量的 $\displaystyle \alpha$ 部分传给器壁。求气体在单位时间传给单位面积器壁的能量。气体的温度为 $\displaystyle T$ ，分子质量为 $\displaystyle m$ ，分子数密度为 $\displaystyle n$ 。
+\end{problem}
+
+\begin{problem}{8.8}
+一容器储有压强为 $\displaystyle p$ 的经典理想气体, 容器外为真空. 器壁上有面积为 $\displaystyle A$ 的小孔, 孔径远小于气体分子的平均自由程. 气体分子经小孔泻流进入真空后, 打在与小孔相距 $\displaystyle L$ , 半径为 $\displaystyle R$ 的圆盘上. 圆盘的中轴线穿过小孔. 如图 8.1 所示. 假设泻流分子被圆盘弹性反射. 试证明: 当 $\displaystyle R \ll L$ 时, 泻流分子施加在圆盘上的力为 $\displaystyle f = 3pA(R / L)^2 / 2$ .
+\questionfigure{figures/chapter8/fig_8_8.tex}{8.8}
+\end{problem}
+
+\begin{problem}{8.9}
+在薄壁长方体容器内储有汞蒸气, 温度为 $\displaystyle T$ , 压强 $\displaystyle p$ 很低. 器壁上有一半径为 $\displaystyle a$ 的小孔, 半径 $\displaystyle a$ 小于汞原子的平均自由程 $\displaystyle \bar{\lambda}$ . 孔上方距离 $\displaystyle h$ 处, 有一与器壁平行的金属收集屏. 碰到金属屏的汞蒸气被冷却, 并立即凝结在屏上. 在收集屏上, 汞的质量与角 $\displaystyle \theta$ 及时间 $\displaystyle t$ 有关, $\displaystyle \theta$ 是孔与收集点的连线和孔的法线之间的夹角. 见图 8.2. 试导出汞质量在收集屏上的分布的表达式.
+\questionfigure{figures/chapter8/fig_8_9.tex}{8.9}
+\end{problem}
+
+\begin{problem}{8.10}
+证明: 气体在单位时间与单位面积器壁碰撞的次数为 $\displaystyle \Gamma = n\bar{v}/4, \bar{v}$ 是平均速率. 这个公式同样适用于理想气体及粒子间有相互作用的气体.
+\end{problem}
+
+\begin{problem}{8.11}
+已知水与其上方的蒸汽处于平衡。水蒸气可看作是经典理想气体，并可设凡是碰到水面上的水汽分子都凝结成水。水的温度为 $\displaystyle 25^{\circ}C$ ，饱和蒸气压 p=23.8mmHg。求单位时间从单位面积水面蒸发出来的分子数。
+\end{problem}
+
+\begin{problem}{8.12}
+在温度 $\displaystyle 0^{\circ}C$ ，汞的平衡蒸汽压 $\displaystyle p=1.85\times10^{-4}mmHg$ 。如果汞的蒸汽被迅速抽走：
+
+(1) 证明: 在给定温度下, 汞的单位表面积的蒸发速率 r 与汞的平衡蒸汽压 p 成正比;
+
+(2) 试估计 r 的数值.
+\end{problem}
+
+\begin{problem}{8.13}
+一容器盛有稀薄气体．气体体积为 V，压强为 p，分子数密度为 n．容器壁上有一小孔，小孔面积为 A，孔径远远小于气体分子平均自由程，气体通过这一小孔泄入真空．
+
+(1) 证明气体泄入真空的速率为
+
+\[
+- \frac {\mathrm{d} N}{\mathrm{d} t} = n A \sqrt {\frac {k T}{2 \pi m}} = A \sqrt {\frac {n p}{2 \pi m}}
+\]
+
+如果保持温度不变,则气体压强减低到一半所需要的时间为
+
+\[
+t = \frac {4 V \ln 2}{A v}
+\]
+
+式中， $\displaystyle \bar{v}=\sqrt{8kT/\pi m}$ 是气体分子的平均速率。
+
+(2) 设具有孔的器壁为 $\displaystyle yz$ 平面。证明通过小孔进入真空之后的气体在 $\displaystyle x$ 方向的速度分布为
+
+\[
+g (v _ {x}) \mathrm{d} v _ {x} = \frac {m}{k T} v _ {x} \exp \left(- \frac {m v _ {x} ^ {2}}{2 k T}\right) \mathrm{d} v _ {x}
+\]
+
+(3) 在进入真空后, 气体分子的平均动能有无变化?
+\end{problem}
+
+\begin{problem}{8.14}
+证明:经典理想气体的两个分子的相对速率的平均值为 $\displaystyle \bar{v}_{r}=\sqrt{2}\bar{v}$ ，式中 $\displaystyle \bar{v}=\sqrt{8kT/\pi m}$ 是气体分子的平均速率。
+\end{problem}
+
+\begin{problem}{8.15}
+混合理想气体由两种分子组成, 温度为 $\displaystyle T$ . 两种分子的质量和数密度分别为 $\displaystyle m_{1}, n_{1}$ 及 $\displaystyle m_{2}, n_{2}$ . 试求一个第一种分子与第二种分子的碰撞频率的平均值.
+\end{problem}
+
+\begin{problem}{8.16}
+证明定域体系的熵 $\displaystyle S$ 可表示为
+
+\[
+S = - N k \sum_ {i} P _ {i} \ln P _ {i}
+\]
+
+式中， $\displaystyle k$ 是玻尔兹曼常量， $\displaystyle N$ 是气体粒子数， $\displaystyle P_{i} = N_{i} / g_{i}N$ 为气体分子占有单粒子能级 $\displaystyle i$ 上的一个态的概率， $\displaystyle g_{i}$ 和 $\displaystyle N_{i}$ 分别为单粒子能级 $\displaystyle i$ 的简并度与占有数。
+\end{problem}
+
+\begin{problem}{8.17}
+对经典理想气体, 证明熵 $\displaystyle S = -k \sum_{i} f_{i} \ln f_{i} + N k, f_{i}$ 是在单粒子量子态 $\displaystyle i$ 上的占有数.
+\end{problem}
+
+\begin{problem}{8.18}
+一物体有 $\displaystyle N$ 个粒子, 每个粒子有两个能级, 其能量与简并度分别为 $\displaystyle \varepsilon_{1}, g_{1}$ 和 $\displaystyle \varepsilon_{2}, g_{2}$ , 并且 $\displaystyle \varepsilon_{2} > \varepsilon_{1}, g_{2} > g_{1}$ . 试求
+
+(1)物体的内能 $\displaystyle U(T)$ ;
+
+(2)物体的比热容 $\displaystyle c(T)$ ;
+
+(3)物体的熵 $\displaystyle S(T)$ , 并分别讨论 $\displaystyle T \to 0\mathrm{K}$ 和 $\displaystyle T \to \infty$ 两种极限情形.
+\end{problem}
+
+\begin{problem}{8.19}
+单原子分子经典理想气体的粒子数为 $\displaystyle N$ ，体积为 $\displaystyle V$ ，温度为 $\displaystyle T$ 。每个原子有两个内部能级 $\displaystyle \varepsilon_1 = 0$ 和 $\displaystyle \varepsilon_2 = \Delta$ 。试求
+
+(1) 化学势 $\displaystyle \mu;$ 
+
+(2) 自由能 F;
+
+(3)熵 $\displaystyle S$ ;
+
+(4) 压强 p;
+
+(5)定压比热容 $\displaystyle c_{p}$ .
+\end{problem}
+
+\begin{problem}{8.20}
+一固体有 $\displaystyle N$ 个彼此无相互作用的粒子。粒子的自旋量子数为1。每个粒子有三个量子态，量子数 $\displaystyle m = -1,0,1$ 。在固体中，处在量子态 $\displaystyle m = 1$ 和 $\displaystyle m = -1$ 的粒子，具有相同能量 $\displaystyle \varepsilon, \varepsilon > 0$ 。处在状态 $\displaystyle m = 0$ 的粒子，能量为零。试导出
+
+(1) 熵 S 与温度 T 的函数关系；
+
+(2) 在高温极限 $\displaystyle \varepsilon/kT \ll 1$ 下的比热容的表达式.
+\end{problem}
+
+\begin{problem}{8.21}
+一经典理想气体含有 $\displaystyle N$ 个全同的无相互作用的单原子分子．气体体积为 $\displaystyle V$ ，温度为 $\displaystyle T$ ．试证明：在高温下，理想气体的熵 $\displaystyle S$ 为
+
+\[
+S (N, T, V) = \frac {5}{2} N k - N k \ln (n \lambda^ {3})
+\]
+
+式中， $\displaystyle n = N / V$ 为气体分子数密度， $\displaystyle \lambda = h / \sqrt{2\pi mkT}$ 为气体分子的德布罗意热波长.
+\end{problem}
+
+\begin{problem}{8.22}
+一个体积为 $\displaystyle V$ 的容器被隔板分成两部分, 左边部分的体积为 $\displaystyle V_{1}$ , 右边部分的体积为 $\displaystyle V_{2}$ . 容器充满稀薄气体, 气体分子不能穿过隔板. 整个系统与外部热库处于热平衡, 热库温度为 $\displaystyle T$ .
+
+第一种情形: 左边有 $\displaystyle N_{1}$ 个 $\displaystyle He^{4}$ 分子, 右边有 $\displaystyle N_{2}$ 个 $\displaystyle He^{3}$ 分子. 在隔板上开一小孔后, 两边气体可均匀混合. 试求气体在混合前后的熵的改变量. 可以假定温度很高, 处理的是经典理想气体.
+
+第二种情形:容器两边都是充的 $\displaystyle He^{4}$ 气体,试求开孔前后的熵改变量.
+\end{problem}
+
+\begin{problem}{8.23}
+一圆柱形容器盛有经典理想气体, 气体压强为 $\displaystyle p_1$ , 温度为 $\displaystyle T_1$ . 圆柱容器有一个可以上下运动的活塞, 活塞面积为 $\displaystyle A$ , 质量为 $\displaystyle M_1$ . 这样, $\displaystyle p_1 = p_0 + M_1g / A$ , $\displaystyle p_0$ 为大气压强, $\displaystyle g$ 为重力加速度. 在活塞上突然放一个质量为 $\displaystyle M_2$ 的重物, 把气体绝热压缩到一个新的热平衡态. 假定气体密度均匀, 活塞运动时无摩擦阻力. 试求气体熵的改变量.
+\end{problem}
+
+\begin{problem}{8.24}
+一体系的体积为 $\displaystyle V$ ，能量为 $\displaystyle E$ 。体系由两个定域子系构成，并且都是近独立子系。两子系的粒子数分别为 $\displaystyle N_{1}$ 和 $\displaystyle N_{2}$ ，单粒子能级的能量及简并度分别为 $\displaystyle \epsilon_{1i}, g_{1i}$ 和 $\displaystyle \epsilon_{2j}, g_{2j}$ ，在各自单粒子能级上的占有数分别为 $\displaystyle \{a_{1i}\}$ 和 $\displaystyle \{a_{2j}\}$ 。试求
+
+(1) 体系的量子态数 W;
+
+(2) 在热力学平衡态的分布 $\displaystyle \{\overline{a_{1i}}\}, \{\overline{a_{2j}}\}$ ;
+
+(3) 体系的内能 U, 熵 S, 自由能 F 及化学势 $\displaystyle \mu$ .
+\end{problem}
+
+\begin{problem}{8.25}
+证明对于理想气体,在气体逸度 $\displaystyle \lambda = \exp (\mu / kT) \ll 1$ 时,下式成立:
+
+\[
+\lambda = n V _ {Q}
+\]
+
+其中， $\displaystyle \mu$ 为化学势， $\displaystyle n$ 为气体分子数密度， $\displaystyle V_{Q} = (h / 2\pi mkT)^{3/2}$ 为量子体积。
+\end{problem}
+
+\begin{problem}{8.26}
+能量概率．一经典无相互作用单原子气体处于热平衡．求出能量概率密度 $\displaystyle \rho(E)$ ，其中 E 为单个原子的能量，并详细说明求解过程．
+\end{problem}
+
+\begin{problem}{8.27}
+一个二能级系统 $\displaystyle E_0$ 及 $\displaystyle E_{1}$ 在温度 $\displaystyle T$ 下被 $\displaystyle N$ 个粒子占据。占据形式满足经典统计规律。
+
+(1) 推导单个粒子平均能量的表达式；
+
+(2) 计算单个粒子的平均能量在 $\displaystyle T \rightarrow 0K$ 及 $\displaystyle T \rightarrow \infty$ 时与温度的关系；
+
+(3) 推导此 N 粒子系统的比热的表达式；
+
+(4) 计算 $\displaystyle T \rightarrow 0K$ 及 $\displaystyle T \rightarrow \infty$ 时的比热容.
+\end{problem}
+
+\begin{problem}{8.28}
+考虑一玻璃, 其部分组成原子可以占据两个稍有差别的位置, 由此产生能级偏差. 对第 $\displaystyle i$ 个原子, 这个能级差值是 $\displaystyle \Delta_{i}$ 和 $\displaystyle -\Delta_{i}$ .
+
+(1) 如果所有的 $\displaystyle \Delta_{i}$ 相等, 记为 $\displaystyle \Delta$ , 求由此对比热容产生的贡献(不计德拜比热);
+
+(2) 如果 $\displaystyle \Delta_{i}$ 随机地分布在 $\displaystyle \Delta_{0}>0$ 周围，求比热的低温行为，即 $\displaystyle kT\ll\Delta_{0}$ 时的行为（不依赖物理变量的积分可以保留）.
+\end{problem}
+
+\begin{problem}{8.29}
+某一分子的最低三个能级为 $\displaystyle E_{1} = 0, E_{2} = \varepsilon, E_{3} = 10\varepsilon$ . 证明在足够低(多低)的温度下，仅能级 $\displaystyle E_{1}, E_{2}$ 被占据。求分子在温度 $\displaystyle T$ 时的平均能量 $\displaystyle E$ 。求这些能级对摩尔比热容 $\displaystyle c_{\mathrm{v}}$ 的贡献并画出 $\displaystyle c_{\mathrm{v}}$ 作为 $\displaystyle T$ 的函数图。
+\end{problem}
+
+\begin{problem}{8.30}
+考虑两个晶格格点组成的系统, 每个格点上固定一个原子(自旋 $\displaystyle s=1$ ), 其自旋可以取三个方向, 原子能量分别为 1,0,-1,且能级无简并, 两原子无相互作用. 求该系统的 $\displaystyle \overline{E}$ 和 $\displaystyle \overline{E^{2}}$ .
+\end{problem}
+
+\begin{problem}{8.31}
+求下列系统的温度：
+
+(1) $\displaystyle 6.0 \times 10^{22}$ 个氦气原子，在大气压下体积为 2.0L；
+
+(2) 一遵循麦克斯韦-玻尔兹曼统计的系统, 平衡温度为 T, 如果非简并能级的粒子数分布如下所示, 系统温度 T 为多少?
+
+\[
+\begin{array}{l l} \text {\text{能量} / eV} & \text {\text{粒子数}} \\ 30.1\times 10^{-3} & 3.1\% \\ 21.5\times 10^{-3} & 8.5\% \\ 12.9\times 10^{-3} & 23\% \\ 4.3\times 10^{-3} & 63\% \end{array}
+\]
+
+(3) 在一次低温实验中, 一样品以恒定速率 $\displaystyle q = 0.01 \mathrm{~W}$ 吸热, 该样品的熵随时间的变化如表所示, 问 $\displaystyle t = 500 \mathrm{~s}$ 时, 样品的温度是多少?
+\end{problem}
+
+\begin{problem}{8.32}
+（1）一孤立氢原子与一热库有弱作用，写出氢原子配分函数中对应内部能级的部分，该表达式在 $\displaystyle T=0K, T \neq 0K$ 时发散吗？
+
+(2) 这种发散性是否部分或全部地来源于你对能量零点的选择?
+
+(3) 阐明发散对于平均能量计算的影响；
+
+(4) 如果这个原子被限制在体积是 $\displaystyle L^{3}$ 的盒内, 发散性会受到影响吗? 试解释你的结论.
+\end{problem}
+
+\begin{problem}{8.33}
+某恒星大气中氢原子的平均动能为 1.0eV.
+
+(1) 大气的温度为多少开尔文?
+
+(2) 第二激发态 $\displaystyle (n = 3)$ 与基态上原子数目的比值是多少？
+
+(3) 定性讨论电离原子的数目, 它远大于还是远小于 n=3 上原子的数目? 为什么?
+\end{problem}
+
+\begin{problem}{8.34}
+设有单原子分子气体, 其内部自由度有两个能级: 基态的简并度为 $\displaystyle g_{1}$ , 激发态能量比基态高 $\displaystyle E$ , 简并度为 $\displaystyle g_{2}$ . 求气体比热容.
+\end{problem}
+
+\begin{problem}{8.35}
+(1) 表述麦克斯韦-玻尔兹曼能量分布律, 然后简单讨论此定律失效的一个应用.
+
+(2) 假定地球的大气为在温度 300K 处于热平衡的纯氮气。试求大气密度为海平面处密度一半处离海平面的高度。
+\end{problem}
+
+\begin{problem}{8.36}
+有一圆柱形容器, 高为 $\displaystyle L$ , 横截面积为 $\displaystyle A$ (图 8.5), 其内充满经典理想气体, 分子质量为 $\displaystyle m$ . 受重力场的影响, 重力加速度为常数 $\displaystyle g$ . 设体系处于热平衡, 求每个分子的平均等容比热, 并考查结果在 $\displaystyle T \to 0K$ 和 $\displaystyle T \to \infty$ 的极限行为.
+\questionfigure{figures/chapter8/fig_8_36.tex}{8.36}
+\end{problem}
+
+\begin{problem}{8.37}
+理想单原子分子气体封闭在半径为 $\displaystyle a$ 、长度为 $\displaystyle L$ 的圆筒内。圆筒以角速度 $\displaystyle \omega$ 围绕对称轴旋转，理想气体在与圆筒一起转动的坐标中处于热平衡，温度为 $\displaystyle T$ 。假设气体原子的质量为 $\displaystyle m$ 。没有内部自由度并且遵从经典统计。
+
+(1) 在旋转参考系中哈密顿量是什么?
+
+(2) 体系的配分函数是什么?
+
+(3) 作为 $\displaystyle r$ 函数的平均粒子数密度是什么？
+\end{problem}
+
+\begin{problem}{8.38}
+一个半径为 $\displaystyle R$ 、长度为 $\displaystyle L$ 的离心器(图 8.6)，其中含有 $\displaystyle N$ 个质量为 $\displaystyle M$ 的分子，绕其轴以角速度 $\displaystyle \omega$ 转动。忽略引力的影响，并假定旋转的时间足以使粒子达到了平衡。作为向径 $\displaystyle R$ 的函数求粒子数密度分布。
+\questionfigure{figures/chapter8/fig_8_38.tex}{8.38}
+\end{problem}
+
+\begin{problem}{8.39}
+经典气体的运动学性质．容器盛有分子量为 M 的气体，其温度为 T．求
+
+(1) 分子最概然速率；
+
+(2) 分子的平均速率；
+
+(3) 分子的平均速度.
+\end{problem}
+
+\begin{problem}{8.40}
+壁碰撞．用密度和原子的平均速率表示处于热平衡的经典气体的壁碰撞率（即每秒撞击壁上单位面积的原子数）.
+\end{problem}
+
+\begin{problem}{8.41}
+(1) 考虑热气体发射和吸收可见光。给出由于多普勒展宽而使谱线偏离中心频率 $\displaystyle \nu_{0}$ 的分布。设气体为理想气体，分子质量为 $\displaystyle M$ ，温度为 $\displaystyle T$ 。考虑一个充满氩气的容器，压强为 10 壬，温度为 $\displaystyle 200^{\circ} \mathrm{C}$ 。再引入少量钠蒸气。已知钠的吸收谱线为 $\displaystyle 5896 \mathring{\mathrm{A}}$ 。估计：
+
+(2) 此谱线多普勒展宽的量级.
+
+（3）此谱线由于碰撞展宽的量级．设钠原子数很少，在计算中根据需要作出合适的近似．把结果用 $\displaystyle \mathring{\mathrm{A}}$ 为单位表示出来．钠原子量为23.
+\end{problem}
+
+\begin{problem}{8.42}
+在真空管中,炽热灯丝产生一个温度为 $\displaystyle T$ , 粒子数密度为 $\displaystyle n$ 的电子气体. 电子气体经一截面积为 $\displaystyle A$ 的小孔形成的电子流, 进入一电势为 $\displaystyle U$ 的减速电场. 试求在单位时间内能穿过减速电场的电子数.
+\end{problem}
+
+\begin{problem}{8.43}
+一表面的温度为 $\displaystyle 800^{\circ}\mathrm{C}$ . 当钠原子从该表面蒸发时, 表面外的钠正离子数为钠原子数的一百倍. 当氯原子从同一表面蒸发时, 表面外的氯原子数是氯负离子数的一百万倍. Na 的电离势 $\displaystyle \Phi = 5.1\mathrm{V}$ . 求氯的电子亲和势.
+\end{problem}
+
+\begin{problem}{8.44}
+热等离子体的所有原子都可以被看作已完全电离．虽然存在库仑相互作用，离子间有长程力，但在宏观上等离子体是电中性的．这暗示库仑相互作用被屏蔽，它变为短程力．试作适当近似，估计这个短程力的力程．
+\end{problem}
+
+\begin{problem}{8.45}
+氯化钾 $\displaystyle \left(^{39}\mathrm{K}^{35}\mathrm{Cl}\right)$ 是无色透明的离子晶体，密度 $\displaystyle \rho=2.0\mathrm{g/cm^{3}}$ :
+
+(1) 计算该固体中 $\displaystyle K^{+}$ 与 $\displaystyle Cl^{-}$ 的最近邻距离；
+
+(2) 基于给定的光学性质, 导出价带与导带间能隙的下限;
+
+(3) 给出固体 KCl 的比热容 c 与温度 T 的关系；
+
+(4) 简短讨论这个固体的磁学性质(例如顺磁性、逆磁性、铁磁性等).
+\end{problem}
+
+\begin{problem}{8.46}
+一物质由 $\displaystyle N$ 个独立的顺磁粒子构成, 每个粒子具有磁矩 $\displaystyle \mu_{\mathrm{m}}$ , 自旋量子数为 1/2. 该物质在外磁场 $\displaystyle H$ 中, 粒子遵守玻尔兹曼统计.
+
+(1) 试导出总磁矩 M 的平均值 $\displaystyle \overline{M}$ 的表达式, 讨论 $\displaystyle \overline{M}$ 与温度 T 的关系;
+
+(2) 已知 $\displaystyle N=10^{3}$ , $\displaystyle \mu_{m}H/kT=0.1$ , M=0 的概率是多少?
+\end{problem}
+
+\begin{problem}{8.47}
+一顺磁固体由 $\displaystyle N$ 个自旋量子数为 $\displaystyle s$ 的粒子组成, 粒子在格点上固定不动. 试求
+
+(1) 配分函数；
+
+(2) 内能；
+
+(3) 比热容；
+
+(4) 熵；
+
+(5)磁矩.
+\end{problem}
+
+\begin{problem}{8.48}
+永磁偶极子具有磁矩 $\displaystyle \mu_{m}$ . 试在下列两种情况下, 导出永磁偶极子在稀薄溶液中的磁化率的表达式:
+
+(1) 磁矩对弱磁场可以任意取向；
+
+(2) 磁矩对弱磁场仅能有两个取向.
+\end{problem}
+
+\begin{problem}{8.49}
+设下列反应 $\displaystyle \mathrm{H} \leftrightarrow \mathrm{p} + \mathrm{e}$ 在 $\displaystyle T = 4000\mathrm{K}$ 时达到平衡。各组分密度很小，可作非简并处理，整个系统呈电中性。
+
+(1) 用粒子数密度 $\displaystyle [\mathrm{H}] \text{、} [\mathrm{e}] \text{、} [\mathrm{p}]$ 写出每种气体的化学势。为方便起见，只考虑氢原子的基本而不必计及其他束缚态能级。检验这一假设；
+
+(2) 给出平衡条件, 并计算 [e] (表示成 [H] 和温度 T 的函数);
+
+(3) 在 $\displaystyle T = 4000\mathrm{K}$ 时, 估计气体有一半被电离时的离子密度.
+\end{problem}
+
+\begin{problem}{8.50}
+一块金属可以看成一个电子源, 其逸出功为 $\displaystyle W = 4 \mathrm{eV}$ . 我们只考虑 $\displaystyle \mathbf{H}$ 的基态 (最多可以占据两个电子), 基态电子的离解能是 $\displaystyle \varepsilon_{1} = 13.6 \mathrm{eV}$ , 电子亲合势是 $\displaystyle \varepsilon_{2} = 0.6 \mathrm{eV}$ , 当氢原子和金属在 $\displaystyle T = 300 \mathrm{~K}$ 达到热平衡时, 求在金属附近找到 $\displaystyle \mathbf{H}^{+} \text{、} \mathbf{H}^{0} \text{、} \mathbf{H}^{-}$ 的概率. 只要给出一位有效数字, 若发现 $\displaystyle \mathbf{H}^{0} \text{、} \mathbf{H}^{-}$ 的概率相等, 逸出功应为多少?
+\questionfigure{figures/chapter8/fig_8_50.tex}{8.50}
+\end{problem}
+
+\begin{problem}{8.51}
+设中性的氢气被加热到高温 T，在此高温下氢原子被完全离解，但仍有 $\displaystyle kT/m_{e}c^{2} \ll 1(m_{e}$ 为电子的静质量）。该气体中存在下列反应：
+
+\[
+\begin{array}{r l} & \mathrm {e^ {-} + e^ {-} \leftrightarrow e^ {-} + e^ {-} + e^ {-} + e^ {+}} \\ & \mathrm {e^ {-} + p\leftrightarrow e^ {-} + p+ e^ {-} + e^ {+}} \end{array}
+\]
+
+这样产生了一定量的正电子．不必考虑反应的细节，只要知道它们能改变 $\displaystyle e^{-}$ 、 $\displaystyle e^{+}$ 的数目就可以了，当然电荷是守恒的．设质子密度为 $\displaystyle 10^{10}/cm^{3}$ ，求正、负电子的化学势；求正电子数密度分别为 $\displaystyle n_{+}=1/cm^{3}$ 和 $\displaystyle n_{+}=10^{10}/cm^{3}$ 时的温度．
+\end{problem}
+
+\begin{problem}{8.52}
+考虑一磁场中由可区分的自旋为 $\displaystyle \frac{1}{2}$ 的原子构成的刚性晶格。自旋相对于磁场有朝上（↑）和朝下（↓）两个态，分别对应能量为 $\displaystyle -\mu_0 H$ 和 $\displaystyle +\mu_0 H$ 。此系统的温度为 $\displaystyle T$ ，求
+
+(1) 此系统的正则配分函数 Z;
+
+(2) 此系统的总磁矩 $\displaystyle M = \mu_{0}(N_{+} - N_{-})$ ;
+
+(3) 此系统的熵.
+\end{problem}
+
+\begin{problem}{8.53}
+顺磁系统由 $\displaystyle N$ 个磁偶极子组成, 每个磁偶极子磁矩为 $\displaystyle \mu$ . 当系统在均匀外场 $\displaystyle H$ 中在温度 $\displaystyle T$ 达到平衡时, 用经典统计求
+
+(1) 系统的诱导磁距；
+
+(2) 给定 H 时的比热容.
+\end{problem}
+
+\begin{problem}{8.54}
+自旋为 $\displaystyle \frac{1}{2}$ , 密度为 $\displaystyle n$ 的原子组成的气体, 每个原子固有磁矩为 $\displaystyle \mu$ , 略去原子间的作用. 设体系服从经典统计:
+
+(1) 绝对温度为 T 时找到一个原子的磁矩 $\displaystyle \mu$ 与外加磁场 H 平行的概率(密度)是多少？ $\displaystyle \mu$ 反平行 H 呢？
+
+(2) 求高温及低温极限下气体的平均磁化强度；
+
+(3) 求磁化率 $\displaystyle \chi(\mu)$ .
+\end{problem}
+
+\begin{problem}{8.55}
+N 个独立粒子构成的材料, 置于弱外磁场 H 中. 每个粒子可具有沿着磁场方向的磁矩 $\displaystyle m\mu$ , 其中 $\displaystyle m=J, J-1, \cdots, -J+1, -J, J$ 为整数, $\displaystyle \mu$ 为常数, 体系的温度为 T.
+
+(1) 求出这个体系的配分函数；
+
+(2) 计算这个材料的平均磁化强度 $\displaystyle \overline{M}$ ;
+
+(3) 求出高温极限下的 $\displaystyle \overline{M}$ 的渐近形式.
+\end{problem}
+
+\begin{problem}{8.56}
+一理想气体分子由两原子组成, 原子质量为 $\displaystyle m$ , 相距为 $\displaystyle d(d$ 为常数). 两原子分别带电 $\displaystyle \pm q$ , 整个气体置于场强为 $\displaystyle \varepsilon$ 的外场中, 求每个分子的极化率和比热容, 忽略量子效应. 指出后一个假设的适用条件.
+\end{problem}
+
+\begin{problem}{8.57}
+极化物质(例如 HCl, $\displaystyle H_{2}O$ 等)对外加电场的响应可用赋予每个分子大小为 p 的永久性电偶极矩的经典模型描述：
+
+(1) 写出在均匀电场 E 中温度为 T、单位体积分子数为 n 的稀薄系统的平均极化强度(单位体积的偶极矩)的一般表达式；
+
+(2) 简单计算高温 $\displaystyle (kT \gg pE)$ 下, 平均极化强度 $\displaystyle \overline{p}$ 的近似结果.
+\end{problem}
+
+\begin{problem}{8.58}
+AC 电路用作温度计以测量并联电感 L 和电容 C 上的噪声电压 V. 求噪声电压的方均根值(rms)与温度 T 的关系. 讨论高温与低温极限.
+\end{problem}
+
+\begin{problem}{8.59}
+在一维势场中, 粒子具有势能 $\displaystyle \Phi = \alpha x^{2} + \gamma x^{4}$ . 试在高温及低温近似下, 利用经典统计计算粒子的平均能量 (动能 + 势能). 简明说出这些近似有效的温度范围. 提示: 你预期势能中的哪一个项在低温或高温下更重要.
+\end{problem}
+
+\begin{problem}{8.60}
+一维非线性谐振子的势能是 $\displaystyle \Phi(x) = cx^2 - gx^3 - fx^4$ ，其中， $\displaystyle c, g, f$ 均为常数，且 $\displaystyle g$ 和 $\displaystyle f$ 均是小量。试用统计微扰法证明
+
+(1) 非谐振子项对比热容的修正为 $\displaystyle \frac{3}{2}k^{2}T\left(\frac{f}{c^{2}}+\frac{5g^{2}}{4c^{3}}\right)$ ;
+
+(2) 非谐振子项对平均位置的修正为 $\displaystyle \frac{3gkT}{4c^{2}}$ .
+\end{problem}
+
+\begin{problem}{8.61}
+设双原子分子的振动能量为 $\displaystyle \varepsilon_{\nu} = p^{2} / 2\mu + aq^{2} / 2 - bq^{3} + cq^{4}$ , 式中 $\displaystyle \mu$ 为约化质量， $\displaystyle p^{2}/2\mu$ 为振动动能； $\displaystyle a=\mu\omega^{2}$ ， $\displaystyle \omega$ 为振动的角频率， $\displaystyle aq^{2}/2$ 为谐振动势能；后两项为非谐振动势能，这两项很小。
+
+(1) 试求振动配分函数；
+
+(2) 证明非简谐振动项所引起的附加比热容为 $\displaystyle c_{i} = 2Nk^{2}T\delta$ 。式中， $\displaystyle N$ 为双原子分子的个数， $\displaystyle T$ 为温度， $\displaystyle k$ 为玻尔兹曼常数， $\displaystyle \delta = 15b^{2}/2a^{3} - 3c/a^{2}$ 。
+\end{problem}
+
+\begin{problem}{8.62}
+一个具有量子化能量的三维转子体系(有两个转动自由度,无平移运动),遵守玻尔兹曼统计.试计算每个转子在高温下的
+
+(1) 自由能；
+
+(2) 熵；
+
+(3) 内能；
+
+(4) 比热容．可利用欧拉近似公式：
+
+\[
+\sum_ {J = 0} ^ {\infty} f \left(J + \frac {1}{2}\right) = \int_ {0} ^ {\infty} f (x) d x + \frac {1}{2 4} \left[ f ^ {\prime} (0) - f ^ {\prime} (\infty) \right] + \dots
+\]
+\end{problem}
+
+\begin{problem}{8.63}
+仅考虑自旋转动, 异核双原子分子具有转动惯量 I.
+
+(1) 利用经典统计, 计算这一体系在温度 T 时的比热容 $\displaystyle c(T)$ .
+
+(2) 在量子力学中, 这一体系具有转动能级 $\displaystyle \varepsilon_{j} = j(j + 1)\hbar^{2} / 2I$ , 式中 $\displaystyle j$ 为转动量子数, $\displaystyle j = 0,1,2,\dots$ . 能级 $\displaystyle j$ 有 $\displaystyle 2j + 1$ 重简并, 即能级 $\displaystyle j$ 的简并度为 $\displaystyle g_{j} = 2j + 1$ . 试利用量子统计力学, 求这个体系的单粒子配分函数 $\displaystyle z$ 及平均能量 $\displaystyle \bar{\varepsilon}$ 与温度 $\displaystyle T$ 的关系. 不要求具体计算有关表达式;
+
+(3) 在低温下, 简化(2)中的表达式, 导出在低温下有效的比热容的表达式. 你的表达式在什么温度范围内有效;
+
+(4) 在高温下, 简化(2)中的答案, 导出比热容的高温近似, 这一近似的有效范围是什么?
+\end{problem}
+
+\begin{problem}{8.64}
+一气体由双原子分子构成．证明：只要温度不接近0K，
+
+(1) 具有广延性质的热力学量(例如, 内能 U, 比热容 c) 均等于平动、振动及转动三部分贡献之和;
+
+(2) 压强仅来自平动的贡献.
+\end{problem}
+
+\begin{problem}{8.65}
+一维简谐振子能级为 $\displaystyle E_{n} = \left(n + \frac{1}{2}\right)\hbar \omega$ ，其中 $\displaystyle \omega$ 为特征频率， $\displaystyle n = 0,1,2,\dots$
+
+(1) 设振子与温度为 T 的热库接触, $\displaystyle \frac{kT}{\hbar\omega} \ll 1$ , 求振子的平均能量;
+
+(2) 对二维振子 $\displaystyle n=n_{x}+n_{y}, E_{n_{x}}=\left(n_{x}+\frac{1}{2}\right)\hbar\omega_{x}, E_{n_{y}}=\left(n_{y}+\frac{1}{2}\right)\hbar\omega_{y}, n_{x}=0,1,2,\cdots,n_{y}=0,1,2,\cdots$ ，这时任意温度下振子的配分函数是什么？在 $\displaystyle \omega_{x}=\omega_{y}$ 的简并情况下简化上述结果；
+
+(3) 如果一维经典的非谐振子势能为 $\displaystyle V(x) = cx^{2} - gx^{3}$ , 其中 $\displaystyle gx^{3} \ll cx^{2}$ , 求: (i) 每个振子的比热容和; (ii) 振子位置 $\displaystyle x$ 的平均值. 尽你所能给出 (3) 的运算结果.
+\end{problem}
+
+\begin{problem}{8.66}
+氢分子中两原子相互作用势由下列经验公式给出：
+
+\[
+V = D \left\{\mathrm{e} ^ {- 2 a (r - r _ {0})} - 2 \mathrm{e} ^ {- a (r - r _ {0})} \right\}
+\]
+
+其中 $\displaystyle r$ 为原子间距， $\displaystyle D = 7 \times 10^{-12} \mathrm{erg}, a = 2 \times 10^{8} \mathrm{~cm}^{-1}, r_{0} = 8 \times 10^{-9} \mathrm{~cm}$ .
+
+(1) 计算转动和振动开始对比热容有贡献时的温度值.
+
+(2) 求出下列温度下, 摩尔定容比热容 $\displaystyle c_{v}$ 和摩尔定压比热容 $\displaystyle c_{p}$ 的近似值: $\displaystyle T_{1}=25K$ ; $\displaystyle T_{2}=250K$ ; $\displaystyle T_{3}=2500K$ ; $\displaystyle T_{4}=10000K$ . 忽略离解.
+\end{problem}
+
+\begin{problem}{8.67}
+作为温度的函数, 推导双原子分子气体的振动比热容表达式. 令 $\displaystyle \hbar \omega_0 / k = \theta$ , 从振动配分函数出发计算 $\displaystyle c_{\mathrm{vib}}$ , 并求其高低温极限.
+\end{problem}
+
+\begin{problem}{8.68}
+热振子．一维量子谐振子（其基态能量为 $\displaystyle \frac{1}{2}\hbar\omega$ ）与温度为 $\displaystyle T$ 的热库处于热平衡．
+
+(1) 作为 T 的函数, 这个谐振子的平均能量 $\displaystyle \overline{E}$ 为何?
+
+(2) 求关于 $\displaystyle \overline{E}$ 的能量方均根涨落 $\displaystyle \Delta E$ 的值；
+
+(3) $\displaystyle \overline{E}$ 和 $\displaystyle \Delta E$ 在 $\displaystyle kT \ll \hbar \omega$ 和 $\displaystyle kT \gg \hbar \omega$ 极限下的渐近行为如何？
+\end{problem}
+
+\begin{problem}{8.69}
+$\displaystyle N_{0}$ 个无相互作用的谐振子, 处在温度为 T 的平衡态. 单个振子的能级为 $\displaystyle E_{m}=\left(m+\frac{1}{2}\right)\gamma V^{-1}, m=0,1,2,\cdots(\gamma$ 为常数, 振子和体积 V 是一维的).
+
+(1) 求 U 和 $\displaystyle c_{v}$ 与 T 的函数关系；
+
+(2) 画出 $\displaystyle U(T)$ 和 $\displaystyle c_{\mathrm{v}}(T)$ 草图；
+
+(3) 确定体系的状态方程；
+
+(4) 求第 m 个能级的振子数.
+\end{problem}
+
+\begin{problem}{8.70}
+某气体分子由两种不同的原子组成,核自旋均为零.实验测得该气体比热容如图 8.9 所示(垂直轴上标明的数字对应曲线平坦部分的值).
+
+（1）解释不同温度范围内，比热容取其特定值的原因： $\displaystyle T>T_{3},T_{2}<T<T_{3},T_{1}<T<T_{2},T<T_{1}$ ;
+
+(2) 已知转动能级的第一激发态和基态之间的能级差为 $\displaystyle kT_{e}, T_{e}=64K$ ，求在下列温度下，转动对比热容 $\displaystyle c_{r}$ 的贡献：T=20K, 100K, 300K.
+\questionfigure{figures/chapter8/fig_8_70.tex}{8.70}
+\end{problem}
+
+\begin{problem}{8.71}
+刚性转子的量子能级为 $\displaystyle \varepsilon_{j}=j(j+1)h^{2}/(8\pi^{2}ma^{2}), j=0,1,2,\cdots$ . 能级简并度 $\displaystyle g_{j}=2j+1$ .
+
+(1) 求配分函数的一般表达式, 并证明, 在高温情况下, 它可由积分近似;
+
+(2) 计算高温下的能量和比热容；
+
+(3) 求 $\displaystyle Z_{0}$ 、U 和 $\displaystyle c_{v}$ 的低温近似.
+\end{problem}
+
+\begin{problem}{8.72}
+考虑一异核双原子分子,转动惯量为 $\displaystyle I$ . 在本题中,只考虑分子的转动运动.
+
+(1) 用经典统计, 求系统比热容;
+
+(2) 由量子力学, 系统的能级为
+
+\[
+E _ {j} = \frac {\hbar^ {2}}{2 I} j (j + 1), \quad j = 0, 1, 2, \dots
+\]
+
+每个 $\displaystyle j$ 能级是 $\displaystyle 2j + 1$ 重简并的．应用量子统计，求配分函数 $\displaystyle Z$ 和平均能量 $\displaystyle \overline{E}$ ，不一定要求出这表达式的最后结果；
+
+(3) 为了简化(2)的表达式, 求低温下的比热容在什么温度范围内这表达式成立?
+
+(4) 求高温近似下的比热容 $\displaystyle c(T)$ ，并求作出这种近似的温度范围。
+\end{problem}
+
+\begin{problem}{8.73}
+在温度为 20.4K 的液氢中,人们发现多半的氢分子都处于转动角动量为 $\displaystyle \hbar$ 的状态,其余的处于角动量为零的状态.因此要使液体中处于角动量为零的状态的氢分子较多,必须加入催化剂.解释之
+\end{problem}
+
+\begin{problem}{8.74}
+氢气. 氢分子气体开始处于平衡态, 温度 $\displaystyle T = 1000\mathrm{K}$ . 气体迅速地冷却到 $\displaystyle 20\mathrm{K}$ , 分子的核自旋态不变化, 只有平移和旋转自由度通过碰撞受到改变. 每个分子的内能大约是多少? 请注意双原子分子的转动能部分为 $\displaystyle Al(l + 1)$ , 其中 $\displaystyle l$ 为旋转量子数, 且对 $\displaystyle \mathrm{H}_{2}, A \approx 90\mathrm{K}$ . 振动可忽略.
+\end{problem}
+
+\begin{problem}{8.75}
+图 8.10 为氢气中正氢分子数和仲氢分子
+
+数之比对绝对温度的依赖关系．正氢分子中质子自旋平行，仲氢分子中反平行．
+
+(1) 求这曲线的理想表达式；
+
+(2) 求 T=100K 时的函数值, 对应图中 P 点. 已知氢分子中质子的间距为 $\displaystyle d=0.7415\mathring{A}$ .
+\questionfigure{figures/chapter8/fig_8_75.tex}{8.75}
+\end{problem}
+
+\begin{problem}{8.76}
+低温下的氢气, 分子可以以两种状态存在, 即质子自旋平行(正氢)态和质子自旋反平行(仲氢)态. 分子在这两种状态之间的转换很慢, 几个小时内完成的实验可以认为是在处理两种不同的气体, 成分的百分数是实验开始时的温度所决定的统计百分比.
+
+（1）已知氢分子中核间距为 $\displaystyle d = 7.4 \times 10^{-9} \mathrm{~cm}$ ，估计仲氢分子的转动能级基态和第一激发态之间的能量差，用开尔文度作为能量单位。把这能量记为 $\displaystyle k\theta_0$ ，这样计算误差不至于带到以后的计算中；
+
+(2) 用 $\displaystyle k\theta_0$ 表示正氢转动能级的基态和第一激发态之间的能量差 $\displaystyle k\theta_1$ . 在测定比热容的实验中, 氢气先在高温下达到热平衡, 然后迅速冷却到进行比热容测定的温度, 求下面几种情况下的定容比热容: (i) 温度远高于 $\displaystyle \theta_0$ 和 $\displaystyle \theta_1$ , 但又不足以激发振动能级; (ii) 温度远低于 $\displaystyle \theta_0$ 和 $\displaystyle \theta_1$ (结果要包括温度影响的一阶效应); (iii) $\displaystyle T = \frac{1}{2}\theta_0$ .
+\end{problem}
+
+\begin{problem}{8.77}
+氢分子通常有两种: 正氢(核自旋“平行”)和仲氢(核自旋“反平行”).
+
+(1) 在高温达到平衡后, 仲氢在氢气中的比例是多少(假设每种氢都基本上占据它们的最低能态)?
+
+（2）低温时正氢几乎全部转变成仲氢．试解释为什么分子转变释放的能量比相应于核自旋取向改变的能量大得多．
+\end{problem}
+
+\begin{problem}{8.78}
+$\displaystyle {}^{7}N_{14}$ 核的自旋 I=1. 设在通常温度下双原子分子 $\displaystyle N_{2}$ 可以转动, 但不振动, 并略去电子的运动. 求正、仲 $\displaystyle N_{2}$ 分子的相对丰度 (正 $\displaystyle N_{2}$ : 具有对称的核自旋态; 仲 $\displaystyle N_{2}$ : 具有反对称的核自旋态). 当温度下降到接近绝对零度时, 相对丰度如何变化? (说明理由.)
+\end{problem}
+
+\begin{problem}{8.79}
+质量为 $\displaystyle M$ 长为 $\displaystyle L$ 的均质棒构成一个摆。棒的上端点是支点。棒与温度 $\displaystyle T$ 的热库弱耦合。试求 $\displaystyle x^{2}$ 的平均值， $\displaystyle x$ 是棒的下端的水平位移量。假定 $\displaystyle x \ll L$ 。
+\end{problem}
+
+\begin{problem}{8.80}
+一条线, 长为 $\displaystyle l$ , 两端点固定. 两端点间的距离为 $\displaystyle x$ . 线的中点缚有一质量为 $\displaystyle m$ 的质点. 质点绕通过线的两端点的轴旋转, 并与环境热接触. 环境温度为 $\displaystyle T$ . 试求作用在线的两端点间的张力 $\displaystyle f$ 与 $\displaystyle x$ 及 $\displaystyle T$ 的关系.
+\end{problem}
+
+\begin{problem}{8.81}
+一金属丝长为 $\displaystyle l$ , 单位长度的质量为 $\displaystyle \mu$ . 两端固定, 张力系数为 $\displaystyle \tau$ . 金属丝与热库处于热平衡, 热库温度为 $\displaystyle T$ . 试按经典统计确定金属丝中点位置的方均根涨落. 一个有用的级数为
+
+\[
+\sum_ {m = 0} ^ {\infty} (2 m + 1) ^ {- 2} = \pi^ {2} / 8
+\]
+\end{problem}
+
+\begin{problem}{8.82}
+长而尖(即针状)的尘粒悬浮于充满气体的盒中, 气体温度恒为 T. 平均而言, 角动量矢量是近似地平行于或垂直于尘粒的长轴? 试解释之.
+\end{problem}
+
+\begin{problem}{8.83}
+有一边长为 $\displaystyle 20\mathrm{cm}$ 的立方容器盛有温度为 $\displaystyle 300\mathrm{K}$ 的氢气(双原子分子,两原子相距 $\displaystyle 10^{-8}\mathrm{cm}$ ,每个氢原子重 $\displaystyle 1.66\times 10^{-24}\mathrm{g}$ ). 假设氢气是理想气体并忽略振动自由度.
+
+(1) 求分子的平均速度；
+
+(2) 分子绕过质心且垂直于两原子连线的轴转动的平均角速度是多少? (每个氢原子可看作是点粒子);
+
+(3) 计算此气体分子的摩尔比热容 $\displaystyle c_{p}$ 和 $\displaystyle c_{v}$ .
+\end{problem}
+
+\begin{problem}{8.84}
+热噪音．线路如图 8.11 所示，与温度 T 的环境处于热平衡．求通过电感的方均根电流的经典表达式．
+\questionfigure{figures/chapter8/fig_8_84.tex}{8.84}
+\end{problem}
+
+\begin{problem}{8.85}
+假定一粒子的能量可近似表示为 $\displaystyle E(z) = az^2$ ，其中 $\displaystyle z$ 为坐标或动量。其取值范围为 $\displaystyle -\infty$ 到 $\displaystyle +\infty$ 。
+
+(1) 由玻尔兹曼统计证明, 由这种粒子构成的系统, 它的单个粒子的平均能量为 $\displaystyle \overline{E} = kT / 2$ ;
+
+(2) 陈述能量均分定理并简单讨论它与上述结果的关系.
+\end{problem}
+
+\begin{problem}{8.86}
+估计
+
+(1) 房间内气体分子个数；
+
+(2) 每摩尔空气的能量；
+
+(3) 多少热才能把 1atm 的 1mol 气体从 $\displaystyle 0^{\circ}$ C 加热到 $\displaystyle 20^{\circ}$ C；
+
+(4) 为了把 $\displaystyle 1 \mathrm{~mol}$ 空气从 $\displaystyle 20^{\circ} \mathrm{C}$ 冷却到 $\displaystyle 18^{\circ} \mathrm{C}$ , 至少要给冰箱做多少功? 冰箱向 $\displaystyle 40^{\circ} \mathrm{C}$ 的环境放热.
+\end{problem}

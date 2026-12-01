@@ -1,0 +1,521 @@
+\bookchapter{9}{费米-狄拉克统计}
+
+\begin{problem}{9.1}
+由基本原理导出费米-狄拉克分布,并讨论其性质. 按费米-狄拉克分布,占有数是能量的函数;但一个能级的能量与能量零点的选取有关,而占有数与能量零点的选取无关,这是否有矛盾.
+\end{problem}
+
+\begin{problem}{9.2}
+费米气体的费米能量 $\displaystyle \varepsilon_{F}$ ，实际上指的就是它的化学势 $\displaystyle \mu:\varepsilon_{F}\equiv\mu$ ; 当然，有时候也有取 $\displaystyle \varepsilon_{\mathrm{F}} = \mu_0 \equiv \mu (T \approx 0\mathrm{K})$ 的．温度愈低，费米-狄拉克分布函数 $\displaystyle f$ 的倾斜度愈大．试证：在费米能级附近， $\displaystyle -\left(\partial f / \partial \varepsilon\right)_{\varepsilon \approx \varepsilon_{\mathrm{F}}} = 1 / 4kT$
+\end{problem}
+
+\begin{problem}{9.3}
+假定在金属内部, 电子是处在一个方形势阱中, 势阱深度为 $\displaystyle W$ . 一真空二极管的板极具有负电压 $\displaystyle V$ , 试从泡利原理出发, 导出真空二极管的电流公式. 如果金属内部的电子气体遵守玻尔兹曼统计, 结果又如何?
+\end{problem}
+
+\begin{problem}{9.4}
+（1）为什么费米-狄拉克分布适用于金属中的导电电子气体？它怎样修正了电子对比热的贡献。
+
+(2) 金属中的电子遵守费米-狄拉克统计,为什么热发射产生的电子气体遵守麦克斯韦-玻尔兹曼统计.
+\end{problem}
+
+\begin{problem}{9.5}
+非简并费米气体的气体逸度 $\displaystyle y = g^{-1}n(h^2 / 2\pi mkT)^{3/2} \ll 1$ ，式中 $\displaystyle n = N/V$ 为粒子数密度， $\displaystyle m$ 为粒子质量， $\displaystyle T$ 为温度， $\displaystyle h$ 和 $\displaystyle k$ 分别为普朗克常量和玻尔兹曼常量， $\displaystyle g$ 是与“内部结构”（例如自旋）相关的权重因子或简并度。高温低密度费米气体，具有弱简并性质。弱简并费米气体的气体逸度 $\displaystyle \lambda = \exp(\mu / kT) = \exp(-\alpha) < 1$ ，可令 $\displaystyle \lambda = a_1y + a_2y^2 + a_3y^3 + \cdots$ 。假定粒子只做平移运动。（1）试求展开系数 $\displaystyle a_1, a_2, a_3$ 及弱简并费米气体的化学势。（2）求配分函数。
+\end{problem}
+
+\begin{problem}{9.6}
+已知弱简并费米气体巨配分函数的对数为
+
+\[
+\ln \Xi = N \left[ 1 + \frac {y}{4 \sqrt {2}} - \left(\frac {2}{9 \sqrt {3}} - \frac {1}{8}\right) y ^ {2} + \dots \right]
+\]
+
+式中， $\displaystyle y$ 是非简并费米气体的逸度： $\displaystyle y = g^{-1}n(h^2 / 2\pi mkT)^{3/2} \ll 1, n = N/V$ 为粒子数密度， $\displaystyle m$ 为粒子质量， $\displaystyle T$ 为温度， $\displaystyle h$ 和 $\displaystyle k$ 分别为普朗克常量和玻尔兹曼常量， $\displaystyle g$ 是与“内部结构”（例如自旋）相关的权重因子或简并度。弱简并费米气体的化学势为
+
+\[
+\mu = k T (\ln y + 0. 3 5 3 6 y - 4. 9 5 0 \times 1 0 ^ {- 3} y ^ {2})
+\]
+
+式中， $\displaystyle T$ 为气体温度。试用温度 $\displaystyle T$ ，粒子数 $\displaystyle N$ 及 $\displaystyle y$ 给出弱简并费米气体的内能 $\displaystyle U$ 、压强 $\displaystyle p$ 、熵 $\displaystyle S$ 、自由能 $\displaystyle F$ 及焓 $\displaystyle H$ 。
+\end{problem}
+
+\begin{problem}{9.7}
+证明理想费米气体的熵可表示为
+
+\[
+S = - k \sum_ {j} [ f _ {j} \ln f _ {j} + (1 - f _ {j}) \ln (1 - f _ {j}) ]
+\]
+
+式中， $\displaystyle f_{j}$ 为量子态 $\displaystyle j$ 上的粒子数．求在 $\displaystyle f_{j} \ll 1$ 时，熵的约化表达式．
+\end{problem}
+
+\begin{problem}{9.8}
+如果声子(声波的量子)遵守费米-狄拉克统计而不是玻色-爱因斯坦统计,固体比热容的德拜理论应当怎样改变. 试在这种假设下,对于比德拜温度 $\displaystyle T_{\mathrm{D}}$ 非常低及非常高的温度 $\displaystyle T$ ,求比热容与温度的关系,不须计算常数因子.
+\end{problem}
+
+\begin{problem}{9.9}
+一理想费米气体的粒子数为 $\displaystyle N$ ，体积为 $\displaystyle V$ ，能量为 $\displaystyle E$ 。粒子的态矢量为 $\displaystyle \{i, j, s\}$ ，其中 $\displaystyle i$ 和 $\displaystyle j$ 是轨道量子数， $\displaystyle s$ 为自旋量子数，可取 $\displaystyle 1/2$ 和 $\displaystyle -1/2$ 两个值。粒子的能级 $\displaystyle \varepsilon_i$ 只依赖量子数 $\displaystyle i$ ，因而是简并的，简并度为 $\displaystyle g_i$ 。假设每一个量子态上最多只能有一个粒子，并且轨道量子数 $\displaystyle i$ 和 $\displaystyle j$ 相同的两个量子态 $\displaystyle \{i, j, 1/2\}$ 和 $\displaystyle \{i, j, -1/2\}$ 不能同时被占据。如果气体处在热力学平衡态，试导出占据在能级 $\displaystyle \varepsilon_i$ 上的粒子数 $\displaystyle N_i$ 的表达式。
+\end{problem}
+
+\begin{problem}{9.10}
+（1）陈述麦克斯韦-玻尔兹曼(MB)统计与费米-狄拉克(FD)统计基本假设之间的区别.
+
+（2）作出由 MB 统计及 FD 统计所支配的自由粒子系统在两不同温度时的能量草图，须指出哪条曲线对应较高的温度；
+
+（3）简单解释金属比热的实验值与MB统计预言值之间的差异.FD统计是怎样克服此困难的.
+\end{problem}
+
+\begin{problem}{9.11}
+指出下列各问题需要用什么统计处理(经典玻尔兹曼统计或费米-狄拉克统计,或玻色-爱因斯坦统计),并半定量地解释其原因:
+
+(1) 室温和大气压下, 氦 $\displaystyle He^{4}$ 的密度;
+
+(2) 室温下铜中电子的密度；
+
+(3) 室温下, 半导体锗中电子和空穴的浓度(锗的能带间距为 1eV).
+\end{problem}
+
+\begin{problem}{9.12}
+理想电子气中,单电子态的平均粒子数为
+
+\[
+N _ {i} = \frac {1}{\mathrm{e} ^ {(E _ {i} - \mu) / k T} + 1}
+\]
+
+其中， $\displaystyle E_{i}$ 为态 $\displaystyle i$ 的能量.
+
+(1) 求用粒子数密度 n 和其他常数表示化学势 $\displaystyle \mu$ 的公式；
+
+(2) 证明上述表达式在 $\displaystyle n\lambda^3 \ll 1$ 时化成玻尔兹曼公式, 其中 $\displaystyle \lambda$ 为热运动的德布罗意波长;
+
+(3) 在 $\displaystyle T = 0\mathrm{K}$ 和 $\displaystyle T = \mu /5k$ 时画出 $\displaystyle N_{i}$ 随 $\displaystyle E_{i}$ 的变化图，标出两轴上的主要点.
+\end{problem}
+
+\begin{problem}{9.13}
+一系统由电子数为 $\displaystyle N$ 的“无相互作用”电子组成, 每个电子可以占据 $\displaystyle \varepsilon = -E_{d}$ 的一个束缚态, 或成为一个自由电子, $\displaystyle \varepsilon = \frac{p^{2}}{2m}$ .
+
+(1) 计算在能量连续谱处电子的态密度；
+
+(2) 求低温近似下的化学势；
+
+(3) 低温近似下求自由电子数.
+\end{problem}
+
+\begin{problem}{9.14}
+（1）由电子组成的体系，设电子间无相互作用。证明任何温度 T 下，在化学势 $\displaystyle \mu$ 以上 $\displaystyle \Delta$ 处找到电子的概率同 $\displaystyle \mu$ 以下 $\displaystyle \Delta$ 处没有电子的概率相等；
+
+(2) 设态密度 $\displaystyle D(\varepsilon)$ 为(图 9.4)
+
+\[
+D (\varepsilon) := \left\{ \begin{array}{l l} a (\varepsilon - \varepsilon_ {g}) ^ {1 / 2}, & \varepsilon > \varepsilon_ {g} \\ 0, & 0 <   \varepsilon <   \varepsilon_ {g} \\ b (- \varepsilon) ^ {1 / 2}, & \varepsilon <   0 \end{array} \right.
+\]
+
+$\displaystyle T = 0\mathrm{K}$ 时，所有 $\displaystyle \varepsilon < 0$ 的状态都被占据，其他各态全部空着。当 $\displaystyle T > 0\mathrm{K}$ 时， $\displaystyle \varepsilon > 0$ 的某些状态被占， $\displaystyle \varepsilon < 0$ 的某些状态空着。
+
+如 $\displaystyle a = b$ ，求 $\displaystyle \mu$ 的位置．如 $\displaystyle a \neq b$ ，写出定 $\displaystyle \mu$ 的方程，并定性讨论 $\displaystyle a > b$ 和 $\displaystyle a < b$ 时 $\displaystyle \mu$ 的位置；
+
+(3) 如果单位体积内有多于 $\displaystyle \varepsilon < 0$ 的状态所能容纳的电子 $\displaystyle n_d, T = 0\mathrm{K}$ 时确定 $\displaystyle \mu$ 的方程是什么？当 $\displaystyle T$ 增加时， $\displaystyle \mu$ 的位置如何变动？
+\questionfigure{figures/chapter9/fig_9_14.tex}{9.14}
+\end{problem}
+
+\begin{problem}{9.15}
+考虑一个体积为 $\displaystyle V$ ，其中含有正负电子对及光子的盒子，它在温度 $\displaystyle T = (k\beta)^{-1}$ 处于平衡。假定此平衡由反应
+
+\[
+\gamma \leftrightarrow e ^ {+} + e ^ {-}
+\]
+
+建立．反应不是在自由空间中发生，但可以认为盒壁起着催化作用．除引起反应外，忽略壁的作用．求
+
+(1) 费米子的化学势；
+
+(2) 在两种极限 $\displaystyle kT \gg m_{e}c^{2}$ 及 $\displaystyle kT \ll m_{e}c^{2}$ 下的正负电子对的平均数；
+
+(3) 如果物质-反物质不平衡, 则忽略壁的作用不是严格允许的. 如果这种不平衡使电子产生一个不为零的化学势 $\displaystyle \mu \neq 0$ , 问正电子的化学势是多少?
+
+(4) 计算存在这种不平衡时, 此系统在极限 $\displaystyle kT \gg \mu \gg m_{\mathrm{e}} c^{2}$ 下的净电荷 (计算结果允许表示成无量纲定积分).
+\end{problem}
+
+\begin{problem}{9.16}
+处在均匀外磁场 $\displaystyle B_{z}$ 下的自由电子系统, 略去电子的自旋. 通过计算下列各量证明同经典轨道相比, 轨道量子化影响高温极限下抗磁性的计算.
+
+(1) 量子化能级的简并度；
+
+(2) 巨配分函数；
+
+(3) 高温极限下的磁化率 $\displaystyle \chi$ .
+\end{problem}
+
+\begin{problem}{9.17}
+已知电子气体的体积 V，粒子数 N。试求电子在温度 $\displaystyle T \approx 0 ~K$ 时的：
+
+(1) 费米能量；
+
+(2) 费米动量；
+
+(3) 费米温度；
+
+(4) 平均速率.
+\end{problem}
+
+\begin{problem}{9.18}
+铅 Pb 的密度 $\displaystyle \rho=11.4g/cm^{3}$ ，原子量 M=208g/mol；铅的费米能量 $\displaystyle \varepsilon_{F}=9.4eV$ 。试求 Pb 的导电电子数密度 $\displaystyle n_{e}$ ，Pb 的原子数密度 $\displaystyle n_{Pb}$ ，Pb 的化学价 f。
+\end{problem}
+
+\begin{problem}{9.19}
+（1）证明：在温度 $\displaystyle T \approx 0K$ ，三维电子气体的动能 $\displaystyle E_{0} = 3N \varepsilon_{F}/5$ ，式中，N 为电子数， $\displaystyle \varepsilon_{0}$ 为费米能量；
+
+(2) 在温度 $\displaystyle T \approx 0\mathrm{K}$ , 电子气体的压强 $\displaystyle p$ 与体积 $\displaystyle V$ 的关系是什么? 证明: 在 $\displaystyle T \approx 0\mathrm{K}$ 时, 电子气体的体积模量 $\displaystyle B = -V(\partial p / \partial V)_N$ 为 $\displaystyle B = 10E_0 / 9V$ .
+\end{problem}
+
+\begin{problem}{9.20}
+理想晶体能带中的电子．电子的能量与动量间的关系是各向同性的，但不是抛物型的，而是 $\displaystyle \varepsilon(k)=\sqrt{a+bk^{2}}$ ，式中， $\displaystyle \varepsilon$ 与 $\displaystyle k$ 分别为电子的能量与波数， $\displaystyle a$ 与 $\displaystyle b$ 为两个数值因子．
+
+(1) 计算这个能带中的态密度 $\displaystyle D(\varepsilon)$ ;
+
+(2) 计算费米能量 $\displaystyle \varepsilon_{F}$ ;
+
+(3) 在 $\displaystyle T \approx 0\mathrm{K}$ , 导带与价带在 $\displaystyle k = 0$ 处被能量间隙 $\displaystyle E_{\mathrm{g}} = 2\sqrt{a}$ 分开. 假定导带与价带的色散关系具有镜像对称性, 能量为 $\displaystyle 2E_{\mathrm{g}}$ 的光子能在带间直接感应光学跃迁, 见图9.5. 试计算与这一跃迁相应的 $\displaystyle k$ 值.
+\questionfigure{figures/chapter9/fig_9_20.tex}{9.20}
+\end{problem}
+
+\begin{problem}{9.21}
+假设在某种样品中,电子态密度为
+
+\[
+D (\varepsilon) = \left\{ \begin{array}{l l} D _ {0}, \varepsilon > 0 \\ 0, \varepsilon <   0 \end{array} \right.
+\]
+
+电子总数为 N.
+
+(1) $\displaystyle T = 0\mathrm{K}$ 时，求费米能 $\displaystyle \mu_0$ 
+
+(2) $\displaystyle T\neq0K$ 时,求非简并条件;
+
+(3) 证明强简并时电子比热容与温度成正比.
+\end{problem}
+
+\begin{problem}{9.22}
+(1) 有 $\displaystyle 4.2 \times 10^{21}$ 个电子, 限制在体积为 $\displaystyle 1\mathrm{cm}^3$ 的盒内, 求费米波长和费米能级 (以 eV 作单位).
+
+(2) 把电子换成中子, 求费米波长和费米能量.
+\end{problem}
+
+\begin{problem}{9.23}
+求 $\displaystyle T = 0\mathrm{K}$ 时每个费米子的平均能量，已知 $\displaystyle \varepsilon_{\mathrm{F}}$ 为费米能量。
+\end{problem}
+
+\begin{problem}{9.24}
+推导一维自由电子气体的态密度 $\displaystyle D(\varepsilon)$ (假定满足长度为 $\displaystyle L$ 的周期性边界条件). 然后计算 $\displaystyle N$ 个电子的一维系统在绝对零度时的费米能 $\displaystyle \varepsilon_{\mathrm{F}}$ .
+\end{problem}
+
+\begin{problem}{9.25}
+求 T=0K 时粒子数密度为 n 的自由电子气的化学势．金属中的传导电子可以看成自由电子气，已知 $\displaystyle n=10^{22}/cm^{3}$ ，求 T=0K 时传导电子的化学势 $\displaystyle \mu$ .
+\end{problem}
+
+\begin{problem}{9.26}
+(1) 体积 $\displaystyle V$ 内 $\displaystyle N$ 个电子形成无相互作用的费米气, $\displaystyle T = 0\mathrm{K}$ 时, 求电子的最大动能;
+
+(2) 边长为 $\displaystyle 100 \, \text{\AA}$ 的立方体铜里的价电子组成费米气, 求这费米气基态能量与第一激发态能量之差 $\displaystyle \Delta \varepsilon$ ;
+
+（3）比较 $\displaystyle \Delta\varepsilon$ 和 T=1K 时的 kT. 已知铜的密度和原子量分别是 $\displaystyle \rho=8.93g/cm^{3}$ ，A=63.5.
+\end{problem}
+
+\begin{problem}{9.27}
+(1) 对于 $\displaystyle T = 0\mathrm{K}$ 的无相互作用、自旋为 $\displaystyle \frac{1}{2}$ 的简并费米气，求体积 $\displaystyle V$ 内 $\displaystyle N$ 个这种粒子的能量；
+
+(2) 如果有一个系统(不一定是自由气体), 在 $\displaystyle T = 0\mathrm{K}$ 时, 其能量由上式给出, 如何求其压力?
+
+(3) 由此求出气体的压力,并证明它与用分子运动论算出的结果相同;
+
+（4）列举并简要解释金属的两种性质，可以定性地用自由电子气模型解释，但不能用经典统计解释。另举一例，用自由电子气模型亦不能解释。
+\end{problem}
+
+\begin{problem}{9.28}
+把金属中的传导电子看作是自由电子, 这似乎有些幼稚但却常常取得成功, 例如对某些金属的压缩率就能给出较好的结果. 给定电子密度 $\displaystyle n$ 和费米能级 $\displaystyle \varepsilon_{\mathrm{F}}$ , 试求等温压缩系数 $\displaystyle \kappa = -\frac{1}{V}\left(\frac{\partial V}{\partial p}\right)_T$ 在 $\displaystyle T = 0\mathrm{K}$ 时的值, 式中, $\displaystyle V$ 为体积, $\displaystyle p$ 为压强. (提示: 应用 $\displaystyle pV = \frac{2}{3} E, E$ 为总能量.)
+\end{problem}
+
+\begin{problem}{9.29}
+费米气体．考虑理想费米气体，其原子质量 $\displaystyle m=5\times10^{-24}g$ ，核自旋 $\displaystyle I=\frac{1}{2}$ ，核磁矩 $\displaystyle \mu=1\times10^{-23}erg/Gs$ 。当 T=0K 时，气体能被 $\displaystyle 10^{5}Gs$ 外磁场完全极化的最大密度是多少？（假定没有电子磁矩）
+\end{problem}
+
+\begin{problem}{9.30}
+考虑一个原子核的费米气体模型．除遵守泡利原理外，重原子核中的核子被假定在与核体积 V 相应的球内做自由运动．它们可被看作是一个完全简并的费米气体．令 A=N（中子数目）+Z（质子数目），假定 N=Z，原子核的体积为 $\displaystyle V=\frac{4\pi}{3}R_{0}^{3}A, R_{0}\approx1.4\times10^{-13}cm$ ，以 MeV 为单位计算出此模型的单个核子的动能 $\displaystyle E_{kin}/A$ .
+\end{problem}
+
+\begin{problem}{9.31}
+相对论电子气．考虑体积为 V 由 N 个无相互作用电子构成的简并(即 T=0K)气体．
+
+(1) 求出联系该气体在极端相对论情况下的压力、能量和体积的方程(忽略电子质量);
+
+(2) 对真实电子气体(即电子质量为 $\displaystyle m$ 的气体), 求出能让(1)的结果近似正确的 $\displaystyle N$ 和 $\displaystyle V$ 的条件.
+\end{problem}
+
+\begin{problem}{9.32}
+低温高密度费米气体具有强简并性质: $\displaystyle kT / \mu \ll 1$ 或 $\displaystyle \mu / kT \gg 1$ , 式中 $\displaystyle T$ 和 $\displaystyle \mu$ 分别是气体的温度与化学势, $\displaystyle k$ 是玻尔兹曼常量.
+
+(1) 证明强简并费米气体的巨配分函数为
+
+\[
+\Xi (\alpha , \beta , V) = \exp \left\{a \left[ \frac {4}{1 5} (- \alpha) ^ {5 / 2} + \frac {\pi^ {2}}{6} (- \alpha) ^ {1 / 2} - \frac {7 \pi^ {4}}{1 4 4 0} (- \alpha) ^ {- 3 / 2} \right] \beta^ {- 3 / 2} \right\}
+\]
+
+式中， $\displaystyle a=2\pi gV(2m)^{3/2}/h^{3}$ ，g 是与“内部结构”（例如自旋）相关的权重因子或简并度， $\displaystyle \alpha=-\beta\mu,\beta=1/kT,T$ 和 $\displaystyle \mu$ 分别是气体的温度与化学势，k 是玻尔兹曼常量。
+
+(2) 证明强简并费米气体的巨势 J = -pV 为
+
+\[
+J (T, V, \mu) = - a \left(\frac {4}{1 5} \mu^ {5 / 2} + \frac {\pi^ {2}}{6 \beta^ {2}} \mu^ {1 / 2} - \frac {7 \pi^ {4}}{1 4 4 0 \beta^ {4}} \mu^ {- 3 / 2}\right)
+\]
+\end{problem}
+
+\begin{problem}{9.33}
+已知强简并费米气体的巨配分函数为
+
+\[
+\Xi (\alpha , \beta , V) = \exp \left\{a \left[ \frac {4}{1 5} (- \alpha) ^ {5 / 2} + \frac {\pi^ {2}}{6} (- \alpha) ^ {1 / 2} - \frac {7 \pi^ {4}}{1 4 4 0} (- \alpha) ^ {- 3 / 2} \right] \beta^ {- 3 / 2} \right\}
+\]
+
+式中， $\displaystyle a = 2\pi gV(2m)^{3 / 2} / h^3$ ， $\displaystyle g$ 是与“内部结构”（例如自旋）相关的权重因子或简并度．试求强简并费米气体的化学势、内能、压强、自由能及熵.
+\end{problem}
+
+\begin{problem}{9.34}
+已知强简并费米气体的巨势 J = -pV 为
+
+\[
+J (T, V, \mu) = - a \left(\frac {4}{1 5} \mu^ {5 / 2} + \frac {\pi^ {2}}{6 \beta^ {2}} \mu^ {1 / 2} - \frac {7 \pi^ {4}}{1 4 4 0 \beta^ {4}} \mu^ {- 3 / 2}\right)
+\]
+
+式中， $\displaystyle a=2\pi gV(2m)^{3/2}/h^{3}$ ，g 是与“内部结构”（例如自旋）相关的权重因子或简并度， $\displaystyle \beta=1/kT$ 、T、 $\displaystyle \mu$ 分别为气体的温度与化学势，k 为玻尔兹曼常量。试求强简并费米气体的化学势、内能、压强、自由能及熵。
+\end{problem}
+
+\begin{problem}{9.35}
+试求强简并费米气体的体胀系数、压强系数、等温压缩系数及等温弹性模量.
+\end{problem}
+
+\begin{problem}{9.36}
+试求强简并费米气体的绝热方程.
+\end{problem}
+
+\begin{problem}{9.37}
+试求强简并费米气体的绝热压缩系数和绝热弹性模量.
+\end{problem}
+
+\begin{problem}{9.38}
+试求强简并费米气体中的声速.
+\end{problem}
+
+\begin{problem}{9.39}
+试求强简并费米气体的等容比热容、等压比热容量及比热容比.
+\end{problem}
+
+\begin{problem}{9.40}
+气体的焦耳-汤姆孙系数 $\displaystyle \mu_{J-T} \equiv (\partial T / \partial p)_H = V(T\alpha - 1) / c_p$ ，式中， $\displaystyle H$ 是气体的焓， $\displaystyle c_p$ 和 $\displaystyle \alpha$ 分别为气体的定压热容量与等压膨胀系数。试求强简并费米气体的焦耳-汤姆孙系数。
+\end{problem}
+
+\begin{problem}{9.41}
+自由电子金属．温度 $\displaystyle T \approx 0\mathrm{K}$ ，电子数密度为 $\displaystyle n$ 的一个金属，开始时是边长为 $\displaystyle L$ 的立方体，而后在 $\displaystyle z$ 方向被拉伸，长度变为 $\displaystyle L' = (1 + \alpha)L, \alpha \ll 1$ ；另外两个方向的长度不变．
+
+（1）假定在拉伸过程中，每个电子都保持自己的状态不变．试确定费米面在金属被拉伸后的形状；
+
+(2) 试求电子气体在等温拉伸后的能量改变量, 计算到 $\displaystyle \alpha$ 的最低价;
+
+(3) 假定金属在拉伸后很长时间都是与外部隔绝的, 并且由于电子间的微弱相互作用, 它们达到了平衡分布, 试求电子气体在绝热拉伸后的温度, 计算到 $\displaystyle \alpha$ 的一次. 费米能量是 $\displaystyle \varepsilon_{\mathrm{F}} = \hbar^{2}(3\pi^{2}n)^{2/3}/2m$ . 在 $\displaystyle T \ll T_{\mathrm{F}}$ 时, 费米气体的单电子定容比热容是 $\displaystyle c = (\pi^{2}/2)(kT/\varepsilon_{\mathrm{F}})k$ .
+\end{problem}
+
+\begin{problem}{9.42}
+一种不带电的粒子具有质量 $\displaystyle m$ ，磁矩 $\displaystyle \mu_{\mathrm{m}}$ ，自旋 $\displaystyle 1/2$ ，遵守费米-狄拉克统计。如果有磁场 $\displaystyle H$ 作用在这种气体的粒子上，自旋的有序排列会产生一个宏观磁矩。试求低温及高温量子磁化率，并与经典磁化率作一比较。
+\end{problem}
+
+\begin{problem}{9.43}
+低温高密度费米气体具有强简并性质: $\displaystyle \mu / kT \gg 1$ , 式中 $\displaystyle T$ 和 $\displaystyle \mu$ 分别是气体的温度与化学势, $\displaystyle k$ 是玻尔兹曼常量.
+
+(1) 证明极端相对论强简并费米气体的巨配分函数为
+
+\[
+\Xi (\alpha , \beta , V) = \exp \left\{a \left[ \frac {1}{1 2} (- \alpha) ^ {4} + \frac {\pi^ {2}}{6} (- \alpha) ^ {2} + \frac {7 \pi^ {4}}{1 8 0} \right] \beta^ {- 3} \right\}
+\]
+
+(2) 证明极端相对论强简并费米气体的巨势 J = -pV 为
+
+\[
+J (T, V, \mu) = - a \left(\frac {1}{1 2} \mu^ {4} + \frac {\pi^ {2}}{6 \beta^ {2}} \mu^ {2} + \frac {7 \pi^ {4}}{1 8 0 \beta^ {4}}\right)
+\]
+
+式中， $\displaystyle a=4\pi gV/h^{3}c^{3}$ ，g 是与“内部结构”（例如自旋）相关的权重因子或简并度，c 为光速， $\displaystyle \alpha=-\beta\mu,\beta=1/kT$ .
+\end{problem}
+
+\begin{problem}{9.44}
+已知极端相对论强简并费米气体的巨配分函数的对数为
+
+\[
+\ln \Xi (\alpha , \beta , V) = a \left[ \frac {1}{1 2} (- \alpha) ^ {4} + \frac {\pi^ {2}}{6} (- \alpha) ^ {2} + \frac {7 \pi^ {4}}{1 8 0} \right] \beta^ {- 3}
+\]
+
+式中， $\displaystyle a=4\pi gV/h^{3}c^{3}$ ，g 是与“内部结构”（例如自旋）相关的权重因子或简并度，c 为光速， $\displaystyle \alpha=-\beta\mu,\beta=1/kT,T$ 和 $\displaystyle \mu$ 分别是气体的温度与化学势，k 是玻尔兹曼常量。试求极端相对论强简并费米气体的化学势、内能、压强、自由能及熵。
+\end{problem}
+
+\begin{problem}{9.45}
+已知极端相对论强简并费米气体的巨势 $\displaystyle J = -pV$ 为
+
+\[
+J (T, V, \mu) = - a \left(\frac {1}{1 2} \mu^ {4} + \frac {\pi^ {2}}{6 \beta^ {2}} \mu^ {2} + \frac {7 \pi^ {4}}{1 8 0 \beta^ {4}}\right)
+\]
+
+式中， $\displaystyle a = 4\pi gV / h^3 c^3$ ， $\displaystyle g$ 是与“内部结构”（例如自旋）相关的权重因子或简并度， $\displaystyle c$ 为光速，$\displaystyle \beta = 1 / kT, T$ 和 $\displaystyle \mu$ 分别是气体的温度与化学势， $\displaystyle k$ 是玻尔兹曼常量。试求极端相对论性强简并费米气体的化学势、压强、内能、熵、自由能及焓。
+\end{problem}
+
+\begin{problem}{9.46}
+考虑低温下的费米气, $\displaystyle kT \ll \mu(0)$ , $\displaystyle \mu(0)$ 为 T = 0K 时气体的化学势. 由定性讨论,给出下列量对温度之依赖关系的主要项:能量 E, 比热容 $\displaystyle c_{v}$ , 熵 S, 化学势 $\displaystyle \mu$ . 能量零点取在最低轨道的能量.
+\end{problem}
+
+\begin{problem}{9.47}
+$\displaystyle D(E)$ 为某金属的态密度, $\displaystyle E_{\mathrm{F}}$ 为费米能. 在费米能处, $\displaystyle D(E_{\mathrm{F}}) \neq 0$ (图9.6).
+
+(1) 由 $\displaystyle E_{F}$ 和 $\displaystyle D(E_{\mathrm{F}})$ 给出温度 T=0K 时此系统的电子总数的表达式；
+
+(2) 由化学势 $\displaystyle \mu$ 及 $\displaystyle D(E)$ 给出 $\displaystyle T \neq 0\mathrm{K}$ 时此系统电子总数的表达式；
+
+(3) 给出低温时 $\displaystyle (\mu\gg kT)$ 化学势随温度的变化关系.
+\questionfigure{figures/chapter9/fig_9_47.tex}{9.47}
+\end{problem}
+
+\begin{problem}{9.48}
+金属 Na 大约有 $\displaystyle 2.6 \times 10^{22}/cm^{3}$ 个传导电子, 它们可被近似看作是自由电子气体, 由此给出
+
+(1) Na 的费米能的近似值(用 eV 表示);
+
+(2) 在室温下电子比热的近似值.
+\end{problem}
+
+\begin{problem}{9.49}
+金属固体中的电子可看作三维自由电子气,由此:
+
+(1) 得出波数 k 的容许值, 画出 k 空间中的费米球壳(用长度为 L 的周期性边界条件);
+
+(2) 对 N 电子系统得到 T=0K 时 k 的最大值, 从而得到费米能的表达式;
+
+(3) 简单论证电子对比热的贡献正比于 T.
+\end{problem}
+
+\begin{problem}{9.50}
+画出金属的定容比热容 $\displaystyle c_{\mathrm{v}}$ 与温度 $\displaystyle T$ 的函数关系图．讨论为什么自由电子对 $\displaystyle c_{\mathrm{v}}$ 的贡献正比于 $\displaystyle T$
+\end{problem}
+
+\begin{problem}{9.51}
+试对高度简并的三维电子气体, 确定下列各量之主项中的温度方幂 $\displaystyle n$ , 给出简捷的理由.
+
+(1) 定容比热容；
+
+(2) 固定磁场 H 中自旋对磁矩的贡献.
+\end{problem}
+
+\begin{problem}{9.52}
+给定一个数目 $\displaystyle N = 2 \times 10^{22}$ , 处在体积 $\displaystyle V = 1\mathrm{cm}^3$ 盒子中的电子体系。盒壁为无穷高势垒。在因子 5 内计算下列各量及它们对有关物理参数的依赖关系。
+
+(1) 比热容 c;
+
+(2) 磁化率 $\displaystyle \chi;$ 
+
+(3) 盒壁上的压强；
+
+(4) 平均动能 $\displaystyle \overline{E}$ .
+\end{problem}
+
+\begin{problem}{9.53}
+对体积 $\displaystyle V$ 中 $\displaystyle N$ 个自旋为 $\displaystyle \frac{1}{2}$ 的费米子构成的理想气体．计算绝对零度极限下的
+
+(1) 化学势；
+
+(2) 单个粒子的平均能量；
+
+(3) 压强；
+
+(4) 泡利自旋磁化率.
+
+证明在高斯单位制下，磁化率可写为 $\displaystyle 3\mu_{\mathrm{B}}^{2}N / 2\mu (0)V$ ，其中 $\displaystyle \mu_{\mathrm{B}}$ 为玻尔磁子， $\displaystyle \mu (0)$ 为绝对零度时的化学势．本题中，可假定每个费米子与外磁场的相互作用能为 $\displaystyle 2\mu_{\mathrm{B}}Hs_z$ ，其中 $\displaystyle s_z$ 为自旋的 $\displaystyle z$ 分量.
+\end{problem}
+
+\begin{problem}{9.54}
+低温下 $\displaystyle ^{3}He$ 和 $\displaystyle ^{4}He$ 的液体混合物分成两个相：浓缩相（几乎是纯的 $\displaystyle ^{3}He$ ）和稀薄相（ $\displaystyle T\ll0.1K$ 时大致含6.5\%的 $\displaystyle ^{3}He$ ），较轻的 $\displaystyle ^{3}He$ 液体浮在稀薄相的上面， $\displaystyle ^{3}He$ 原子可以越过分界面。超流体 $\displaystyle ^{4}He$ 的激发可以忽略不计，而稀薄相的热力学行为可以当作一个粒子数密度为 $\displaystyle n_{d}$ ，有效质量为 $\displaystyle m^{*}$ 的理想简并费米气来处理（由于 $\displaystyle ^{4}He$ 的存在， $\displaystyle m^{*}$ 比 $\displaystyle ^{3}He$ 的核质量 $\displaystyle m_{3}$ 要大，实际上 $\displaystyle m^{*}\approx2.4m_{3}$ ）。浓缩相可以当作粒子密度为 $\displaystyle n_{c}$ ，粒子质量为 $\displaystyle m_{3}$ 的理想简并费米气来处理。
+
+\#\# (1) 计算两相的费米能量；
+
+(2) 通过简单的物理讨论, 估计低温下浓缩相的比热容, $\displaystyle c_{c}(T, T_{\mathrm{Fc}})$ , 比热容的表达式要清楚地表明 $\displaystyle c_{c}$ 对 $\displaystyle T$ 和 $\displaystyle T_{\mathrm{Fc}}$ 的依赖关系, 其中 $\displaystyle T_{\mathrm{Fc}}$ 为浓缩相的费米温度, 与 $\displaystyle T$ 和 $\displaystyle T_{\mathrm{Fc}}$ 无关的常数可以不确定;
+
+(3) 需要多少热量才能把各个相分别从 $\displaystyle T = 0\mathrm{K}$ 加热到 $\displaystyle T$ ?
+
+(4) 假设图 9.9 的容器接上一个泵, 这样浓缩相的 $\displaystyle {}^{3}He$ 以每秒 $\displaystyle N_{s}$ 个原子的速率进入稀薄相, 对给定的温度 T, 这系统要吸收多大功率?
+\questionfigure{figures/chapter9/fig_9_54.tex}{9.54}
+\end{problem}
+
+\begin{problem}{9.55}
+白矮星中心的温度为 $\displaystyle T \approx 10^{7} \mathrm{~K}$ , 可以把它看作是含有 $\displaystyle N$ 个电子和 $\displaystyle N / 2$ 个氦核的系统。白矮星的费米温度 $\displaystyle T_{\mathrm{F}} \approx 10^{9} \mathrm{~K}$ , 因此其电子气体是高度简并的, 可以把它看作是温度为绝对零度的理想费米气体。白矮星的存在是气体的简并压力与自引力达到暂态平衡的结果。如果这个气体是极端相对论的, 则存在一个临界质量 $\displaystyle M_{\mathrm{c}}$ , 当白矮星的质量 $\displaystyle M$ 大于临界质量 $\displaystyle M_{\mathrm{c}}$ 时, 它将坍缩。
+
+(1) 试求电子气体的态密度 $\displaystyle D(\varepsilon)$ , 费米能量 $\displaystyle \varepsilon_{\mathrm{F}}$ , 内能 $\displaystyle U$ 及简并压强 $\displaystyle p$ ;
+
+(2) 试导出临界质量 $\displaystyle M_{c}$ 的表达式．忽略辐射．
+\end{problem}
+
+\begin{problem}{9.56}
+如果粒子数密度足够大,中微子星可以作相对论性强简并费米气体处理.试导出连接星体质量与半径的平衡条件.
+\end{problem}
+
+\begin{problem}{9.57}
+白矮星是由温度远小于费米温度的强简并电子气组成的．只要电子是非相对论的，该体系就能抵抗引力塌缩而保持稳定．
+
+(1) 当费米动量为 $\displaystyle \frac{m_{e}c}{10}$ 时, 求电子数密度;
+
+(2) 在此条件下求电子气的压力.
+\end{problem}
+
+\begin{problem}{9.58}
+白矮星是由电子的简并压力支持着的恒星．作为一个简化模型，我们考虑一个由电子和完全电离的硅 $\displaystyle \left(\mathrm{Si}^{28}\right)$ 离子组成的，有均匀密度的理想气体球（注意，均匀密度是和流体静平衡矛盾的，因为这样一来压力也要处处相等；另外，理想气体的假设也不可靠．然而此模型的诸种缺点，对我们所考虑的问题并不重要）．令 $\displaystyle n_{i}$ 表示硅离子数密度， $\displaystyle n_{e}=14n_{i}$ 表示电子数密度（硅的原子序数为14）.
+
+（1）求电子的平均动能 $\displaystyle \overline{E}_{e}$ 和电子数密度 $\displaystyle n_{e}$ 之间的关系．设电子数密度大到使电子是极端相对论的，即电子的静能和总能相比可以忽略；
+
+(2) 如果气体静质量密度为 $\displaystyle \rho = 10^{9}\mathrm{g / cm}^{3}$ , 求 $\displaystyle \overline{E}_{\mathrm{e}}$ (用 MeV 表示), 并求白矮星中心部分硅离子的平均能量 $\displaystyle \overline{E}_{i}$ . 设 $\displaystyle T = 10^{8}\mathrm{K}$ , 离子气可以用麦克斯韦-玻尔兹曼统计来处理. 由此检验 $\displaystyle \overline{E}_{\mathrm{e}} \gg \overline{E}_{i}$ ;
+
+(3) 如果 M 为恒星质量, R 为其半径, 则引力势能为
+
+\[
+u _ {\mathrm{G}} = \frac {3 G M ^ {2}}{5 R}
+\]
+
+在内能主要是极端相对论电子的运动动能的情况下，由位力定理有，内能近似等于引力势能。设电子质量对恒星质量的贡献可以忽略，证明恒星(白矮星)质量可以用基本物理常数来表示，给出其结果并和太阳质量作一比较， $\displaystyle M_{\odot}=2\times10^{30}kg$ 。(可以证明，这是白矮星质量上限的近似值。)
+\end{problem}
+
+\begin{problem}{9.59}
+（1）已知太阳质量为 $\displaystyle 2 \times 10^{33} ~g$ ，假设太阳主要由氢原子组成，试估计其中的电子数；
+
+(2) 具有一个太阳质量的白矮星, 半径 $\displaystyle 2 \times 10^{9} ~cm$ , 其内原子完全电离, 以 eV 为单位, 求费米能的数值;
+
+(3) 如果上述白矮星的温度为 $\displaystyle 10^{7}K$ ，试讨论电子和核子的简并性；
+
+（4）如果一个半径为 10km、具有一个太阳质量的脉冲星含有上述数目的电子，求相应的费米能的量级。
+\end{problem}
+
+\begin{problem}{9.60}
+在粒子数密度多大时,自由电子气的电子动能才能使如下反应发生:
+
+\[
+\text { \text{质子} } + \text { \text{电子} } + 0. 8 \mathrm{MeV} \rightarrow \text { \text{中子} }
+\]
+
+考虑 $\displaystyle T = 0\mathrm{K}$ 的情况，并由此估计中子星的密度下限.
+\end{problem}
+
+\begin{problem}{9.61}
+假定一中子星是一团具有球对称平衡结构的高度简并的非相对论中子气体。它们由一个处在其中心、质量为 $\displaystyle M$ 、半径为 $\displaystyle r_0$ 的重物的吸引力而聚在一起。忽略中子间的一切相互作用。对 $\displaystyle r > r_0$ ，作为 $\displaystyle r$ 的函数计算出此星的中子密度分布。
+\end{problem}
+
+\begin{problem}{9.62}
+在宇宙极早期,与 kT 相比忽略粒子质量和化学势是很好的近似.
+
+(1) 写出在这些条件下, 处于热平衡的无相互作用费米气体的平均粒子数密度和能密度 (不必计算数量级为 1 的无量纲积分);
+
+(2) 若气体准静态绝热膨胀, 平均粒子数密度和能密度如何依赖于体系的尺度? 在以下的 (3) 和 (4) 中, 假设 $\displaystyle T \approx 10^{11} \mathrm{~K}$ 时, 费米子主要是电子和正电子;
+
+(3) 在(1)中做的假设, 即粒子无相互作用, 有无道理? 为什么? [提示: 库仑作用能的平均值是多少? 正电子电荷量 $\displaystyle = 1.6 \times 10^{-19} \mathrm{C}$ , 玻尔兹曼常量 $\displaystyle k = 1.38 \times 10^{-16} \mathrm{erg} \cdot \mathrm{K}^{-1}$ ];
+
+(4) 若电子-正电子气体的作用截面具有典型的汤姆孙反应截面量级 $\displaystyle \sigma_{T}=\frac{8\pi}{3}r_{0}^{2}$ (经典电子半径 $\displaystyle r_{0}=2.8\times10^{-13}cm$ )，估计粒子间碰撞的平均自由时间。如果(2)中的膨胀率 $\displaystyle \approx10^{4}s^{-1}$ ，假设气体保持在热平衡是否合理？为什么？
+\end{problem}

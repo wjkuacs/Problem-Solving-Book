@@ -1,53 +1,23 @@
-\begin{tikzpicture}[>=Latex,
-  plate/.style={draw, thick, pattern=north east lines},
-  beam/.style={thick, postaction={decorate, decoration={markings, mark=at position 0.55 with {\arrow{Latex}}}}}
-]
-  \coordinate (B) at (0, 0);
-  \coordinate (D) at (3.2, 0);
-  \coordinate (C) at (2.1, 1.75);
-  \coordinate (E) at (5.3, 1.75);
-
-  % Angle of crystal plates: atan2(1.75, 5.3) = 18.27 deg
-  \pgfmathsetmacro{\ang}{atan2(1.75, 5.3)}
-
-  % Long central crystal plate passing through B and E
-  \begin{scope}[shift={(B)}, rotate=\ang]
-    \draw[plate] (-0.55, -0.14) rectangle (6.15, 0.0);
+\begin{tikzpicture}[>=Stealth,thick,
+ beam/.style={postaction={decorate,decoration={markings,mark=at position 0.55 with {\arrow{Stealth}}}}}]
+ % Equal-length arms BC=BD=CE=DE=S; Bragg planes bisect the ray directions.
+ \coordinate (B) at (0,0); \coordinate (C) at (2.263,2.263);
+ \coordinate (D) at (3.2,0); \coordinate (E) at (5.463,2.263);
+ \foreach \p in {C,D} {
+  \begin{scope}[shift={(\p)},rotate=22.5]
+   \filldraw[pattern=north east lines] (-0.5,0) rectangle (0.5,0.15);
   \end{scope}
-
-  % Top-left crystal plate at C
-  \begin{scope}[shift={(C)}, rotate=\ang]
-    \draw[plate] (-0.45, 0.0) rectangle (0.45, 0.14);
-  \end{scope}
-
-  % Bottom-right crystal plate at D
-  \begin{scope}[shift={(D)}, rotate=\ang]
-    \draw[plate] (-0.45, -0.14) rectangle (0.45, 0.0);
-  \end{scope}
-
-  % Neutron beams
-  \draw[thick] (-0.75, 0) -- (B);
-  \draw[beam] (B) -- (C);
-  \draw[beam] (C) -- (E);
-  \draw[beam] (B) -- (D);
-  \draw[beam] (D) -- (E);
-  \draw[->, thick] (E) -- (6.5, 1.75);
-
-  % Labels
-  \node[below left] at (-0.75, 0) {$A$};
-  \node[above left] at (B) {$B$};
-  \node[below right] at (C) {$C$};
-  \node[above left] at (D) {$D$};
-  \node[below right] at (E) {$E$};
-
-  % Angle theta at B
-  \draw (B) ++(0:1.25) arc (0:\ang:1.25);
-  \node at (1.55, 0.25) {$\theta$};
-
-  % Distance S between B and D
-  \draw (0, -0.18) -- (0, -0.85);
-  \draw (3.2, -0.18) -- (3.2, -0.85);
-  \draw[->] (1.35, -0.65) -- (0, -0.65);
-  \draw[->] (1.85, -0.65) -- (3.2, -0.65);
-  \node at (1.6, -0.65) {$S$};
+ }
+ \begin{scope}[rotate=22.5]
+  \filldraw[pattern=north east lines] (-0.55,-0.15) rectangle (6.5,0);
+ \end{scope}
+ \draw[beam] (-0.8,0) node[left] {$A$}--(B);
+ \draw[beam] (B)--(C); \draw[beam] (C)--(E);
+ \draw[beam] (B)--(D); \draw[beam] (D)--(E);
+ \draw[->] (E)--(6.7,2.263) node[right] {$F$};
+ \node[above left] at (B) {$B$}; \node[above left] at (C) {$C$};
+ \node[below] at (D) {$D$}; \node[below right] at (E) {$E$};
+ \draw (1.1,0) arc (0:22.5:1.1); \node at (1.4,0.25) {$\theta$};
+ \draw[thin] (0,-0.15)--(0,-0.85) (3.2,-0.15)--(3.2,-0.85);
+ \draw[<->] (0,-0.65)--(3.2,-0.65) node[midway,fill=white] {$S$};
 \end{tikzpicture}

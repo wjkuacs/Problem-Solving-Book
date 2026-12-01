@@ -1,0 +1,29 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % Container
+  \draw (-3.6,1.2) -- (-3.6,-1.2) -- (0,-1.2) -- (0,-0.12);
+  \draw (0,0.12) -- (0,1.2) -- (-3.6,1.2);
+
+  % Hole label
+  \node[above right] at (0.05,0.12) {$A$};
+
+  % Rays inside and outside
+  \draw[dashed] (-2.2,0.22) -- (0,0.03) -- (5.0,0.65);
+  \draw[dashed] (-2.2,-0.22) -- (0,-0.03) -- (5.0,-0.65);
+  \draw[dashed, ->] (-2.2,0) -- (5.8,0) node[right] {$x$};
+
+  % Angle theta_0
+  \draw[thin] (1.6,0) arc (0:7.1:1.6);
+  \draw[thin, <-] (1.7,0.16) -- (2.1,0.55) node[above] {$\theta_0$};
+
+  % Disk
+  \draw[very thick] (5.0,-0.65) -- (5.0,0.65);
+
+  % Dimension R (radius from center axis to top edge)
+  \draw[thin] (5.05,0.65) -- (5.55,0.65);
+  \draw[thin, <->] (5.35,0) -- (5.35,0.65) node[midway, right] {$R$};
+
+  % Dimension L
+  \draw[thin] (0,-1.25) -- (0,-1.75);
+  \draw[thin] (5.0,-0.70) -- (5.0,-1.75);
+  \draw[thin, <->] (0,-1.55) -- (5.0,-1.55) node[midway, fill=white, inner sep=2pt] {$L$};
+\end{tikzpicture}

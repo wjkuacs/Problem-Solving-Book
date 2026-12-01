@@ -1,0 +1,8 @@
+\begin{tikzpicture}[>=Stealth,thick]
+ \draw[->] (0,0)--(5.2,0) node[right] {$T$};
+ \draw[->] (0,0)--(0,3.5) node[above] {$H_c$};
+ \draw[very thick,domain=0:4,samples=90] plot (\x,{3*(1-(\x/4)^2)});
+ \node[left] at (0,3) {$H_0$}; \node[below] at (4,0) {$T_c$};
+ \node[align=center] at (1.45,1.15) {S 相\\$B=0$};
+ \node[align=center] at (3.5,2.7) {N 相\\$B\ne0$};
+\end{tikzpicture}

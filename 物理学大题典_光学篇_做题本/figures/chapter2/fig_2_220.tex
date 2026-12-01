@@ -1,0 +1,12 @@
+% TikZ vector diagram; given geometry only.
+\begin{tikzpicture}[line width=.65pt,>=Latex,font=\small,ray/.style={postaction={decorate},decoration={markings,mark=at position .56 with {\arrow{Latex}}}}]
+\fill[pattern=north east lines] (-2,-.45) rectangle (2,-.3);\draw (-2,-.3)--(2,-.3);\draw (-1.5,-.22) rectangle (1.5,-.08);\draw (-1.5,0) rectangle (1.5,.14);\draw[ray] (-1,1.2) -- (-1,0.25);
+\draw[ray] (0,1.2) -- (0,0.25);
+\draw[ray] (1,1.2) -- (1,0.25);
+\node[right] at (1.6,0.15) {偏振片};
+\node[right] at (1.6,-0.1) {$\lambda/4$片};
+\node[below] at (1.8,-0.45) {反射镜};
+\node[above] at (0,1.4) {自然光 $I_0$};
+
+
+\end{tikzpicture}

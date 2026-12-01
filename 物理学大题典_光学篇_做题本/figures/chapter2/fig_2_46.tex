@@ -1,0 +1,9 @@
+% TikZ vector diagram; given geometry only.
+\begin{tikzpicture}[line width=.65pt,>=Latex,font=\small,ray/.style={postaction={decorate},decoration={markings,mark=at position .56 with {\arrow{Latex}}}}]
+\draw[->] (0,0) -- (6,0);
+\draw[->] (0,0) -- (0,1.2);
+\node[right] at (6,0) {$t$};
+\node[above] at (0,1.2) {$i$};
+\draw[domain=0:6,samples=200] plot (\x,{.85*cos(90*\x)*sin(900*\x)});\draw[thin] plot[domain=0:6,samples=80] (\x,{.85*cos(90*\x)}) plot[domain=0:6,samples=80] (\x,{-.85*cos(90*\x)});
+
+\end{tikzpicture}

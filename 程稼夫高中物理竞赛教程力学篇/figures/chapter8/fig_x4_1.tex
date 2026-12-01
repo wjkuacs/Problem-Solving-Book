@@ -1,55 +1,13 @@
-\begin{tikzpicture}[scale=0.9]
-  \def\ang{30}
-  \def\L{4.2}
-  % Incline
-  \coordinate (A) at (0,0);
-  \coordinate (Top) at ({\L*cos(\ang)}, {\L*sin(\ang)});
-  \coordinate (Base) at ({\L*cos(\ang)}, 0);
-  \draw[thick] (A) -- (Top) -- (Base) -- cycle;
-  \fill[ground] (0,-0.25) rectangle ({\L*cos(\ang)+2.2}, 0);
-  \draw[thick] (-0.2, 0) -- ({\L*cos(\ang)+2.2}, 0);
+% 8-习4：按题干及原图核对修正
+\begin{tikzpicture}[scale=0.9,thick]
 
-  % Angle theta
-  \pic[draw, angle radius=0.6cm, "$\theta$", angle eccentricity=1.35] {angle=Base--A--Top};
+\draw (0,2.8)--(3.8,.6)--(3.8,-2.4);
+\node[above] at (0,2.8) {$A$};
+\draw[spring] (0,2.8)--(1.2,2.105) node[midway,above] {$k$};
+\begin{scope}[shift={(1.65,1.845)},rotate=-30.07]\draw[fill=white] (-.45,0) rectangle (.45,.5) node[midway] {$m_1$};\end{scope}
+\draw (4.05,.201) circle (.22);\draw (2.04,1.62)--(4.16,.3915) arc (60:0:.22)--(4.27,-1);
+\draw (4.52,-1) circle (.25);\draw (4.27,-1) arc (180:360:.25)--(4.77,2.8) node[above] {$B$};
+\draw (4.52,-1)--(4.52,-1.6);\draw[fill=gray!10] (4.17,-2.2) rectangle (4.87,-1.6) node[midway] {$m_2$};
+\draw[dashed] (2.8,.6)--(3.8,.6);\node at (3.15,.85) {$\alpha$};
 
-  % Fixed point A at (0,0) on incline
-  \node[dot_node, label=above left:$A$] at (A) {};
-
-  % Spring k along incline from A to block 1
-  \coordinate (S1) at ({1.5*cos(\ang)}, {1.5*sin(\ang)});
-  \draw[spring] (A) -- (S1) node[midway, above left=2pt] {$k$};
-
-  % Block 1 (m1) on incline
-  \begin{scope}[shift={(S1)}, rotate=\ang]
-    \draw[thick, fill=gray!20] (0, 0) rectangle (0.9, 0.55);
-    \node at (0.45, 0.275) {$m_1$};
-  \end{scope}
-
-  % Fixed pulley at Top
-  \coordinate (P1) at ($(Top)+({0.25*cos(45)}, {0.25*sin(45)})$);
-  \draw[thick] (Top) -- (P1);
-  \draw[thick, fill=gray!15] (P1) circle (0.22);
-  \node[dot_node] at (P1) {};
-
-  % Ceiling for fixed point B
-  \fill[wall] ({\L*cos(\ang)+0.2}, 3.1) rectangle ({\L*cos(\ang)+2.0}, 3.4);
-  \draw[thick] ({\L*cos(\ang)+0.2}, 3.1) -- ({\L*cos(\ang)+2.0}, 3.1);
-  \coordinate (B) at ({\L*cos(\ang)+1.27}, 3.1);
-  \node[dot_node, label=above:$B$] at (B) {};
-
-  % Movable pulley
-  \coordinate (P2) at ({\L*cos(\ang)+0.85}, 1.2);
-  \draw[thick, fill=gray!15] (P2) circle (0.22);
-  \node[dot_node] at (P2) {};
-
-  % Rope from m1 over P1, under P2, up to B
-  \coordinate (M1top) at ($(S1)+({0.9*cos(\ang)-0.275*sin(\ang)}, {0.9*sin(\ang)+0.275*cos(\ang)})$);
-  \draw[rope] (M1top) -- ($(P1)+({-0.22*sin(\ang)}, {0.22*cos(\ang)})$);
-  \draw[rope] ($(P1)+(0.22, 0)$) -- ($(P2)+(-0.22, 0)$);
-  \draw[rope] ($(P2)+(0.22, 0)$) -- (B);
-
-  % Block 2 (m2) hanging from P2
-  \draw[rope] (P2) -- ($(P2)+(0, -0.45)$);
-  \draw[thick, fill=gray!20] ($(P2)+(-0.35, -1.0)$) rectangle ($(P2)+(0.35, -0.45)$);
-  \node at ($(P2)+(0, -0.725)$) {$m_2$};
 \end{tikzpicture}

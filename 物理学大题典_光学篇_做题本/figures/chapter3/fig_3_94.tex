@@ -1,0 +1,11 @@
+% TikZ vector diagram; given geometry only.
+\begin{tikzpicture}[line width=.65pt,>=Latex,font=\small,ray/.style={postaction={decorate},decoration={markings,mark=at position .56 with {\arrow{Latex}}}}]
+\draw[->] (-1.6,0) -- (1,0);
+\draw[->] (0,-0.1) -- (0,1.8);
+\draw plot[smooth] coordinates {(-1.2,0)(-.7,.03)(-.4,.2)(-.2,.6)(0,1.4)};\node[right] at (1,0) {$U/\mathrm V$};
+\node[above] at (0,1.8) {$I/\mathrm{mA}$};
+\node[below] at (-1.2,0) {$-0.5$};
+\node[above] at (-0.8,0.7) {$\lambda=250\,\mathrm{nm}$};
+
+
+\end{tikzpicture}

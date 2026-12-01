@@ -1,23 +1,16 @@
-\begin{tikzpicture}
-  % Boat hull / deck
-  \draw[thick, fill=gray!12] (-2.2, 0.4) -- (-1.6, -0.2) -- (1.8, -0.2) -- (2.4, 0.4) -- cycle;
-  \draw[thin, blue!60!black] (-2.8, 0) -- (3.0, 0);
+% 3-习22：按题干及原图核对修正
+\begin{tikzpicture}[scale=0.9,thick]
 
-  % Mast and boom
-  \draw[very thick] (-1.0, 0.4) -- (-1.0, 3.4) -- (0.6, 3.4);
-  \draw[thick] (-1.0, 2.7) -- (-0.3, 3.4);
+\draw (-2,-3.3)--(-1.6,-3.8)--(3.7,-3.8)--(4.1,-3.3)--cycle;
+\draw (-1.6,-3.3)--(-1.6,1.1)--(3.3,1.1);
+\draw (0,.7) circle (.25);\draw (0,.95)--(0,1.1);
+\draw (-.25,-1)--(-.25,.7) arc (180:0:.25)--(.25,-1.6);
+\draw (.55,-1.6) circle (.3);
+\draw (.25,-1.6) arc (180:360:.3)--(.85,1.1);
+\draw (.55,-1.6)--(.55,-2.2);
+\draw[fill=gray!15] (-.65,-1.7) rectangle (.15,-1) node[midway] {$F$};
+\node[left] at (-.65,-1.35) {$60\,\mathrm{kg}$};
+\draw[fill=gray!15] (.15,-2.9) rectangle (.95,-2.2) node[midway] {$P$};
+\node[right] at (.95,-2.55) {$90\,\mathrm{kg}$};
 
-  % Pulley on boom
-  \coordinate (C) at (0.6, 3.1);
-  \draw[thick] (0.6, 3.4) -- (C);
-  \draw[thick, fill=white] (C) circle (0.24);
-
-  % Ropes and kangaroos P and F
-  \draw[rope] (0.36, 3.1) -- (0.36, 1.5);
-  \draw[thick, fill=gray!25] (0.1, 1.0) rectangle (0.62, 1.5);
-  \node at (0.36, 1.25) {$P$};
-
-  \draw[rope] (0.84, 3.1) -- (0.84, 1.8);
-  \draw[thick, fill=gray!25] (0.58, 1.3) rectangle (1.1, 1.8);
-  \node at (0.84, 1.55) {$F$};
 \end{tikzpicture}

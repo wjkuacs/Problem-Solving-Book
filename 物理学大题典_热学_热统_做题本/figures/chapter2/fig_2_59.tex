@@ -1,0 +1,24 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % Axes
+  \draw[->] (-0.4, 0) -- (5.6, 0) node[right] {$S$};
+  \draw[->] (0, -0.3) -- (0, 3.0) node[left] {$T/\mathrm{K}$};
+
+  % Coordinates: S=500 -> 2.8, S=1000 -> 5.0; T=300 -> 1.1, T=400 -> 2.2
+  \coordinate (P1) at (2.8, 1.1);
+  \coordinate (P2) at (2.8, 2.2);
+  \coordinate (P3) at (5.0, 1.1);
+
+  % Dashed lines and axis labels
+  \draw[dashed, thin] (0, 2.2) node[left] {$400$} -- (P2);
+  \draw[dashed, thin] (0, 1.1) node[left] {$300$} -- (P1);
+  \draw[dashed, thin] (P1) -- (2.8, 0) node[below] {$500$};
+  \draw[dashed, thin] (P3) -- (5.0, 0) node[below] {$1000$};
+
+  % Triangle cycle with arrows
+  \draw[line width=1.1pt, postaction={decorate},
+        decoration={markings, mark=at position 0.55 with {\arrow{Stealth}}}] (P1) -- (P2);
+  \draw[line width=1.1pt, postaction={decorate},
+        decoration={markings, mark=at position 0.52 with {\arrow{Stealth}}}] (P2) -- (P3);
+  \draw[line width=1.1pt, postaction={decorate},
+        decoration={markings, mark=at position 0.52 with {\arrow{Stealth}}}] (P3) -- (P1);
+\end{tikzpicture}

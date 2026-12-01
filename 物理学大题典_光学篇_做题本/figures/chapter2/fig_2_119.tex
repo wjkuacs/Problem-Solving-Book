@@ -1,0 +1,13 @@
+% TikZ vector diagram; given geometry only.
+\begin{tikzpicture}[line width=.65pt,>=Latex,font=\small,ray/.style={postaction={decorate},decoration={markings,mark=at position .56 with {\arrow{Latex}}}}]
+\draw[fill=gray!8] (-1.6,-1) -- (0,1.5) -- (1.6,-1) -- cycle;
+\draw[ray] (-2.5,1.5) -- (0,1.5);
+\draw[ray] (0,1.5) -- (2.6,0.8);
+\draw[ray] (0,1.5) -- (2.6,0.5);
+\draw[<->,thin] (-1.6,-1.4) -- node[fill=white,inner sep=1pt] {$B$} (1.6,-1.4);
+\draw[<->,thin] (-2,-1) -- node[fill=white,inner sep=1pt] {$h$} (-2,1.5);
+\node[right] at (2.6,0.8) {$\lambda_1$};
+\node[right] at (2.6,0.5) {$\lambda_2$};
+
+
+\end{tikzpicture}

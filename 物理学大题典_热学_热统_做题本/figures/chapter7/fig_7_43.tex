@@ -1,0 +1,7 @@
+\begin{tikzpicture}[thick]
+  \draw[line width=1pt] (0,0) -- (5.4,0);
+  \foreach \x/\lbl in {1.0/{s(1)}, 2.7/{s(2)}, 4.4/{s(3)}} {
+    \filldraw[fill=white, draw=black, line width=1pt] (\x, 0) circle (2.6pt);
+    \node[below=4pt] at (\x, 0) {$\lbl$};
+  }
+\end{tikzpicture}

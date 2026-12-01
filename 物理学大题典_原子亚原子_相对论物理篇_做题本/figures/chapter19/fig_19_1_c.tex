@@ -1,0 +1,11 @@
+\begin{tikzpicture}[>=Stealth]
+  \foreach \x in {0, 4.0} {
+    \draw[thick] (\x,0) rectangle (\x+2.0,1.6);
+    \draw[pattern=north east lines] (\x,0) rectangle (\x+0.25,1.6);
+    \draw[pattern=north east lines] (\x+1.75,0) rectangle (\x+2.0,1.6);
+    \draw[->,thick] (\x-0.4,-0.25) -- (\x+0.1,0.1); \node[below] at (\x-0.4,-0.25) {\footnotesize 镜 A};
+    \draw[->,thick] (\x+2.4,-0.25) -- (\x+1.9,0.1); \node[below] at (\x+2.4,-0.25) {\footnotesize 镜 B};
+  }
+  \draw[->,thick] (2.5,1.9) -- (3.5,1.9) node[midway,above] {$\bm{v}$};
+  \draw[->,dashed,thick] (0.25,0.8) -- (6.6,0.8);
+\end{tikzpicture}

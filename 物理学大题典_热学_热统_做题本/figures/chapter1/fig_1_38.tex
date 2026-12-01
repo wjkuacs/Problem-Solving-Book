@@ -1,0 +1,23 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % Bottle body (symmetric around x=0)
+  \draw (-0.7,3.4) -- (-0.7,2.65)
+        .. controls (-0.7,2.4) and (-1.1,2.35) .. (-1.1,1.9)
+        -- (-1.1,0.4)
+        .. controls (-1.1,0.05) and (-0.85,0) .. (-0.5,0)
+        -- (0.5,0)
+        .. controls (0.85,0) and (1.1,0.05) .. (1.1,0.4)
+        -- (1.1,1.9)
+        .. controls (1.1,2.35) and (0.7,2.4) .. (0.7,2.65)
+        -- (0.7,3.4);
+
+  % Stopper / cork (filled dark)
+  \fill[black] (-0.7,2.85) rectangle (-0.28,3.12);
+  \fill[black] (0.28,2.85) rectangle (0.7,3.12);
+
+  % Vertical glass tube passing through stopper
+  \draw (-0.28,2.35) -- (-0.28,4.1);
+  \draw (0.28,2.35) -- (0.28,4.1);
+
+  % Oscillating ball inside tube
+  \draw[fill=white] (0,3.62) circle (0.27);
+\end{tikzpicture}

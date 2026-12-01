@@ -1,0 +1,14 @@
+\begin{tikzpicture}[>=Stealth,thick]
+ \draw[->] (0,0)--(6,0) node[right] {$V$};
+ \draw[->] (0,0)--(0,4) node[above] {$F$};
+ % Both quadratics share L(V)=3.3-0.4V exactly at A and B.
+ \draw[dashed] (0.6,3.06)--(5.5,1.1);
+ \draw[very thick,domain=0.95:3.3,samples=70] plot (\x,{3.3-0.4*\x+0.85*(\x-1.8)^2});
+ \draw[very thick,domain=3.5:5.65,samples=70] plot (\x,{3.3-0.4*\x+1.0*(\x-4.3)^2});
+ \fill (1.8,2.58) circle (1.4pt) node[below left] {$A$};
+ \fill (4.3,1.58) circle (1.4pt) node[below left] {$B$};
+ \draw[dashed] (1.8,2.58)--(1.8,0) node[below] {$V_A$};
+ \draw[dashed] (4.3,1.58)--(4.3,0) node[below] {$V_B$};
+ \node[above right] at (1.05,3.36) {$F_A$};
+ \node[above right] at (3.5,2.54) {$F_B$};
+\end{tikzpicture}

@@ -1,0 +1,23 @@
+% TikZ vector diagram; given geometry only.
+\begin{tikzpicture}[line width=.65pt,>=Latex,font=\small,ray/.style={postaction={decorate},decoration={markings,mark=at position .56 with {\arrow{Latex}}}}]
+\begin{scope}[shift={(0,0)}]
+\draw[->] (0,0) -- (1.5,0);
+\draw[->] (0,0) -- (0,2);
+\node[right] at (1.5,0) {$x$};
+\node[above] at (0,2) {$y$};
+\draw (0,0) ellipse (.7 and 1.4);\draw[dashed] (-1.2,-.69)--(1.2,.69);\node[above] at (1,0.6) {$N$};
+\node[above] at (0.5,0.2) {$30^\circ$};
+\node[below] at (0,-1.8) {图1};
+\end{scope}
+\begin{scope}[shift={(4.5,0)}]
+\draw[thin,dashed] (-1.5,0) -- (2,0);
+\draw[very thick] (0,-1) -- (0,1);
+\node[above] at (0,1) {$C$};
+\draw[very thick] (1.5,-1) -- (1.5,1);
+\node[above] at (1.5,1) {$N$};
+\draw[ray] (-1.5,0) -- (-0.2,0);
+\node[below] at (0,-1.8) {图2};
+\end{scope}
+
+
+\end{tikzpicture}

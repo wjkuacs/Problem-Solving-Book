@@ -1,0 +1,28 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % Fermi sea
+  \fill[pattern=north east lines] (0,0) rectangle (2.0,1.3);
+  \draw (0,0) -- (2.0,0) -- (2.0,1.3) -- (0,1.3);
+  \node[left, align=center] at (-0.1,0.65) {费\\[-2pt]米\\[-2pt]海};
+
+  % Potential barrier / free state
+  \draw (2.0,1.3) -- (2.0,3.5) -- (3.8,3.5);
+  \node[above] at (2.9,3.5) {$\mathrm{e}+\mathrm{H}^+$};
+  \node[right] at (3.9,3.5) {自由态};
+
+  % Work function W
+  \draw[thin] (2.0,3.5) -- (0.8,3.5);
+  \draw[thin, <->] (1.1,1.3) -- (1.1,3.5) node[midway, fill=white, inner sep=2pt] {$W$};
+
+  % Ionization energy epsilon_1
+  \draw[->] (3.8,3.5) -- (3.8,-0.9) node[midway, left] {$\varepsilon_1$};
+
+  % H and H^- levels
+  \draw (3.8,-0.9) -- (5.5,-0.9);
+  \node[above] at (4.7,-0.9) {$\mathrm{H}$};
+
+  \draw (3.8,-1.7) -- (5.5,-1.7);
+  \node[above] at (4.7,-1.7) {$\mathrm{H}^-$};
+
+  % Electron affinity epsilon_2
+  \draw[thin, <->] (3.8,-0.9) -- (3.8,-1.7) node[midway, left] {$\varepsilon_2$};
+\end{tikzpicture}

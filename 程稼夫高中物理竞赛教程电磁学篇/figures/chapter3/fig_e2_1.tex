@@ -1,3 +1,4 @@
+% 3-例2：按题干及原图核对修正
 % ch3_e2_1
 \begin{tikzpicture}[scale=0.9]
   % Subfigure (a)
@@ -23,43 +24,7 @@
     \node[left] at (-1.4, -0.9) {$\boldsymbol{E}$};
     \draw (0, -1.4) ++(90:0.55) arc[start angle=90, end angle=60, radius=0.55];
     \node at (0.22, -0.68) {$30^\circ$};
-    \node at (-0.3, -1.9) {(a)};
+    \draw[->,thick] (0,.72)--(0,1.35) node[right] {$v$};
   \end{scope}
 
-  % Subfigure (b)
-  \begin{scope}[shift={(4.8,0)}]
-    \draw[axis] (-2.1, 0) -- (1.6, 0) node[right] {$x$};
-    \draw[axis] (0, -1.75) -- (0, 1.5) node[left] {$y$};
-    \node[above right] at (0.05, 0.02) {$O$};
-    \node[dot_node] at (0, 0.7) {};
-    \node[right] at (0.05, 0.7) {$A$};
-
-    \coordinate (D) at (-1.5, 0);
-    \node[dot_node] at (D) {};
-    \node[above left] at (D) {$D$};
-
-    % Trajectory arc/dashed
-    \draw[dashed, thick] (0, 0.7) -- (-0.6, 0.7) -- (D);
-    \draw[->, thick] (-0.6, 0.7) arc[start angle=90, end angle=145, radius=0.6];
-    \node[above left] at (-0.65, 1.15) {$210^\circ$};
-
-    % Angle 30 deg at D
-    \draw (D) ++(0:0.45) arc[start angle=0, end angle=30, radius=0.45];
-    \node[right] at (-1.0, 0.16) {$30^\circ$};
-
-    % Velocity v and components
-    \draw[->, thick] (D) -- ++(-60:0.95) node[above right=-1pt] {$v$};
-    \draw[dashed] (D) -- ++(0.475, 0) -- ++(0, -0.823) -- ++(-0.475, 0);
-
-    % Acceleration components a, ax, ay
-    \draw[->, thick] (-1.45, -1.6) -- ++(60:0.52) node[right=-1pt] {$a$};
-    \draw[->, thick] (-1.45, -1.6) -- ++(0, 0.45) node[left=-1pt] {$a_y$};
-    \draw[->, thick] (-1.45, -1.6) -- ++(0.26, 0) node[below right=-2pt] {$a_x$};
-
-    % E arrows
-    \foreach \x in {-0.4, 0.4, 1.0} {
-      \draw[->, thick] (\x, -1.4) -- ++(60:1.4);
-    }
-    \node at (-0.2, -1.95) {(b)};
-  \end{scope}
 \end{tikzpicture}

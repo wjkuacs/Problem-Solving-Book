@@ -1,0 +1,18 @@
+\begin{tikzpicture}[>=Stealth, scale=1.0]
+  % Containers A and B
+  \draw[thick] (0,0) rectangle (2.1,2.9);
+  \draw[thick] (3.1,0) rectangle (5.2,2.9);
+  \node at (1.05,1.45) {A};
+  \node at (4.15,1.45) {B};
+
+  % Connecting thin tube (outer & inner walls)
+  \draw[thick] (0.95,2.9) -- (0.95,3.8) -- (2.5,3.8);
+  \draw[thick] (1.15,2.9) -- (1.15,3.6) -- (2.5,3.6);
+  \draw[thick] (2.7,3.8) -- (4.25,3.8) -- (4.25,2.9);
+  \draw[thick] (2.7,3.6) -- (4.05,3.6) -- (4.05,2.9);
+
+  % Valve r
+  \draw[thick, fill=white] (2.5,3.4) -- (2.5,4.15) -- (2.15,4.15) -- (2.15,4.3) -- (3.05,4.3) -- (3.05,4.15) -- (2.7,4.15) -- (2.7,3.4) arc (180:360:0.1);
+  \draw[thick] (2.5,3.4) arc (180:360:0.1);
+  \node[above] at (2.6,4.32) {$\mathrm{r}$};
+\end{tikzpicture}

@@ -1,23 +1,12 @@
-% ch5_e3_1: Half-wave rectified current i(t) vs omega t
-\begin{tikzpicture}[scale=1.0, >=Latex]
-  \draw[axis] (0,0) -- (0,2.2) node[right] {$i(t)$};
-  \draw[axis] (0,0) -- (5.6,0) node[right] {$\omega t$};
-  \node[below left] at (0,0) {$O$};
-
-  % Dashed peak line
-  \draw[dashed] (0,1.5) -- (5.1,1.5);
-  \node[left] at (0,1.5) {$i_{\mathrm{m}}-i_0$};
-
-  % First pulse: pi/6 to 5pi/6 -> x from 0.25 to 1.25
-  \draw[thick, domain=0.25:1.25, samples=60, smooth] plot (\x, {1.5*sin(deg((\x-0.25)*pi/1.0))});
-  % Second pulse: 2pi+pi/6 to 2pi+5pi/6 -> x from 3.25 to 4.25
-  \draw[thick, domain=3.25:4.25, samples=60, smooth] plot (\x, {1.5*sin(deg((\x-3.25)*pi/1.0))});
-
-  % Dots and labels
-  \fill (0.25,0) circle (1.5pt) node[below=3pt] {$\frac{\pi}{6}$};
-  \fill (1.25,0) circle (1.5pt) node[below=3pt] {$\frac{5\pi}{6}$};
-  \fill (3.0,0) circle (1.5pt);
-  \fill (3.25,0) circle (1.5pt) node[below=3pt] {$2\pi+\frac{\pi}{6}$};
-  \fill (4.25,0) circle (1.5pt);
-  \fill (4.65,0) circle (1.5pt) node[below=3pt, xshift=4pt] {$2\pi+\frac{5\pi}{6}$};
+% 5-例3：按题干及原图核对修正
+\begin{tikzpicture}[scale=0.9,thick]
+\draw (0,1.5) circle (.28);\node at (0,1.5) {$\sim$};\node[left] at (-0.3,1.5) {$u$};
+\draw (0,2.6)--(1.5,2.6) node[midway,sloped,fill=white,draw,minimum width=8mm,minimum height=3mm] {};\node[above right] at (0.87,2.7) {$r$};
+\draw (3.5,0)--(3.5,1.2);
+\draw (3.36,1.2)--(3.64,1.2);
+\draw (3.5,2.6)--(3.5,1.4000000000000001);
+\draw (3.2199999999999998,1.4000000000000001)--(3.7800000000000002,1.4000000000000001);
+\node[above right] at (3.6,1.42) {$\mathcal E$};
+\draw (0,1.78)--(0,2.6) (0,1.22)--(0,0)--(3.5,0) (1.5,2.6)--(2,2.6) (3,2.6)--(3.5,2.6);\begin{scope}[shift={(2.5,2.6)},rotate=-90]\draw (0,-0.5)--(0,-0.2) (0,0.2)--(0,0.5);\draw[fill=gray!25] (-0.2,-0.2)--(0.2,-0.2)--(0,0.2)--cycle;\draw (-0.25,0.2)--(0.25,0.2);\node[right] at (0.25,0) {$D$};
+\end{scope}
 \end{tikzpicture}

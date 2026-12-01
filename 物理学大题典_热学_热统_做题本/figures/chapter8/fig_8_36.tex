@@ -1,0 +1,18 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % Top ellipse
+  \draw (0,3.2) ellipse (1.15 and 0.35);
+  \node at (0,3.2) {$A$};
+
+  % Sides
+  \draw (-1.15,0) -- (-1.15,3.2);
+  \draw (1.15,0) -- (1.15,3.2);
+
+  % Bottom ellipse (front solid, back dashed)
+  \draw (-1.15,0) arc (180:360:1.15 and 0.35);
+  \draw[dashed] (-1.15,0) arc (180:0:1.15 and 0.35);
+
+  % Dimension L
+  \draw[thin] (1.28,3.2) -- (1.95,3.2);
+  \draw[thin] (1.28,0) -- (1.95,0);
+  \draw[thin, dashed, <->] (1.7,0) -- (1.7,3.2) node[midway, fill=white, inner sep=2pt] {$L$};
+\end{tikzpicture}

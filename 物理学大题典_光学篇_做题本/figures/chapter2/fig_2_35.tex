@@ -1,0 +1,13 @@
+% TikZ vector diagram; given geometry only.
+\begin{tikzpicture}[line width=.65pt,>=Latex,font=\small,ray/.style={postaction={decorate},decoration={markings,mark=at position .56 with {\arrow{Latex}}}}]
+\fill[gray!10] (-2,-1) rectangle (2,-.3);\fill[gray!35] (-2,-.3) rectangle (2,-.2);\fill[gray!10] (-2,-.2) rectangle (2,.35);\fill[gray!35] (-2,.35) rectangle (2,.45);\draw (-2,-.3)--(2,-.3) (-2,-.2)--(2,-.2) (-2,.35)--(2,.35) (-2,.45)--(2,.45);\draw[ray] (-1.4,1.2) -- (-1.4,0.5);
+\draw[ray] (-0.7,1.2) -- (-0.7,0.5);
+\draw[ray] (0,1.2) -- (0,0.5);
+\draw[ray] (0.7,1.2) -- (0.7,0.5);
+\draw[ray] (1.4,1.2) -- (1.4,0.5);
+\node[above] at (0,-0.7) {玻璃};
+\node[above] at (0,0) {透明介质 $n$};
+\draw[<->,thin] (2.3,-0.2) -- node[fill=white,inner sep=1pt] {$d$} (2.3,0.35);
+
+
+\end{tikzpicture}

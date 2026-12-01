@@ -1,0 +1,21 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % Top reservoir (indoor)
+  \draw[line width=1pt] (-1.2, 3.6) -- (-1.2, 2.6) -- (1.2, 2.6) -- (1.2, 3.6);
+  \node at (0, 3.1) {室内 $T_2$};
+
+  % Bottom reservoir (outdoor)
+  \draw[line width=1pt] (-1.2, -0.8) -- (-1.2, 0.2) -- (1.2, 0.2) -- (1.2, -0.8);
+  \node at (0, -0.3) {室外 $T_1$};
+
+  % Heat pump circle
+  \draw[line width=1pt] (0, 1.4) circle (0.55);
+
+  % Heat and work arrows
+  \draw[->] (0, 0.2) -- (0, 0.85) node[midway, right] {$Q_1$};
+  \draw[->] (0, 1.95) -- (0, 2.6) node[midway, right] {$Q_2$};
+  \draw[->] (-1.7, 1.4) -- (-0.55, 1.4) node[midway, above] {$P$};
+
+  % Heat leak out of indoor
+  \draw[->] (0.95, 3.05) -- (2.0, 2.75);
+  \node[below right] at (1.35, 2.75) {$A(T_2 - T_1)$};
+\end{tikzpicture}

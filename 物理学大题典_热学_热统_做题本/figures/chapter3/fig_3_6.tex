@@ -1,0 +1,33 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % Adiabatic top and bottom walls
+  \fill[pattern=north east lines] (0,2.2) rectangle (7.6,2.45);
+  \fill[pattern=north east lines] (0,0) rectangle (7.6,0.25);
+  \draw (0,2.45) -- (7.6,2.45);
+  \draw (0,2.2) -- (7.6,2.2);
+  \draw (0,0.25) -- (7.6,0.25);
+  \draw (0,0) -- (7.6,0);
+
+  % Left piston + rod
+  \fill[pattern=north east lines] (1.6,0.25) rectangle (1.95,2.2);
+  \draw (1.6,0.25) rectangle (1.95,2.2);
+  \fill[pattern=north east lines] (0,1.05) rectangle (1.6,1.4);
+  \draw (0,1.4) -- (1.6,1.4);
+  \draw (0,1.05) -- (1.6,1.05);
+  \draw[->] (0.15,0.65) -- (0.85,0.65);
+
+  % Porous plug in the middle
+  \draw (4.4,0.25) rectangle (4.65,2.2);
+  \draw[dashed] (4.525,0.25) -- (4.525,2.2);
+
+  % Right piston + rod
+  \fill[pattern=north east lines] (5.65,0.25) rectangle (6.0,2.2);
+  \draw (5.65,0.25) rectangle (6.0,2.2);
+  \fill[pattern=north east lines] (6.0,1.05) rectangle (7.6,1.4);
+  \draw (6.0,1.4) -- (7.6,1.4);
+  \draw (6.0,1.05) -- (7.6,1.05);
+  \draw[->] (6.55,0.65) -- (7.25,0.65);
+
+  % Pressure labels
+  \node at (2.8,1.22) {$p_i$};
+  \node at (5.15,1.22) {$p_f$};
+\end{tikzpicture}

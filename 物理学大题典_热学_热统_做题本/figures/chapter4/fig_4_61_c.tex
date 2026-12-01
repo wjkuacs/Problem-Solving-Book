@@ -1,0 +1,36 @@
+\begin{tikzpicture}[>=Stealth, scale=1.0]
+  % Axes
+  \draw[->, thick] (-2.9,0) -- (3.0,0) node[below left] {$x$};
+  \draw[->, thick] (0,-0.4) -- (0,4.3) node[below left] {$y$};
+
+  % Bedrock bottom line
+  \draw[thick] (-2.9,-0.55) -- (3.0,-0.55);
+
+  % Water cone (height H) and magma cone (height h1)
+  \draw[thick] (-1.7,0) -- (0,1.9) -- (1.7,0);
+  \draw[thick] (-1.7,0) -- (0,0.65) -- (1.7,0);
+
+  % Height annotations H and h1
+  \draw[dashed, thick] (-0.95,1.9) -- (0,1.9);
+  \draw[<->, thick] (-0.75,0) -- (-0.75,1.9);
+  \node[left] at (-0.75,0.95) {$H$};
+
+  \draw[dashed, thick] (0,0.65) -- (0.9,0.65);
+  \draw[<->, thick] (0.5,0) -- (0.5,0.65);
+  \node[right] at (0.5,0.32) {$h_1$};
+
+  % Surface S with conical depression of depth h and radius r
+  \draw[thick] (-2.9,3.6) -- (-1.7,3.6) -- (0,3.15) -- (1.7,3.6) -- (3.0,3.6);
+  \draw[dashed, thick] (-1.7,3.6) -- (1.7,3.6);
+  \draw[dashed, thick] (0,3.15) -- (1.2,3.15);
+  \draw[<->, thick] (0.5,3.15) -- (0.5,3.6);
+  \node[right] at (0.5,3.37) {$h$};
+  \node[below right] at (1.5,3.58) {$r$};
+  \node[above] at (2.3,3.62) {S};
+
+  % Region labels
+  \node at (2.2,2.4) {I};
+  \node at (0.35,1.15) {W};
+  \node[left] at (-0.05,0.28) {R};
+  \node at (1.9,-0.3) {G};
+\end{tikzpicture}

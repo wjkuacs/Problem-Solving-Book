@@ -1,0 +1,22 @@
+\begin{tikzpicture}[>=Stealth, scale=1.0]
+  % Lattice line and sites
+  \draw[thick] (-0.7,0) -- (6.3,0);
+  \foreach \x in {0,1.4,2.8,4.2,5.6} {
+    \draw[thick, fill=white] (\x,0) circle (0.13);
+  }
+
+  % Hop arcs on the left
+  \draw[thick] (0,0.13) .. controls (0.4,0.6) and (1.0,0.6) .. (1.4,0.13);
+  \draw[thick] (1.4,0.13) .. controls (1.8,0.6) and (2.4,0.6) .. (2.8,0.13);
+  \node[above] at (1.4,0.52) {$q=1-p,\;p$};
+
+  % Lattice constant a on the right
+  \draw[dashed, thick] (4.2,-0.13) -- (4.2,-0.85);
+  \draw[dashed, thick] (5.6,-0.13) -- (5.6,-0.85);
+  \draw[<->, thick] (4.2,-0.65) -- (5.6,-0.65) node[midway, fill=white, inner sep=2pt] {$a$};
+
+  % Coordinate axis x below
+  \draw[->, thick] (1.4,-1.65) -- (5.3,-1.65) node[right] {$x$};
+  \draw[->, thick] (1.4,-1.65) -- (1.4,-0.95);
+  \node[below] at (1.4,-1.65) {$0$};
+\end{tikzpicture}

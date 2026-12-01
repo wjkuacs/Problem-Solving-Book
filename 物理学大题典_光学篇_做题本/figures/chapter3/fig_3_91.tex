@@ -1,0 +1,13 @@
+% TikZ vector diagram; given geometry only.
+\begin{tikzpicture}[line width=.65pt,>=Latex,font=\small,ray/.style={postaction={decorate},decoration={markings,mark=at position .56 with {\arrow{Latex}}}}]
+\draw[thin,dashed] (-4,0) -- (4,0);
+\draw (-3,.2) rectangle (-.3,.65);\draw (-3,-.65) rectangle (-.3,-.2);\draw (-.2,-.8) rectangle (.1,.8);\draw[<->] (1.2,-0.7) -- (1.2,0.7);
+\draw[very thick] (2.1,-0.8) -- (2.1,0.8);
+\node[above] at (2.1,0.8) {$\lambda/4$};
+\draw (2.8,-.5) rectangle (3.8,.5);\draw (2.8,.5)--(3.8,-.5);\node[above] at (-1.5,0.8) {电磁铁};
+\node[below] at (-0.05,-1) {放电管};
+\node[above] at (3.3,0.6) {$N$};
+\draw[ray] (0.1,0) -- (3.8,0);
+
+
+\end{tikzpicture}

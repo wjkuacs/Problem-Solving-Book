@@ -1,0 +1,29 @@
+\begin{tikzpicture}[>=Stealth]
+  \draw[->,thick] (0,0) -- (10.4,0);
+  \draw[->,thick] (0,0) -- (0,3.2);
+  \foreach \y/\lbl in {0/0, 0.55/1, 1.1/2, 1.65/3, 2.2/4, 2.75/5} {
+    \draw (0,\y) -- (0.1,\y);
+    \node[left] at (0,\y) {\footnotesize \lbl};
+  }
+  % Col 1
+  \draw[thick] (0.9,0) -- (1.8,0); \node[left] at (0.9,0.12) {\scriptsize $(5/2)^+$}; \node[above] at (1.35,0) {\scriptsize $0$};
+  \draw[thick] (0.9,0.89) -- (1.8,0.89); \node[left] at (0.9,0.89) {\scriptsize $(7/2)^+$}; \node[above] at (1.35,0.89) {\scriptsize $1.613$};
+  \draw[thick] (0.9,1.88) -- (1.8,1.88); \node[left] at (0.9,1.88) {\scriptsize $(9/2)^+$}; \node[above] at (1.35,1.88) {\scriptsize $3.425$};
+  % Col 2
+  \draw[thick] (2.9,0.25) -- (3.8,0.25); \node[left] at (2.9,0.25) {\scriptsize $(1/2)^+$}; \node[above] at (3.35,0.25) {\scriptsize $0.452$};
+  \draw[thick] (2.9,0.52) -- (3.8,0.52); \node[left] at (2.9,0.62) {\scriptsize $(3/2)^+$}; \node[above] at (3.35,0.52) {\scriptsize $0.944$};
+  \draw[thick] (2.9,0.98) -- (3.8,0.98); \node[left] at (2.9,1.08) {\scriptsize $(5/2)^+$}; \node[above] at (3.35,0.98) {\scriptsize $1.790$};
+  \draw[thick] (2.9,1.50) -- (3.8,1.50); \node[left] at (2.9,1.55) {\scriptsize $(7/2)^+$}; \node[above] at (3.35,1.50) {\scriptsize $2.719$};
+  \draw[thick] (2.9,2.21) -- (3.8,2.21); \node[left] at (2.9,2.25) {\scriptsize $(9/2)^+$}; \node[above] at (3.35,2.21) {\scriptsize $4.027$};
+  % Col 3
+  \draw[thick] (4.9,1.37) -- (5.8,1.37); \node[left] at (4.9,1.25) {\scriptsize $(1/2)^+$}; \node[above] at (5.35,1.37) {\scriptsize $2.483$};
+  \draw[thick] (4.9,1.47) -- (5.8,1.47); \node[left] at (4.9,1.62) {\scriptsize $(3/2)^+$}; \node[above] at (5.35,1.47) {\scriptsize $2.674$};
+  \draw[thick] (4.9,2.12) -- (5.8,2.12); \node[left] at (4.9,2.12) {\scriptsize $(5/2)^+$}; \node[above] at (5.35,2.12) {\scriptsize $3.856$};
+  % Col 4
+  \draw[thick] (6.9,1.68) -- (7.8,1.68); \node[left] at (6.9,1.55) {\scriptsize $(3/2)^-$}; \node[above] at (7.35,1.68) {\scriptsize $3.062$};
+  \draw[thick] (6.9,2.03) -- (7.8,2.03); \node[left] at (6.9,2.0) {\scriptsize $(7/2)^-$}; \node[above] at (7.35,2.03) {\scriptsize $3.697$};
+  \draw[thick] (6.9,2.10) -- (7.8,2.10); \node[left] at (6.9,2.32) {\scriptsize $(1/2)^-$}; \node[above] at (7.35,2.15) {\scriptsize $3.823$};
+  % Col 5
+  \draw[thick] (8.9,2.31) -- (9.8,2.31); \node[left] at (8.9,2.25) {\scriptsize $(3/2)^+$}; \node[above] at (9.35,2.31) {\scriptsize $4.196$};
+  \draw[thick] (8.9,2.52) -- (9.8,2.52); \node[left] at (8.9,2.62) {\scriptsize $(5/2)^+$}; \node[above] at (9.35,2.52) {\scriptsize $4.583$};
+\end{tikzpicture}

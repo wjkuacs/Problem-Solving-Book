@@ -1,9 +1,11 @@
-\begin{tikzpicture}[scale=1.0]
-  \draw[-{Stealth}] (-3.0,0) -- (3.0,0) node[right] {$x$};
-  \draw[-{Stealth}] (0,0) -- (0,2.8) node[right] {$V(x)$};
-  \node[below] at (0,0) {$O$};
-  \draw[thick, smooth, domain=-2.3:-0.12, samples=50] plot (\x, {0.45*\x*\x});
-  \draw[thick, smooth, domain=0.12:2.3, samples=50] plot (\x, {0.45*\x*\x});
-  \draw[thick] (-0.12,0.006) -- (-0.12,2.4) -- (0.12,2.4) -- (0.12,0.006);
-  \node[right] at (0.15,1.4) {$2b$};
+\begin{tikzpicture}[>=Stealth]
+ \draw[->] (-3,0)--(3,0) node[right] {$x$};
+ \draw[->] (0,-0.3)--(0,3.1) node[above] {$V(x)$};
+ \draw[thick,domain=-2.4:-0.22,samples=55] plot (\x,{0.42*\x*\x});
+ \draw[thick,domain=0.22:2.4,samples=55] plot (\x,{0.42*\x*\x});
+ \draw[very thick] (-0.22,0.0203)--(-0.22,2.6)--(0.22,2.6)--(0.22,0.0203);
+ \node[right] at (0.3,2.6) {$V_0$};
+ \draw[thin] (-0.22,0)--(-0.22,-0.6) (0.22,0)--(0.22,-0.6);
+ \draw[<->] (-0.22,-0.48)--(0.22,-0.48) node[midway,below] {$2b$};
+ \node[above left] at (-0.22,0) {$-b$}; \node[above right] at (0.22,0) {$b$};
 \end{tikzpicture}

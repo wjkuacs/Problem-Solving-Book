@@ -1,0 +1,17 @@
+\begin{tikzpicture}[>=Stealth, scale=1.0]
+  % Axes and right boundary wall at x=L
+  \draw[thick] (0,0) -- (4.8,0);
+  \draw[->, thick] (0,0) -- (0,3.2) node[left] {$n(x,0)$};
+  \draw[thick] (4.8,0) -- (4.8,3.2);
+
+  % Dashed line at n0
+  \draw[dashed, thick] (0,1.65) node[left] {$n_0$} -- (4.8,1.65);
+
+  % Concentration profile n(x,0)
+  \draw[very thick, domain=0:4.8, samples=80]
+    plot (\x, {1.65 + 0.72*(cos(deg(pi*\x/4.8)) + (1/9)*cos(deg(3*pi*\x/4.8)) + (1/25)*cos(deg(5*pi*\x/4.8)))});
+
+  % x labels
+  \node[below] at (0,0) {$0$};
+  \node[below] at (4.8,0) {$L$};
+\end{tikzpicture}

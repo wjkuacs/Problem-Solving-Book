@@ -1,41 +1,16 @@
-\begin{tikzpicture}[>=Latex]
-  % Center source (positronium)
-  \draw[thick] (0, 0) circle (0.12);
-
-  % Two wavy photon arrows
-  \draw[thick, decorate, decoration={snake, amplitude=1.8pt, segment length=9pt}, ->] (-0.25, 0) -- (-2.1, 0);
-  \draw[thick, decorate, decoration={snake, amplitude=1.8pt, segment length=9pt}, ->] (0.25, 0) -- (2.1, 0);
-
-  % Left analyzer (vertical slits)
-  \draw[thick] (-2.6, 0) ellipse (0.35 and 0.95);
-  \draw[thick] (-2.6, -0.65) -- (-2.6, 0.65);
-  \draw[thick] (-2.74, -0.45) -- (-2.74, 0.45);
-  \draw[thick] (-2.46, -0.45) -- (-2.46, 0.45);
-
-  % Right analyzer (tilted slits)
-  \draw[thick] (2.6, 0) ellipse (0.35 and 0.95);
-  \foreach \y in {-0.55, -0.22, 0.11, 0.44} {
-    \draw[thick] (2.46, \y+0.12) -- (2.74, \y-0.12);
-  }
-
-  % Left bracket and detector
-  \draw[thick] (-3.15, 1.15) -- (-3.45, 1.15) -- (-3.45, -1.15) -- (-3.15, -1.15);
-  \draw[thick] (-3.45, 0) -- (-3.85, 0);
-  \draw[thick] (-4.3, 0) circle (0.45);
-  \draw[thick] (-4.65, -0.05) -- (-4.42, -0.05) -- (-4.30, 0.25) -- (-4.18, -0.05) -- (-3.95, -0.05);
-
-  % Right bracket and detector
-  \draw[thick] (3.15, 1.15) -- (3.45, 1.15) -- (3.45, -1.15) -- (3.15, -1.15);
-  \draw[thick] (3.45, 0) -- (3.85, 0);
-  \draw[thick] (4.3, 0) circle (0.45);
-  \draw[thick] (3.95, -0.05) -- (4.18, -0.05) -- (4.30, 0.25) -- (4.42, -0.05) -- (4.65, -0.05);
-
-  % Labels and pointer arrows
-  \node[font=\footnotesize] (ana) at (0, -1.25) {检偏器};
-  \draw[->] (ana.west) -- (-2.4, -0.95);
-  \draw[->] (ana.east) -- (2.4, -0.95);
-
-  \node[font=\footnotesize] (det) at (0, -1.95) {电子探测器};
-  \draw[->] (det.west) -- (-3.4, -1.22);
-  \draw[->] (det.east) -- (3.4, -1.22);
+\begin{tikzpicture}[>=Stealth,thick]
+ \fill (0,0) circle (2pt) node[below=5pt] {源};
+ \draw[->,decorate,decoration={snake,amplitude=1.3pt,segment length=7pt}] (-0.2,0)--(-2,0);
+ \draw[->,decorate,decoration={snake,amplitude=1.3pt,segment length=7pt}] (0.2,0)--(2,0);
+ \draw (-2.55,0) circle (0.48); \draw (2.55,0) circle (0.48);
+ \draw[<->] (-2.55,-0.34)--(-2.55,0.34) node[above=6pt] {$\bm e_1$};
+ \draw[<->] (2.21,0)--(2.89,0); \node[above=15pt] at (2.55,0) {$\bm e_2$};
+ \node[above] at (0,1.05) {$\bm e_1\perp\bm e_2$};
+ \draw[->] (-3.05,0)--(-3.75,0); \draw[->] (3.05,0)--(3.75,0);
+ \draw (-4.6,-0.4) rectangle (-3.75,0.4); \draw (3.75,-0.4) rectangle (4.6,0.4);
+ \node[below,font=\small] at (-4.18,-0.4) {光子探测器};
+ \node[below,font=\small] at (4.18,-0.4) {光子探测器};
+ \node[below,font=\small] at (-2.55,-0.6) {检偏器};
+ \node[below,font=\small] at (2.55,-0.6) {检偏器};
+ \node[below,font=\footnotesize] at (0,-1.25) {透光方向按垂直光束的横截面表示};
 \end{tikzpicture}

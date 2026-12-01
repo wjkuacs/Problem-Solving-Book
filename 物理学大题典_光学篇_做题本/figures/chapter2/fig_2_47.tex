@@ -1,0 +1,13 @@
+% TikZ vector diagram; given geometry only.
+\begin{tikzpicture}[line width=.65pt,>=Latex,font=\small,ray/.style={postaction={decorate},decoration={markings,mark=at position .56 with {\arrow{Latex}}}}]
+\fill[gray!12] (-3,-.6) rectangle (3,.6);\draw (-3,-.6)--(3,-.6) (-3,.6)--(3,.6);\draw[ray] (-2,1.6) -- (-1,0.6) -- (0,-0.6) -- (1,0.6) -- (2,-0.6) -- (3,0.6);
+\draw[ray] (-1,0.6) -- (-0.2,1.4);
+\draw[ray] (1,0.6) -- (1.8,1.4);
+\draw[ray] (0,-0.6) -- (0.8,-1.4);
+\node[above] at (-2,1) {$n_1$};
+\node[above] at (-2,0) {$n_2$};
+\node[above] at (-2,-1) {$n_3$};
+\draw[<->,thin] (-3.3,-0.6) -- node[fill=white,inner sep=1pt] {$h$} (-3.3,0.6);
+
+
+\end{tikzpicture}

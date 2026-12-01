@@ -1,0 +1,23 @@
+% TikZ vector diagram; given geometry only.
+\begin{tikzpicture}[line width=.65pt,>=Latex,font=\small,ray/.style={postaction={decorate},decoration={markings,mark=at position .56 with {\arrow{Latex}}}}]
+\begin{scope}[shift={(0,-0.5)}]
+\draw (-2,0) rectangle (2,-.25);\draw (-2,.03)--(2,.4)--(2,.6)--(-2,.23)--cycle;\draw (1.8,.2) circle (.2);\draw[<->,thin] (2.4,0) -- node[fill=white,inner sep=1pt] {$D$} (2.4,0.4);
+\draw[ray] (-1.5,1) -- (-1.5,0.6);
+\draw[ray] (-0.75,1) -- (-0.75,0.6);
+\draw[ray] (0,1) -- (0,0.6);
+\draw[ray] (0.75,1) -- (0.75,0.6);
+\draw[ray] (1.5,1) -- (1.5,0.6);
+\end{scope}
+\begin{scope}[shift={(0,2.1)}]
+\draw (0,0) circle (1);
+\draw[] (-0.75,-0.6614378277661477) -- (-0.75,0.6614378277661477);
+\draw[] (-0.5,-0.8660254037844386) -- (-0.5,0.8660254037844386);
+\draw[] (-0.25,-0.9682458365518543) -- (-0.25,0.9682458365518543);
+\draw[] (0,-1.0) -- (0,1.0);
+\draw[] (0.25,-0.9682458365518543) -- (0.25,0.9682458365518543);
+\draw[] (0.5,-0.8660254037844386) -- (0.5,0.8660254037844386);
+\draw[] (0.75,-0.6614378277661477) -- (0.75,0.6614378277661477);
+\node[above] at (0,1) {干涉视场};
+\end{scope}
+
+\end{tikzpicture}

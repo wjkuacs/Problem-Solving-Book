@@ -48,3 +48,8 @@
 xelatex main.tex
 xelatex main.tex
 ```
+
+
+## TikZ 题图核对
+
+已完成本轮原图、题干与渲染图核对，修正 20 道题的题图或图组引用。详见 [TikZ核对记录.md](TikZ核对记录.md)。

@@ -1,0 +1,15 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % Cube front face
+  \draw (0,0) rectangle (2.4,2.4);
+  % Cube top and right faces
+  \draw (0,2.4) -- (0.75,2.95) -- (3.15,2.95) -- (2.4,2.4);
+  \draw (2.4,0) -- (3.15,0.55) -- (3.15,2.95);
+
+  % Small hole O on front face
+  \node at (1.2,1.2) {$O$};
+
+  % Dimension L
+  \draw[thin] (-0.1,2.4) -- (-0.75,2.4);
+  \draw[thin] (-0.1,0) -- (-0.75,0);
+  \draw[thin, <->] (-0.5,0) -- (-0.5,2.4) node[midway, fill=white, inner sep=2pt] {$L$};
+\end{tikzpicture}

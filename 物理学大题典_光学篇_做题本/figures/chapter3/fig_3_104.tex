@@ -1,0 +1,34 @@
+% TikZ vector diagram; given geometry only.
+\begin{tikzpicture}[line width=.65pt,>=Latex,font=\small,ray/.style={postaction={decorate},decoration={markings,mark=at position .56 with {\arrow{Latex}}}}]
+\begin{scope}[shift={(0,0)}]
+\draw[fill=gray!8] (0,0) -- (1.2,1.2) -- (1.2,-1.2) -- cycle;
+\draw[ray] (-2,0.7) -- (0,0.7);
+\draw[ray] (-2,-0.7) -- (0,-0.7);
+\draw[<->,thin] (1.6,-1.2) -- node[fill=white,inner sep=1pt] {$2h$} (1.6,1.2);
+\node[above] at (0.5,0.1) {$A$};
+\node[below] at (0,-1.6) {图1（$xy$ 截面）};
+\end{scope}
+\begin{scope}[shift={(4,0)}]
+\draw[->] (0,0) -- (2,0);
+\draw[->] (0,0) -- (0,1.6);
+\node[right] at (2,0) {$y$};
+\node[above] at (0,1.6) {$I$};
+\draw[] (0,0) -- (1,1.3) -- (2,0);
+\node[above] at (1,1.3) {$I_0$};
+\node[below] at (0,0) {$-4h$};
+\node[below] at (1,0) {$0$};
+\node[below] at (2,0) {$4h$};
+\node[below] at (1,-1.6) {图2};
+\end{scope}
+\begin{scope}[shift={(8,0)}]
+\draw[fill=gray!8] (0,0) -- (0.8,1.3) -- (0.8,-1.3) -- cycle;
+\draw[ray] (-1.5,0.65) -- (0.4,0.65);
+\draw[ray] (0.4,0.65) -- (2,0.35);
+\draw[dashed] (0.4,0.65) -- (2,0.65);
+\node[above] at (0.4,1) {$\alpha$};
+\node[above] at (1.4,0.5) {$\theta$};
+\node[below] at (0.4,-1.6) {图3};
+\end{scope}
+
+
+\end{tikzpicture}

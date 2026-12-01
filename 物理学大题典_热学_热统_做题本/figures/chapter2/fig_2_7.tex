@@ -1,0 +1,40 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % Axes
+  \draw[->] (0,0) -- (5.8,0) node[right] {$V$};
+  \draw[->] (0,0) -- (0,3.8) node[left] {$p$};
+
+  % Coordinates
+  \coordinate (a) at (1.5, 2.8);
+  \coordinate (b) at (3.6, 2.8);
+  \coordinate (c) at (4.8, 1.1);
+  \coordinate (d) at (2.2, 1.1);
+
+  % Dashed pressure lines
+  \draw[dashed, thin] (0, 2.8) node[left] {$p_1$} -- (a);
+  \draw[dashed, thin] (0, 1.1) node[left] {$p_2$} -- (d);
+
+  % Cycle paths with mid-arrows
+  \draw[line width=1.1pt, postaction={decorate},
+        decoration={markings, mark=at position 0.52 with {\arrow{Stealth}}}]
+        (a) -- (b);
+  \draw[line width=1.1pt, postaction={decorate},
+        decoration={markings, mark=at position 0.55 with {\arrow{Stealth}}}]
+        (b) .. controls (3.95, 1.9) and (4.35, 1.4) .. (c);
+  \draw[line width=1.1pt, postaction={decorate},
+        decoration={markings, mark=at position 0.52 with {\arrow{Stealth}}}]
+        (c) -- (d);
+  \draw[line width=1.1pt, postaction={decorate},
+        decoration={markings, mark=at position 0.55 with {\arrow{Stealth}}}]
+        (d) .. controls (1.85, 1.65) and (1.65, 2.2) .. (a);
+
+  % Vertex labels
+  \node[above] at (a) {$a$};
+  \node[above] at (b) {$b$};
+  \node[below right] at (c) {$c$};
+  \node[below left] at (d) {$d$};
+
+  % Adiabat annotation
+  \node (adiab) at (2.8, 3.65) {绝热线};
+  \draw[->, dashed, thin] (adiab.south west) -- (1.85, 1.8);
+  \draw[->, dashed, thin] (adiab.south east) -- (4.25, 1.65);
+\end{tikzpicture}

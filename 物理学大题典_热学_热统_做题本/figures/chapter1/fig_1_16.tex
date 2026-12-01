@@ -1,0 +1,16 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % Outer adiabatic container
+  \draw (0,0) rectangle (5.6,3.2);
+  % Inner chamber
+  \draw (0.7,0.55) rectangle (4.9,2.65);
+  % Partition
+  \draw (2.2,0.55) -- (2.2,2.65);
+
+  % Volume labels
+  \node at (1.45,1.6) {$V_1$};
+  \node at (3.55,1.6) {$V_2$};
+
+  % Adiabatic label and curved arrow
+  \node[font=\small] (lbl) at (2.8,3.85) {绝热};
+  \draw[->] (lbl.south) .. controls (2.5,3.4) and (3.1,3.2) .. (2.9,2.72);
+\end{tikzpicture}

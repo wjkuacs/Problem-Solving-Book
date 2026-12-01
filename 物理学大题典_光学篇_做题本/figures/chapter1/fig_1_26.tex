@@ -1,0 +1,13 @@
+% TikZ vector diagram; given geometry only.
+\begin{tikzpicture}[line width=.65pt,>=Latex,font=\small,ray/.style={postaction={decorate},decoration={markings,mark=at position .56 with {\arrow{Latex}}}}]
+\fill[gray!8] (0,-1.5) rectangle (3,1.5);\draw (0,-1.5)--(0,1.5);\draw[ray] (-2,0) -- (0,0);
+\draw[->] (0,0) -- (3.5,0);
+\draw[->] (0,1) -- (0,-1.8);
+\node[right] at (3.5,0) {$x$};
+\node[below] at (0,-1.8) {$y$};
+\node[above] at (1.8,0.8) {$n(y)$};
+\fill (0,0) circle (1.1pt);
+\node[above left] at (0,0) {$O$};
+
+
+\end{tikzpicture}

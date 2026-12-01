@@ -1,0 +1,17 @@
+% TikZ vector diagram; given geometry only.
+\begin{tikzpicture}[line width=.65pt,>=Latex,font=\small,ray/.style={postaction={decorate},decoration={markings,mark=at position .56 with {\arrow{Latex}}}}]
+\draw[very thick] (-2,-1) -- (2,-1);
+\fill (0,-1) circle (1.1pt);
+\node[below] at (0,-1) {$P$};
+\fill (-1.8,1) circle (1.1pt);
+\node[below] at (-1.8,1) {$Q_1$};
+\fill (-2.2,0.7) circle (1.1pt);
+\node[left] at (-2.2,0.7) {$Q_2$};
+\draw[ray] (-1.8,1) -- (0,-1);
+\draw[ray] (-2.2,0.7) -- (0,-1);
+\draw[ray] (0,-1) -- (1.8,1);
+\draw[ray] (0,-1) -- (2.2,0.7);
+\draw (2,.85) ellipse (.4 and .22);\node[above] at (2.2,1) {$P'$};
+
+
+\end{tikzpicture}

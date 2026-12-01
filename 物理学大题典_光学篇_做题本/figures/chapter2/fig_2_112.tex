@@ -1,0 +1,10 @@
+% TikZ vector diagram; given geometry only.
+\begin{tikzpicture}[line width=.65pt,>=Latex,font=\small,ray/.style={postaction={decorate},decoration={markings,mark=at position .56 with {\arrow{Latex}}}}]
+\draw (-2,-.7)--(2,-.7) (-2,.7)--(2,.7);\draw[ray] (-2.6,0.1) -- (-1,-0.7) -- (0,0.7) -- (1,-0.7) -- (2,0.7);
+\draw[ray] (0,0.7) -- (2.5,1);
+\draw[<->,thin] (-2,-0.7) -- node[fill=white,inner sep=1pt] {$d$} (-2,0.7);
+\node[above] at (0.4,0) {$n$};
+\node[above] at (2,0.85) {$\varepsilon$};
+
+
+\end{tikzpicture}

@@ -1,0 +1,21 @@
+\begin{tikzpicture}[thick]
+  % Dilute phase stippling
+  \begin{scope}
+    \clip (0,0) rectangle (5.2,0.8);
+    \foreach \ix in {0,...,20} {
+      \foreach \iy in {0,...,3} {
+        \pgfmathsetmacro{\px}{0.12 + \ix*0.25 + 0.08*sin(\ix*70 + \iy*130)}
+        \pgfmathsetmacro{\py}{0.10 + \iy*0.20 + 0.06*cos(\ix*110 + \iy*50)}
+        \fill (\px,\py) circle (0.75pt);
+      }
+    }
+  \end{scope}
+
+  % Container and interface
+  \draw (0,0) rectangle (5.2,1.6);
+  \draw (0,0.8) -- (5.2,0.8);
+
+  % Phase labels
+  \node[right] at (5.35,1.25) {浓缩相 $^{3}\mathrm{He}$};
+  \node[right, align=left] at (5.35,0.32) {稀薄相 $^{3}\mathrm{He}$\\（在超流体 $^{4}\mathrm{He}$ 中）};
+\end{tikzpicture}

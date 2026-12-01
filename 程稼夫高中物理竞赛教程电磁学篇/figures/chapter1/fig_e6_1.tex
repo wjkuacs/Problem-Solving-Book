@@ -1,18 +1,14 @@
-% fig_e6_1.tex
-\begin{tikzpicture}[scale=1.0]
-  \def\h{3.2}
-  \def\w{0.18}
-  \def\dx{1.35}
+% 1-例6：按题干及原图核对修正
+\begin{tikzpicture}[scale=0.9,thick]
 
-  \foreach \i/\x in {1/0, 2/\dx, 3/2*\dx} {
-    \draw[thick] (\x,0) rectangle (\x+\w, \h);
-    \node[above=3pt] at (\x+0.5*\w, \h) {$Q_{\i}$};
-  }
+\coordinate (O) at (0,0);\draw (O) circle (1.2);
+\draw[dashed] (0,0)--(4,0);\fill (4,0) circle (.06) node[above] {$q$};
+\fill (O) circle (.04) node[below] {$O$};
+\draw[->] (O)--(-.85,.85) node[midway,left] {$R$};
+\coordinate (P) at (2.25,1.3);\draw (O)--(P) node[midway,above] {$r$};\fill (P) circle (.04) node[above] {$P$};
+\draw (.65,0) arc (0:30:.65) node[right] {$\theta$};
+\draw[->] (P)--++(30:.8) node[right] {$\hat r$};\draw[->] (P)--++(120:.65) node[above] {$\hat\theta$};
+\draw[<->] (0,-1.65)--node[below] {$d$}(4,-1.65);
+\draw (-.85,-.85)--(-1.3,-1.3)--(-1.3,-1.55);\draw (-1.55,-1.55)--(-1.05,-1.55) (-1.47,-1.65)--(-1.13,-1.65) (-1.39,-1.75)--(-1.21,-1.75);
 
-  \node[left=2pt] at (0, 0.5) {$q_1$};
-  \node[right=2pt] at (\w, 0.5) {$q_2$};
-  \node[left=2pt] at (\dx, 0.5) {$q_3$};
-  \node[right=2pt] at (\dx+\w, 0.5) {$q_4$};
-  \node[left=2pt] at (2*\dx, 0.5) {$q_5$};
-  \node[right=2pt] at (2*\dx+\w, 0.5) {$q_6$};
 \end{tikzpicture}

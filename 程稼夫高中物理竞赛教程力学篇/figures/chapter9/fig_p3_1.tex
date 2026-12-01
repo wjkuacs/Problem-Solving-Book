@@ -1,17 +1,13 @@
-\begin{tikzpicture}[scale=1]
-  % Axes
-  \draw[axis] (-0.4,0) -- (5.8,0) node[right] {$x$};
-  \draw[axis] (0,-1.35) -- (0,1.45) node[above] {$y$};
-  \node[below left] at (0,0) {$O$};
+% 9-练3：按题干及原图核对修正
+\begin{tikzpicture}[scale=0.9,thick]
 
-  % Sinusoidal wave at t = 1s
-  \draw[thick, blue!70!black, domain=0:5.2, samples=100, smooth] plot (\x, {0.95*sin(deg(pi*\x/1.5))});
+\draw[->] (0,-1.5)--(0,1.7) node[above] {$y\,(\mathrm{mm})$};
+\draw[->] (0,0)--(6.3,0) node[right] {$x\,(\mathrm m)$};
+\draw[domain=0:5.9,samples=130] plot (\x,{sin(60*\x+30)});
+\foreach \v/\s in {1/10,.5/5,-.5/-5,-1/-10}{\draw (-.06,\v)--(.06,\v);\node[left] at (0,\v) {$\s$};}
+\node[below left] at (0,0) {$O$};
+\draw[dashed] (0,1)--(.95,1) (0,-1)--(4,-1);
+\draw[<->] (2.5,1.32)--node[above] {$10$}(5.5,1.32);
+\draw (2.5,1.1)--(2.5,1.5) (5.5,1.1)--(5.5,1.5);
 
-  % Wave propagation arrow (-x direction)
-  \draw[vel] (3.8,1.25) -- (2.5,1.25) node[midway, above] {$v = 50\text{ m/s}$};
-
-  % Amplitude dashed line
-  \draw[dashed_line] (0,0.95) -- (0.75,0.95);
-  \node[left] at (0,0.95) {$A$};
-  \node[left] at (0,-0.95) {$-A$};
 \end{tikzpicture}

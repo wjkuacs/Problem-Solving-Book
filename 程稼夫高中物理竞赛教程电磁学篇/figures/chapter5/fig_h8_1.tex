@@ -1,6 +1,7 @@
-% ch5_h8_1: Parallel-plate capacitor half-filled (divided in middle)
-\begin{tikzpicture}[scale=1.0]
-  \draw[very thick] (0,1.2) -- (3.6,1.2);
-  \draw[very thick] (0,0) -- (3.6,0);
-  \draw[thick] (1.8,0) -- (1.8,1.2);
+% 5-习8：按题干及原图核对修正
+\begin{tikzpicture}[scale=.8,thick]
+\begin{scope}[shift={(1.1,2.4)},rotate=90]\draw (0,-0.1)--(0,-0.5) (0,0.1)--(0,0.5) (-0.3,-0.1)--(0.3,-0.1) (-0.3,0.1)--(0.3,0.1);\end{scope}\node[above] at (1.1,2.6999999999999997) {$C$};
+\draw (2,2.4)--(3.5,2.4) node[midway,sloped,fill=white,draw,minimum width=8mm,minimum height=3mm] {};\node[above right] at (2.87,2.5) {$R$};
+\draw (1.8,0) circle (.28);\node at (1.8,0) {$\sim$};\node[left] at (1.5,0) {$\omega$};
+\draw (0,0)--(0,2.4)--(.6,2.4) (1.6,2.4)--(2,2.4) (3.5,2.4)--(4,2.4)--(4,0)--(2.08,0) (1.52,0)--(0,0);\node at (2,-.7) {(a)};\begin{scope}[shift={(6,0)}]\draw (0,0)--(4,0) (0,1.6)--(4,1.6);\fill[gray!25] (0,.05) rectangle (2,1.55);\draw (2,0)--(2,1.6);\node at (1,.8) {$\varepsilon$};\node at (3,.8) {空气};\node at (2,-.7) {(b)};\end{scope}
 \end{tikzpicture}

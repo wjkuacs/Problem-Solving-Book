@@ -1,0 +1,33 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % Axes
+  \draw[->] (0,0) -- (5.4,0) node[below right] {$V$};
+  \draw[->] (0,0) -- (0,3.8) node[left] {$s$};
+
+  % Coordinates
+  \coordinate (A) at (4.3, 1.0);
+  \coordinate (B) at (1.5, 1.0);
+  \coordinate (C) at (1.5, 2.8);
+  \coordinate (D) at (4.3, 2.8);
+
+  % Dashed coordinate lines
+  \draw[dashed, thin] (0, 2.8) node[left] {$s_1$} -- (C);
+  \draw[dashed, thin] (0, 1.0) node[left] {$s_2$} -- (B);
+  \draw[dashed, thin] (B) -- (1.5, 0) node[below] {$V_B$};
+  \draw[dashed, thin] (A) -- (4.3, 0) node[below] {$V_A$};
+
+  % Cycle rectangle A -> B -> C -> D -> A
+  \draw[line width=1.1pt, postaction={decorate},
+        decoration={markings, mark=at position 0.5 with {\arrow{Stealth}}}] (A) -- (B);
+  \draw[line width=1.1pt, postaction={decorate},
+        decoration={markings, mark=at position 0.52 with {\arrow{Stealth}}}] (B) -- (C);
+  \draw[line width=1.1pt, postaction={decorate},
+        decoration={markings, mark=at position 0.5 with {\arrow{Stealth}}}] (C) -- (D);
+  \draw[line width=1.1pt, postaction={decorate},
+        decoration={markings, mark=at position 0.52 with {\arrow{Stealth}}}] (D) -- (A);
+
+  % Vertex labels
+  \node[below right] at (A) {$A$};
+  \node[below left] at (B) {$B$};
+  \node[above left] at (C) {$C$};
+  \node[above right] at (D) {$D$};
+\end{tikzpicture}

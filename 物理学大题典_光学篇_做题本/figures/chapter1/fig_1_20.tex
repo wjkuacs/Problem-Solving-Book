@@ -1,0 +1,19 @@
+% TikZ vector diagram; given geometry only.
+\begin{tikzpicture}[line width=.65pt,>=Latex,font=\small,ray/.style={postaction={decorate},decoration={markings,mark=at position .56 with {\arrow{Latex}}}}]
+\begin{scope}[shift={(0,0)}]
+\draw (-1.4,.2) .. controls (-1,-.9) and (1,-.9) .. (1.4,.2);\draw[ray] (-1,1) -- (-1,-0.3);
+\draw[ray] (1,1) -- (1,-0.3);
+\node[below] at (0,-1) {图1};
+\end{scope}
+\begin{scope}[shift={(4,0)}]
+\draw (-1.4,.2) .. controls (-1,-.9) and (1,-.9) .. (1.4,.2);\draw[thin] (-1.4,0.2) -- (1.4,0.2);
+\draw[very thick] (-1.6,1.4) -- (1.6,1.4);
+\fill (0,1.4) circle (1.1pt);
+\node[above] at (0,1.4) {卡片};
+\node[above] at (0,-0.3) {水 $n=4/3$};
+\draw[<->,thin] (1.7,0.2) -- node[fill=white,inner sep=1pt] {$x$} (1.7,1.4);
+\node[below] at (0,-1) {图2};
+\end{scope}
+
+
+\end{tikzpicture}

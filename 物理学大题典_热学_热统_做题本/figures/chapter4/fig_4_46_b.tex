@@ -1,0 +1,21 @@
+\begin{tikzpicture}[>=Stealth, scale=1.0]
+  % Axes
+  \draw[->, thick] (0,0) -- (5.2,0) node[below left] {$T$};
+  \draw[->, thick] (0,0) -- (0,3.4) node[below left] {$\mu$};
+
+  % Vertical dashed lines at T1 and T2
+  \draw[dashed, thick] (1.85,0) -- (1.85,3.0);
+  \draw[dashed, thick] (3.25,0) -- (3.25,3.0);
+
+  % Chemical potential curve with kinks at T1 and T2
+  \draw[very thick] (0.7,2.75) .. controls (1.1,2.2) and (1.5,2.0) .. (1.85,1.9);
+  \draw[very thick] (1.85,1.9) .. controls (2.25,1.4) and (2.7,1.25) .. (3.25,1.15);
+  \draw[very thick] (3.25,1.15) .. controls (3.6,0.75) and (4.0,0.6) .. (4.4,0.45);
+
+  % Labels
+  \node[below] at (1.85,0) {$T_1$};
+  \node[below] at (3.25,0) {$T_2$};
+  \node at (0.8,2.9) {$\alpha$};
+  \node at (2.55,1.75) {$\gamma$};
+  \node at (4.05,1.25) {$\alpha$};
+\end{tikzpicture}

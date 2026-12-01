@@ -1,0 +1,18 @@
+\begin{tikzpicture}[>=Stealth, scale=1.0]
+  % 3 x 4 city grid
+  \draw[thick] (0,0) grid[step=1.1] (3.3,4.4);
+
+  % Highlighted path from A to B with arrows
+  \draw[very thick, decoration={markings,
+    mark=at position 0.08 with {\arrow{Stealth}},
+    mark=at position 0.32 with {\arrow{Stealth}},
+    mark=at position 0.72 with {\arrow{Stealth}},
+    mark=at position 0.94 with {\arrow{Stealth}}},
+    postaction={decorate}]
+    (0,0) -- (1.1,0) -- (1.1,3.3) -- (3.3,3.3) -- (3.3,4.4);
+
+  % Labels
+  \node[left] at (0,0) {$A$};
+  \node[right] at (3.3,4.4) {$B$};
+  \node[left] at (-0.1,2.2) {$n=4$};
+\end{tikzpicture}

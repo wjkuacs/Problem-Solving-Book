@@ -1,0 +1,36 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % Bimetallic strip bent into an arc of angle 48 deg (from 42 deg to 90 deg)
+  \def\angA{42}
+  \def\angB{90}
+  \def\rIn{3.1}
+  \def\rMid{3.55}
+  \def\rOut{4.0}
+
+  % Radial lines from origin
+  \draw (0,0) -- (\angB:\rOut);
+  \draw (0,0) -- (\angA:\rIn);
+  \draw (\angA:\rIn) -- (\angA:\rOut);
+
+  % Concentric arcs
+  \draw (\angA:\rIn) arc (\angA:\angB:\rIn);
+  \draw (\angA:\rMid) arc (\angA:\angB:\rMid);
+  \draw (\angA:\rOut) arc (\angA:\angB:\rOut);
+
+  % Layer labels
+  \node[font=\footnotesize] at (66:3.32) {1};
+  \node[font=\footnotesize] at (66:3.77) {2};
+
+  % Angle arc and label
+  \draw[thin] (\angA:0.75) arc (\angA:\angB:0.75);
+  \node[font=\small] at (66:1.08) {$\theta$};
+
+  % Radius R dimension arrow (offset perpendicular to angA)
+  \draw[thin] (0,0) -- ++(\angA-90:0.45);
+  \draw[thin] (\angA:\rMid) -- ++(\angA-90:0.45);
+  \draw[<->, thin] (\angA-90:0.32) -- node[below right=1pt, font=\small] {$R$} ($(\angA:\rMid)+(\angA-90:0.32)$);
+
+  % Half-thickness x/2 dimension at the end
+  \draw[thin] (\angA:\rOut) -- ++(\angA-90:0.45);
+  \draw[<->, thin] ($(\angA:\rMid)+(\angA-90:0.32)$) -- ($(\angA:\rOut)+(\angA-90:0.32)$)
+    node[midway, below right=2pt, font=\small] {$\frac{x}{2}$};
+\end{tikzpicture}

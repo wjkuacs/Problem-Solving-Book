@@ -1,0 +1,27 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % Closed vertical cylinder
+  \draw (0,0) rectangle (3.6,4.8);
+
+  % Hatched piston B
+  \fill[pattern=north east lines] (0,1.45) rectangle (3.6,1.68);
+  \draw (0,1.45) rectangle (3.6,1.68);
+  \node[above] at (2.6,1.72) {$B$};
+
+  % Spring from top center to piston top
+  \draw (1.8,4.8) -- (1.8,4.2);
+  \draw[decorate, decoration={coil, segment length=6pt, amplitude=5pt}] (1.8,4.2) -- (1.8,2.25);
+  \draw (1.8,2.25) -- (1.8,1.68);
+  \node[right=6pt] at (1.8,3.25) {$k$};
+
+  % Upper chamber: Vacuum
+  \node[align=center, font=\small] at (0.85,3.3) {真\\[3pt]空};
+
+  % Lower chamber: Gas
+  \node[align=center, font=\small] at (0.85,0.72) {气\\[3pt]体};
+  \node at (2.6,0.65) {$c_{\mathrm{v}}$};
+
+  % Height h_1 dimension
+  \draw[thin] (3.6,1.45) -- (4.35,1.45);
+  \draw[thin] (3.6,0) -- (4.35,0);
+  \draw[<->, thin] (4.15,0) -- (4.15,1.45) node[midway, fill=white, inner sep=1.5pt] {$h_1$};
+\end{tikzpicture}

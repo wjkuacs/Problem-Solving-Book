@@ -1,0 +1,23 @@
+\begin{tikzpicture}[>=Stealth, scale=1.0]
+  % Axes
+  \draw[->, thick] (0,0) -- (5.5,0) node[below left] {$T$};
+  \draw[->, thick] (0,-0.7) -- (0,3.4) node[below left] {$S$};
+
+  % Vertical dashed lines at T1 and T2
+  \draw[dashed, thick] (1.9,0) -- (1.9,2.5);
+  \draw[dashed, thick] (3.4,0) -- (3.4,2.8);
+
+  % Curve segments
+  \draw[very thick] (0.9,-0.5) .. controls (1.35,-0.35) and (1.65,-0.2) .. (1.9,0);
+  \draw[very thick] (1.9,0) -- (1.9,0.75);
+  \draw[very thick] (1.9,0.75) .. controls (2.5,0.95) and (3.1,1.15) .. (3.4,1.45);
+  \draw[very thick] (3.4,1.45) -- (3.4,2.1);
+  \draw[very thick] (3.4,2.1) -- (4.4,2.7);
+
+  % Labels
+  \node[below] at (1.9,0) {$T_1$};
+  \node[below] at (3.4,0) {$T_2$};
+  \node[left] at (1.85,0.75) {$S_1$};
+  \node[right] at (3.45,1.45) {$S_2$};
+  \node[above right] at (3.45,2.35) {$S_3$};
+\end{tikzpicture}

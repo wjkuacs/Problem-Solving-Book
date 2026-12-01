@@ -1,0 +1,26 @@
+\begin{tikzpicture}[>=Stealth, scale=1.0]
+  % Axes
+  \draw[->, thick] (-2.8,0) -- (2.9,0) node[below left] {$x$};
+  \draw[->, thick] (0,-0.4) -- (0,4.2) node[below left] {$y$};
+  \node[below left] at (0,0) {$0$};
+
+  % Bedrock bottom line
+  \draw[thick] (-2.8,-0.55) -- (2.9,-0.55);
+
+  % Top surface y=D
+  \draw[dashed, thick] (-2.8,3.3) -- (0,3.3);
+  \draw[thick] (0,3.3) -- (2.9,3.3);
+  \node[fill=white, inner sep=1pt, right] at (0.05,3.3) {$y=D$};
+  \node[above] at (2.2,3.35) {S};
+
+  % Water cone y=H, radius r
+  \draw[thick] (-1.6,0) -- (0,1.75) -- (1.6,0);
+  \draw[dashed, thick] (-0.7,1.75) -- (0.35,1.75);
+  \node[right] at (0.35,1.75) {$y=H$};
+  \node[above] at (1.7,0.02) {$r$};
+
+  % Region labels
+  \node at (2.2,2.4) {I};
+  \node at (0.4,0.65) {W};
+  \node at (1.9,-0.3) {G};
+\end{tikzpicture}

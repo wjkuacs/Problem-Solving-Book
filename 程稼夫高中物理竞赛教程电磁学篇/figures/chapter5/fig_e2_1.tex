@@ -1,31 +1,8 @@
-% ch5_e2_1: Oscilloscope trace with 0.7V diode dead-zone
-\begin{tikzpicture}[scale=0.95]
-  % Grid 5x2
-  \draw[thin] (0,-1.1) rectangle (5.0,1.1);
-  \foreach \x in {1,2,3,4} {
-    \draw[thin] (\x,-1.1) -- (\x,1.1);
-  }
-  \draw[thin] (0,0) -- (5.0,0);
-  \draw[dashed] (0,0.4) -- (5.0,0.4);
-  \draw[dashed] (0,-0.4) -- (5.0,-0.4);
-
-  % Y-axis labels
-  \node[left] at (0,0.4) {$0.7$};
-  \node[left] at (0,0) {$0$};
-  \node[left] at (0,-0.4) {$-0.7$};
-
-  % Slanted segments and thick horizontal segments on y=0
-  \draw[thick] (0,0) -- (0.28,0.4);
-  \draw[ultra thick] (0.22,0) -- (1.65,0);
-  \draw[thick] (1.65,0.4) -- (2.3,0) -- (2.3,-0.4);
-  \draw[ultra thick] (2.35,0) -- (3.6,0);
-  \draw[thick] (3.65,-0.4) -- (4.25,0.4);
-  \draw[ultra thick] (4.3,0) -- (5.0,0);
-
-  % 4V range on right
-  \draw[thin] (5.15,1.1) -- (5.65,1.1);
-  \draw[thin] (5.15,-1.1) -- (5.65,-1.1);
-  \draw[->, >=Latex, thin] (5.4,0.35) -- (5.4,1.05);
-  \draw[->, >=Latex, thin] (5.4,-0.35) -- (5.4,-1.05);
-  \node at (5.4,0) {$4\mathrm{V}$};
+% 5-例2：按题干及原图核对修正
+\begin{tikzpicture}[scale=.8,thick,font=\small]
+\draw (0,1.4) circle (.28);\node at (0,1.4) {$\sim$};\node[left] at (-0.3,1.4) {$u$};
+\draw (0,0)--(0,1.12) (0,1.68)--(0,3)--(4,3);\draw (1.2,0.30000000000000004)--(1.2,0.6000000000000001) (1.2,1.0)--(1.2,1.3);\draw[fill=gray!25] (1.0,0.6000000000000001)--(1.4,0.6000000000000001)--(1.2,1.0)--cycle;\draw (0.95,1.0)--(1.45,1.0);\node[right] at (1.45,0.8) {$D_1$};
+\draw (1.2,.3)--(1.2,0) (1.2,1.3)--(1.2,2) (1.2,2.6)--(1.2,3);\draw (1.2,2)--(0.95,2.55);\node[right] at (1.3,2.3) {I};\draw (2.6,0.30000000000000004)--(2.6,0.6000000000000001) (2.6,1.0)--(2.6,1.3);\draw[fill=gray!25] (2.4,1.0)--(2.8000000000000003,1.0)--(2.6,0.6000000000000001)--cycle;\draw (2.35,0.6000000000000001)--(2.85,0.6000000000000001);\node[right] at (2.85,0.8) {$D_2$};
+\draw (2.6,.3)--(2.6,0) (2.6,1.3)--(2.6,2) (2.6,2.6)--(2.6,3);\draw (2.6,2)--(2.35,2.55);\node[right] at (2.7,2.3) {II};\begin{scope}[shift={(4.7,3)},rotate=-90]\draw (0,-0.5)--(0,-0.2) (0,0.2)--(0,0.5);\draw[fill=gray!25] (-0.2,-0.2)--(0.2,-0.2)--(0,0.2)--cycle;\draw (-0.25,0.2)--(0.25,0.2);\node[right] at (0.25,0) {$D_3$};
+\end{scope}\draw (5.2,3)--(5.8,3)--(5.8,1.68) (5.8,1.12)--(5.8,0)--(0,0) (4,3)--(4,2.2)--(4.5,2.2) (5,2.2)--(5.8,2.2);\draw (4.5,2.2)--(4.95,2.45);\node[below] at (4.7,2.2) {III};\draw (5.8,1.4) circle (.28);\node[right] at (6.1,1.4) {示波器};\node at (2.8,-.6) {(a)};\begin{scope}[shift={(8,1.5)}]\draw[->] (0,-1.3)--(0,1.3);\draw[->] (0,0)--(4.3,0);\draw[domain=0:4,samples=100] plot (\x,{sin(112.5*\x)});\draw[<->] (4.5,-1)--node[right] {$4\,\mathrm V$}(4.5,1);\node at (2,-1.6) {(b)};\end{scope}\node[anchor=north] at (8.8,-1.1) {\begin{tabular}{c|ccc}状态&I&II&III\\\hline a&通&断&通\\b&通&通&通\\c&断&通&断\end{tabular}};
 \end{tikzpicture}

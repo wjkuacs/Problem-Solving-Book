@@ -1,30 +1,5 @@
-% ch4_p16_1: Equivalent circuit of disk motor with constant current source
-\begin{tikzpicture}[scale=0.95]
-  % Top branch: constant current source S
-  \draw[thick] (0, 2.4) -- (3.2, 2.4);
-  \draw[thick, fill=white] (1.6, 2.4) circle (0.28);
-  \draw[->, >=Latex] (1.42, 2.4) -- (1.78, 2.4);
-  \node[above left=2pt] at (1.35, 2.55) {$S$};
-  \node[above right=2pt] at (1.85, 2.55) {$I$};
-
-  % Middle branch: R0
-  \draw[thick] (0, 1.2) -- (3.2, 1.2);
-  \node[resistor_box, label=below:$R_0$] at (1.6, 1.2) {};
-  \draw[->, >=Latex] (2.2, 1.52) -- (1.0, 1.52);
-
-  % Bottom branch: X, E, R, Y
-  \draw[thick] (0, 0) -- (0.85, 0);
-  \draw[very thick] (0.85, -0.15) -- (0.85, 0.15);
-  \draw[thick] (1.0, -0.28) -- (1.0, 0.28);
-  \node[below=6pt] at (0.92, 0) {$E$};
-  \draw[thick] (1.0, 0) -- (3.2, 0);
-  \node[resistor_box, label=below:$R$] at (2.1, 0) {};
-  \draw[->, >=Latex] (2.5, 0.32) -- (1.7, 0.32) node[midway, above=1pt] {$i$};
-
-  % Vertical wires
-  \draw[thick] (0, 0) -- (0, 2.4);
-  \draw[thick] (3.2, 0) -- (3.2, 2.4);
-
-  \node[below left] at (0, 0) {$X$};
-  \node[below right] at (3.2, 0) {$Y$};
+% 4-练16：按题干及原图核对修正
+\begin{tikzpicture}[scale=0.9,thick]
+\draw[fill=gray!10] (0,0) circle (1.7);\draw[fill=white] (0,0) circle (.4);\draw[very thick] (0,0)--(0,2.3) node[above] {$X$};\draw (0,0)--(-1.2,1.2) node[midway,left] {$a_2$};\node[right] at (.4,0) {$a_1$};\node[right] at (1.7,0) {$Y$};\draw (1.7,0)--(5,0)--(5,1.7) (0,2.3)--(5,2.3)--(5,2.2);\draw (5,1.95) circle (.25);\draw[->] (4.85,1.95)--(5.15,1.95);\node[right] at (5.3,1.95) {$S,I$};\draw (5,1.7)--(5,1.2);\draw (4,0)--(4,2.3) node[midway,sloped,fill=white,draw,minimum width=8mm,minimum height=3mm] {};\node[above right] at (4.12,1.25) {$R_0$};
+\foreach \x/\y in {-1/0,0/1,1/0,0/-1}\node at (\x,\y) {$\odot$};\node[left] at (-1.8,.5) {$B$};
 \end{tikzpicture}

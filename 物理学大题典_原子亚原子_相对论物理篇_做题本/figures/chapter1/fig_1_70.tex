@@ -1,0 +1,15 @@
+\begin{tikzpicture}[>=Stealth]
+  % Left polarizer
+  \draw[dashed,thick] (-2.8,-1.5) -- (-2.8,1.5);
+  \draw[fill=white,thick] (-3.5,-0.9) -- (-2.1,-0.4) -- (-2.1,0.9) -- (-3.5,0.4) -- cycle;
+  \draw[->,thick] (-2.8,-0.45) -- (-2.8,0.45);
+  % Photons
+  \draw[->,thick,decorate,decoration={snake,amplitude=2.2pt,segment length=6pt,post length=4pt}] (-0.2,0) -- (-1.8,0);
+  \draw[->,thick,decorate,decoration={snake,amplitude=2.2pt,segment length=6pt,post length=4pt}] (0.2,0) -- (1.8,0);
+  % Right polarizer
+  \draw[dashed,thick] (2.8,-1.5) -- (2.8,1.5);
+  \draw[dashed,thick] (1.6,-1.2) -- (4.2,1.4);
+  \draw[fill=white,thick] (2.1,-0.9) -- (3.5,-0.4) -- (3.5,0.9) -- (2.1,0.4) -- cycle;
+  \draw[->,thick] (2.45,-0.35) -- (3.15,0.35);
+  \draw[->,thick] (3.0,1.2) arc[start angle=80,end angle=45,radius=1.5];
+\end{tikzpicture}

@@ -1,0 +1,24 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % Conical flask (Erlenmeyer)
+  \draw (-1.8,0) -- (1.8,0) -- (0.65,2.1) -- (0.65,3.1) -- (-0.65,3.1) -- (-0.65,2.1) -- cycle;
+
+  % Wavy liquid interface inside conical body
+  \draw[decorate, decoration={snake, amplitude=1.8pt, segment length=11pt}] (-0.98,1.52) -- (0.98,1.52);
+
+  % Pressure gauge at bottom center
+  \draw (-0.42,0) rectangle (0.42,0.35);
+
+  % Cream dot and label
+  \fill (0,2.45) circle (0.14);
+  \node[right=4pt, font=\small] (cream) at (1.5,3.0) {奶油};
+  \draw[thin] (cream.west) -- (0.14,2.5);
+
+  % Milk dot and label
+  \fill (0,1.02) circle (0.14);
+  \node[right=4pt, font=\small] (milk) at (1.5,1.95) {牛奶};
+  \draw[thin] (milk.west) -- (0.14,1.1);
+
+  % Pressure gauge label and arrow
+  \node[right=4pt, font=\small] (gauge) at (1.6,0.55) {压力规};
+  \draw[->, thin] (gauge.west) -- (0.5,0.2);
+\end{tikzpicture}

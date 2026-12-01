@@ -1,0 +1,25 @@
+\begin{tikzpicture}[>=Stealth, scale=1.0]
+  % Axes
+  \draw[->, thick] (0,0) -- (6.0,0) node[below left] {$x$};
+  \draw[->, thick] (0,0) -- (0,3.8) node[below left] {$y$};
+  \node[below left] at (0,0) {$0$};
+
+  % Bottom interface y1 = x tan alpha
+  \draw[thick] (0,0) -- (5.2,1.15) node[right] {$y_1$};
+  % Horizontal dashed line at h0
+  \draw[dashed, thick] (0,1.8) -- (5.4,1.8);
+  \node[left] at (0,1.8) {$h_0$};
+  % Top surface y2 = h0 + x tan beta
+  \draw[thick] (0,1.8) -- (5.4,3.4) node[right] {$y_2$};
+
+  % Angles alpha and beta
+  \draw[thick] (1.3,0) arc (0:12.5:1.3);
+  \node[right] at (1.35,0.18) {$\alpha$};
+  \draw[thick] (1.3,1.8) arc (0:16.5:1.3);
+  \node[right] at (1.35,2.0) {$\beta$};
+
+  % Region labels
+  \node at (3.2,3.1) {S};
+  \node at (3.2,2.15) {I};
+  \node at (3.2,0.35) {G};
+\end{tikzpicture}

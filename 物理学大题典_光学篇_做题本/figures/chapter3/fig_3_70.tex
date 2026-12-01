@@ -1,0 +1,47 @@
+% TikZ vector diagram; given geometry only.
+\begin{tikzpicture}[line width=.65pt,>=Latex,font=\small,ray/.style={postaction={decorate},decoration={markings,mark=at position .56 with {\arrow{Latex}}}}]
+\begin{scope}[shift={(0,2.3)}]
+\draw[] (-3,-0.6) -- (-3,0.6);
+\draw[thin] (-3,-0.6) -- (-2.85,-0.45999999999999996);
+\draw[thin] (-3,-0.39999999999999997) -- (-2.85,-0.25999999999999995);
+\draw[thin] (-3,-0.19999999999999996) -- (-2.85,-0.05999999999999994);
+\draw[thin] (-3,1.1102230246251565e-16) -- (-2.85,0.14000000000000012);
+\draw[thin] (-3,0.20000000000000007) -- (-2.85,0.3400000000000001);
+\draw[thin] (-3,0.4) -- (-2.85,0.54);
+\draw[thin] (-3,0.6000000000000002) -- (-2.85,0.7400000000000002);
+\draw[] (3,-0.6) -- (3,0.6);
+\draw[thin] (3,-0.6) -- (3.15,-0.45999999999999996);
+\draw[thin] (3,-0.39999999999999997) -- (3.15,-0.25999999999999995);
+\draw[thin] (3,-0.19999999999999996) -- (3.15,-0.05999999999999994);
+\draw[thin] (3,1.1102230246251565e-16) -- (3.15,0.14000000000000012);
+\draw[thin] (3,0.20000000000000007) -- (3.15,0.3400000000000001);
+\draw[thin] (3,0.4) -- (3.15,0.54);
+\draw[thin] (3,0.6000000000000002) -- (3.15,0.7400000000000002);
+\draw[fill=gray!12] (-2,-.4) rectangle (-.3,.4);\draw[fill=gray!25] (1.5,-.5) rectangle (1.75,.5);\draw[thin,dashed] (-3,0) -- (3,0);
+\node[above] at (-1.1,0.5) {增益介质};
+\node[above] at (1.6,0.7) {调制吸收器};
+\draw[<->,thin] (-3,-0.9) -- node[fill=white,inner sep=1pt] {$L$} (3,-0.9);
+\node[above] at (0,1) {图1};
+\end{scope}
+\begin{scope}[shift={(-3,0)}]
+\draw[->] (0,0) -- (3,0);
+\draw[->] (0,0) -- (0,1.5);
+\node[right] at (3,0) {$\omega$};
+\node[above] at (0,1.5) {$\text{增益}$};
+\draw[domain=.2:2.8,samples=60] plot (\x,{1.2*exp(-3*(\x-1.5)^2)});\draw[<->,thin] (0.6,0.6) -- node[fill=white,inner sep=1pt] {$\Delta\omega$} (2.4,0.6);
+\node[below] at (1.5,0) {$\omega_0$};
+\node[below] at (1.5,-0.6) {图2};
+\end{scope}
+\begin{scope}[shift={(1,0)}]
+\draw[->] (0,0) -- (3,0);
+\draw[->] (0,0) -- (0,1.5);
+\node[right] at (3,0) {$\omega$};
+\node[above] at (0,1.5) {$\text{增益}$};
+\draw[] (0.6,0) -- (0.6,1.2) -- (2.4,1.2) -- (2.4,0);
+\draw[<->,thin] (0.6,0.6) -- node[fill=white,inner sep=1pt] {$\Delta\omega$} (2.4,0.6);
+\node[below] at (1.5,0) {$\omega_0$};
+\node[below] at (1.5,-0.6) {图3};
+\end{scope}
+
+
+\end{tikzpicture}

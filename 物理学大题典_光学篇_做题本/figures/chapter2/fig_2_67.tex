@@ -1,0 +1,19 @@
+% TikZ vector diagram; given geometry only.
+\begin{tikzpicture}[line width=.65pt,>=Latex,font=\small,ray/.style={postaction={decorate},decoration={markings,mark=at position .56 with {\arrow{Latex}}}}]
+\draw (-2,-1) rectangle (0,1);\fill[gray!65] (-2.0,-1) rectangle (-1.875,1);
+\fill[gray!65] (-1.75,-1) rectangle (-1.625,1);
+\fill[gray!65] (-1.5,-1) rectangle (-1.375,1);
+\fill[gray!65] (-1.25,-1) rectangle (-1.125,1);
+\fill[gray!65] (-1.0,-1) rectangle (-0.875,1);
+\fill[gray!65] (-0.75,-1) rectangle (-0.625,1);
+\fill[gray!65] (-0.5,-1) rectangle (-0.375,1);
+\fill[gray!65] (-0.25,-1) rectangle (-0.125,1);
+\draw[very thick] (3,-1.5) -- (3,1.5);
+\node[above] at (3,1.5) {底板};
+\draw[ray] (0,0.4) -- (3,1.1);
+\draw[ray] (0,-0.4) -- (3,-1.1);
+\draw[<->,thin] (0,-1.8) -- node[fill=white,inner sep=1pt] {$d$} (3,-1.8);
+\draw[<->,thin] (-2,1.4) -- node[fill=white,inner sep=1pt] {$2\,\mathrm{cm}$} (0,1.4);
+\node[below] at (-1,-1.3) {细丝宽 $W/2$};
+
+\end{tikzpicture}

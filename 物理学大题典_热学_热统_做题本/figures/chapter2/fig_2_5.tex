@@ -1,0 +1,29 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % Main chamber body (hatched)
+  \fill[pattern=north east lines, pattern color=black!55] (0,0) rectangle (3.4,2.4);
+  % Chamber outline with openings for two inlets (left) and one outlet (right)
+  \draw[line width=1.1pt]
+    (-0.7, 2.0) -- (0, 2.0) -- (0, 2.4) -- (3.4, 2.4) -- (3.4, 1.35) -- (4.2, 1.35);
+  \draw[line width=1.1pt]
+    (-0.7, 1.6) -- (0, 1.6) -- (0, 0.8) -- (-0.7, 0.8);
+  \draw[line width=1.1pt]
+    (-0.7, 0.4) -- (0, 0.4) -- (0, 0) -- (3.4, 0) -- (3.4, 1.05) -- (4.2, 1.05);
+
+  % Inlet arrows and labels
+  \draw[-{Stealth[length=7pt,width=6pt]}, line width=2.4pt] (-0.85, 1.8) -- (-0.1, 1.8);
+  \node[left] at (-0.95, 1.8) {$T_1$};
+
+  \draw[-{Stealth[length=7pt,width=6pt]}, line width=2.4pt] (-0.85, 0.6) -- (-0.1, 0.6);
+  \node[left] at (-0.95, 0.6) {$T_2$};
+
+  % Internal flow arrow
+  \draw[->, line width=1pt] (2.45, 1.2) -- (3.35, 1.2);
+
+  % Water jet spray
+  \draw[line width=0.9pt] (4.35, 1.26) -- (5.55, 1.52);
+  \draw[line width=0.9pt, dashed] (4.45, 1.22) -- (5.65, 1.35);
+  \draw[line width=0.9pt] (4.35, 1.20) -- (5.75, 1.20);
+  \draw[line width=0.9pt, dashed] (4.45, 1.15) -- (5.65, 1.02);
+  \draw[line width=0.9pt] (4.35, 1.12) -- (5.55, 0.86);
+  \node[right] at (5.8, 1.2) {$T$};
+\end{tikzpicture}

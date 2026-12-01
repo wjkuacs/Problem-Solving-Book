@@ -1,0 +1,14 @@
+% TikZ vector diagram; given geometry only.
+\begin{tikzpicture}[line width=.65pt,>=Latex,font=\small,ray/.style={postaction={decorate},decoration={markings,mark=at position .56 with {\arrow{Latex}}}}]
+\draw[thin,dashed] (-3,0) -- (3,0);
+\draw[<->] (0,-1.2) -- (0,1.2);
+\node[above] at (0,1.2) {$L$};
+\draw[very thick] (-2,-1.2) -- (-2,1.2);
+\node[above] at (-2,1.2) {$t(x,y)$};
+\draw[very thick] (2,-1.2) -- (2,1.2);
+\node[above] at (2,1.2) {频谱面};
+\draw[<->,thin] (-2,-1.6) -- node[fill=white,inner sep=1pt] {$f$} (0,-1.6);
+\draw[<->,thin] (0,-1.6) -- node[fill=white,inner sep=1pt] {$f$} (2,-1.6);
+
+
+\end{tikzpicture}

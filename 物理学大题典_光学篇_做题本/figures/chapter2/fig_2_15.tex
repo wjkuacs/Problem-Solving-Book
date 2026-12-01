@@ -1,0 +1,17 @@
+% TikZ vector diagram; given geometry only.
+\begin{tikzpicture}[line width=.65pt,>=Latex,font=\small,ray/.style={postaction={decorate},decoration={markings,mark=at position .56 with {\arrow{Latex}}}}]
+\draw[fill=gray!12] (-1.9,0)--(-.9,1)--(-.65,.75)--(-1.65,-.25)--cycle;\draw[fill=gray!12] (1.1,0)--(2.1,1)--(2.35,.75)--(1.35,-.25)--cycle;\draw[ray] (-1.6,-1.4) -- (-1.6,0.1);
+\draw[ray] (-1.6,0.1) -- (1.4,0.1);
+\draw[ray] (1.4,0.1) -- (1.4,1.8);
+\draw[ray] (-1.2,0.5) -- (1.8,0.5);
+\draw[ray] (1.8,0.5) -- (1.8,1.8);
+\begin{scope}[shift={(1.6,2)}]
+\draw[<->] (0,-0.6) -- (0,0.6);
+\end{scope}
+\node[above] at (-1.5,1) {$A$};
+\node[above] at (2.3,1) {$B$};
+\node[below] at (-1.6,-1.4) {$S$};
+\node[above] at (1.6,2.7) {物镜 $f$};
+
+
+\end{tikzpicture}

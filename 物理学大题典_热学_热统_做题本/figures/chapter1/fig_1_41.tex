@@ -1,0 +1,29 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % Left wall (T1)
+  \fill[pattern=north east lines] (-0.25,0) rectangle (0,3.2);
+  \draw (0,0) -- (0,3.2);
+  \node[above=3pt] at (0,3.2) {$T_1$};
+
+  % Middle shield (T3)
+  \draw (2.4,0) -- (2.4,3.2);
+  \node[above=3pt] at (2.4,3.2) {$T_3$};
+
+  % Right wall (T2)
+  \fill[pattern=north east lines] (4.8,0) rectangle (5.05,3.2);
+  \draw (4.8,0) -- (4.8,3.2);
+  \node[above=3pt] at (4.8,3.2) {$T_2$};
+
+  % Top emitted fluxes E1, E2
+  \draw[->] (0,2.55) -- node[above=2pt] {$E_1$} (1.2,2.55);
+  \draw[->] (4.8,2.55) -- node[above=2pt] {$E_2$} (3.6,2.55);
+
+  % Reflected fluxes RE1, RE2
+  \draw[<->] (0.85,1.55) -- (3.95,1.55);
+  \node[above=2pt] at (1.55,1.55) {$R E_1$};
+  \node[above=2pt] at (3.25,1.55) {$R E_2$};
+
+  % Emitted fluxes from shield (1-R)E3
+  \draw[<->] (0.85,0.55) -- (3.95,0.55);
+  \node[above=2pt, font=\small] at (1.5,0.55) {$(1-R)E_3$};
+  \node[above=2pt, font=\small] at (3.3,0.55) {$(1-R)E_3$};
+\end{tikzpicture}

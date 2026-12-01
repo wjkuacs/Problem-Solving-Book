@@ -1,0 +1,30 @@
+\begin{tikzpicture}[>=Stealth]
+  \draw[thick] (0,0) rectangle (7.2,2.8);
+  \node[rotate=90] at (-0.75,1.4) {\footnotesize Absorption (\%)};
+  \foreach \y/\lbl in {0.4/20, 1.0/40, 1.6/60, 2.2/80, 2.8/100} {
+    \draw (0,\y) -- (0.1,\y);
+    \node[left] at (0,\y) {\footnotesize $\lbl$};
+  }
+  \foreach \x/\lbl in {0.3/2700, 2.0/2600, 3.7/2500, 5.4/2400, 7.1/2300} {
+    \draw (\x,0) -- (\x,0.1);
+    \node[below] at (\x,0) {\footnotesize $\lbl$};
+  }
+  \node[below right] at (7.4,-0.02) {\footnotesize $\tilde{\nu}\,(\mathrm{cm}^{-1})$};
+  \node[above] at (0.65,0.12) {\scriptsize $8.1{\times}10^{13}$};
+  \node[above] at (2.15,0.12) {\scriptsize $7.8{\times}10^{13}$};
+  \node[above] at (3.65,0.12) {\scriptsize $7.5{\times}10^{13}$};
+  \node[above] at (5.15,0.12) {\scriptsize $7.2{\times}10^{13}$};
+  \node[above] at (6.55,0.12) {\scriptsize $6.9{\times}10^{13}$};
+  \node[above right] at (7.1,0.12) {\footnotesize $\nu\,(\mathrm{Hz})$};
+
+  % R-branch (left of ~2560, x~2.68) & P-branch (right)
+  \draw[thick] (0,2.55)
+    \foreach \x/\d in {0.2/0.35, 0.45/0.6, 0.7/0.85, 0.95/1.15, 1.2/1.4, 1.45/1.6, 1.7/1.75, 1.95/1.8, 2.2/1.7, 2.45/1.4} {
+      -- (\x,2.55) -- (\x+0.04,{2.55-\d}) -- (\x+0.08,2.55)
+    }
+    -- (2.8,2.58)
+    \foreach \x/\d in {3.05/1.35, 3.35/1.6, 3.65/1.75, 3.95/1.78, 4.25/1.65, 4.55/1.45, 4.85/1.25, 5.15/1.0, 5.45/0.7, 5.75/0.4} {
+      -- (\x,2.55) -- (\x+0.04,{2.55-\d}) -- (\x+0.08,2.55)
+    }
+    -- (6.2,2.58) -- (7.2,2.55);
+\end{tikzpicture}

@@ -1,0 +1,11 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % Axes
+  \draw[->] (-2.4,0) -- (2.4,0) node[below] {$k$};
+  \draw[->] (0,-2.6) -- (0,2.7);
+
+  % Conduction band E_C
+  \draw plot[domain=-1.55:1.55, samples=60] (\x, {sqrt(0.55 + 1.85*\x*\x)}) node[right] {$E_{\mathrm{C}}$};
+
+  % Valence band E_V
+  \draw plot[domain=-1.55:1.55, samples=60] (\x, {-sqrt(0.55 + 1.85*\x*\x)}) node[right] {$E_{\mathrm{V}}$};
+\end{tikzpicture}

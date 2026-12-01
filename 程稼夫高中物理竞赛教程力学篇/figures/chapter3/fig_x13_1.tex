@@ -1,26 +1,12 @@
-\begin{tikzpicture}
-  % Smooth ground
-  \fill[ground] (-0.8, -0.3) rectangle (5.4, 0);
-  \draw[thick] (-0.8, 0) -- (5.4, 0);
+% 3-习13：按题干及原图核对修正
+\begin{tikzpicture}[scale=0.9,thick]
 
-  % Plank M3
-  \draw[thick, fill=gray!12] (0.5, 0) rectangle (4.6, 0.5);
-  \node at (2.55, 0.25) {$M_3$};
+\draw (-.4,0)--(5,0);
+\draw[fill=gray!12] (0,.3)--(0,2.8)--(4.4,.3)--cycle;
+\node at (1.25,1) {$M_2$};
+\draw[fill=white,rotate around={-29.6:(1.5,1.948)}] (1.05,1.95) rectangle (1.95,2.45) node[midway] {$M_1$};
+\draw[fill=gray!20] (-.25,0) rectangle (4.7,.3) node[midway] {$M_3$};
+\draw[->] (4.7,.15)--(5.8,.15) node[right] {$F$};
+\draw (3.5,.3) arc (180:150.4:.9) node[left] {$\alpha$};
 
-  % Wedge M2 on M3
-  \coordinate (A) at (1.1, 0.5);
-  \coordinate (B) at (4.1, 0.5);
-  \coordinate (C) at (4.1, 2.23);
-  \draw[thick, fill=gray!20] (A) -- (B) -- (C) -- cycle;
-  \node at (3.25, 1.05) {$M_2$};
-  \pic[draw, angle radius=0.55cm, "$\theta$", angle eccentricity=1.35] {angle = B--A--C};
-
-  % Block M1 on M2
-  \begin{scope}[shift={(A)}, rotate=30]
-    \draw[thick, fill=gray!32] (1.4, 0) rectangle (2.15, 0.45);
-    \node at (1.775, 0.225) {$M_1$};
-  \end{scope}
-
-  % Force F on M3
-  \draw[force] (-0.5, 0.25) -- (0.5, 0.25) node[midway, above] {$F$};
 \end{tikzpicture}

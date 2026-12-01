@@ -1,40 +1,13 @@
-\begin{tikzpicture}[scale=1.0]
-  % Bridge truss: 3 spans of 4 m (scaled: 1.5 cm per 4 m)
-  \coordinate (A) at (0, 0);
-  \coordinate (B) at (1.5, 0);
-  \coordinate (C) at (3.0, 0);
-  \coordinate (D) at (4.5, 0);
-  \coordinate (E) at (1.5, 1.4);
-  \coordinate (G) at (3.0, 1.4);
+% 7-习20：按题干及原图核对修正
+\begin{tikzpicture}[scale=0.9,thick]
 
-  % Truss members
-  \draw[thick] (A) -- (B) -- (C) -- (D);
-  \draw[thick] (E) -- (G);
-  \draw[thick] (A) -- (E) -- (B);
-  \draw[thick] (E) -- (C) -- (G) -- (D);
+\foreach \n/\x/\y in {A/0/0,B/2/0,C/4/0,D/6/0,G/2/1.5,E/4/1.5}{\coordinate (\n) at (\x,\y);\fill (\n) circle (.045);\node[above left] at (\n) {$\n$};}
+\draw (A)--(B)--(C)--(D)--(E)--(G)--(A) (B)--(G)--(C)--(E);
+\draw (0,0)--(-.2,-.3)--(.2,-.3)--cycle (6,0)--(5.8,-.3)--(6.2,-.3)--cycle;
+\draw (5.9,-.39) circle (.06) (6.1,-.39) circle (.06);
+\draw[->] (C)--(4,-1.1) node[right] {$1200\,\mathrm N$};
+\draw[->] (E)--(5.6,1.5) node[above] {$400\,\mathrm N$};
+\foreach \x in {0,2,4}\draw[<->] (\x,-1.7)--node[below] {$4\,\mathrm m$}({\x+2},-1.7);
+\draw[<->] (6.6,0)--node[right] {$3\,\mathrm m$}(6.6,1.5);
 
-  % Fixed pin support at A
-  \draw[thick] (A) -- ++(-0.18, -0.28) -- ++(0.36, 0) -- cycle;
-  \draw[ground] (-0.3, -0.28) rectangle (0.3, -0.42);
-  \draw[thick] (-0.3, -0.28) -- (0.3, -0.28);
-
-  % Roller support at D
-  \draw[thick] (D) -- ++(-0.18, -0.24) -- ++(0.36, 0) -- cycle;
-  \draw ($(D)+(-0.1,-0.3)$) circle (0.06);
-  \draw ($(D)+(0.1,-0.3)$) circle (0.06);
-  \draw[ground] (4.2, -0.36) rectangle (4.8, -0.5);
-  \draw[thick] (4.2, -0.36) -- (4.8, -0.36);
-
-  % Joint labels
-  \node[above left] at (A) {$A$};
-  \node[below] at (B) {$B$};
-  \node[below] at (C) {$C$};
-  \node[above right] at (D) {$D$};
-  \node[above] at (E) {$E$};
-  \node[above] at (G) {$G$};
-
-  % Span dimensions (4 m each)
-  \draw[<->, >=Latex, thin] (0, -0.65) -- (1.5, -0.65) node[midway, below] {$4\,\text{m}$};
-  \draw[<->, >=Latex, thin] (1.5, -0.65) -- (3.0, -0.65) node[midway, below] {$4\,\text{m}$};
-  \draw[<->, >=Latex, thin] (3.0, -0.65) -- (4.5, -0.65) node[midway, below] {$4\,\text{m}$};
 \end{tikzpicture}

@@ -1,0 +1,15 @@
+% TikZ vector diagram; given geometry only.
+\begin{tikzpicture}[line width=.65pt,>=Latex,font=\small,ray/.style={postaction={decorate},decoration={markings,mark=at position .56 with {\arrow{Latex}}}}]
+\fill[gray!12] (-2,-.25) rectangle (2,.25);\draw (-2,-.25)--(2,-.25) (-2,.25)--(2,.25);\fill (0,1.8) circle (1.1pt);
+\node[below] at (0,1.8) {$Q$};
+\draw[ray] (0,1.8) -- (-0.8,0.25);
+\draw[ray] (-0.8,0.25) -- (-0.95,-0.25);
+\draw[ray] (-0.95,-0.25) -- (-1.6,-1.5);
+\draw[ray] (0,1.8) -- (0.8,0.25);
+\draw[ray] (0.8,0.25) -- (0.95,-0.25);
+\draw[ray] (0.95,-0.25) -- (1.6,-1.5);
+\draw[<->,thin] (1.8,-0.25) -- node[fill=white,inner sep=1pt] {$h$} (1.8,0.25);
+\node[above] at (1,0.3) {$n$};
+
+
+\end{tikzpicture}

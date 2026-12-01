@@ -1,0 +1,12 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % Axes
+  \draw[->] (0,0) -- (4.5,0) node[below] {$x_1$};
+  \draw[->] (0,0) -- (0,2.5) node[left] {$v(x_1)$};
+
+  % Potential curve: v(x) = a*x^2*(1 - x^2/(2*b^2)) with b=2.1
+  \draw[very thick] plot[domain=0:3.3, samples=60] (\x, {0.82*\x*\x*(1 - \x*\x/8.82)});
+
+  % Peak at x_1 = b
+  \draw[dashed] (2.1,0) node[below] {$b$} -- (2.1,{0.82*2.1*2.1*0.5});
+  \node[above right] at (2.15,{0.82*2.1*2.1*0.5}) {$\bar{x}_2$};
+\end{tikzpicture}

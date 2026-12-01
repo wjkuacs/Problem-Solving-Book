@@ -1,0 +1,27 @@
+% TikZ vector diagram; given geometry only.
+\begin{tikzpicture}[line width=.65pt,>=Latex,font=\small,ray/.style={postaction={decorate},decoration={markings,mark=at position .56 with {\arrow{Latex}}}}]
+\draw[thin,dashed] (-1,0) -- (5,0);
+\draw[very thick] (0,-1.2) -- (0,1.2);
+\node[above] at (0,1.2) {光栅};
+\draw[<->] (2,-1.2) -- (2,1.2);
+\node[above] at (2,1.2) {$L$};
+\draw[very thick] (4,-1.5) -- (4,1.5);
+\node[above] at (4,1.5) {频谱面};
+\fill (4,-1) circle (1.1pt);
+\fill (4,-0.8) circle (1.1pt);
+\fill (4,-0.6) circle (1.1pt);
+\fill (4,-0.4) circle (1.1pt);
+\fill (4,-0.2) circle (1.1pt);
+\fill (4,0) circle (1.1pt);
+\fill (4,0.2) circle (1.1pt);
+\fill (4,0.4) circle (1.1pt);
+\fill (4,0.6) circle (1.1pt);
+\fill (4,0.8) circle (1.1pt);
+\fill (4,1) circle (1.1pt);
+\node[right] at (4,1) {$+5$};
+\node[right] at (4,-1) {$-5$};
+\draw[<->,thin] (0,-1.8) -- node[fill=white,inner sep=1pt] {$f$} (2,-1.8);
+\draw[<->,thin] (2,-1.8) -- node[fill=white,inner sep=1pt] {$f$} (4,-1.8);
+
+
+\end{tikzpicture}

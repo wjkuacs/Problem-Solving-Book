@@ -1,44 +1,15 @@
-% fig_e8_1.tex
-\begin{tikzpicture}[scale=1.0]
-  \coordinate (O) at (0,0);
-  \coordinate (Qm) at (-0.95,0);
-  \coordinate (Qp) at (0.95,0);
-  \coordinate (P3) at (2.2,2.2);
+% 1-例8：按题干及原图核对修正
+\begin{tikzpicture}[scale=0.9,thick]
 
-  % Axes
-  \draw[axis, thick] (-1.2,0) -- (2.9,0) node[right] {$z$};
-  \draw[axis, thick] (O) -- (0,2.7) node[right] {$y$};
-  \node[below=2pt] at (O) {$O$};
+\draw (0,0)--(0,1.25) (0,1.65)--(0,3)--(1.7,3) (1.9,3)--(3.4,3)--(3.4,2.7);
+\draw (-.3,1.65)--(.3,1.65) (-.18,1.25)--(.18,1.25);\node[left] at (-.3,1.45) {$\mathcal E$};
+\foreach \y/\c in {0/\mathrm{III},1.5/\mathrm{II},3/\mathrm I}{\draw (1.7,\y-.3)--(1.7,\y+.3) (1.9,\y-.3)--(1.9,\y+.3);\node[above] at (1.8,\y+.3) {$C_{\c}$};}
+\draw (0,1.5)--(1.7,1.5) (1.9,1.5)--(2.7,1.5);
+\draw (0,0)--(1.7,0) (1.9,0)--(3.4,0)--(3.4,.3);
+\draw (3.23,2.1) rectangle (3.57,2.7) (3.4,2.1)--(3.4,1.95);
+\draw (3.23,.3) rectangle (3.57,.9) (3.4,.9)--(3.4,1.05);
+\node[right] at (3.57,2.4) {$R_{\mathrm I}$};\node[right] at (3.57,.6) {$R_{\mathrm {II}}$};
+\fill (2.7,1.5) circle (.045) node[below] {$O$};\fill (3.4,1.95) circle (.045) node[right] {$a$};\fill (3.4,1.05) circle (.045) node[right] {$b$};
+\draw (2.7,1.5)--(3.3,1.9);\node[above] at (2.8,1.8) {$K$};
 
-  % Charges -q and +q
-  \fill (Qm) circle (1.4pt) node[below=2pt] {$-q$};
-  \fill (Qp) circle (1.4pt) node[below=2pt] {$+q$};
-
-  % Dimension l
-  \draw (-0.95,-0.45) -- (-0.95,-0.9);
-  \draw (0.95,-0.45) -- (0.95,-0.9);
-  \draw[<->, >=Latex] (-0.95,-0.7) -- (0.95,-0.7) node[midway, fill=white, inner sep=2pt] {$l$};
-
-  % Ray O -> P3 and parallel ray from -q
-  \draw[dashed, thick] (O) -- (P3) node[midway, below right=1pt] {$r$};
-  \node[below right=1pt] at (P3) {$P_3$};
-
-  % Projection from +q perpendicular to O-P3
-  \coordinate (P3p) at (1.53, 2.87);
-  \draw[dashed, thick] (Qm) -- (P3p);
-  \node[above right=1pt] at (P3p) {$P_3'$};
-
-  % Perpendicular dashed line from +q to Qm-P3p
-  \coordinate (Qproj) at (0.0, 0.95);
-  \draw[dashed, thick] (Qp) -- (Qproj);
-  \node[above left=1pt] at (0,0.95) {$+q$};
-  \node at (0.28,0.52) {$-q$};
-
-  % Angle theta
-  \draw (1.25,0) arc (0:45:1.25);
-  \node at (22:1.5) {$\theta$};
-
-  % Field vectors Er and Etheta
-  \draw[vec] (P3) -- ++(0.95,0.95) node[right] {$E_r$};
-  \draw[vec] (P3) -- ++(-1.1,1.1) node[above left] {$E_\theta$};
 \end{tikzpicture}

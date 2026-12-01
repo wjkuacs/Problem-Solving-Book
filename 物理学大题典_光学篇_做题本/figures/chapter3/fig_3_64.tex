@@ -1,0 +1,22 @@
+% TikZ vector diagram; given geometry only.
+\begin{tikzpicture}[line width=.65pt,>=Latex,font=\small,ray/.style={postaction={decorate},decoration={markings,mark=at position .56 with {\arrow{Latex}}}}]
+\begin{scope}[shift={(0,0)}]
+\draw (-3,-.35) rectangle (-1,.35);\draw (1,0) circle (.35);\draw (.3,-2) rectangle (1.7,-1.35);\node[above] at (-2,0) {可调谐激光器};
+\node[above] at (1,0.4) {离子源};
+\node[above] at (1,-1.7) {探测器};
+\draw[ray] (-1,0) -- (0.1,0);
+\draw[ray] (0.65,0) -- (-0.2,0);
+\draw[ray] (1,-0.35) -- (1,-1.35);
+\end{scope}
+\begin{scope}[shift={(5,-0.8)}]
+\draw[->] (0,0) -- (3,0);
+\draw[->] (0,0) -- (0,1.8);
+\node[right] at (3,0) {$v/(\mathrm{m/s})$};
+\node[above] at (0,1.8) {$N$};
+\draw[] (0,1.2) -- (2.2,1.2) -- (2.2,0);
+\node[below] at (0,0) {$0$};
+\node[below] at (2.2,0) {$6000$};
+\end{scope}
+
+
+\end{tikzpicture}

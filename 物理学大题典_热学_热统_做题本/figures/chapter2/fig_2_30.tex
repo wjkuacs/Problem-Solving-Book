@@ -1,0 +1,28 @@
+\begin{tikzpicture}[>=Stealth, thick]
+  % Three reservoirs (open at bottom)
+  \draw[line width=1pt] (-3.5, 0) -- (-3.5, 1.2) -- (-1.3, 1.2) -- (-1.3, 0);
+  \node at (-2.4, 0.6) {$T_1 = 400\,\mathrm{K}$};
+
+  \draw[line width=1pt] (-1.1, 0) -- (-1.1, 1.2) -- (1.1, 1.2) -- (1.1, 0);
+  \node at (0, 0.6) {$T_2 = 300\,\mathrm{K}$};
+
+  \draw[line width=1pt] (1.3, 0) -- (1.3, 1.2) -- (3.5, 1.2) -- (3.5, 0);
+  \node at (2.4, 0.6) {$T_3 = 200\,\mathrm{K}$};
+
+  % Reversible engine R
+  \draw[line width=1pt] (0, 2.35) circle (0.38);
+  \node at (0, 2.35) {$R$};
+
+  % Work output W
+  \draw[->] (0, 2.73) -- (0, 3.35) node[right] {$W$};
+
+  % Heat flows Q1, Q2, Q3
+  \draw[->] (-2.4, 1.2) -- (-2.4, 2.35) -- (-0.38, 2.35);
+  \node[left] at (-2.45, 1.75) {$Q_1$};
+
+  \draw[->] (0, 1.2) -- (0, 1.97);
+  \node[right] at (0.05, 1.55) {$Q_2$};
+
+  \draw[->] (2.4, 1.2) -- (2.4, 2.35) -- (0.38, 2.35);
+  \node[right] at (2.45, 1.75) {$Q_3$};
+\end{tikzpicture}
