@@ -1,0 +1,22 @@
+% 图2-11 例1用图
+\begin{tikzpicture}[scale=0.95]
+  % 金属板 A 和 B
+  \draw[thick, fill=gray!8] (-1.00, -1.6) rectangle (-0.50, 1.6);
+  \draw[thick, fill=gray!8] (0.50, -1.6) rectangle (1.00, 1.6);
+
+  % 板名称
+  \node[below=3pt] at (-0.75, -1.6) {$A$};
+  \node[below=3pt] at (0.75, -1.6) {$B$};
+
+  % 表面电荷密度标注
+  \node[above=2pt] at (-1.08, 1.6) {$\sigma_1$};
+  \node[above=2pt] at (-0.42, 1.6) {$\sigma_2$};
+  \node[above=2pt] at (0.42, 1.6) {$\sigma_3$};
+  \node[above=2pt] at (1.08, 1.6) {$\sigma_4$};
+
+  % 板内点 P1, P2
+  \node[dot_node] (P1) at (-0.75, 0.1) {};
+  \node[below=2pt of P1] {$P_1$};
+  \node[dot_node] (P2) at (0.75, 0.1) {};
+  \node[below=2pt of P2] {$P_2$};
+\end{tikzpicture}

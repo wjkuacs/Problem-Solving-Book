@@ -1,0 +1,21 @@
+% fig_p_4_5_3.tex
+\begin{circuitikz}[european, scale=0.92, transform shape]
+  % Top loop
+  \draw (0,1.8) to[R, l=$2\,\Omega$] (0,3.6)
+        to[battery1, l={$12\text{ V}\;\;1\,\Omega$}] (4.8,3.6)
+        to[R, l=$1\,\Omega$] (4.8,1.8);
+
+  % Middle branch with open terminals A and B
+  \draw (0,1.8) -- (0.8,1.8) node[ocirc, label=below:$A$] {};
+  \draw (1.3,1.8) node[ocirc, label=below:$B$] {}
+        to[battery1, l={$10\text{ V}\;\;1\,\Omega$}] (2.9,1.8)
+        to[R, l_=$3\,\Omega$] (4.8,1.8);
+
+  % Bottom loop
+  \draw (0,1.8) to[R, l_=$2\,\Omega$] (0,0)
+        to[battery1, l={$8\text{ V}\;\;1\,\Omega$}] (4.8,0)
+        to[R, l_=$2\,\Omega$] (4.8,1.8);
+
+  \node[dot_node] at (0,1.8) {};
+  \node[dot_node] at (4.8,1.8) {};
+\end{circuitikz}

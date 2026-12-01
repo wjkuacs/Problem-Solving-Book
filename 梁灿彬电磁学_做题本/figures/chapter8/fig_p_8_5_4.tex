@@ -1,0 +1,32 @@
+% fig_p_8_5_4.tex - Problem 8.5.4
+\begin{tikzpicture}[scale=1.0]
+  \coordinate (T1) at (0, 2.7);
+  \coordinate (T2) at (4.4, 2.7);
+
+  % Top branch: Z + R
+  \draw[thick] (T1) -- (0, 2.1) -- (4.4, 2.1) -- (T2);
+  \node[resistor_box, fill=gray!35, thick] (Z1) at (1.1, 2.1) {};
+  \node[above=2pt] at (Z1.north) {$Z$};
+  \node[resistor_box, thick] (R1) at (3.3, 2.1) {};
+  \node[above=2pt] at (R1.north) {$R$};
+
+  % Middle rail: V1 and V2
+  \draw[thick] (0, 2.1) -- (0, 0.9) -- (4.4, 0.9) -- (4.4, 2.1);
+  \draw[thick] (2.2, 2.1) -- (2.2, 0.9);
+  \filldraw[fill=white, draw=black, thick] (1.1, 0.9) circle (0.3);
+  \node at (1.1, 0.9) {$\mathrm{V_1}$};
+  \filldraw[fill=white, draw=black, thick] (3.3, 0.9) circle (0.3);
+  \node at (3.3, 0.9) {$\mathrm{V_2}$};
+
+  % Bottom rail: V
+  \draw[thick] (0, 0.9) -- (0, 0) -- (4.4, 0) -- (4.4, 0.9);
+  \filldraw[fill=white, draw=black, thick] (2.2, 0) circle (0.3);
+  \node at (2.2, 0) {V};
+
+  % Junction dots & terminal circles
+  \foreach \p in {(0,2.1), (2.2,2.1), (4.4,2.1), (0,0.9), (2.2,0.9), (4.4,0.9)} {
+    \node[dot_node] at \p {};
+  }
+  \filldraw[fill=white, draw=black, thick] (T1) circle (1.8pt);
+  \filldraw[fill=white, draw=black, thick] (T2) circle (1.8pt);
+\end{tikzpicture}

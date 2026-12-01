@@ -1,0 +1,28 @@
+% fig_p_4_6_7.tex
+\begin{circuitikz}[european, scale=0.9, transform shape]
+  % Left and right vertical rails
+  \draw (0,0) -- (0,3.4);
+  \draw (5.2,0) -- (5.2,3.4);
+  \node[dot_node] at (0,1.8) {};
+  \node[dot_node] at (5.2,1.8) {};
+
+  % Top parallel 6 Ohm and Rs, plus cell
+  \draw (0.4,3.4) -- (0.4,4.5) to[R, l=$6\,\Omega$] (2.6,4.5) -- (2.6,3.4);
+  \draw (0,3.4) to[R, l=$R_{\mathrm{S}}$] (2.6,3.4)
+        to[battery1, invert] (5.2,3.4);
+  \node[dot_node] at (0.4,3.4) {};
+  \node[dot_node] at (2.6,3.4) {};
+
+  % Middle horizontal branches: (R + cell) and (R + cell)
+  \draw (0,1.8) to[R] (1.4,1.8) to[battery1, invert] (2.6,1.8)
+        to[R] (4.0,1.8) to[battery1, invert] (5.2,1.8);
+
+  % Bottom horizontal branches: (R + cell) and (R + cell)
+  \draw (0,0) to[R] (1.4,0) to[battery1, invert] (2.6,0)
+        to[R] (4.0,0) to[battery1, invert] (5.2,0);
+
+  % Center vertical resistor
+  \draw (2.6,1.8) to[R] (2.6,0);
+  \node[dot_node] at (2.6,1.8) {};
+  \node[dot_node] at (2.6,0) {};
+\end{circuitikz}

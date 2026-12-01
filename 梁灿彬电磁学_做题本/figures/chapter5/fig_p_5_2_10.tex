@@ -1,0 +1,24 @@
+% Figure 5.2.10: Circular loop with two radial leads at A and C
+\begin{tikzpicture}[scale=1.0]
+  \def\R{1.05}
+  \coordinate (O) at (0,0);
+  \coordinate (A) at (30:\R);
+  \coordinate (C) at (-30:\R);
+
+  % Circular ring
+  \draw[very thick] (O) circle (\R);
+
+  % Radial leads
+  \draw[very thick, postaction={decorate}, decoration={markings,
+    mark=at position 0.5 with {\arrow{Latex}}
+  }] (30:3.0) -- (A) node[midway, above left=-1pt] {$I$};
+
+  \draw[very thick, postaction={decorate}, decoration={markings,
+    mark=at position 0.5 with {\arrow{Latex}}
+  }] (C) -- (-30:3.0) node[midway, above right=-1pt] {$I$};
+
+  % Nodes O, A, C
+  \node[dot_node, label={below:$O$}] at (O) {};
+  \node[dot_node, label={above=1.5pt:$A$}] at (A) {};
+  \node[dot_node, label={below=1.5pt:$C$}] at (C) {};
+\end{tikzpicture}

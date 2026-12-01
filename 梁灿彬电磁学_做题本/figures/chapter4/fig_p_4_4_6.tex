@@ -1,0 +1,31 @@
+% fig_p_4_4_6.tex
+\begin{circuitikz}[european, scale=0.92, transform shape]
+  % Terminal A
+  \draw (0,1.5) node[ocirc, label=above:$A$] {} -- (0.6,1.5);
+  \node[dot_node] at (0.6,1.5) {};
+
+  % Upper parallel block (8, 16, 16) + 20 Ohm
+  \draw (0.6,1.5) -- (0.6,2.9) -- (1.1,2.9);
+  \draw (1.1,4.0) to[R, l=$8\,\Omega$] (3.1,4.0);
+  \draw (1.1,2.9) to[R, l=$16\,\Omega$] (3.1,2.9);
+  \draw (1.1,1.8) to[R, l=$16\,\Omega$] (3.1,1.8);
+  \draw (1.1,1.8) -- (1.1,4.0);
+  \draw (3.1,1.8) -- (3.1,4.0);
+  \node[dot_node] at (1.1,2.9) {};
+  \node[dot_node] at (3.1,2.9) {};
+  \draw (3.1,2.9) to[R, l=$20\,\Omega$] (5.3,2.9) -- (5.3,1.5);
+
+  % Lower parallel block (9, 18) + node C + 6 Ohm
+  \draw (0.6,1.5) -- (0.6,0.3) -- (1.1,0.3);
+  \draw (1.1,0.85) to[R, l=$9\,\Omega$] (3.1,0.85);
+  \draw (1.1,-0.25) to[R, l=$18\,\Omega$] (3.1,-0.25);
+  \draw (1.1,-0.25) -- (1.1,0.85);
+  \draw (3.1,-0.25) -- (3.1,0.85);
+  \node[dot_node] at (1.1,0.3) {};
+  \node[dot_node] at (3.1,0.3) {};
+  \draw (3.1,0.3) -- (3.5,0.3) node[dot_node, label=below:$C$] {} to[R, l=$6\,\Omega$] (5.3,0.3) -- (5.3,1.5);
+
+  % Terminal B
+  \node[dot_node] at (5.3,1.5) {};
+  \draw (5.3,1.5) -- (5.9,1.5) node[ocirc, label=above:$B$] {};
+\end{circuitikz}

@@ -1,0 +1,20 @@
+% 习题7.1.5图
+\begin{tikzpicture}[scale=1.0]
+  % Outer conductor shell (R_2 to R_3)
+  \fill[gray!35] (0, 0) circle (1.6);
+  \fill[white] (0, 0) circle (1.35);
+  \draw[thick] (0, 0) circle (1.6);
+  \draw[thick] (0, 0) circle (1.35);
+
+  % Inner solid conductor (radius R_1)
+  \fill[gray!35] (0, 0) circle (0.65);
+  \draw[thick] (0, 0) circle (0.65);
+
+  % Center point
+  \node[dot_node] (O) at (0, 0) {};
+
+  % Radii R_1, R_2, R_3
+  \draw[vec] (O) -- (90:0.65) node[midway, left] {$R_1$};
+  \draw[vec] (O) -- (15:1.35) node[pos=0.72, above] {$R_2$};
+  \draw[vec] (O) -- (-130:1.6) node[pos=0.58, left] {$R_3$};
+\end{tikzpicture}

@@ -1,0 +1,30 @@
+% fig_p_3_6_4.tex - Problem *3.6.4
+\begin{tikzpicture}[scale=1.0]
+  % Bounding box
+  \draw[thick] (0,0) rectangle (4.2, 3.4);
+
+  % Curved interface and hatched dielectric region (lower-left)
+  \begin{scope}
+    \clip (0,0) rectangle (4.2, 3.4);
+    \fill[pattern=horizontal lines, pattern color=gray!70]
+      (0, 3.4) .. controls (0.4, 1.8) and (2.8, 1.4) .. (3.3, 0) -- (0, 0) -- cycle;
+  \end{scope}
+  \draw[thick] (0, 3.4) .. controls (0.4, 1.8) and (2.8, 1.4) .. (3.3, 0);
+
+  \node[fill=white, inner sep=1.5pt] at (1.1, 0.9) {$\varepsilon_{\mathrm{r}}$};
+
+  % Points A, B, C
+  \coordinate (B) at (1.61, 1.62);
+  \coordinate (A) at (1.46, 1.35);
+  \coordinate (C) at (1.85, 1.78);
+
+  \fill (B) circle (1.6pt) node[above left=1pt, font=\small] {$B$};
+  \fill (A) circle (1.6pt) node[below=1pt, fill=white, inner sep=0.5pt, font=\small] {$A$};
+  \fill (C) circle (1.6pt) node[above=3pt, font=\small] {$C$};
+
+  % Vectors e_n and E_C from C with angle alpha
+  \draw[vec] (C) -- ++(58:1.15) node[above right, font=\small] {$\bm{e}_{\mathrm{n}}$};
+  \draw[vec] (C) -- ++(0:1.25) node[right, font=\small] {$\bm{E}_C$};
+  \draw[thin] (C) ++(0:0.42) arc (0:58:0.42);
+  \node[font=\small] at ($(C)+(29:0.62)$) {$\alpha$};
+\end{tikzpicture}

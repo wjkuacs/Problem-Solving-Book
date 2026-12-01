@@ -1,0 +1,31 @@
+% fig_p_4_4_9.tex
+\begin{circuitikz}[european, scale=0.9, transform shape]
+  \coordinate (A) at (0,3.2);
+  \coordinate (B) at (4.4,3.2);
+  \coordinate (M) at (2.2,1.6);
+  \coordinate (O) at (2.2,0);
+
+  % Top branch: 20 V, 10 Ohm
+  \draw (A) node[dot_node, label=above left:$A$] {}
+        to[battery1, l=$20\text{ V}$] (2.0,3.2)
+        to[R, l=$10\,\Omega$] (B) node[dot_node, label=above right:$B$] {};
+
+  % Left vertical: 2 Ohm, 10 V, and bottom 28 Ohm to O
+  \draw (A) to[R, l_=$2\,\Omega$] (0,1.6)
+        to[battery1, l_=$10\text{ V}$, invert] (0,0)
+        to[R, l_=$28\,\Omega$] (O);
+
+  % Right vertical: 3 Ohm, 24 V, and bottom 17 Ohm to O
+  \draw (B) to[R, l=$3\,\Omega$] (4.4,1.6)
+        to[battery1, l=$24\text{ V}$, invert] (4.4,0)
+        to[R, l=$17\,\Omega$] (O);
+
+  % Center Y capacitors
+  \draw (A) to[C, l_=$20\,\mu\mathrm{F}$] (M);
+  \draw (B) to[C, l=$20\,\mu\mathrm{F}$] (M);
+  \draw (M) to[C, l=$10\,\mu\mathrm{F}$] (O);
+
+  \node[dot_node] at (M) {};
+  \node[dot_node, label=above right:$O$] at (O) {};
+  \draw (O) node[ground] {};
+\end{circuitikz}

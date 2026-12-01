@@ -1,0 +1,23 @@
+% 习题1.3.2图
+\begin{tikzpicture}[scale=1.0]
+  % Vertical parallel plates
+  \draw[thick, fill=gray!15] (-1.5, -1.8) rectangle (-1.35, 1.8);
+  \draw[thick, fill=gray!15] (1.35, -1.8) rectangle (1.5, 1.8);
+
+  % Electric field E (rightward)
+  \draw[efield] (-1.1, 1.6) -- (1.1, 1.6) node[midway, above] {$\bm{E}$};
+
+  % Suspension point and string
+  \coordinate (O) at (0.05, 0.8);
+  \coordinate (B) at (1.22, -0.9);
+  \node[dot_node] at (O) {};
+  \draw[dashed_line] (O) -- (1.0, 0.8);
+  \draw[thick] (O) -- (B);
+
+  % Angle 60 deg
+  \draw (0.45, 0.8) arc[start angle=0, end angle=-55.5, radius=0.4];
+  \node[right] at (0.48, 0.55) {$60^\circ$};
+
+  % Charged ball
+  \draw[thick, fill=white] (B) circle (2.8pt);
+\end{tikzpicture}

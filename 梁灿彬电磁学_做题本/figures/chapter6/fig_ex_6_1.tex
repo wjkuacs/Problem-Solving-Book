@@ -1,0 +1,23 @@
+% fig_ex_6_1: 图6-10 例1用图
+\begin{tikzpicture}[scale=0.9]
+  % Magnetic field (into page)
+  \foreach \x in {0,0.8,...,4.0} {
+    \foreach \y in {0,0.8,...,3.2} {
+      \node[teal!70!black, font=\small] at (\x,\y) {$\times$};
+    }
+  }
+  % Rotating rod PQ
+  \begin{scope}[shift={(0.7,0.9)}, rotate=30]
+    \draw[thick, fill=white] (0,-0.08) rectangle (3.1,0.08);
+    \node[below left] at (0,-0.05) {$P$};
+    \node[above] at (3.1,0.1) {$Q$};
+    % Element dl
+    \draw[thick] (1.0,-0.08) -- (1.0,0.08);
+    \draw[thick] (1.4,-0.08) -- (1.4,0.08);
+    \node[above] at (1.15,0.12) {$\mathrm{d}l$};
+    % Velocity vector v
+    \draw[vec] (1.2,-0.08) -- (1.2,-1.15) node[below] {$\bm{v}$};
+  \end{scope}
+  % Rotation arrow omega
+  \draw[->, >=Latex] (3.48,2.38) arc (18:-22:2.4) node[right] {$\omega$};
+\end{tikzpicture}

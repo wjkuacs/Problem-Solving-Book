@@ -1,0 +1,50 @@
+% Figure 5.4.2: Toroidal solenoid (top view and cross-section)
+\begin{tikzpicture}[scale=0.95]
+  \def\Rinn{0.95}
+  \def\Rout{1.45}
+  \coordinate (C) at (0, 2.2);
+
+  % Toroid rings (top view)
+  \draw[thick] (C) circle (\Rinn);
+  \draw[thick] (C) circle (\Rout);
+
+  % Windings around the toroid
+  \foreach \ang in {115, 145, 175, 205, 235, 265, 295, 325, 355, 25, 55} {
+    \draw[thick] ($(C)+(\ang:\Rinn)$) .. controls ($(C)+(\ang-10:1.2)$) and ($(C)+(\ang-15:1.48)$) .. ($(C)+(\ang-20:\Rout)$);
+    \draw[thin] ($(C)+(\ang-20:\Rout)$) .. controls ($(C)+(\ang-25:\Rout+0.12)$) and ($(C)+(\ang-18:\Rout+0.1)$) .. ($(C)+(\ang-12:\Rout)$);
+  }
+
+  % Current leads at top
+  \draw[thick, postaction={decorate}, decoration={markings,
+    mark=at position 0.5 with {\arrow{Latex}}
+  }] (-0.35, 4.35) -- (-0.35, 3.61) node[midway, left] {$I$};
+  \draw[thick, postaction={decorate}, decoration={markings,
+    mark=at position 0.5 with {\arrow{Latex}}
+  }] (0.35, 3.09) -- (0.35, 4.35) node[midway, right] {$I$};
+
+  % Dashed projection lines
+  \draw[dashed] (-\Rout, 2.2) -- (-\Rout, 0);
+  \draw[dashed] (\Rout, 2.2) -- (\Rout, 0);
+  \draw[dashed] (-\Rinn, 2.2) -- (-\Rinn, 0);
+  \draw[dashed] (\Rinn, 2.2) -- (\Rinn, 0);
+
+  % Dimension D2
+  \draw[<->, >=Latex, thin] (-\Rinn, 0.45) -- (\Rinn, 0.45) node[midway, fill=white, inner sep=1.5pt] {$D_2$};
+
+  % Cross-section below
+  \def\h{0.7}
+  \draw[thick, pattern=north east lines] (-\Rout, 0) rectangle (-\Rinn, -\h);
+  \draw[thick, pattern=north east lines] (\Rinn, 0) rectangle (\Rout, -\h);
+  \draw[thick] (-\Rinn, 0) -- (\Rinn, 0);
+  \draw[thick] (-\Rinn, -\h) -- (\Rinn, -\h);
+
+  % Dimension D1
+  \draw[thin] (-\Rout, -\h-0.08) -- (-\Rout, -\h-0.55);
+  \draw[thin] (\Rout, -\h-0.08) -- (\Rout, -\h-0.55);
+  \draw[<->, >=Latex, thin] (-\Rout, -\h-0.38) -- (\Rout, -\h-0.38) node[midway, fill=white, inner sep=1.5pt] {$D_1$};
+
+  % Dimension h
+  \draw[thin] (\Rout+0.08, 0) -- (\Rout+0.48, 0);
+  \draw[thin] (\Rout+0.08, -\h) -- (\Rout+0.48, -\h);
+  \draw[<->, >=Latex, thin] (\Rout+0.32, -\h) -- (\Rout+0.32, 0) node[midway, right=1pt] {$h$};
+\end{tikzpicture}

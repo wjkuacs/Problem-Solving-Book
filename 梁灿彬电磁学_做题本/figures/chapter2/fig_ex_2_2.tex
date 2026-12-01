@@ -1,0 +1,25 @@
+% 图2-8 带正电导体A与导体B的静电感应
+\begin{tikzpicture}[scale=0.95]
+  % 导体 A (圆球)
+  \draw[thick, fill=gray!8] (-1.6, 0) circle (0.72);
+  \node at (-1.6, 0) {$A$};
+
+  % A 表面的正电荷 (右侧更密)
+  \foreach \ang in {180, 120, 70, 35, 12, -12, -35, -70, -120} {
+    \node[font=\scriptsize\bfseries] at ($ (-1.6, 0) + (\ang:0.92) $) {$+$};
+  }
+
+  % 导体 B (长条形)
+  \draw[thick, rounded corners=0.72cm, fill=gray!8] (-0.2, -0.72) rectangle (2.3, 0.72);
+  \node at (1.05, 0) {$B$};
+
+  % B 左端的负电荷
+  \foreach \ang in {145, 165, 180, 195, 215} {
+    \node[font=\scriptsize\bfseries] at ($ (0.52, 0) + (\ang:0.92) $) {$-$};
+  }
+
+  % B 右端的正电荷
+  \foreach \ang in {55, 32, 12, -12, -32, -55} {
+    \node[font=\scriptsize\bfseries] at ($ (1.58, 0) + (\ang:0.92) $) {$+$};
+  }
+\end{tikzpicture}

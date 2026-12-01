@@ -1,0 +1,48 @@
+% 图7-29 无分支闭合磁路 (习题7.5.1)
+\begin{tikzpicture}[scale=1.0]
+  % Left: iron core with coil
+  \filldraw[fill=gray!35, draw=black, thick, even odd rule]
+    (0, 0) rectangle (2.2, 2.6)
+    (0.5, 0.5) rectangle (1.7, 2.1);
+
+  % Mean magnetic flux path
+  \draw[bfield, dashed, rounded corners=4pt]
+    (0.25, 1.3) -- (0.25, 2.35) -- (1.95, 2.35) -- (1.95, 0.25) -- (0.25, 0.25) -- cycle;
+  \draw[bfield] (1.0, 2.35) -- (1.25, 2.35);
+  \node[fill=gray!35, inner sep=1pt] at (1.42, 2.35) {$\Phi$};
+
+  % Coil windings on left leg
+  \draw[current] (-0.65, 2.1) -- (0.0, 2.1) node[midway, above] {$I$};
+  \draw (-0.65, 2.1) -- (-0.75, 2.1);
+  \draw[fill=white] (-0.78, 2.1) circle (1.5pt);
+  \draw (-0.75, 0.7) -- (0.0, 0.7);
+  \draw[fill=white] (-0.78, 0.7) circle (1.5pt);
+
+  \foreach \y in {1.8, 1.5, 1.2, 0.9} {
+    \draw[thick] (0, \y+0.28) -- (0.5, \y+0.25);
+    \draw[thick] (0.5, \y+0.25) .. controls (0.6, \y+0.15) and (0.6, \y+0.05) .. (0.5, \y);
+    \draw[thick] (0, \y) .. controls (-0.1, \y+0.12) and (-0.1, \y+0.2) .. (0, \y+0.28);
+  }
+  \draw[thick] (0, 2.1) -- (0.5, 2.1);
+  \draw[thick] (0, 0.7) -- (0.5, 0.7);
+
+  % Thick arrow between core and equivalent magnetic circuit
+  \draw[->, >=Latex, very thick] (2.6, 1.3) -- (3.25, 1.3);
+
+  % Right: equivalent magnetic circuit
+  \draw[thick] (3.7, 0.3) -- (3.7, 1.22);
+  \draw[thick] (3.7, 1.38) -- (3.7, 2.3) -- (5.3, 2.3) -- (5.3, 1.65);
+  \draw[thick] (5.3, 0.95) -- (5.3, 0.3) -- (3.7, 0.3);
+
+  % Magnetomotive force source E_m
+  \draw[very thick] (3.45, 1.38) -- (3.95, 1.38);
+  \draw[very thick] (3.58, 1.22) -- (3.82, 1.22);
+  \node[right=4pt] at (3.7, 1.3) {$\mathcal{E}_\mathrm{m}$};
+
+  % Magnetic reluctance R_m
+  \draw[thick] (5.15, 0.95) rectangle (5.45, 1.65);
+  \node[right=4pt] at (5.3, 1.3) {$R_\mathrm{m}$};
+
+  % Flux arrow on top
+  \draw[bfield] (4.1, 2.55) -- (4.75, 2.55) node[right, black] {$\Phi$};
+\end{tikzpicture}

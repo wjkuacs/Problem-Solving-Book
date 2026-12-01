@@ -1,0 +1,18 @@
+% 习题2.2.2图
+\begin{tikzpicture}[scale=0.95]
+  % 球形金属腔 (内半径 a, 外半径 b)
+  \draw[thick, fill=gray!25, even odd rule] (0, 0) circle (1.42) (0, 0) circle (1.16);
+
+  % 球心 O 与偏心电荷 q
+  \coordinate (O) at (0, 0);
+  \coordinate (Q) at (-0.82, 0);
+  \node[dot_node] at (O) {};
+  \node[below=2pt of O] {$O$};
+  \node[dot_node] at (Q) {};
+  \node[below=2pt of Q] {$q$};
+
+  % 距离 r 及半径 a, b
+  \draw[thin] (Q) -- node[above=1pt] {$r$} (O);
+  \draw[vec] (O) -- (1.16, 0) node[midway, below=1pt] {$a$};
+  \draw[vec] (O) -- (34:1.42) node[midway, above left=-1pt] {$b$};
+\end{tikzpicture}

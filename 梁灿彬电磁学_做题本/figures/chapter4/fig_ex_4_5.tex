@@ -1,0 +1,39 @@
+% fig_ex_4_5.tex
+\begin{tikzpicture}[scale=0.95]
+  % Infinite resistor grid (3x3 visible)
+  \foreach \x in {0,1,2,3} {
+    \draw[thick] (\x,-0.4) -- (\x,3.4);
+  }
+  \foreach \y in {0,1,2,3} {
+    \draw[thick] (-0.4,\y) -- (3.4,\y);
+  }
+  % Nodes A and B
+  \node[dot_node, label=above left:$A$] (A) at (1,2) {};
+  \node[dot_node, label=above right:$B$] (B) at (2,2) {};
+  \draw[->] (1.25,2.22) -- (1.75,2.22) node[midway, above] {$I/2$};
+
+  % Curved branch from B to Source 1
+  \draw[thick] (B) to[out=0, in=90] (4.15,1.15);
+  \draw[->] (3.15,1.88) -- (3.65,1.62);
+
+  % Source 1
+  \draw[thick] (4.15,0.95) circle (0.2);
+  \draw[->] (4.15,1.08) -- (4.15,0.82);
+  \node[left] at (3.92,0.95) {$I$};
+  \node[right] at (4.37,0.95) {\small 源1};
+
+  % Connection between Source 1 and Source 2
+  \draw[thick] (4.15,0.75) -- (4.15,0.25);
+  \node[dot_node] (M) at (4.15,0.5) {};
+  \draw[thick] (M) to[out=-15, in=180] node[midway, above] {\small 接远处节点} (5.8,0.4);
+
+  % Source 2
+  \draw[thick] (4.15,0.05) circle (0.2);
+  \draw[->] (4.15,0.18) -- (4.15,-0.08);
+  \node[left] at (3.92,0.05) {$I$};
+  \node[right] at (4.37,0.05) {\small 源2};
+
+  % Curved branch from Source 2 back to A
+  \draw[thick] (4.15,-0.15) to[out=-90, in=-85] (A);
+  \draw[->] (3.25,-0.58) -- (2.75,-0.58);
+\end{tikzpicture}

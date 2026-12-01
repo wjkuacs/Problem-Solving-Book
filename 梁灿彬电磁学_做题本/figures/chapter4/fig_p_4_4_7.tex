@@ -1,0 +1,36 @@
+% fig_p_4_4_7.tex
+\begin{circuitikz}[european, scale=0.92, transform shape]
+  \coordinate (Gnd) at (1.0,0);
+  \coordinate (M) at (1.0,2.2);
+  \coordinate (D) at (2.8,2.2);
+  \coordinate (A) at (4.8,2.2);
+  \coordinate (B) at (4.8,3.4);
+
+  % Ground at bottom-left
+  \draw (Gnd) node[ground] {};
+  % Leftmost bypass wire
+  \draw (Gnd) -- (0,0) -- (0,2.2) -- (M);
+
+  % Left vertical branch: R1, E, E1
+  \draw (Gnd) to[R, l_=$R_1$] (1.0,1.2) node[dot_node, label=right:$E$] {}
+        to[battery1, l=$\mathcal{E}_1$, invert] (M);
+
+  % Top branch: E3, R3
+  \draw (M) to[battery1, l=$\mathcal{E}_3$, invert] (1.0,3.4) to[R, l=$R_3$] (B);
+
+  % Middle horizontal branch: E2, D, R2, A
+  \draw (M) to[battery1, l=$\mathcal{E}_2$] (D) node[dot_node, label=above:$D$] {}
+        to[R, l=$R_2$] (A) node[dot_node, label=right:$A$] {};
+
+  % Right capacitor C between B and A
+  \draw (B) node[dot_node, label=right:$B$] {} to[C, l=$C$] (A);
+
+  % Middle vertical R5 and bottom R4
+  \draw (D) to[R, l_=$R_5$] (2.8,0);
+  \draw (Gnd) -- (2.8,0) to[R, l=$R_4$] (4.8,0) -- (A);
+
+  % Junction dots
+  \node[dot_node] at (Gnd) {};
+  \node[dot_node] at (M) {};
+  \node[dot_node] at (2.8,0) {};
+\end{circuitikz}

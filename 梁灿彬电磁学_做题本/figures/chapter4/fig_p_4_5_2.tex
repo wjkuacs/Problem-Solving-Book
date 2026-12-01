@@ -1,0 +1,26 @@
+% fig_p_4_5_2.tex
+\begin{circuitikz}[european, scale=0.95, transform shape]
+  % Left and right vertical rails
+  \draw (0,0) -- (0,2.8);
+  \draw (4.6,0) -- (4.6,2.8);
+  \node[dot_node, label=left:$A$] at (0,1.4) {};
+  \node[dot_node, label=right:$B$] at (4.6,1.4) {};
+
+  % Top branch: 20V 1Ohm, 6Ohm
+  \draw (0,2.8) to[battery1, l={$20\text{ V}\;\;1\,\Omega$}] (2.2,2.8)
+        to[R, l=$6\,\Omega$] (4.6,2.8);
+  \draw[->] (-0.35,2.45) -- (-0.35,1.75) node[midway, left] {$1\text{ A}$};
+
+  % Middle branch: circle E1, 1Ohm, 4Ohm
+  \draw (0,1.4) -- (1.0,1.4);
+  \draw[thick] (1.35,1.4) circle (0.35) node {$\mathcal{E}_1$};
+  \node[above right] at (1.65,1.45) {$1\,\Omega$};
+  \draw (1.7,1.4) -- (2.5,1.4) to[R, l=$4\,\Omega$] (4.6,1.4);
+
+  % Bottom branch: circle E2, 1Ohm, 2Ohm
+  \draw (0,0) -- (1.0,0);
+  \draw[thick] (1.35,0) circle (0.35) node {$\mathcal{E}_2$};
+  \node[above right] at (1.65,0.05) {$1\,\Omega$};
+  \draw (1.7,0) -- (2.5,0) to[R, l=$2\,\Omega$] (4.6,0);
+  \draw[->] (-0.35,1.05) -- (-0.35,0.35) node[midway, left] {$2\text{ A}$};
+\end{circuitikz}

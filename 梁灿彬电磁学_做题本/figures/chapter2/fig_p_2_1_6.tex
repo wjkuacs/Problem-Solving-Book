@@ -1,0 +1,33 @@
+% 习题2.1.6图
+\begin{tikzpicture}[scale=0.95]
+  % 接地导体平板
+  \draw[thick, fill=gray!8] (1.40, -1.25) rectangle (1.65, 1.65);
+
+  % 接地符号
+  \draw[thick] (1.65, -0.95) -- (2.05, -0.95) -- (2.05, -1.30);
+  \draw[thick] (1.85, -1.30) -- (2.25, -1.30);
+  \draw[thick] (1.93, -1.38) -- (2.17, -1.38);
+  \draw[thick] (2.00, -1.46) -- (2.10, -1.46);
+
+  % 半无限长均匀带电直线
+  \draw[very thick] (-2.1, 0) -- (-0.25, 0);
+  \node[above=2pt] at (-1.15, 0) {$\eta$};
+
+  % 虚线延长至 O 点
+  \coordinate (O) at (1.40, 0);
+  \coordinate (P) at (1.40, 0.95);
+  \draw[dashed, thick] (-0.25, 0) -- (O);
+  \node[dot_node] at (O) {};
+  \node[above left=1pt and 2pt of O] {$O$};
+
+  % 距离 d 标注
+  \draw[thin] (-0.25, 0) -- (-0.25, -0.58);
+  \draw[<->, >=Latex, thin] (-0.25, -0.42) -- (1.40, -0.42) node[midway, fill=white, inner sep=2pt] {$d$};
+
+  % P 点及距离 r 标注
+  \node[dot_node] at (P) {};
+  \node[left=2pt of P] {$P$};
+  \draw[thin] (1.40, 0.95) -- (2.10, 0.95);
+  \draw[thin] (1.40, 0) -- (2.10, 0);
+  \draw[<->, >=Latex, thin] (1.95, 0) -- (1.95, 0.95) node[midway, fill=white, inner sep=1.5pt] {$r$};
+\end{tikzpicture}

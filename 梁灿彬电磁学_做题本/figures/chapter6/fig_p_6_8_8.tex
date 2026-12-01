@@ -1,0 +1,39 @@
+% fig_p_6_8_8: 习题6.8.8图
+\begin{tikzpicture}[scale=0.95]
+  % Solenoid coil loops on top and bottom
+  \foreach \x in {0.35,0.7,1.05,1.4,3.2,3.55,3.9,4.25} {
+    \draw[thick] (\x,0.6) arc (0:180:0.1 and 0.12);
+    \draw[thick] (\x,-0.6) arc (0:-180:0.1 and 0.12);
+  }
+  % Solenoid dark body
+  \fill[black!85] (0,-0.6) rectangle (4.6,0.6);
+  % White central axis
+  \draw[white, dash dot, thick] (0,0) -- (4.6,0);
+  % Tilted ring inside (white capsule)
+  \begin{scope}[shift={(2.3,0)}, rotate=-45]
+    \draw[white, very thick, fill=black!85] (-0.58,-0.06) rectangle (0.58,0.06);
+    \draw[white, thick] (-0.58,0.06) -- (0.58,0.06) (-0.58,-0.06) -- (0.58,-0.06);
+    % Diameter 2a
+    \draw[white, thin] (-0.58,-0.06) -- (-0.58,-0.45);
+    \draw[white, thin] (0.58,-0.06) -- (0.58,-0.45);
+    \draw[white, <->, >=Latex] (-0.58,-0.32) -- (0.58,-0.32) node[midway, fill=black!85, inner sep=1pt, text=white, font=\small] {$2a$};
+  \end{scope}
+  % Normal line and 45 deg angle
+  \draw[white, thick] (2.3,0) -- (2.8,0.5);
+  \draw[white, thin] (2.68,0) arc (0:45:0.38);
+  \node[white, font=\small] at (3.02,0.22) {$45^\circ$};
+  % Dimension l above
+  \draw[thin] (0,0.6) -- (0,1.08);
+  \draw[thin] (4.6,0.6) -- (4.6,1.08);
+  \draw[<->, >=Latex] (0,0.95) -- (4.6,0.95) node[midway, fill=white, inner sep=1.5pt] {$l$};
+  % External circuit below
+  \draw[thick] (0.25,-0.6) -- (0.25,-1.5) -- (1.45,-1.5);
+  \draw[thick] (1.45,-1.78) -- (1.45,-1.22); % + plate
+  \draw[very thick] (1.57,-1.65) -- (1.57,-1.35); % - plate
+  \node[above] at (1.51,-1.2) {$\mathcal{E}$};
+  \draw[thick] (1.57,-1.5) -- (2.3,-1.5);
+  \draw[thick] (2.95,-1.5) -- (2.35,-1.75);
+  \node[below] at (2.65,-1.78) {$\mathrm{S}$};
+  \draw[thick] (2.95,-1.5) -- (4.35,-1.5) -- (4.35,-0.6);
+  \draw[fill=white, thick] (2.95,-1.5) circle (1.8pt);
+\end{tikzpicture}

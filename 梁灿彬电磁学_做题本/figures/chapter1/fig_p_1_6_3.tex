@@ -1,0 +1,37 @@
+% 习题1.6.3图
+\begin{tikzpicture}[scale=1.0]
+  % Path A -> O -> C -> D -> infinity
+  \coordinate (A) at (0, 0);
+  \coordinate (O) at (1.1, 0);
+  \coordinate (B) at (2.2, 0);
+  \coordinate (D) at (3.3, 0);
+
+  % Straight segments A-B and D->right
+  \draw[thick] (A) -- (B);
+  \draw[vec] (D) -- (4.3, 0);
+
+  % Semicircle O -> C -> D (centered at B, radius 1.1)
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.52 with {\arrow{Latex}}}]
+    (O) arc[start angle=180, end angle=0, radius=1.1];
+  \node[above] at (2.2, 1.15) {$C$};
+
+  % Charges +q at A and -q at B
+  \draw[thick, fill=white] (A) circle (4pt) node {\small $+$};
+  \node[above=4pt] at (A) {$q$};
+  \node[below=4pt] at (A) {$A$};
+
+  \node[below=2pt] at (O) {$O$};
+
+  \draw[thick, fill=white] (B) circle (4pt) node {\small $-$};
+  \node[above=4pt] at (B) {$-q$};
+  \node[below=4pt] at (B) {$B$};
+
+  \node[below=2pt] at (D) {$D$};
+
+  % Dimensions 2L and L
+  \draw (0, -0.55) -- (0, -1.05);
+  \draw (2.2, -0.55) -- (2.2, -1.05);
+  \draw (3.3, -0.55) -- (3.3, -1.05);
+  \draw[<->, >=Latex, thin] (0, -0.85) -- (2.2, -0.85) node[midway, above] {$2L$};
+  \draw[<->, >=Latex, thin] (2.2, -0.85) -- (3.3, -0.85) node[midway, above] {$L$};
+\end{tikzpicture}

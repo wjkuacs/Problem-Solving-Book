@@ -1,0 +1,25 @@
+% Figure 5.2.14: Infinite flat current strip of width 2a
+\begin{tikzpicture}[scale=1.0]
+  % Strip edges
+  \draw[thick] (-0.7, -1.6) -- (-0.7, 1.6);
+  \draw[thick] (0.7, -1.3) -- (0.7, 1.9);
+
+  % Jagged top and bottom ends
+  \draw[thick] (-0.7, 1.6) -- (-0.5, 1.8) -- (-0.3, 1.65) -- (-0.1, 1.9) -- (0.1, 1.7) -- (0.3, 1.95) -- (0.5, 1.75) -- (0.7, 1.9);
+  \draw[thick] (-0.7, -1.6) -- (-0.5, -1.4) -- (-0.3, -1.65) -- (-0.1, -1.35) -- (0.1, -1.55) -- (0.3, -1.25) -- (0.5, -1.45) -- (0.7, -1.3);
+
+  % Centerline (dash-dotted)
+  \draw[dash dot, thin] (0, -1.75) -- (0, 2.05);
+
+  % Width line (dashed)
+  \draw[dashed, thick] (-0.7, -0.25) -- (0.7, 0.55);
+  \node[below right=-1pt] at (-0.42, -0.1) {$a$};
+  \node[above left=-1pt] at (0.42, 0.35) {$a$};
+
+  % Current arrow I
+  \draw[->, >=Latex, thick] (-0.35, 0.35) -- (-0.35, 1.15) node[midway, right=-1pt] {$I$};
+
+  % Distance x to point P
+  \draw[thick] (0, 0.15) -- (2.3, 0.15) node[midway, above] {$x$};
+  \node[dot_node, label={below:$P$}] at (2.3, 0.15) {};
+\end{tikzpicture}

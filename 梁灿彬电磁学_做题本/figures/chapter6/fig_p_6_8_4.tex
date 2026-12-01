@@ -1,0 +1,33 @@
+% fig_p_6_8_4: 习题6.8.4图
+\begin{tikzpicture}[scale=0.95]
+  % Left branch: E and R
+  \draw[thick] (0,0) -- (0,1.65);
+  \node[resistor_box, rotate=90] at (0,0.75) {};
+  \node[left] at (-0.2,0.75) {$R$};
+  \draw[current] (0.45,0.35) -- (0.45,1.25) node[midway, right] {$i$};
+  \draw[thick] (-0.28,1.77) -- (0.28,1.77); % + plate
+  \draw[very thick] (-0.15,1.65) -- (0.15,1.65); % - plate
+  \node[left] at (-0.2,1.71) {$\mathcal{E}$};
+  \draw[thick] (0,1.77) -- (0,2.4);
+  % Top wire & switch S
+  \draw[thick] (0,2.4) -- (0.7,2.4);
+  \draw[thick] (1.4,2.4) -- (0.75,2.1);
+  \node[below] at (1.05,2.1) {$\mathrm{S}$};
+  \draw[thick] (1.4,2.4) -- (4.2,2.4);
+  \draw[fill=white, thick] (1.4,2.4) circle (1.8pt);
+  % Bottom wire
+  \draw[thick] (0,0) -- (4.2,0);
+  % Middle branch R
+  \draw[thick] (2.4,2.4) -- (2.4,0);
+  \node[dot_node] at (2.4,2.4) {};
+  \node[dot_node] at (2.4,0) {};
+  \node[resistor_box, rotate=90] at (2.4,1.2) {};
+  \node[left] at (2.2,1.2) {$R$};
+  \draw[current] (2.8,1.6) -- (2.8,0.8) node[below] {$i_1$};
+  % Right branch L
+  \draw[thick] (4.2,2.4) -- (4.2,1.85);
+  \draw[thick, inductor_coil] (4.2,1.85) -- (4.2,0.55);
+  \draw[thick] (4.2,0.55) -- (4.2,0);
+  \node[left] at (4.0,1.2) {$L$};
+  \draw[current] (4.52,1.6) -- (4.52,0.8) node[below] {$i_2$};
+\end{tikzpicture}

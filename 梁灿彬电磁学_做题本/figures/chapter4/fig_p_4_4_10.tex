@@ -1,0 +1,42 @@
+% fig_p_4_4_10.tex
+\begin{circuitikz}[european, scale=0.92, transform shape]
+  % Top branch: E and Rn
+  \draw (0,2.7) -- (0,3.7) to[battery1, l=$\mathcal{E}$] (3.0,3.7) -- (3.6,3.7);
+  \draw[thick] (3.6,3.6) rectangle (5.6,3.8);
+  \node[above] at (5.3,3.85) {$R_{\mathrm{n}}$};
+
+  % Wire AB
+  \draw (0,2.7) node[dot_node, label=left:$A$] {} -- (0.6,2.7);
+  \draw[thick] (0.6,2.6) rectangle (4.6,2.8);
+  \draw (4.6,2.7) -- (5.3,2.7) -- (5.3,3.6);
+  \draw[->] (5.3,3.2) -- (5.3,3.6);
+  \node[above] at (4.7,2.8) {$B$};
+
+  % Lower branches from A
+  \draw (0,2.7) -- (0,0);
+  \node[dot_node] at (0,1.8) {};
+  \node[dot_node] at (0,0.9) {};
+
+  % Branch 1: Es
+  \draw (0,1.8) to[battery1, l=$\mathcal{E}_{\mathrm{s}}$] (3.2,1.8) -- (3.2,1.2) node[ocirc, label=above left:$1$] {};
+
+  % Branch 2: Ex + R_内
+  \draw (0,0.9) to[battery1, l=$\mathcal{E}_{\mathrm{x}}$] (1.25,0.9) to[R, l=$R_{\text{内}}$] (2.75,0.9) -- (2.75,0.45);
+
+  % Branch 3: S2 + Rm
+  \draw (0,0) -- (0.5,0);
+  \draw (0.5,0) -- (1.15,0.18);
+  \draw (1.2,0) node[ocirc] {} to[R, l_=$R_{\mathrm{m}}$] (2.75,0) -- (2.75,0.45);
+  \node[below] at (0.85,-0.1) {$\mathrm{S}_2$};
+  \node[dot_node] at (2.75,0.45) {};
+  \draw (2.75,0.45) -- (3.2,0.45) node[ocirc, label=below:$2$] {};
+
+  % Switch S1 and Galvanometer G to slider C
+  \draw (3.2,0.45) -- (3.65,0.68);
+  \node[below right] at (3.45,0.52) {$\mathrm{S}_1$};
+  \draw (3.7,0.68) node[ocirc] {} -- (4.05,0.68);
+  \draw[thick] (4.4,0.68) circle (0.35) node {\large G};
+  \draw (4.75,0.68) -- (5.3,0.68) -- (5.3,1.95) -- (4.0,1.95);
+  \draw[->] (4.0,1.95) -- (4.0,2.6);
+  \node[right] at (4.05,2.25) {$C$};
+\end{circuitikz}

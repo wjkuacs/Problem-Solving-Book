@@ -1,0 +1,19 @@
+% fig_p_4_4_11.tex
+\begin{circuitikz}[european, scale=0.95, transform shape]
+  \coordinate (C) at (0.6,2.1);
+  \coordinate (D) at (3.8,2.1);
+
+  % Parallel cells A and B
+  \draw (C) -- (0.6,2.8) to[battery1] (3.8,2.8) -- (D);
+  \node[above right] at (2.3,2.85) {$\mathrm{A}$};
+  \draw (C) -- (0.6,1.4) to[battery1] (3.8,1.4) -- (D);
+  \node[below right] at (2.3,1.35) {$\mathrm{B}$};
+
+  \node[dot_node, label=above left:$C$] at (C) {};
+  \node[dot_node, label=above right:$D$] at (D) {};
+
+  % Bottom branch: R and switch S
+  \draw (C) -- (0,2.1) -- (0,0) to[R, l=$R$] (2.4,0) -- (2.95,-0.18);
+  \draw (3.05,0) node[ocirc] {} -- (4.4,0) -- (4.4,2.1) -- (D);
+  \node[below] at (2.75,-0.2) {$\mathrm{S}$};
+\end{circuitikz}

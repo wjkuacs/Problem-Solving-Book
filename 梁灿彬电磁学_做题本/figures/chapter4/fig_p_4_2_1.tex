@@ -1,0 +1,32 @@
+% fig_p_4_2_1.tex
+\begin{circuitikz}[european, scale=0.92, transform shape]
+  \coordinate (TL) at (1.5,2.8);
+  \coordinate (BL) at (1.5,0);
+  \coordinate (TR) at (4.5,2.8);
+  \coordinate (BR) at (4.5,0);
+
+  % Terminals A and B
+  \draw (0,2.8) node[ocirc, label=left:$A$] {} -- (TL);
+  \draw (0,0) node[ocirc, label=left:$B$] {} -- (BL);
+
+  % Outer frame resistors
+  \draw (TL) to[R, l_=$900\,\Omega$] (BL);
+  \draw (TL) to[R, l=$300\,\Omega$] (TR);
+  \draw (BL) to[R, l=$600\,\Omega$] (BR);
+
+  % Switch S on right
+  \draw (TR) -- (4.5,1.85);
+  \draw (4.5,1.85) -- (4.3,1.2);
+  \draw (4.5,1.15) node[ocirc] {} -- (BR);
+  \node[left] at (4.35,1.5) {$\mathrm{S}$};
+
+  % Diagonals (crossing without connection)
+  \draw (TL) to[R, l=$300\,\Omega$] (3.0,1.4) -- (BR);
+  \draw (BL) to[R, l=$150\,\Omega$] (3.0,1.4) -- (TR);
+
+  % Junction dots
+  \node[dot_node] at (TL) {};
+  \node[dot_node] at (BL) {};
+  \node[dot_node] at (TR) {};
+  \node[dot_node] at (BR) {};
+\end{circuitikz}

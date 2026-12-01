@@ -1,0 +1,19 @@
+% 习题9.1.1图
+\begin{tikzpicture}[scale=0.95]
+  % 平行板电容器极板
+  \draw[ultra thick] (-0.52, -1.0) -- (-0.52, 1.0);
+  \draw[ultra thick] (0.52, -1.0) -- (0.52, 1.0);
+
+  % 导线与虚线延伸
+  \draw[thick] (-1.45, 0) -- (-0.52, 0);
+  \draw[thick, densely dashed] (-2.35, 0) -- (-1.45, 0);
+  \draw[thick] (0.52, 0) -- (1.45, 0);
+  \draw[thick, densely dashed] (1.45, 0) -- (2.35, 0);
+
+  % 电场方向 E
+  \draw[efield] (-0.28, 0.62) -- (0.28, 0.62) node[midway, above=2pt, text=black] {$E$};
+
+  % 点 P
+  \node[dot_node] (P) at (0, -0.45) {};
+  \node[below=2pt of P] {$P$};
+\end{tikzpicture}

@@ -1,0 +1,22 @@
+% fig_p_6_4_1: 习题6.4.1图
+\begin{tikzpicture}[scale=0.9]
+  % Circular B-field region
+  \draw[thick] (0,0) circle (1.65);
+  % Magnetic field crosses
+  \foreach \x in {-1.05,-0.42,0.52,1.10} {
+    \foreach \y in {-0.45,0.45} {
+      \node[teal!70!black, font=\small] at (\x,\y) {$\times$};
+    }
+  }
+  \foreach \x in {-0.42,0.52} {
+    \node[teal!70!black, font=\small] at (\x,1.15) {$\times$};
+    \node[teal!70!black, font=\small] at (\x,-1.15) {$\times$};
+  }
+  % Points M, Q, P
+  \fill (0,0.95) circle (1.8pt) node[left=2pt] {$M$};
+  \fill (0,0) circle (1.8pt) node[left=2pt] {$Q$};
+  \fill (0,-0.95) circle (1.8pt) node[left=2pt] {$P$};
+  % Distance arrows r
+  \draw[<->, >=Latex] (0,0.06) -- (0,0.89) node[midway, right=1pt] {$r$};
+  \draw[<->, >=Latex] (0,-0.89) -- (0,-0.06) node[midway, right=1pt] {$r$};
+\end{tikzpicture}

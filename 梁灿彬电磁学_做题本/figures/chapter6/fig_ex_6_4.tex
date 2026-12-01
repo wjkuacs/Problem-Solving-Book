@@ -1,0 +1,42 @@
+% fig_ex_6_4: 图6-56 例1用图
+\begin{tikzpicture}[scale=0.95]
+  % Left DC source E
+  \draw[thick] (0,0) -- (0,1.1);
+  \draw[thick] (-0.28,1.22) -- (0.28,1.22); % + plate (top)
+  \draw[very thick] (-0.15,1.1) -- (0.15,1.1); % - plate (bottom)
+  \draw[thick] (0,1.22) -- (0,2.3);
+  \node[right] at (0.22,1.16) {$\mathcal{E}$};
+  % Top wire & switch S
+  \draw[thick] (0,2.3) -- (0.5,2.3);
+  \draw[thick] (1.15,2.3) -- (0.55,2.02);
+  \draw[->, >=Latex, thin] (0.52,1.95) arc (-150:-215:0.45);
+  \node[below] at (0.85,1.95) {$\mathrm{S}$};
+  \draw[thick] (1.15,2.3) -- (1.8,2.3);
+  \draw[fill=white, thick] (1.15,2.3) circle (1.8pt);
+  % Resistor R1
+  \draw[thick] (1.8,2.3) -- (2.6,2.3);
+  \node[resistor_box] at (2.2,2.3) {};
+  \node[above] at (2.2,2.5) {$R_1$};
+  \draw[current] (1.75,1.88) -- (2.35,1.88) node[right] {$i_1$};
+  \draw[->, >=Latex] (1.75,1.58) -- (2.35,1.58) node[right] {$u_1$};
+  % Top-right wires
+  \draw[thick] (2.6,2.3) -- (5.3,2.3);
+  % Bottom wire
+  \draw[thick] (0,0) -- (5.3,0);
+  % Middle branch R2
+  \draw[thick] (3.3,2.3) -- (3.3,0);
+  \node[dot_node] at (3.3,2.3) {};
+  \node[dot_node] at (3.3,0) {};
+  \node[resistor_box, rotate=90] at (3.3,1.15) {};
+  \node[right] at (3.52,1.15) {$R_2$};
+  \draw[current] (2.95,1.55) -- (2.95,0.75) node[midway, left] {$i_2$};
+  % Right branch C
+  \draw[thick] (5.3,2.3) -- (5.3,1.25);
+  \draw[thick] (5.3,1.05) -- (5.3,0);
+  \draw[very thick] (5.02,1.25) -- (5.58,1.25);
+  \draw[very thick] (5.02,1.05) -- (5.58,1.05);
+  \node[left] at (4.98,1.15) {$C$};
+  \draw[current] (5.62,2.05) -- (5.62,1.45) node[midway, right] {$i_C$};
+  \draw[->, >=Latex] (5.68,1.35) -- (5.68,0.85);
+  \node[right] at (5.75,0.85) {$u_C$};
+\end{tikzpicture}

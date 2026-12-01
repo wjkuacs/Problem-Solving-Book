@@ -1,0 +1,39 @@
+% 习题7.1.7图
+\begin{tikzpicture}[scale=1.0]
+  % Left: cross-section of wire (R_1) + magnetic sheath (R_2)
+  \fill[gray!20] (0, 0) circle (1.0);
+  \draw[thick] (0, 0) circle (1.0);
+  \fill[gray!55] (0, 0) circle (0.55);
+  \draw[thick] (0, 0) circle (0.55);
+  \node[dot_node] (O) at (0, 0) {};
+
+  \draw[vec] (O) -- (40:0.55) node[right=2pt, below=-1pt] {$R_1$};
+  \draw[vec] (O) -- (90:1.0) node[pos=0.72, left] {$R_2$};
+
+  % Dashed alignment lines
+  \draw[dashed_line] (0, 1.0) -- (1.4, 1.0);
+  \draw[dashed_line] (0, 0.55) -- (1.4, 0.55);
+  \draw[dashed_line] (0, -0.55) -- (1.4, -0.55);
+  \draw[dashed_line] (0, -1.0) -- (1.4, -1.0);
+
+  % Right: longitudinal view
+  \fill[gray!20] (1.4, -1.0) rectangle (4.0, 1.0);
+  \fill[gray!55] (1.4, -0.55) rectangle (4.0, 0.55);
+  \draw[thick] (1.4, -1.0) -- (1.4, 1.0);
+  \draw[thick] (1.4, 1.0) -- (4.0, 1.0);
+  \draw[thick] (1.4, 0.55) -- (4.0, 0.55);
+  \draw[thick] (1.4, -0.55) -- (4.0, -0.55);
+  \draw[thick] (1.4, -1.0) -- (4.0, -1.0);
+  % Wavy right break edge
+  \draw[thick] (4.0, 1.0) .. controls (3.9, 0.5) and (4.1, 0) .. (4.0, -0.5)
+    .. controls (3.9, -0.75) and (4.1, -0.9) .. (4.0, -1.0);
+
+  % Current arrows I
+  \draw[current] (1.7, 0.2) -- (3.1, 0.2);
+  \draw[current] (1.7, -0.2) -- (3.1, -0.2);
+  \node[right] at (3.15, 0) {$I$};
+
+  % Permeability labels
+  \node at (3.65, -0.35) {$\mu_1$};
+  \node at (3.65, -0.78) {$\mu_2$};
+\end{tikzpicture}

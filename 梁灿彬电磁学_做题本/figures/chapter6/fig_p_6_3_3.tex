@@ -1,0 +1,22 @@
+% fig_p_6_3_3: 习题6.3.3图
+\begin{tikzpicture}[scale=0.9]
+  % Magnetic field (into page)
+  \foreach \x in {0.5,1.2,1.9,3.1,3.8} {
+    \foreach \y in {0.4,1.0,1.6} {
+      \node[teal!70!black, font=\small] at (\x,\y) {$\times$};
+    }
+  }
+  % Parallel rails (open/broken on right)
+  \draw[thick] (0,2.08) -- (4.2,2.08) .. controls (4.15,2.02) and (4.25,2.0) .. (4.2,1.95) -- (0,1.95) -- cycle;
+  \draw[thick] (0,0.05) -- (4.2,0.05) .. controls (4.15,0.0) and (4.25,-0.03) .. (4.2,-0.08) -- (0,-0.08) -- cycle;
+  % Left resistor R
+  \draw[thick] (0,0.05) -- (0,1.95);
+  \node[resistor_box, rotate=90] at (0,1.0) {};
+  \node[left] at (-0.2,1.0) {$R$};
+  % Moving rod PQ
+  \draw[thick, fill=white] (2.5,-0.25) rectangle (2.66,2.25);
+  \node[above right] at (2.66,2.08) {$P$};
+  \node[below right] at (2.66,-0.08) {$Q$};
+  % Velocity vector v0
+  \draw[vec] (2.66,1.0) -- (3.65,1.0) node[midway, below=2pt] {$\bm{v}_0$};
+\end{tikzpicture}

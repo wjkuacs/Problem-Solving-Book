@@ -1,0 +1,31 @@
+% Figure 5.2.3: Three-quarter circular arc connected to a rectangular loop
+\begin{tikzpicture}[scale=1.0]
+  \def\a{1.2}
+  \def\b{2.1}
+  \coordinate (O) at (0,0);
+
+  % Wire loop (CW)
+  \draw[thick, postaction={decorate}, decoration={markings,
+    mark=at position 0.04 with {\arrow{Latex}},
+    mark=at position 0.17 with {\arrow{Latex}},
+    mark=at position 0.35 with {\arrow{Latex}},
+    mark=at position 0.48 with {\arrow{Latex}},
+    mark=at position 0.68 with {\arrow{Latex}}
+  }] (0,\a) -- (0,\b) -- (\b,\b) -- (\b,0) -- (\a,0)
+     arc[start angle=360, end angle=90, radius=\a];
+
+  % Dashed lines from O
+  \draw[dashed] (0,\a) -- (O) -- (\a,0);
+
+  % Center O and radius a
+  \node[dot_node, label={below left=-1pt:$O$}] at (O) {};
+  \draw[->, >=Latex] (O) -- (170:\a) node[midway, below=-1pt] {$a$};
+
+  % Current label
+  \node[left] at (\b, 0.5*\b) {$I$};
+
+  % Dimension b on the right
+  \draw[thin] (\b+0.15, \b) -- (\b+0.65, \b);
+  \draw[thin] (\b+0.15, 0) -- (\b+0.65, 0);
+  \draw[<->, >=Latex, thin] (\b+0.45, 0) -- (\b+0.45, \b) node[midway, fill=white, inner sep=1.5pt] {$b$};
+\end{tikzpicture}

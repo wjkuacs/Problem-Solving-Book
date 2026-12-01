@@ -1,0 +1,23 @@
+% fig_p_6_4_3: 习题6.4.3图
+\begin{tikzpicture}[scale=0.9]
+  % Circular B-field region
+  \draw[thick] (0,0) circle (1.6);
+  % Magnetic field crosses
+  \foreach \x in {-1.05,-0.35,0.35,1.05} {
+    \foreach \y in {-0.75,0,0.75} {
+      \node[teal!70!black, font=\small] at (\x,\y) {$\times$};
+    }
+  }
+  \foreach \x in {-0.35,0.35} {
+    \node[teal!70!black, font=\small] at (\x,1.28) {$\times$};
+    \node[teal!70!black, font=\small] at (\x,-1.28) {$\times$};
+  }
+  % Line segment PMQ
+  \coordinate (P) at (-132:1.6);
+  \coordinate (M) at (-48:1.6);
+  \coordinate (Q) at (2.6,-1.189);
+  \draw[thick] (P) -- (Q);
+  \fill (P) circle (1.8pt) node[below left] {$P$};
+  \fill (M) circle (1.8pt) node[below right] {$M$};
+  \fill (Q) circle (1.8pt) node[below] {$Q$};
+\end{tikzpicture}

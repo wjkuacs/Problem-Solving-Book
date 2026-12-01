@@ -1,0 +1,102 @@
+\usepackage[a4paper, top=2.2cm, bottom=2.0cm, left=2.0cm, right=2.0cm]{geometry}
+\usepackage{amsmath, amssymb, amsfonts, mathtools, esint, bm}
+\usepackage{siunitx}
+\usepackage{enumitem}
+\usepackage{graphicx}
+\usepackage{booktabs, array, tabularx}
+\usepackage{fancyhdr}
+\usepackage{tcolorbox}
+\tcbuselibrary{skins, breakable}
+
+% Force all inline math to use \displaystyle
+\everymath{\displaystyle}
+
+% TikZ, PGFPlots & CircuiTikZ
+\usepackage{tikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage[american]{circuitikz}
+\usetikzlibrary{
+  arrows.meta,
+  calc,
+  patterns,
+  decorations.pathmorphing,
+  decorations.markings,
+  decorations.pathreplacing,
+  positioning,
+  angles,
+  quotes,
+  shapes.geometric,
+  shapes.misc,
+  intersections
+}
+
+% Common TikZ styles for electromagnetism diagrams
+\tikzset{
+  >=Latex,
+  axis/.style={->, >=Latex, thin},
+  vec/.style={->, >=Latex, thick},
+  efield/.style={->, >=Latex, thick, blue!75!black},
+  bfield/.style={->, >=Latex, thick, teal!75!black},
+  current/.style={->, >=Latex, thick, red!75!black},
+  ground/.style={pattern=north east lines, pattern color=gray!60},
+  wall/.style={pattern=north east lines, pattern color=gray!60},
+  spring/.style={decorate, decoration={coil, aspect=0.4, segment length=2.5mm, amplitude=1.5mm}},
+  inductor_coil/.style={decorate, decoration={coil, aspect=0.5, segment length=2.2mm, amplitude=1.8mm}},
+  resistor_box/.style={draw, rectangle, minimum width=8mm, minimum height=3.2mm, fill=white},
+  dot_node/.style={circle, fill=black, inner sep=1.3pt},
+  dashed_line/.style={dashed, gray!80}
+}
+
+% Header & Footer
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{gray!70!black}\leftmark}
+\fancyhead[R]{\small\color{gray!70!black}\rightmark}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Problem environment: one problem per page
+\newcounter{probidx}
+\newenvironment{problem}[2]{%
+  \clearpage
+  \stepcounter{probidx}%
+  \pdfbookmark[2]{#1}{prob:\theprobidx}%
+  \noindent
+  \begin{tcolorbox}[
+    enhanced,
+    colback=gray!8,
+    colframe=gray!55!black,
+    boxrule=0.6pt,
+    leftrule=3pt,
+    arc=1.5pt,
+    left=8pt, right=8pt, top=5pt, bottom=5pt,
+    before skip=0pt, after skip=10pt
+  ]
+    \textbf{\large #1} \hfill {\small\color{gray!75!black}#2}
+  \end{tcolorbox}
+  \par\noindent
+}{%
+  \vfill
+  \begin{flushright}
+    \color{gray!45}\rule{0.25\textwidth}{0.3pt}
+  \end{flushright}
+  \clearpage
+}
+
+% PDF Bookmarks & Hyperlinks
+\usepackage[
+  bookmarks=true,
+  bookmarksnumbered=true,
+  bookmarksopen=true,
+  bookmarksopenlevel=1,
+  bookmarksdepth=3,
+  unicode=true,
+  colorlinks=true,
+  linkcolor=black,
+  urlcolor=blue,
+  pdftitle={梁灿彬《电磁学》（第三版）做题本},
+  pdfauthor={梁灿彬}
+]{hyperref}
+\usepackage{bookmark}

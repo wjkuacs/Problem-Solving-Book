@@ -1,0 +1,38 @@
+% fig_ex_3_1.tex - Chapter 3 Example 1 (图3-17)
+\begin{tikzpicture}[scale=1.0]
+  \def\R{1.25}
+  \def\r{1.85}
+
+  % Outer dashed Gaussian sphere S
+  \draw[dashed, thick] (0,0) circle (\r);
+  \node[fill=white, inner sep=1.5pt] at (90:\r) {$S$};
+
+  % Inner charged metal sphere
+  \fill[gray!25] (0,0) circle (\R);
+  \draw[thick] (0,0) circle (\R);
+  \fill (0,0) circle (1.5pt);
+
+  % Positive free charges (+) just inside sphere surface
+  \foreach \ang in {10, 40, 70, 100, 130, 160, 190, 220, 250, 280, 310, 340} {
+    \node[font=\scriptsize] at (\ang:{\R-0.18}) {$+$};
+  }
+
+  % Negative bound charges (-) just outside sphere surface
+  \foreach \ang in {0, 45, 90, 135, 180, 225, 270, 315} {
+    \node[font=\scriptsize] at (\ang:{\R+0.16}) {$-$};
+  }
+
+  % Radius R
+  \draw[thin] (0,0) -- (-15:\R) node[midway, below, font=\small] {$R$};
+
+  % Radius r to point A and unit vector e_r
+  \draw[thin] (0,0) -- (35:\r);
+  \node[fill=gray!25, inner sep=1pt, font=\small] at (35:0.75) {$r$};
+  \fill (35:\r) circle (1.8pt) node[above left, font=\small] {$A$};
+  \draw[vec] (35:\r) -- (35:{\r+0.65}) node[above right, font=\small] {$\bm{e}_r$};
+
+  % Point B and inward unit vector e_n
+  \fill[white] (145:\R) circle (2pt);
+  \draw[thick] (145:\R) circle (2pt) node[above left, font=\small] {$B$};
+  \draw[vec] (145:\R) -- (145:{\R-0.75}) node[below left, font=\small] {$\bm{e}_{\mathrm{n}}$};
+\end{tikzpicture}

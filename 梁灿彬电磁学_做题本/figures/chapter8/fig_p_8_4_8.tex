@@ -1,0 +1,28 @@
+% fig_p_8_4_8.tex - Problem 8.4.8
+\begin{tikzpicture}[scale=1.0]
+  \coordinate (D) at (0, 0);
+  \coordinate (B) at (5.2, 0);
+
+  % Series R, A, L, C
+  \draw[thick] (D) -- (2.0, 0);
+  \draw[thick, inductor_coil] (2.0, 0) -- (3.3, 0);
+  \draw[thick] (3.3, 0) -- (3.95, 0);
+  \draw[very thick] (3.95, -0.25) -- (3.95, 0.25);
+  \draw[very thick] (4.15, -0.25) -- (4.15, 0.25);
+  \draw[thick] (4.15, 0) -- (B);
+
+  \node[resistor_box, thick] (R1) at (0.85, 0) {};
+  \node[above=2pt] at (R1.north) {$R$};
+  \node[dot_node, label=above:$A$] at (1.55, 0) {};
+  \node[above=5pt] at (2.65, 0) {$L$};
+  \node[above=6pt] at (4.05, 0) {$C$};
+
+  % Terminal circles
+  \filldraw[fill=white, draw=black, thick] (D) circle (1.8pt) node[left=3pt] {$D$};
+  \filldraw[fill=white, draw=black, thick] (B) circle (1.8pt) node[right=3pt] {$B$};
+
+  % Arrows i, uL, uC
+  \draw[->, >=Latex, thin] (0.5, -0.35) -- (1.2, -0.35) node[midway, below] {$i$};
+  \draw[->, >=Latex, thin] (2.3, -0.35) -- (3.0, -0.35) node[midway, below] {$u_L$};
+  \draw[->, >=Latex, thin] (3.7, -0.35) -- (4.4, -0.35) node[midway, below] {$u_C$};
+\end{tikzpicture}

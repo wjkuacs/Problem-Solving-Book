@@ -1,0 +1,41 @@
+% Figure 5.2.4: 3D bent wire with 3/4 circular arc in yz-plane
+\begin{tikzpicture}[
+  x={(-0.65cm,-0.55cm)},
+  y={(1cm,0cm)},
+  z={(0cm,1cm)},
+  scale=1.0
+]
+  \def\R{1.0}
+  \def\Xlen{2.1}
+
+  % Back plane (yz-plane) outline
+  \draw[thin] (0,-1.5,0) -- (0,-1.5,1.8) -- (0,1.6,1.8) -- (0,1.6,-1.4) -- (0,0,-1.4);
+
+  % Horizontal flap (xy-plane, y<=0)
+  \draw[thin] (0,-1.5,0) -- (\Xlen,-1.5,0) -- (\Xlen,0,0) -- (0,0,0);
+
+  % Vertical flap (xz-plane, z<=0)
+  \draw[thin] (0,0,0) -- (\Xlen,0,0) -- (\Xlen,0,-1.4) -- (0,0,-1.4);
+
+  % Coordinate axes
+  \draw[axis] (0,0,0) -- (2.5,0,0) node[below left] {$x$};
+  \draw[axis] (0,-1.7,0) -- (0,2.2,0) node[right] {$y$};
+  \draw[axis] (0,0,-1.4) -- (0,0,2.3) node[right] {$z$};
+
+  % Wire path: from +x along y=-R, z=0 to (0,-R,0), 3/4 circle in yz-plane, then along y=0, z=-R to +x
+  \draw[very thick, postaction={decorate}, decoration={markings,
+    mark=at position 0.14 with {\arrow{Latex}},
+    mark=at position 0.45 with {\arrow{Latex}},
+    mark=at position 0.85 with {\arrow{Latex}}
+  }] (\Xlen, -\R, 0) -- (0, -\R, 0)
+     plot[domain=180:-90, samples=60] (0, {\R*cos(\x)}, {\R*sin(\x)})
+     -- (\Xlen, 0, -\R);
+
+  % Origin O and radius R
+  \node[dot_node, label={below right=-1pt:$O$}] at (0,0,0) {};
+  \draw[->, >=Latex] (0,0,0) -- (0, {\R*cos(135)}, {\R*sin(135)}) node[midway, above right=-2pt] {$R$};
+
+  % Current labels
+  \node[below right=-1pt] at (1.1, -\R, 0) {$I$};
+  \node[above left=-1pt] at (1.3, 0, -\R) {$I$};
+\end{tikzpicture}

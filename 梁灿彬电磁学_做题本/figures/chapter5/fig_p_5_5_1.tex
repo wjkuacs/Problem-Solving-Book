@@ -1,0 +1,18 @@
+% Figure 5.5.1: Semicircular trajectory of a negative charge in a magnetic field
+\begin{tikzpicture}[scale=1.0]
+  \def\R{1.35}
+
+  % Horizontal baseline
+  \draw[thick] (-0.2, 0) -- (2*\R+0.55, 0);
+
+  % Semicircular trajectory from M to N
+  \draw[thick] (0, 0) arc[start angle=180, end angle=0, radius=\R];
+
+  % Initial velocity v_0
+  \draw[->, >=Latex, thick] (0, 0.16) -- (0, 1.35) node[above] {$\bm{v}_0$};
+
+  % Negative charge at M
+  \node[circle, draw=black, thick, fill=white, inner sep=0.5pt, minimum size=10pt] (q) at (0,0) {$-$};
+  \node[below=2pt] at (q.south) {$M$};
+  \node[below=2pt] at (2*\R, 0) {$N$};
+\end{tikzpicture}

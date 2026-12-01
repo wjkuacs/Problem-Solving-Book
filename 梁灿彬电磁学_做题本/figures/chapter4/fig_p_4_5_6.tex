@@ -1,0 +1,15 @@
+% fig_p_4_5_6.tex
+\begin{circuitikz}[european, scale=0.95, transform shape]
+  \draw (0,1.1) node[ocirc, label=above:$A$] {} -- (0.7,1.1);
+  \draw (0.7,0) -- (0.7,2.2);
+  \draw (4.3,0) -- (4.3,2.2);
+  \draw (0.7,2.2) to[R, l=$R$] (2.5,2.2) to[R, l=$2R$] (4.3,2.2);
+  \draw (0.7,0) to[R, l=$2R$] (2.5,0) to[R, l=$R$] (4.3,0);
+  \draw (2.5,2.2) to[R, l=$R$] (2.5,0);
+  \draw (4.3,1.1) -- (5.0,1.1) node[ocirc, label=above:$B$] {};
+
+  \node[dot_node] at (0.7,1.1) {};
+  \node[dot_node] at (2.5,2.2) {};
+  \node[dot_node] at (2.5,0) {};
+  \node[dot_node] at (4.3,1.1) {};
+\end{circuitikz}

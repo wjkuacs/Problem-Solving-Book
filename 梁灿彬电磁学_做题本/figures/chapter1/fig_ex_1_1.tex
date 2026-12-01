@@ -1,0 +1,48 @@
+% 图1-6 点电荷 Q_1 及 Q_2 在 P 点激发的电场强度
+\begin{tikzpicture}[scale=1.15]
+  % Axes
+  \draw[axis] (-0.3, 0) -- (3.2, 0) node[right] {$x$};
+  \draw[axis] (0, -2.5) -- (0, 0.8) node[above] {$y$};
+
+  % Coordinates: O=(0,0), Q2=(sqrt(3),0), P=(sqrt(3),-1)
+  \coordinate (O) at (0,0);
+  \coordinate (Q2) at (1.732, 0);
+  \coordinate (P) at (1.732, -1);
+
+  % Charges
+  \node[dot_node] at (O) {};
+  \node[above left] at (O) {$O$};
+  \node[above right] at (O) {$Q_1$};
+
+  \node[dot_node] at (Q2) {};
+  \node[above] at (Q2) {$\sqrt{3}$};
+  \node[below right] at (Q2) {$Q_2$};
+
+  \node[dot_node] at (P) {};
+  \node[above right] at (P) {$P$};
+
+  % Dashed lines to P
+  \draw[dashed_line] (0, -1) node[left, black] {$-1$} -- (P);
+  \draw[dashed_line] (Q2) -- (P);
+
+  % Line OP and angle 30 deg
+  \draw (O) -- (P);
+  \draw (0.36, 0) arc[start angle=0, end angle=-30, radius=0.36];
+  \node[right] at (0.35, -0.10) {\small $30^\circ$};
+
+  % Unit vectors e_r1 and e_r2
+  \draw[vec] (P) -- ($(P) + (-30:0.75)$) node[below right=-1pt] {$\bm{e}_{r1}$};
+  \draw[vec] (P) -- ($(P) + (0, -0.65)$) node[right] {$\bm{e}_{r2}$};
+
+  % Electric field vectors E_1, E_2, E
+  \coordinate (E1tip) at ($(P) + (150:0.95)$);
+  \coordinate (E2tip) at ($(P) + (0, -1.55)$);
+  \coordinate (Etip)  at ($(E1tip) + (0, -1.55)$);
+
+  \draw[efield] (P) -- (E1tip) node[above right=-1pt] {$\bm{E}_1$};
+  \draw[efield] (P) -- (E2tip) node[right] {$\bm{E}_2$};
+  \draw[efield] (P) -- (Etip) node[below left] {$\bm{E}$};
+
+  % Parallelogram dashed lines
+  \draw[dashed_line] (E1tip) -- (Etip) -- (E2tip);
+\end{tikzpicture}

@@ -1,0 +1,12 @@
+% 习题2.3.5图
+\begin{circuitikz}[scale=0.95, transform shape]
+  \draw (0, 2.0) node[left] {$A$} to[C, l_=$3$, o-*] (1.8, 2.0)
+        to[C, l_=$3$, *-*] (3.6, 2.0) node[above=2pt] {$D$}
+        to[C, l_=$3$] (5.4, 2.0)
+        to[C, l=$3$] (5.4, 0)
+        to[C, l_=$3$] (3.6, 0) node[below=2pt] {$E$}
+        to[C, l_=$3$, *-*] (1.8, 0)
+        to[C, l_=$3$, *-o] (0, 0) node[left] {$B$};
+  \draw (1.8, 2.0) to[C, l=$2$] (1.8, 0);
+  \draw (3.6, 2.0) to[C, l=$2$] (3.6, 0);
+\end{circuitikz}

@@ -1,0 +1,13 @@
+% 习题2.2.1图
+\begin{tikzpicture}[scale=0.95]
+  % 导体球壳 (内外半径 R1, R2)
+  \draw[thick, fill=gray!25, even odd rule] (0, 0) circle (1.35) (0, 0) circle (1.18);
+
+  % 球心电荷 q
+  \node[dot_node] (Q) at (0, 0) {};
+  \node[left=2pt of Q] {$q$};
+
+  % 半径 R1, R2 箭头
+  \draw[vec] (0, 0) -- (1.18, 0) node[midway, below=2pt] {$R_1$};
+  \draw[vec] (0, 0) -- (34:1.35) node[midway, above left=-1pt] {$R_2$};
+\end{tikzpicture}

@@ -1,0 +1,23 @@
+% 习题7.1.6图
+\begin{tikzpicture}[scale=1.0]
+  % Left medium (mu_1)
+  \fill[gray!18] (-1.5, -1.6) rectangle (0, 1.6);
+  \node at (-0.85, -0.45) {$\mu_1$};
+
+  % Current-carrying slab (thickness b, permeability mu)
+  \fill[gray!45] (0, -1.6) rectangle (0.9, 1.6);
+  \draw[thick] (0, -1.6) -- (0, 1.6);
+  \draw[thick] (0.9, -1.6) -- (0.9, 1.6);
+
+  % Upward current density J_0
+  \draw[current] (0.45, 0.35) -- (0.45, 1.15) node[above] {$\bm{J}_0$};
+  \node at (0.45, -0.45) {$\mu$};
+
+  % Right medium (mu_2)
+  \node at (1.75, -0.45) {$\mu_2$};
+
+  % Thickness b dimension at bottom
+  \draw[->, >=Latex, thin] (-0.65, -1.2) -- (0, -1.2);
+  \draw[->, >=Latex, thin] (1.55, -1.2) -- (0.9, -1.2);
+  \node at (0.45, -1.2) {$b$};
+\end{tikzpicture}

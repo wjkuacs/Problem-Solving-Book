@@ -1,0 +1,33 @@
+% 习题7.5.3图
+\begin{tikzpicture}[scale=1.0]
+  % 3-branch iron core with air gap of width l on top branch (3)
+  % Outer frame with gap on top
+  \draw[thick] (0, 0) -- (0, 2.4) -- (2.7, 2.4) -- (2.7, 1.95)
+    -- (0.45, 1.95) -- (0.45, 1.35) -- (3.95, 1.35) -- (3.95, 1.95)
+    -- (2.82, 1.95) -- (2.82, 2.4) -- (4.4, 2.4) -- (4.4, 0) -- cycle;
+
+  % Lower window (between branch 1 and branch 2)
+  \draw[thick] (0.45, 0.45) rectangle (3.95, 0.95);
+
+  % Branch labels 1, 2, 3
+  \node at (0.65, 0.22) {$1$};
+  \node at (0.65, 1.15) {$2$};
+  \node at (0.65, 2.18) {$3$};
+
+  % Air gap width l dimension
+  \draw[dashed_line] (2.7, 2.45) -- (2.7, 2.8);
+  \draw[dashed_line] (2.82, 2.45) -- (2.82, 2.8);
+  \draw[->, >=Latex, thin] (2.25, 2.7) -- (2.7, 2.7);
+  \draw[->, >=Latex, thin] (3.27, 2.7) -- (2.82, 2.7);
+  \node[above] at (2.76, 2.72) {$l$};
+
+  % Coil windings on bottom branch (1)
+  \draw[thick] (0.85, -0.35) -- (0.85, 0.45);
+  \draw[thick] (3.65, 0.45) -- (3.65, -0.35);
+  \draw[current] (3.85, -0.35) -- (3.85, -0.05) node[midway, right] {$I$};
+
+  \foreach \x in {0.85, 1.05, ..., 3.45} {
+    \draw[thick] (\x, 0.45) .. controls (\x+0.05, 0.55) and (\x+0.15, 0.55) .. (\x+0.15, 0.45)
+      -- (\x+0.1, 0) .. controls (\x+0.1, -0.1) and (\x, -0.1) .. (\x, 0);
+  }
+\end{tikzpicture}

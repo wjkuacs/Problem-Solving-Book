@@ -1,0 +1,15 @@
+% fig_p_6_3_1: 习题6.3.1图
+\begin{tikzpicture}[scale=0.9]
+  % Magnetic field (out of page)
+  \foreach \x in {0,0.8,...,3.2} {
+    \foreach \y in {0,0.8,...,3.2} {
+      \fill[teal!70!black] (\x,\y) circle (1.3pt);
+    }
+  }
+  % Curved conductor PQ (arc)
+  \draw[very thick] (0.95,0.65) arc (-125:25:1.25);
+  \node[below left] at (0.95,0.65) {$P$};
+  \node[below left] at (2.78,2.2) {$Q$};
+  % Rotation arrow omega
+  \draw[->, >=Latex] (3.15,1.85) arc (20:52:1.55) node[midway, right=2pt] {$\omega$};
+\end{tikzpicture}

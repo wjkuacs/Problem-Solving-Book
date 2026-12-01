@@ -1,0 +1,21 @@
+% 习题1.3.1图
+\begin{tikzpicture}[scale=1.0]
+  % Top and bottom plates
+  \draw[thick, fill=gray!15] (0, 0.7) rectangle (4.5, 0.9);
+  \draw[thick, fill=gray!15] (0, -0.9) rectangle (4.5, -0.7);
+
+  % Length 50 cm dimension
+  \draw (0, 0.95) -- (0, 1.45);
+  \draw (4.5, 0.95) -- (4.5, 1.45);
+  \draw[<->, >=Latex, thin] (0, 1.25) -- (4.5, 1.25) node[midway, above] {\SI{50}{cm}};
+
+  % Separation 1 cm dimension
+  \draw[<->, >=Latex, thin] (4.3, -0.7) -- (4.3, 0.7) node[midway, right] {\SI{1}{cm}};
+
+  % Electric field E (upward)
+  \draw[efield] (2.25, -0.6) -- (2.25, 0.6) node[midway, right] {$\bm{E}$};
+
+  % Electron at P with v_0
+  \node[dot_node, label=left:$P$] (P) at (0, 0) {};
+  \draw[vec] (P) -- (1.0, 0) node[right] {$\bm{v}_0$};
+\end{tikzpicture}

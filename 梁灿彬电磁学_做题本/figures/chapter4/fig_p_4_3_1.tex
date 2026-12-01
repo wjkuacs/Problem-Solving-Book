@@ -1,0 +1,33 @@
+% fig_p_4_3_1.tex
+\begin{tikzpicture}[scale=1.0]
+  % Front inner and outer half-arches
+  \draw[thick] (-0.9,0) arc (180:0:0.9 and 1.75);
+  \draw[thick] (-0.45,0) arc (180:0:0.45 and 1.15);
+
+  % Bottom horizontal edges of front cross-section
+  \draw[thick] (-0.9,0) -- (-0.45,0);
+  \draw[thick] (0.45,0) -- (0.9,0);
+
+  % 3D extrusion along (4.2, 0.35)
+  \draw[thick] (0,1.75) -- (4.2,2.1);
+  \draw[thick] (0.9,0) -- (5.1,0.35);
+  \draw[thick] (0.45,0) -- (4.65,0.35);
+  \draw[thick] (-0.45,0) -- (3.75,0.35);
+
+  % Back arch (visible outer part)
+  \draw[thick] (4.2,2.1) arc (90:0:0.9 and 1.75);
+
+  % Radius arrows R1 and R2 from center (0,0)
+  \draw[->] (0,0) -- (-0.43,0.35);
+  \node[left] at (-0.92,0.3) {$R_1$};
+  \draw[->] (0,0) -- (0,1.75) node[pos=0.72, left=-1pt] {$R_2$};
+
+  % Current arrow I along front arch
+  \draw[->] (0.35,1.35) arc (65:15:0.55 and 1.15);
+  \node at (0.76,1.24) {$I$};
+
+  % Length l dimension
+  \draw[thin] (0,1.75) -- (0,2.45);
+  \draw[thin] (4.2,2.1) -- (4.2,2.45);
+  \draw[<->] (0,2.32) -- (4.2,2.32) node[midway, fill=white, inner sep=2pt] {$l$};
+\end{tikzpicture}

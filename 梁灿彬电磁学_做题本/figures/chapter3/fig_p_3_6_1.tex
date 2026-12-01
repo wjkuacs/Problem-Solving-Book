@@ -1,0 +1,33 @@
+% fig_p_3_6_1.tex - Problem 3.6.1
+\begin{tikzpicture}[scale=1.0]
+  \def\Ra{0.85}
+  \def\Rb{1.30}
+  \def\Rc{1.70}
+
+  % Outer dielectric (R2 to R3, epsilon_r1)
+  \fill[gray!20] (0,0) circle (\Rc);
+  \draw[thick] (0,0) circle (\Rc);
+
+  % Inner dielectric (R1 to R2, epsilon_r2)
+  \fill[gray!50] (0,0) circle (\Rb);
+  \draw[thick] (0,0) circle (\Rb);
+
+  % Inner conductor (0 to R1)
+  \fill[gray!85!black] (0,0) circle (\Ra);
+  \draw[thick] (0,0) circle (\Ra);
+
+  % Labels epsilon_r1 and epsilon_r2
+  \node[font=\small] at (90:{(\Rb+\Rc)/2}) {$\varepsilon_{\mathrm{r1}}$};
+  \node[font=\small, fill=gray!50, inner sep=0.5pt] at (90:{(\Ra+\Rb)/2}) {$\varepsilon_{\mathrm{r2}}$};
+
+  % Dashed vertical projection lines for R1, R2, R3
+  \draw[dashed, thin] (0,0) -- (0, -2.95);
+  \draw[dashed, thin] (\Ra, 0) -- (\Ra, -2.15);
+  \draw[dashed, thin] (\Rb, 0) -- (\Rb, -2.55);
+  \draw[dashed, thin] (\Rc, 0) -- (\Rc, -2.95);
+
+  % Dimension arrows
+  \draw[<->, >=Latex, thin] (0, -2.05) -- (\Ra, -2.05) node[midway, fill=white, inner sep=1.5pt, font=\small] {$R_1$};
+  \draw[<->, >=Latex, thin] (0, -2.45) -- (\Rb, -2.45) node[midway, fill=white, inner sep=1.5pt, font=\small] {$R_2$};
+  \draw[<->, >=Latex, thin] (0, -2.85) -- (\Rc, -2.85) node[midway, fill=white, inner sep=1.5pt, font=\small] {$R_3$};
+\end{tikzpicture}

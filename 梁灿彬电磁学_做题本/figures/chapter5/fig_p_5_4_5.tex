@@ -1,0 +1,32 @@
+% Figure 5.4.5: Cylindrical conductor with off-center cylindrical cavity
+\begin{tikzpicture}[scale=1.0]
+  \def\a{1.55}
+  \def\b{0.72}
+  \def\c{0.58}
+  \coordinate (O) at (0,0);
+  \coordinate (Op) at (\c,0);
+
+  % Outer black circle and inner white cavity
+  \fill[black] (O) circle (\a);
+  \fill[white] (Op) circle (\b);
+
+  % Centers O and O'
+  \node[dot_node, label={below:$O$}] at (O) {};
+  \node[dot_node, label={below:$O'$}] at (Op) {};
+
+  % Distance c between O and O'
+  \draw[->, >=Latex] (O) -- (Op) node[midway, above] {$c$};
+
+  % Radius b of cavity
+  \draw[->, >=Latex] (Op) -- ($(Op)+(42:\b)$) node[midway, above left=-2pt] {$b$};
+
+  % Radius a (black inside cavity, white in shaded region)
+  \begin{scope}
+    \clip (Op) circle (\b);
+    \draw[->, >=Latex] (O) -- (118:\a);
+  \end{scope}
+  \begin{scope}[even odd rule]
+    \clip (O) circle (\a) (Op) circle (\b);
+    \draw[->, >=Latex, white] (O) -- (118:\a) node[pos=0.65, left=1pt, white] {$a$};
+  \end{scope}
+\end{tikzpicture}

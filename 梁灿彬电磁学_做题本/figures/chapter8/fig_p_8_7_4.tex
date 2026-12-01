@@ -1,0 +1,35 @@
+% fig_p_8_7_4.tex - Problem 8.7.4
+\begin{tikzpicture}[scale=1.0]
+  % Open terminals & primary N1
+  \coordinate (T1) at (-0.15, 2.6);
+  \coordinate (T2) at (-0.15, 0);
+  \draw[thick] (T1) -- (1.05, 2.6) -- (1.05, 1.9);
+  \draw[thick, inductor_coil] (1.05, 1.9) -- (1.05, 0.7);
+  \draw[thick] (1.05, 0.7) -- (1.05, 0) -- (T2);
+  \node[left=4pt] at (1.05, 1.3) {$N_1$};
+
+  % Iron core
+  \draw[very thick] (1.35, 0.1) -- (1.35, 2.5);
+
+  % Upper secondary N2a -> Za
+  \draw[thick] (1.65, 2.45) -- (1.65, 2.65) -- (3.25, 2.65) -- (3.25, 1.45) -- (1.65, 1.45) -- (1.65, 1.65);
+  \draw[thick, inductor_coil] (1.65, 2.45) -- (1.65, 1.65);
+  \node[right=5pt, font=\small] at (1.65, 2.05) {$N_{2\mathrm{a}}$};
+  \node[resistor_box, rotate=90, fill=gray!35, thick] (Za) at (3.25, 2.05) {};
+  \node[right=4pt] at (Za.south) {$Z_{\mathrm{a}}$};
+
+  % Lower secondary N2b -> Zb
+  \draw[thick] (1.65, 0.95) -- (1.65, 1.15) -- (3.25, 1.15) -- (3.25, -0.05) -- (1.65, -0.05) -- (1.65, 0.15);
+  \draw[thick, inductor_coil] (1.65, 0.95) -- (1.65, 0.15);
+  \node[right=5pt, font=\small] at (1.65, 0.55) {$N_{2\mathrm{b}}$};
+  \node[resistor_box, rotate=90, fill=gray!35, thick] (Zb) at (3.25, 0.55) {};
+  \node[right=4pt] at (Zb.south) {$Z_{\mathrm{b}}$};
+
+  % Dashed enclosure box Z'
+  \draw[dashed, thick] (0.15, -0.3) rectangle (4.05, 2.9);
+  \node[above=2pt] at (2.1, 2.9) {$Z'$};
+
+  % Terminal circles
+  \filldraw[fill=white, draw=black, thick] (T1) circle (1.8pt);
+  \filldraw[fill=white, draw=black, thick] (T2) circle (1.8pt);
+\end{tikzpicture}

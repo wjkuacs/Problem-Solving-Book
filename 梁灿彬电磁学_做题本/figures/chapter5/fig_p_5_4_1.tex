@@ -1,0 +1,26 @@
+% Figure 5.4.1: Three concentric circles with radii R1, R2, R3
+\begin{tikzpicture}[scale=1.0]
+  \def\Ra{0.85}
+  \def\Rb{1.25}
+  \def\Rc{1.55}
+  \coordinate (O) at (0,0);
+
+  % Concentric circles
+  \draw[very thick] (O) circle (\Ra);
+  \draw[very thick] (O) circle (\Rb);
+  \draw[very thick] (O) circle (\Rc);
+
+  % Center O
+  \node[dot_node, label={left:$O$}] at (O) {};
+
+  % Radius R1
+  \draw[->, >=Latex] (O) -- (38:\Ra) node[midway, above left=-2pt] {$R_1$};
+
+  % Radius R2 (breaking inner circle)
+  \draw[->, >=Latex] (O) -- (0:\Rb);
+  \node[fill=white, inner sep=1.5pt] at (0.58, 0) {$R_2$};
+
+  % Radius R3 (breaking inner and middle circles)
+  \draw[->, >=Latex] (O) -- (-62:\Rc);
+  \node[fill=white, inner sep=1.5pt] at (-62:0.65) {$R_3$};
+\end{tikzpicture}

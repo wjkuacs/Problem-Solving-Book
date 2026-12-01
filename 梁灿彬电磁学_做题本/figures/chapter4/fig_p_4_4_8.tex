@@ -1,0 +1,27 @@
+% fig_p_4_4_8.tex
+\begin{circuitikz}[european, scale=0.95, transform shape]
+  % Left parallel block: RA on top, S1 + RB on bottom
+  \draw (0,1.6) -- (0.3,1.6);
+  \draw (0.3,2.2) to[R, l=$R_{\mathrm{A}}$] (2.7,2.2);
+  \draw (0.3,1.1) -- (0.6,1.1) -- (1.25,0.9);
+  \draw (1.3,1.1) node[ocirc] {} to[R, l=$R_{\mathrm{B}}$] (2.7,1.1);
+  \node[below] at (0.95,0.9) {$\mathrm{S}_1$};
+  \draw (0.3,1.1) -- (0.3,2.2);
+  \draw (2.7,1.1) -- (2.7,2.2);
+  \node[dot_node] at (0.3,1.6) {};
+  \node[dot_node] at (2.7,1.6) {};
+
+  % Right parallel block: R on top, S2 on bottom
+  \draw (2.7,1.6) -- (3.1,1.6);
+  \draw (3.1,1.95) to[R, l=$R$] (4.9,1.95);
+  \draw (3.1,1.1) -- (3.5,1.1);
+  \draw (3.65,0.9) -- (4.35,1.1) node[ocirc] {} -- (4.9,1.1);
+  \node[below] at (4.0,0.9) {$\mathrm{S}_2$};
+  \draw (3.1,1.1) -- (3.1,1.95);
+  \draw (4.9,1.1) -- (4.9,1.95);
+  \node[dot_node] at (3.1,1.6) {};
+  \node[dot_node] at (4.9,1.6) {};
+
+  % Bottom rail: cell and R0
+  \draw (0,1.6) -- (0,0) to[battery1] (2.2,0) to[R, l_=$R_0$] (4.9,0) -- (4.9,1.6);
+\end{circuitikz}

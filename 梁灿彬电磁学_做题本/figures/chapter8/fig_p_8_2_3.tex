@@ -1,0 +1,39 @@
+% fig_p_8_2_3.tex - Problem 8.2.3
+\begin{tikzpicture}[scale=1.0]
+  % Open terminals on left
+  \coordinate (T1) at (0, 2.0);
+  \coordinate (T2) at (0, 0.4);
+
+  % Top rail with Ammeter A
+  \draw[thick] (T1) -- (0, 2.8) -- (2.5, 2.8) -- (2.5, 2.4);
+  \filldraw[fill=white, draw=black, thick] (1.35, 2.8) circle (0.3);
+  \node at (1.35, 2.8) {A};
+
+  % Bottom rail
+  \draw[thick] (T2) -- (0, -0.4) -- (2.5, -0.4) -- (2.5, 0);
+
+  % Parallel branches: L and Voltmeter V
+  \draw[thick] (1.9, 2.4) -- (3.1, 2.4);
+  \draw[thick] (1.9, 0) -- (3.1, 0);
+
+  % Left branch: L
+  \draw[thick] (1.9, 2.4) -- (1.9, 1.75);
+  \draw[thick, inductor_coil] (1.9, 1.75) -- (1.9, 0.65);
+  \draw[thick] (1.9, 0.65) -- (1.9, 0);
+  \node[left=6pt] at (1.9, 1.2) {$L$};
+
+  % Right branch: Voltmeter V
+  \draw[thick] (3.1, 2.4) -- (3.1, 0);
+  \filldraw[fill=white, draw=black, thick] (3.1, 1.2) circle (0.3);
+  \node at (3.1, 1.2) {V};
+
+  % Dots & terminals
+  \node[dot_node] at (2.5, 2.4) {};
+  \node[dot_node] at (2.5, 0) {};
+  \filldraw[fill=white, draw=black, thick] (T1) circle (1.8pt);
+  \filldraw[fill=white, draw=black, thick] (T2) circle (1.8pt);
+
+  % Arrows u and i
+  \draw[->, >=Latex, thin] (0, 1.75) -- (0, 0.65) node[midway, right] {$u$};
+  \draw[->, >=Latex, thin] (0.15, 3.05) -- (0.85, 3.05) node[midway, above] {$i$};
+\end{tikzpicture}

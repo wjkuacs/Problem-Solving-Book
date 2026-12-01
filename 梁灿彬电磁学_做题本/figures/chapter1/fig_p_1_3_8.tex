@@ -1,0 +1,18 @@
+% 习题1.3.8图 (仅(a)图)
+\begin{tikzpicture}[scale=1.0]
+  % Semicircle + two semi-infinite straight lines
+  \draw[very thick] (3.2, 1.0) -- (0, 1.0) arc[start angle=90, end angle=270, radius=1.0] -- (3.2, -1.0);
+
+  % Labels A, B, O, infinity
+  \node[above] at (0, 1.05) {$A$};
+  \node[below] at (0, -1.05) {$B$};
+  \draw[dashed, thick] (0, 1.0) -- (0, -1.0);
+
+  \node[dot_node, label=right:$O$] (O) at (0, 0) {};
+
+  % Radius R
+  \draw[vec] (O) -- (140:1.0) node[midway, below left=-1pt] {$R$};
+
+  \node[right] at (3.25, 1.0) {$\infty$};
+  \node[right] at (3.25, -1.0) {$\infty$};
+\end{tikzpicture}

@@ -1,0 +1,27 @@
+% fig_p_6_6_2: 习题6.6.2图
+\begin{tikzpicture}[scale=0.9]
+  % Cylinder ends and axis
+  \draw[thick] (0,0) ellipse (0.3 and 0.72);
+  \draw[thick] (0,0) ellipse (0.2 and 0.52);
+  \draw[thick] (4.0,-0.72) arc (-90:90:0.3 and 0.72);
+  \draw[dash dot, thin] (-0.45,0) -- (4.45,0);
+  % Inner and outer walls
+  \draw[thick] (0,0.72) -- (4.0,0.72);
+  \draw[thick] (0,-0.72) -- (4.0,-0.72);
+  \draw[dashed, thick] (0,0.52) -- (4.0,0.52);
+  \draw[dashed, thick] (0,-0.52) -- (4.0,-0.52);
+  % Coil windings
+  \foreach \x in {0.25,0.55,...,3.85} {
+    \draw[thick] (\x,0.72) arc (90:-90:0.15 and 0.72);
+  }
+  % Dimension l
+  \draw[thin] (0.25,0.72) -- (0.25,1.25);
+  \draw[thin] (3.85,0.72) -- (3.85,1.25);
+  \draw[<->, >=Latex] (0.25,1.1) -- (3.85,1.1) node[midway, fill=white, inner sep=1.5pt] {$l$};
+  % Radii R1 and R2 on right
+  \draw[thin] (4.0,0.52) -- (4.65,0.52);
+  \draw[thin] (4.0,-0.52) -- (4.65,-0.52);
+  \draw[thin] (4.0,-0.72) -- (4.65,-0.72);
+  \draw[<->, >=Latex] (4.5,0) -- (4.5,0.52) node[midway, right=1pt, font=\small] {$R_1$};
+  \draw[<->, >=Latex] (4.5,0) -- (4.5,-0.72) node[midway, right=1pt, font=\small] {$R_2$};
+\end{tikzpicture}

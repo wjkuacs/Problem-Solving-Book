@@ -1,0 +1,27 @@
+% fig_ex_6_2: 图6-12 例2用图
+\begin{tikzpicture}[scale=0.95]
+  % Magnetic field B at top
+  \draw[bfield] (-1.2,2.55) -- (1.2,2.55) node[right] {$\bm{B}$};
+  % Vertical rotation axis
+  \draw[thin] (0,2.2) -- (0,-2.7);
+  % Rhombus
+  \draw[thick] (0,2.0) -- (1.25,0) -- (0,-2.0) -- (-1.25,0) -- cycle;
+  % Horizontal diagonal
+  \draw[thin] (-1.25,0) -- (1.25,0);
+  % Labels P, M, Q
+  \node[above] at (0,2.0) {$P$};
+  \node[right] at (1.25,0) {$M$};
+  \fill (0.72,0.85) circle (1.5pt) node[right=2pt] {$Q$};
+  % Current arrow I
+  \draw[current] (0.42,1.72) -- (0.85,1.03) node[midway, above right=-1pt] {$I$};
+  % x and x_M
+  \draw[thin] (0,1.05) -- (0.59,1.05);
+  \node[below, font=\small] at (0.3,1.05) {$x$};
+  \node[below, font=\small] at (0.62,0) {$x_M$};
+  % Angle alpha
+  \draw (0.85,0) arc (180:122:0.4);
+  \node[font=\small] at (0.78,0.22) {$\alpha$};
+  % Rotation arrow omega
+  \draw[->, >=Latex] (-0.42,-2.28) arc (145:405:0.45 and 0.16);
+  \node[right] at (0.45,-2.35) {$\omega$};
+\end{tikzpicture}

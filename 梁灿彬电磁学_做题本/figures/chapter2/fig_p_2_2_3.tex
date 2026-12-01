@@ -1,0 +1,15 @@
+% 习题2.2.3图
+\begin{tikzpicture}[scale=0.95]
+  % 内金属球 A
+  \draw[thick, fill=gray!25] (0, 0) circle (0.64);
+  \node at (0, 0) {$A$};
+
+  % 外同心金属球壳 B
+  \draw[thick, fill=gray!25, even odd rule] (0, 0) circle (1.35) (0, 0) circle (1.23);
+  \node at (-40:1.55) {$B$};
+
+  % 表面标注 S1, S2, S3
+  \node at (25:0.86) {$S_1$};
+  \node at (50:1.02) {$S_2$};
+  \node at (42:1.55) {$S_3$};
+\end{tikzpicture}

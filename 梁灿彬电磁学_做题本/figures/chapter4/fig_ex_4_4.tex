@@ -1,0 +1,43 @@
+% fig_ex_4_4.tex
+\begin{circuitikz}[european, scale=0.9, transform shape]
+  \coordinate (A) at (0,1.4);
+  \coordinate (M) at (2.8,2.8);
+  \coordinate (N) at (2.8,0);
+  \coordinate (B) at (5.6,1.4);
+
+  % Left and right vertical rails
+  \draw (0,0) -- (0,2.8);
+  \draw (5.6,0) -- (5.6,2.8);
+
+  % Resistors
+  \draw (0,2.8) to[R, l_=$R_1$] (M);
+  \draw (M) to[R, l_=$R_3$] (5.6,2.8);
+  \draw (0,0) to[R, l=$R_2$] (N);
+  \draw (N) to[R, l=$R_4$] (5.6,0);
+  \draw (M) to[R, l_=$R_5$] (N);
+
+  % Nodes
+  \node[dot_node, label=above left:$A$] at (A) {};
+  \node[dot_node, label=above right:$B$] at (B) {};
+  \node[dot_node] at (M) {};
+  \node[dot_node] at (N) {};
+
+  % External source U
+  \draw (A) -- (-0.4,1.4) -- (-0.4,-1.8) to[battery1, l_=$U$] (6.0,-1.8) -- (6.0,1.4) -- (B);
+
+  % Current arrows
+  \draw[->] (-0.7,-0.2) -- (-0.7,0.6) node[midway, left] {$I$};
+  \draw[->] (1.05,3.25) -- (1.75,3.25) node[midway, above] {$I_1$};
+  \draw[->] (3.85,3.25) -- (4.55,3.25) node[midway, above] {$I_3$};
+  \draw[->] (1.05,-0.45) -- (1.75,-0.45) node[midway, below] {$I_2$};
+  \draw[->] (3.85,-0.45) -- (4.55,-0.45) node[midway, below] {$I_4$};
+  \draw[->] (3.22,1.75) -- (3.22,1.05) node[midway, right] {$I_5$};
+
+  % Loop arrows I, II, III (clockwise)
+  \draw[->] (1.25,1.72) arc (120:-150:0.4);
+  \node at (1.25,1.34) {$\mathrm{I}$};
+  \draw[->] (4.35,1.72) arc (120:-150:0.4);
+  \node at (4.35,1.34) {$\mathrm{II}$};
+  \draw[->] (2.58,-0.8) arc (150:-120:0.4);
+  \node at (2.82,-1.12) {$\mathrm{III}$};
+\end{circuitikz}

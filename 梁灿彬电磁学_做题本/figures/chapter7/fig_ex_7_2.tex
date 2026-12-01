@@ -1,0 +1,64 @@
+% 图7-30 铁芯开一气隙——磁阻的串联
+\begin{tikzpicture}[scale=1.0]
+  % Left: C-shaped iron core with air gap on right leg
+  \filldraw[fill=gray!35, draw=black, thick]
+    (0, 0) -- (2.2, 0) -- (2.2, 0.95) -- (1.7, 0.95) -- (1.7, 0.5)
+    -- (0.5, 0.5) -- (0.5, 2.1) -- (1.7, 2.1) -- (1.7, 1.55)
+    -- (2.2, 1.55) -- (2.2, 2.6) -- (0, 2.6) -- cycle;
+
+  % Flux lines in core and bulging in air gap
+  \draw[bfield, dashed, rounded corners=4pt]
+    (0.25, 1.3) -- (0.25, 2.35) -- (1.95, 2.35) -- (1.95, 1.55);
+  \draw[bfield, dashed, rounded corners=4pt]
+    (1.95, 0.95) -- (1.95, 0.25) -- (0.25, 0.25) -- (0.25, 1.3);
+  \draw[bfield] (1.0, 2.35) -- (1.25, 2.35);
+  \node[fill=gray!35, inner sep=1pt] at (1.42, 2.35) {$\Phi$};
+
+  % Air gap flux lines (central + curved fringe)
+  \draw[bfield] (1.95, 1.55) -- (1.95, 0.95);
+  \draw[thick] (1.95, 1.55) .. controls (1.6, 1.4) and (1.6, 1.1) .. (1.95, 0.95);
+  \draw[thick] (1.95, 1.55) .. controls (2.3, 1.4) and (2.3, 1.1) .. (1.95, 0.95);
+
+  % Air gap dimension l_2
+  \draw[thin] (2.25, 1.55) -- (2.65, 1.55);
+  \draw[thin] (2.25, 0.95) -- (2.65, 0.95);
+  \draw[->, >=Latex, thin] (2.5, 1.9) -- (2.5, 1.55);
+  \draw[->, >=Latex, thin] (2.5, 0.6) -- (2.5, 0.95);
+  \node[right] at (2.52, 1.25) {$l_2$};
+
+  % Coil windings on left leg
+  \draw[current] (-0.65, 2.1) -- (0.0, 2.1) node[midway, above] {$I$};
+  \draw (-0.75, 2.1) -- (-0.65, 2.1);
+  \draw[fill=white] (-0.78, 2.1) circle (1.5pt);
+  \draw (-0.75, 0.7) -- (0.0, 0.7);
+  \draw[fill=white] (-0.78, 0.7) circle (1.5pt);
+
+  \foreach \y in {1.8, 1.5, 1.2, 0.9} {
+    \draw[thick] (0, \y+0.28) -- (0.5, \y+0.25);
+    \draw[thick] (0.5, \y+0.25) .. controls (0.6, \y+0.15) and (0.6, \y+0.05) .. (0.5, \y);
+    \draw[thick] (0, \y) .. controls (-0.1, \y+0.12) and (-0.1, \y+0.2) .. (0, \y+0.28);
+  }
+  \draw[thick] (0, 2.1) -- (0.5, 2.1);
+  \draw[thick] (0, 0.7) -- (0.5, 0.7);
+
+  % Thick arrow
+  \draw[->, >=Latex, very thick] (2.95, 1.3) -- (3.55, 1.3);
+
+  % Right: equivalent magnetic circuit with R_m1 and R_m2 in series
+  \draw[thick] (3.9, 0.2) -- (3.9, 1.22);
+  \draw[thick] (3.9, 1.38) -- (3.9, 2.4) -- (5.5, 2.4) -- (5.5, 2.05);
+  \draw[thick] (5.5, 1.45) -- (5.5, 1.15);
+  \draw[thick] (5.5, 0.55) -- (5.5, 0.2) -- (3.9, 0.2);
+
+  \draw[very thick] (3.65, 1.38) -- (4.15, 1.38);
+  \draw[very thick] (3.78, 1.22) -- (4.02, 1.22);
+  \node[right=4pt] at (3.9, 1.3) {$\mathcal{E}_\mathrm{m}$};
+
+  \draw[thick] (5.35, 1.45) rectangle (5.65, 2.05);
+  \node[right=4pt] at (5.5, 1.75) {$R_{\mathrm{m}1}$};
+
+  \draw[thick] (5.35, 0.55) rectangle (5.65, 1.15);
+  \node[right=4pt] at (5.5, 0.85) {$R_{\mathrm{m}2}$};
+
+  \draw[bfield] (4.3, 2.65) -- (4.95, 2.65) node[right, black] {$\Phi$};
+\end{tikzpicture}

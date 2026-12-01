@@ -1,0 +1,41 @@
+% fig_p_8_4_13.tex - Problem 8.4.13
+\begin{tikzpicture}[scale=1.0]
+  % Outer frame
+  \draw[thick] (0, 0) -- (0, 2.7) -- (4.4, 2.7) -- (4.4, 0) -- (0, 0);
+
+  % Left branch: L + e1
+  \draw[thick, inductor_coil] (0, 2.35) -- (0, 1.25);
+  \node[left=6pt] at (0, 1.8) {$L$};
+  \filldraw[fill=white, draw=black, thick] (0, 0.7) circle (0.28);
+  \node at (0, 0.7) {$\sim$};
+  \draw[->, >=Latex, thin] (-0.42, 0.35) -- (-0.42, 1.05) node[midway, left] {$e_1$};
+
+  % Second branch: C
+  \draw[thick] (1.1, 2.7) -- (1.1, 1.45);
+  \draw[very thick] (0.85, 1.45) -- (1.35, 1.45);
+  \draw[very thick] (0.85, 1.25) -- (1.35, 1.25);
+  \draw[thick] (1.1, 1.25) -- (1.1, 0);
+  \node[right=6pt] at (1.1, 1.35) {$C$};
+
+  % Top middle: R3 + i3
+  \node[resistor_box, thick] (R3) at (2.05, 2.7) {};
+  \node[below=3pt] at (R3.south) {$R_3$};
+  \draw[->, >=Latex, thin] (1.75, 3.02) -- (2.35, 3.02) node[midway, above] {$i_3$};
+
+  % Third branch: R1
+  \draw[thick] (3.0, 2.7) -- (3.0, 0);
+  \node[resistor_box, rotate=90, thick] (R1) at (3.0, 1.35) {};
+  \node[left=4pt] at (R1.north) {$R_1$};
+
+  % Rightmost branch: R2 + e2
+  \node[resistor_box, rotate=90, thick] (R2) at (4.4, 1.8) {};
+  \node[right=4pt] at (R2.south) {$R_2$};
+  \filldraw[fill=white, draw=black, thick] (4.4, 0.7) circle (0.28);
+  \node at (4.4, 0.7) {$\sim$};
+  \draw[->, >=Latex, thin] (4.82, 0.35) -- (4.82, 1.05) node[midway, right] {$e_2$};
+
+  % Junction dots
+  \foreach \p in {(1.1,2.7), (3.0,2.7), (1.1,0), (3.0,0)} {
+    \node[dot_node] at \p {};
+  }
+\end{tikzpicture}

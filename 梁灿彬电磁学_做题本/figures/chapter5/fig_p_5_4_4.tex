@@ -1,0 +1,53 @@
+% Figure 5.4.4: Infinite flat slab of thickness 2d
+\begin{tikzpicture}[
+  x={(-0.6cm,-0.55cm)},
+  y={(1cm,0cm)},
+  z={(0cm,1cm)},
+  scale=1.0
+]
+  \def\dx{1.8}
+  \def\dy{0.85}
+  \def\dz{1.5}
+
+  % Back dashed edges
+  \draw[dashed, thick] (-\dx, -\dy, -\dz) -- (-\dx, -\dy, \dz);
+  \draw[dashed, thick] (-\dx, -\dy, -\dz) -- (\dx, -\dy, -\dz);
+  \draw[dashed, thick] (-\dx, -\dy, -\dz) -- (-\dx, \dy, -\dz);
+
+  % Visible vertical edges
+  \draw[very thick] (\dx, -\dy, -\dz) -- (\dx, -\dy, \dz);
+  \draw[very thick] (\dx, \dy, -\dz) -- (\dx, \dy, \dz);
+  \draw[thick] (-\dx, \dy, -\dz) -- (-\dx, \dy, \dz);
+
+  % Jagged top edges
+  \draw[thick] (\dx, -\dy, \dz) -- (\dx, \dy, \dz);
+  \draw[thick, decorate, decoration={zigzag, segment length=5pt, amplitude=1.8pt}]
+    (\dx, \dy, \dz) -- (-\dx, \dy, \dz);
+  \draw[thick, decorate, decoration={zigzag, segment length=5pt, amplitude=1.8pt}]
+    (-\dx, \dy, \dz) -- (-\dx, -\dy, \dz);
+  \draw[thick, decorate, decoration={zigzag, segment length=5pt, amplitude=1.8pt}]
+    (-\dx, -\dy, \dz) -- (\dx, -\dy, \dz);
+
+  % Jagged bottom edges
+  \draw[thick] (\dx, -\dy, -\dz) -- (\dx, \dy, -\dz);
+  \draw[thick, decorate, decoration={zigzag, segment length=5pt, amplitude=1.8pt}]
+    (\dx, \dy, -\dz) -- (-\dx, \dy, -\dz);
+
+  % Coordinate axes
+  \draw[dashed, thick] (0,0,0) -- (\dx, 0, 0);
+  \draw[axis, thick] (\dx, 0, 0) -- (3.0, 0, 0) node[below left] {$x$};
+
+  \draw[dashed, thick] (0,0,0) -- (0, \dy, 0);
+  \draw[axis, thick] (0, \dy, 0) -- (0, 2.2, 0) node[right] {$y$};
+
+  \draw[dash dot, thin] (0,0,0) -- (0, 0, \dz+0.25);
+  \draw[axis, thick] (0, 0, \dz+0.25) -- (0, 0, 2.45) node[left] {$z$};
+
+  % Origin O
+  \node[dot_node, label={below right=-2pt:$O$}] at (0,0,0) {};
+
+  % Thickness 2d on front face
+  \draw[->, >=Latex, thin] (\dx, -\dy-0.45, 0.35) -- (\dx, -\dy, 0.35);
+  \draw[->, >=Latex, thin] (\dx, \dy+0.45, 0.35) -- (\dx, \dy, 0.35);
+  \node at (\dx, 0, 0.35) {$2d$};
+\end{tikzpicture}

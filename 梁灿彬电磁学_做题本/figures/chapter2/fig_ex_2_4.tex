@@ -1,0 +1,23 @@
+% 图2-9 例4用图
+\begin{tikzpicture}[scale=0.95]
+  % 金属球 S
+  \coordinate (O) at (1.5, 0);
+  \draw[thick, fill=gray!8] (O) circle (1.15);
+  \node[dot_node] at (O) {};
+  \node[below right=1pt and 2pt of O] {$O$};
+  \node at ($(O) + (125:1.35)$) {$S$};
+
+  % 半径 R
+  \draw[thin] (O) -- node[above left=-1pt] {$R$} ($(O) + (42:1.15)$);
+
+  % 点电荷 q
+  \coordinate (Q) at (-1.8, 0);
+  \node[dot_node] at (Q) {};
+  \node[left=2pt of Q] {$q$};
+
+  % 连线与距离 l 标注
+  \draw[thick] (Q) -- (O);
+  \draw[thin] (Q) -- ++(0, -0.75);
+  \draw[thin] (O) -- ++(0, -0.75);
+  \draw[<->, >=Latex, thin] (-1.8, -0.55) -- (1.5, -0.55) node[midway, fill=white, inner sep=2pt] {$l$};
+\end{tikzpicture}

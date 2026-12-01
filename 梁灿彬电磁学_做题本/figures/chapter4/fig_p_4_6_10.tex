@@ -1,0 +1,23 @@
+% fig_p_4_6_10.tex
+\begin{circuitikz}[european, scale=0.95, transform shape]
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (2.2,1.3);
+  \coordinate (C) at (4.4,0);
+  \coordinate (D) at (2.2,-1.3);
+
+  \draw (A) to[R, l=$R_1$] (B) to[R, l=$R_3$] (C);
+  \draw (A) to[R, l_=$R_2$] (D) to[R, l=$R_4$] (C);
+
+  % Vertical EMF E between B and D
+  \draw (B) to[battery1, l=$\mathcal{E}$, invert] (D);
+
+  \node[dot_node] at (A) {};
+  \node[dot_node] at (B) {};
+  \node[dot_node] at (C) {};
+  \node[dot_node] at (D) {};
+
+  % Bottom galvanometer G between A and C
+  \draw (A) -- (0,-2.1) -- (1.85,-2.1);
+  \draw (2.55,-2.1) -- (4.4,-2.1) -- (C);
+  \draw[thick] (2.2,-2.1) circle (0.35) node {\large G};
+\end{circuitikz}

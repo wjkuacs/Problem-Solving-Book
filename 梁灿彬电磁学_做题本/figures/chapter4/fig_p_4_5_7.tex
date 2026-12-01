@@ -1,0 +1,46 @@
+% fig_p_4_5_7.tex
+\begin{circuitikz}[european, scale=0.9, transform shape]
+  % Leftmost EMF E
+  \draw (0,3.2) to[battery1, l_=$\mathcal{E}$] (0,0);
+  \draw (0,3.2) -- (2.2,3.2);
+  \draw (0,0) -- (2.2,0);
+
+  % Slide wire AB
+  \draw[thick] (1.4,3.2) node[dot_node, label=above:$A$] {} -- (1.4,0) node[dot_node, label=below:$B$] {};
+
+  % Slider K, l1, G, ground
+  \draw (1.0,2.2) -- (1.4,2.2);
+  \draw[->] (1.0,2.2) -- (1.4,2.2);
+  \node[right] at (1.45,2.2) {$K$};
+  \draw (1.0,2.2) -- (1.0,1.6);
+  \draw[thick] (1.0,1.25) circle (0.35) node {\large G};
+  \draw (1.0,0.9) -- (1.0,0.65) node[ground] {};
+
+  % Dimension l1
+  \draw[<->] (1.15,3.2) -- (1.15,2.2) node[midway, left] {$l_1$};
+  % Dimension l
+  \draw[<->] (1.9,3.2) -- (1.9,0) node[midway, left] {$l$};
+
+  % Right cable loop M-N
+  \draw (2.2,3.2) -- (2.2,2.2) -- (2.7,2.2);
+  \draw[dotted, thick] (2.7,2.2) -- (3.3,2.2);
+  \draw (3.3,2.2) -- (4.2,2.2);
+  \draw[dotted, thick] (4.2,2.2) -- (4.8,2.2);
+  \draw (4.8,2.2) -- (5.4,2.2) node[right] {$M$} -- (5.4,1.0) node[right] {$N$};
+  \draw (2.2,0) -- (2.2,1.0) -- (2.7,1.0);
+  \draw[dotted, thick] (2.7,1.0) -- (3.3,1.0);
+  \draw (3.3,1.0) -- (4.2,1.0);
+  \draw[dotted, thick] (4.2,1.0) -- (4.8,1.0);
+  \draw (4.8,1.0) -- (5.4,1.0);
+
+  % Fault ground at C
+  \node[dot_node, label=above right:$C$] at (3.75,2.2) {};
+  \draw (3.75,2.2) -- (3.75,1.75) node[ground] {};
+
+  % Dimensions x and L
+  \draw[thin] (3.75,2.2) -- (3.75,2.8);
+  \draw[<->] (2.2,2.65) -- (3.75,2.65) node[midway, fill=white, inner sep=1.5pt] {$x$};
+  \draw[thin] (2.2,1.0) -- (2.2,0.5);
+  \draw[thin] (5.4,1.0) -- (5.4,0.5);
+  \draw[<->] (2.2,0.65) -- (5.4,0.65) node[midway, fill=white, inner sep=1.5pt] {$L$};
+\end{circuitikz}

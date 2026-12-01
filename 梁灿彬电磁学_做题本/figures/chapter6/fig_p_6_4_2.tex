@@ -1,0 +1,34 @@
+% fig_p_6_4_2: 习题6.4.2图
+\begin{tikzpicture}[scale=0.9]
+  % Circular B-field region
+  \draw[thick] (0,0) circle (1.65);
+  % Magnetic field crosses
+  \foreach \x in {-1.1,-0.38,0.38,1.1} {
+    \node[teal!70!black, font=\small] at (\x,0.45) {$\times$};
+  }
+  \foreach \x in {-0.38,0.38} {
+    \node[teal!70!black, font=\small] at (\x,1.15) {$\times$};
+    \node[teal!70!black, font=\small] at (\x,-1.15) {$\times$};
+  }
+  \node[teal!70!black, font=\small] at (-1.1,-0.35) {$\times$};
+  \node[teal!70!black, font=\small] at (1.1,-0.35) {$\times$};
+  % Center O and radius R
+  \fill (0,0) circle (1.8pt) node[right=2pt] {$O$};
+  \draw[->, >=Latex, thick] (0,0) -- (0,1.65) node[midway, right] {$R$};
+  % Trapezoid PMNQ and dashed rays to O
+  \coordinate (P) at (-120:1.65);
+  \coordinate (Q) at (-60:1.65);
+  \coordinate (N) at (-120:0.82);
+  \coordinate (M) at (-60:0.82);
+  \draw[dashed, thick] (0,0) -- (N);
+  \draw[dashed, thick] (0,0) -- (M);
+  \draw[thick] (N) -- (P) -- (Q) -- (M) -- cycle;
+  % Labels
+  \node[left] at (N) {$N$};
+  \node[right] at (M) {$M$};
+  \node[below left] at (P) {$P$};
+  \node[below right] at (Q) {$Q$};
+  % Angle 60 deg
+  \draw (-120:0.42) arc (-120:-60:0.42);
+  \node[font=\small] at (0,-0.52) {$60^\circ$};
+\end{tikzpicture}

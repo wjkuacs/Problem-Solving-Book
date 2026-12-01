@@ -1,0 +1,16 @@
+% fig_p_6_3_7: 习题6.3.7图
+\begin{tikzpicture}[scale=0.9]
+  % Magnetic field B at top
+  \draw[bfield] (-1.2,2.1) -- (1.1,2.1) node[right] {$\bm{B}$};
+  % Rotation axis
+  \draw[dash dot, thick] (0,2.0) -- (0,-1.75);
+  % Circular loop
+  \draw[thick] (0,0) circle (1.45);
+  % Rotation arrow omega
+  \draw[->, >=Latex] (-0.3,1.82) arc (155:395:0.3 and 0.1);
+  \node[right] at (0.32,1.85) {$\omega$};
+  % Points A, M, C
+  \fill (0,1.45) circle (2pt) node[above right=1pt] {$A$};
+  \fill (40:1.45) circle (2pt) node[above right=1pt] {$M$};
+  \fill (1.45,0) circle (2pt) node[right=2pt] {$C$};
+\end{tikzpicture}

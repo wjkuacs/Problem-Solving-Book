@@ -1,0 +1,15 @@
+% 习题1.5.1图
+\begin{tikzpicture}[scale=1.0]
+  % Center O
+  \node[dot_node, label=below:$O$] (O) at (0, 0) {};
+
+  % Dashed sector boundary
+  \draw[dashed, thick] (70:0.9) arc[start angle=70, end angle=110, radius=0.9]
+    -- (110:2.7) arc[start angle=110, end angle=70, radius=2.7] -- cycle;
+
+  % Concentric clockwise electric field arcs
+  \foreach \r in {1.15, 1.55, 2.0, 2.5} {
+    \draw[efield, postaction={decorate}, decoration={markings, mark=at position 0.52 with {\arrow{Latex}}}]
+      (110:\r) arc[start angle=110, end angle=70, radius=\r];
+  }
+\end{tikzpicture}

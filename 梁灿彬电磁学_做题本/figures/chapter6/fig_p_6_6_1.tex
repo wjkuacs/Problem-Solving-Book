@@ -1,0 +1,17 @@
+% fig_p_6_6_1: 习题6.6.1图
+\begin{tikzpicture}[scale=0.9]
+  % Large loop
+  \draw[thick] (0,0) ellipse (0.42 and 1.15);
+  \draw[->, >=Latex] (0,0) -- (0,1.15) node[midway, left] {$R$};
+  % Coaxial axis
+  \draw[thin] (0,0) -- (1.4,0);
+  \draw[dashed, thick] (1.4,0) -- (3.0,0);
+  \draw[thin] (3.0,0) -- (4.2,0);
+  % Small loop
+  \draw[thick] (4.2,0) ellipse (0.14 and 0.4);
+  \draw[->, >=Latex] (4.2,0) -- (4.2,0.4) node[left=2pt] {$r$};
+  % Dimension l
+  \draw[thin] (0,-1.15) -- (0,-1.65);
+  \draw[thin] (4.2,-0.4) -- (4.2,-1.65);
+  \draw[<->, >=Latex] (0,-1.5) -- (4.2,-1.5) node[midway, fill=white, inner sep=1.5pt] {$l$};
+\end{tikzpicture}

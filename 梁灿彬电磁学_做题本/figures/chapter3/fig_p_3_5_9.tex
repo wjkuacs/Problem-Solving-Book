@@ -1,0 +1,29 @@
+% fig_p_3_5_9.tex - Problem 3.5.9
+\begin{tikzpicture}[scale=1.0]
+  % Outer cylinder shell
+  \draw[thick] (0, 0) ellipse (0.95 and 1.35);
+  \draw[thick] (0, 1.35) -- (3.2, 1.35) arc (90:-90:0.95 and 1.35) -- (0, -1.35);
+
+  % Inner dielectric region (annulus)
+  \fill[gray!60, even odd rule]
+    (0, 0) ellipse (0.85 and 1.22)
+    (0, 0) ellipse (0.48 and 0.68);
+  \draw[thick] (0, 0) ellipse (0.85 and 1.22);
+  \draw[thick, fill=white] (0, 0) ellipse (0.48 and 0.68);
+
+  % Dashed lines showing inner conductor extending inside
+  \draw[dashed, thick] (0, 0.68) -- (0.75, 0.68);
+  \draw[dashed, thick] (0, -0.68) -- (0.75, -0.68);
+
+  % Center dot and radii R1, R2
+  \fill (0, 0) circle (1.3pt);
+  \draw[->, >=Latex, thin] (0, 0) -- (-125:0.48 and 0.68);
+  \node[font=\small] at (0.12, -0.32) {$R_1$};
+  \draw[->, >=Latex, thin] (0, 0) -- (0, 1.22);
+  \node[font=\small] at (-0.22, 0.36) {$R_2$};
+
+  % Length L dimension above
+  \draw[dashed_line] (0, 1.35) -- (0, 1.9);
+  \draw[dashed_line] (3.2, 1.35) -- (3.2, 1.9);
+  \draw[<->, >=Latex, thin] (0, 1.75) -- (3.2, 1.75) node[midway, fill=white, inner sep=2pt] {$L$};
+\end{tikzpicture}

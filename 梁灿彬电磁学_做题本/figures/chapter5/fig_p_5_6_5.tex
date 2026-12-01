@@ -1,0 +1,27 @@
+% Figure 5.6.5: Circular current loop MNPQ in a uniform B field
+\begin{tikzpicture}[scale=1.0]
+  \def\R{1.15}
+  \coordinate (O) at (0,0);
+
+  % Uniform B field (5x4 grid of crosses)
+  \foreach \x in {-1.5, -0.75, 0, 0.75, 1.5} {
+    \foreach \y in {-1.35, -0.45, 0.45, 1.35} {
+      \draw[thick] (\x-0.07, \y-0.07) -- (\x+0.07, \y+0.07);
+      \draw[thick] (\x-0.07, \y+0.07) -- (\x+0.07, \y-0.07);
+    }
+  }
+
+  % Circular loop with CW current I
+  \draw[very thick, postaction={decorate}, decoration={markings,
+    mark=at position 0.125 with {\arrow{Latex}}
+  }] (0, \R) arc[start angle=90, end angle=-270, radius=\R];
+
+  \node[above right=-1pt] at (45:\R) {$I$};
+
+  % Center and M, N, P, Q dots
+  \node[dot_node] at (O) {};
+  \node[dot_node, label={above left=-2pt:$M$}] at (90:\R) {};
+  \node[dot_node, label={right:$N$}] at (0:\R) {};
+  \node[dot_node, label={below right=-1pt:$P$}] at (-90:\R) {};
+  \node[dot_node, label={left:$Q$}] at (180:\R) {};
+\end{tikzpicture}

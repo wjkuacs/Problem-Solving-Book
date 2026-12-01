@@ -1,0 +1,40 @@
+% fig_p_8_4_7.tex - Problem 8.4.7
+\begin{tikzpicture}[scale=1.0]
+  \coordinate (A) at (0, 1.0);
+  \coordinate (B) at (5.6, 1.0);
+
+  % Left lead
+  \draw[thick] (A) -- (0.7, 1.0);
+  % Left parallel block (R and C1)
+  \draw[thick] (0.7, 0.25) rectangle (2.4, 1.75);
+  \node[resistor_box, thick] (R1) at (1.55, 1.75) {};
+  \node[above=2pt] at (R1.north) {$R$};
+  % Replace bottom line segment at C1
+  \fill[white] (1.45, 0.15) rectangle (1.65, 0.35);
+  \draw[very thick] (1.45, 0) -- (1.45, 0.5);
+  \draw[very thick] (1.65, 0) -- (1.65, 0.5);
+  \node[below=6pt] at (1.55, 0.25) {$C_1$};
+
+  % Middle connector
+  \draw[thick] (2.4, 1.0) -- (3.1, 1.0);
+
+  % Right parallel block (C2 and L)
+  \draw[thick] (3.1, 0.25) rectangle (4.9, 1.75);
+  \fill[white] (3.9, 1.65) rectangle (4.1, 1.85);
+  \draw[very thick] (3.9, 1.5) -- (3.9, 2.0);
+  \draw[very thick] (4.1, 1.5) -- (4.1, 2.0);
+  \node[above=6pt] at (4.0, 1.75) {$C_2$};
+  \fill[white] (3.45, 0.15) rectangle (4.55, 0.35);
+  \draw[thick, inductor_coil] (3.45, 0.25) -- (4.55, 0.25);
+  \node[below=5pt] at (4.0, 0.25) {$L$};
+
+  % Right lead
+  \draw[thick] (4.9, 1.0) -- (B);
+
+  % Junction dots & terminal circles
+  \foreach \p in {(0.7,1.0), (2.4,1.0), (3.1,1.0), (4.9,1.0)} {
+    \node[dot_node] at \p {};
+  }
+  \filldraw[fill=white, draw=black, thick] (A) circle (1.8pt) node[below left=2pt] {$A$};
+  \filldraw[fill=white, draw=black, thick] (B) circle (1.8pt) node[below right=2pt] {$B$};
+\end{tikzpicture}

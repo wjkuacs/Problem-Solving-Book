@@ -1,0 +1,16 @@
+% 习题1.3.3图
+\begin{tikzpicture}[scale=1.0]
+  % Uniform upward electric field lines
+  \foreach \x in {0, 0.7, 1.4, 2.1, 2.8} {
+    \draw[efield] (\x, -0.5) -- (\x, 2.5);
+  }
+  \node[above] at (1.4, 2.5) {$\bm{E}$};
+
+  % Horizontal dashed reference line
+  \draw[dashed_line] (0.2, 0) -- (2.9, 0);
+
+  % Initial velocity v_0 at 30 deg
+  \draw[vec] (0.3, 0) -- ++(30:1.6) node[right] {$\bm{v}_0$};
+  \draw (0.95, 0) arc[start angle=0, end angle=30, radius=0.65];
+  \node[right] at (1.0, 0.2) {$30^\circ$};
+\end{tikzpicture}

@@ -1,0 +1,22 @@
+% fig_ex_6_3: 图6-18 例题用图
+\begin{tikzpicture}[scale=0.95]
+  % Line NM
+  \draw[thick] (-2.4,0) -- (2.4,0);
+  \fill (-2.4,0) circle (1.8pt) node[below] {$N$};
+  \fill (2.4,0) circle (1.8pt) node[below] {$M$};
+  \fill (1.9,0) circle (1.8pt) node[above right=-1pt] {$P$};
+  % Point O and perpendicular h
+  \fill (0,1.4) circle (1.8pt) node[above] {$O$};
+  \draw[thin] (0,1.4) -- (0,0) node[midway, left] {$h$};
+  \draw[thin] (0,1.4) -- (1.9,0) node[midway, above right=-1pt] {$r$};
+  % Angle theta at O
+  \draw (0,0.95) arc (-90:-36.4:0.45);
+  \node[font=\small] at (0.22,0.78) {$\theta$};
+  % dl arrow
+  \draw[->, >=Latex, thick] (1.6,0) -- (0.95,0) node[midway, above] {$\mathrm{d}\bm{l}$};
+  % Unit vector e_phi
+  \draw[vec] (1.9,0) -- (1.12,-1.05) node[below] {$\bm{e}_\varphi$};
+  % Angle theta at P
+  \draw (1.48,0) arc (180:233.6:0.42);
+  \node[font=\small] at (1.35,-0.22) {$\theta$};
+\end{tikzpicture}

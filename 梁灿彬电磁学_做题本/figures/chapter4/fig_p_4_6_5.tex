@@ -1,0 +1,22 @@
+% fig_p_4_6_5.tex
+\begin{circuitikz}[european, scale=0.95, transform shape]
+  % Leftmost EMF E
+  \draw (0,0) to[battery1, l_=$\mathcal{E}$, invert] (0,2.2);
+  % Top rail: R, R', E', 2R
+  \draw (0,2.2) to[R, l=$R$] (1.7,2.2)
+        to[R, l=$R'$] (2.9,2.2)
+        to[battery1, l=$\mathcal{E}'$] (3.9,2.2)
+        to[R, l=$2R$] (5.6,2.2);
+  % Vertical resistors R and 2R
+  \draw (1.7,2.2) to[R, l_=$R$] (1.7,0);
+  \draw (3.9,2.2) to[R, l_=$2R$] (3.9,0);
+  % Rightmost EMF 2E
+  \draw (5.6,2.2) to[battery1, l_=$2\mathcal{E}$] (5.6,0);
+  % Bottom rail
+  \draw (0,0) -- (5.6,0);
+
+  \node[dot_node] at (1.7,2.2) {};
+  \node[dot_node] at (1.7,0) {};
+  \node[dot_node] at (3.9,2.2) {};
+  \node[dot_node] at (3.9,0) {};
+\end{circuitikz}

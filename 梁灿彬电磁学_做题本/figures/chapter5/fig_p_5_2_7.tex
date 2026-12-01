@@ -1,0 +1,28 @@
+% Figure 5.2.7: Regular tetrahedron with currents along three base edges
+\begin{tikzpicture}[scale=1.0]
+  \coordinate (L) at (-1.5, -0.2);
+  \coordinate (R) at (1.5, 0.25);
+  \coordinate (F) at (0.2, -1.15);
+  \coordinate (P) at (0, 1.35);
+
+  % Base edges (thick) with currents
+  \draw[very thick, postaction={decorate}, decoration={markings,
+    mark=at position 0.35 with {\arrow{Latex}}
+  }] (L) -- (R) node[pos=0.35, above=2pt] {$I$} node[pos=0.65, fill=white, inner sep=1.5pt] {$a$};
+
+  \draw[very thick, postaction={decorate}, decoration={markings,
+    mark=at position 0.55 with {\arrow{Latex}}
+  }] (L) -- (F) node[pos=0.35, fill=white, inner sep=1.5pt] {$a$} node[pos=0.62, below left=1pt] {$I$};
+
+  \draw[very thick, postaction={decorate}, decoration={markings,
+    mark=at position 0.55 with {\arrow{Latex}}
+  }] (F) -- (R) node[pos=0.35, fill=white, inner sep=1.5pt] {$a$} node[pos=0.58, below right=1pt] {$I$};
+
+  % Slanted edges to apex P
+  \draw[thick] (P) -- (L);
+  \draw[thick] (P) -- (R);
+  \draw[thick] (P) -- (F);
+
+  % Apex P
+  \node[dot_node, label={above:$P$}] at (P) {};
+\end{tikzpicture}

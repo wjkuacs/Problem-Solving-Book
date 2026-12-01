@@ -1,0 +1,36 @@
+% fig_p_8_4_5.tex - Problem 8.4.5
+\begin{tikzpicture}[scale=1.0]
+  \coordinate (T1) at (0, 2.0);
+  \coordinate (T2) at (0, 0.6);
+
+  % Top & bottom rails
+  \draw[thick] (T1) -- (0, 2.8) -- (3.6, 2.8);
+  \draw[thick] (T2) -- (0, -0.2) -- (3.6, -0.2);
+
+  % Branch 1: R1 + L
+  \draw[thick] (2.2, 2.8) -- (2.2, 1.65);
+  \node[resistor_box, rotate=90, thick] (R1) at (2.2, 2.15) {};
+  \node[left=4pt] at (R1.north) {$R_1$};
+  \draw[thick, inductor_coil] (2.2, 1.45) -- (2.2, 0.15);
+  \draw[thick] (2.2, 0.15) -- (2.2, -0.2);
+  \node[left=6pt] at (2.2, 0.8) {$L$};
+
+  % Branch 2: R2 + C
+  \draw[thick] (3.6, 2.8) -- (3.6, 0.9);
+  \node[resistor_box, rotate=90, thick] (R2) at (3.6, 1.8) {};
+  \node[right=4pt] at (R2.south) {$R_2$};
+  \draw[very thick] (3.34, 0.9) -- (3.86, 0.9);
+  \draw[very thick] (3.34, 0.7) -- (3.86, 0.7);
+  \draw[thick] (3.6, 0.7) -- (3.6, -0.2);
+  \node[right=7pt] at (3.6, 0.8) {$C$};
+
+  % Junction dots & terminal circles
+  \node[dot_node] at (2.2, 2.8) {};
+  \node[dot_node] at (2.2, -0.2) {};
+  \filldraw[fill=white, draw=black, thick] (T1) circle (1.8pt);
+  \filldraw[fill=white, draw=black, thick] (T2) circle (1.8pt);
+
+  % Arrows u and i
+  \draw[->, >=Latex, thin] (0, 1.8) -- (0, 0.8) node[midway, right] {$u$};
+  \draw[->, >=Latex, thin] (0.4, 3.05) -- (1.1, 3.05) node[midway, above] {$i$};
+\end{tikzpicture}

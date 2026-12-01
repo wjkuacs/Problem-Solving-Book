@@ -1,0 +1,48 @@
+% fig_p_8_4_12.tex - Problem 8.4.12
+\begin{tikzpicture}[scale=1.0]
+  \coordinate (A) at (0, 1.4);
+  \coordinate (B) at (2.4, 2.8);
+  \coordinate (D) at (4.8, 1.4);
+  \coordinate (E) at (2.4, 0.0);
+
+  % Arm AB: R1 + L
+  \draw[thick] (A) -- (B);
+  \node[resistor_box, rotate=30.26, thick] (R1) at ($(A)!0.32!(B)$) {};
+  \node[above left=2pt] at (R1.north) {$R_1$};
+  \draw[thick, inductor_coil] ($(A)!0.55!(B)$) -- ($(A)!0.92!(B)$);
+  \node[above left=3pt] at ($(A)!0.74!(B)$) {$L$};
+
+  % Arm BD: R3
+  \draw[thick] (B) -- (D);
+  \node[resistor_box, rotate=-30.26, thick] (R3) at ($(B)!0.5!(D)$) {};
+  \node[above right=2pt] at (R3.north) {$R_3$};
+
+  % Arm AE: R2
+  \draw[thick] (A) -- (E);
+  \node[resistor_box, rotate=-30.26, thick] (R2) at ($(A)!0.5!(E)$) {};
+  \node[below left=2pt] at (R2.south) {$R_2$};
+
+  % Arm ED: R4 + C in series
+  \draw[thick] (E) -- ($(E)!0.66!(D)$);
+  \draw[thick] ($(E)!0.74!(D)$) -- (D);
+  \node[resistor_box, rotate=30.26, thick] (R4) at ($(E)!0.32!(D)$) {};
+  \node[below right=2pt] at (R4.south) {$R_4$};
+  \draw[very thick] ($($(E)!0.66!(D)$)+(120.26:0.22)$) -- ($($(E)!0.66!(D)$)+(-59.74:0.22)$);
+  \draw[very thick] ($($(E)!0.74!(D)$)+(120.26:0.22)$) -- ($($(E)!0.74!(D)$)+(-59.74:0.22)$);
+  \node[below right=5pt] at ($(E)!0.70!(D)$) {$C$};
+
+  % Bridge BE with galvanometer G
+  \draw[thick] (B) -- (E);
+  \filldraw[fill=white, draw=black, thick] (2.4, 1.4) circle (0.28);
+  \node at (2.4, 1.4) {G};
+
+  % Bottom AC source
+  \draw[thick] (A) -- (0, -0.7) -- (4.8, -0.7) -- (D);
+  \filldraw[fill=white, draw=black, thick] (2.4, -0.7) circle (0.28);
+  \node at (2.4, -0.7) {$\sim$};
+
+  % Junction dots
+  \foreach \p in {(A), (B), (D), (E)} {
+    \node[dot_node] at \p {};
+  }
+\end{tikzpicture}

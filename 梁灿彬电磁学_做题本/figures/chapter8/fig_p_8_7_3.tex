@@ -1,0 +1,29 @@
+% fig_p_8_7_3.tex - Problem 8.7.3
+\begin{tikzpicture}[scale=1.0]
+  % Left open terminals and primary of transformer 1
+  \coordinate (T1) at (0, 2.4);
+  \coordinate (T2) at (0, 0);
+  \draw[thick] (T1) -- (0.95, 2.4) -- (0.95, 1.75);
+  \draw[thick, inductor_coil] (0.95, 1.75) -- (0.95, 0.65);
+  \draw[thick] (0.95, 0.65) -- (0.95, 0) -- (T2);
+  \filldraw[fill=white, draw=black, thick] (T1) circle (1.8pt);
+  \filldraw[fill=white, draw=black, thick] (T2) circle (1.8pt);
+
+  % Core 1
+  \draw[very thick] (1.18, 0.6) -- (1.18, 1.8);
+
+  % Secondary 1 -> Primary 2
+  \draw[thick] (1.42, 0.65) -- (1.42, 0) -- (2.9, 0) -- (2.9, 0.65);
+  \draw[thick, inductor_coil] (1.42, 1.75) -- (1.42, 0.65);
+  \draw[thick] (1.42, 1.75) -- (1.42, 2.4) -- (2.9, 2.4) -- (2.9, 1.75);
+  \draw[thick, inductor_coil] (2.9, 1.75) -- (2.9, 0.65);
+
+  % Core 2
+  \draw[very thick] (3.13, 0.6) -- (3.13, 1.8);
+
+  % Secondary 2 -> Resistor R
+  \draw[thick] (3.37, 0.65) -- (3.37, 0) -- (4.35, 0) -- (4.35, 2.4) -- (3.37, 2.4) -- (3.37, 1.75);
+  \draw[thick, inductor_coil] (3.37, 1.75) -- (3.37, 0.65);
+  \node[resistor_box, rotate=90, thick] (R1) at (4.35, 1.2) {};
+  \node[right=4pt] at (R1.south) {$R$};
+\end{tikzpicture}

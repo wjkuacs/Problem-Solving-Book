@@ -1,0 +1,42 @@
+% 习题2.1.3图
+\begin{tikzpicture}[scale=0.95]
+  % 三块平行金属板 B, A, C
+  \draw[thick, fill=gray!8] (-1.10, -1.45) rectangle (-0.82, 1.45);
+  \draw[thick, fill=gray!8] (-0.28, -1.45) rectangle (0.00, 1.45);
+  \draw[thick, fill=gray!8] (1.00, -1.45) rectangle (1.28, 1.45);
+
+  % 板名称
+  \node[left=2pt] at (-1.10, 1.32) {$B$};
+  \node[right=2pt] at (0.00, 1.32) {$A$};
+  \node[right=2pt] at (1.28, 1.32) {$C$};
+
+  % 区域标注 I, II, III, IV
+  \node at (-1.70, 0) {$\mathrm{I}$};
+  \node at (-0.55, 0) {$\mathrm{II}$};
+  \node at (0.50, 0) {$\mathrm{III}$};
+  \node at (1.90, 0) {$\mathrm{IV}$};
+
+  % 顶部间距 x
+  \draw[thin] (-0.82, 1.45) -- (-0.82, 1.88);
+  \draw[thin] (-0.28, 1.45) -- (-0.28, 1.88);
+  \draw[->, >=Latex, thin] (-1.22, 1.74) -- (-0.82, 1.74);
+  \draw[->, >=Latex, thin] (0.12, 1.74) -- (-0.28, 1.74);
+  \node[fill=white, inner sep=1pt] at (-0.55, 1.74) {$x$};
+
+  % 底部间距 d
+  \draw[thin] (-0.82, -1.45) -- (-0.82, -1.92);
+  \draw[thin] (1.00, -1.45) -- (1.00, -1.92);
+  \draw[<->, >=Latex, thin] (-0.82, -1.76) -- (1.00, -1.76) node[midway, fill=white, inner sep=2pt] {$d$};
+
+  % 左侧接地 (B 板)
+  \draw[thick] (-1.10, -1.00) -- (-1.62, -1.00) -- (-1.62, -1.42);
+  \draw[thick] (-1.82, -1.42) -- (-1.42, -1.42);
+  \draw[thick] (-1.74, -1.50) -- (-1.50, -1.50);
+  \draw[thick] (-1.67, -1.58) -- (-1.57, -1.58);
+
+  % 右侧接地 (C 板)
+  \draw[thick] (1.28, -1.00) -- (1.80, -1.00) -- (1.80, -1.42);
+  \draw[thick] (1.60, -1.42) -- (2.00, -1.42);
+  \draw[thick] (1.68, -1.50) -- (1.92, -1.50);
+  \draw[thick] (1.75, -1.58) -- (1.85, -1.58);
+\end{tikzpicture}

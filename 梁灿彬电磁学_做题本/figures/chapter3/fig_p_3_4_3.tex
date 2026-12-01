@@ -1,0 +1,18 @@
+% fig_p_3_4_3.tex - Problem 3.4.3
+\begin{tikzpicture}[scale=1.0]
+  % Origin O and x-axis
+  \fill (0,0) circle (1.5pt) node[above=2pt] {$O$};
+  \draw[axis] (0,0) -- (4.8, 0) node[below] {$x$};
+
+  % Dielectric cylinder cross-section from x=a to x=b
+  \draw[thick] (1.4, -0.55) rectangle (3.8, 0.55);
+  \node[right=2pt] at (3.8, 0.25) {$S$};
+
+  % Dashed vertical reference lines
+  \draw[dashed_line] (0, 0) -- (0, -1.4);
+  \draw[dashed_line] (3.8, -0.55) -- (3.8, -1.4);
+
+  % Dimension arrows for a and b
+  \draw[<->, >=Latex, thin] (0, -0.35) -- (1.4, -0.35) node[midway, below] {$a$};
+  \draw[<->, >=Latex, thin] (0, -1.2) -- (3.8, -1.2) node[midway, below] {$b$};
+\end{tikzpicture}

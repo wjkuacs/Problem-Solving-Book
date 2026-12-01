@@ -1,0 +1,15 @@
+% 习题1.3.6图
+\begin{tikzpicture}[scale=1.0]
+  % Charged ring (ellipse in perspective)
+  \draw[very thick] (0, 0) ellipse (0.55 and 1.35);
+
+  % Center O and point P on axis
+  \node[dot_node, label=below left:$O$] (O) at (0, 0) {};
+  \node[dot_node, label=above:$P$] (P) at (3.2, 0) {};
+
+  % Dashed axis OP with label x
+  \draw[dashed, thick] (O) -- (P) node[midway, above] {$x$};
+
+  % Radius R vector
+  \draw[vec] (O) -- (62:0.55 and 1.35) node[midway, left] {$R$};
+\end{tikzpicture}

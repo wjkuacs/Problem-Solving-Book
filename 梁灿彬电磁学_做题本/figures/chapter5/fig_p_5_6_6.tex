@@ -1,0 +1,38 @@
+% Figure 5.6.6: Half-cylindrical current sheet and coaxial straight wire
+\begin{tikzpicture}[scale=1.0]
+  % Half-cylinder: front-left edge at (-0.65, -2.0) to (-0.65, 1.15)
+  % back-right edge at (0.85, -1.35) to (0.85, 1.8)
+  % Leftmost silhouette at (-0.95, -1.55) to (-0.95, 1.6)
+  % Let's use clean elliptical arcs for top and bottom!
+  \def\rx{0.95}
+  \def\ry{0.42}
+  \def\H{3.1}
+
+  \coordinate (T210) at ({\rx*cos(210)}, {\ry*sin(210)});
+  \coordinate (T180) at ({\rx*cos(180)}, {\ry*sin(180)});
+  \coordinate (T150) at ({\rx*cos(150)}, {\ry*sin(150)});
+  \coordinate (T30)  at ({\rx*cos(30)},  {\ry*sin(30)});
+
+  % Top semicircular arc (from front-left 210 deg to back-right 30 deg, going via 90 deg)
+  \draw[very thick] (T210) arc[start angle=210, end angle=30, x radius=\rx, y radius=\ry];
+
+  % Bottom semicircular arc
+  \draw[very thick] ($(T210)+(0,-\H)$) arc[start angle=210, end angle=30, x radius=\rx, y radius=\ry];
+
+  % Vertical edges of the half-cylinder
+  \draw[very thick] (T210) -- ++(0, -\H);
+  \draw[very thick] (T180) -- ++(0, -\H);
+  \draw[very thick] (T30) -- ++(0, -\H);
+
+  % Central straight wire (breaking the arcs)
+  \draw[white, line width=4pt] (0, 0.9) -- (0, -3.5);
+  \draw[very thick, postaction={decorate}, decoration={markings,
+    mark=at position 0.55 with {\arrow{Latex}}
+  }] (0, 0.9) -- (0, -3.5) node[pos=0.55, right=1pt] {$I$};
+
+  % Upward current arrow on the half-cylinder
+  \draw[->, >=Latex, thick] (-0.80, -2.0) -- (-0.80, -0.8) node[midway, left=-1pt] {$I$};
+
+  % Radius arrow R
+  \draw[->, >=Latex, thick] (0, -0.15) -- (T150) node[midway, above right=-2pt] {$R$};
+\end{tikzpicture}

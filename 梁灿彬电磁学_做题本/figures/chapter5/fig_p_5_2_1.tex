@@ -1,0 +1,26 @@
+% Figure 5.2.1: Straight wires joined by a quarter-circle arc
+\begin{tikzpicture}[scale=1.0]
+  \def\R{1.3}
+  \coordinate (O) at (0,0);
+  \coordinate (M) at (-\R,0);
+  \coordinate (N) at (0,-\R);
+
+  % Wire with current I
+  \draw[thick, postaction={decorate}, decoration={markings,
+    mark=at position 0.22 with {\arrow{Latex}},
+    mark=at position 0.78 with {\arrow{Latex}}
+  }] (-\R, 2.2) -- (M) arc[start angle=180, end angle=270, radius=\R] -- (2.5, -\R);
+
+  % Dashed radii
+  \draw[dashed] (M) -- (O) -- (N);
+
+  % Radius arrow
+  \draw[->, >=Latex] (O) -- (225:\R) node[midway, above left=-1pt] {$R$};
+
+  % Labels
+  \node[left] at (-\R, 1.55) {$I$};
+  \node[below] at (1.5, -\R) {$I$};
+  \node[left] at (M) {$M$};
+  \node[below] at (N) {$N$};
+  \node[above right] at (O) {$O$};
+\end{tikzpicture}

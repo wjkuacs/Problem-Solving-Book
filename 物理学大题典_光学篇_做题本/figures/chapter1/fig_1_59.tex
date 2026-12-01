@@ -1,20 +1,19 @@
 % TikZ vector diagram; given geometry only.
 \begin{tikzpicture}[line width=.65pt,>=Latex,font=\small,ray/.style={postaction={decorate},decoration={markings,mark=at position .56 with {\arrow{Latex}}}}]
-\begin{scope}[shift={(0,0)}]
-\draw[fill=gray!8] (-1,-1) -- (0,1.2) -- (1,-1) -- cycle;
-\draw[<->] (-2.2,-1.2) -- (-2.2,1.2);
-\node[above] at (-2.2,1.2) {$L_1$};
-\draw[<->] (2.2,-1.2) -- (2.2,1.2);
-\node[above] at (2.2,1.2) {$L_2$};
-\fill (-3.5,0) circle (1.1pt);
-\node[below] at (-3.5,0) {狭缝};
-\draw[very thick] (3.5,-1) -- (3.5,1);
-\node[above] at (3.5,1) {屏};
-\draw[<->,thin] (-3.5,-1.6) -- node[fill=white,inner sep=1pt] {$25\,\mathrm{cm}$} (-2.2,-1.6);
-\draw[<->,thin] (-2.2,1.8) -- node[fill=white,inner sep=1pt] {$10\,\mathrm{cm}$} (2.2,1.8);
-\draw[<->,thin] (2.2,-1.6) -- node[fill=white,inner sep=1pt] {$10\,\mathrm{cm}$} (3.5,-1.6);
-\node[above] at (0,-0.4) {$\varphi=0.1$};
-\end{scope}
-
+\draw[fill=gray!8] (-0.2,-1.3) -- (0,0.9) -- (0.2,-1.3) -- cycle;
+\begin{scope}[shift={(-1.8,0)},rotate=25]\draw[<->] (0,-0.7) -- (0,0.7);
+\end{scope}\node[above] at (-1.8,0.95) {$L_1$};
+\begin{scope}[shift={(1.8,0)},rotate=-25]\draw[<->] (0,-0.7) -- (0,0.7);
+\end{scope}\node[above] at (1.8,0.95) {$L_2$};
+\draw[ray] (-3.6,-0.85) -- (-1.8,0) -- (-0.03,0.72) -- (0.03,0.72) -- (1.8,0) -- (3.6,-0.85);
+\draw[very thick] (-3.8,-0.45) -- (-3.4,-1.25);
+\draw[very thick] (3.3,-1.5) -- (3.9,-0.2);
+\draw[<->,thin] (-3.8,-0.1) -- node[fill=white,inner sep=1pt] {$25\,\mathrm{cm}$} (-2,0.75);
+\draw[<->,thin] (-1.8,1.65) -- node[fill=white,inner sep=1pt] {$10\,\mathrm{cm}$} (1.8,1.65);
+\draw[<->,thin] (2,0.75) -- node[fill=white,inner sep=1pt] {$10\,\mathrm{cm}$} (3.8,-0.1);
+\node[below] at (-3.8,-1.3) {狭缝源};
+\node[right] at (3.9,-0.2) {屏};
+\node[above] at (-0.7,0.9) {$\alpha$};
+\node[below] at (0,-1.5) {$\varphi=0.1\,\mathrm{rad}$};
 
 \end{tikzpicture}

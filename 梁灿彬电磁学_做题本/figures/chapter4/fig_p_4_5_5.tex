@@ -1,0 +1,27 @@
+% fig_p_4_5_5.tex
+\begin{circuitikz}[european, scale=0.9, transform shape]
+  % Left and right vertical rails
+  \draw (0,0) -- (0,4.2);
+  \draw (5.4,0) -- (5.4,4.2);
+  \node[dot_node] at (0,2.1) {};
+  \node[dot_node] at (5.4,2.1) {};
+
+  % Top branch: 2 Ohm, A, 6 Ohm
+  \draw (0,4.2) to[R, l=$2\,\Omega$] (2.7,4.2) node[dot_node, label=above:$A$] {}
+        to[R, l=$6\,\Omega$] (5.4,4.2);
+
+  % Middle branch: 6V + (R || 3Ohm || 6Ohm)
+  \draw (0,2.1) to[battery1, l=$6\text{ V}$] (1.2,2.1);
+  \draw (1.2,1.0) -- (1.2,3.2);
+  \draw (4.2,1.0) -- (4.2,3.2);
+  \draw (1.2,3.2) to[R, l=$R$] (4.2,3.2);
+  \draw (1.2,2.1) to[R, l=$3\,\Omega$] (4.2,2.1);
+  \draw (1.2,1.0) to[R, l=$6\,\Omega$] (4.2,1.0);
+  \draw (4.2,2.1) -- (5.4,2.1);
+  \node[dot_node] at (1.2,2.1) {};
+  \node[dot_node] at (4.2,2.1) {};
+
+  % Bottom branch: 2 Ohm, 2V, B, 2 Ohm
+  \draw (0,0) to[R, l=$2\,\Omega$] (1.9,0) to[battery1, l=$2\text{ V}$] (3.0,0)
+        node[dot_node, label=above:$B$] {} to[R, l=$2\,\Omega$] (5.4,0);
+\end{circuitikz}

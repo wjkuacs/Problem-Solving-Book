@@ -1,0 +1,29 @@
+% fig_p_3_6_3.tex - Problem *3.6.3
+\begin{tikzpicture}[scale=1.0]
+  % Dielectric region below interface
+  \fill[gray!15] (-1.6, -1.3) rectangle (4.2, 0);
+  \node at (1.5, -0.75) {$\varepsilon_{\mathrm{r}}$};
+
+  % Interface line
+  \draw[thick] (-1.6, 0) -- (4.2, 0);
+
+  % Left circle of radius R centered on interface
+  \coordinate (O) at (0, 0);
+  \draw[thick] (O) circle (1.05);
+  \fill (O) circle (1.8pt);
+
+  % Normal vector e_n and E1 vector with angle theta
+  \draw[vec] (O) -- (0, 0.90) node[midway, left=1pt, font=\small] {$\bm{e}_{\mathrm{n}}$};
+  \draw[vec] (O) -- (52:1.75) node[right, font=\small] {$\bm{E}_1$};
+  \draw[thin] (0, 0.45) arc (90:52:0.45);
+  \node[font=\small] at (71:0.65) {$\theta$};
+
+  % Radius R arrow
+  \draw[->, >=Latex, thick] (O) -- (-132:1.05) node[midway, right=1pt, font=\small] {$R$};
+
+  % Right rectangular loop straddling interface
+  \draw[thick] (2.0, -0.14) rectangle (3.8, 0.14);
+  \draw[->, >=Latex, thin] (2.7, 0.14) -- (3.1, 0.14);
+  \draw[->, >=Latex, thin] (3.1, -0.14) -- (2.7, -0.14);
+  \node[above=2pt] at (2.9, 0.14) {$l$};
+\end{tikzpicture}

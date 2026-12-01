@@ -1,0 +1,17 @@
+% Figure 5.6.11: D-shaped current loop in a uniform horizontal magnetic field B
+\begin{tikzpicture}[scale=1.0]
+  % Uniform B field lines
+  \foreach \y in {-1.4, -1.0, -0.6, -0.2, 0.2, 0.6, 1.0, 1.4} {
+    \draw[->, >=Latex, thick] (-1.5, \y) -- (1.8, \y);
+  }
+  \node[right=4pt] at (1.8, 0) {$\bm{B}$};
+
+  % D-shaped loop
+  \def\R{1.2}
+  \draw[very thick, postaction={decorate}, decoration={markings,
+    mark=at position 0.25 with {\arrow{Latex}}
+  }] (-0.35, \R) -- (-0.35, -\R) arc[start angle=-90, end angle=90, radius=\R];
+
+  % Current label I
+  \node[left=2pt] at (-0.35, -0.02) {$I$};
+\end{tikzpicture}

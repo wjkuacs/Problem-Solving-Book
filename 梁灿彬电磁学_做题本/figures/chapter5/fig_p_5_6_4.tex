@@ -1,0 +1,45 @@
+% Figure 5.6.4: Crank-shaped wire MNPQ in a vertical magnetic field B
+\begin{tikzpicture}[scale=1.0]
+  \coordinate (O) at (-2.4, 0);
+  \coordinate (M) at (-1.0, 0);
+  \coordinate (N) at (-1.9, -0.65);
+  \coordinate (P) at (0.2, -0.65);
+  \coordinate (Q) at (1.1, 0);
+  \coordinate (Op) at (2.5, 0);
+
+  % Dashed axis extensions
+  \draw[dashed, thick] (O) -- (-1.8, 0);
+  \draw[dashed, thick] (1.8, 0) -- (Op);
+  \node[below] at (O) {$O$};
+  \node[below] at (Op) {$O'$};
+
+  % Wire path
+  \draw[very thick, postaction={decorate}, decoration={markings,
+    mark=at position 0.5 with {\arrow{Latex}}
+  }] (-1.8, 0) -- (M);
+
+  \draw[very thick, postaction={decorate}, decoration={markings,
+    mark=at position 0.5 with {\arrow{Latex}}
+  }] (M) -- (N);
+
+  \draw[very thick, postaction={decorate}, decoration={markings,
+    mark=at position 0.5 with {\arrow{Latex}}
+  }] (N) -- (P) node[midway, below=2pt] {$I$};
+
+  \draw[very thick, postaction={decorate}, decoration={markings,
+    mark=at position 0.5 with {\arrow{Latex}}
+  }] (P) -- (Q);
+
+  \draw[very thick, postaction={decorate}, decoration={markings,
+    mark=at position 0.5 with {\arrow{Latex}}
+  }] (Q) -- (1.8, 0);
+
+  % Vertex labels
+  \node[above] at (M) {$M$};
+  \node[below left=-1pt] at (N) {$N$};
+  \node[below] at (P) {$P$};
+  \node[above] at (Q) {$Q$};
+
+  % Magnetic field B
+  \draw[->, >=Latex, thick] (-0.35, -0.45) -- (-0.35, 0.75) node[right] {$\bm{B}$};
+\end{tikzpicture}

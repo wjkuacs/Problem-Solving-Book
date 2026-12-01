@@ -1,0 +1,23 @@
+% 习题2.5.2图
+\begin{tikzpicture}[scale=0.95]
+  % 三个共线点电荷
+  \coordinate (L) at (-2.0, 0);
+  \coordinate (M) at (0, 0);
+  \coordinate (R) at (2.0, 0);
+
+  \draw[thick] (L) -- (R);
+  \node[dot_node] at (L) {};
+  \node[dot_node] at (M) {};
+  \node[dot_node] at (R) {};
+
+  \node[below=3pt] at (L) {$-q$};
+  \node[below=3pt] at (M) {$q$};
+  \node[below=3pt] at (R) {$-q$};
+
+  % 距离 a 标注
+  \draw[thin] (L) -- ++(0, 0.55);
+  \draw[thin] (M) -- ++(0, 0.55);
+  \draw[thin] (R) -- ++(0, 0.55);
+  \draw[<->, >=Latex, thin] (-2.0, 0.38) -- (0, 0.38) node[midway, fill=white, inner sep=2pt] {$a$};
+  \draw[<->, >=Latex, thin] (0, 0.38) -- (2.0, 0.38) node[midway, fill=white, inner sep=2pt] {$a$};
+\end{tikzpicture}

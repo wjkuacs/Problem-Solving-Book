@@ -1,0 +1,30 @@
+% Figure 5.5.7: Conducting strip in a uniform horizontal magnetic field
+\begin{tikzpicture}[scale=1.0]
+  % Magnetic field lines B
+  \foreach \y in {-1.25, -0.75, -0.25, 0.25, 0.75, 1.25} {
+    \draw[->, >=Latex, thick] (-1.8, \y) -- (1.8, \y);
+  }
+  \node[right] at (1.85, 0) {$B$};
+
+  % Conducting strip
+  \draw[very thick] (-0.24, -1.0) rectangle (0.24, 1.0);
+
+  % Crosses inside the strip
+  \foreach \y in {-0.75, -0.25, 0.25, 0.75} {
+    \draw[thick] (-0.08, \y-0.08) -- (0.08, \y+0.08);
+    \draw[thick] (-0.08, \y+0.08) -- (0.08, \y-0.08);
+  }
+
+  % Dimension l on left
+  \draw[thin] (-0.32, 1.0) -- (-0.78, 1.0);
+  \draw[thin] (-0.32, -1.0) -- (-0.78, -1.0);
+  \draw[<->, >=Latex, thin] (-0.60, -1.0) -- (-0.60, 1.0)
+    node[midway, fill=white, inner sep=1.5pt] {$l$};
+
+  % Dimension d at bottom
+  \draw[thin] (-0.24, -1.08) -- (-0.24, -1.75);
+  \draw[thin] (0.24, -1.08) -- (0.24, -1.75);
+  \draw[->, >=Latex, thin] (-0.75, -1.58) -- (-0.24, -1.58);
+  \draw[->, >=Latex, thin] (0.75, -1.58) -- (0.24, -1.58);
+  \node[fill=white, inner sep=1.5pt] at (0, -1.58) {$d$};
+\end{tikzpicture}

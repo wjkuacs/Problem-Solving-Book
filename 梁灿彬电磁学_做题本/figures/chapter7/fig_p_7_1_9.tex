@@ -1,0 +1,36 @@
+% 习题7.1.9图
+\begin{tikzpicture}[scale=1.0]
+  % Interface line (upper: vacuum mu_0, lower: medium mu_r)
+  \draw[thick] (-1.8, 0) -- (3.6, 0);
+
+  % Sphere S centered on interface
+  \draw[thick] (0, 0) circle (0.95);
+  \node[above left] at (-0.65, 0.72) {$S$};
+
+  % Normal dashed line
+  \draw[dashed, thick] (0, 0) -- (0, 1.45);
+
+  % Magnetic field B entering from lower-left and exiting upper-right at angle theta
+  \draw[bfield] (-1.2, -1.2) -- (0, 0);
+  \node[below right] at (-1.0, -0.95) {$\bm{B}$};
+  \draw[bfield] (0, 0) -- (62:1.75) node[right] {$\bm{B}$};
+
+  % Angle theta
+  \draw (0, 0.45) arc[start angle=90, end angle=62, radius=0.45];
+  \node at (76:0.65) {$\theta$};
+
+  % Labels mu_0 and mu_r
+  \node[above] at (1.55, 0.05) {$\mu_0$};
+  \node[below] at (1.55, -0.25) {$\mu_r$};
+
+  % Rectangular Ampere loop of length l straddling interface
+  \draw[thick, postaction={decorate}, decoration={markings,
+    mark=at position 0.25 with {\arrow{Latex}},
+    mark=at position 0.75 with {\arrow{Latex}}}]
+    (2.0, 0.14) -- (3.3, 0.14) -- (3.3, -0.14) -- (2.0, -0.14) -- cycle;
+
+  % Length l dimension
+  \draw[thin] (2.0, 0.22) -- (2.0, 0.75);
+  \draw[thin] (3.3, 0.22) -- (3.3, 0.75);
+  \draw[<->, >=Latex, thin] (2.0, 0.58) -- (3.3, 0.58) node[midway, fill=white, inner sep=1.5pt] {$l$};
+\end{tikzpicture}

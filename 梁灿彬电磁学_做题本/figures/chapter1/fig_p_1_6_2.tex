@@ -1,0 +1,15 @@
+% 习题1.6.2图
+\begin{tikzpicture}[scale=1.0]
+  % Line connecting charges
+  \draw[thick] (-0.8, 0) -- (3.4, 0);
+
+  % Charges +q and -3q
+  \node[dot_node, label=below:$+q$] (Q1) at (0, 0) {};
+  \draw[thick, fill=white] (2.6, 0) circle (2.2pt);
+  \node[below=2pt] at (2.6, 0) {$-3q$};
+
+  % Distance d dimension
+  \draw (0, 0.08) -- (0, 0.7);
+  \draw (2.6, 0.08) -- (2.6, 0.7);
+  \draw[<->, >=Latex, thin] (0, 0.52) -- (2.6, 0.52) node[midway, above] {$d$};
+\end{tikzpicture}

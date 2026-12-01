@@ -1,0 +1,23 @@
+% fig_ex_4_6.tex
+\begin{circuitikz}[european, scale=0.95, transform shape]
+  % Dashed enclosure
+  \draw[dashed, thick] (-0.3,-0.3) rectangle (2.6,3.3);
+  % Two parallel cells inside
+  \draw (0.5,0) -- (0.5,3.0);
+  \draw (1.7,0) -- (1.7,3.0);
+  \draw (0.5,3.0) to[battery1] (0.5,0);
+  \draw (1.7,3.0) to[battery1] (1.7,0);
+  \node[left] at (0.35,1.8) {$\mathcal{E}$};
+  \node[left] at (0.35,1.15) {$R_{\text{内}}$};
+  \node[right] at (1.85,1.8) {$\mathcal{E}$};
+  \node[right] at (1.85,1.15) {$R_{\text{内}}$};
+
+  % Top and bottom rails with open terminals
+  \draw (0.5,3.0) -- (3.8,3.0) node[ocirc] {};
+  \draw (0.5,0) -- (3.8,0) node[ocirc] {};
+  \node[dot_node] at (1.7,3.0) {};
+  \node[dot_node] at (1.7,0) {};
+
+  % U0 arrow
+  \draw[->] (3.3,2.5) -- (3.3,0.5) node[midway, right] {$U_0$};
+\end{circuitikz}

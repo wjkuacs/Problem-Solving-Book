@@ -1,12 +1,20 @@
 % TikZ vector diagram; given geometry only.
 \begin{tikzpicture}[line width=.65pt,>=Latex,font=\small,ray/.style={postaction={decorate},decoration={markings,mark=at position .56 with {\arrow{Latex}}}}]
-\draw (-2,0)--(1.6,1)--(2.8,-.1)--(1.6,-1.1)--cycle;\node[left] at (-2,0) {$A$};
-\node[above] at (1.6,1) {$B$};
-\node[right] at (2.8,-0.1) {$C$};
-\node[below] at (1.6,-1.1) {$D$};
-\node[above] at (-1.5,0) {$\alpha$};
-\node[left] at (2.5,-0.1) {$2\alpha$};
-\draw[ray] (-2.5,0.8) -- (0.5,0.69);
-\draw[ray] (0.7,-0.825) -- (3,-1.3);
+\draw[] (0,0) -- (2.598,1.5) -- (3.464,0) -- (2.598,-1.5) -- (0,0);
+\draw[ray] (5.3,1.02) -- (3.2,0.457);
+\draw[ray] (3.2,0.457) -- (0.7518077149842215,-0.43406911950590216);
+\draw[ray] (0.7518077149842215,-0.43406911950590216) -- (0.6128755657282446,0.3538542527299335);
+\draw[ray] (0.6128755657282446,0.3538542527299335) -- (2.6711708854964478,-1.3732605909414872);
+\draw[ray] (2.6711708854964478,-1.3732605909414872) -- (5,-2.4);
+\node[left] at (0,0) {$A,\alpha$};
+\node[above] at (2.598,1.5) {$B,\beta$};
+\node[right] at (3.464,0) {$C,2\alpha$};
+\node[below] at (2.598,-1.5) {$D,\beta$};
+\node[above right] at (3.2,0.457) {1};
+\node[below left] at (0.7518077149842215,-0.43406911950590216) {2};
+\node[above left] at (0.6128755657282446,0.3538542527299335) {3};
+\node[below right] at (2.6711708854964478,-1.3732605909414872) {4};
+\draw[thin,dashed] (2.8102885682970027,0.23200000000000004) -- (3.5897114317029977,0.6819999999999999);
+\draw[thin,dashed] (2.2814594537934503,-1.1482605909414874) -- (3.0608823171994453,-1.598260590941487);
 
 \end{tikzpicture}

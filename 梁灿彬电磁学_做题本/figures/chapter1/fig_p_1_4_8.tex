@@ -1,0 +1,24 @@
+% 习题1.4.8图
+\begin{tikzpicture}[scale=1.0]
+  % Large charged sphere (filled gray) with off-center white cavity
+  \fill[gray!35] (0, 0) circle (1.5);
+  \draw[thick] (0, 0) circle (1.5);
+  \fill[white] (0.55, 0) circle (0.72);
+  \draw[thick] (0.55, 0) circle (0.72);
+
+  % Horizontal axis line through M, P, O, O'
+  \draw[thick] (-2.3, 0) -- (1.7, 0);
+
+  % Points M, P, O, O'
+  \node[dot_node, label=below:$M$] (M) at (-2.1, 0) {};
+  \draw[thick, fill=white] (-0.65, 0) circle (2pt) node[below=2pt] {$P$};
+  \node[dot_node, label={[below=1pt, xshift=3pt]:$O$}] (O) at (0, 0) {};
+  \node[dot_node, label=below:$O'$] (Op) at (0.55, 0) {};
+
+  % Radius a and b vectors
+  \draw[vec] (O) -- (118:1.5) node[midway, left] {$a$};
+  \draw[vec] (Op) -- ($(Op) + (45:0.72)$) node[midway, above left=-2pt] {$b$};
+
+  % Unit vector e_c
+  \draw[vec] (O) -- (0.42, 0) node[midway, above] {$\bm{e}_c$};
+\end{tikzpicture}

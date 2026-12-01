@@ -1,0 +1,31 @@
+% Figure 5.3.1: Rectangular loop CDEF next to a long straight current I
+\begin{tikzpicture}[scale=1.0]
+  \def\a{0.85}
+  \def\b{2.1}
+  \def\l{2.4}
+
+  % Long straight wire
+  \draw[very thick, postaction={decorate}, decoration={markings,
+    mark=at position 0.68 with {\arrow{Latex}}
+  }] (0, -0.6) -- (0, \l+0.5);
+  \node[left] at (0, 1.55) {$I$};
+
+  % Rectangular loop CDEF
+  \draw[very thick] (\a, 0) -- (\a, \l) -- (\b, \l) -- (\b, 0) -- cycle;
+  \node[above left=-1pt] at (\a, \l) {$C$};
+  \node[above right=-1pt] at (\b, \l) {$D$};
+  \node[below right=-1pt] at (\b, 0) {$E$};
+  \node[below left=-1pt] at (\a, 0) {$F$};
+
+  % Dimension a
+  \draw[<->, >=Latex, thin] (0, 1.25) -- (\a, 1.25) node[midway, below] {$a$};
+
+  % Dimension b
+  \draw[thin] (\b, -0.1) -- (\b, -0.55);
+  \draw[<->, >=Latex, thin] (0, -0.35) -- (\b, -0.35) node[midway, fill=white, inner sep=1.5pt] {$b$};
+
+  % Dimension l
+  \draw[thin] (\b+0.12, \l) -- (\b+0.55, \l);
+  \draw[thin] (\b+0.12, 0) -- (\b+0.55, 0);
+  \draw[<->, >=Latex, thin] (\b+0.38, 0) -- (\b+0.38, \l) node[midway, fill=white, inner sep=1.5pt] {$l$};
+\end{tikzpicture}

@@ -1,0 +1,29 @@
+% fig_p_6_5_3: 图6-27 同轴电缆
+\begin{tikzpicture}[scale=0.95]
+  % Outer cylinder left ellipse
+  \draw[thick] (0,0) ellipse (0.72 and 1.2);
+  % Inner cylinder left ellipse
+  \draw[thick] (0,0) ellipse (0.24 and 0.52);
+  % Outer cylinder top & bottom
+  \draw[thick] (0,1.2) -- (4.2,1.2);
+  \draw[thick] (0,-1.2) -- (4.2,-1.2);
+  % Right wavy edge
+  \draw[thick] (4.2,1.2) .. controls (4.5,0.7) and (3.9,0.3) .. (4.2,0) .. controls (4.5,-0.4) and (3.9,-0.8) .. (4.2,-1.2);
+  % Inner cylinder dashed lines
+  \draw[dashed, thick] (0,0.52) -- (4.2,0.52);
+  \draw[dashed, thick] (0,-0.52) -- (4.2,-0.52);
+  % Radii R1 and R2
+  \draw[thin] (0,0) -- (0,0.52) node[midway, left=1pt, fill=white, inner sep=0.5pt] {$R_1$};
+  \draw[thin] (0,0) -- (-0.54,-0.78) node[below left] {$R_2$};
+  % Current arrows I
+  \draw[current] (1.1,1.2) -- (1.7,1.2) node[midway, above] {$I$};
+  \draw[current] (1.8,0.52) -- (2.4,0.52) node[midway, below] {$I$};
+  % Shaded area S (unit length)
+  \fill[pattern=north east lines, pattern color=gray!65] (1.4,-1.2) rectangle (2.9,-0.52);
+  \draw[thick] (1.4,-1.2) -- (1.4,-0.52) -- (2.9,-0.52) -- (2.9,-1.2);
+  \node[fill=white, inner sep=1pt] at (2.15,-0.86) {$S$};
+  % Dimension unit length
+  \draw[dashed, thin] (1.4,-1.2) -- (1.4,-1.7);
+  \draw[dashed, thin] (2.9,-1.2) -- (2.9,-1.7);
+  \draw[<->, >=Latex] (1.4,-1.55) -- (2.9,-1.55) node[midway, fill=white, inner sep=1.5pt, font=\small] {单位长};
+\end{tikzpicture}

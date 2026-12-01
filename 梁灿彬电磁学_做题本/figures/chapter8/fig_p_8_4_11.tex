@@ -1,0 +1,19 @@
+% fig_p_8_4_11.tex - Problem 8.4.11
+\begin{tikzpicture}[scale=1.0]
+  % Left & right vertical buses
+  \draw[thick] (0, 0) -- (0, 2.8);
+  \draw[thick] (4.6, 0) -- (4.6, 2.8);
+  \node[dot_node] at (0, 1.4) {};
+  \node[dot_node] at (4.6, 1.4) {};
+
+  % Three branches y = 2.8, 1.4, 0
+  \foreach \y/\idx in {2.8/1, 1.4/2, 0/3} {
+    \draw[thick] (0, \y) -- (4.6, \y);
+    \filldraw[fill=white, draw=black, thick] (1.1, \y) circle (0.28);
+    \node at (1.1, \y) {$\sim$};
+    \draw[->, >=Latex, thin] (0.9, \y+0.42) -- (1.3, \y+0.42) node[midway, above] {$e_{\idx}$};
+    \draw[->, >=Latex, thin] (1.75, \y+0.2) -- (2.35, \y+0.2) node[midway, above] {$i_{\idx}$};
+    \node[resistor_box, fill=gray!35, thick] (Z\idx) at (3.45, \y) {};
+    \node[above=2pt] at (Z\idx.north) {$Z$};
+  }
+\end{tikzpicture}

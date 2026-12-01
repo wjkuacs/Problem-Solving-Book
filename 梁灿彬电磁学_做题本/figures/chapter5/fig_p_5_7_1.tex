@@ -1,0 +1,33 @@
+% Figure 5.7.1: Square current loop in 3D with point P on its axis
+\begin{tikzpicture}[scale=1.0]
+  % Square loop in perspective
+  \coordinate (BL) at (0, -1.0);
+  \coordinate (TL) at (0, 0.7);
+  \coordinate (TR) at (1.05, 1.45);
+  \coordinate (BR) at (1.05, -0.25);
+  \coordinate (O) at (0.525, 0.225);
+  \coordinate (P) at (3.25, 0.225);
+
+  % Loop edges
+  \draw[very thick, postaction={decorate}, decoration={markings,
+    mark=at position 0.55 with {\arrow{Latex}}
+  }] (TL) -- (BL) node[pos=0.55, left=1pt] {$I$};
+  \draw[very thick] (BL) -- (BR) -- (TR) -- (TL);
+
+  % Dimension l along top edge
+  \draw[dashed] (TL) -- ++(0, 0.45);
+  \draw[dashed] (TR) -- ++(0, 0.45);
+  \draw[<->, >=Latex, thin] ($(TL)+(0,0.32)$) -- ($(TR)+(0,0.32)$)
+    node[midway, fill=white, inner sep=1.5pt] {$l$};
+
+  % Axis OP
+  \draw[very thick] (O) -- (P);
+  \node[dot_node, label={above:$O$}] at (O) {};
+  \node[dot_node, label={above:$P$}] at (P) {};
+
+  % Dimension x
+  \draw[dashed] (O) -- ++(0, -0.55);
+  \draw[dashed] (P) -- ++(0, -0.55);
+  \draw[<->, >=Latex, thin] ($(O)+(0,-0.40)$) -- ($(P)+(0,-0.40)$)
+    node[midway, fill=white, inner sep=1.5pt] {$x$};
+\end{tikzpicture}

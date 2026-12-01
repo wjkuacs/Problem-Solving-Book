@@ -1,0 +1,19 @@
+% fig_p_6_3_6: 习题6.3.6图
+\begin{tikzpicture}[scale=0.9]
+  % Magnetic field (into page)
+  \foreach \x in {0.8,1.7,2.6,3.5} {
+    \foreach \y in {-0.9,-0.2,0.7,1.4} {
+      \node[teal!70!black, font=\small] at (\x,\y) {$\times$};
+    }
+  }
+  % Axis line
+  \draw[thin] (-0.3,0) -- (1.6,0);
+  \draw[dash dot, thin] (1.6,0) -- (2.7,0);
+  \draw[thin] (2.7,0) -- (4.0,0);
+  % Crank and semicircular wire
+  \draw[very thick] (0.2,-0.32) -- (0.5,-0.32) -- (0.5,0) -- (1.1,0) arc (180:0:1.05) -- (3.8,0);
+  % Handle on crank
+  \draw[thick, rounded corners=2pt, fill=white] (-0.45,-0.39) rectangle (0.2,-0.25);
+  % Rotation arrow on shaft
+  \draw[->, >=Latex] (0.78,0.22) arc (110:420:0.12 and 0.24);
+\end{tikzpicture}

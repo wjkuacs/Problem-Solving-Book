@@ -1,0 +1,43 @@
+% fig_ex_8_2.tex - Chapter 8 Example 2 (图8-19)
+\begin{tikzpicture}[scale=1.0]
+  % Left AC source
+  \draw[thick] (0, 0) -- (0, 2.8) -- (4.6, 2.8) -- (4.6, 0) -- (0, 0);
+  \filldraw[fill=white, draw=black, thick] (0, 1.4) circle (0.3);
+  \node at (0, 1.4) {$\sim$};
+
+  % Middle-left R and L branch
+  \draw[thick] (1.3, 2.8) -- (1.3, 2.4);
+  \node[resistor_box, rotate=90, thick] (R1) at (1.3, 2.05) {};
+  \node[right=4pt] at (R1.south) {$R$};
+  \draw[thick] (1.3, 1.65) -- (1.3, 1.15);
+  \draw[thick, inductor_coil] (1.3, 1.15) -- (1.3, 0.25);
+  \draw[thick] (1.3, 0.25) -- (1.3, 0);
+  % Iron core bar beside inductor
+  \draw[very thick] (1.58, 0.22) -- (1.58, 1.18);
+  \node[right=8pt] at (1.58, 0.7) {$L$};
+
+  % Voltage arrows u1, u2
+  \draw[->, >=Latex, thin] (0.95, 2.45) -- (0.95, 1.65) node[midway, left] {$u_1$};
+  \draw[->, >=Latex, thin] (0.95, 1.1) -- (0.95, 0.3) node[midway, left] {$u_2$};
+
+  % Middle-right voltmeters V1 and V2
+  \draw[thick] (2.9, 2.8) -- (2.9, 0);
+  \draw[thick] (1.3, 1.4) -- (2.9, 1.4);
+  \filldraw[fill=white, draw=black, thick] (2.9, 2.1) circle (0.3);
+  \node at (2.9, 2.1) {$\mathrm{V_1}$};
+  \node[right=9pt] at (2.9, 2.1) {\SI{110}{V}};
+
+  \filldraw[fill=white, draw=black, thick] (2.9, 0.7) circle (0.3);
+  \node at (2.9, 0.7) {$\mathrm{V_2}$};
+  \node[right=9pt] at (2.9, 0.7) {\SI{190}{V}};
+
+  % Rightmost voltmeter V
+  \filldraw[fill=white, draw=black, thick] (4.6, 1.4) circle (0.3);
+  \node at (4.6, 1.4) {$\mathrm{V}$};
+  \node[right=9pt] at (4.6, 1.4) {\SI{220}{V}};
+
+  % Junction dots
+  \foreach \p in {(1.3,2.8), (2.9,2.8), (1.3,1.4), (2.9,1.4), (1.3,0), (2.9,0)} {
+    \node[dot_node] at \p {};
+  }
+\end{tikzpicture}

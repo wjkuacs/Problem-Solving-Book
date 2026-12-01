@@ -1,0 +1,37 @@
+% fig_p_6_8_7: 习题6.8.7图
+\begin{tikzpicture}[scale=0.95]
+  % Left DC source E
+  \draw[thick] (0,0) -- (0,1.1);
+  \draw[thick] (-0.28,1.22) -- (0.28,1.22);
+  \draw[very thick] (-0.15,1.1) -- (0.15,1.1);
+  \draw[thick] (0,1.22) -- (0,2.3);
+  \node[right] at (0.22,1.16) {$\mathcal{E}$};
+  % Top-left S1 and R1
+  \draw[thick] (0,2.3) -- (0.5,2.3);
+  \draw[thick] (1.2,2.3) -- (0.55,2.05);
+  \node[above] at (0.85,2.38) {$\mathrm{S}_1$};
+  \draw[thick] (1.2,2.3) -- (2.8,2.3);
+  \draw[fill=white, thick] (1.2,2.3) circle (1.8pt);
+  \node[resistor_box] at (2.0,2.3) {};
+  \node[above] at (2.0,2.5) {$R_1$};
+  % Middle branch S2
+  \draw[thick] (2.8,2.3) -- (2.8,1.45);
+  \draw[thick] (2.8,0.75) -- (2.6,1.4);
+  \draw[thick] (2.8,0.75) -- (2.8,0);
+  \draw[fill=white, thick] (2.8,0.75) circle (1.8pt);
+  \node[dot_node] at (2.8,2.3) {};
+  \node[dot_node] at (2.8,0) {};
+  \node[left] at (2.6,1.05) {$\mathrm{S}_2$};
+  % Top-right R2
+  \draw[thick] (2.8,2.3) -- (4.6,2.3);
+  \node[resistor_box] at (3.7,2.3) {};
+  \node[above] at (3.7,2.5) {$R_2$};
+  % Bottom wire
+  \draw[thick] (0,0) -- (4.6,0);
+  % Right branch L
+  \draw[thick] (4.6,2.3) -- (4.6,1.8);
+  \draw[thick, inductor_coil] (4.6,1.8) -- (4.6,0.5);
+  \draw[thick] (4.6,0.5) -- (4.6,0);
+  \node[left] at (4.4,1.15) {$L$};
+  \draw[current] (4.92,1.75) -- (4.92,0.55) node[midway, right] {$i$};
+\end{tikzpicture}

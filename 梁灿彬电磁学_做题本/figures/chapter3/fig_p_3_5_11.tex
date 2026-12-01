@@ -1,0 +1,21 @@
+% fig_p_3_5_11.tex - Problem 3.5.11
+\begin{tikzpicture}[scale=1.0]
+  % Left region (epsilon_r1)
+  \fill[gray!20] (-1.8, 0) rectangle (0, 3.6);
+  \node at (-0.9, 1.8) {$\varepsilon_{\mathrm{r1}}$};
+
+  % Middle charged dielectric slab (thickness b, rho_0, epsilon_r)
+  \fill[gray!45] (0, 0) rectangle (1.1, 3.6);
+  \draw[thick] (0, 0) -- (0, 3.6);
+  \draw[thick] (1.1, 0) -- (1.1, 3.6);
+  \node at (0.55, 3.0) {$\rho_0$};
+  \node at (0.55, 1.8) {$\varepsilon_{\mathrm{r}}$};
+  \node at (0.55, 0.6) {$b$};
+
+  % Right region (epsilon_r2)
+  \node at (2.0, 1.8) {$\varepsilon_{\mathrm{r2}}$};
+
+  % Dimension arrows for slab thickness b near bottom
+  \draw[->, >=Latex, thin] (-0.9, 0.35) -- (0, 0.35);
+  \draw[->, >=Latex, thin] (2.0, 0.35) -- (1.1, 0.35);
+\end{tikzpicture}

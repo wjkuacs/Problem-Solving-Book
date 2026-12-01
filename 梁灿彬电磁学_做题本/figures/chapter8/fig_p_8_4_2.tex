@@ -1,0 +1,33 @@
+% fig_p_8_4_2.tex - Problem 8.4.2
+\begin{tikzpicture}[scale=1.0]
+  % Left & right terminals
+  \coordinate (L) at (0, 1.0);
+  \coordinate (R) at (4.6, 1.0);
+  \draw[thick] (L) -- (0.7, 1.0);
+  \draw[thick] (3.9, 1.0) -- (R);
+
+  % Top branch: R1 + C
+  \draw[thick] (0.7, 1.0) -- (0.7, 1.8) -- (2.45, 1.8);
+  \draw[thick] (2.65, 1.8) -- (3.9, 1.8) -- (3.9, 1.0);
+  \node[resistor_box, thick] (R1) at (1.5, 1.8) {};
+  \node[above=2pt] at (R1.north) {$R_1$};
+  \draw[very thick] (2.45, 1.55) -- (2.45, 2.05);
+  \draw[very thick] (2.65, 1.55) -- (2.65, 2.05);
+  \node[below=6pt] at (2.55, 1.8) {$C$};
+  \draw[->, >=Latex, thin] (2.2, 2.2) -- (2.9, 2.2) node[midway, above] {$i_1$};
+
+  % Bottom branch: R2 + L
+  \draw[thick] (0.7, 1.0) -- (0.7, 0.2) -- (2.1, 0.2);
+  \draw[thick, inductor_coil] (2.1, 0.2) -- (3.15, 0.2);
+  \draw[thick] (3.15, 0.2) -- (3.9, 0.2) -- (3.9, 1.0);
+  \node[resistor_box, thick] (R2) at (1.5, 0.2) {};
+  \node[below=2pt] at (R2.south) {$R_2$};
+  \node[above=5pt] at (2.625, 0.2) {$L$};
+  \draw[->, >=Latex, thin] (2.2, -0.15) -- (2.9, -0.15) node[midway, below] {$i_2$};
+
+  % Junction dots & terminal circles
+  \node[dot_node] at (0.7, 1.0) {};
+  \node[dot_node] at (3.9, 1.0) {};
+  \filldraw[fill=white, draw=black, thick] (L) circle (1.8pt);
+  \filldraw[fill=white, draw=black, thick] (R) circle (1.8pt);
+\end{tikzpicture}

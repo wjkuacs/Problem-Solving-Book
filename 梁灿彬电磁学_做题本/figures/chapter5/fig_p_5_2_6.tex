@@ -1,0 +1,23 @@
+% Figure 5.2.6: Long straight wire with a rectangular detour
+\begin{tikzpicture}[scale=1.0]
+  \def\a{1.8}
+  \def\b{1.1}
+
+  % Wire path
+  \draw[thick, postaction={decorate}, decoration={markings,
+    mark=at position 0.10 with {\arrow{Latex}},
+    mark=at position 0.31 with {\arrow{Latex}},
+    mark=at position 0.50 with {\arrow{Latex}},
+    mark=at position 0.69 with {\arrow{Latex}},
+    mark=at position 0.90 with {\arrow{Latex}}
+  }] (0, 2.0) -- (0, 0.5*\b) -- (\a, 0.5*\b) -- (\a, -0.5*\b) -- (0, -0.5*\b) -- (0, -2.0);
+
+  % Center O
+  \node[dot_node, label={right:$O$}] at (0.5*\a, 0) {};
+
+  % Labels
+  \node[left] at (0, 1.35) {$I$};
+  \node[left] at (0, -1.35) {$I$};
+  \node[above] at (0.5*\a, 0.5*\b) {$a$};
+  \node[right] at (\a, 0) {$b$};
+\end{tikzpicture}

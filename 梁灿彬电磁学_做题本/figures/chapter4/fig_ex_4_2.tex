@@ -1,0 +1,24 @@
+% fig_ex_4_2.tex
+\begin{tikzpicture}[scale=1.0]
+  \def\R{1.65}
+  % Draw 8 arcs with gaps for the 8 cells
+  \foreach \k in {0,1,...,7} {
+    \pgfmathsetmacro{\aStart}{\k*45 + 4}
+    \pgfmathsetmacro{\aEnd}{\k*45 + 41}
+    \draw[thick] (\aStart:\R) arc (\aStart:\aEnd:\R);
+  }
+  % Draw 8 cells around the ring (long plate on CCW side, short thick plate on CW side)
+  \foreach \k in {0,1,...,7} {
+    \pgfmathsetmacro{\ang}{\k*45}
+    \begin{scope}[rotate=\ang]
+      % CCW side (ang + 4 deg): long plate
+      \draw[thick] ({\R-0.24}, 0.11) -- ({\R+0.24}, 0.11);
+      % CW side (ang - 4 deg): short thick plate
+      \draw[very thick] ({\R-0.13}, -0.11) -- ({\R+0.13}, -0.11);
+    \end{scope}
+  }
+  % Nodes A, B, C
+  \node[dot_node, label=105:$A$] at (104:\R) {};
+  \node[dot_node, label=75:$B$] at (76:\R) {};
+  \node[dot_node, label=right:$C$] at (-18:\R) {};
+\end{tikzpicture}

@@ -1,0 +1,41 @@
+% 图2-10 无限大接地导体板在点电荷 q 影响下的感生电荷面密度的计算
+\begin{tikzpicture}[scale=0.95]
+  % 接地金属平板
+  \draw[thick, fill=gray!8] (0, -1.5) rectangle (0.85, 1.9);
+
+  % 接地符号
+  \draw[thick] (0.85, -1.1) -- (1.25, -1.1) -- (1.25, -1.42);
+  \draw[thick] (1.03, -1.42) -- (1.47, -1.42);
+  \draw[thick] (1.11, -1.51) -- (1.39, -1.51);
+  \draw[thick] (1.19, -1.60) -- (1.31, -1.60);
+
+  % 点电荷 q 与垂足 O
+  \coordinate (Q) at (-2.0, -0.75);
+  \coordinate (O) at (0, -0.75);
+  \coordinate (A) at (0, 0.95);
+  \coordinate (B) at (0.22, 0.95);
+
+  \node[dot_node] at (Q) {};
+  \node[left=2pt of Q] {$q$};
+  \node[dot_node] at (O) {};
+  \node[below left=1pt and 1pt of O] {$O$};
+
+  % 虚线连线与距离 l
+  \draw[dashed, thick] (Q) -- node[below=2pt] {$l$} (O);
+  \draw[dashed, thick] (Q) -- (A);
+
+  % 角度 theta
+  \pic[draw, thin, angle radius=0.52cm, angle eccentricity=1.35, "$\theta$"] {angle = O--Q--A};
+
+  % 面元 Delta S 与 A, B 点
+  \draw[ultra thick] (0, 0.68) -- (0, 1.22);
+  \node[dot_node] at (A) {};
+  \node[left=2pt of A] {$A$};
+  \node[dot_node] at (B) {};
+  \node[below=2pt of B] {$B$};
+  \draw[thin] (-0.35, 1.38) node[left] {$\Delta S$} -- (0, 1.15);
+
+  % 单位矢量 e_r 和 e_n
+  \draw[vec] (A) -- ($(A)!0.95cm!180:(Q)$) node[right=1pt] {$\bm{e}_r$};
+  \draw[vec] (A) -- (0.95, 0.95) node[below=1pt] {$\bm{e}_{\mathrm{n}}$};
+\end{tikzpicture}

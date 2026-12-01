@@ -1,0 +1,31 @@
+% Figure 5.2.15: Semicircular sheet of parallel currents inside a circle
+\begin{tikzpicture}[scale=1.0]
+  \def\R{1.45}
+  \coordinate (O) at (0,0);
+
+  % Outer circle
+  \draw[thick] (O) circle (\R);
+
+  % Parallel vertical currents in the right semicircle
+  \begin{scope}
+    \clip (0, -\R) rectangle (\R, \R);
+    \clip (O) circle (\R);
+    \foreach \x in {0, 0.12, ..., 1.44} {
+      \draw[thin, postaction={decorate}, decoration={markings,
+        mark=at position 0.56 with {\arrow{Latex[length=3.5pt, width=2.5pt]}}
+      }] (\x, -\R) -- (\x, \R);
+    }
+  \end{scope}
+
+  % Center O and dashed axes
+  \node[dot_node, label={below left=-1pt:$O$}] at (O) {};
+  \draw[dashed] (0, \R) -- (0, \R+0.55);
+  \draw[dashed] (O) -- (\R+0.55, 0);
+
+  % Current label I
+  \node[left=1pt] at (0, 0.35) {$I$};
+
+  % Arc dimension L
+  \draw[<->, >=Latex, thin] (90:\R+0.42) arc[start angle=90, end angle=0, radius=\R+0.42]
+    node[midway, fill=white, inner sep=1.5pt] {$L$};
+\end{tikzpicture}

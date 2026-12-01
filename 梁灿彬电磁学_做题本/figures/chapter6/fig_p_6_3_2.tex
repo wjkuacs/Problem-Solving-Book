@@ -1,0 +1,30 @@
+% fig_p_6_3_2: 习题6.3.2图
+\begin{tikzpicture}[scale=0.9]
+  % Magnetic field (into page)
+  \foreach \x in {0.5,1.2,1.9,2.8,3.5} {
+    \foreach \y in {0.4,1.0,1.6} {
+      \node[teal!70!black, font=\small] at (\x,\y) {$\times$};
+    }
+  }
+  % Parallel rails
+  \draw[thick, fill=white] (0,1.95) rectangle (4.2,2.08);
+  \draw[thick, fill=white] (0,-0.08) rectangle (4.2,0.05);
+  \node[above] at (0,2.08) {$P$};
+  \node[above] at (4.2,2.08) {$N$};
+  \node[below] at (0,-0.08) {$Q$};
+  \node[below] at (4.2,-0.08) {$M$};
+  % Left resistor R1
+  \draw[thick] (0,0.05) -- (0,1.95);
+  \node[resistor_box, rotate=90] at (0,1.0) {};
+  \node[left] at (-0.2,1.0) {$R_1$};
+  % Right resistor R2
+  \draw[thick] (4.2,0.05) -- (4.2,1.95);
+  \node[resistor_box, rotate=90] at (4.2,1.0) {};
+  \node[right] at (4.4,1.0) {$R_2$};
+  % Moving rod EF
+  \draw[thick, fill=white] (2.32,-0.25) rectangle (2.48,2.25);
+  \node[above left] at (2.32,2.08) {$E$};
+  \node[below left] at (2.32,-0.08) {$F$};
+  % Velocity vector v
+  \draw[vec] (2.48,1.0) -- (3.35,1.0) node[below] {$\bm{v}$};
+\end{tikzpicture}

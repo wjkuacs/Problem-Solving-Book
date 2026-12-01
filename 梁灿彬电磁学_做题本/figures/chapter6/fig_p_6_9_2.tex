@@ -1,0 +1,33 @@
+% fig_p_6_9_2: 习题6.9.2图
+\begin{tikzpicture}[scale=0.95]
+  % Left DC source E
+  \draw[thick] (0,0) -- (0,1.1);
+  \draw[thick] (-0.28,1.22) -- (0.28,1.22);
+  \draw[very thick] (-0.15,1.1) -- (0.15,1.1);
+  \draw[thick] (0,1.22) -- (0,2.3);
+  \node[right] at (0.22,1.16) {$\mathcal{E}$};
+  % Top wire: S and R1
+  \draw[thick] (0,2.3) -- (0.5,2.3);
+  \draw[thick] (1.2,2.3) -- (0.55,2.05);
+  \node[below] at (0.85,2.0) {$\mathrm{S}$};
+  \draw[thick] (1.2,2.3) -- (4.3,2.3);
+  \draw[fill=white, thick] (1.2,2.3) circle (1.8pt);
+  \node[resistor_box] at (2.0,2.3) {};
+  \node[below] at (2.0,2.1) {$R_1$};
+  % Bottom wire
+  \draw[thick] (0,0) -- (4.3,0);
+  % Middle branch C
+  \draw[thick] (2.9,2.3) -- (2.9,1.25);
+  \draw[thick] (2.9,1.05) -- (2.9,0);
+  \draw[very thick] (2.62,1.25) -- (3.18,1.25);
+  \draw[very thick] (2.62,1.05) -- (3.18,1.05);
+  \node[dot_node] at (2.9,2.3) {};
+  \node[dot_node] at (2.9,0) {};
+  \node[right] at (3.22,1.15) {$C$};
+  \draw[current] (2.2,1.5) -- (2.2,0.8) node[below] {$i_C$};
+  \draw[->, >=Latex] (2.52,1.5) -- (2.52,0.8) node[below] {$u_C$};
+  % Right branch R2
+  \draw[thick] (4.3,2.3) -- (4.3,0);
+  \node[resistor_box, rotate=90] at (4.3,1.15) {};
+  \node[right] at (4.5,1.15) {$R_2$};
+\end{tikzpicture}

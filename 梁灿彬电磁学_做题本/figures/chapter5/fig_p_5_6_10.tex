@@ -1,0 +1,18 @@
+% Figure 5.6.10: Small square loop inside a rectangular U-detour of a straight wire
+\begin{tikzpicture}[scale=1.0]
+  \def\a{1.9}
+  \def\b{1.15}
+
+  % Bent straight wire
+  \draw[very thick, postaction={decorate}, decoration={markings,
+    mark=at position 0.08 with {\arrow{Latex}}
+  }] (0, 2.0) -- (0, 0.5*\b) -- (\a, 0.5*\b) -- (\a, -0.5*\b) -- (0, -0.5*\b) -- (0, -2.0);
+
+  % Small square loop at center
+  \draw[very thick] (0.5*\a-0.18, -0.18) rectangle (0.5*\a+0.18, 0.18);
+
+  % Labels
+  \node[right] at (0, 1.45) {$I$};
+  \node[above] at (0.5*\a, 0.5*\b) {$a$};
+  \node[right] at (\a, 0) {$b$};
+\end{tikzpicture}

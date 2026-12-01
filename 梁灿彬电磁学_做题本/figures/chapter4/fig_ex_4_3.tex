@@ -1,0 +1,44 @@
+% fig_ex_4_3.tex
+\begin{circuitikz}[european, scale=0.92, transform shape]
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (2.4,1.6);
+  \coordinate (C) at (4.8,0);
+  \coordinate (D) at (2.4,-1.6);
+
+  % Bridge arms
+  \draw (A) to[R, l=$R_1$] (B);
+  \draw (B) to[R, l=$R_3$] (C);
+  \draw (A) to[R, l_=$R_2$] (D);
+  \draw (D) to[R, l_=$R_4$] (C);
+
+  % Galvanometer branch B-D
+  \draw (B) -- (2.4,0.45);
+  \draw (2.4,-0.45) -- (D);
+  \draw[thick] (2.4,0) circle (0.38) node {\large G};
+  \node[right] at (2.78,-0.52) {$R_{\mathrm{G}}$};
+  \draw[->] (2.65,1.15) -- (2.65,0.65) node[midway, right] {$I_{\mathrm{G}}$};
+
+  % Nodes
+  \node[dot_node, label=left:$A$] at (A) {};
+  \node[dot_node, label=above:$B$] at (B) {};
+  \node[dot_node, label=right:$C$] at (C) {};
+  \node[dot_node, label=below:$D$] at (D) {};
+
+  % External EMF branch
+  \draw (A) -- (0,-3.2) to[battery1, l_=$\mathcal{E}$] (4.8,-3.2) -- (C);
+
+  % Current arrows
+  \draw[->] (-0.32,-1.8) -- (-0.32,-1.0) node[midway, left] {$I$};
+  \draw[->] (0.35,0.48) -- (0.8,0.78) node[midway, above left=-2pt] {$I_1$};
+  \draw[->] (0.35,-0.48) -- (0.8,-0.78) node[midway, below left=-2pt] {$I_2$};
+  \draw[->] (4.0,0.78) -- (4.45,0.48) node[midway, above right=-2pt] {$I_3$};
+  \draw[->] (4.0,-0.78) -- (4.45,-0.48) node[midway, below right=-2pt] {$I_4$};
+
+  % Loop arrows I, II, III (clockwise)
+  \draw[->] (1.28,0.38) arc (120:-150:0.36);
+  \node at (1.28,0.03) {$\mathrm{I}$};
+  \draw[->] (3.52,0.38) arc (120:-150:0.36);
+  \node at (3.52,0.03) {$\mathrm{II}$};
+  \draw[->] (2.2,-2.25) arc (150:-120:0.38);
+  \node at (2.42,-2.58) {$\mathrm{III}$};
+\end{circuitikz}

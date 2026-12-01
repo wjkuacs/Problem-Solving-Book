@@ -1,0 +1,24 @@
+% 习题1.3.9图
+\begin{tikzpicture}[scale=1.0]
+  % Cylinder
+  \draw[very thick] (-0.9, -1.2) -- (-0.9, 1.8);
+  \draw[very thick] (0.9, -1.2) -- (0.9, 1.8);
+  \draw[very thick] (-0.9, -1.2) arc[start angle=180, end angle=360, x radius=0.9, y radius=0.3];
+  \draw[very thick] (0, 1.8) ellipse (0.9 and 0.3);
+
+  % Coordinate axes
+  \coordinate (O) at (0, 0);
+  \draw[dashed_line] (O) -- (0, 1.8);
+  \draw[axis] (0, 1.8) -- (0, 2.55) node[right] {$z$};
+  \draw[axis] (O) -- (-1.35, -0.9) node[left] {$x$};
+  \draw[dashed_line] (O) -- (0.9, 0);
+  \draw[axis] (0.9, 0) -- (1.75, 0) node[below] {$y$};
+  \node[above left] at (O) {$O$};
+
+  % Azimuthal angle phi and vertical line on cylinder surface
+  \coordinate (P) at (0.55, -0.24);
+  \draw[dashed, thick] (O) -- (P);
+  \draw[thin] (P) -- (0.55, 1.56);
+  \draw[->, >=Latex, thin] (-0.36, -0.24) arc[start angle=214, end angle=336, radius=0.45];
+  \node[below] at (0.05, -0.45) {$\varphi$};
+\end{tikzpicture}

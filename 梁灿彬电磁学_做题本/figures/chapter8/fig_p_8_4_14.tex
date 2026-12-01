@@ -1,0 +1,67 @@
+% fig_p_8_4_14.tex - Problem 8.4.14
+\begin{tikzpicture}[scale=1.0]
+  \coordinate (A) at (0, 1.4);
+  \coordinate (B) at (2.4, 2.8);
+  \coordinate (D) at (4.8, 1.4);
+  \coordinate (E) at (2.4, 0.0);
+
+  % Arm AB: R1
+  \draw[thick] (A) -- (B);
+  \node[resistor_box, rotate=30.26, thick] (R1) at ($(A)!0.5!(B)$) {};
+  \node[above left=2pt] at (R1.north) {$R_1$};
+
+  % Arm BD: R3
+  \draw[thick] (B) -- (D);
+  \node[resistor_box, rotate=-30.26, thick] (R3) at ($(B)!0.5!(D)$) {};
+  \node[above right=2pt] at (R3.north) {$R_3$};
+
+  % Arm AE: R2 + C2 in series
+  \coordinate (C2a) at ($(A)!0.66!(E)$);
+  \coordinate (C2b) at ($(A)!0.74!(E)$);
+  \draw[thick] (A) -- (C2a);
+  \draw[thick] (C2b) -- (E);
+  \node[resistor_box, rotate=-30.26, thick] (R2) at ($(A)!0.32!(E)$) {};
+  \node[below left=2pt] at (R2.south) {$R_2$};
+  \draw[very thick] ($(C2a)+(59.74:0.22)$) -- ($(C2a)+(-120.26:0.22)$);
+  \draw[very thick] ($(C2b)+(59.74:0.22)$) -- ($(C2b)+(-120.26:0.22)$);
+  \node[below left=5pt] at ($(A)!0.70!(E)$) {$C_2$};
+
+  % Arm ED: parallel C4 and R4
+  \coordinate (P1) at ($(E)!0.22!(D)$);
+  \coordinate (P2) at ($(E)!0.78!(D)$);
+  \draw[thick] (E) -- (P1);
+  \draw[thick] (P2) -- (D);
+  % Upper branch: C4
+  \draw[thick] (P1) -- ++(120.26:0.35) coordinate (C1);
+  \draw[thick] (P2) -- ++(120.26:0.35) coordinate (C2);
+  \coordinate (C4a) at ($(C1)!0.44!(C2)$);
+  \coordinate (C4b) at ($(C1)!0.56!(C2)$);
+  \draw[thick] (C1) -- (C4a);
+  \draw[thick] (C4b) -- (C2);
+  \draw[very thick] ($(C4a)+(120.26:0.18)$) -- ($(C4a)+(-59.74:0.18)$);
+  \draw[very thick] ($(C4b)+(120.26:0.18)$) -- ($(C4b)+(-59.74:0.18)$);
+  \node[above left=2pt] at ($(C1)!0.5!(C2)$) {$C_4$};
+  % Lower branch: R4
+  \draw[thick] (P1) -- ++(-59.74:0.35) coordinate (R4a);
+  \draw[thick] (P2) -- ++(-59.74:0.35) coordinate (R4b);
+  \draw[thick] (R4a) -- (R4b);
+  \node[resistor_box, rotate=30.26, thick] (R4) at ($(R4a)!0.5!(R4b)$) {};
+  \node[below right=2pt] at (R4.south) {$R_4$};
+  \node[dot_node] at (P1) {};
+  \node[dot_node] at (P2) {};
+
+  % Bridge BE with galvanometer G
+  \draw[thick] (B) -- (E);
+  \filldraw[fill=white, draw=black, thick] (2.4, 1.4) circle (0.28);
+  \node at (2.4, 1.4) {G};
+
+  % Bottom AC source
+  \draw[thick] (A) -- (0, -0.7) -- (4.8, -0.7) -- (D);
+  \filldraw[fill=white, draw=black, thick] (2.4, -0.7) circle (0.28);
+  \node at (2.4, -0.7) {$\sim$};
+
+  % Junction dots
+  \foreach \p in {(A), (B), (D), (E)} {
+    \node[dot_node] at \p {};
+  }
+\end{tikzpicture}

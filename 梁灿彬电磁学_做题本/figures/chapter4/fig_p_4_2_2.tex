@@ -1,0 +1,31 @@
+% fig_p_4_2_2.tex
+\begin{circuitikz}[european, scale=0.86, transform shape]
+  % Leftmost terminal A and 10 Ohm
+  \draw (0,3.2) node[ocirc, label=left:$A$] {} -- (2.4,3.2);
+  \draw (1.0,3.2) to[R, l_=$10\,\Omega$] (1.0,0.5) -- (4.4,0.5);
+  \node[dot_node] at (1.0,3.2) {};
+
+  % Second column: 7 Ohm and 6 Ohm
+  \draw (2.4,3.2) to[R, l_=$7\,\Omega$] (2.4,1.85);
+  \draw (2.4,1.85) to[R, l_=$6\,\Omega$] (2.4,0.5);
+  \node[dot_node] at (2.4,1.85) {};
+  \node[dot_node] at (2.4,0.5) {};
+
+  % Middle horizontal: 6 Ohm and 5 Ohm
+  \draw (2.4,1.85) to[R, l=$6\,\Omega$] (4.4,1.85);
+  \draw (4.4,1.85) to[R, l=$5\,\Omega$] (6.4,1.85);
+  \draw (4.4,1.85) -- (4.4,0.5);
+  \node[dot_node] at (4.4,1.85) {};
+  \node[dot_node] at (6.4,1.85) {};
+
+  % Fourth column: 2 Ohm and 8 Ohm
+  \draw (6.4,3.2) to[R, l_=$2\,\Omega$] (6.4,1.85);
+  \draw (6.4,1.85) to[R, l_=$8\,\Omega$] (6.4,0.5);
+
+  % Rightmost column: 6 Ohm
+  \draw (6.4,3.2) -- (7.8,3.2) to[R, l=$6\,\Omega$] (7.8,0.5) -- (6.4,0.5);
+  \node[dot_node] at (7.8,0.5) {};
+
+  % Bottom rail to terminal B
+  \draw (0,0) node[ocirc, label=left:$B$] {} -- (7.8,0) -- (7.8,0.5);
+\end{circuitikz}

@@ -1,0 +1,11 @@
+% fig_p_4_4_5.tex
+\begin{circuitikz}[european, scale=0.95, transform shape]
+  \draw (0,1.8) node[dot_node, label=above:$A$] {}
+        to[R, l=$R_1$] (1.5,1.8)
+        to[battery1, l_=$\mathcal{E}_1$, invert] (2.8,1.8)
+        node[dot_node, label=above:$B$] {}
+        to[battery1, l_=$\mathcal{E}_2$, invert] (4.1,1.8)
+        to[R, l=$R_2$] (5.6,1.8)
+        node[dot_node, label=above:$C$] {};
+  \draw (0,1.8) -- (0,0) to[R, l=$R$] (5.6,0) -- (5.6,1.8);
+\end{circuitikz}

@@ -1,0 +1,21 @@
+% Figure 5.6.7: Interface between two uniform magnetic fields B1 and B2
+\begin{tikzpicture}[scale=1.0]
+  % Thick vertical boundary
+  \draw[line width=2.2pt] (0, -1.6) -- (0, 1.6);
+
+  % Left field B1 (sparser)
+  \foreach \x in {-1.2, -0.8, -0.4} {
+    \draw[thick, postaction={decorate}, decoration={markings,
+      mark=at position 0.78 with {\arrow{Latex}}
+    }] (\x, 1.6) -- (\x, -1.6);
+  }
+  \node[below=2pt] at (-0.8, -1.6) {$\bm{B}_1$};
+
+  % Right field B2 (denser)
+  \foreach \x in {0.22, 0.44, 0.66, 0.88, 1.10, 1.32} {
+    \draw[thick, postaction={decorate}, decoration={markings,
+      mark=at position 0.78 with {\arrow{Latex}}
+    }] (\x, 1.6) -- (\x, -1.6);
+  }
+  \node[below=2pt] at (0.77, -1.6) {$\bm{B}_2$};
+\end{tikzpicture}

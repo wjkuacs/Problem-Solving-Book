@@ -1,11 +1,19 @@
 % TikZ vector diagram; given geometry only.
 \begin{tikzpicture}[line width=.65pt,>=Latex,font=\small,ray/.style={postaction={decorate},decoration={markings,mark=at position .56 with {\arrow{Latex}}}}]
 \draw[] (-2,0) -- (2,0);
-\draw[very thick] (-1.5,-1.1) -- (1.5,1.1);
-\draw[->,dashed] (0.8,0) -- (0.8,1.6);
-\node[below] at (-1,-0.2) {液体 $n$};
-\node[above] at (0.55,0.15) {$\alpha$};
-\node[above] at (0.8,1.6) {俯视};
-
+\draw[very thick] (0.2,-1.8) -- (1.2,1.1);
+\draw[dashed] (0.2,-1.8) -- (0.2,1.2);
+\fill (0.82,0) circle (1.1pt);
+\node[below] at (0.82,0) {$M$};
+\fill (0.2,-1.8) circle (1.1pt);
+\node[below] at (0.2,-1.8) {$A$};
+\node[above] at (1.2,1.1) {$B$};
+\draw[dashed] (0.82,0) -- (0.2,-0.85);
+\draw[<->,thin] (-0.8,0) -- node[fill=white,inner sep=1pt] {$H$} (-0.8,-1.8);
+\draw[<->,thin] (-0.3,0) -- node[fill=white,inner sep=1pt] {$h$} (-0.3,-0.85);
+\node[above] at (0.9,0.18) {$\alpha$};
+\node[above] at (0.4,-0.9) {$\beta$};
+\node[above] at (1.5,-0.3) {$n$};
+\draw[<->,thin] (1.5,-1.75) -- node[fill=white,inner sep=1pt] {$L$} (2.12,0);
 
 \end{tikzpicture}

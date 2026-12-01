@@ -1,14 +1,14 @@
 % TikZ vector diagram; given geometry only.
 \begin{tikzpicture}[line width=.65pt,>=Latex,font=\small,ray/.style={postaction={decorate},decoration={markings,mark=at position .56 with {\arrow{Latex}}}}]
-\draw[->] (0,0) -- (4,0);
-\draw[->] (0,0) -- (0,2);
-\node[right] at (4,0) {$x$};
-\node[above] at (0,2) {$$};
-\draw[ray] (0.6,0) -- (2.7,0);
-\node[above] at (1.2,0.2) {$\nu_0$};
-\node[above] at (2.7,0.2) {$\nu$};
-\draw[->] (3.5,1) -- (1.8,1);
-\node[above] at (2.7,1) {$\mathbf g$};
-
+\draw[->] (0,0) -- (0,2.7);
+\node[above] at (0,2.7) {$x$};
+\fill (0,0) circle (1.1pt);
+\node[below] at (0,0) {$O$};
+\fill (0,0.7) circle (1.1pt);
+\node[left] at (0,0.7) {$\nu_0$};
+\draw[ray] (0,0.7) -- (0,2.1);
+\node[left] at (0,2.1) {$x',\nu'$};
+\draw[->] (1.2,2.2) -- (1.2,0.9);
+\node[right] at (1.2,1.5) {$g$};
 
 \end{tikzpicture}

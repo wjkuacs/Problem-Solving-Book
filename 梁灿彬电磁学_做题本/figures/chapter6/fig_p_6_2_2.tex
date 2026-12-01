@@ -1,0 +1,18 @@
+% fig_p_6_2_2: 习题6.2.2图
+\begin{tikzpicture}[scale=0.85]
+  % Large square of side a (rotated 45 deg, right vertex at (0,0))
+  \draw[thick] (0,0) -- (-1.4,1.4) -- (-2.8,0) -- (-1.4,-1.4) -- cycle;
+  % Small square of side b (rotated 45 deg, left vertex at (0,0))
+  \draw[thick] (0,0) -- (0.7,0.7) -- (1.4,0) -- (0.7,-0.7) -- cycle;
+  % Dimension a
+  \draw[thin] (-2.8,0) -- (-3.25,0.45);
+  \draw[thin] (-1.4,1.4) -- (-1.85,1.85);
+  \draw[<->, >=Latex] (-3.1,0.3) -- (-1.7,1.7) node[midway, fill=white, inner sep=1.5pt] {$a$};
+  % Dimension b
+  \draw[thin] (0.7,0.7) -- (1.1,1.1);
+  \draw[thin] (1.4,0) -- (1.8,0.4);
+  \draw[<->, >=Latex] (0.95,0.95) -- (1.65,0.25) node[midway, fill=white, inner sep=1.5pt] {$b$};
+  % Non-intersecting label
+  \draw[->, >=Latex] (0,1.4) -- (0,0.08);
+  \node[above, font=\small] at (0,1.4) {不相交};
+\end{tikzpicture}

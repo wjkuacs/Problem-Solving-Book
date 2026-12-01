@@ -1,0 +1,35 @@
+% fig_p_6_8_5: 习题6.8.5图
+\begin{tikzpicture}[scale=0.95]
+  % Left DC source E
+  \draw[thick] (0,0) -- (0,1.1);
+  \draw[thick] (-0.28,1.22) -- (0.28,1.22);
+  \draw[very thick] (-0.15,1.1) -- (0.15,1.1);
+  \draw[thick] (0,1.22) -- (0,2.3);
+  \node[right] at (0.22,1.16) {$\mathcal{E}$};
+  % Top branch: A, R1, B, L
+  \node[dot_node] at (0,2.3) {};
+  \node[left] at (0,2.3) {$A$};
+  \draw[thick] (0,2.3) -- (1.4,2.3);
+  \node[resistor_box] at (0.7,2.3) {};
+  \node[above] at (0.7,2.5) {$R_1$};
+  \node[dot_node] at (1.4,2.3) {};
+  \node[above] at (1.4,2.35) {$B$};
+  \draw[thick, inductor_coil] (1.4,2.3) -- (3.0,2.3);
+  \node[above] at (2.2,2.52) {$L$};
+  \draw[current] (1.0,1.85) -- (2.1,1.85) node[right] {$i$};
+  \draw[thick] (3.0,2.3) -- (4.2,2.3);
+  % Bottom wire
+  \draw[thick] (0,0) -- (4.2,0);
+  % Switch S branch
+  \draw[thick] (3.2,2.3) -- (3.2,1.55);
+  \draw[thick] (3.2,0.85) -- (2.95,1.5);
+  \draw[thick] (3.2,0.85) -- (3.2,0);
+  \draw[fill=white, thick] (3.2,0.85) circle (1.8pt);
+  \node[dot_node] at (3.2,2.3) {};
+  \node[dot_node] at (3.2,0) {};
+  \node[left] at (2.95,1.15) {$\mathrm{S}$};
+  % Right branch R2
+  \draw[thick] (4.2,2.3) -- (4.2,0);
+  \node[resistor_box, rotate=90] at (4.2,1.15) {};
+  \node[right] at (4.4,1.15) {$R_2$};
+\end{tikzpicture}

@@ -1,0 +1,22 @@
+% fig_p_4_5_1.tex
+\begin{circuitikz}[european, scale=0.95, transform shape]
+  % Left branch: E1, R1
+  \draw (0,2.8) to[battery1] (0,1.4) to[R, l_=$R_1$] (0,0);
+  \node[left] at (-0.25,2.2) {$\mathcal{E}_1$};
+  \draw[->] (0.45,1.0) -- (0.45,1.95) node[midway, right] {$I_1$};
+
+  % Middle branch: R3
+  \draw (2.2,2.8) to[R, l=$R_3$] (2.2,0);
+  \draw[->] (1.85,1.0) -- (1.85,1.95) node[midway, left] {$I_3$};
+
+  % Right branch: E2, R2
+  \draw (4.4,2.8) to[battery1] (4.4,1.4) to[R, l=$R_2$] (4.4,0);
+  \node[right] at (4.65,2.2) {$\mathcal{E}_2$};
+  \draw[->] (3.95,1.95) -- (3.95,1.0) node[midway, left] {$I_2$};
+
+  % Top and bottom rails
+  \draw (0,2.8) -- (4.4,2.8);
+  \draw (0,0) -- (4.4,0);
+  \node[dot_node] at (2.2,2.8) {};
+  \node[dot_node] at (2.2,0) {};
+\end{circuitikz}

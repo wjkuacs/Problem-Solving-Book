@@ -1,0 +1,18 @@
+% fig_p_4_4_4.tex
+\begin{circuitikz}[european, scale=0.95, transform shape]
+  % Left vertical wire from A
+  \draw (0,0) node[label=left:$A$] {} -- (0,2.0);
+  % R3
+  \draw (0,2.0) to[R, l=$R_3$] (1.8,2.0);
+  % Parallel R1 and R2
+  \draw (1.8,2.0) -- (1.8,2.6) to[R, l=$R_1$] (3.8,2.6) -- (3.8,2.0);
+  \draw (1.8,2.0) -- (1.8,1.4) to[R, l=$R_2$] (3.8,1.4) -- (3.8,2.0);
+  \node[dot_node] at (1.8,2.0) {};
+  \node[dot_node] at (3.8,2.0) {};
+
+  % Right vertical wire to B
+  \draw (3.8,2.0) -- (4.5,2.0) -- (4.5,0) node[label=right:$B$] {};
+
+  % Bottom branch: E and R4
+  \draw (0,0) to[battery1, l_=$\mathcal{E}$] (2.1,0) to[R, l=$R_4$] (4.5,0);
+\end{circuitikz}

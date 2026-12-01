@@ -1,0 +1,42 @@
+% fig_p_8_4_6.tex - Problem 8.4.6
+\begin{tikzpicture}[scale=1.0]
+  \coordinate (A) at (0, 1.7);
+  \coordinate (B) at (0, 0.5);
+  \coordinate (D) at (4.4, 2.6);
+
+  % Top branch: R1 + L1 + R2
+  \draw[thick] (A) -- (0, 2.6) -- (1.6, 2.6);
+  \draw[thick, inductor_coil] (1.6, 2.6) -- (2.6, 2.6);
+  \draw[thick] (2.6, 2.6) -- (D);
+  \node[resistor_box, thick] (R1) at (1.0, 2.6) {};
+  \node[below=3pt] at (R1.south) {$R_1$};
+  \node[below=5pt] at (2.1, 2.6) {$L_1$};
+  \node[resistor_box, thick] (R2) at (3.4, 2.6) {};
+  \node[below=3pt] at (R2.south) {$R_2$};
+
+  % Right vertical branch: L2 + C1
+  \draw[thick] (D) -- (4.4, 2.2);
+  \draw[thick, inductor_coil] (4.4, 2.2) -- (4.4, 1.15);
+  \draw[thick] (4.4, 1.15) -- (4.4, 0.6);
+  \draw[very thick] (4.16, 0.6) -- (4.64, 0.6);
+  \draw[very thick] (4.16, 0.42) -- (4.64, 0.42);
+  \draw[thick] (4.4, 0.42) -- (4.4, -0.2);
+  \node[right=6pt] at (4.4, 1.65) {$L_2$};
+  \node[right=7pt] at (4.4, 0.51) {$C_1$};
+
+  % Bottom branch: C2
+  \draw[thick] (B) -- (0, -0.2) -- (2.1, -0.2);
+  \draw[very thick] (2.1, -0.45) -- (2.1, 0.05);
+  \draw[very thick] (2.3, -0.45) -- (2.3, 0.05);
+  \draw[thick] (2.3, -0.2) -- (4.4, -0.2);
+  \node[above=6pt] at (2.2, -0.2) {$C_2$};
+
+  % Junction dot D & terminal circles
+  \node[dot_node, label=above right:$D$] at (D) {};
+  \filldraw[fill=white, draw=black, thick] (A) circle (1.8pt) node[left=3pt] {$A$};
+  \filldraw[fill=white, draw=black, thick] (B) circle (1.8pt) node[left=3pt] {$B$};
+
+  % Arrows u and i
+  \draw[->, >=Latex, thin] (0, 1.5) -- (0, 0.7) node[midway, right] {$u$};
+  \draw[->, >=Latex, thin] (0.1, 2.85) -- (0.7, 2.85) node[midway, above] {$i$};
+\end{tikzpicture}

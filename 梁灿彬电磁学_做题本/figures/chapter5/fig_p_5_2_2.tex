@@ -1,0 +1,20 @@
+% Figure 5.2.2: Hairpin wire with semicircular bend
+\begin{tikzpicture}[scale=1.0]
+  \def\R{1.1}
+  \coordinate (O) at (0,0);
+
+  % Hairpin wire
+  \draw[thick, postaction={decorate}, decoration={markings,
+    mark=at position 0.16 with {\arrow{Latex}},
+    mark=at position 0.50 with {\arrow{Latex}},
+    mark=at position 0.84 with {\arrow{Latex}}
+  }] (2.2, -\R) -- (0, -\R) arc[start angle=-90, end angle=-270, radius=\R] -- (2.2, \R);
+
+  % Center O and radius R
+  \node[dot_node, label={right:$O$}] at (O) {};
+  \draw[->, >=Latex] (O) -- (135:\R) node[midway, above right=-2pt] {$R$};
+
+  % Current labels
+  \node[below] at (1.1, -\R) {$I$};
+  \node[above] at (1.1, \R) {$I$};
+\end{tikzpicture}

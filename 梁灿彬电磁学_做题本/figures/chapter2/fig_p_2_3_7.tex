@@ -1,0 +1,10 @@
+% 习题2.3.7图
+\begin{circuitikz}[scale=0.95, transform shape]
+  \draw (0, 0) node[left] {$A$} to[short, o-*] (0.7, 0)
+        to[C, l_=$4$, *-*] (2.1, 0)
+        to[C, l=$10$, *-*] (3.5, 0)
+        to[C, l=$4$, *-*] (4.9, 0)
+        to[short, *-o] (5.6, 0) node[right] {$B$};
+  \draw (0.7, 0) -- (0.7, 0.95) to[C, l=$4$] (3.5, 0.95) -- (3.5, 0);
+  \draw (2.1, 0) -- (2.1, -0.95) to[C, l_=$4$] (4.9, -0.95) -- (4.9, 0);
+\end{circuitikz}

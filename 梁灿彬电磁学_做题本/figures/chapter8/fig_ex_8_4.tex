@@ -1,0 +1,26 @@
+% fig_ex_8_4.tex - Chapter 8 Example 1 (图8-22)
+\begin{tikzpicture}[scale=1.0]
+  % Open terminals
+  \coordinate (T1) at (0, 2.8);
+  \coordinate (T2) at (0, 0);
+
+  % Main circuit loop
+  \draw[thick] (T1) -- (2.4, 2.8) -- (2.4, 2.4);
+  \node[resistor_box, rotate=90, thick] (R1) at (2.4, 2.0) {};
+  \node[right=4pt] at (R1.south) {$R$};
+  \draw[thick] (2.4, 1.6) -- (2.4, 1.25);
+  \draw[thick, inductor_coil] (2.4, 1.25) -- (2.4, 0.35);
+  \node[right=6pt] at (2.4, 0.8) {$L$};
+  \draw[thick] (2.4, 0.35) -- (2.4, 0) -- (T2);
+
+  % Dashed enclosure box
+  \draw[dashed, thick] (1.75, -0.25) rectangle (3.3, 3.05);
+
+  % Terminal circles
+  \filldraw[fill=white, draw=black, thick] (T1) circle (1.8pt);
+  \filldraw[fill=white, draw=black, thick] (T2) circle (1.8pt);
+
+  % Arrows u, i
+  \draw[->, >=Latex, thin] (0.5, 3.05) -- (1.2, 3.05) node[midway, above] {$i$};
+  \draw[->, >=Latex, thin] (0, 2.55) -- (0, 0.25) node[midway, left] {$u$};
+\end{tikzpicture}
