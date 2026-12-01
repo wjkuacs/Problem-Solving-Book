@@ -1,0 +1,41 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\W{3.1}
+  \def\H{1.35}
+
+  % Top rail and terminal U = 18 V
+  \draw[thick] (0, \H) -- (\W, \H);
+  \draw[thick] (\W/2, \H) -- (\W/2, \H + 0.55);
+  \draw[thick, fill=white] (\W/2, \H + 0.62) circle (2.2pt);
+  \node[left=3pt] at (\W/2, \H + 0.62) {$U = 18\ \mathrm{V}$};
+
+  % Bottom rail and ground
+  \draw[thick] (0, -\H) -- (\W, -\H);
+  \draw[thick] (\W/2, -\H) -- (\W/2, -\H - 0.35);
+  \draw[thick] (\W/2 - 0.32, -\H - 0.35) -- (\W/2 + 0.32, -\H - 0.35);
+  \draw[thick] (\W/2 - 0.20, -\H - 0.47) -- (\W/2 + 0.20, -\H - 0.47);
+  \draw[thick] (\W/2 - 0.09, -\H - 0.59) -- (\W/2 + 0.09, -\H - 0.59);
+
+  % Left vertical branch: 6 ohm (top) and 3 uF (bottom)
+  \draw[thick] (0, \H) -- (0, -0.52*\H + 0.09);
+  \draw[thick] (0, -0.52*\H - 0.09) -- (0, -\H);
+  \node[resistor_box, thick, rotate=90, minimum width=6.5mm] at (0, 0.52*\H) {};
+  \node[left=4pt] at (0, 0.52*\H) {$6\ \Omega$};
+  \draw[very thick] (-0.26, -0.52*\H + 0.09) -- (0.26, -0.52*\H + 0.09);
+  \draw[very thick] (-0.26, -0.52*\H - 0.09) -- (0.26, -0.52*\H - 0.09);
+  \node[left=4pt] at (-0.22, -0.52*\H) {$3\ \mu\mathrm{F}$};
+
+  % Right vertical branch: 6 uF (top) and 3 ohm (bottom)
+  \draw[thick] (\W, \H) -- (\W, 0.52*\H + 0.09);
+  \draw[thick] (\W, 0.52*\H - 0.09) -- (\W, -\H);
+  \draw[very thick] (\W - 0.26, 0.52*\H + 0.09) -- (\W + 0.26, 0.52*\H + 0.09);
+  \draw[very thick] (\W - 0.26, 0.52*\H - 0.09) -- (\W + 0.26, 0.52*\H - 0.09);
+  \node[right=4pt] at (\W + 0.22, 0.52*\H) {$6\ \mu\mathrm{F}$};
+  \node[resistor_box, thick, rotate=90, minimum width=6.5mm] at (\W, -0.52*\H) {};
+  \node[right=4pt] at (\W, -0.52*\H) {$3\ \Omega$};
+
+  % Middle branch with switch S
+  \draw[thick] (0, 0) -- (\W/2 - 0.35, 0);
+  \draw[thick] (\W/2 + 0.35, 0) -- (\W, 0);
+  \draw[thick] (\W/2 - 0.35, 0) -- (\W/2 + 0.30, 0.32);
+  \node[below=3pt] at (\W/2, 0) {$\mathrm{S}$};
+\end{tikzpicture}

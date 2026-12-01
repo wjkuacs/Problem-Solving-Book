@@ -1,0 +1,10 @@
+\begin{circuitikz}[scale=0.95]
+  \draw[thick] (0, 2.2) node[above=1pt] {$A$} -- (1.3, 2.2)
+    to[C, l=$C_1$] (3.1, 2.2) node[dot_node] (Bnode) {}
+    to[C, l=$C_2$] (4.9, 2.2) node[above=1pt] {$D$};
+  \node[above=2pt] at (Bnode) {$B$};
+
+  \draw[thick] (1.3, 2.2) to[C, l=$C_4$] (1.3, 0);
+  \draw[thick] (4.9, 2.2) to[C, l=$C_3$] (4.9, 0) node[below=1pt] {$E$};
+  \draw[thick] (0, 2.2) -- (0, 0) -- (4.9, 0);
+\end{circuitikz}

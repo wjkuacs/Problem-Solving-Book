@@ -1,0 +1,43 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\R{1.65}
+  \def\gap{7} % half angular gap for each battery in degrees
+
+  % Four arcs of the circle leaving gaps at 90, 0, -90, 180 deg
+  \draw[thick] ({90+\gap}:\R) arc ({90+\gap}:{180-\gap}:\R);
+  \draw[thick] ({180+\gap}:\R) arc ({180+\gap}:{270-\gap}:\R);
+  \draw[thick] ({270+\gap}:\R) arc ({270+\gap}:{360-\gap}:\R);
+  \draw[thick] ({\gap}:\R) arc ({\gap}:{90-\gap}:\R);
+
+  % Top battery (90 deg): long thin left (+), short thick right (-)
+  \draw[thick] (-0.18, \R - 0.34) -- (-0.18, \R + 0.34);
+  \draw[ultra thick] (0.18, \R - 0.17) -- (0.18, \R + 0.17);
+  % Connect arcs cleanly to plates
+  \draw[thick] ({90+\gap}:\R) -- (-0.18, \R);
+  \draw[thick] ({90-\gap}:\R) -- (0.18, \R);
+
+  % Right battery (0 deg): short thick top (-), long thin bottom (+)
+  \draw[ultra thick] (\R - 0.17, 0.18) -- (\R + 0.17, 0.18);
+  \draw[thick] (\R - 0.34, -0.18) -- (\R + 0.34, -0.18);
+  \draw[thick] ({\gap}:\R) -- (\R, 0.18);
+  \draw[thick] ({-\gap}:\R) -- (\R, -0.18);
+
+  % Bottom battery (-90 deg): long thin left (+), short thick right (-)
+  \draw[thick] (-0.18, -\R - 0.34) -- (-0.18, -\R + 0.34);
+  \draw[ultra thick] (0.18, -\R - 0.17) -- (0.18, -\R + 0.17);
+  \draw[thick] ({270-\gap}:\R) -- (-0.18, -\R);
+  \draw[thick] ({270+\gap}:\R) -- (0.18, -\R);
+
+  % Left battery (180 deg): long thin top (+), short thick bottom (-)
+  \draw[thick] (-\R - 0.34, 0.18) -- (-\R + 0.34, 0.18);
+  \draw[ultra thick] (-\R - 0.17, -0.18) -- (-\R + 0.17, -0.18);
+  \draw[thick] ({180-\gap}:\R) -- (-\R, 0.18);
+  \draw[thick] ({180+\gap}:\R) -- (-\R, -0.18);
+
+  % Points A, B, C
+  \node[dot_node, label={above left:$A$}] at (132:\R) {};
+  \node[dot_node, label={below right:$B$}] at (-48:\R) {};
+  \node[dot_node, label={below left:$C$}] at (-132:\R) {};
+
+  % Subfigure label (b)
+  \node at (0, -\R - 0.72) {(b)};
+\end{tikzpicture}

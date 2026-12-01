@@ -1,0 +1,30 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\ra{1.35}
+  \def\rb{1.85}
+  \def\gap{6} % half-angle of gap around 270 deg
+
+  % Toroid with air gap at bottom
+  \draw[thick]
+    (270+\gap:\rb) arc (270+\gap:630-\gap:\rb) -- (630-\gap:\ra) arc (630-\gap:270+\gap:\ra) -- cycle;
+
+  % Coil windings around the ring
+  \foreach \ang in {285, 305, ..., 615} {
+    \draw[thick] (\ang:\ra) -- (\ang+4:\rb);
+    \fill (\ang:\ra) circle (1.2pt);
+    \fill (\ang+4:\rb) circle (1.2pt);
+  }
+
+  % Lead wires with current I
+  \draw[thick] (264:\ra) -- (264:\rb);
+  \draw[->, >=Latex, thick] (-0.42, -2.65) -- (-0.30, -1.82);
+  \node[left=1pt] at (-0.36, -2.25) {$I$};
+
+  \draw[->, >=Latex, thick] (285:\ra) -- (0.72, -2.65);
+
+  % Gap width l_g
+  \draw[thin] (270-\gap:\ra) -- (270-\gap:\ra-0.45);
+  \draw[thin] (270+\gap:\ra) -- (270+\gap:\ra-0.45);
+  \draw[->, >=Latex, thin] (-0.65, -1.05) -- (-0.16, -1.05);
+  \draw[->, >=Latex, thin] (0.65, -1.05) -- (0.16, -1.05);
+  \node[above=1pt] at (0, -1.05) {$l_{\mathrm{g}}$};
+\end{tikzpicture}

@@ -1,0 +1,18 @@
+\begin{tikzpicture}[scale=1.0]
+  % Hatched shell between R2=1.02 and R3=1.28
+  \fill[wall, even odd rule] (0,0) circle (1.28) (0,0) circle (1.02);
+  \draw[very thick] (0,0) circle (1.28);
+  \draw[very thick] (0,0) circle (1.02);
+
+  % Innermost circle R1=0.55 and outermost circle R4=1.72
+  \draw[very thick] (0,0) circle (0.55);
+  \draw[very thick] (0,0) circle (1.72);
+
+  % Radius R1
+  \draw[thick] (0,0) -- (78:0.55);
+  \node at (-0.18, 0.25) {$R_1$};
+
+  % Radius R4
+  \draw[thick] (0,0) -- (8:1.72);
+  \node[right=1pt] at (8:1.72) {$R_4$};
+\end{tikzpicture}

@@ -1,0 +1,51 @@
+\begin{tikzpicture}[scale=1.0]
+  % Subfigure (a)
+  \begin{scope}[shift={(0, 0)}]
+    % Dashed axis
+    \draw[dashed, thick] (0, -0.8) -- (0, 3.2);
+
+    % Rectangle of width b=1.0, height a=2.1 at distance b=1.0
+    \draw[very thick] (1.0, 0.1) rectangle (2.0, 2.2);
+
+    % Dimension b (gap)
+    \draw[<->, >=Latex, thin] (0, 2.45) -- (1.0, 2.45)
+      node[midway, fill=white, inner sep=1.5pt] {$b$};
+
+    % Dimension b (width)
+    \draw[thin] (1.0, 2.25) -- (1.0, 2.75);
+    \draw[thin] (2.0, 2.25) -- (2.0, 2.75);
+    \draw[<->, >=Latex, thin] (1.0, 2.45) -- (2.0, 2.45)
+      node[midway, fill=white, inner sep=1.5pt] {$b$};
+
+    % Dimension a (height)
+    \draw[thin] (2.1, 2.2) -- (2.5, 2.2);
+    \draw[thin] (2.1, 0.1) -- (2.5, 0.1);
+    \draw[<->, >=Latex, thin] (2.3, 0.1) -- (2.3, 2.2)
+      node[midway, fill=white, inner sep=1.5pt] {$a$};
+
+    \node at (1.5, -0.65) {(a)};
+  \end{scope}
+
+  % Subfigure (b)
+  \begin{scope}[shift={(3.9, 0)}]
+    % Dashed axis through center of rectangle
+    \draw[dashed, thick] (0, -0.8) -- (0, 3.2);
+
+    % Rectangle centered at x=0, width b=1.0, height a=2.1
+    \draw[very thick] (-0.5, 0.1) rectangle (0.5, 2.2);
+
+    % Dimension b/2
+    \draw[thin] (-0.5, 2.25) -- (-0.5, 2.75);
+    \draw[->, >=Latex, thin] (-1.0, 2.55) -- (-0.5, 2.55);
+    \draw[->, >=Latex, thin] (0.5, 2.55) -- (0.0, 2.55);
+    \node[above=2pt] at (-0.25, 2.4) {$\dfrac{b}{2}$};
+
+    % Dimension a
+    \draw[thin] (0.6, 2.2) -- (1.0, 2.2);
+    \draw[thin] (0.6, 0.1) -- (1.0, 0.1);
+    \draw[<->, >=Latex, thin] (0.8, 0.1) -- (0.8, 2.2)
+      node[midway, fill=white, inner sep=1.5pt] {$a$};
+
+    \node at (0.5, -0.65) {(b)};
+  \end{scope}
+\end{tikzpicture}

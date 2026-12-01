@@ -1,0 +1,29 @@
+\begin{tikzpicture}[scale=1.0]
+  % Stippled shell between R2=1.18 and R3=1.48
+  \fill[pattern=dots, pattern color=gray!80, even odd rule] (0,0) circle (1.48) (0,0) circle (1.18);
+  \draw[very thick] (0,0) circle (1.48);
+  \draw[very thick] (0,0) circle (1.18);
+
+  % Inner circle R1=0.62 and outer circle R4=1.98
+  \draw[very thick] (0,0) circle (0.62);
+  \draw[very thick] (0,0) circle (1.98);
+
+  % Radii R1, R2, R3, R4
+  \draw[thick] (0,0) -- (35:0.62);
+  \node at (78:0.36) {$R_1$};
+
+  \draw[thick] (0,0) -- (-5:1.18);
+  \node[above=1pt] at (8:0.88) {$R_2$};
+
+  \draw[thick] (0,0) -- (-22:1.48);
+  \node[fill=white, inner sep=0.5pt] at (-22:1.33) {$R_3$};
+
+  \draw[thick] (0,0) -- (-45:1.98);
+  \node[fill=white, inner sep=0.5pt] at (-45:1.72) {$R_4$};
+
+  % Charge labels
+  \node at (-0.25, -0.18) {$Q$};
+  \node at (-0.60, 0.72) {$-Q$};
+  \node at (-0.25, 1.73) {$Q$};
+  \node[above right=1pt] at (32:1.98) {$-Q$};
+\end{tikzpicture}

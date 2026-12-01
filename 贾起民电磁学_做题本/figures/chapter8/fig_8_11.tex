@@ -1,0 +1,36 @@
+\begin{tikzpicture}[scale=1.0]
+  % Top and bottom rails
+  \draw[thick] (0, 2.3) -- (1.05, 2.3);
+  \node[circle, draw, thick, inner sep=1.5pt, fill=white] (A) at (1.3, 2.3) {$\mathrm{A}$};
+  \draw[thick] (A.east) -- (2.7, 2.3);
+
+  % Switch S
+  \draw[thick, fill=white] (2.7, 2.3) circle (1.8pt);
+  \draw[thick] (2.7, 2.35) -- (3.3, 2.52);
+  \draw[thick, fill=white] (3.3, 2.3) circle (1.8pt);
+  \node[above=5pt] at (3.0, 2.3) {$\mathrm{S}$};
+  \draw[thick] (3.3, 2.3) -- (4.2, 2.3);
+
+  \draw[thick] (0, 0) -- (4.2, 0);
+
+  % Voltage U on left
+  \draw[<->, >=Latex, thin] (0.35, 0) -- (0.35, 2.3) node[midway, fill=white, inner sep=2pt] {$U$};
+
+  % Capacitor C branch
+  \draw[thick] (2.1, 2.3) -- (2.1, 1.23);
+  \draw[very thick] (1.85, 1.23) -- (2.35, 1.23);
+  \draw[very thick] (1.85, 1.07) -- (2.35, 1.07);
+  \node[right=4pt] at (2.3, 1.15) {$C$};
+  \draw[thick] (2.1, 1.07) -- (2.1, 0);
+
+  % Right branch: r_L and L
+  \draw[thick] (4.2, 2.3) -- (4.2, 1.9);
+  \node[resistor_box, thick, rotate=90, minimum width=7mm] (rL) at (4.2, 1.55) {};
+  \node[right=4pt] at (4.35, 1.55) {$r_L$};
+  \draw[thick] (4.2, 1.20) -- (4.2, 0.95);
+  \foreach \y in {0.95, 0.72, 0.49} {
+    \draw[thick] (4.2, \y) arc (90:-90:0.14 and 0.115);
+  }
+  \node[right=4pt] at (4.35, 0.60) {$L$};
+  \draw[thick] (4.2, 0.26) -- (4.2, 0);
+\end{tikzpicture}

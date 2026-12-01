@@ -1,0 +1,40 @@
+\begin{tikzpicture}[scale=1.0]
+  % Left vertical bus
+  \draw[thick] (0, -1.3) -- (0, 1.3);
+
+  % Top branch: E1, r1 (short thick left, long thin right)
+  \draw[thick] (0, 1.3) -- (1.15, 1.3);
+  \draw[thick] (1.33, 1.3) -- (4.2, 1.3);
+  \draw[ultra thick] (1.15, 1.3 - 0.15) -- (1.15, 1.3 + 0.15);
+  \draw[thick] (1.33, 1.3 - 0.30) -- (1.33, 1.3 + 0.30);
+  \node[above=3pt] at (1.02, 1.38) {$\mathcal{E}_1$};
+  \node[above=3pt] at (1.48, 1.38) {$r_1$};
+
+  % Middle branch: E2, r2
+  \draw[thick] (0, 0) -- (1.15, 0);
+  \draw[thick] (1.33, 0) -- (2.3, 0);
+  \draw[ultra thick] (1.15, -0.15) -- (1.15, 0.15);
+  \draw[thick] (1.33, -0.30) -- (1.33, 0.30);
+  \node[above=3pt] at (1.02, 0.08) {$\mathcal{E}_2$};
+  \node[above=3pt] at (1.48, 0.08) {$r_2$};
+
+  % Bottom branch: E3, r3
+  \draw[thick] (0, -1.3) -- (1.15, -1.3);
+  \draw[thick] (1.33, -1.3) -- (4.2, -1.3);
+  \draw[ultra thick] (1.15, -1.3 - 0.15) -- (1.15, -1.3 + 0.15);
+  \draw[thick] (1.33, -1.3 - 0.30) -- (1.33, -1.3 + 0.30);
+  \node[above=3pt] at (1.02, -1.22) {$\mathcal{E}_3$};
+  \node[above=3pt] at (1.48, -1.22) {$r_3$};
+
+  % Triangle of resistors R1, R2, R3
+  \draw[thick] (2.3, 0) -- (4.2, 1.3) -- (4.2, -1.3) -- cycle;
+  \pgfmathsetmacro{\angTop}{atan2(1.3, 1.9)}
+  \node[resistor_box, thick, minimum width=6.5mm, rotate=\angTop] at (3.25, 0.65) {};
+  \node[below right=1pt] at (3.25, 0.65) {$R_1$};
+
+  \node[resistor_box, thick, minimum width=6.5mm, rotate=-\angTop] at (3.25, -0.65) {};
+  \node[above right=1pt] at (3.25, -0.65) {$R_2$};
+
+  \node[resistor_box, thick, rotate=90, minimum width=6.5mm] at (4.2, 0) {};
+  \node[left=4pt] at (4.1, 0) {$R_3$};
+\end{tikzpicture}

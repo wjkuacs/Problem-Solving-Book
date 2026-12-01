@@ -1,0 +1,22 @@
+\begin{tikzpicture}[scale=1.0]
+  % Axis passing through B, O, A
+  \draw[thick] (-2.2, 0) -- (2.2, 0);
+
+  % Tilted circular disk (vertical ellipse)
+  \draw[very thick] (0, 0) ellipse (0.85 and 1.35);
+
+  % Center O and radius a
+  \node[below=2pt] at (0, 0) {$O$};
+  \draw[->, >=Latex, thick] (0, 0) -- (125:0.85 and 1.35)
+    node[midway, right=2pt] {$a$};
+
+  % Point B (left) with q'
+  \node[dot_node] (B) at (-1.75, 0) {};
+  \node[above=2pt] at (B) {$q'$};
+  \node[below=3pt] at (B) {$B$};
+
+  % Point A (right) with q
+  \node[dot_node] (A) at (1.75, 0) {};
+  \node[above=2pt] at (A) {$q$};
+  \node[below=3pt] at (A) {$A$};
+\end{tikzpicture}

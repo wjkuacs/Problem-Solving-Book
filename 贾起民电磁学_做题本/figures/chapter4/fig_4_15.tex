@@ -1,0 +1,30 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\rx{2.1}
+  \def\ry{0.68}
+
+  % Tilted B-field arrows passing through the circular loop
+  % Front and back row of outward-tilted arrows
+  \foreach \ang in {10, 30, 50, 70, 90, 110, 130, 150, 170, 195, 215, 235, 255, 275, 295, 315, 335, 355} {
+    \pgfmathsetmacro{\px}{\rx*cos(\ang)}
+    \pgfmathsetmacro{\py}{\ry*sin(\ang)}
+    \pgfmathsetmacro{\dx}{0.38*cos(\ang)}
+    \pgfmathsetmacro{\dy}{1.25}
+    \draw[->, >=Latex, thick] ({\px - 0.32*\dx}, {\py - 0.32*\dy}) -- ({\px + \dx}, {\py + \dy});
+  }
+
+  % Circular loop (ellipse) with current arrows I
+  \draw[very thick, postaction={decorate},
+    decoration={markings,
+      mark=at position 0.25 with {\arrow{Latex}},
+      mark=at position 0.75 with {\arrow{Latex}}}]
+    (0, 0) ellipse ({\rx} and {\ry});
+
+  \node[fill=white, inner sep=1pt] at (0.25, \ry + 0.16) {$I$};
+  \node[below=2pt] at (0.15, -\ry) {$I$};
+
+  % Angle theta at right edge
+  \draw[dashed, thick] (\rx, 0) -- (\rx, -1.15);
+  \draw[thick] (\rx, 0) -- ({\rx - 0.38*0.85}, -0.95);
+  \draw[thick] (\rx, -0.65) arc (-90:-111:0.65);
+  \node[below=2pt] at (\rx - 0.14, -0.72) {$\theta$};
+\end{tikzpicture}

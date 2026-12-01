@@ -1,0 +1,49 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\L{2.65}
+  \coordinate (B) at (0, 0);
+  \coordinate (FBR) at (\L, 0);
+  \coordinate (A) at (0, \L);
+  \coordinate (FTR) at (\L, \L);
+
+  % Depth shift (dx, dy)
+  \def\sx{1.15}
+  \def\sy{0.95}
+  \coordinate (BBL) at (\sx, \sy);
+  \coordinate (BBR) at (\L+\sx, \sy);
+  \coordinate (BTL) at (\sx, \L+\sy);
+  \coordinate (BTR) at (\L+\sx, \L+\sy);
+
+  % Helper macro-like drawing: hidden edges first (dashed)
+  \draw[thick, dashed] (B) -- (BBL);
+  \draw[thick, dashed] (BBL) -- (BBR);
+  \draw[thick, dashed] (BBL) -- (BTL);
+
+  % Solid edges
+  \draw[thick] (B) -- (FBR) -- (FTR) -- (A) -- cycle;
+  \draw[thick] (A) -- (BTL) -- (BTR) -- (FTR);
+  \draw[thick] (FBR) -- (BBR) -- (BTR);
+
+  % Resistor boxes on all 12 edges
+  % Front face
+  \node[resistor_box, thick, minimum width=6.5mm] at ($(B)!0.5!(FBR)$) {};
+  \node[resistor_box, thick, minimum width=6.5mm] at ($(A)!0.5!(FTR)$) {};
+  \node[resistor_box, thick, minimum width=6.5mm, rotate=90] at ($(B)!0.5!(A)$) {};
+  \node[resistor_box, thick, minimum width=6.5mm, rotate=90] at ($(FBR)!0.5!(FTR)$) {};
+
+  % Back face
+  \node[resistor_box, thick, minimum width=6.5mm] at ($(BBL)!0.5!(BBR)$) {};
+  \node[resistor_box, thick, minimum width=6.5mm] at ($(BTL)!0.5!(BTR)$) {};
+  \node[resistor_box, thick, minimum width=6.5mm, rotate=90] at ($(BBL)!0.5!(BTL)$) {};
+  \node[resistor_box, thick, minimum width=6.5mm, rotate=90] at ($(BBR)!0.5!(BTR)$) {};
+
+  % Connecting depth edges
+  \pgfmathsetmacro{\ang}{atan2(\sy, \sx)}
+  \node[resistor_box, thick, minimum width=6.2mm, rotate=\ang] at ($(B)!0.5!(BBL)$) {};
+  \node[resistor_box, thick, minimum width=6.2mm, rotate=\ang] at ($(A)!0.5!(BTL)$) {};
+  \node[resistor_box, thick, minimum width=6.2mm, rotate=\ang] at ($(FBR)!0.5!(BBR)$) {};
+  \node[resistor_box, thick, minimum width=6.2mm, rotate=\ang] at ($(FTR)!0.5!(BTR)$) {};
+
+  % Dots A and B
+  \node[dot_node, label={left:$A$}] at (A) {};
+  \node[dot_node, label={left:$B$}] at (B) {};
+\end{tikzpicture}

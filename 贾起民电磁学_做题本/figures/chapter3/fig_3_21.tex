@@ -1,0 +1,62 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\W{4.6}
+  \def\H{1.35}
+
+  % Left and right vertical wires
+  \draw[thick] (0, -\H) -- (0, \H);
+  \draw[thick] (\W, -\H) -- (\W, \H);
+
+  % Top horizontal wire with battery E1, r1 (long left, short thick right)
+  \draw[thick] (0, \H) -- (0.42*\W, \H);
+  \draw[thick] (0.48*\W, \H) -- (\W, \H);
+  \draw[thick] (0.42*\W, \H - 0.28) -- (0.42*\W, \H + 0.28);
+  \draw[ultra thick] (0.48*\W, \H - 0.14) -- (0.48*\W, \H + 0.14);
+  \node[below=5pt] at (0.45*\W, \H - 0.08) {$\mathcal{E}_1, r_1$};
+
+  % Current I_1 pointing left on top wire
+  \draw[->, >=Latex, thick] (1.3, \H) -- (0.85, \H);
+  \node[below=2pt] at (1.08, \H) {$I_1$};
+
+  % Middle horizontal wire with battery E2, r2 and resistor R2
+  \draw[thick] (0, 0) -- (0.42*\W, 0);
+  \draw[thick] (0.48*\W, 0) -- (\W, 0);
+  \draw[thick] (0.42*\W, -0.28) -- (0.42*\W, 0.28);
+  \draw[ultra thick] (0.48*\W, -0.14) -- (0.48*\W, 0.14);
+  \node[below=5pt] at (0.45*\W, -0.08) {$\mathcal{E}_2, r_2$};
+  \node[resistor_box, thick, minimum width=7mm] at (0.74*\W, 0) {};
+  \node[above=4pt] at (0.74*\W, 0) {$R_2$};
+
+  % Current I_2 pointing right on middle wire
+  \draw[->, >=Latex, thick] (0.75, 0) -- (1.2, 0);
+  \node[below=2pt] at (0.98, 0) {$I_2$};
+
+  % Bottom horizontal wire with battery E3, r3
+  \draw[thick] (0, -\H) -- (0.42*\W, -\H);
+  \draw[thick] (0.48*\W, -\H) -- (\W, -\H);
+  \draw[thick] (0.42*\W, -\H - 0.28) -- (0.42*\W, -\H + 0.28);
+  \draw[ultra thick] (0.48*\W, -\H - 0.14) -- (0.48*\W, -\H + 0.14);
+  \node[below=5pt] at (0.45*\W, -\H - 0.08) {$\mathcal{E}_3, r_3$};
+
+  % Current I_1 - I_2 pointing right on bottom wire
+  \draw[->, >=Latex, thick] (0.75, -\H) -- (1.2, -\H);
+  \node[below=2pt] at (0.98, -\H) {$I_1 - I_2$};
+
+  % Vertical resistors R1, R3, R5, R4
+  \node[resistor_box, thick, rotate=90, minimum width=6.5mm] at (0, 0.5*\H) {};
+  \node[left=4pt] at (0, 0.5*\H) {$R_1$};
+
+  \node[resistor_box, thick, rotate=90, minimum width=6.5mm] at (0, -0.5*\H) {};
+  \node[left=4pt] at (0, -0.5*\H) {$R_3$};
+
+  \node[resistor_box, thick, rotate=90, minimum width=6.5mm] at (\W, 0.5*\H) {};
+  \node[right=4pt] at (\W, 0.5*\H) {$R_5$};
+
+  \node[resistor_box, thick, rotate=90, minimum width=6.5mm] at (\W, -0.5*\H) {};
+  \node[right=4pt] at (\W, -0.5*\H) {$R_4$};
+
+  % Node labels e, a, c, d
+  \node[above=2pt] at (0, \H) {$e$};
+  \node[left=2pt] at (0, 0) {$a$};
+  \node[below=2pt] at (0, -\H) {$c$};
+  \node[right=2pt] at (\W, 0) {$d$};
+\end{tikzpicture}

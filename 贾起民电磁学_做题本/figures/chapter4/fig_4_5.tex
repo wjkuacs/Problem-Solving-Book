@@ -1,0 +1,39 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\L{2.25}
+  \def\sx{0.95}
+  \def\sy{0.85}
+
+  \coordinate (A) at (0, 0);
+  \coordinate (FBR) at (\L, 0);
+  \coordinate (FTL) at (0, \L);
+  \coordinate (FTR) at (\L, \L);
+
+  \coordinate (BBL) at (\sx, \sy);
+  \coordinate (BBR) at (\L+\sx, \sy);
+  \coordinate (BTL) at (\sx, \L+\sy);
+  \coordinate (B) at (\L+\sx, \L+\sy);
+
+  % Hidden back edges (dashed) with current arrows
+  \draw[thick, dashed, postaction={decorate}, decoration={markings, mark=at position 0.52 with {\arrow{Latex}}}] (A) -- (BBL);
+  \draw[thick, dashed, postaction={decorate}, decoration={markings, mark=at position 0.52 with {\arrow{Latex}}}] (BBL) -- (BBR);
+  \draw[thick, dashed, postaction={decorate}, decoration={markings, mark=at position 0.52 with {\arrow{Latex}}}] (BBL) -- (BTL);
+
+  % Solid front and visible edges with current arrows
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.52 with {\arrow{Latex}}}] (A) -- (FBR);
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.52 with {\arrow{Latex}}}] (A) -- (FTL);
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.52 with {\arrow{Latex}}}] (FTL) -- (FTR);
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.52 with {\arrow{Latex}}}] (FBR) -- (FTR);
+
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.52 with {\arrow{Latex}}}] (FTL) -- (BTL);
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.52 with {\arrow{Latex}}}] (BTL) -- (B);
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.52 with {\arrow{Latex}}}] (FTR) -- (B);
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.52 with {\arrow{Latex}}}] (FBR) -- (BBR);
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.52 with {\arrow{Latex}}}] (BBR) -- (B);
+
+  % Curly leads at A and B
+  \draw[thick, decorate, decoration={coil, aspect=0.45, segment length=2.2mm, amplitude=1.4mm}] (-0.55, -0.65) -- (A);
+  \draw[thick, decorate, decoration={coil, aspect=0.45, segment length=2.2mm, amplitude=1.4mm}] (B) -- (\L+\sx+0.95, \L+\sy+0.35);
+
+  \node[above left=1pt] at (A) {$A$};
+  \node[above left=1pt] at (B) {$B$};
+\end{tikzpicture}

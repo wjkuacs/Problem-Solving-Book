@@ -1,0 +1,27 @@
+\begin{tikzpicture}[scale=1.0]
+  % Long straight wire at top
+  \draw[thick] (0, 2.3) -- (5.0, 2.3);
+  \draw[->, >=Latex, thick] (1.6, 2.3) -- (2.3, 2.3) node[above=2pt, pos=0.7] {$I$};
+
+  % U-shaped rail open to left
+  \draw[thick] (1.0, 1.5) -- (4.0, 1.5) -- (4.0, 0.0) -- (1.0, 0.0);
+
+  % Sliding rod ab
+  \draw[line width=3.2pt] (1.6, -0.15) -- (1.6, 1.65);
+  \draw[line width=1.6pt, white] (1.6, -0.15) -- (1.6, 1.65);
+  \node[above] at (1.6, 1.68) {$a$};
+  \node[below] at (1.6, -0.18) {$b$};
+
+  % Velocity v
+  \draw[vec] (1.7, 0.75) -- (2.4, 0.75) node[right] {$\bm{v}$};
+
+  % Dimension L0
+  \draw[<->, >=Latex, thin] (3.3, 1.5) -- (3.3, 2.3)
+    node[midway, right=2pt] {$L_0$};
+
+  % Dimension L
+  \draw[thin] (4.15, 1.5) -- (4.65, 1.5);
+  \draw[thin] (4.15, 0.0) -- (4.65, 0.0);
+  \draw[<->, >=Latex, thin] (4.45, 0.0) -- (4.45, 1.5)
+    node[midway, fill=white, inner sep=2pt] {$L$};
+\end{tikzpicture}

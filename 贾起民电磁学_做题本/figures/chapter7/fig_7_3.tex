@@ -1,0 +1,28 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\R{1.25}
+  \def\h{4.2}
+
+  % Hatched cone cross-section
+  \fill[pattern=north east lines, pattern color=black!85] (0, \R) -- (\h, 0) -- (0, -\R) -- cycle;
+  \draw[thick] (0, \R) -- (\h, 0) -- (0, -\R) -- cycle;
+  \draw[thick] (0, 0) -- (\h, 0);
+
+  % Magnetization arrows M
+  \draw[->, >=Latex, thick] (0.35, 0.45) -- (1.35, 0.45);
+  \node[fill=white, inner sep=1pt] at (0.85, 0.72) {$\bm{M}$};
+  \draw[->, >=Latex, thick] (0.35, -0.45) -- (1.35, -0.45);
+
+  % Dimension R on left
+  \draw[thin] (-0.65, \R) -- (-0.15, \R);
+  \draw[thin] (-0.65, 0) -- (-0.15, 0);
+  \draw[->, >=Latex, thin] (-0.40, \R/2+0.22) -- (-0.40, \R);
+  \draw[->, >=Latex, thin] (-0.40, \R/2-0.22) -- (-0.40, 0);
+  \node at (-0.40, \R/2) {$R$};
+
+  % Dimension h on bottom
+  \draw[thin] (0, -\R-0.12) -- (0, -\R-0.55);
+  \draw[thin] (\h, -0.15) -- (\h, -\R-0.55);
+  \draw[<-, >=Latex, thin] (0, -\R-0.34) -- (\h/2-0.25, -\R-0.34);
+  \draw[->, >=Latex, thin] (\h/2+0.25, -\R-0.34) -- (\h, -\R-0.34);
+  \node at (\h/2, -\R-0.34) {$h$};
+\end{tikzpicture}

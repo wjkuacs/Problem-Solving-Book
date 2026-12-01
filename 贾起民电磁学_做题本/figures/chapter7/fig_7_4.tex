@@ -1,0 +1,33 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\R{2.2}
+  \def\L{0.55}
+
+  % Disk cross-section
+  \draw[thick] (-\R, -\L/2) rectangle (\R, \L/2);
+
+  % Vertical axis
+  \draw[thick] (0, -1.2) -- (0, 1.4);
+
+  % Points 1, 2, 3
+  \node[dot_node] at (0, 0) {};
+  \node[right=2pt] at (0, 0) {$1$};
+  \node[dot_node] at (0, 0.62) {};
+  \node[right=2pt] at (0, 0.62) {$2$};
+  \node[dot_node] at (0, -0.62) {};
+  \node[right=2pt] at (0, -0.62) {$3$};
+
+  % Magnetization arrows M
+  \draw[->, >=Latex, semithick] (-1.85, -0.22) -- (-1.85, 0.22);
+  \draw[->, >=Latex, semithick] (-1.40, -0.22) -- (-1.40, 0.22) node[midway, right=2pt] {$\bm{M}$};
+
+  % Dimension R
+  \draw[thin] (-\R, -\L/2) -- (-\R, -1.05);
+  \draw[<->, >=Latex, thin] (-\R, -0.85) -- (0, -0.85) node[midway, below=1pt] {$R$};
+
+  % Dimension l
+  \draw[thin] (\R+0.10, \L/2) -- (\R+0.55, \L/2);
+  \draw[thin] (\R+0.10, -\L/2) -- (\R+0.55, -\L/2);
+  \draw[->, >=Latex, thin] (\R+0.32, \L/2+0.42) -- (\R+0.32, \L/2);
+  \draw[->, >=Latex, thin] (\R+0.32, -\L/2-0.42) -- (\R+0.32, -\L/2);
+  \node at (\R+0.32, 0) {$l$};
+\end{tikzpicture}

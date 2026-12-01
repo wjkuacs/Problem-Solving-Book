@@ -1,0 +1,32 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\R{0.85}
+  \def\ang{32}
+  \coordinate (O) at (0, 0);
+  \coordinate (A) at (\ang:\R);
+  \coordinate (B) at (-\ang:\R);
+  \coordinate (TR) at (\ang:3.2);
+  \coordinate (BR) at (-\ang:3.2);
+
+  % Circle
+  \draw[very thick] (O) circle (\R);
+
+  % Dashed radii inside circle
+  \draw[thick, dashed] (O) -- (A);
+  \draw[thick, dashed] (O) -- (B);
+  \node[left=1pt] at (O) {$O$};
+  \node[above left=-1pt] at (0.5*\R, 0.28*\R) {$R$};
+
+  % Solid leads to battery branch
+  \pgfmathsetmacro{\xR}{3.2*cos(\ang)}
+  \pgfmathsetmacro{\yR}{3.2*sin(\ang)}
+  \draw[thick] (A) -- (\xR, \yR) -- (\xR, 0.08);
+  \draw[thick] (B) -- (\xR, -\yR) -- (\xR, -0.08);
+
+  % Battery on right vertical wire (short thick top, long thin bottom)
+  \draw[ultra thick] (\xR - 0.16, 0.08) -- (\xR + 0.16, 0.08);
+  \draw[thick] (\xR - 0.30, -0.08) -- (\xR + 0.30, -0.08);
+
+  % Labels A and B
+  \node[above=4pt] at (A) {$A$};
+  \node[below=4pt] at (B) {$B$};
+\end{tikzpicture}

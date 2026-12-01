@@ -1,0 +1,35 @@
+\begin{tikzpicture}[scale=1.0]
+  % Horizontal axis O-A ... D-O'
+  \draw[thick, dashed] (-2.6, 0) -- (-1.9, 0);
+  \draw[thick] (-1.9, 0) -- (-0.6, 0);
+  \draw[thick] (0.8, 0) -- (2.1, 0);
+  \draw[thick, dashed] (2.1, 0) -- (2.8, 0);
+
+  \node[below=2pt] at (-2.5, 0) {$O$};
+  \node[below=2pt] at (2.7, 0) {$O'$};
+
+  % Swung U-loop ABCD
+  \coordinate (A) at (-0.6, 0);
+  \coordinate (D) at (0.8, 0);
+  \coordinate (B) at (-0.95, -1.25);
+  \coordinate (C) at (0.45, -1.25);
+
+  \draw[thick] (A) -- (B) -- (C) -- (D);
+  % Current arrow I on BC
+  \draw[->, >=Latex, thick] (-0.5, -1.25) -- (-0.1, -1.25);
+  \node[below=2pt] at (-0.25, -1.25) {$I$};
+
+  % Labels A, B, C, D
+  \node[above left=-1pt] at (A) {$A$};
+  \node[below=2pt] at (B) {$B$};
+  \node[below=2pt] at (C) {$C$};
+  \node[above right=-1pt] at (D) {$D$};
+
+  % Vertical dashed line at D and angle theta
+  \draw[dashed, thick] (D) -- (0.8, -1.35);
+  \draw[thick] (0.8, -0.75) arc (-90:{-90-15.6}:0.75);
+  \node[left=1pt] at (0.78, -0.98) {$\theta$};
+
+  % Magnetic field vector B pointing upward
+  \draw[->, >=Latex, very thick] (0.1, -0.85) -- (0.1, 0.35) node[above=1pt] {$\bm{B}$};
+\end{tikzpicture}

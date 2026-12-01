@@ -1,0 +1,46 @@
+\begin{tikzpicture}[scale=0.9]
+  \def\a{0.42}
+  \def\b{1.15}
+  \def\ya{0.15}
+  \def\yb{0.35}
+  \def\H{4.0}
+  \def\Htop{4.65}
+
+  % Center axis (dash-dotted)
+  \draw[dash dot, thin] (0, -0.4) -- (0, \Htop + 0.35);
+
+  % Bottom outer ellipse: back half dashed, front half solid
+  \draw[thick, dashed] (\b, 0) arc (0:180:{\b} and {\yb});
+  \draw[thick] (-\b, 0) arc (180:360:{\b} and {\yb});
+
+  % Bottom inner ellipse: dashed
+  \draw[thick, dashed] (0, 0) ellipse ({\a} and {\ya});
+
+  % Outer cylinder vertical walls
+  \draw[thick] (-\b, 0) -- (-\b, \H);
+  \draw[thick] (\b, 0) -- (\b, \H);
+
+  % Inner cylinder vertical walls: dashed inside outer cylinder, solid above top face
+  % At y = H, the front arc of outer top ellipse covers inner wall; back arc is behind inner cylinder
+  \draw[thick, dashed] (-\a, 0) -- (-\a, \H);
+  \draw[thick, dashed] (\a, 0) -- (\a, \H);
+  \draw[thick] (-\a, \H) -- (-\a, \Htop);
+  \draw[thick] (\a, \H) -- (\a, \Htop);
+
+  % Top outer ellipse: front half solid, back half solid except behind inner cylinder
+  \draw[thick] (-\b, \H) arc (180:360:{\b} and {\yb});
+  % Back arc of outer top ellipse: from 0 to 180, broken where inner cylinder passes
+  \pgfmathsetmacro{\angR}{acos(\a/\b)}
+  \pgfmathsetmacro{\angL}{180 - \angR}
+  \draw[thick] (\b, \H) arc (0:{\angR - 8}:{\b} and {\yb});
+  \draw[thick, dashed] ({\b*cos(\angR - 8)}, {\H + \yb*sin(\angR - 8)}) arc ({\angR - 8}:{\angL + 8}:{\b} and {\yb});
+  \draw[thick] ({\b*cos(\angL + 8)}, {\H + \yb*sin(\angL + 8)}) arc ({\angL + 8}:180:{\b} and {\yb});
+
+  % Top inner ellipse
+  \draw[thick] (0, \Htop) ellipse ({\a} and {\ya});
+
+  % Radius labels a and b
+  \draw[thin] (0, \Htop) -- (\a, \Htop) node[right=1pt] {$a$};
+  \draw[thin] (0, \H) -- (\b, \H);
+  \node[above] at (0.68*\b, \H + 0.02) {$b$};
+\end{tikzpicture}

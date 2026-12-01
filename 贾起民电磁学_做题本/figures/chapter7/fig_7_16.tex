@@ -1,0 +1,43 @@
+\begin{tikzpicture}[scale=0.45]
+  % 12x12 grid
+  \draw[step=1, thin, black!75] (0,0) grid (12,12);
+  \draw[thick] (0,0) rectangle (12,12);
+
+  % Y-axis labels
+  \node[left=2pt, font=\footnotesize] at (0, 0) {$0$};
+  \node[left=2pt, font=\footnotesize] at (0, 3) {$5\,000$};
+  \node[left=2pt, font=\footnotesize] at (0, 6) {$10\,000$};
+  \node[left=2pt, font=\footnotesize] at (0, 12) {$20\,000$};
+  \node[above left=0pt and 2pt, font=\footnotesize] at (0, 12) {$B/(10^{-4}\mathrm{T})$};
+
+  % Bottom X-axis (Curve 1)
+  \foreach \x/\lbl in {0/0, 2/0.4, 4/0.8, 6/1.2, 8/1.6, 10/2.0, 12/2.4} {
+    \node[below=2pt, font=\footnotesize] at (\x, 0) {$\lbl$};
+  }
+  \node[below right=2pt and 4pt, font=\footnotesize] at (12, 0) {\tikz[baseline=(c.base)]{\node[circle,draw,inner sep=0.6pt,font=\tiny] (c) {1};}};
+  \node[below=16pt, font=\footnotesize] at (9, 0) {$H/(10^2\mathrm{A\cdot m^{-1}})$};
+
+  % Top X-axis (Curve 2)
+  \foreach \x/\lbl in {0/0, 2/4, 4/8, 6/12, 8/16, 10/20, 12/24} {
+    \node[above=1pt, font=\footnotesize] at (\x, 12) {$\lbl$};
+  }
+  \node[above right=1pt and 4pt, font=\footnotesize] at (12, 12) {\tikz[baseline=(c.base)]{\node[circle,draw,inner sep=0.6pt,font=\tiny] (c) {2};}};
+
+  % Top X-axis (Curve 3)
+  \foreach \x/\lbl in {0/0, 2/40, 4/80, 6/120, 8/160, 10/200, 12/240} {
+    \node[above=13pt, font=\footnotesize] at (\x, 12) {$\lbl$};
+  }
+  \node[above right=13pt and 4pt, font=\footnotesize] at (12, 12) {\tikz[baseline=(c.base)]{\node[circle,draw,inner sep=0.6pt,font=\tiny] (c) {3};}};
+
+  % Curve 1
+  \draw[very thick, smooth] plot coordinates {(0.5,0) (1.2,1.2) (2,2.2) (3,3.1) (4,3.8) (6,5.0) (8,5.8) (10,6.5) (12,7.1)};
+  \node[circle, draw, fill=white, inner sep=0.7pt, font=\tiny] at (7.2, 4.6) {1};
+
+  % Curve 2
+  \draw[very thick, smooth] plot coordinates {(1,7.0) (2,7.6) (4,8.3) (6,8.8) (8,9.2) (10,9.5) (12,9.7)};
+  \node[circle, draw, fill=white, inner sep=0.7pt, font=\tiny] at (7.2, 8.2) {2};
+
+  % Curve 3
+  \draw[very thick, smooth] plot coordinates {(1,9.5) (2,10.1) (4,10.6) (6,11.0) (8,11.3) (10,11.6) (12,11.8)};
+  \node[circle, draw, fill=white, inner sep=0.7pt, font=\tiny] at (7.2, 10.3) {3};
+\end{tikzpicture}

@@ -1,0 +1,507 @@
+\chapter{随时间变化的电磁场 麦克斯韦方程}
+
+\section{例题}
+
+\begin{problem}{【例 5.1-1】}{第5章 $\cdot$ 例题}
+一矩形闭合导线回路放在均匀磁场中, 磁场方向与回路平面垂直, 如图所示, 回路的一条边 ab 可以在另外的两条边上滑动, 在滑动过程中, 保持良好的电接触. 若可动边的长度为 l, 滑动速度为 v, 求回路中的感应电动势.
+
+\begin{center}
+\input{figures/chapter5/fig_ex_5_1_1.tex}
+\\
+{\small 例5.1-1图}
+\end{center}
+\end{problem}
+
+\begin{problem}{【例 5.1-2】}{第5章 $\cdot$ 例题}
+一根无限长的直导线, 其中通有变化的电流, 电流以恒定的速率 $J_{0}$ 增长. 一长为 a、宽为 b 的矩形导线框, 与直线电流位于同一平面, 平行于直导线的两条边到直导线的距离分别为 R 和 $R+b$ , 如图所示. 试求导线框中的感应电动势.
+
+\begin{center}
+\input{figures/chapter5/fig_ex_5_1_2.tex}
+\\
+{\small 例5.1-2图}
+\end{center}
+\end{problem}
+
+\begin{problem}{【例 5.1-3】}{第5章 $\cdot$ 例题}
+一长螺线管, 长度 $l = 1 \mathrm{~m}$ , 截面积 $S = 1 \mathrm{~cm}^{2}$ , 绕有 $N_{1} = 1200$ 匝导线, 通有直流电流 $I = 2 \mathrm{~A}$ . 螺线管外绕有 $N_{2} = 200$ 匝的线圈, 线圈的总电阻 $R = 100 \Omega$ , 如图所示. 问当螺线管中的电流反向时, 通过外线圈导线截面上的总电荷量为多少?
+
+\begin{center}
+\input{figures/chapter5/fig_ex_5_1_3.tex}
+\\
+{\small 例5.1-3图}
+\end{center}
+\end{problem}
+
+\begin{problem}{【例 5.2-1】}{第5章 $\cdot$ 例题}
+在与磁感强度为 B 的均匀恒定磁场垂直的平面内,有一长为 L 的直导线 ab,导线绕 a 点以匀角速 $\omega$ 转动,转轴与 B 平行,求 ab 上的动生电动势及 a、b 之间的电压.
+\end{problem}
+
+\begin{problem}{【例 5.2-2】}{第5章 $\cdot$ 例题}
+考虑一无限长的圆柱形区域, 圆柱的半径为 a, 已知在圆柱形区域内充满均匀的且随时间做低频简谐变化的磁场, 磁场与圆柱轴线平行, 在圆柱形区域外, 没有磁场, 即
+
+\[
+\boldsymbol {B} = \left\{ \begin{array}{l l} B _ {0} \cos (\omega t + \alpha) \boldsymbol {e} _ {:} & (r \leqslant a) \\ 0 & (r \geqslant a) \end{array} \right.
+\]
+
+其中 $B_{0}$ 、 $\omega$ 和 $\alpha$ 都是常量，试求空间各处的电场强度.
+\end{problem}
+
+\begin{problem}{【例 5.2-3】}{第5章 $\cdot$ 例题}
+有一金属棒 MN, 长为 L, 放在例 5.2-3 磁场中, 金属棒位于垂直于磁场的平面内, 圆形区域的中心到棒的距离为 h, 如图所示, 求棒的电动势.
+
+\begin{center}
+\input{figures/chapter5/fig_ex_5_2_3.tex}
+\\
+{\small 例5.2-3图}
+\end{center}
+\end{problem}
+
+\begin{problem}{【例 5.2-4】}{第5章 $\cdot$ 例题}
+在电子感应加速器中, 电子被磁场控制在一个环形真空室的圆周轨道上运动, 同时受到变化磁场产生的感生电场的作用而加速. 证明: 轨道平面上的磁场的平均磁感强度必须是轨道上的磁感强度的两倍, 才能使电子轨道半径在电子能量增加的过程中保持恒定.
+\end{problem}
+
+\begin{problem}{【例 5.2-5】}{第5章 $\cdot$ 例题}
+一非常长的同轴电缆, 内圆筒的半径为 $R_{1}$ , 外圆筒的半径为 $R_{2}$ . 今在电缆中通以随时间变化的电流 I, I 的变化率为恒量 b, 试求圆筒轴线上的感生电场的场强.
+\end{problem}
+
+\begin{problem}{【例 5.3-1】}{第5章 $\cdot$ 例题}
+计算一长螺线管的自感系数.
+\end{problem}
+
+\begin{problem}{【例 5.3-2】}{第5章 $\cdot$ 例题}
+求两同轴螺线管之间的互感(如图).
+
+\begin{center}
+\input{figures/chapter5/fig_ex_5_3_2.tex}
+\\
+{\small 例5.3-2图}
+\end{center}
+\end{problem}
+
+\begin{problem}{【例 5.3-3】}{第5章 $\cdot$ 例题}
+计算耦合系数.
+\end{problem}
+
+\begin{problem}{【例 5.3-4】}{第5章 $\cdot$ 例题}
+计算两个串联线圈的自感系数.
+\end{problem}
+
+\begin{problem}{【例 5.4-1】}{第5章 $\cdot$ 例题}
+一根很长的同轴电缆,由半径为 a 和 b 的两圆筒组成.电流由内圆筒流向负载,经外圆筒返回电源.求长度为 l 的一段电缆的自感系数.
+\end{problem}
+
+\begin{problem}{【例 5.5-1】}{第5章 $\cdot$ 例题}
+比较导体中的传导电流和位移电流的大小. 设导体中存在电场, 电场强度为
+
+$E_{m}\cos\omega t$ ，导体的电导率 $\gamma=10^{7}/(\Omega\cdot m)$ .
+\end{problem}
+
+\begin{problem}{【例 5.5-2】}{第5章 $\cdot$ 例题}
+研究平行板电容器在充电或放电过程中,磁场与传导电流、位移电流的关系.
+\end{problem}
+
+\begin{problem}{【例 5.6-1】}{第5章 $\cdot$ 例题}
+在真空中的平面电磁波的磁场由下式决定：
+
+\[
+\boldsymbol {B} (x, y, z, t) = \boldsymbol {B} _ {0} \cos (\omega t + 3 x - y - z)
+\]
+
+式中各量均采用 SI. 试决定以下各量: (1) 传播方向; (2) 波长; (3) 角频率 $\omega$ .
+\end{problem}
+
+\begin{problem}{【例 5.8-1】}{第5章 $\cdot$ 例题}
+一回旋加速器的 D 形扁盒的半径为 $0.92 \mathrm{~m}$ , 加于两扁盒隙缝间的加速电压的频率为 $1.5 \times 10^{7} \mathrm{~Hz}$ , 电压的峰值为 $20 \mathrm{kV}$ . 试比较一质子在回转一周过程中辐射损耗的能量和获得的动能.
+\end{problem}
+
+\section{课后习题}
+
+\begin{problem}{【习题 5-1】}{第5章 $\cdot$ 课后习题}
+如图所示,一平面线圈由两个用导线折成的正方形线圈连接而成.一均匀磁场垂直于线圈平面，其磁感强度按 $B = B_{0}\sin \omega t$ 的规律变化. 已知 $a = 20\mathrm{cm}, b = 10\mathrm{cm}, B_{0} = 1\times 10^{-2}\mathrm{T}, \omega = 100 / \mathrm{s}$ ，线圈单位长度的电阻为 $5\times 10^{-2}\Omega /\mathrm{m}$ ，求线圈中感应电流的最大值.
+
+\begin{center}
+\input{figures/chapter5/fig_5_1.tex}
+\\
+{\small 习题5-1图}
+\end{center}
+\end{problem}
+
+\begin{problem}{【习题 5-2】}{第5章 $\cdot$ 课后习题}
+如图所示, 电阻 $R = 2 \Omega$ , 面积 $S = 400 \mathrm{~cm}^2$ 的矩形回路, 以匀角速度 $\omega = 10 / \mathrm{s}$ 绕 $y$ 轴旋转, 此回路处于沿 $x$ 轴方向的磁感强度 $B = 0.5 \mathrm{T}$ 的均匀磁场中. 求: (1) 穿过此回路的最大磁通量; (2) 最大的感应电动势; (3) 最大转矩; (4) 证明外转矩在一周内所作的功等于在此回路中消耗的能量.
+
+\begin{center}
+\input{figures/chapter5/fig_5_2.tex}
+\\
+{\small 习题5-2图}
+\end{center}
+\end{problem}
+
+\begin{problem}{【习题 5-3】}{第5章 $\cdot$ 课后习题}
+$AB$ 和 $BC$ 两段导线, 其长均为 $10 \mathrm{~cm}$ , 在 $B$ 处相接成 $30^{\circ}$ 角. 若使导线在均匀磁场中以速度 $v = 1.5 \mathrm{~m} / \mathrm{s}$ 运动, 方向如图所示, 磁场方向垂直于纸面向内, 磁感应强度 $B = 2.5 \times 10^{-2} \mathrm{T}$ , 问 $A, C$ 两端之间的电势差为多少? 哪一端电势高?
+
+\begin{center}
+\input{figures/chapter5/fig_5_3.tex}
+\\
+{\small 习题5-3图}
+\end{center}
+\end{problem}
+
+\begin{problem}{【习题 5-4】}{第5章 $\cdot$ 课后习题}
+只有一根辐条的轮子在磁感强度为 $B$ 的均匀外磁场中转动，轮轴与 $B$ 平行， $B$ 正好充满转轮的区域，如图所示，轮子和辐条都是导体，辐条长为 $R$ ，轮子每秒转 $N$ 圈。两根导线 $\mathbf{a}$ 和 $\mathbf{b}$ 通过各自的刷子分别与轮轴和轮边接触。
+
+(1) 求 a、b 间的感应电动势 E.
+
+(2) 在 a、b 间接一个电阻, 若使辐条中的电流为 I, 问 I 的方向如何?
+
+(3) 求这时磁场作用在辐条上的力矩的大小和方向；
+
+(4) 当轮反转时, I 是否会反向?
+
+(5) 若轮子的辐条是对称的两根或更多根, 结果如何?
+
+\begin{center}
+\input{figures/chapter5/fig_5_4.tex}
+\\
+{\small 习题5-4图}
+\end{center}
+\end{problem}
+
+\begin{problem}{【习题 5-5】}{第5章 $\cdot$ 课后习题}
+一金属细棒 $OA$ 长为 $l = 0.4\mathrm{m}$ ，与竖直轴 $Oz$ 的夹角为 $30^{\circ}$ ，放在磁感强度 $B = 0.1\mathrm{T}$ 的匀强磁场中，磁场方向如图所示。细棒以每秒50转的角速度绕 $Oz$ 轴转动（与 $Oz$ 轴的夹角不变），试求 $O, A$ 两端间的电势差。
+
+\begin{center}
+\input{figures/chapter5/fig_5_5.tex}
+\\
+{\small 习题5-5图}
+\end{center}
+\end{problem}
+
+\begin{problem}{【习题 5-6】}{第5章 $\cdot$ 课后习题}
+一平行的金属导轨上放置一质量为 $m$ 的金属杆，导轨间距为 $L$ 。一端用电阻 $R$ 相连接，均匀磁场 $B$ 垂直于两导轨所在的平面（如图所示），若杆以初速度 $v_0$ 向右滑动，假定导轨是光滑的，忽略导轨的金属杆的电阻，求：
+
+(1) 金属杆移动的最大距离；
+
+(2) 在这过程中电阻 R 上所发出的焦耳热.
+
+\begin{center}
+\input{figures/chapter5/fig_5_6.tex}
+\\
+{\small 习题5-6图}
+\end{center}
+\end{problem}
+
+\begin{problem}{【习题 5-7】}{第5章 $\cdot$ 课后习题}
+有一根横截面为正方形的导线，长为 $L$ ，质量为 $m$ ，电阻为 $R$ ，沿着两条平行的、电阻可忽略的长导电轨道无摩擦地滑下。这两根平行轨道的底端由另一根与这导线平行的无电阻的轨道连接因而形成一个矩形的闭合导电回路（见图），该闭合回路所在的平面与水平面成 $\theta$ 角，而且在整个区域中存在着磁感强度为 $B$ 的沿竖直方向的均匀磁场。
+
+(1) 求证: 这根导线下滑时所达到的稳定速度的大小为
+
+\[
+v = \frac {m g R \sin \theta}{B ^ {2} L ^ {2} \cos^ {2} \theta}
+\]
+
+(2) 试证这个结果与能量守恒定律是一致的.
+
+\begin{center}
+\input{figures/chapter5/fig_5_7.tex}
+\\
+{\small 习题5-7图}
+\end{center}
+\end{problem}
+
+\begin{problem}{【习题 5-8】}{第5章 $\cdot$ 课后习题}
+一根无限长直导线中通以电流 $I$ ，其旁的U形导线上有根可滑动的导线 $ab$ ，如图所
+
+示. 设三者在同一平面内, 今使 $ab$ 向右以等速度 $\bm{v}$ 运动, 求线框中的感应电动势.
+
+\begin{center}
+\input{figures/chapter5/fig_5_8.tex}
+\\
+{\small 习题5-8图}
+\end{center}
+\end{problem}
+
+\begin{problem}{【习题 5-9】}{第5章 $\cdot$ 课后习题}
+如图所示, $AB$ 、 $CD$ 为两均匀金属棒, 各长 $1 \mathrm{~m}$ , 放在均匀恒定磁场中, 磁感强度 $B = 2 \mathrm{T}$ , 方向垂直纸面向外, 两棒电阻为: $R_{AB} = R_{CD} = 4 \Omega$ . 当两棒在导轨上分别以 $v_{1} = 4 \mathrm{~m/s}$ , $v_{2} = 2 \mathrm{~m/s}$ 向左做匀速运动时 (忽略导轨的电阻, 且不计导轨与棒之间的摩擦), 试求: 两棒中点 $O_{1}, O_{2}$ 之间的电位差 $U_{o_{1}o_{2}} = ?$
+
+\begin{center}
+\input{figures/chapter5/fig_5_9.tex}
+\\
+{\small 习题5-9图}
+\end{center}
+\end{problem}
+
+\begin{problem}{【习题 5-10】}{第5章 $\cdot$ 课后习题}
+一个分布在圆柱形体积内的均匀磁场, 磁感强度为 B, 方向沿圆柱的轴线, 圆柱的半径为 R, B 的量值以 $\frac{dB}{dt} = k$ 的恒定速率减小, 在磁场中放置一等腰形金属框 ABCD (如图所示). 已知, AB = R, CD = $\frac{R}{2}$ , 求线框中总电动势的大小.
+
+\begin{center}
+\input{figures/chapter5/fig_5_10.tex}
+\\
+{\small 习题5-10图}
+\end{center}
+\end{problem}
+
+\begin{problem}{【习题 5-11】}{第5章 $\cdot$ 课后习题}
+如图所示, 边长为 20 cm 的正方形回路, 置于分布在虚线圆内的均匀磁场中, B 为
+
+0.5 T, 方向垂直于导体回路, 且以 0.1 T/s 的变化率减小. 图中 b 为圆心, ac 沿直径, 求: (1) c、d、e、f 各点感生电场的方向; (2) ce 和 eg 段的电动势; (3) 整个回路中的感生电动势.
+
+\begin{center}
+\input{figures/chapter5/fig_5_11.tex}
+\\
+{\small 习题5-11图}
+\end{center}
+\end{problem}
+
+\begin{problem}{【习题 5-12】}{第5章 $\cdot$ 课后习题}
+如图所示, 在空间区域 $-\frac{d}{2}<x<\frac{d}{2}$ 之内存在着随时间 t 变化的均匀磁场, 磁场的磁感强度为 B=at (a 为恒量), 其方向垂直纸面向里, 试求 t=T 时刻下列各点处的电场强度 E: (1) x=0; (2) $x=\frac{d}{2}$ ; (3) x=d.
+
+\begin{center}
+\input{figures/chapter5/fig_5_12.tex}
+\\
+{\small 习题5-12图}
+\end{center}
+\end{problem}
+
+\begin{problem}{【习题 5-13】}{第5章 $\cdot$ 课后习题}
+利用感应加热的方法可以除去吸附在真空室中金属
+
+部件上的气体,装置示意如图所示,设线圈长为 $l=20\ cm$ , 匝数 N=30 匝, 线圈中的高频电流为 $I = I_{0} \sin(2\pi ft)$ 
+
+其中 $I_{0}=25\ A$ ，频率 $f=1.0\times10^{5}\ Hz$ ，被加热的部件是电子管的阳极，它是半径 r=4.0 cm、管壁很薄的中空圆筒，高度 hll，其电阻 $R=500\times10^{-3}\ \Omega$ ，求：
+
+(1) 阳极中的感应电流最大值；
+
+(2) 阳极内每秒产生的热量；
+
+(3) 当频率 f 增加一倍时, 热量增加几倍?
+
+\begin{center}
+\input{figures/chapter5/fig_5_13.tex}
+\\
+{\small 习题5-13图}
+\end{center}
+\end{problem}
+
+\begin{problem}{【习题 5-14】}{第5章 $\cdot$ 课后习题}
+证明在电子感应加速器里任意半径处, 场 $B = k / r$ 是一个能满足 $1:2$ 条件的场, 其中 $k$ 是一个常量, $r$ 是径向距离.
+\end{problem}
+
+\begin{problem}{【习题 5-15】}{第5章 $\cdot$ 课后习题}
+电子在电子感应加速器中沿半径为 $0.4\mathrm{m}$ 的轨道做圆周运动，如果每转一周它的动能增加 $160\mathrm{eV}$ .
+
+(1) 求轨道内磁感强度 B 的平均变化率；
+
+(2) 欲使电子获得 16 MeV 的能量需转多少周？共走多长路程？
+\end{problem}
+
+\begin{problem}{【习题 5-16】}{第5章 $\cdot$ 课后习题}
+半径为 $R_{1}$ , 总匝数为 $N_{1}$ 的圆形线圈 $\mathbf{A}$ , 与半径为 $R_{2}$ , 匝数为 $N_{2}$ 的线圈 $\mathbf{C}$ 相距为 $d, \mathbf{C}$ 的中心在 $\mathbf{A}$ 的轴线上, 如图所示. 两线圈的轴线交角为 $\theta$ . 设 $R_{1} >> R_{2}$ , 求两者的互感.
+
+\begin{center}
+\input{figures/chapter5/fig_5_16.tex}
+\\
+{\small 习题5-16图}
+\end{center}
+\end{problem}
+
+\begin{problem}{【习题 5-17】}{第5章 $\cdot$ 课后习题}
+已知两共轴细长螺线管, 外管线圈半径为 $r_1$ , 内管线圈半径为 $r_2$ , 匝数分别为 $N_1$ 、 $N_2$ . 试证明它们的互感系数 $M = k \sqrt{L_1 L_2}$ (式中: $L_1$ 和 $L_2$ 分别为两螺线管的自感系数; $k = \frac{r_2}{r_1} \leqslant 1$ , 称为两螺线管的耦合系数.)
+\end{problem}
+
+\begin{problem}{【习题 5-18】}{第5章 $\cdot$ 课后习题}
+如图所示，一矩形线圈长 $a = 30 \mathrm{~cm}$ 、宽 $b = 10 \mathrm{~cm}$ ，由100匝表面绝缘的导线绕成，放在一很长的直导线旁边与之共面，这长直导线是一个闭合回路的一部分，其他部分离线圈都很远，影响可略去不计。求图(a)和(b)两种情况下，线圈与长直导线之间的互感。
+
+\begin{center}
+\input{figures/chapter5/fig_5_18.tex}
+\\
+{\small 习题5-18图}
+\end{center}
+\end{problem}
+
+\begin{problem}{【习题 5-19】}{第5章 $\cdot$ 课后习题}
+一空心的螺线环, 其平均周长为 $60 \mathrm{~cm}$ , 横截面积为 $3 \mathrm{~cm}^{2}$ , 总匝数为 2400, 现将一个匝数为 100 的小线圈 S 套在螺绕环上 (见图), 求:
+
+(1) 螺绕环的自感系数；
+
+(2) 环与线圈 S 间的互感系数；
+
+(3) 若 S 两端接于冲击电流计, 且知 S 和电流计的总电阻为 $2000 \Omega$ , 问当螺绕环内的电流 $I = 3 \mathrm{~A}$ 由正向变成反向时, 通过冲击电流计的电荷量共有多少 C?
+
+\begin{center}
+\input{figures/chapter5/fig_5_19.tex}
+\\
+{\small 习题5-19图}
+\end{center}
+\end{problem}
+
+\begin{problem}{【习题 5-20】}{第5章 $\cdot$ 课后习题}
+如图所示装置由两条带状金属导体板组成，每块板长 $l$ 、宽 $b$ （板垂直于纸面），两薄板间有一小的间距 $a(a \ll b, a \ll l)$ 。现将两板的右端短路，左端接入一电动势为 $\mathcal{E}$ 的电池，设电流均匀通过导体板，并忽略端部效应，求这一回路的自感系数。
+
+\begin{center}
+\input{figures/chapter5/fig_5_20.tex}
+\\
+{\small 习题5-20图}
+\end{center}
+\end{problem}
+
+\begin{problem}{【习题 5-21】}{第5章 $\cdot$ 课后习题}
+两根平行导线, 横截面的半径都是 $a$ , 中心相距为 $d$ , 载有大小相等方向相反的电流. 设两导线内部的磁通量都可略去不计. 试证明这样一对导线在长为 $l$ 的一段的自感为
+
+\[
+L = \frac {\mu_ {0} l}{\pi} \ln \frac {d - a}{a}
+\]
+\end{problem}
+
+\begin{problem}{【习题 5-22】}{第5章 $\cdot$ 课后习题}
+两线圈顺接后总自感为 $1.00\mathrm{H}$ , 在它们的形状和位置都不变的情况下, 反接后的总自感为 $0.40\mathrm{H}$ . 求它们之间的互感.
+\end{problem}
+
+\begin{problem}{【习题 5-23】}{第5章 $\cdot$ 课后习题}
+有两个相互并联的线圈, 其自感系数分别为 $L_{1}$ 和 $L_{2}$ , 互感系数为 $M$ , 求并联后的等效自感.
+\end{problem}
+
+\begin{problem}{【习题 5-24】}{第5章 $\cdot$ 课后习题}
+在如图所示的电路中, 求以下 3 种情况下 $R_{1}$ 与 $R_{2}$ 上的电压:
+
+(1) S 接通瞬时；
+
+(2) S 接通以后, 电路达到稳态时;
+
+(3) S 切断瞬时.
+
+\begin{center}
+\input{figures/chapter5/fig_5_24.tex}
+\\
+{\small 习题5-24图}
+\end{center}
+\end{problem}
+
+\begin{problem}{【习题 5-25】}{第5章 $\cdot$ 课后习题}
+有一线圈, 其电感为 $20 \mathrm{~H}$ , 电阻为 $10 \Omega$ , 把这线圈突然接到 $\varepsilon = 100 \mathrm{~V}$ 的无内阻的电池组上, 试求在线圈与电池组连接之后经过
+
+0.1 s 时，(1) 磁场中储藏能量的增加率；(2) 产生焦耳热的速率；(3) 电池放出能量的速率.
+\end{problem}
+
+\begin{problem}{【习题 5-26】}{第5章 $\cdot$ 课后习题}
+在图所示的电路中， $\mathcal{E}=10\ V, R_{1}=5.0\ \Omega, R_{2}=10\ \Omega, L=5.0\ H$ ，试就（1）开关 S 刚接通和（2）开关 S 接通后很长时间这两种情况，分别计算通过 $R_{1}$ 和 $R_{2}$ 的电流 $i_{1}$ 和 $i_{2}$ ，通过开关 S 的电流 $i, R_{2}$ 两端的电势差, L 两端的电势差以及通过 L 的电流 $i_{2}$ 的变化率 $\frac{di_{2}}{dt}$ .
+
+\begin{center}
+\input{figures/chapter5/fig_5_26.tex}
+\\
+{\small 习题5-26图}
+\end{center}
+\end{problem}
+
+\begin{problem}{【习题 5-27】}{第5章 $\cdot$ 课后习题}
+两线圈之间的互感为 $M$ ，电阻分别为 $R_{1}$ 和 $R_{2}$ ，第一个线圈接在电动势为 $\mathcal{E}$ 的电源上，第二个线圈接在电阻为 $R_{\mathrm{g}}$ 的电流计 $\mathbf{G}$ 上，如图所示，设原先开关 $\mathbf{S}$ 是接通的，第二个线圈内无电流，然后把 $\mathbf{S}$ 断开，求通过 $\mathbf{G}$ 的电荷量 $q$ 。
+
+\begin{center}
+\input{figures/chapter5/fig_5_27.tex}
+\\
+{\small 习题5-27图}
+\end{center}
+\end{problem}
+
+\begin{problem}{【习题 5-28】}{第5章 $\cdot$ 课后习题}
+一线圈的自感 $L = 5.0\mathrm{H}$ , 电阻 $R = 20\Omega$ , 把 $U = 100\mathrm{V}$ 的不变电压加到它的两端. (1) 求电流达到最大值 $I_0 = \frac{U}{R}$ 时, 线圈所储存的磁能 $\mathbb{W}_{\mathrm{m}}$ ; (2) 从电压 $U$ 开始加上起, 问经过
+
+多长时间,线圈所储存的磁能达到 $\frac{1}{2}W_{m}$ ?
+\end{problem}
+
+\begin{problem}{【习题 5-29】}{第5章 $\cdot$ 课后习题}
+一自感为 $L$ 、电阻为 $R$ 的线圈与一无自感的电阻 $R_0$ 串联地接于电源上，如图.
+
+(1) 求开关 $S_{1}$ 闭合 t 时间后，线圈两端的电位差 $U_{bc}$ ;
+
+(2) 若 $E=20\ V, R_{0}=50\ \Omega, R=150\ \Omega, L=5.0\ H$ ，求 $t=0.5\tau$ 时（ $\tau$ 为电路的时间常数）线圈两端的电势差 $U_{bc}$ 和电阻 $R_{0}$ 两端的电压 $U_{ab}$ ;
+
+（3）待电路中电流达到稳定值，闭合开关 $S_{2}$ ，求闭合 0.01 s 后，通过 $S_{2}$ 中的电流的大小和方向.
+
+\begin{center}
+\input{figures/chapter5/fig_5_29.tex}
+\\
+{\small 习题5-29图}
+\end{center}
+\end{problem}
+
+\begin{problem}{【习题 5-30】}{第5章 $\cdot$ 课后习题}
+一根长直导线载有电流 $I, I$ 均匀分布在它的横截面上. 证明: 这导线内部单位长度的磁场能量为: $\frac{\mu_0 l^2}{16\pi}$ .
+\end{problem}
+
+\begin{problem}{【习题 5-31】}{第5章 $\cdot$ 课后习题}
+已知两个共轴的螺线管 A 和 B 完全耦合. 若 A 的自感为 $4.0 \times 10^{-3}$ H, 载有电流 3 A, B 的自感为 $9 \times 10^{-3}$ H, 载有电流 5 A, 计算此两个线圈内储存的总磁能.
+\end{problem}
+
+\begin{problem}{【习题 5-32】}{第5章 $\cdot$ 课后习题}
+如图所示,电路中直流电源的电动势为 12 V,电阻 $R=6\ \Omega$ ,电容器的电容 $C=0.1\ \mu F$ ,试求:
+
+(1) 接通电源瞬时, 电容器两极板间的位移电流;
+
+(2) 经过 $t=6\times10^{-6}$ s 时, 电容器两极板间的位移电流.
+
+\begin{center}
+\input{figures/chapter5/fig_5_32.tex}
+\\
+{\small 习题 5-32 图}
+\end{center}
+\end{problem}
+
+\begin{problem}{【习题 5-33】}{第5章 $\cdot$ 课后习题}
+一个同轴圆柱形电容器, 半径为 a 和 b, 长度为 l. 假
+
+定两板间的电压 $u = U_{\mathrm{m}} \sin \omega t$ . 且电场随半径的变化与静电的情况相同. 求通过半径为 $r (a < r < b)$ 的任一圆柱面的总位移电流.
+\end{problem}
+
+\begin{problem}{【习题 5-34】}{第5章 $\cdot$ 课后习题}
+如图所示, 设在真空中有一半径为 $R$ 的无限长密绕的螺线管, 单位长度上的匝数为 $n$ , 其轴线在 $S$ 平面内, 螺线管中通以随时间变化的电流 $i(t) = kt^2 (k$ 为一正的恒量), 在 $S$ 平面内有一边长为 $a$ 的正方形回路 $L$ , 它的一组对边与螺线管轴线平行, 且靠近轴线的一条边与轴线相距为 $r$ , 试求:
+
+(1) 电场强度 E 沿回路 L 的环流；
+
+(2) 磁感强度 B 沿回路 L 的环流.
+
+\begin{center}
+\input{figures/chapter5/fig_5_34.tex}
+\\
+{\small 习题5-34图}
+\end{center}
+\end{problem}
+
+\begin{problem}{【习题 5-35】}{第5章 $\cdot$ 课后习题}
+一无限长的同轴电缆由两薄壁空心导体圆筒所组成，内、外圆筒的半径分别为 $R_{1}$ 和 $R_{2}$ ，设电流沿内筒流出、由外筒流回，大小为
+
+\[
+I = \frac {1}{2} A t ^ {2}
+\]
+
+A 为一正的恒量, 试求出到电缆轴线的距离为 $r(r<R_{1})$ 的 P 点的磁感强度.
+\end{problem}
+
+\begin{problem}{【习题 5-36】}{第5章 $\cdot$ 课后习题}
+在自由空间中沿 $x$ 方向传播的单色平面电磁波的波长为 $3.0 \mathrm{~m}$ , 电场 $E$ 沿着 $y$ 方向, 振幅为 $300 \mathrm{~V} / \mathrm{m}$ , 试求: (1) 这个电磁波的频率; (2) 磁场 $\bm{B}$ 的方向和振幅; (3) 电磁波的波数 $k$ 和圆频率 $\omega$ ; (4) 电磁波的能流密度及其对于时间的平均值.
+\end{problem}
+
+\begin{problem}{【习题 5-37】}{第5章 $\cdot$ 课后习题}
+设某电台发出的电磁波传至某地时, 其磁感强度 $B = 10^{-10} \mathrm{T}$ (指有效值), (1) 计算磁场能量密度的时间平均值; (2) 若磁场变化的频率为 $550 \mathrm{kHz}$ , 现在有一匝数为 $N = 120$ , 截面积为 $S = 10^{-4} \mathrm{~m}^2$ 的线圈, 它的线圈平面与磁场 $B$ 的方向垂直, 试估计该变化的磁场在线圈中激发的感应电动势的有效值.
+\end{problem}
+
+\begin{problem}{【习题 5-38】}{第5章 $\cdot$ 课后习题}
+一平行板空气电容器的电容为 $C$ ，充电至两板的电势差为 $U_0$ 后与电源隔绝开。设电容器两极板间距为 $b$ ，现用一根长为 $l$ ，截面半径为 $a$ ，电导率为 $\gamma$ 的细导线从电容器内部将其两块极板的中心连接起来。
+
+(1) 求连接后导线表面处的坡印廷矢量表达式.
+
+(2) 计算流进导线的总能流(导线的自感和电容的边缘效应均可忽略.)
+\end{problem}
+
+\begin{problem}{【习题 5-39】}{第5章 $\cdot$ 课后习题}
+一个正在充电的圆形平板电容器, 若不计边缘效应, 试证: 电磁场输入的功率
+
+\[
+\iint S \cdot \mathrm{d} A = \frac {\mathrm{d}}{\mathrm{d} t} (\frac {q ^ {2}}{2 C}) \quad (\text {静电能的增加率})
+\]
+
+式中 C 是电容器的电容, q 是极板上的电荷量, dA 是柱侧面上取的面元.
+\end{problem}
+
+\begin{problem}{【习题 5-40】}{第5章 $\cdot$ 课后习题}
+一个广播电台的平均辐射功率是 $10\mathrm{kW}$ ，假定辐射均匀分布在以电台为中心的半球面上。（1）求距电台 $r = 10\mathrm{km}$ 处的坡印廷矢量的平均值。（2）若在上述距离处的电磁波可看做平面波，求该处电场强度和磁场强度的振幅。
+\end{problem}

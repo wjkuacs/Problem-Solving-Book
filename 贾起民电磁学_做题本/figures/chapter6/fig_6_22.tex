@@ -1,0 +1,43 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\H{3.2}
+  \def\tp{0.25}
+  \def\td{0.95}
+  \def\tc{0.55}
+
+  % Left plate
+  \draw[thick] (-\td-\tc/2-\tp, 0) rectangle (-\td-\tc/2, \H);
+  % Left dielectric
+  \draw[thick] (-\td-\tc/2, 0) rectangle (-\tc/2, \H);
+  % Middle charged layer
+  \draw[thick] (-\tc/2, 0) rectangle (\tc/2, \H);
+  % Right dielectric
+  \draw[thick] (\tc/2, 0) rectangle (\tc/2+\td, \H);
+  % Right plate
+  \draw[thick] (\tc/2+\td, 0) rectangle (\tc/2+\td+\tp, \H);
+
+  % Sparse diagonal lines in dielectrics
+  \foreach \y in {0.25, 0.85, 1.45, 2.05, 2.65} {
+    \draw[thin] (-\td-\tc/2+0.12, \y) -- (-\tc/2-0.12, \y+0.42);
+    \draw[thin] (\tc/2+0.12, \y) -- (\tc/2+\td-0.12, \y+0.42);
+  }
+  \node[fill=white, inner sep=1.5pt] at (-\td/2-\tc/2, \H/2) {$\varepsilon_{\mathrm{r}}$};
+  \node[fill=white, inner sep=1.5pt] at (\tc/2+\td/2, \H/2) {$\varepsilon_{\mathrm{r}}$};
+
+  % Dots in middle layer
+  \foreach \y in {0.25, 0.55,...,2.95} {
+    \fill (-0.12, \y) circle (1.4pt);
+    \fill (0.12, \y) circle (1.4pt);
+  }
+
+  % Grounding on left
+  \draw[thick] (-\td-\tc/2-\tp, 0.9) -- ++(-0.65, 0) -- ++(0, -0.35);
+  \draw[thick] (-\td-\tc/2-\tp-0.88, 0.55) -- ++(0.46, 0);
+  \draw[thick] (-\td-\tc/2-\tp-0.78, 0.45) -- ++(0.26, 0);
+  \draw[thick] (-\td-\tc/2-\tp-0.70, 0.35) -- ++(0.10, 0);
+
+  % Grounding on right
+  \draw[thick] (\tc/2+\td+\tp, 0.9) -- ++(0.65, 0) -- ++(0, -0.35);
+  \draw[thick] (\tc/2+\td+\tp+0.42, 0.55) -- ++(0.46, 0);
+  \draw[thick] (\tc/2+\td+\tp+0.52, 0.45) -- ++(0.26, 0);
+  \draw[thick] (\tc/2+\td+\tp+0.60, 0.35) -- ++(0.10, 0);
+\end{tikzpicture}

@@ -1,0 +1,33 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\L{3.6}
+  \def\a{0.58}
+  \def\b{0.92}
+  \def\xa{0.35}
+  \def\xb{0.50}
+
+  % Left ellipse (solid)
+  \draw[thick] (0, 0) ellipse ({\xa} and {\a});
+  \node[dot_node] (Ca) at (0, 0) {};
+  \draw[->, >=Latex, thin] (Ca) -- (115:{\xa} and {\a}) node[midway, right=1pt] {$a$};
+
+  % Right ellipse: back half dashed, front half solid
+  \draw[thick, dashed] (\L, \b) arc (90:270:{\xb} and {\b});
+  \draw[thick] (\L, -\b) arc (-90:90:{\xb} and {\b});
+  \node[dot_node] (Cb) at (\L, 0) {};
+  \draw[->, >=Latex, thin] (Cb) -- ({\L + \xb*cos(60)}, {\b*sin(60)}) node[midway, right=1pt] {$b$};
+
+  % Slanted top and bottom edges
+  \draw[thick] (0, \a) -- (\L, \b);
+  \draw[thick] (0, -\a) -- (\L, -\b);
+
+  % Current arrows I
+  \draw[->, >=Latex, thick] (-1.05, 0) -- (-0.42, 0);
+  \node[above] at (-0.75, 0) {$I$};
+  \draw[->, >=Latex, thick] (\L + \xb + 0.12, 0) -- (\L + \xb + 0.78, 0);
+  \node[above] at (\L + \xb + 0.45, 0) {$I$};
+
+  % Length dimension l at top
+  \draw[thin] (0, \b + 0.25) -- (0, \b + 0.65);
+  \draw[thin] (\L, \b + 0.25) -- (\L, \b + 0.65);
+  \draw[<->, >=Latex, thin] (0, \b + 0.45) -- (\L, \b + 0.45) node[midway, fill=white, inner sep=2pt] {$l$};
+\end{tikzpicture}

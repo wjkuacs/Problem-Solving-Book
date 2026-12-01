@@ -1,0 +1,47 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\Rone{0.85}
+  \def\Rmid{1.30}
+  \def\Rtwo{2.05}
+  \def\H{3.4}
+
+  % Hatching layers
+  \fill[pattern=north west lines, pattern color=black!80] (-\Rtwo, 0) rectangle (-\Rmid, \H);
+  \fill[pattern=north east lines, pattern color=black!80] (-\Rmid, 0) rectangle (-\Rone, \H);
+  \fill[pattern=north east lines, pattern color=black!80] (\Rone, 0) rectangle (\Rmid, \H);
+  \fill[pattern=north west lines, pattern color=black!80] (\Rmid, 0) rectangle (\Rtwo, \H);
+
+  % Outer frame and vertical boundaries
+  \draw[thick] (-\Rtwo, 0) rectangle (\Rtwo, \H);
+  \draw[thick] (-\Rmid, 0) -- (-\Rmid, \H);
+  \draw[thick] (-\Rone, 0) -- (-\Rone, \H);
+  \draw[thick] (0, 0) -- (0, \H);
+  \draw[thick] (\Rone, 0) -- (\Rone, \H);
+  \draw[thick] (\Rmid, 0) -- (\Rmid, \H);
+
+  % Top dimension R_1
+  \draw[thin] (0, \H+0.12) -- (0, \H+0.80);
+  \draw[thin] (\Rone, \H+0.12) -- (\Rone, \H+0.42);
+  \draw[<-, >=Latex, thin] (0, \H+0.27) -- (0.22, \H+0.27);
+  \draw[->, >=Latex, thin] (0.63, \H+0.27) -- (\Rone, \H+0.27);
+  \node at (\Rone/2, \H+0.27) {\small $R_1$};
+
+  % Top dimension R
+  \draw[thin] (\Rmid, \H+0.48) -- (\Rmid, \H+0.80);
+  \draw[<-, >=Latex, thin] (0, \H+0.64) -- (0.45, \H+0.64);
+  \draw[->, >=Latex, thin] (0.85, \H+0.64) -- (\Rmid, \H+0.64);
+  \node at (\Rmid/2, \H+0.64) {\small $R$};
+
+  % Bottom dimension R_2
+  \draw[thin] (0, -0.12) -- (0, -0.45);
+  \draw[thin] (\Rtwo, -0.12) -- (\Rtwo, -0.45);
+  \draw[<-, >=Latex, thin] (0, -0.28) -- (0.80, -0.28);
+  \draw[->, >=Latex, thin] (1.25, -0.28) -- (\Rtwo, -0.28);
+  \node at (\Rtwo/2, -0.28) {\small $R_2$};
+
+  % Right dimension L
+  \draw[thin] (\Rtwo+0.10, 0) -- (\Rtwo+0.48, 0);
+  \draw[thin] (\Rtwo+0.10, \H) -- (\Rtwo+0.48, \H);
+  \draw[->, >=Latex, thin] (\Rtwo+0.29, \H/2+0.24) -- (\Rtwo+0.29, \H);
+  \draw[->, >=Latex, thin] (\Rtwo+0.29, \H/2-0.24) -- (\Rtwo+0.29, 0);
+  \node at (\Rtwo+0.29, \H/2) {\small $L$};
+\end{tikzpicture}

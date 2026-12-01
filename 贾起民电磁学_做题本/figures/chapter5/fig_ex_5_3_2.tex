@@ -1,0 +1,43 @@
+\begin{tikzpicture}[scale=1.0]
+  % Solenoid 1 (longer, thinner)
+  \draw[thick] (0, 0) ellipse (0.12 and 0.35);
+  \draw[thick] (0, 0.35) -- (5.6, 0.35);
+  \draw[thick] (0, -0.35) -- (5.6, -0.35);
+  \draw[thick] (5.6, -0.35) arc (-90:90:0.12 and 0.35);
+  \node[left=4pt] at (0, 0) {$1$};
+
+  % Windings on Solenoid 1 (left and right parts)
+  \foreach \x in {0.2, 0.36, ..., 1.48} {
+    \draw[thin] (\x, -0.35) arc (-90:90:0.06 and 0.35);
+  }
+  \foreach \x in {4.15, 4.31, ..., 5.45} {
+    \draw[thin] (\x, -0.35) arc (-90:90:0.06 and 0.35);
+  }
+
+  % Solenoid 2 (shorter, thicker, coaxial in middle)
+  \draw[thick, fill=white] (1.6, -0.46) rectangle (4.0, 0.46);
+  \draw[thick, fill=white] (1.6, 0) ellipse (0.12 and 0.46);
+  \draw[thick] (4.0, -0.46) arc (-90:90:0.12 and 0.46);
+  \foreach \x in {1.8, 1.98, ..., 3.85} {
+    \draw[thin] (\x, -0.46) arc (-90:90:0.07 and 0.46);
+  }
+  \node[below=4pt] at (2.8, -0.46) {$2$};
+
+  % Leads going down
+  \draw[thin] (0.2, -0.35) -- (0.2, -1.05);
+  \draw[thin] (5.45, -0.35) -- (5.45, -1.05);
+  \draw[thin] (1.8, -0.46) -- (1.8, -1.05);
+  \draw[thin] (3.85, -0.46) -- (3.85, -1.05);
+
+  % Dimension l_1
+  \draw[thin] (0.2, 0.75) -- (0.2, 1.4);
+  \draw[thin] (5.45, 0.75) -- (5.45, 1.4);
+  \draw[<->, >=Latex, thin] (0.2, 1.2) -- (5.45, 1.2)
+    node[midway, fill=white, inner sep=2pt] {$l_1$};
+
+  % Dimension l_2
+  \draw[thin] (1.6, 0.55) -- (1.6, 0.92);
+  \draw[thin] (4.0, 0.55) -- (4.0, 0.92);
+  \draw[<->, >=Latex, thin] (1.6, 0.75) -- (4.0, 0.75)
+    node[midway, fill=white, inner sep=2pt] {$l_2$};
+\end{tikzpicture}

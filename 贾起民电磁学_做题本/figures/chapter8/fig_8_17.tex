@@ -1,0 +1,30 @@
+\begin{tikzpicture}[scale=1.0]
+  % Left: AC source e(t)
+  \draw[thick] (0, 0) -- (0, 0.85);
+  \draw[thick, fill=white] (0, 1.1) circle (0.25);
+  \node at (0, 1.1) {$\sim$};
+  \node[right=3pt] at (0.25, 1.1) {$e(t)$};
+  \draw[thick] (0, 1.35) -- (0, 2.2);
+
+  % Top: R and L
+  \draw[thick] (0, 2.2) -- (0.75, 2.2);
+  \node[resistor_box, thick] (R) at (1.15, 2.2) {};
+  \node[above=3pt] at (R.north) {$R$};
+  \draw[thick] (R.east) -- (2.55, 2.2);
+
+  \foreach \x in {2.55, 2.85, 3.15} {
+    \draw[thick] (\x, 2.2) arc (180:0:0.15 and 0.16);
+  }
+  \node[above=4pt] at (3.00, 2.2) {$L$};
+  \draw[thick] (3.45, 2.2) -- (4.4, 2.2);
+
+  % Right: Capacitor C
+  \draw[thick] (4.4, 2.2) -- (4.4, 1.18);
+  \draw[very thick] (4.15, 1.18) -- (4.65, 1.18);
+  \draw[very thick] (4.15, 1.02) -- (4.65, 1.02);
+  \node[right=4pt] at (4.6, 1.1) {$C$};
+  \draw[thick] (4.4, 1.02) -- (4.4, 0);
+
+  % Bottom wire
+  \draw[thick] (0, 0) -- (4.4, 0);
+\end{tikzpicture}

@@ -1,0 +1,28 @@
+\begin{tikzpicture}[scale=1.0]
+  % Dash-dotted central axis
+  \draw[dash pattern=on 8pt off 3pt on 1.5pt off 3pt, thin] (-0.6, 0) -- (5.2, 0);
+
+  % Coil A (cross-section) on left
+  \draw[very thick, fill=white] (0, -1.6) rectangle (0.28, 1.6);
+  \fill[pattern=north east lines] (0, 1.25) rectangle (0.28, 1.6);
+  \fill[pattern=north east lines] (0, -1.6) rectangle (0.28, -1.25);
+  \draw[thick] (0, 1.25) -- (0.28, 1.25);
+  \draw[thick] (0, -1.25) -- (0.28, -1.25);
+  \node[right=4pt] at (0.28, 1.4) {$A$};
+
+  % Coil C (cross-section) on right, tilted
+  \begin{scope}[shift={(4.0, 0)}, rotate=25]
+    \draw[very thick, fill=white] (-0.1, -0.7) rectangle (0.1, 0.7);
+    \fill[pattern=north east lines] (-0.1, 0.48) rectangle (0.1, 0.7);
+    \fill[pattern=north east lines] (-0.1, -0.7) rectangle (0.1, -0.48);
+    \draw[thick] (-0.1, 0.48) -- (0.1, 0.48);
+    \draw[thick] (-0.1, -0.48) -- (0.1, -0.48);
+    \node[above=4pt] at (0, 0.75) {$C$};
+    % Normal vector
+    \draw[->, >=Latex, thick] (0.1, 0) -- (1.15, 0);
+  \end{scope}
+
+  % Angle theta
+  \draw[thin] (4.55, 0) arc (0:25:0.55);
+  \node at (4.78, 0.16) {$\theta$};
+\end{tikzpicture}

@@ -1,0 +1,28 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\Rin{1.05}
+  \def\Rout{1.75}
+
+  % Toroid rings
+  \draw[very thick] (0, 0) circle (\Rin);
+  \draw[very thick] (0, 0) circle (\Rout);
+
+  % Primary windings around toroid (skipping bottom gap)
+  \foreach \ang in {-75, -60, ..., 255} {
+    \draw[thin] (\ang:\Rin) -- (\ang+5:\Rout);
+    \fill (\ang:\Rin) circle (0.7pt);
+    \fill (\ang+5:\Rout) circle (0.7pt);
+  }
+
+  % Bottom leads
+  \draw[thick] (-105:\Rin) -- ++(0, -1.3);
+  \draw[thick] (-75:\Rout) -- ++(0, -0.75);
+
+  % Secondary coil S (denser windings on right side: -10 to 35 deg)
+  \foreach \ang in {-10, -3, 4, 11, 18, 25, 32} {
+    \draw[thick] (\ang:\Rin) -- (\ang-3:\Rout);
+  }
+  % Secondary leads going right
+  \draw[thick] (32:\Rin) -- (2.5, 1.35);
+  \draw[thick] (-13:\Rout) -- (2.5, -0.35);
+  \node at (1.9, 1.4) {$S$};
+\end{tikzpicture}

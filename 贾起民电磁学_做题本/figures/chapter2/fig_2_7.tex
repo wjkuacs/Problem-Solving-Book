@@ -1,0 +1,14 @@
+\begin{tikzpicture}[scale=1.0]
+  % Outer hatched shell (between r=1.15 and r=1.70)
+  \fill[wall, even odd rule] (0,0) circle (1.70) (0,0) circle (1.15);
+  \draw[very thick] (0,0) circle (1.70);
+  \draw[very thick] (0,0) circle (1.15);
+
+  % Inner hatched sphere (r=0.58)
+  \fill[wall] (0,0) circle (0.58);
+  \draw[very thick] (0,0) circle (0.58);
+
+  % Labels q and Q
+  \node at (-0.86, 0) {$q$};
+  \node[right=2pt] at (1.70, 0) {$Q$};
+\end{tikzpicture}

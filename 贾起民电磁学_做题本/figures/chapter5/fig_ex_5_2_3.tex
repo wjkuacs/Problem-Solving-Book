@@ -1,0 +1,46 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\R{2.3}
+  % Magnetic field crosses inside and around circle
+  \foreach \x in {-2.1, -1.4, -0.7, 0, 0.7, 1.4, 2.1} {
+    \foreach \y in {-2.1, -1.4, -0.7, 0, 0.7, 1.4, 2.1} {
+      \pgfmathsetmacro{\d}{sqrt(\x*\x+\y*\y)}
+      \ifdim\d pt<2.6pt
+        \node[font=\small] at (\x, \y) {$\times$};
+      \fi
+    }
+  }
+
+  % Circle
+  \draw[very thick] (0, 0) circle (\R);
+
+  % Center O
+  \node[dot_node, label=above:$O$] (O) at (0, 0) {};
+
+  % Chord MN at y = -1.25
+  \pgfmathsetmacro{\ym}{-1.25}
+  \pgfmathsetmacro{\xm}{sqrt(\R*\R - \ym*\ym)}
+  \coordinate (M) at (-\xm, \ym);
+  \coordinate (N) at (\xm, \ym);
+
+  % Double-line rod MN
+  \draw[line width=3.2pt] (M) -- (N);
+  \draw[line width=1.6pt, white] (M) -- (N);
+  \node[below left] at (M) {$M$};
+  \node[below right] at (N) {$N$};
+
+  % Dashed lines OM, ON
+  \draw[dashed] (O) -- (M);
+  \draw[dashed] (O) -- (N);
+
+  % Vertical line h
+  \draw[thick] (O) -- (0, \ym) node[midway, right=2pt, fill=white, inner sep=1pt] {$h$};
+
+  % Slanted line r
+  \coordinate (P) at (-1.05, \ym);
+  \draw[thick] (O) -- (P) node[midway, right=2pt, fill=white, inner sep=1pt] {$r$};
+
+  % Vector E at angle theta
+  \draw[vec] (P) -- ++(-38:0.95) node[below left, fill=white, inner sep=1pt] {$\bm{E}$};
+  \draw[thin] (P) ++(0:0.45) arc (0:-38:0.45);
+  \node[fill=white, inner sep=0.5pt] at ($(P) + (-18:0.65)$) {$\theta$};
+\end{tikzpicture}

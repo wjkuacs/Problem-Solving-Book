@@ -1,0 +1,56 @@
+\begin{tikzpicture}[scale=0.82]
+  \def\dx{1.82}
+  \def\H{2.05}
+
+  % Left and right vertical buses
+  \draw[thick] (0, 0) -- (0, \H);
+  \draw[thick] (4*\dx, 0) -- (4*\dx, \H);
+
+  % Terminal A (left) and B (right)
+  \draw[thick] (0, \H/2) -- (-0.65, \H/2);
+  \draw[thick, fill=white] (-0.72, \H/2) circle (2.2pt);
+  \node[left=4pt] at (-0.72, \H/2) {$A$};
+
+  \draw[thick] (4*\dx, \H/2) -- (4*\dx + 0.65, \H/2);
+  \draw[thick, fill=white] (4*\dx + 0.72, \H/2) circle (2.2pt);
+  \node[right=4pt] at (4*\dx + 0.72, \H/2) {$B$};
+
+  % Top and bottom horizontal wires
+  \draw[thick] (0, \H) -- (4*\dx, \H);
+  \draw[thick] (0, 0) -- (4*\dx, 0);
+
+  % Vertical wire at C (x = 2*dx)
+  \draw[thick] (2*\dx, 0) -- (2*\dx, \H);
+  \node[above=2pt] at (2*\dx, \H) {$C$};
+
+  % Vertical resistor R_9 at x = 3*dx
+  \draw[thick] (3*\dx, 0) -- (3*\dx, \H);
+  \node[resistor_box, thick, rotate=90, minimum width=6.5mm] at (3*\dx, \H/2) {};
+  \node[right=3pt, font=\small] at (3*\dx + 0.12, \H/2) {$R_9=1\,\Omega$};
+
+  % Top resistors
+  \node[resistor_box, thick, minimum width=6.5mm] at (0.48*\dx, \H) {};
+  \node[above=4pt, font=\small] at (0.48*\dx, \H) {$R_1=1\,\Omega$};
+
+  \node[resistor_box, thick, minimum width=6.5mm] at (1.42*\dx, \H) {};
+  \node[above=4pt, font=\small] at (1.42*\dx, \H) {$R_2=1.5\,\Omega$};
+
+  \node[resistor_box, thick, minimum width=6.5mm] at (2.52*\dx, \H) {};
+  \node[above=4pt, font=\small] at (2.52*\dx, \H) {$R_5=2\,\Omega$};
+
+  \node[resistor_box, thick, minimum width=6.5mm] at (3.52*\dx, \H) {};
+  \node[above=4pt, font=\small] at (3.52*\dx, \H) {$R_6=3\,\Omega$};
+
+  % Bottom resistors
+  \node[resistor_box, thick, minimum width=6.5mm] at (0.48*\dx, 0) {};
+  \node[above=4pt, font=\small] at (0.48*\dx, 0) {$R_3=1\,\Omega$};
+
+  \node[resistor_box, thick, minimum width=6.5mm] at (1.42*\dx, 0) {};
+  \node[above=4pt, font=\small] at (1.42*\dx, 0) {$R_4=1.5\,\Omega$};
+
+  \node[resistor_box, thick, minimum width=6.5mm] at (2.52*\dx, 0) {};
+  \node[above=4pt, font=\small] at (2.52*\dx, 0) {$R_7=2\,\Omega$};
+
+  \node[resistor_box, thick, minimum width=6.5mm] at (3.52*\dx, 0) {};
+  \node[above=4pt, font=\small] at (3.52*\dx, 0) {$R_8=3\,\Omega$};
+\end{tikzpicture}

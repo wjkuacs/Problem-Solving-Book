@@ -1,0 +1,68 @@
+\begin{tikzpicture}[scale=0.95]
+  % Grounded plane y-axis from B to A
+  \draw[very thick] (0, -2.5) -- (0, 2.5);
+  \draw[axis] (0, 2.5) -- (0, 2.9) node[left] {$y$};
+  \node[above] at (0, 3.05) {$\varphi = 0$};
+  \node[above right=1pt] at (0, 2.35) {$A$};
+  \node[below right=1pt] at (0, -2.35) {$B$};
+
+  % x-axis (solid on right, dashed on left)
+  \draw[axis] (0, 0) -- (3.6, 0) node[below] {$x$};
+  \draw[dashed, thick] (-3.5, 0) -- (0, 0);
+  \node[below left=1pt] at (0, 0) {$O$};
+
+  % Charges +q at (1.1, 0) and -q at (-1.1, 0) - drawn after lines with white halo
+  % Right half: solid field lines from +q at (1.1, 0)
+  \foreach \y in {1, -1} {
+    \begin{scope}[yscale=\y]
+      % Closed loops to y-axis
+      \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.35 with {\arrow{Latex}}}]
+        (0.85, 0.06) .. controls (0.55, 0.25) and (0.25, 0.28) .. (0, 0.28);
+      \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.35 with {\arrow{Latex}}}]
+        (0.92, 0.14) .. controls (0.65, 0.55) and (0.30, 0.62) .. (0, 0.62);
+      \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.35 with {\arrow{Latex}}}]
+        (1.00, 0.20) .. controls (0.85, 0.92) and (0.40, 1.02) .. (0, 1.02);
+      \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.35 with {\arrow{Latex}}}]
+        (1.08, 0.24) .. controls (1.10, 1.32) and (0.55, 1.48) .. (0, 1.48);
+      \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.35 with {\arrow{Latex}}}]
+        (1.16, 0.25) .. controls (1.35, 1.75) and (0.70, 2.02) .. (0, 2.02);
+
+      % Open lines to infinity
+      \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.35 with {\arrow{Latex}}}]
+        (1.25, 0.22) .. controls (1.65, 0.95) and (1.90, 1.85) .. (2.10, 2.55);
+      \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.35 with {\arrow{Latex}}}]
+        (1.32, 0.16) .. controls (2.00, 0.70) and (2.65, 1.35) .. (3.25, 2.05);
+      \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.35 with {\arrow{Latex}}}]
+        (1.36, 0.08) .. controls (2.15, 0.35) and (2.85, 0.65) .. (3.45, 1.00);
+    \end{scope}
+  }
+  % Horizontal field line to +x
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.40 with {\arrow{Latex}}}]
+    (1.38, 0) -- (3.30, 0);
+
+  % Left half: dashed mirror image lines
+  \begin{scope}[xscale=-1]
+    \foreach \y in {1, -1} {
+      \begin{scope}[yscale=\y]
+        \draw[dashed, thick] (0.85, 0.06) .. controls (0.55, 0.25) and (0.25, 0.28) .. (0, 0.28);
+        \draw[dashed, thick] (0.92, 0.14) .. controls (0.65, 0.55) and (0.30, 0.62) .. (0, 0.62);
+        \draw[dashed, thick] (1.00, 0.20) .. controls (0.85, 0.92) and (0.40, 1.02) .. (0, 1.02);
+        \draw[dashed, thick] (1.08, 0.24) .. controls (1.10, 1.32) and (0.55, 1.48) .. (0, 1.48);
+        \draw[dashed, thick] (1.16, 0.25) .. controls (1.35, 1.75) and (0.70, 2.02) .. (0, 2.02);
+        \draw[dashed, thick] (1.25, 0.22) .. controls (1.65, 0.95) and (1.90, 1.85) .. (2.10, 2.55);
+        \draw[dashed, thick] (1.32, 0.16) .. controls (2.00, 0.70) and (2.65, 1.35) .. (3.25, 2.05);
+        \draw[dashed, thick] (1.36, 0.08) .. controls (2.15, 0.35) and (2.85, 0.65) .. (3.45, 1.00);
+      \end{scope}
+    }
+  \end{scope}
+
+  % Charges +q at (1.1, 0) and -q at (-1.1, 0) with white halo
+  \fill[white] (1.1, 0) circle (0.36);
+  \fill[white] (-1.1, 0) circle (0.36);
+  \node[dot_node] at (1.1, 0) {};
+  \node[dot_node] at (-1.1, 0) {};
+  \node[fill=white, inner sep=0.8pt, above=2pt] at (1.1, 0) {$+q$};
+  \node[fill=white, inner sep=0.8pt, below=2pt] at (1.1, 0) {$a$};
+  \node[fill=white, inner sep=0.8pt, above=2pt] at (-1.1, 0) {$-q$};
+  \node[fill=white, inner sep=0.8pt, below=2pt] at (-1.1, 0) {$-a$};
+\end{tikzpicture}

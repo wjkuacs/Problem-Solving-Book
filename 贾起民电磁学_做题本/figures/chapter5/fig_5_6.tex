@@ -1,0 +1,42 @@
+\begin{tikzpicture}[scale=1.0]
+  % Magnetic field crosses
+  \foreach \x in {0.7, 1.35, 2.0, 2.75, 3.4, 4.05} {
+    \foreach \y in {0.4, 0.95, 1.5, 2.05} {
+      \node[font=\small] at (\x, \y) {$\times$};
+    }
+  }
+  % Place B label cleanly
+  \node[fill=white, inner sep=1.5pt] at (1.02, 1.5) {$\bm{B}$};
+
+  % Parallel rails (double line)
+  \draw[thick] (0, 2.35) -- (4.6, 2.35);
+  \draw[thick] (0, 2.50) -- (4.6, 2.50);
+  \draw[thick] (0, 2.35) -- (0, 2.50);
+  \draw[dashed, thick] (4.6, 2.35) -- (5.2, 2.35);
+  \draw[dashed, thick] (4.6, 2.50) -- (5.2, 2.50);
+
+  \draw[thick] (0, 0.0) -- (4.6, 0.0);
+  \draw[thick] (0, 0.15) -- (4.6, 0.15);
+  \draw[thick] (0, 0.0) -- (0, 0.15);
+  \draw[dashed, thick] (4.6, 0.0) -- (5.2, 0.0);
+  \draw[dashed, thick] (4.6, 0.15) -- (5.2, 0.15);
+
+  % Left resistor R
+  \draw[thick] (0, 2.35) -- (0, 1.6);
+  \draw[thick] (0, 0.15) -- (0, 0.9);
+  \draw[thick, fill=white] (-0.12, 0.9) rectangle (0.12, 1.6);
+  \node[right=3pt] at (0.12, 1.25) {$R$};
+
+  % Sliding rod AB
+  \draw[line width=4.2pt, line cap=round] (2.4, -0.15) -- (2.4, 2.65);
+  \draw[line width=2.4pt, white, line cap=round] (2.4, -0.15) -- (2.4, 2.65);
+  \node[above right=1pt] at (2.4, 2.62) {$A$};
+  \node[below right=1pt] at (2.4, -0.12) {$B$};
+
+  % Velocity v0
+  \draw[vec] (2.48, 1.25) -- (3.35, 1.25) node[midway, above=2pt, fill=white, inner sep=1pt] {$\bm{v}_0$};
+
+  % Dimension L
+  \draw[<->, >=Latex, thin] (4.5, 0.15) -- (4.5, 2.35)
+    node[midway, fill=white, inner sep=2pt] {$L$};
+\end{tikzpicture}

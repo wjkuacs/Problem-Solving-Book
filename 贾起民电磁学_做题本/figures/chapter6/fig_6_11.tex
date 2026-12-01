@@ -1,0 +1,30 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\W{4.4}
+  \def\H{2.2}
+  \def\tp{0.18}
+
+  % Left half: epsilon_r1 (diagonal lines /)
+  \fill[pattern=north east lines, pattern color=black!80] (0,0) rectangle (\W/2, \H);
+  % Top-right: epsilon_r2 (dots)
+  \fill[pattern=dots, pattern color=black!85] (\W/2, \H/2) rectangle (\W, \H);
+  % Bottom-right: epsilon_r3 (diagonal lines \)
+  \fill[pattern=north west lines, pattern color=black!80] (\W/2, 0) rectangle (\W, \H/2);
+
+  % Separating lines
+  \draw[thick, dashed] (\W/2, \H/2) -- (\W/2, \H);
+  \draw[thick] (\W/2, 0) -- (\W/2, \H/2);
+  \draw[thick] (\W/2, \H/2) -- (\W, \H/2);
+
+  % Top and bottom plates
+  \draw[thick, fill=white] (0, \H) rectangle (\W, \H+\tp);
+  \draw[thick, fill=white] (0, -\tp) rectangle (\W, 0);
+
+  % Labels inside dielectrics with white background
+  \node[fill=white, inner sep=2pt] at (\W/4, \H/2) {$\varepsilon_{\mathrm{r}1}$};
+  \node[fill=white, inner sep=1.5pt] at (3*\W/4, 3*\H/4) {$\varepsilon_{\mathrm{r}2}$};
+  \node[fill=white, inner sep=1.5pt] at (3*\W/4, \H/4) {$\varepsilon_{\mathrm{r}3}$};
+
+  % Braces for d on the right
+  \draw[decorate, decoration={brace, amplitude=4pt}, semithick] (\W+0.08, \H) -- (\W+0.08, \H/2) node[midway, right=4pt] {$d$};
+  \draw[decorate, decoration={brace, amplitude=4pt}, semithick] (\W+0.08, \H/2) -- (\W+0.08, 0) node[midway, right=4pt] {$d$};
+\end{tikzpicture}

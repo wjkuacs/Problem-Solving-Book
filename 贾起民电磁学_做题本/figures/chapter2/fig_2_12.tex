@@ -1,0 +1,22 @@
+\begin{tikzpicture}[scale=1.0]
+  % Top plate
+  \draw[very thick] (0, 1.85) rectangle (4.0, 2.02);
+  % Bottom plate
+  \draw[very thick] (0, 0) rectangle (4.0, 0.17);
+
+  % Middle hatched slab of thickness t
+  \fill[wall] (0, 0.65) rectangle (4.0, 1.38);
+  \draw[very thick] (0, 0.65) rectangle (4.0, 1.38);
+
+  % Left dimension t
+  \draw[thin] (-0.30, 1.38) -- (0, 1.38);
+  \draw[thin] (-0.30, 0.65) -- (0, 0.65);
+  \draw[<->, >=Latex, thin] (-0.18, 0.65) -- (-0.18, 1.38)
+    node[midway, fill=white, inner sep=1pt] {$t$};
+
+  % Right dimension d (between inner faces of top and bottom plates)
+  \draw[thin] (4.0, 1.85) -- (4.30, 1.85);
+  \draw[thin] (4.0, 0.17) -- (4.30, 0.17);
+  \draw[<->, >=Latex, thin] (4.18, 0.17) -- (4.18, 1.85)
+    node[midway, fill=white, inner sep=1pt] {$d$};
+\end{tikzpicture}

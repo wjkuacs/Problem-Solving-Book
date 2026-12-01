@@ -1,0 +1,27 @@
+\begin{circuitikz}[scale=0.95]
+  % Bridge nodes
+  \coordinate (A) at (0, 1.6);
+  \coordinate (B) at (4.4, 1.6);
+  \coordinate (L) at (0.6, 1.6);
+  \coordinate (R) at (3.8, 1.6);
+  \coordinate (T) at (2.2, 2.6);
+  \coordinate (M) at (2.2, 0.6);
+
+  % Bridge branches
+  \draw[thick] (L) -- (0.6, 2.6) to[C] (T) to[C] (3.8, 2.6) -- (R);
+  \draw[thick] (L) -- (0.6, 0.6) to[C, l_=$C_4$] (M) to[C, l_=$C_5$] (3.8, 0.6) -- (R);
+  \draw[thick] (T) to[C] (M);
+
+  % Capacitor labels placed cleanly outside dashed box
+  \node[above] at (1.05, 3.05) {$C_1$};
+  \node[above] at (3.35, 3.05) {$C_2$};
+  \node[right] at (2.55, 1.35) {$C_3$};
+
+  % Terminals A, B and battery E
+  \draw[thick] (0, 1.6) node[above=1pt] {$A$} -- (L);
+  \draw[thick] (R) -- (4.4, 1.6) node[above=1pt] {$B$};
+  \draw[thick] (0, 1.6) -- (0, -0.65) to[battery1, l_=$\mathcal{E}$, invert] (4.4, -0.65) -- (4.4, 1.6);
+
+  % Dashed box enclosing C1, C2 and upper plate of C3
+  \draw[dashed, thick] (1.40, 1.68) rectangle (3.00, 3.70);
+\end{circuitikz}

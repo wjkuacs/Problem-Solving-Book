@@ -1,0 +1,19 @@
+\begin{tikzpicture}[scale=1.0]
+  \coordinate (Cl) at (0,0);
+  \coordinate (H) at (1.9, 0.72);
+  \def\Rcl{1.45}
+  \def\Rh{0.92}
+
+  % Outer contour of two overlapping circles
+  \draw[line width=1.8pt] (Cl) circle (\Rcl);
+  \draw[line width=1.8pt] (H) circle (\Rh);
+  \fill[white] (Cl) circle (\Rcl);
+  \fill[white] (H) circle (\Rh);
+
+  % Bond line and atom centers
+  \draw[thick] (Cl) -- (H);
+  \node[dot_node] at (Cl) {};
+  \node[dot_node] at (H) {};
+  \node[below=3pt] at (Cl) {$\mathrm{Cl}$};
+  \node[below=3pt] at (H) {$\mathrm{H}$};
+\end{tikzpicture}

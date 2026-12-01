@@ -1,0 +1,14 @@
+\begin{tikzpicture}[scale=1.0]
+  % Hemisphere centered at O, radius R = 1.6
+  % Base ellipse in xy plane: rx = 1.6, ry = 0.55
+  \draw[very thick] (-1.6, 0) arc (180:360:1.6 and 0.55);
+  \draw[very thick, dashed] (1.6, 0) arc (0:180:1.6 and 0.55);
+  % Upper dome
+  \draw[very thick] (1.6, 0) arc (0:180:1.6);
+
+  % Axes
+  \draw[axis] (0, 0) -- (2.8, 0) node[below] {$y$};
+  \draw[axis] (0, 0) -- (0, 2.5) node[right] {$z$};
+  \draw[axis] (0, 0) -- (-1.65, -1.10) node[below left] {$x$};
+  \node[above left=0pt] at (0, 0) {$O$};
+\end{tikzpicture}

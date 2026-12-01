@@ -1,0 +1,39 @@
+\begin{tikzpicture}[scale=1.0]
+  % Coordinates: A=(-2.6,0), O=(-1.3,0), B=(0,0), D=(1.3,0)
+  \coordinate (A) at (-2.6, 0);
+  \coordinate (O) at (-1.3, 0);
+  \coordinate (B) at (0, 0);
+  \coordinate (D) at (1.3, 0);
+
+  % Dashed x-axis from A to D, solid from D onwards
+  \draw[dashed, thick] (A) -- (D);
+  \draw[axis] (D) -- (2.8, 0) node[below] {$x$};
+
+  % Point charges at A and B
+  \node[dot_node] at (A) {};
+  \node[above=2pt] at (A) {$+q$};
+  \node[below=3pt] at (A) {$A$};
+
+  \node[dot_node] at (B) {};
+  \node[above=2pt] at (B) {$-q$};
+  \node[below=3pt] at (B) {$B$};
+
+  \node[below=3pt] at (O) {$O$};
+  \node[below=3pt] at (D) {$D$};
+
+  % Semicircular path C centered at B, radius 1.3
+  \draw[very thick, postaction={decorate}, decoration={
+    markings, mark=at position 0.28 with {\arrow{Latex}}
+  }] (O) arc (180:0:1.3);
+  \node[above=2pt] at (0, 1.3) {$C$};
+
+  % Dimensions below
+  \draw[thin] (-2.6, -0.60) -- (-2.6, -1.10);
+  \draw[thin] (0, -0.60) -- (0, -1.10);
+  \draw[thin] (1.3, -0.60) -- (1.3, -1.10);
+
+  \draw[<->, >=Latex, thin] (-2.6, -0.88) -- (0, -0.88)
+    node[midway, fill=white, inner sep=1.5pt] {$2l$};
+  \draw[<->, >=Latex, thin] (0, -0.88) -- (1.3, -0.88)
+    node[midway, fill=white, inner sep=1.5pt] {$l$};
+\end{tikzpicture}

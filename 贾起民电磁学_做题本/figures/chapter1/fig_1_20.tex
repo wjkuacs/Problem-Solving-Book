@@ -1,0 +1,19 @@
+\begin{tikzpicture}[scale=1.0]
+  % Horizontal x-axis
+  \draw[axis] (-2.2, 0) -- (2.5, 0) node[below] {$x$};
+
+  % Three infinite charged planes at x = -1.1, 0, 1.1
+  \draw[very thick] (-1.1, -1.7) -- (-1.1, 1.7);
+  \draw[very thick] (0, -1.7) -- (0, 1.7);
+  \draw[very thick] (1.1, -1.7) -- (1.1, 1.7);
+
+  % Surface charge density labels
+  \node[left=1pt] at (-1.1, 1.45) {$\sigma$};
+  \node[left=1pt] at (0, 1.45) {$\sigma$};
+  \node[left=1pt] at (1.1, 1.45) {$\sigma$};
+
+  % Coordinate labels
+  \node[below left=1pt] at (-1.1, 0) {$-a$};
+  \node[below left=1pt] at (0, 0) {$O$};
+  \node[below right=1pt] at (1.1, 0) {$a$};
+\end{tikzpicture}

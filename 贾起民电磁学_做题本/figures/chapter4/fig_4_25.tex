@@ -1,0 +1,29 @@
+\begin{tikzpicture}[scale=1.0]
+  % Top tapered pole piece N (hatched)
+  \fill[pattern=north west lines, pattern color=black!80] (-2.2, 1.35) -- (2.2, 1.35) -- (1.95, 1.0) -- (-1.95, 1.0) -- cycle;
+  \draw[very thick] (-2.2, 1.35) -- (2.2, 1.35) -- (1.95, 1.0) -- (-1.95, 1.0) -- cycle;
+  \node[right=4pt] at (2.2, 1.18) {$\mathrm{N}$};
+
+  % Bottom tapered pole piece S (hatched)
+  \fill[pattern=north west lines, pattern color=black!80] (-1.95, -1.0) -- (1.95, -1.0) -- (2.2, -1.35) -- (-2.2, -1.35) -- cycle;
+  \draw[very thick] (-1.95, -1.0) -- (1.95, -1.0) -- (2.2, -1.35) -- (-2.2, -1.35) -- cycle;
+  \node[right=4pt] at (2.2, -1.18) {$\mathrm{S}$};
+
+  % Straight vertical field lines in the middle
+  \foreach \x in {-1.35, -0.90, -0.45, 0, 0.45, 0.90, 1.35} {
+    \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.52 with {\arrow{Latex}}}]
+      (\x, 1.0) -- (\x, -1.0);
+  }
+
+  % Slightly bowed field lines near edges
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.52 with {\arrow{Latex}}}]
+    (-1.75, 1.0) .. controls (-1.92, 0.35) and (-1.92, -0.35) .. (-1.75, -1.0);
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.52 with {\arrow{Latex}}}]
+    (1.75, 1.0) .. controls (1.92, 0.35) and (1.92, -0.35) .. (1.75, -1.0);
+
+  % Outer fringing field lines
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.52 with {\arrow{Latex}}}]
+    (-2.02, 1.08) .. controls (-2.65, 0.45) and (-2.65, -0.45) .. (-2.02, -1.08);
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.52 with {\arrow{Latex}}}]
+    (2.02, 1.08) .. controls (2.65, 0.45) and (2.65, -0.45) .. (2.02, -1.08);
+\end{tikzpicture}

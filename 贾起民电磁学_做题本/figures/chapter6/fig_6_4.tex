@@ -1,0 +1,29 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\ra{0.95}
+  \def\rb{2.15}
+  \coordinate (O) at (0,0);
+
+  % Thick semicircular shell
+  \draw[thick] (0,\rb) arc (90:-90:\rb) -- (0,-\ra) arc (-90:90:\ra) -- cycle;
+
+  % Origin and z-axis
+  \node[dot_node] at (O) {};
+  \node[below left=1pt] at (O) {$O$};
+  \draw[axis] (O) -- (3.4,0) node[below=2pt] {$z$};
+
+  % Radius a
+  \draw[->, >=Latex, semithick] (O) -- (58:\ra) node[midway, left=1pt] {$a$};
+
+  % Dimension b
+  \draw[thin] (-0.55, 0) -- (-0.05, 0);
+  \draw[thin] (-0.55, \rb) -- (-0.05, \rb);
+  \draw[->, >=Latex, thin] (-0.30, 1.32) -- (-0.30, \rb);
+  \draw[->, >=Latex, thin] (-0.30, 0.83) -- (-0.30, 0);
+  \node at (-0.30, 1.075) {$b$};
+
+  % Polarization / field arrows inside the shell
+  \draw[->, >=Latex, semithick] (0.42, 1.48) -- (1.12, 1.48);
+  \draw[->, >=Latex, semithick] (1.12, 0.55) -- (1.82, 0.55);
+  \draw[->, >=Latex, semithick] (1.12, -0.55) -- (1.82, -0.55);
+  \draw[->, >=Latex, semithick] (0.42, -1.48) -- (1.12, -1.48);
+\end{tikzpicture}

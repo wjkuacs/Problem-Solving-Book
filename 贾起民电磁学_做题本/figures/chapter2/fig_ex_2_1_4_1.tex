@@ -1,0 +1,33 @@
+\begin{tikzpicture}[scale=0.95]
+  % Axes
+  \draw[axis] (0, 0) -- (3.6, 0) node[below] {$x$};
+  \draw[axis] (0, 0) -- (0, 3.4) node[right] {$y$};
+  \node[below left=1pt] at (0,0) {$O$};
+
+  % Charge q at x = 2.7
+  \coordinate (Q) at (2.7, 0);
+  \node[dot_node] at (Q) {};
+  \node[above right=1pt] at (Q) {$q$};
+  \node[below=2pt] at (Q) {$a$};
+
+  % Point P2 on y-axis
+  \coordinate (P2) at (0, 1.85);
+  \node[above right=1pt] at (P2) {$P_2(\delta, y)$};
+
+  % Dashed line from Q to P2 and unit vector e_r
+  \draw[dashed, thick] (Q) -- (P2);
+  \draw[->, >=Latex, very thick] (Q) -- ($(Q)!0.32!(P2)$)
+    node[pos=0.65, above right=1pt] {$\bm{e}_r$};
+
+  % Vectors at P2: E_q (up-left), E_1' (down-left), E (left)
+  \coordinate (Eq) at ($(P2)+(-0.95, 0.65)$);
+  \coordinate (E1p) at ($(P2)+(-0.95, -0.65)$);
+  \coordinate (Etot) at ($(P2)+(-1.90, 0)$);
+
+  \draw[->, >=Latex, very thick] (P2) -- (Eq) node[above] {$\bm{E}_q$};
+  \draw[->, >=Latex, very thick] (P2) -- (E1p) node[below] {$\bm{E}_1'$};
+  \draw[->, >=Latex, very thick] (P2) -- (Etot) node[left] {$\bm{E}$};
+
+  % Parallelogram dashed lines
+  \draw[dashed, thin] (Eq) -- (Etot) -- (E1p);
+\end{tikzpicture}

@@ -1,0 +1,44 @@
+\begin{tikzpicture}[scale=1.0]
+  % Horizontal reference line at bottom
+  \draw[thin] (-0.2, 0) -- (3.0, 0);
+
+  % Inclined rails in perspective
+  % Bottom-front corner at (3.0, 0)
+  % Rail slope: -42 deg (going up-left at 138 deg)
+  % Width offset in perspective: (1.5, 1.0)
+  \coordinate (F0) at (3.0, 0);
+  \coordinate (F1) at ($(F0) + (138:3.4)$);
+  \coordinate (B0) at ($(F0) + (1.4, 0.95)$);
+  \coordinate (B1) at ($(B0) + (138:3.4)$);
+
+  % Front rail (strip)
+  \draw[thick, fill=white] (F0) -- (F1) -- ($(F1)+(0.08, 0.06)$) -- ($(F0)+(0.08, 0.06)$) -- cycle;
+  % Back rail (strip)
+  \draw[thick, fill=white] (B0) -- (B1) -- ($(B1)+(0.08, 0.06)$) -- ($(B0)+(0.08, 0.06)$) -- cycle;
+  % Bottom connecting bar
+  \draw[thick, fill=white] (F0) -- (B0) -- ($(B0)+(138:0.25)$) -- ($(F0)+(138:0.25)$) -- cycle;
+
+  % Angle theta
+  \draw[thin] (2.0, 0) arc (180:138:1.0);
+  \node at (1.75, 0.42) {$\theta$};
+
+  % Sliding 3D bar across rails
+  \coordinate (P) at ($(F0) + (138:1.6)$);
+  \coordinate (Q) at ($(B0) + (138:1.6)$);
+  % Draw 3D bar
+  \draw[thick, fill=white] (P) -- (Q) -- ($(Q)+(0, 0.32)$) -- ($(P)+(0, 0.32)$) -- cycle;
+  \draw[thick, fill=white] ($(P)+(0, 0.32)$) -- ($(Q)+(0, 0.32)$) -- ($(Q)+(0.14, 0.42)$) -- ($(P)+(0.14, 0.42)$) -- cycle;
+  \draw[thick, fill=white] (P) -- ($(P)+(0.14, 0.1)$) -- ($(P)+(0.14, 0.42)$) -- ($(P)+(0, 0.32)$) -- cycle;
+  \draw[thick, fill=white] (Q) -- ($(Q)+(0.14, 0.1)$) -- ($(Q)+(0.14, 0.42)$) -- ($(Q)+(0, 0.32)$) -- cycle;
+
+  % Dimension L
+  \coordinate (L1) at ($(F0) + (138:2.4)$);
+  \coordinate (L2) at ($(B0) + (138:2.4)$);
+  \draw[<->, >=Latex, thin] (L1) -- (L2) node[midway, fill=white, inner sep=1.5pt] {$L$};
+
+  % Vertical magnetic field arrows B
+  \foreach \x in {1.2, 1.85, 2.5, 3.15, 3.8} {
+    \draw[->, >=Latex, thick] (\x, -0.5) -- (\x, 3.2);
+  }
+  \node[right] at (3.85, 3.0) {$\bm{B}$};
+\end{tikzpicture}

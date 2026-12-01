@@ -1,0 +1,27 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\dx{1.85}
+  \def\H{2.3}
+
+  % Top rail (B at left) and bottom rail (F at right)
+  \draw[thick] (0, \H) -- (2*\dx, \H);
+  \draw[thick] (0, 0) -- (2*\dx, 0);
+  \node[left=2pt] at (0, \H) {$B$};
+  \node[right=2pt] at (2*\dx, 0) {$F$};
+
+  % Three parallel branches: x = 0 (E3, R3), x = dx (E2, R2), x = 2*dx (E1, R1)
+  \foreach \i/\labE/\labR in {0/\mathcal{E}_3/R_3, 1/\mathcal{E}_2/R_2, 2/\mathcal{E}_1/R_1} {
+    \draw[thick] (\i*\dx, \H) -- (\i*\dx, 0.68*\H);
+    \draw[thick] (\i*\dx, 0.58*\H) -- (\i*\dx, 0);
+    % Battery: long thin top, short thick bottom
+    \draw[thick] (\i*\dx - 0.30, 0.68*\H) -- (\i*\dx + 0.30, 0.68*\H);
+    \draw[ultra thick] (\i*\dx - 0.15, 0.58*\H) -- (\i*\dx + 0.15, 0.58*\H);
+    \node[right=4pt] at (\i*\dx + 0.25, 0.63*\H) {$\labE$};
+    % Resistor
+    \node[resistor_box, thick, rotate=90, minimum width=6.5mm] at (\i*\dx, 0.30*\H) {};
+    \node[right=4pt] at (\i*\dx + 0.12, 0.30*\H) {$\labR$};
+  }
+
+  % Ammeter A on bottom rail between branch 0 and branch 1
+  \draw[thick, fill=white] (0.5*\dx, 0) circle (0.28);
+  \node at (0.5*\dx, 0) {$\mathrm{A}$};
+\end{tikzpicture}

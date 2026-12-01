@@ -1,0 +1,39 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\R{1.8}
+  % Circle
+  \draw[very thick] (0, 0) circle (\R);
+
+  % Center O and radius R
+  \coordinate (O) at (0, 0);
+  \node[above right=1pt] at (O) {$O$};
+  \draw[->, >=Latex, thick] (O) -- (135:\R) node[midway, below left=1pt] {$R$};
+
+  % Magnetic field crosses
+  \node[font=\large] at (0, 1.15) {$\times$};
+  \node[font=\large] at (-1.05, 0) {$\times$};
+  \node[font=\large] at (1.05, 0) {$\times$};
+  \node[font=\large] at (0, -1.1) {$\times$};
+
+  % Points A, B on circle at -120 and -60 deg
+  \coordinate (A) at (-120:\R);
+  \coordinate (B) at (-60:\R);
+  \coordinate (D) at (-120:0.85);
+  \coordinate (C) at (-60:0.85);
+
+  % Dashed lines OD, OC
+  \draw[dashed, thick] (O) -- (D);
+  \draw[dashed, thick] (O) -- (C);
+
+  % Trapezoid ABCD
+  \draw[thick] (D) -- (A) -- (B) -- (C) -- cycle;
+
+  % Angle 60 deg
+  \draw[thin] (-120:0.32) arc (-120:-60:0.32);
+  \node[fill=white, inner sep=0.5pt] at (-90:0.62) {$60^\circ$};
+
+  % Labels
+  \node[below left=1pt] at (A) {$A$};
+  \node[below right=1pt] at (B) {$B$};
+  \node[left=2pt] at (D) {$D$};
+  \node[right=2pt] at (C) {$C$};
+\end{tikzpicture}

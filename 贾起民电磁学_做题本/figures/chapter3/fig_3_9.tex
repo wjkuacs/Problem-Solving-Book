@@ -1,0 +1,75 @@
+\begin{tikzpicture}[scale=0.95]
+  % --- Part (a): 3D curved rectangular bar ---
+  \begin{scope}[shift={(0, 2.3)}]
+    % Front outer/inner bottom & top arcs (perspective)
+    \coordinate (FLB) at (-1.55, -0.45);
+    \coordinate (FLT) at (-1.55, 0.15);
+    \coordinate (BLB) at (-2.05, -0.05);
+    \coordinate (BLT) at (-2.05, 0.55);
+
+    \coordinate (FRB) at (2.15, 0.72);
+    \coordinate (FRT) at (2.15, 0.92);
+    \coordinate (BRB) at (1.55, 1.32);
+    \coordinate (BRT) at (1.55, 1.52);
+
+    % Left end face (visible)
+    \draw[thick] (FLB) -- (FLT) -- (BLT) -- (BLB) -- cycle;
+    \node[left=2pt] at (-1.75, -0.25) {$\varphi_1=0$};
+
+    % Right end face
+    \draw[thick] (FRB) -- (FRT) -- (BRT) -- (BRB) -- cycle;
+    \node[right=3pt] at (2.15, 0.85) {$\varphi_2=U$};
+
+    % Curved edges
+    \draw[thick] (FLT) to[bend left=22] (FRT);
+    \draw[thick] (FLB) to[bend left=22] (FRB);
+    \draw[thick] (BLT) to[bend left=24] (BRT);
+    \draw[thick, dashed] (BLB) to[bend left=24] (BRB);
+
+    \node at (0.35, -0.25) {(a)};
+  \end{scope}
+
+  % --- Part (b): Top-down sector view + cross section ---
+  \begin{scope}[shift={(-1.3, 0)}]
+    \coordinate (O) at (0, 0);
+    \def\angA{22}
+    \def\angB{-22}
+    \def\Ra{2.6}
+    \def\Rb{3.7}
+
+    % Dashed radial lines from O
+    \draw[thick, dashed] (O) -- (\angA:\Ra);
+    \draw[thick, dashed] (O) -- (\angB:\Ra);
+
+    % Sector conductor
+    \draw[thick] (\angB:\Ra) arc (\angB:\angA:\Ra) -- (\angA:\Rb) arc (\angA:\angB:\Rb) -- cycle;
+
+    % Labels O, phi_1, phi_2
+    \node[below left=-1pt] at (O) {$O$};
+    \node[above] at (\angA:{0.5*(\Ra+\Rb)+0.25}) {$\varphi_1=0$};
+    \node[below right=1pt] at (\angB:\Rb) {$\varphi_2=U$};
+
+    % Angle theta
+    \draw[<->, >=Latex, thin] (\angB:1.05) arc (\angB:\angA:1.05) node[midway, right=2pt] {$\theta$};
+
+    % Dimension lines R_1 and R_2
+    \draw[thin] (O) -- ({\angB-90}:0.55);
+    \draw[thin] (\angB:\Ra) -- ($(\angB:\Ra)+({\angB-90}:0.55)$);
+    \draw[<->, >=Latex, thin] ($ (O) + ({\angB-90}:0.35) $) -- ($ (\angB:\Ra) + ({\angB-90}:0.35) $) node[midway, fill=white, inner sep=1.5pt] {$R_1$};
+
+    \draw[thin] (O) -- ({\angB-90}:0.95);
+    \draw[thin] (\angB:\Rb) -- ($(\angB:\Rb)+({\angB-90}:0.95)$);
+    \draw[<->, >=Latex, thin] ($ (O) + ({\angB-90}:0.75) $) -- ($ (\angB:\Rb) + ({\angB-90}:0.75) $) node[midway, fill=white, inner sep=1.5pt] {$R_2$};
+
+    % Cross-section rectangle with hatching and height h
+    \begin{scope}[shift={(2.75, -2.75)}]
+      \fill[ground] (0, 0) rectangle (1.1, 0.52);
+      \draw[very thick] (0, 0) rectangle (1.1, 0.52);
+      \draw[thin] (1.15, 0) -- (1.55, 0);
+      \draw[thin] (1.15, 0.52) -- (1.55, 0.52);
+      \draw[<->, >=Latex, thin] (1.35, 0) -- (1.35, 0.52) node[midway, right=1pt] {$h$};
+    \end{scope}
+
+    \node at (1.8, -3.25) {(b)};
+  \end{scope}
+\end{tikzpicture}

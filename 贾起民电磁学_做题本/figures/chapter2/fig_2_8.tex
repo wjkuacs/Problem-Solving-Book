@@ -1,0 +1,40 @@
+\begin{tikzpicture}[scale=0.9]
+  % Outer body of precipitator
+  \draw[very thick]
+    (-0.25, -0.6) -- (-0.25, 0.0) -- (-1.05, 0.90) -- (-1.05, 1.30) -- (-1.85, 1.30)
+    (-1.85, 1.68) -- (-1.05, 1.68) -- (-1.05, 1.90) -- (-0.65, 1.90) -- (-0.65, 3.60) -- (-1.05, 3.60)
+    -- (-1.05, 4.35) -- (1.05, 4.35) -- (1.05, 4.05) -- (1.65, 4.05)
+    (1.65, 3.78) -- (1.05, 3.78) -- (1.05, 3.60) -- (0.65, 3.60) -- (0.65, 1.90) -- (1.05, 1.90)
+    -- (1.05, 0.90) -- (0.25, 0.0) -- (0.25, -0.6);
+
+  % Insulator block at top center
+  \fill[wall] (-0.18, 4.12) rectangle (0.18, 4.58);
+  \draw[very thick] (-0.18, 4.12) rectangle (0.18, 4.58);
+
+  % Central electrode wire
+  \draw[thick] (0, 4.12) -- (0, 1.45);
+
+  % Top connection to terminal
+  \draw[thin] (0, 4.58) -- (0, 4.95) -- (2.30, 4.95);
+  \draw[fill=white] (2.35, 4.95) circle (0.06);
+
+  % Side connection and ground
+  \draw[thin] (0.65, 2.75) -- (2.30, 2.75);
+  \draw[fill=white] (2.35, 2.75) circle (0.06);
+  \draw[thin] (1.65, 2.75) -- (1.65, 2.25);
+  \draw[thick] (1.40, 2.25) -- (1.90, 2.25);
+  \draw[thick] (1.48, 2.15) -- (1.82, 2.15);
+  \draw[thick] (1.57, 2.05) -- (1.73, 2.05);
+
+  % Inlet arrow (left)
+  \draw[->, >=Latex, thick] (-2.15, 1.49) -- (-1.20, 1.49);
+  \node[above=1pt] at (-1.70, 1.65) {\small 入口};
+
+  % Outlet arrow (top right)
+  \draw[->, >=Latex, thick] (1.35, 3.91) -- (2.35, 3.91);
+  \node[above=2pt] at (1.85, 4.05) {\small 出口};
+
+  % Bottom dust collector arrow
+  \draw[->, >=Latex, thick] (0, 0.15) -- (0, -0.70);
+  \node[below=2pt] at (0, -0.70) {\small 入吸尘器};
+\end{tikzpicture}

@@ -1,0 +1,40 @@
+\begin{tikzpicture}[scale=1.0]
+  % Left dotted box (AC source)
+  \fill[pattern=dots, pattern color=black!75] (-0.4, 0.4) rectangle (0.4, 1.9);
+  \draw[thick] (-0.4, 0.4) rectangle (0.4, 1.9);
+
+  % Right dotted box (r and E)
+  \fill[pattern=dots, pattern color=black!75] (3.15, 0.4) rectangle (4.20, 1.9);
+  \draw[thick] (3.15, 0.4) rectangle (4.20, 1.9);
+
+  % Top and bottom wires
+  \draw[thick] (0, 2.3) -- (3.6, 2.3);
+  \draw[thick] (0, 0) -- (3.6, 0);
+  \node[above left=1pt] at (0, 2.2) {$b$};
+  \node[below left=1pt] at (0, 0.1) {$a$};
+
+  % Left branch: i and AC source
+  \draw[->, >=Latex, thick] (0, 2.3) -- (0, 1.45);
+  \node[right=1pt] at (0, 1.62) {$i$};
+  \draw[thick] (0, 1.45) -- (0, 1.30);
+  \draw[thick, fill=white] (0, 1.05) circle (0.25);
+  \node at (0, 1.05) {$\sim$};
+  \draw[thick] (0, 0.80) -- (0, 0);
+
+  % Middle branch: C
+  \draw[thick] (1.8, 2.3) -- (1.8, 1.23);
+  \draw[very thick] (1.55, 1.23) -- (2.05, 1.23);
+  \draw[very thick] (1.55, 1.07) -- (2.05, 1.07);
+  \node[right=4pt] at (2.0, 1.15) {$C$};
+  \draw[thick] (1.8, 1.07) -- (1.8, 0);
+
+  % Right branch: r and Battery E
+  \draw[thick] (3.6, 2.3) -- (3.6, 1.8);
+  \node[resistor_box, thick, rotate=90] (r) at (3.6, 1.4) {};
+  \node[right=2pt, fill=white, inner sep=0.8pt] at (3.75, 1.4) {$r$};
+  \draw[thick] (3.6, 1.0) -- (3.6, 0.78);
+  \draw[thick] (3.38, 0.78) -- (3.82, 0.78);
+  \draw[ultra thick] (3.48, 0.65) -- (3.72, 0.65);
+  \draw[thick] (3.6, 0.65) -- (3.6, 0);
+  \node[right=3pt] at (4.25, 0.72) {$\mathrm{E}$};
+\end{tikzpicture}

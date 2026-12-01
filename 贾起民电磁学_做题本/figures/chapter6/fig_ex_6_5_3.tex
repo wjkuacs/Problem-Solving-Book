@@ -1,0 +1,22 @@
+\begin{tikzpicture}[scale=1.0]
+  % Interface line and hatching below
+  \draw[very thick] (-2.8, 0) -- (2.8, 0);
+  \foreach \x in {-2.7, -2.5,...,2.7} {
+    \draw[thin] (\x, 0) -- (\x-0.16, -0.18);
+  }
+
+  % Gaussian sphere S
+  \draw[thick] (0, 0) circle (1.2);
+  \node at (1.05, 1.05) {$S$};
+
+  % Point charge q
+  \node[dot_node] at (0,0) {};
+  \node[above=2pt] at (0,0) {$q$};
+
+  % Dielectric labels
+  \node at (2.1, 0.32) {$\varepsilon_{\mathrm{r}2}$};
+  \node at (2.1, -0.45) {$\varepsilon_{\mathrm{r}1}$};
+
+  % Unit normal e_n
+  \draw[vec] (-2.2, 0) -- (-2.2, 1.25) node[right=1pt] {$\bm{e}_{\mathrm{n}}$};
+\end{tikzpicture}

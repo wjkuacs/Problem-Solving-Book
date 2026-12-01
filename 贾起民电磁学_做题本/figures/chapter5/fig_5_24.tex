@@ -1,0 +1,34 @@
+\begin{tikzpicture}[scale=1.0]
+  % Left branch: Battery E = 2 V
+  \draw[thick] (0, 0) -- (0, 1.12);
+  \draw[thick] (0, 1.28) -- (0, 2.4);
+  \draw[thick] (-0.22, 1.28) -- (0.22, 1.28);
+  \draw[ultra thick] (-0.11, 1.12) -- (0.11, 1.12);
+  \node[left=3pt] at (-0.22, 1.2) {$\mathcal{E}=2\,\text{V}$};
+
+  % Top wire with switch S
+  \draw[thick] (0, 2.4) -- (1.1, 2.4);
+  \draw[very thick] (1.15, 2.4) -- (1.85, 2.52);
+  \draw[fill=white, thick] (1.1, 2.4) circle (1.8pt);
+  \draw[fill=white, thick] (1.85, 2.4) circle (1.8pt);
+  \node[above=4pt] at (1.48, 2.45) {$\mathrm{S}$};
+  \draw[thick] (1.85, 2.4) -- (4.2, 2.4);
+
+  % Bottom wire
+  \draw[thick] (0, 0) -- (4.2, 0);
+
+  % Middle branch: R2 = 1 kOhm
+  \draw[thick] (2.7, 2.4) -- (2.7, 1.55);
+  \draw[thick] (2.7, 0.85) -- (2.7, 0);
+  \draw[thick, fill=white] (2.58, 0.85) rectangle (2.82, 1.55);
+  \node[left=3pt] at (2.58, 1.2) {$R_2=1\,\text{k}\Omega$};
+
+  % Right branch: L and R1 = 10 Ohm
+  \draw[thick] (4.2, 2.4) -- (4.2, 2.05);
+  \draw[thick, inductor_coil] (4.2, 2.05) -- (4.2, 1.25);
+  \node[right=4pt] at (4.28, 1.65) {$L$};
+  \draw[thick] (4.2, 1.25) -- (4.2, 0.95);
+  \draw[thick, fill=white] (4.08, 0.35) rectangle (4.32, 0.95);
+  \node[right=3pt] at (4.32, 0.65) {$R_1=10\,\Omega$};
+  \draw[thick] (4.2, 0.35) -- (4.2, 0);
+\end{tikzpicture}

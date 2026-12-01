@@ -1,0 +1,16 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\L{2.6}
+  \draw[thick] (0,0) rectangle (\L,\L);
+
+  % Corner circles (hollow)
+  \draw[thick, fill=white] (0,\L) circle (2.2pt) node[above left=2pt] {$-2q$};
+  \draw[thick, fill=white] (\L,\L) circle (2.2pt) node[above right=2pt] {$q$};
+  \draw[thick, fill=white] (0,0) circle (2.2pt) node[below left=2pt] {$-q$};
+  \draw[thick, fill=white] (\L,0) circle (2.2pt) node[below right=2pt] {$2q$};
+
+  % Side length labels
+  \node[below=2pt] at (\L/2, \L) {$d$};
+  \node[above=2pt] at (\L/2, 0) {$d$};
+  \node[right=2pt] at (0, \L/2) {$d$};
+  \node[left=2pt] at (\L, \L/2) {$d$};
+\end{tikzpicture}

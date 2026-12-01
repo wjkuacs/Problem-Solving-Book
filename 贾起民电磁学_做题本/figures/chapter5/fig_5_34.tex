@@ -1,0 +1,31 @@
+\begin{tikzpicture}[scale=1.0]
+  % Tilted plane S
+  \draw[very thick] (0, 0) -- (5.0, 0) -- (5.45, 3.0) -- (0.45, 3.0) -- cycle;
+  \node at (4.95, 2.6) {$S$};
+
+  % Solenoid passing through the plane (tilted like left/right edges)
+  \draw[thick] (2.4, 0) -- (2.85, 3.0);
+  \draw[thick] (2.9, 0) -- (3.35, 3.0);
+  % Curved current arrows on solenoid
+  \foreach \t in {0.15, 0.27, 0.39, 0.51, 0.63, 0.75, 0.87} {
+    \pgfmathsetmacro{\xL}{2.4 + 0.45*\t}
+    \pgfmathsetmacro{\yL}{3.0*\t}
+    \pgfmathsetmacro{\xR}{2.9 + 0.45*\t}
+    \pgfmathsetmacro{\yR}{3.0*\t + 0.05}
+    \draw[->, >=Latex, thin] (\xL, \yL) .. controls (\xL+0.15, \yL+0.15) and (\xR-0.12, \yR+0.12) .. (\xR, \yR);
+  }
+
+  % Small square loop L on the left
+  \coordinate (L1) at (0.95, 1.1);
+  \coordinate (L2) at (1.7, 1.1);
+  \coordinate (L3) at (1.82, 1.9);
+  \coordinate (L4) at (1.07, 1.9);
+  \draw[very thick] (L1) -- (L2) -- (L3) -- (L4) -- cycle;
+  % Arrow on bottom edge pointing left
+  \draw[->, >=Latex, thin] (1.5, 1.1) -- (1.2, 1.1);
+  \node[below=2pt] at (1.35, 1.05) {$L$};
+
+  % Dashed line r from loop to solenoid center
+  \draw[dashed, thick] (1.76, 1.5) -- (2.875, 1.5)
+    node[midway, above=2pt] {$r$};
+\end{tikzpicture}

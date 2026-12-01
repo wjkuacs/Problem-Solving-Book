@@ -1,0 +1,25 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\ra{1.35}
+  \def\rb{1.85}
+  \def\gap{7} % half-angle of gap in degrees
+
+  % Hatched C-ring
+  \fill[pattern=north east lines, pattern color=black!85]
+    (90+\gap:\rb) arc (90+\gap:450-\gap:\rb) -- (450-\gap:\ra) arc (450-\gap:90+\gap:\ra) -- cycle;
+  \draw[thick]
+    (90+\gap:\rb) arc (90+\gap:450-\gap:\rb) -- (450-\gap:\ra) arc (450-\gap:90+\gap:\ra) -- cycle;
+
+  % Magnetization curved arrow M
+  \draw[->, >=Latex, thick] (215:1.60) arc (215:355:1.60);
+  \node[fill=white, inner sep=1pt] at (270:1.25) {$\bm{M}$};
+
+  % Points 1, 2, 3
+  \node[dot_node] at (90:1.60) {};
+  \node[above=2pt] at (90:1.80) {$1$};
+
+  \node[dot_node] at (106:1.60) {};
+  \node[fill=white, inner sep=0.8pt] at (101:1.60) {$2$};
+
+  \node[dot_node] at (74:1.60) {};
+  \node[fill=white, inner sep=0.8pt] at (79:1.60) {$3$};
+\end{tikzpicture}

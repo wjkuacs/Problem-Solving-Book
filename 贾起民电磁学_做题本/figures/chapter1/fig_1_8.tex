@@ -1,0 +1,16 @@
+\begin{tikzpicture}[scale=1.0]
+  % Axes
+  \draw[axis] (-2.2, 0) -- (2.3, 0) node[right] {$x$};
+  \draw[axis] (0, -2.0) -- (0, 2.2) node[above] {$y$};
+  \node[below right] at (0,0) {$O$};
+
+  % Semicircle of radius R on left half
+  \draw[very thick] (0, 1.5) arc (90:270:1.5);
+
+  % Radius arrow
+  \draw[->, >=Latex, thick] (0,0) -- (150:1.5) node[midway, above right=0pt] {$R$};
+
+  % Charge labels
+  \node[above left] at (130:1.55) {$+q$};
+  \node[below left] at (230:1.55) {$-q$};
+\end{tikzpicture}

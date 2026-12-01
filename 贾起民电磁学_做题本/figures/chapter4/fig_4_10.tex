@@ -1,0 +1,19 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\R{1.45}
+
+  % Vertical parallel lines clipped to right half-disk
+  \begin{scope}
+    \clip (0, -\R) rectangle (\R, \R);
+    \clip (0, 0) circle (\R);
+    \foreach \x in {0.14, 0.28, ..., 1.42} {
+      \draw[thin] (\x, -\R) -- (\x, \R);
+    }
+  \end{scope}
+
+  % Vertical diameter and outer circle
+  \draw[thick] (0, -\R) -- (0, \R);
+  \draw[very thick] (0, 0) circle (\R);
+
+  % Center O
+  \node[dot_node, label={left:$O$}] at (0, 0) {};
+\end{tikzpicture}

@@ -1,0 +1,53 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\Ro{1.45}
+  \def\Ri{0.72}
+
+  % Top view: concentric circles
+  \draw[very thick] (0, 0) circle (\Ro);
+  \draw[very thick] (0, 0) circle (\Ri);
+
+  % Outer top arc: small circles with x (current into page)
+  \foreach \ang in {35, 43, ..., 145} {
+    \pgfmathsetmacro{\x}{(\Ro + 0.08)*cos(\ang)}
+    \pgfmathsetmacro{\y}{(\Ro + 0.08)*sin(\ang)}
+    \draw[thin, fill=white] (\x, \y) circle (0.065);
+    \draw[thin] (\x-0.04, \y-0.04) -- (\x+0.04, \y+0.04);
+    \draw[thin] (\x-0.04, \y+0.04) -- (\x+0.04, \y-0.04);
+  }
+
+  % Inner top arc: small circles with dot (current out of page)
+  \foreach \ang in {25, 40, ..., 155} {
+    \pgfmathsetmacro{\x}{(\Ri - 0.08)*cos(\ang)}
+    \pgfmathsetmacro{\y}{(\Ri - 0.08)*sin(\ang)}
+    \draw[thin, fill=white] (\x, \y) circle (0.06);
+    \fill (\x, \y) circle (0.022);
+  }
+
+  % Dashed vertical projection lines down to cross-section
+  \draw[thick, dashed] (-\Ro, 0) -- (-\Ro, -1.95);
+  \draw[thick, dashed] (-\Ri, 0) -- (-\Ri, -1.95);
+  \draw[thick, dashed] (\Ri, 0) -- (\Ri, -1.95);
+  \draw[thick, dashed] (\Ro, 0) -- (\Ro, -1.95);
+
+  % Bottom view: U-shaped cross-section
+  \def\yTop{-1.95}
+  \def\yBot{-2.75}
+  \draw[very thick] (-\Ro, \yBot) -- (\Ro, \yBot);
+  \draw[very thick] (-\Ro, \yBot) -- (-\Ro, \yTop) -- (-\Ri, \yTop) -- (-\Ri, \yBot);
+  \draw[very thick] (\Ri, \yBot) -- (\Ri, \yTop) -- (\Ro, \yTop) -- (\Ro, \yBot);
+
+  % Dimension D2
+  \draw[<->, >=Latex, thin] (-\Ri, \yTop + 0.28) -- (\Ri, \yTop + 0.28) node[midway, fill=white, inner sep=1.5pt] {$D_2$};
+
+  % Dimension D1
+  \draw[thin] (-\Ro, \yBot) -- (-\Ro, \yBot - 0.60);
+  \draw[thin] (\Ro, \yBot) -- (\Ro, \yBot - 0.60);
+  \draw[<->, >=Latex, thin] (-\Ro, \yBot - 0.42) -- (\Ro, \yBot - 0.42) node[midway, fill=white, inner sep=1.5pt] {$D_1$};
+
+  % Dimension h
+  \draw[thin] (\Ro + 0.08, \yTop) -- (\Ro + 0.55, \yTop);
+  \draw[thin] (\Ro + 0.08, \yBot) -- (\Ro + 0.55, \yBot);
+  \draw[->, >=Latex, thin] (\Ro + 0.35, \yTop + 0.42) -- (\Ro + 0.35, \yTop);
+  \draw[->, >=Latex, thin] (\Ro + 0.35, \yBot - 0.42) -- (\Ro + 0.35, \yBot);
+  \node[right=1pt] at (\Ro + 0.35, {0.5*(\yTop+\yBot)}) {$h$};
+\end{tikzpicture}

@@ -1,0 +1,34 @@
+\begin{tikzpicture}[scale=1.0]
+  % Left and right vertical terminals
+  \draw[thick] (0, 0) -- (0, 1.6) -- (0.7, 1.6);
+  \draw[thick] (4.7, 0) -- (4.7, 1.6) -- (4.0, 1.6);
+
+  % Parallel branches between x=0.7 and x=4.0
+  \draw[thick] (0.7, 1.1) -- (0.7, 2.1);
+  \draw[thick] (4.0, 1.1) -- (4.0, 2.1);
+
+  % Top branch: i1 and L
+  \draw[->, >=Latex, thick] (0.7, 2.1) -- (1.35, 2.1);
+  \node[above=1pt] at (1.20, 2.1) {$i_1$};
+  \draw[thick] (1.35, 2.1) -- (1.85, 2.1);
+  \foreach \x in {1.85, 2.15, 2.45} {
+    \draw[thick] (\x, 2.1) arc (180:0:0.15 and 0.16);
+  }
+  \node[above=4pt] at (2.30, 2.1) {$L$};
+  \draw[thick] (2.75, 2.1) -- (4.0, 2.1);
+
+  % Bottom branch: i2, C, R
+  \draw[->, >=Latex, thick] (0.7, 1.1) -- (1.35, 1.1);
+  \node[above=1pt] at (1.20, 1.1) {$i_2$};
+  \draw[thick] (1.35, 1.1) -- (1.85, 1.1);
+  \draw[very thick] (1.85, 0.88) -- (1.85, 1.32);
+  \draw[very thick] (2.00, 0.88) -- (2.00, 1.32);
+  \node[above=4pt] at (1.925, 1.32) {$C$};
+  \draw[thick] (2.00, 1.1) -- (2.75, 1.1);
+  \node[resistor_box, thick] (R) at (3.15, 1.1) {};
+  \node[above=2pt] at (R.north) {$R$};
+  \draw[thick] (R.east) -- (4.0, 1.1);
+
+  % Voltage u at bottom
+  \draw[<->, >=Latex, thin] (0, 0.2) -- (4.7, 0.2) node[midway, fill=white, inner sep=2pt] {$u$};
+\end{tikzpicture}

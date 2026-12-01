@@ -1,0 +1,26 @@
+\begin{tikzpicture}[scale=1.0]
+  % Top and bottom horizontal boundaries
+  \draw[thick] (-2.2, 1.0) -- (2.5, 1.0);
+  \draw[thick] (-2.2, -1.0) -- (2.5, -1.0);
+
+  % Current arrow I
+  \draw[->, >=Latex, thick] (-1.9, 0) -- (-1.15, 0) node[midway, above=2pt] {$I$};
+
+  % Slab 1 (A to B): north east lines
+  \fill[pattern=north east lines, pattern color=black!75] (-0.8, -1.0) rectangle (0.15, 1.0);
+  \draw[very thick] (-0.8, -1.0) -- (-0.8, 1.0);
+  \draw[very thick] (0.15, -1.0) -- (0.15, 1.0);
+
+  % Slab 2 (B to C): north west lines
+  \fill[pattern=north west lines, pattern color=black!75] (0.15, -1.0) rectangle (1.1, 1.0);
+  \draw[very thick] (1.1, -1.0) -- (1.1, 1.0);
+
+  % Labels A, B, C at top
+  \node[above=2pt] at (-0.8, 1.0) {$A$};
+  \node[above=2pt] at (0.15, 1.0) {$B$};
+  \node[above=2pt] at (1.1, 1.0) {$C$};
+
+  % Labels d_1, d_2 at bottom
+  \node[below=3pt] at (-0.325, -1.0) {$d_1$};
+  \node[below=3pt] at (0.625, -1.0) {$d_2$};
+\end{tikzpicture}

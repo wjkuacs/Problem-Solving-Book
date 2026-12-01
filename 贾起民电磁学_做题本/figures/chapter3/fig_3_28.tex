@@ -1,0 +1,68 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\W{4.2}
+  \def\Htop{1.15}
+  \def\Hbot{-2.1}
+
+  % Top rail A to B: 20 V battery + 10 ohm resistor
+  \draw[thick] (0, \Htop) -- (1.15, \Htop);
+  \draw[thick] (1.33, \Htop) -- (\W, \Htop);
+  \draw[thick] (1.15, \Htop - 0.28) -- (1.15, \Htop + 0.28);
+  \draw[ultra thick] (1.33, \Htop - 0.14) -- (1.33, \Htop + 0.14);
+  \node[below right=2pt] at (1.33, \Htop - 0.05) {$20\ \mathrm{V}$};
+  \node[resistor_box, thick, minimum width=7mm] at (2.75, \Htop) {};
+  \node[below=4pt] at (2.75, \Htop) {$10\ \Omega$};
+  \node[above left=1pt] at (0, \Htop) {$A$};
+  \node[above right=1pt] at (\W, \Htop) {$B$};
+
+  % Middle capacitor rail (y = 0.25)
+  \draw[thick] (0, 0.25) -- (0.96, 0.25);
+  \draw[thick] (1.14, 0.25) -- (3.06, 0.25);
+  \draw[thick] (3.24, 0.25) -- (\W, 0.25);
+  % Left 20 uF capacitor
+  \draw[very thick] (0.96, 0.25 - 0.26) -- (0.96, 0.25 + 0.26);
+  \draw[very thick] (1.14, 0.25 - 0.26) -- (1.14, 0.25 + 0.26);
+  \node[below=5pt] at (1.05, 0.05) {$20\ \mu\mathrm{F}$};
+  % Right 20 uF capacitor
+  \draw[very thick] (3.06, 0.25 - 0.26) -- (3.06, 0.25 + 0.26);
+  \draw[very thick] (3.24, 0.25 - 0.26) -- (3.24, 0.25 + 0.26);
+  \node[below=5pt] at (3.15, 0.05) {$20\ \mu\mathrm{F}$};
+
+  % Center vertical 10 uF capacitor to O
+  \draw[thick] (\W/2, 0.25) -- (\W/2, -0.85);
+  \draw[thick] (\W/2, -1.03) -- (\W/2, \Hbot);
+  \draw[very thick] (\W/2 - 0.26, -0.85) -- (\W/2 + 0.26, -0.85);
+  \draw[very thick] (\W/2 - 0.26, -1.03) -- (\W/2 + 0.26, -1.03);
+  \node[right=4pt] at (\W/2 + 0.22, -0.94) {$10\ \mu\mathrm{F}$};
+
+  % Left vertical branch: 2.0 ohm + 10 V battery
+  \draw[thick] (0, \Htop) -- (0, -1.15);
+  \draw[thick] (0, -1.33) -- (0, \Hbot);
+  \node[resistor_box, thick, rotate=90, minimum width=6.5mm] at (0, -0.45) {};
+  \node[left=4pt] at (0, -0.45) {$2.0\ \Omega$};
+  \draw[thick] (-0.28, -1.15) -- (0.28, -1.15);
+  \draw[ultra thick] (-0.14, -1.33) -- (0.14, -1.33);
+  \node[left=4pt] at (-0.22, -1.24) {$10\ \mathrm{V}$};
+
+  % Right vertical branch: 3.0 ohm + 24 V battery
+  \draw[thick] (\W, \Htop) -- (\W, -1.15);
+  \draw[thick] (\W, -1.33) -- (\W, \Hbot);
+  \node[resistor_box, thick, rotate=90, minimum width=6.5mm] at (\W, -0.45) {};
+  \node[right=4pt] at (\W, -0.45) {$3.0\ \Omega$};
+  \draw[thick] (\W - 0.28, -1.15) -- (\W + 0.28, -1.15);
+  \draw[ultra thick] (\W - 0.14, -1.33) -- (\W + 0.14, -1.33);
+  \node[right=4pt] at (\W + 0.22, -1.24) {$24\ \mathrm{V}$};
+
+  % Bottom rail: 28 ohm, O, 17 ohm
+  \draw[thick] (0, \Hbot) -- (\W, \Hbot);
+  \node[resistor_box, thick, minimum width=7mm] at (1.05, \Hbot) {};
+  \node[above=4pt] at (1.05, \Hbot) {$28\ \Omega$};
+  \node[resistor_box, thick, minimum width=7mm] at (3.15, \Hbot) {};
+  \node[above=4pt] at (3.15, \Hbot) {$17\ \Omega$};
+
+  % Node O and ground
+  \node[dot_node, label={above right:$O$}] at (\W/2, \Hbot) {};
+  \draw[thick] (\W/2, \Hbot) -- (\W/2, \Hbot - 0.30);
+  \draw[thick] (\W/2 - 0.30, \Hbot - 0.30) -- (\W/2 + 0.30, \Hbot - 0.30);
+  \draw[thick] (\W/2 - 0.19, \Hbot - 0.41) -- (\W/2 + 0.19, \Hbot - 0.41);
+  \draw[thick] (\W/2 - 0.08, \Hbot - 0.52) -- (\W/2 + 0.08, \Hbot - 0.52);
+\end{tikzpicture}

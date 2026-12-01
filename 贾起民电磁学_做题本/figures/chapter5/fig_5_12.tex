@@ -1,0 +1,21 @@
+\begin{tikzpicture}[scale=1.0]
+  % Magnetic field crosses inside strip [-1.1, 1.1]
+  \foreach \x in {-0.8, -0.27, 0.27, 0.8} {
+    \foreach \y in {-2.1, -1.65, -1.2, -0.75, -0.3, 0.3, 0.75, 1.2, 1.65, 2.1} {
+      \node[font=\small] at (\x, \y) {$\times$};
+    }
+  }
+
+  % Strip boundaries
+  \draw[very thick] (-1.1, -2.4) -- (-1.1, 2.4);
+  \draw[very thick] (1.1, -2.4) -- (1.1, 2.4);
+
+  % x-axis
+  \draw[axis] (-2.2, 0) -- (2.2, 0) node[below] {$x$};
+  \node[dot_node] at (0, 0) {};
+  \node[below right=1pt, fill=white, inner sep=0.5pt] at (0, 0) {$O$};
+
+  % Boundary labels
+  \node[below left=2pt] at (-1.1, 0) {$-\dfrac{d}{2}$};
+  \node[below right=2pt] at (1.1, 0) {$\dfrac{d}{2}$};
+\end{tikzpicture}

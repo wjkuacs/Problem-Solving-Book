@@ -1,0 +1,32 @@
+\begin{tikzpicture}[scale=0.95]
+  % (1) Collinear dipoles at top
+  \draw[->, >=Latex, very thick] (-2.5, 2.2) -- (-1.7, 2.2);
+  \node[below=2pt] at (-2.1, 2.2) {$\bm{p}_1$};
+  \draw[dashed, thick] (-1.7, 2.2) -- (1.7, 2.2);
+  \draw[->, >=Latex, very thick] (1.7, 2.2) -- (2.5, 2.2);
+  \node[below=2pt] at (2.1, 2.2) {$\bm{p}_2$};
+
+  % r_21 vector above
+  \draw[thin] (-2.1, 2.38) -- (-2.1, 2.75);
+  \draw[thin] (2.1, 2.38) -- (2.1, 2.75);
+  \draw[->, >=Latex, thick] (-2.1, 2.60) -- (2.1, 2.60)
+    node[midway, above=1pt] {$\bm{r}_{21}$};
+  \node at (0, 1.65) {(1)};
+
+  % (2) Parallel perpendicular dipoles at bottom-left
+  \begin{scope}[shift={(-2.1, -0.8)}]
+    \draw[->, >=Latex, very thick] (-0.4, 0) -- (0.4, 0) node[right] {$\bm{p}_1$};
+    \draw[->, >=Latex, very thick] (-0.4, 2.0) -- (0.4, 2.0) node[right] {$\bm{p}_2$};
+    \draw[->, >=Latex, thick] (0, 0) -- (0, 2.0) node[midway, right=2pt] {$\bm{r}_{21}$};
+    \node at (0, -0.55) {(2)};
+  \end{scope}
+
+  % (3) Antiparallel perpendicular dipoles at bottom-right
+  \begin{scope}[shift={(2.1, -0.8)}]
+    \draw[->, >=Latex, very thick] (-0.4, 0) -- (0.4, 0) node[right] {$\bm{p}_1$};
+    \draw[->, >=Latex, very thick] (0.4, 2.0) -- (-0.4, 2.0);
+    \node[right] at (0.4, 2.0) {$\bm{p}_2$};
+    \draw[->, >=Latex, thick] (0, 0) -- (0, 2.0) node[midway, right=2pt] {$\bm{r}_{21}$};
+    \node at (0, -0.55) {(3)};
+  \end{scope}
+\end{tikzpicture}

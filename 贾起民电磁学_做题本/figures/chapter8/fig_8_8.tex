@@ -1,0 +1,62 @@
+\begin{tikzpicture}[scale=1.0]
+  % Nodes a, o, b, d
+  \coordinate (a) at (1.0, 1.0);
+  \coordinate (o) at (3.1, 1.0);
+  \coordinate (b) at (4.8, 1.0);
+  \coordinate (d) at (3.3, 2.25);
+
+  % Outer bridge rectangle
+  \draw[thick] (a) -- (1.0, 2.25);
+  \draw[thick] (4.8, 1.0) -- (4.8, 2.25);
+
+  % Top branch: variable resistor R' and C
+  \draw[thick] (1.0, 2.25) -- (1.75, 2.25);
+  \node[resistor_box, thick] (Rp) at (2.15, 2.25) {};
+  \draw[->, >=Latex, semithick] (1.85, 1.90) -- (2.45, 2.60);
+  \node[above=4pt] at (2.05, 2.30) {$R'$};
+  \draw[thick] (Rp.east) -- (d) -- (4.0, 2.25);
+  \draw[very thick] (4.0, 2.03) -- (4.0, 2.47);
+  \draw[very thick] (4.15, 2.03) -- (4.15, 2.47);
+  \node[above=4pt] at (4.075, 2.47) {$C$};
+  \draw[thick] (4.15, 2.25) -- (4.8, 2.25);
+
+  % Middle branch: R and R
+  \draw[thick] (a) -- (1.65, 1.0);
+  \node[resistor_box, thick] (R1) at (2.05, 1.0) {};
+  \node[above=2pt] at (R1.north) {$R$};
+  \draw[thick] (R1.east) -- (o) -- (3.55, 1.0);
+  \node[resistor_box, thick] (R2) at (3.95, 1.0) {};
+  \node[above=2pt] at (R2.north) {$R$};
+  \draw[thick] (R2.east) -- (b);
+
+  % Bottom branch: AC source
+  \draw[thick] (a) -- (1.0, 0) -- (2.65, 0);
+  \draw[thick] (2.9, 0) circle (0.25);
+  \node at (2.9, 0) {$\sim$};
+  \draw[thick] (3.15, 0) -- (4.8, 0) -- (b);
+
+  % Dots and labels
+  \node[dot_node] at (a) {};
+  \node[below left=1pt] at (a) {$a$};
+  \node[dot_node] at (o) {};
+  \node[below=3pt] at (o) {$o$};
+  \node[dot_node] at (b) {};
+  \node[below right=1pt] at (b) {$b$};
+  \node[dot_node] at (d) {};
+  \node[above right=1pt] at (d) {$d$};
+
+  % Output terminals on left
+  \draw[thick] (d) -- (3.3, 2.95) -- (0, 2.95);
+  \draw[thick] (o) -- (3.1, 1.65) -- (0, 1.65);
+  \draw[thick] (a) -- (0, 1.0);
+  \draw[thick, fill=white] (0, 2.95) circle (1.8pt);
+  \draw[thick, fill=white] (0, 1.65) circle (1.8pt);
+  \draw[thick, fill=white] (0, 1.0) circle (1.8pt);
+
+  % Voltage arrows u2 and u1
+  \draw[thin] (-0.35, 2.95) -- (-0.08, 2.95);
+  \draw[thin] (-0.35, 1.65) -- (-0.08, 1.65);
+  \draw[thin] (-0.35, 1.0) -- (-0.08, 1.0);
+  \draw[<->, >=Latex, thin] (-0.22, 1.65) -- (-0.22, 2.95) node[midway, left=1pt] {$u_2$};
+  \draw[<->, >=Latex, thin] (-0.22, 1.0) -- (-0.22, 1.65) node[midway, left=1pt] {$u_1$};
+\end{tikzpicture}

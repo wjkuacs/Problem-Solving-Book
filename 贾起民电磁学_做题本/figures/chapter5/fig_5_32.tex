@@ -1,0 +1,27 @@
+\begin{tikzpicture}[scale=1.0]
+  % Top branch: R and C
+  \draw[thick] (0, 2.2) -- (1.1, 2.2);
+  \draw[thick, fill=white] (1.1, 2.08) rectangle (1.9, 2.32);
+  \node[above=3pt] at (1.5, 2.32) {$R$};
+  \draw[thick] (1.9, 2.2) -- (3.05, 2.2);
+  \draw[very thick] (3.05, 1.98) -- (3.05, 2.42);
+  \draw[very thick] (3.22, 1.98) -- (3.22, 2.42);
+  \node[above=3pt] at (3.135, 2.42) {$C$};
+  \draw[thick] (3.22, 2.2) -- (4.3, 2.2);
+
+  % Side vertical wires
+  \draw[thick] (0, 0) -- (0, 2.2);
+  \draw[thick] (4.3, 0) -- (4.3, 2.2);
+
+  % Bottom branch: Battery E and Switch S
+  \draw[thick] (0, 0) -- (1.42, 0);
+  \draw[thick] (1.42, -0.22) -- (1.42, 0.22);
+  \draw[ultra thick] (1.58, -0.11) -- (1.58, 0.11);
+  \node[below=3pt] at (1.5, -0.22) {$\mathcal{E}$};
+  \draw[thick] (1.58, 0) -- (2.95, 0);
+  \draw[very thick] (2.95, 0) -- (3.55, 0.26);
+  \draw[fill=white, thick] (2.95, 0) circle (1.8pt);
+  \draw[fill=white, thick] (3.6, 0) circle (1.8pt);
+  \node[below=4pt] at (3.28, -0.02) {$\mathrm{S}$};
+  \draw[thick] (3.6, 0) -- (4.3, 0);
+\end{tikzpicture}

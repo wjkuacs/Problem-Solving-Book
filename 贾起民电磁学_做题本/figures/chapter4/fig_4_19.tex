@@ -1,0 +1,33 @@
+\begin{tikzpicture}[scale=1.0]
+  % Magnetic field region (x's) at top
+  \foreach \x in {-1.85, -0.75, 0.15, 0.92, 1.65} {
+    \foreach \y in {1.45, 2.05} {
+      \node[font=\large] at (\x, \y) {$\times$};
+    }
+  }
+  \node[right=4pt] at (1.80, 1.75) {$\bm{B}$};
+
+  % Inverted U-shaped wire
+  \draw[thick] (-1.2, -0.35) -- (-1.2, 1.85) -- (1.2, 1.85) -- (1.2, -0.35);
+  % Width l dimension
+  \draw[<->, >=Latex, thick] (-1.2, 1.05) -- (1.2, 1.05) node[midway, below=1pt] {$l$};
+
+  % Left mercury cup
+  \draw[thick] (-1.65, 0.22) -- (-1.55, 0.12) -- (-1.55, -0.55) -- (-0.95, -0.55) -- (-0.95, 0.12) -- (-0.85, 0.22);
+  \draw[thin] (-1.55, 0.02) -- (-0.95, 0.02);
+
+  % Right mercury cup
+  \draw[thick] (0.85, 0.22) -- (0.95, 0.12) -- (0.95, -0.55) -- (1.55, -0.55) -- (1.55, 0.12) -- (1.65, 0.22);
+  \draw[thin] (0.95, 0.02) -- (1.55, 0.02);
+
+  % Outer circuit with battery and switch S
+  \draw[thick] (-1.40, -0.35) -- (-1.40, 0.35) -- (-2.35, 0.35) -- (-2.35, -1.45) -- (-0.38, -1.45);
+  % Battery (long thin left, short thick right)
+  \draw[thick] (-0.38, -1.72) -- (-0.38, -1.18);
+  \draw[ultra thick] (-0.22, -1.58) -- (-0.22, -1.32);
+  \draw[thick] (-0.22, -1.45) -- (0.35, -1.45);
+  % Open switch S
+  \draw[thick] (0.35, -1.70) -- (0.95, -1.45);
+  \node[above=4pt] at (0.65, -1.35) {$\mathrm{S}$};
+  \draw[thick] (0.95, -1.45) -- (2.35, -1.45) -- (2.35, 0.35) -- (1.38, 0.35) -- (1.38, -0.35);
+\end{tikzpicture}

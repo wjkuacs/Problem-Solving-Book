@@ -1,0 +1,22 @@
+\begin{tikzpicture}[scale=1.0]
+  % Axes
+  \draw[axis] (-0.3, 0) -- (4.2, 0) node[below] {$x$};
+  \draw[axis] (0, -0.3) -- (0, 3.6) node[left] {$y$};
+  \node[above left] at (0,0) {$O$};
+
+  % Dipole p1 at origin along +x
+  \draw[->, >=Latex, very thick] (-0.25, 0) -- (0.40, 0);
+  \node[below=2pt] at (0.10, 0) {$\bm{p}_1$};
+
+  % Line r at angle 52 deg
+  \coordinate (P2) at (52:3.3);
+  \draw[thick] (0,0) -- (P2) node[midway, above left] {$r$};
+
+  % Angle theta
+  \draw[thin] (0.75, 0) arc (0:52:0.75);
+  \node at (26:1.0) {$\theta$};
+
+  % Dipole p2 at P2 pointing left (-x)
+  \draw[->, >=Latex, very thick] ($(P2)+(0.30,0)$) -- ($(P2)+(-0.35,0)$);
+  \node[above right=1pt] at (P2) {$\bm{p}_2$};
+\end{tikzpicture}

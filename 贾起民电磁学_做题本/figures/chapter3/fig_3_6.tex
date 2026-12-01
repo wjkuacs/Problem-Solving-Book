@@ -1,0 +1,29 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\R{0.65}
+  \def\neck{0.18}
+
+  % Ground hatching under surface on left and right of sphere
+  \fill[ground] (-2.6, -0.25) rectangle (-\R, 0);
+  \fill[ground] (\R, -0.25) rectangle (2.6, 0);
+
+  % Ground surface lines
+  \draw[thick] (-2.6, 0) -- (-\R, 0);
+  \draw[thick] (\R, 0) -- (2.6, 0);
+
+  % Sphere with top neck opening
+  \pgfmathsetmacro{\neckAng}{asin(\neck/\R)}
+  \draw[thick] ({90+\neckAng}:\R) arc ({90+\neckAng}:{450-\neckAng}:\R);
+
+  % Vertical feed pipe
+  \draw[thick] (-\neck, {\R*cos(\neckAng)}) -- (-\neck, 1.45);
+  \draw[thick] (\neck, {\R*cos(\neckAng)}) -- (\neck, 1.45);
+
+  % Current arrow inside feed pipe
+  \draw[->, >=Latex, thick] (0, 1.38) -- (0, 0.78);
+
+  % 5 radial current arrows into ground
+  \foreach \ang in {-155, -122, -90, -58, -25} {
+    \draw[thick] (\ang:\R) -- (\ang:2.25);
+    \draw[->, >=Latex, thick] (\ang:\R) -- (\ang:{0.5*(\R+2.25)+0.12});
+  }
+\end{tikzpicture}

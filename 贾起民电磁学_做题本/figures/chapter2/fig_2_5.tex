@@ -1,0 +1,17 @@
+\begin{tikzpicture}[scale=1.0]
+  \coordinate (O) at (0, 0);
+
+  % Concentric circles of radii a=0.95 and b=1.72
+  \draw[very thick] (O) circle (0.95);
+  \draw[very thick] (O) circle (1.72);
+
+  \node[below=2pt] at (O) {$O$};
+
+  % Radii a and b
+  \draw[thick] (O) -- (150:0.95) node[midway, below left=0pt] {$a$};
+  \draw[thick] (O) -- (112:1.72) node[pos=0.76, right=2pt] {$b$};
+
+  % Point charge q inside
+  \node[dot_node] (Q) at (0.65, -0.05) {};
+  \node[below=2pt] at (Q) {$q$};
+\end{tikzpicture}

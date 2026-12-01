@@ -1,0 +1,61 @@
+\begin{tikzpicture}[scale=1.0]
+  % Solenoid core
+  \draw[thick] (0, 1.8) rectangle (5.6, 2.35);
+
+  % Primary windings
+  \foreach \x in {0.15, 0.4, ..., 5.45} {
+    \draw[thick] (\x, 1.78) .. controls (\x+0.05, 1.72) and (\x+0.1, 1.75) .. (\x+0.08, 1.8)
+                 -- (\x+0.14, 2.35) .. controls (\x+0.15, 2.40) and (\x+0.08, 2.42) .. (\x+0.05, 2.35);
+  }
+
+  % Secondary coil (middle) + leads to Galvanometer
+  \foreach \x in {1.9, 2.25, 2.6, 2.95, 3.3} {
+    \draw[line width=3.2pt, white] (\x, 1.76) -- (\x+0.18, 2.39);
+    \draw[thick] (\x, 1.76) -- (\x+0.18, 2.39);
+    \draw[thick] (\x-0.04, 1.80) .. controls (\x-0.05, 1.68) and (\x+0.08, 1.68) .. (\x+0.08, 1.78);
+    \draw[thick] (\x+0.12, 2.35) .. controls (\x+0.14, 2.46) and (\x+0.26, 2.46) .. (\x+0.25, 2.35);
+  }
+  % Galvanometer
+  \draw[thick] (1.92, 2.38) -- (1.92, 3.15) -- (2.6, 3.15);
+  \draw[thick] (3.65, 2.38) -- (3.65, 3.15) -- (3.0, 3.15);
+  \node[draw, circle, thick, inner sep=1.5pt, fill=white] at (2.8, 3.15) {G};
+
+  % Length l dimension
+  \draw[thin] (0.15, 1.72) -- (0.15, 0.25);
+  \draw[thin] (5.45, 1.72) -- (5.45, 0.25);
+  \draw[<->, >=Latex, thin] (0.15, 1.35) -- (5.45, 1.35)
+    node[midway, fill=white, inner sep=2pt] {$l$};
+
+  % Bottom circuit with reversing switch (commutator)
+  \draw[thin] (0.15, 0.25) -- (2.4, 0.25);
+  \draw[thin] (5.45, 0.25) -- (3.2, 0.25);
+
+  % Switch terminals (6 dots)
+  \coordinate (TL) at (2.4, 0.65);
+  \coordinate (TR) at (3.2, 0.65);
+  \coordinate (ML) at (2.4, 0.25);
+  \coordinate (MR) at (3.2, 0.25);
+  \coordinate (BL) at (2.4, -0.15);
+  \coordinate (BR) at (3.2, -0.15);
+
+  % Cross wires
+  \draw[thin] (TL) -- (BR);
+  \draw[thin] (TR) -- (2.85, 0.30);
+  \draw[thin] (2.75, 0.20) -- (BL);
+  \draw[thin] (2.85, 0.30) arc (45:225:0.07); % small bridge or just cross
+
+  % Switch blades
+  \draw[thick] (ML) -- (2.95, 0.55);
+  \draw[thick] (MR) -- (3.05, 0.05);
+  \draw[thin] (2.2, 0.12) -- (3.1, 0.12) -- (2.4, 0.25);
+
+  \foreach \p in {TL, TR, ML, MR, BL, BR} {
+    \draw[fill=white] (\p) circle (1.3pt);
+  }
+
+  % Battery at bottom
+  \draw[thin] (BL) -- (2.4, -0.6) -- (2.72, -0.6);
+  \draw[thin] (BR) -- (3.2, -0.6) -- (2.88, -0.6);
+  \draw[thin] (2.72, -0.45) -- (2.72, -0.75);
+  \draw[ultra thick] (2.88, -0.52) -- (2.88, -0.68);
+\end{tikzpicture}

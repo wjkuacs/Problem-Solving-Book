@@ -1,0 +1,28 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\W{4.6}
+  \def\H{1.6}
+  \def\tw{0.16}
+
+  % Hatched core
+  \fill[pattern=north east lines, pattern color=black!85] (0,0) rectangle (\W, \H);
+  \draw[thick] (0,0) -- (\W,0);
+  \draw[thick] (0,\H) -- (\W,\H);
+
+  % Top and bottom walls
+  \draw[thick, fill=white] (0, \H) rectangle (\W, \H+\tw);
+  \draw[thick, fill=white] (0, -\tw) rectangle (\W, 0);
+
+  % Current dots (top) and crosses (bottom)
+  \foreach \x in {0.14, 0.36,...,4.50} {
+    \draw[thick] (\x, \H+\tw+0.12) circle (2.6pt);
+    \fill (\x, \H+\tw+0.12) circle (0.9pt);
+
+    \draw[thick] (\x, -\tw-0.12) circle (2.6pt);
+    \draw[thin] (\x-0.06, -\tw-0.18) -- (\x+0.06, -\tw-0.06);
+    \draw[thin] (\x-0.06, -\tw-0.06) -- (\x+0.06, -\tw-0.18);
+  }
+
+  % Magnetization arrow M
+  \draw[->, >=Latex, very thick] (1.45, \H/2) -- (2.65, \H/2);
+  \node[fill=white, inner sep=1.5pt, right=2pt] at (2.65, \H/2) {$\bm{M}$};
+\end{tikzpicture}

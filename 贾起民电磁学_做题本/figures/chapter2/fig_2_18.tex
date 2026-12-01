@@ -1,0 +1,11 @@
+\begin{circuitikz}[scale=0.95]
+  % Top branch: S_2 and C_4
+  \draw[thick] (0, 2.8) to[nos, l=$\mathrm{S}_2$] (2.4, 2.8) to[C, l=$C_4$] (4.8, 2.8);
+  % Middle branch: C_2
+  \draw[thick] (0, 1.4) to[C, l=$C_2$] (4.8, 1.4);
+  % Left & right vertical connections
+  \draw[thick] (0, 2.8) -- (0, 1.4) to[C, l_=$C_1$] (0, 0);
+  \draw[thick] (4.8, 2.8) -- (4.8, 1.4) to[C, l=$C_3$] (4.8, 0);
+  % Bottom branch: S_1 and battery U
+  \draw[thick] (0, 0) to[nos, l=$\mathrm{S}_1$] (2.4, 0) to[battery1, l_=$U$, invert] (4.8, 0);
+\end{circuitikz}

@@ -1,0 +1,31 @@
+\begin{tikzpicture}[scale=1.0]
+  % Magnetic field (crosses)
+  \foreach \x in {0.3, 2.3, 4.3} {
+    \node[font=\large] at (\x, 1.55) {$\times$};
+    \node[font=\large] at (\x, -0.55) {$\times$};
+  }
+
+  % Bent rod ABC (double-line bar)
+  \coordinate (A) at (0, 0.2);
+  \coordinate (B) at (2.0, 0.2);
+  \coordinate (C) at ($(B) + (30:2.0)$);
+
+  \draw[line width=4.2pt, line join=miter] (A) -- (B) -- (C);
+  \draw[line width=2.4pt, white, line join=miter] (A) -- (B) -- (C);
+  % End caps
+  \draw[thick] (0, 0.2-0.065) -- (0, 0.2+0.065);
+  \draw[thick] ($(C) + (120:0.065)$) -- ($(C) + (-60:0.065)$);
+
+  % Labels A, B, C
+  \node[below=4pt] at (A) {$A$};
+  \node[below=4pt] at (B) {$B$};
+  \node[below right=3pt] at (C) {$C$};
+
+  % Dashed horizontal line and 30 deg angle
+  \draw[dashed, thick] (2.0, 0.14) -- (4.1, 0.14);
+  \draw[thin] (2.75, 0.14) arc (0:30:0.75);
+  \node at (3.1, 0.42) {$30^\circ$};
+
+  % Velocity vector v
+  \draw[vec] (1.1, 0.25) -- (1.1, 1.15) node[midway, right] {$\bm{v}$};
+\end{tikzpicture}

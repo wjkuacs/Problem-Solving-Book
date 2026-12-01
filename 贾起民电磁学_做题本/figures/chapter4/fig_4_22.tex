@@ -1,0 +1,68 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\R{0.82}
+
+  % Dash-dotted central axis
+  \draw[dash dot, thin] (-2.2, 0) -- (3.8, 0);
+
+  % Horizontal cylinder walls
+  \draw[thick] (-1.8, \R) -- (3.4, \R);
+  \draw[thick] (-1.8, -\R) -- (3.4, -\R);
+
+  % Left S-cut hatched end
+  \fill[ground] (-1.8, 0) ellipse (0.18 and 0.41) [shift={(0,0.41)}];
+  \draw[thick] (-1.8, \R) .. controls (-1.58, 0.55) and (-1.58, 0.25) .. (-1.8, 0);
+  \draw[thick] (-1.8, \R) .. controls (-2.02, 0.55) and (-2.02, 0.25) .. (-1.8, 0);
+  \draw[thick] (-1.8, 0) .. controls (-2.02, -0.25) and (-2.02, -0.55) .. (-1.8, -\R);
+  % Hatch inside left upper lobe
+  \begin{scope}
+    \clip (-1.8, \R) .. controls (-1.58, 0.55) and (-1.58, 0.25) .. (-1.8, 0)
+       .. controls (-2.02, 0.25) and (-2.02, 0.55) .. (-1.8, \R);
+    \fill[ground] (-2.1, 0) rectangle (-1.5, \R);
+  \end{scope}
+
+  % Right S-cut hatched end
+  \draw[thick] (3.4, \R) .. controls (3.62, 0.55) and (3.62, 0.25) .. (3.4, 0);
+  \draw[thick] (3.4, 0) .. controls (3.62, -0.25) and (3.62, -0.55) .. (3.4, -\R);
+  \draw[thick] (3.4, 0) .. controls (3.18, -0.25) and (3.18, -0.55) .. (3.4, -\R);
+  \begin{scope}
+    \clip (3.4, 0) .. controls (3.62, -0.25) and (3.62, -0.55) .. (3.4, -\R)
+       .. controls (3.18, -0.55) and (3.18, -0.25) .. (3.4, 0);
+    \fill[ground] (3.1, -\R) rectangle (3.7, 0);
+  \end{scope}
+
+  % Left rectangular loop EFMN
+  \draw[very thick] (-1.0, 0) rectangle (-0.15, 2*\R);
+  \node[below=1pt] at (-1.0, 0) {$E$};
+  \node[below=1pt] at (-0.15, 0) {$F$};
+  \node[above=1pt] at (-1.0, 2*\R) {$N$};
+  \node[above=1pt] at (-0.15, 2*\R) {$M$};
+
+  % Dimension R for EFMN width and height above cylinder
+  \draw[<->, >=Latex, thin] (-1.0, 1.15) -- (-0.15, 1.15) node[midway, above=1pt] {$R$};
+  \draw[thin] (-1.08, 2*\R) -- (-1.45, 2*\R);
+  \draw[<->, >=Latex, thin] (-1.30, \R) -- (-1.30, 2*\R) node[midway, left=1pt] {$R$};
+
+  % Right rectangular loop abcd
+  \draw[very thick] (0.70, 0.18) rectangle (2.45, 0.18 + 0.5*\R);
+  \node[below right=-1pt] at (0.70, 0.18) {$a$};
+  \node[below=1pt] at (2.45, 0.18) {$b$};
+  \node[above=1pt] at (2.45, 0.18 + 0.5*\R) {$c$};
+  \node[above right=-1pt] at (0.70, 0.18 + 0.5*\R) {$d$};
+
+  % Dimension 2R for abcd width
+  \draw[thin] (0.70, 0.18 + 0.5*\R + 0.35) -- (0.70, 1.35);
+  \draw[thin] (2.45, 0.18 + 0.5*\R + 0.35) -- (2.45, 1.35);
+  \draw[<->, >=Latex, thin] (0.70, 1.18) -- (2.45, 1.18) node[midway, above=1pt] {$2R$};
+
+  % Dimension R/2 for abcd height
+  \draw[thin] (0.28, 0.18) -- (0.62, 0.18);
+  \draw[thin] (0.28, 0.18 + 0.5*\R) -- (0.62, 0.18 + 0.5*\R);
+  \draw[->, >=Latex, thin] (0.42, -0.25) -- (0.42, 0.18);
+  \draw[->, >=Latex, thin] (0.42, 0.95) -- (0.42, 0.18 + 0.5*\R);
+  \node at (0.42, 0.18 + 0.25*\R) {$R/2$};
+
+  % Radius R dimension on far right
+  \draw[thin] (3.55, \R) -- (4.15, \R);
+  \draw[thin] (3.85, 0) -- (4.15, 0);
+  \draw[<->, >=Latex, thin] (3.98, 0) -- (3.98, \R) node[midway, right=1pt] {$R$};
+\end{tikzpicture}

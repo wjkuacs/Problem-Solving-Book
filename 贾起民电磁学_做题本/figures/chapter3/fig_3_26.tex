@@ -1,0 +1,46 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\W{4.6}
+  \def\H{1.35}
+
+  % Left and right vertical wires
+  \draw[thick] (0, -\H) -- (0, \H);
+  \draw[thick] (\W, -\H) -- (\W, \H);
+
+  % Current arrows on left vertical wire
+  \draw[->, >=Latex, thick] (-0.25, 0.95*\H) -- (-0.25, 0.30*\H);
+  \node[left=2pt] at (-0.25, 0.62*\H) {$1\ \mathrm{A}$};
+
+  \draw[->, >=Latex, thick] (-0.25, -0.30*\H) -- (-0.25, -0.95*\H);
+  \node[left=2pt] at (-0.25, -0.62*\H) {$2\ \mathrm{A}$};
+
+  % Top branch: battery 20 V 1 ohm (long left, short thick right) + 6 ohm
+  \draw[thick] (0, \H) -- (1.25, \H);
+  \draw[thick] (1.43, \H) -- (\W, \H);
+  \draw[thick] (1.25, \H - 0.28) -- (1.25, \H + 0.28);
+  \draw[ultra thick] (1.43, \H - 0.14) -- (1.43, \H + 0.14);
+  \node[above=4pt] at (1.34, \H + 0.22) {$20\ \mathrm{V}\ 1\ \Omega$};
+  \node[resistor_box, thick, minimum width=7mm] at (3.05, \H) {};
+  \node[above=4pt] at (3.05, \H) {$6\ \Omega$};
+
+  % Middle branch: unknown source E1, 1 ohm + 4 ohm
+  \draw[thick] (0, 0) -- (\W, 0);
+  \draw[thick, fill=white] (1.34, 0) circle (0.30);
+  \node at (1.34, 0) {?};
+  \node[above=2pt] at (0.88, 0.22) {$\mathcal{E}_1$};
+  \node[above=2pt] at (1.82, 0.22) {$1\ \Omega$};
+  \node[resistor_box, thick, minimum width=7mm] at (3.05, 0) {};
+  \node[above=4pt] at (3.05, 0) {$4\ \Omega$};
+
+  % Bottom branch: unknown source E2, 1 ohm + 2 ohm
+  \draw[thick] (0, -\H) -- (\W, -\H);
+  \draw[thick, fill=white] (1.34, -\H) circle (0.30);
+  \node at (1.34, -\H) {?};
+  \node[above=2pt] at (0.88, -\H + 0.22) {$\mathcal{E}_2$};
+  \node[above=2pt] at (1.82, -\H + 0.22) {$1\ \Omega$};
+  \node[resistor_box, thick, minimum width=7mm] at (3.05, -\H) {};
+  \node[above=4pt] at (3.05, -\H) {$2\ \Omega$};
+
+  % Node labels a and b
+  \node[left=2pt] at (0, 0) {$a$};
+  \node[right=2pt] at (\W, 0) {$b$};
+\end{tikzpicture}

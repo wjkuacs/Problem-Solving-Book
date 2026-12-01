@@ -1,0 +1,40 @@
+\begin{tikzpicture}[scale=1.0]
+  % Left transmission line loop (7.8 km)
+  \draw[thick] (0, -0.5) -- (0, 0.5) -- (3.1, 0.5) -- (3.1, 1.35) -- (3.5, 1.35);
+  \draw[thick] (0, -0.5) -- (3.1, -0.5) -- (3.1, -1.35) -- (3.5, -1.35);
+
+  % Dimension 7.8 km at top
+  \draw[thin] (0, 0.72) -- (0, 1.25);
+  \draw[<->, >=Latex, thin] (0, 1.05) -- (3.1, 1.05) node[midway, above=1pt] {$7.8\ \mathrm{km}$};
+
+  % Ground on bottom transmission line
+  \draw[thick] (1.5, -0.5) -- (1.5, -0.82);
+  \draw[thick] (1.22, -0.82) -- (1.78, -0.82);
+  \draw[thick] (1.32, -0.92) -- (1.68, -0.92);
+  \draw[thick] (1.42, -1.02) -- (1.58, -1.02);
+
+  % Slide wire AB (double vertical bar)
+  \draw[thick] (3.5, -1.35) rectangle (3.62, 1.35);
+  \node[left=2pt] at (3.1, 1.35) {$A$};
+  \node[left=2pt] at (3.1, -1.35) {$B$};
+  \node[left=2pt] at (3.1, 0.22) {$S$};
+
+  % Slider and Galvanometer G
+  \draw[<-, >=Latex, thick] (3.62, 0.22) -- (4.40, 0.22) -- (4.40, -0.05);
+  \draw[thick, fill=white] (4.40, -0.32) circle (0.28);
+  \node at (4.40, -0.32) {$\mathrm{G}$};
+  \draw[thick] (4.40, -0.60) -- (4.40, -0.90);
+  \draw[thick] (4.12, -0.90) -- (4.68, -0.90);
+  \draw[thick] (4.22, -1.00) -- (4.58, -1.00);
+  \draw[thick] (4.32, -1.10) -- (4.48, -1.10);
+  \node[left=2pt] at (4.05, -0.45) {$x$};
+
+  % Right loop: switch and battery
+  \draw[thick] (3.62, 1.35) -- (5.15, 1.35) -- (5.15, 0.45);
+  \draw[thick] (5.15, 0.45) -- (5.42, 0.95);
+  \draw[thick] (5.15, 0.45) -- (5.15, -0.55);
+  % Battery (long thin top, short thick bottom)
+  \draw[thick] (4.88, -0.55) -- (5.42, -0.55);
+  \draw[ultra thick] (5.02, -0.70) -- (5.28, -0.70);
+  \draw[thick] (5.15, -0.70) -- (5.15, -1.35) -- (3.62, -1.35);
+\end{tikzpicture}

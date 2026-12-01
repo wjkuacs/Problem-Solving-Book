@@ -1,0 +1,20 @@
+\begin{tikzpicture}[scale=1.0]
+  % Bottom part of vertical wire
+  \draw[thick] (0, -1.8) -- (0, -0.82);
+
+  % Torus outer and inner ellipses
+  \draw[thick] (0,0) ellipse (1.65cm and 0.60cm);
+  \draw[thick] (0,0) ellipse (0.92cm and 0.28cm);
+  \draw[thick] (-1.65, 0) -- (-1.65, -0.45);
+  \draw[thick] (1.65, 0) -- (1.65, -0.45);
+  \draw[thick] (-1.65, -0.45) arc (180:360:1.65cm and 0.60cm);
+
+  % Top part of vertical wire with arrow I
+  \draw[->, >=Latex, thick] (0, -0.28) -- (0, 1.55) node[below right=1pt] {$I$};
+
+  % Dashed magnetization direction arrow on top face
+  \draw[->, >=Latex, dashed, thick] (0, 0.44) arc (90:-90:1.25cm and 0.44cm);
+
+  % Pointer line and Chinese label
+  \draw[thin] (0.95, 0.26) -- (1.65, 0.78) node[right=1pt] {\small 原磁化方向};
+\end{tikzpicture}

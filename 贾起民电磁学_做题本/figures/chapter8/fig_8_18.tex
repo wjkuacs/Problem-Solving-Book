@@ -1,0 +1,28 @@
+\begin{tikzpicture}[scale=1.0]
+  % Outer circuit
+  \draw[thick] (0, 0) -- (0, 2.1) -- (0.75, 2.1);
+  \node[resistor_box, thick] (R) at (1.15, 2.1) {};
+  \node[below=3pt] at (R.south) {$R$};
+  \draw[thick] (R.east) -- (2.55, 2.1);
+
+  % Box around r and L
+  \draw[thick] (2.25, 1.25) rectangle (4.95, 2.85);
+  \node at (3.60, 1.62) {\small 待测电感元件};
+
+  % r and L inside box
+  \node[resistor_box, thick, minimum width=7mm] (r) at (2.90, 2.1) {};
+  \node[above=3pt] at (r.north) {$r$};
+  \draw[thick] (r.east) -- (3.65, 2.1);
+
+  \foreach \x in {3.65, 3.95, 4.25} {
+    \draw[thick] (\x, 2.1) arc (180:0:0.15 and 0.16);
+  }
+  \node[above=4pt] at (4.10, 2.1) {$L$};
+  \draw[thick] (4.55, 2.1) -- (5.5, 2.1) -- (5.5, 0);
+
+  % Bottom wire with AC source
+  \draw[thick] (0, 0) -- (2.50, 0);
+  \draw[thick, fill=white] (2.75, 0) circle (0.25);
+  \node at (2.75, 0) {$\sim$};
+  \draw[thick] (3.00, 0) -- (5.5, 0);
+\end{tikzpicture}

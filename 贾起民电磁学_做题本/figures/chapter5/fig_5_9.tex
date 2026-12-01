@@ -1,0 +1,28 @@
+\begin{tikzpicture}[scale=1.0]
+  % Magnetic field out of page (dots)
+  \foreach \x in {0.3, 1.15, 2.25, 3.1, 4.75} {
+    \foreach \y in {-0.4, 0.4, 1.2, 2.0} {
+      \fill (\x, \y) circle (1.5pt);
+    }
+  }
+
+  % Two parallel horizontal rails
+  \draw[thick] (0, 2.35) -- (5.2, 2.35);
+  \draw[thick] (0, 0.0) -- (5.2, 0.0);
+
+  % Rod AB
+  \draw[line width=3.6pt] (1.75, -0.15) -- (1.75, 2.5);
+  \draw[line width=1.8pt, white] (1.75, -0.15) -- (1.75, 2.5);
+  \node[above] at (1.75, 2.52) {$A$};
+  \node[below] at (1.75, -0.18) {$B$};
+  \node[right=2pt, fill=white, inner sep=1pt] at (1.82, 1.15) {$O_1$};
+  \draw[vec] (1.68, 1.15) -- (1.0, 1.15) node[left, fill=white, inner sep=1pt] {$\bm{v}_1$};
+
+  % Rod CD
+  \draw[line width=3.6pt] (3.9, -0.15) -- (3.9, 2.5);
+  \draw[line width=1.8pt, white] (3.9, -0.15) -- (3.9, 2.5);
+  \node[above] at (3.9, 2.52) {$C$};
+  \node[below] at (3.9, -0.18) {$D$};
+  \node[right=2pt, fill=white, inner sep=1pt] at (3.97, 1.15) {$O_2$};
+  \draw[vec] (3.83, 1.15) -- (3.15, 1.15) node[left, fill=white, inner sep=1pt] {$\bm{v}_2$};
+\end{tikzpicture}

@@ -1,0 +1,29 @@
+\begin{tikzpicture}[scale=1.0]
+  % Dashed circular boundary
+  \draw[dashed, very thick] (0, 0) circle (2.0);
+
+  % Magnetic field crosses
+  \foreach \x/\y in {-0.65/1.3, 0.7/1.3, -1.45/0, -0.4/0, 0.55/0, 1.65/0, -0.65/-1.3, 0.7/-1.3} {
+    \node[font=\large] at (\x, \y) {$\times$};
+  }
+
+  % Square acge
+  \coordinate (a) at (0.05, -0.6);
+  \coordinate (c) at (0.05, 0.6);
+  \coordinate (e) at (1.35, 0.6);
+  \coordinate (g) at (1.35, -0.6);
+  \coordinate (b) at (0.05, 0.0);
+  \coordinate (d) at (0.70, 0.6);
+  \coordinate (f) at (1.35, 0.0);
+
+  \draw[thick] (a) -- (c) -- (e) -- (g) -- cycle;
+
+  % Dots and labels
+  \node[dot_node, label=left:$a$] at (a) {};
+  \node[dot_node, label={[fill=white, inner sep=1pt]left:$b$}] at (b) {};
+  \node[dot_node, label=left:$c$] at (c) {};
+  \node[dot_node, label=above:$d$] at (d) {};
+  \node[dot_node, label=above right:$e$] at (e) {};
+  \node[dot_node, label={[fill=white, inner sep=1pt]left:$f$}] at (f) {};
+  \node[dot_node, label=below right:$g$] at (g) {};
+\end{tikzpicture}

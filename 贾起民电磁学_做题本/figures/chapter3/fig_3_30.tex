@@ -1,0 +1,48 @@
+\begin{tikzpicture}[scale=1.0]
+  % Diamond vertices: L=(-2.1,0), R=(2.1,0), T=(0,1.05), B=(0,-1.05)
+  \coordinate (L) at (-2.1, 0);
+  \coordinate (R) at (2.1, 0);
+  \coordinate (T) at (0, 1.05);
+  \coordinate (B) at (0, -1.05);
+
+  % Top-left arm: variable resistor R1
+  \draw[thick] (L) -- (T);
+  \pgfmathsetmacro{\ang}{atan2(1.05, 2.1)}
+  \node[resistor_box, thick, minimum width=7mm, rotate=\ang] (res1) at ($(L)!0.5!(T)$) {};
+  \draw[->, >=Latex, thick] (-1.15, 0.15) -- (-0.95, 0.95);
+  \node[above left=2pt] at (-1.1, 0.58) {$R_1$};
+
+  % Top-right arm: resistor R2
+  \draw[thick] (T) -- (R);
+  \node[resistor_box, thick, minimum width=7mm, rotate=-\ang] at ($(T)!0.5!(R)$) {};
+  \node[above right=2pt] at (1.1, 0.58) {$R_2$};
+
+  % Bottom-left arm: capacitor C1
+  \draw[thick] (L) -- ($ (L)!0.46!(B) $);
+  \draw[thick] ($ (L)!0.54!(B) $) -- (B);
+  \coordinate (C1a) at ($ (L)!0.46!(B) $);
+  \coordinate (C1b) at ($ (L)!0.54!(B) $);
+  \draw[very thick] ($ (C1a) + ({90-\ang}:0.25) $) -- ($ (C1a) - ({90-\ang}:0.25) $);
+  \draw[very thick] ($ (C1b) + ({90-\ang}:0.25) $) -- ($ (C1b) - ({90-\ang}:0.25) $);
+  \node[below left=4pt] at ($(L)!0.5!(B)$) {$C_1$};
+
+  % Bottom-right arm: capacitor Cx
+  \draw[thick] (B) -- ($ (B)!0.46!(R) $);
+  \draw[thick] ($ (B)!0.54!(R) $) -- (R);
+  \coordinate (Cxa) at ($ (B)!0.46!(R) $);
+  \coordinate (Cxb) at ($ (B)!0.54!(R) $);
+  \draw[very thick] ($ (Cxa) + ({90+\ang}:0.25) $) -- ($ (Cxa) - ({90+\ang}:0.25) $);
+  \draw[very thick] ($ (Cxb) + ({90+\ang}:0.25) $) -- ($ (Cxb) - ({90+\ang}:0.25) $);
+  \node[below right=4pt] at ($(B)!0.5!(R)$) {$C_x$};
+
+  % Vertical diagonal with Galvanometer G
+  \draw[thick] (T) -- (B);
+  \draw[thick, fill=white] (0, 0) circle (0.30);
+  \node at (0, 0) {$\mathrm{G}$};
+
+  % Bottom outer rail with battery (long thin left, short thick right)
+  \draw[thick] (L) -- (-2.1, -2.1) -- (-0.09, -2.1);
+  \draw[thick] (0.09, -2.1) -- (2.1, -2.1) -- (R);
+  \draw[thick] (-0.09, -2.38) -- (-0.09, -1.82);
+  \draw[ultra thick] (0.09, -2.24) -- (0.09, -1.96);
+\end{tikzpicture}

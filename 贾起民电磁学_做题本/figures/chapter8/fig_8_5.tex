@@ -1,0 +1,49 @@
+\begin{tikzpicture}[scale=1.0]
+  % Left and right vertical leads
+  \draw[thick] (0, 0) -- (0, 2.2);
+  \draw[thick] (6.8, 0) -- (6.8, 1.5);
+
+  % Main horizontal line
+  \draw[thick] (0, 1.5) -- (0.65, 1.5);
+  \node[resistor_box, thick] (R) at (1.05, 1.5) {};
+  \node[below=2pt] at (R.south) {$R$};
+  \draw[thick] (R.east) -- (2.25, 1.5);
+
+  % L1
+  \foreach \x in {2.25, 2.55, 2.85} {
+    \draw[thick] (\x, 1.5) arc (180:0:0.15 and 0.16);
+  }
+  \node[below=2pt] at (2.70, 1.38) {$L_1$};
+  \draw[thick] (3.15, 1.5) -- (3.85, 1.5);
+
+  % C
+  \draw[very thick] (3.85, 1.28) -- (3.85, 1.72);
+  \draw[very thick] (4.00, 1.28) -- (4.00, 1.72);
+  \node[below=2pt] at (3.925, 1.28) {$C$};
+  \draw[thick] (4.00, 1.5) -- (4.70, 1.5);
+
+  % Ammeter A
+  \node[circle, draw, thick, inner sep=1.5pt, fill=white] (A) at (4.95, 1.5) {$\mathrm{A}$};
+  \draw[thick] (A.east) -- (5.65, 1.5);
+
+  % L2
+  \foreach \x in {5.65, 5.95, 6.25} {
+    \draw[thick] (\x, 1.5) arc (180:0:0.15 and 0.16);
+  }
+  \node[below=2pt] at (6.10, 1.38) {$L_2$};
+  \draw[thick] (6.55, 1.5) -- (7.0, 1.5);
+
+  % Voltmeters V1, V2, V3 above
+  \draw[thick] (0, 2.2) -- (1.85, 2.2) -- (1.85, 1.5);
+  \node[circle, draw, thick, inner sep=1pt, fill=white] at (1.05, 2.2) {$\mathrm{V}_1$};
+
+  \draw[thick] (1.85, 2.2) -- (3.45, 2.2) -- (3.45, 1.5);
+  \node[circle, draw, thick, inner sep=1pt, fill=white] at (2.70, 2.2) {$\mathrm{V}_2$};
+
+  \draw[thick] (3.45, 2.2) -- (4.45, 2.2) -- (4.45, 0.60) -- (0, 0.60);
+  \node[circle, draw, thick, inner sep=1pt, fill=white] at (3.95, 2.2) {$\mathrm{V}_3$};
+  \node[circle, draw, thick, inner sep=1pt, fill=white] at (2.25, 0.60) {$\mathrm{V}_4$};
+
+  % Voltage U at bottom
+  \draw[<->, >=Latex, thin] (0, 0.12) -- (6.8, 0.12) node[midway, fill=white, inner sep=2pt] {$U$};
+\end{tikzpicture}

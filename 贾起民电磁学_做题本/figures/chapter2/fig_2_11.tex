@@ -1,0 +1,26 @@
+\begin{tikzpicture}[scale=1.0]
+  % Outer hatched shell (between r=1.05 and r=1.60)
+  \fill[wall, even odd rule] (0,0) circle (1.60) (0,0) circle (1.05);
+  \draw[very thick] (0,0) circle (1.60);
+  \draw[very thick] (0,0) circle (1.05);
+
+  % Inner hatched sphere (r=0.52)
+  \fill[wall] (0,0) circle (0.52);
+  \draw[very thick] (0,0) circle (0.52);
+
+  % Label q inside inner sphere
+  \node[fill=white, inner sep=1pt] at (-0.15, 0.12) {$q$};
+
+  % Ground at bottom-left of outer shell
+  \coordinate (G) at (225:1.60);
+  \draw[thick] (G) -- (-1.45, -1.13) -- (-1.45, -1.45);
+  \draw[thick] (-1.70, -1.45) -- (-1.20, -1.45);
+  \draw[thick] (-1.62, -1.55) -- (-1.28, -1.55);
+  \draw[thick] (-1.53, -1.65) -- (-1.37, -1.65);
+
+  % Horizontal line from center to point charge Q at distance d
+  \draw[thick] (0, 0) -- (2.90, 0);
+  \node[dot_node] (Q) at (2.90, 0) {};
+  \node[above=2pt] at (Q) {$Q$};
+  \node[above=1pt] at (2.05, 0) {$d$};
+\end{tikzpicture}

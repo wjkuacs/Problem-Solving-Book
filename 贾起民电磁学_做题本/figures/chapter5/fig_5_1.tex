@@ -1,0 +1,20 @@
+\begin{tikzpicture}[scale=1.0]
+  \begin{scope}[rotate=30]
+    % Large square of side a (2.4)
+    \draw[very thick] (0, 0) -- (0, 2.4) -- (2.4, 2.4) -- (2.4, 0) -- cycle;
+    % Small square of side b (1.1) touching at (2.4, 0)
+    \draw[very thick] (2.4, 0) -- (3.5, 0) -- (3.5, -1.1) -- (2.4, -1.1) -- cycle;
+
+    % Dimension a
+    \draw[thin] (0, 2.55) -- (0, 2.95);
+    \draw[thin] (2.4, 2.55) -- (2.4, 2.95);
+    \draw[<->, >=Latex, thin] (0, 2.75) -- (2.4, 2.75)
+      node[midway, fill=white, inner sep=2pt] {$a$};
+
+    % Dimension b
+    \draw[thin] (3.65, 0) -- (4.05, 0);
+    \draw[thin] (3.65, -1.1) -- (4.05, -1.1);
+    \draw[<->, >=Latex, thin] (3.85, 0) -- (3.85, -1.1)
+      node[midway, fill=white, inner sep=2pt] {$b$};
+  \end{scope}
+\end{tikzpicture}

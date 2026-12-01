@@ -1,0 +1,23 @@
+\begin{tikzpicture}[scale=1.0]
+  % Rod along x-axis from 0 to 2.5
+  \draw[thick] (0, 0) rectangle (2.5, 0.16);
+  \node[above] at (0, 0.16) {$O$};
+
+  % x-axis extending from right end of rod
+  \draw[axis] (2.5, 0.08) -- (5.5, 0.08) node[below] {$x$};
+
+  % Point charge q at x = 4.4
+  \node[dot_node] (Q) at (4.4, 0.08) {};
+  \node[above=2pt] at (Q) {$q$};
+
+  % Extension lines
+  \draw[dashed_line] (0, 0) -- (0, -0.75);
+  \draw[dashed_line] (2.5, 0) -- (2.5, -0.75);
+  \draw[dashed_line] (4.4, 0.08) -- (4.4, -0.75);
+
+  % Dimensions
+  \draw[<->, >=Latex, thin] (0, -0.55) -- (2.5, -0.55)
+    node[midway, fill=white, inner sep=1.5pt] {$l$};
+  \draw[<->, >=Latex, thin] (2.5, -0.55) -- (4.4, -0.55)
+    node[midway, fill=white, inner sep=1.5pt] {$a$};
+\end{tikzpicture}

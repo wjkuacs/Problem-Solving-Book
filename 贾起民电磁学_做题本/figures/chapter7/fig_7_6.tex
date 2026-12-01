@@ -1,0 +1,22 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\ra{1.45}
+  \def\rb{2.10}
+  \coordinate (O) at (0,0);
+
+  % Hatched hemispherical shell
+  \fill[pattern=north west lines, pattern color=black!85] (0,\rb) arc (90:-90:\rb) -- (0,-\ra) arc (-90:90:\ra) -- cycle;
+  \draw[thick] (0,\rb) arc (90:-90:\rb) -- (0,-\ra) arc (-90:90:\ra) -- cycle;
+
+  % Origin and z-axis
+  \node[left=2pt] at (O) {$O$};
+  \draw[axis] (O) -- (3.6,0) node[below=2pt] {$z$};
+
+  % Radii a and b
+  \draw[->, >=Latex, semithick] (O) -- (48:\ra) node[midway, above left=-1pt] {$a$};
+  \draw[->, >=Latex, semithick] (O) -- (-45:\rb) node[pos=0.45, below left=-1pt] {$b$};
+
+  % Magnetization arrows M
+  \draw[->, >=Latex, thick] (0.35, 1.62) -- (1.15, 1.62);
+  \node[fill=white, inner sep=1.2pt] at (0.75, 1.85) {$\bm{M}$};
+  \draw[->, >=Latex, thick] (0.35, -1.62) -- (1.15, -1.62);
+\end{tikzpicture}

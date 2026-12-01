@@ -1,0 +1,11 @@
+\begin{circuitikz}[scale=0.95]
+  \draw[thick] (0, 1.8) to[C, l=$C_1$] (1.8, 1.8) to[C, l=$C_3$] (3.6, 1.8) -- (5.2, 1.8);
+  \draw[thick] (1.8, 1.8) to[C, l_=$C_2$] (1.8, 0);
+  \draw[thick] (3.6, 1.8) to[C, l_=$C_4$] (3.6, 0);
+  \draw[thick] (5.2, 1.8) to[C, l_=$C_5$] (5.2, 0);
+  \draw[thick] (0, 0) -- (5.2, 0);
+
+  % Input voltage U_0
+  \draw[<->, >=Latex, thin] (0.2, 0.05) -- (0.2, 1.75)
+    node[midway, fill=white, inner sep=1pt] {$U_0$};
+\end{circuitikz}

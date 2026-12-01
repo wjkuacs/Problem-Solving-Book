@@ -1,0 +1,24 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\dx{2.0}
+  \def\dy{1.15}
+
+  % Horizontal lines and resistors
+  \foreach \j in {0, 1, 2} {
+    \draw[thick] (0, \j*\dy) -- (2*\dx, \j*\dy);
+    \foreach \i in {0, 1} {
+      \node[resistor_box, thick] at ({(\i+0.5)*\dx}, \j*\dy) {};
+    }
+  }
+
+  % Vertical lines and resistors
+  \foreach \i in {0, 1, 2} {
+    \draw[thick] (\i*\dx, 0) -- (\i*\dx, 2*\dy);
+    \foreach \j in {0, 1} {
+      \node[resistor_box, thick, rotate=90, minimum width=6.5mm] at (\i*\dx, {(\j+0.5)*\dy}) {};
+    }
+  }
+
+  % Nodes A and B
+  \node[dot_node, label={below left:$A$}] at (0, 0) {};
+  \node[dot_node, label={above right:$B$}] at (2*\dx, 2*\dy) {};
+\end{tikzpicture}

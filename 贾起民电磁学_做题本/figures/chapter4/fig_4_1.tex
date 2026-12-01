@@ -1,0 +1,25 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\Ra{1.65}
+  \def\Rb{0.72}
+
+  % Center O
+  \coordinate (O) at (0, 0);
+  \node[left=1pt] at (O) {$O$};
+
+  % Outer semicircle (upper) with clockwise arrow
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.38 with {\arrow{Latex}}}]
+    (180:\Ra) arc (180:0:\Ra);
+  \node[above=2pt] at (110:\Ra) {$I$};
+
+  % Inner semicircle (lower) with clockwise arrow
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.58 with {\arrow{Latex}}}]
+    (0:\Rb) arc (0:-180:\Rb);
+
+  % Horizontal connecting segments
+  \draw[thick] (-\Ra, 0) -- (-\Rb, 0);
+  \draw[thick] (\Rb, 0) -- (\Ra, 0);
+
+  % Radius arrows R_1 and R_2
+  \draw[->, >=Latex, thick] (O) -- (52:\Ra) node[midway, above left=-2pt] {$R_1$};
+  \draw[->, >=Latex, thick] (O) -- (-62:\Rb) node[midway, above right=-2pt] {$R_2$};
+\end{tikzpicture}

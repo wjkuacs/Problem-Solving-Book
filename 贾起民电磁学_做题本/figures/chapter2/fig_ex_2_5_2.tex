@@ -1,0 +1,20 @@
+\begin{tikzpicture}[scale=1.0]
+  % Circle of radius 1.5
+  \draw[very thick] (0, 0) circle (1.5);
+
+  % Vertical dashed line and horizontal x-axis
+  \draw[dashed, thick] (0, -1.9) -- (0, 2.1);
+  \draw[axis] (0, 0) -- (2.3, 0) node[below] {$x$};
+  \node[below left=1pt] at (0, 0) {$O$};
+
+  % Angle theta = 55 deg
+  \draw[thin] (0.55, 0) arc (0:55:0.55);
+  \node at (28:0.78) {$\theta$};
+
+  % Thickened arc element dS around 55 deg
+  \draw[line width=2.4pt] (49:1.5) arc (49:61:1.5);
+  \node[right=2pt] at (50:1.62) {$\mathrm{d}S$};
+
+  % Radial vector dF
+  \draw[->, >=Latex, thick] (0, 0) -- (55:2.25) node[right=1pt] {$\mathrm{d}\bm{F}$};
+\end{tikzpicture}

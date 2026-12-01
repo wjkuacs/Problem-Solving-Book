@@ -1,0 +1,23 @@
+\begin{tikzpicture}[scale=1.0]
+  \coordinate (C1) at (-1.75, 0);
+  \coordinate (C2) at (1.75, 0);
+  \coordinate (P) at (0.65, -1.65);
+
+  % Lines forming triangle
+  \draw[thick] (C1) -- (C2) node[midway, above=2pt] {$2a$};
+  \draw[thick] (C1) -- (P) node[midway, below left=1pt] {$x_2$};
+  \draw[thick] (C2) -- (P) node[midway, below right=1pt] {$x_1$};
+
+  % Hatched wire cross-sections
+  \fill[white] (C1) circle (0.28);
+  \fill[ground] (C1) circle (0.28);
+  \draw[very thick] (C1) circle (0.28);
+  \node[above=4pt] at (-1.75, 0.28) {$I_1$};
+
+  \fill[white] (C2) circle (0.28);
+  \fill[ground] (C2) circle (0.28);
+  \draw[very thick] (C2) circle (0.28);
+  \node[above=4pt] at (1.75, 0.28) {$I_2$};
+
+  \node[below=2pt] at (P) {$P$};
+\end{tikzpicture}

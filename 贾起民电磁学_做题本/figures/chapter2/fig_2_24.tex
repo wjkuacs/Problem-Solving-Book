@@ -1,0 +1,29 @@
+\begin{tikzpicture}[scale=1.0]
+  % Outer hatched disk of radius Rc = 1.95
+  % Eccentric cavity centered at (0.85, -0.22) of radius Rb = 0.80
+  \coordinate (Oc) at (0, 0);
+  \coordinate (Ob) at (0.85, -0.22);
+
+  \fill[wall, even odd rule] (Oc) circle (1.95) (Ob) circle (0.80);
+  \draw[very thick] (Oc) circle (1.95);
+  \draw[very thick] (Ob) circle (0.80);
+
+  % Inner hatched disk inside cavity of radius Ra = 0.36
+  \fill[wall] (Ob) circle (0.36);
+  \draw[very thick] (Ob) circle (0.36);
+
+  % Center dot of outer disk
+  \node[dot_node] at (Oc) {};
+
+  % Radius Rc
+  \draw[thick] (Oc) -- (135:1.95);
+  \node[fill=white, inner sep=1pt] at (135:1.05) {$R_{\mathrm{c}}$};
+
+  % Radius Rb
+  \draw[thick] (Ob) -- ($(Ob)+(140:0.80)$);
+  \node[fill=white, inner sep=0.8pt] at ($(Ob)+(115:0.55)$) {$R_{\mathrm{b}}$};
+
+  % Radius Ra
+  \draw[thick] (Ob) -- ($(Ob)+(22:0.36)$);
+  \node[fill=white, inner sep=0.5pt] at ($(Ob)+(0,-0.20)$) {\small $R_{\mathrm{a}}$};
+\end{tikzpicture}

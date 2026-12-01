@@ -1,0 +1,38 @@
+\begin{tikzpicture}[scale=1.0]
+  % Left branch: Battery E
+  \draw[thick] (0, 0) -- (0, 1.05);
+  \draw[thick] (-0.25, 1.05) -- (0.25, 1.05);
+  \draw[ultra thick] (-0.13, 0.92) -- (0.13, 0.92);
+  \draw[thick] (0, 0.92) -- (0, 0);
+  \draw[thick] (0, 1.05) -- (0, 2.0);
+  \node[left=5pt] at (0, 1.0) {$\mathcal{E}$};
+
+  % Top branch: Switch S and R1
+  \draw[thick] (0, 2.0) -- (0.55, 2.0);
+  \draw[thick, fill=white] (0.55, 2.0) circle (1.8pt);
+  \draw[thick] (0.55, 2.0) ++(0, 0.05) -- (1.15, 2.22);
+  \draw[thick, fill=white] (1.15, 2.0) circle (1.8pt);
+  \node[above=5pt] at (0.85, 2.0) {$\mathrm{S}$};
+  \draw[thick] (1.15, 2.0) -- (2.1, 2.0);
+
+  % R1
+  \node[resistor_box, thick] (R1) at (2.5, 2.0) {};
+  \node[above=3pt] at (R1.north) {$R_1$};
+  \draw[thick] (R1.east) -- (4.6, 2.0);
+
+  % R2 branch
+  \draw[thick] (3.5, 2.0) -- (3.5, 1.4);
+  \node[resistor_box, thick, rotate=90] (R2) at (3.5, 1.0) {};
+  \node[right=4pt] at (3.65, 1.0) {$R_2$};
+  \draw[thick] (3.5, 0.6) -- (3.5, 0);
+
+  % Capacitor C branch
+  \draw[thick] (4.6, 2.0) -- (4.6, 1.08);
+  \draw[very thick] (4.35, 1.08) -- (4.85, 1.08);
+  \draw[very thick] (4.35, 0.92) -- (4.85, 0.92);
+  \draw[thick] (4.6, 0.92) -- (4.6, 0);
+  \node[right=5pt] at (4.8, 1.0) {$C$};
+
+  % Bottom wire
+  \draw[thick] (0, 0) -- (4.6, 0);
+\end{tikzpicture}

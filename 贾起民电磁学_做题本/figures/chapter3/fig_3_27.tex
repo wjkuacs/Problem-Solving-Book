@@ -1,0 +1,33 @@
+\begin{tikzpicture}[scale=1.0]
+  % Parallel block from x=0.6 to x=3.2, y=0.55 and y=-0.45
+  \draw[thick] (0.6, -0.45) -- (0.6, 0.55);
+  \draw[thick] (3.2, -0.45) -- (3.2, 0.55);
+
+  % Top branch of parallel block: E1, r1 + R1
+  \draw[thick] (0.6, 0.55) -- (1.15, 0.55);
+  \draw[thick] (1.31, 0.55) -- (3.2, 0.55);
+  \draw[thick] (1.15, 0.55 - 0.26) -- (1.15, 0.55 + 0.26);
+  \draw[ultra thick] (1.31, 0.55 - 0.13) -- (1.31, 0.55 + 0.13);
+  \node[below=5pt] at (1.23, 0.42) {$\mathcal{E}_1, r_1$};
+  \node[resistor_box, thick, minimum width=6.5mm] at (2.25, 0.55) {};
+  \node[above=4pt] at (2.25, 0.55) {$R_1$};
+
+  % Bottom branch of parallel block: E2, r2
+  \draw[thick] (0.6, -0.45) -- (1.82, -0.45);
+  \draw[thick] (1.98, -0.45) -- (3.2, -0.45);
+  \draw[thick] (1.82, -0.45 - 0.26) -- (1.82, -0.45 + 0.26);
+  \draw[ultra thick] (1.98, -0.45 - 0.13) -- (1.98, -0.45 + 0.13);
+  \node[above=5pt] at (2.15, -0.32) {$\mathcal{E}_2, r_2$};
+
+  % Right extension from parallel block: E3, r3
+  \draw[thick] (3.2, 0.05) -- (3.85, 0.05);
+  \draw[thick] (4.01, 0.05) -- (4.65, 0.05);
+  \draw[thick] (3.85, 0.05 - 0.26) -- (3.85, 0.05 + 0.26);
+  \draw[ultra thick] (4.01, 0.05 - 0.13) -- (4.01, 0.05 + 0.13);
+  \node[below=5pt] at (3.93, -0.08) {$\mathcal{E}_3, r_3$};
+
+  % Outer loop down to R2
+  \draw[thick] (0.6, 0.05) -- (0, 0.05) -- (0, -1.45) -- (4.65, -1.45) -- (4.65, 0.05);
+  \node[resistor_box, thick, minimum width=7mm] at (2.325, -1.45) {};
+  \node[above=4pt] at (2.325, -1.45) {$R_2$};
+\end{tikzpicture}
