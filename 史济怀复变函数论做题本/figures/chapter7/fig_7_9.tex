@@ -1,0 +1,32 @@
+\begin{tikzpicture}[scale=0.9]
+  % (a) Strip -pi < Im z < pi
+  \begin{scope}
+    \draw[axis] (-1.5,0) -- (1.6,0);
+    \draw[axis] (0,-1.6) -- (0,1.6);
+    \draw[thick] (-1.4,0.8) -- (1.4,0.8);
+    \draw[thick] (-1.4,-0.8) -- (1.4,-0.8);
+    \draw[dashed] (-1.4,0) -- (1.4,0);
+    \node[above right] at (0,0.8) {$\pi\mathrm{i}$};
+    \node[below right] at (0,-0.8) {$-\pi\mathrm{i}$};
+    \node[below right] at (0,0) {$O$};
+    \node at (0,-2.0) {(a)};
+  \end{scope}
+  % (b) Domain G
+  \begin{scope}[xshift=5.5cm]
+    \draw[axis] (-1.5,0) -- (1.6,0);
+    \draw[axis] (0,-1.6) -- (0,1.6);
+    \draw[thick] (-1.4,0.7) -- (0,0.7) -- (1.2,1.5);
+    \draw[thick] (-1.4,-0.7) -- (0,-0.7) -- (1.2,-1.5);
+    \draw[dashed] (0,0.7) -- (1.4,0.7);
+    \draw[dashed] (0,-0.7) -- (1.4,-0.7);
+    \draw[dashed] (-1.4,0) -- (1.4,0);
+    \draw (0.45,0.7) arc (0:33.7:0.45);
+    \node[above right] at (0.42,0.68) {$\beta\pi$};
+    \draw (0.45,-0.7) arc (0:-33.7:0.45);
+    \node[below right] at (0.42,-0.68) {$\beta\pi$};
+    \node[above left] at (0,0.7) {$h\mathrm{i}$};
+    \node[below left] at (0,-0.7) {$-h\mathrm{i}$};
+    \node[below right] at (0,0) {$O$};
+    \node at (0,-2.0) {(b)};
+  \end{scope}
+\end{tikzpicture}

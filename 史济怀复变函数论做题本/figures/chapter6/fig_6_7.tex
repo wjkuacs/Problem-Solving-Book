@@ -1,0 +1,8 @@
+\begin{tikzpicture}[scale=0.9]
+  \fill[pattern=north east lines, pattern color=gray!35] (-3.2,-0.6) rectangle (3.2,2.0);
+  \foreach \x/\lbl in {-2.2/{-2\pi}, -1.1/{-\pi}, 0/{O}, 1.1/{\pi}, 2.2/{2\pi}} {
+    \draw[thick] (\x,0) -- (\x,1.8);
+    \fill (\x,0) circle (1pt) node[below, fill=white, inner sep=1pt] {$\lbl$};
+  }
+  \node[fill=white, inner sep=1pt] at (-0.55,1.0) {$D$};
+\end{tikzpicture}

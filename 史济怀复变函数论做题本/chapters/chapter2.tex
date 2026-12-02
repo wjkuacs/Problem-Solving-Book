@@ -1,0 +1,583 @@
+\bookchapter{2}{全纯函数}
+
+\booksection{正文例题}
+
+\begin{problem}{例 2.1.3}{2.1 复变函数的导数}
+函数 $f(z)=\bar{z}$ 在 $\mathbb{C}$ 中处处不可微.
+\end{problem}
+
+\begin{problem}{例 2.2.5}{2.2 Cauchy-Riemann方程}
+研究函数 $f(z)=z^{n}, n$ 是自然数.
+\end{problem}
+
+\begin{problem}{例 2.2.6}{2.2 Cauchy-Riemann方程}
+研究函数 $f(z)=\mathrm{e}^{-|z|^{2}}$.
+\end{problem}
+
+\begin{problem}{例 2.4.5}{2.4 初等全纯函数}
+求以保角变换, 把除去线段  $\{z = a + iy : 0 < y < h\}$  的上半平面变为上半平面.
+\end{problem}
+
+\begin{problem}{例 2.4.6}{2.4 初等全纯函数}
+求一保角变换，把除去割线 $\{z = x + i : -\infty < x < -1\}$ 后的带状域 $\{z : 0 < \operatorname{Im} z < 2\}$ 变为上半平面.
+\end{problem}
+
+\begin{problem}{例 2.4.8}{2.4 初等全纯函数}
+在怎样的域中, $w = \sqrt{z^2 - 1}$ 能分出单值的全纯分支?
+\end{problem}
+
+\begin{problem}{例 2.4.9}{2.4 初等全纯函数}
+设 $f(z) = \sqrt{z^{-1}(1-z)^3}(z+1)^{-1}$. 试确定 $f$ 在 $[0,1]$ 的上岸取正值的单值全纯分支 $f_0$，并计算 $f_0(-i)$.
+\end{problem}
+
+\begin{problem}{例 2.5.11}{2.5 分式线性变换}
+求一分式线性变换, 把月牙形域 $D = \{z : |z| > 1, |z - 1| < 2\}$ 变为带状域 $G = \{w : 0 < \operatorname{Re} w < 1\}$ (见图 2.12).
+\begin{center}\input{figures/chapter2/fig_2_12.tex}\\[2pt]{\small 图 2.12}\end{center}
+\end{problem}
+
+\begin{problem}{例 2.5.15}{2.5 分式线性变换}
+求一分式线性变换，把上半平面变为单位圆的内部，但要求把上半平面中给定的点 $a$ 变为圆心.
+\end{problem}
+
+\begin{problem}{例 2.5.16}{2.5 分式线性变换}
+求一分式线性变换, 把单位圆的内部变成单位圆的内部, 而且把圆内指定的点 $a$ 变为圆心.
+\end{problem}
+
+\begin{problem}{例 2.5.17}{2.5 分式线性变换}
+求一分式线性变换, 把偏心圆环  $\{z : |z - 3| > 9, |z - 8| < 16\}$  变为同心圆环  $\left\{w : \frac{2}{3} < |w| < 1\right\}$  (图 2.14).
+
+(a) 
+
+(b)
+\begin{center}\input{figures/chapter2/fig_2_14.tex}\\[2pt]{\small 图 2.14}\end{center}
+\end{problem}
+
+\booksection{课后习题}
+
+\begin{problem}{习题 2.1.1}{2.1 复变函数的导数}
+研究下列函数的可微性：
+
+(1) $f(z) = |z|$; (2) $f(z) = |z|^2$;
+
+(3) $f(z) = \operatorname{Re} z$; (4) $f(z) = \arg z$;
+
+(5) $f(z)$ 为常数.
+\end{problem}
+
+\begin{problem}{习题 2.1.2}{2.1 复变函数的导数}
+设 $f$ 和 $g$ 都在 $z_0$ 处可微，且 $f(z_0) = g(z_0) = 0, g'(z_0) \neq 0$. 证明：
+
+\[
+\lim _ {z \rightarrow z _ {0}} \frac {f (z)}{g (z)} = \frac {f ^ {\prime} (z _ {0})}{g ^ {\prime} (z _ {0})}.
+\]
+\end{problem}
+
+\begin{problem}{习题 2.1.3}{2.1 复变函数的导数}
+设 $f$ 和 $g$ 分别是域 $D$ 和域 $G$ 上的全纯函数，如果 $f(D) \subset G$，那么 $g \circ f$ 也是 $D$ 上的全纯函数，而且
+
+\[
+\bigl (g \circ f \bigr) ^ {\prime} (z) = g ^ {\prime} \bigl (f (z) \bigr) f ^ {\prime} (z).
+\]
+\end{problem}
+
+\begin{problem}{习题 2.1.4}{2.1 复变函数的导数}
+设域 $G$ 和域 $D$ 关于实轴对称. 证明: 如果 $f(z)$ 是 $D$ 上的全纯函数, 那么 $\overline{f(\overline{z})}$ 是 $G$ 上的全纯函数.
+\end{problem}
+
+\begin{problem}{习题 2.2.1}{2.2 Cauchy-Riemann方程}
+设 $D$ 是 $\mathbb{C}$ 中的域，$f \in H(D)$。如果对每一个 $z \in D$，都有 $f'(z) = 0$，证明 $f$ 是一常数。
+\end{problem}
+
+\begin{problem}{习题 2.2.2}{2.2 Cauchy-Riemann方程}
+设 $f \in H(D)$，并且满足下列条件之一：
+
+(1) $\operatorname{Re} f(z)$ 是常数；
+
+(2) $\operatorname{Im} f(z)$ 是常数；
+
+(3) $|f(z)|$ 是常数；
+
+(4) $\arg f(z)$ 是常数；
+
+(5) $\operatorname{Re} f(z) = (\operatorname{Im} f(z))^2, z \in D$,
+
+那么 $f$ 是一常数.
+\end{problem}
+
+\begin{problem}{习题 2.2.3}{2.2 Cauchy-Riemann方程}
+设 $z = x + iy$，证明 $f(z) = \sqrt{xy}$ 在 $z = 0$ 处满足 Cauchy-Riemann 方程，但 $f$ 在 $z = 0$ 处不可微.
+\end{problem}
+
+\begin{problem}{习题 2.2.4}{2.2 Cauchy-Riemann方程}
+设 $z = r(\cos \theta + \mathrm{i}\sin \theta)$, $f(z) = u(r, \theta) + \mathrm{i}v(r, \theta)$, 证明 Cauchy-Riemann 方程为
+
+\[
+\left\{ \begin{array}{l} \frac {\partial u}{\partial r} = \frac {1}{r} \frac {\partial v}{\partial \theta}, \\ \frac {\partial v}{\partial r} = - \frac {1}{r} \frac {\partial u}{\partial \theta}. \end{array} \right.
+\]
+\end{problem}
+
+\begin{problem}{习题 2.2.5}{2.2 Cauchy-Riemann方程}
+设 $z = r(\cos \theta + i\sin \theta)$. 证明：
+
+\[
+\begin{array}{l} \frac {\partial f}{\partial z} = \frac {1}{2} \mathrm{e} ^ {\mathrm{i} \theta} \left(\frac {\partial f}{\partial r} + \frac {\mathrm{i}}{r} \frac {\partial f}{\partial z}\right), \\ \frac {\partial f}{\partial z} = \frac {1}{2} \mathrm{e} ^ {- \mathrm{i} \theta} \left(\frac {\partial f}{\partial r} - \frac {\mathrm{i}}{r} \frac {\partial f}{\partial \theta}\right). \end{array}
+\]
+\end{problem}
+
+\begin{problem}{习题 2.2.6}{2.2 Cauchy-Riemann方程}
+设 $s$ 和 $n$ 是两个平面向量，将 $s$ 按逆时针方向旋转 $\frac{\pi}{2}$ 后即为 $n$. 如果 $f = u + iv$ 是全纯函数，证明
+
+\[
+\left\{ \begin{array}{l} \frac {\partial u}{\partial s} \doteq \frac {\partial v}{\partial n}, \\ \frac {\partial u}{\partial n} = - \frac {\partial v}{\partial s}. \end{array} \right.
+\]
+\end{problem}
+
+\begin{problem}{习题 2.2.7}{2.2 Cauchy-Riemann方程}
+设 $D$ 是 $\mathbb{C}$ 中的域，$z \in C^{2}(D)$. 证明：对每个 $z \in D$，有
+
+\[
+\frac {\partial^ {2} f}{\partial z \partial \overline {{{z}}}} (z) = \frac {\partial^ {2} f}{\partial \overline {{{z}}} \partial z} (z).
+\]
+\end{problem}
+
+\begin{problem}{习题 2.2.8}{2.2 Cauchy-Riemann方程}
+设 $D$ 是 $\mathbb{C}$ 中的域，$f \in H(D)$，$f$ 在 $D$ 中不取零值。证明：对任意 $p > 0$，有
+
+\[
+\left(\frac {\partial^ {2}}{\partial x ^ {2}} + \frac {\partial^ {2}}{\partial y ^ {2}}\right) | f (z) | ^ {p} = p ^ {2} | f (z) | ^ {p - 2} | f ^ {\prime} (z) | ^ {2}.
+\]
+\end{problem}
+
+\begin{problem}{习题 2.2.9}{2.2 Cauchy-Riemann方程}
+设 $D$ 是 $\mathbb{C}$ 中的域，$f = u + \mathrm{i}v \in C^{1}(D)$. 证明：
+
+\[
+\left| \begin{array}{c c} \frac {\partial u}{\partial x} & \frac {\partial u}{\partial y} \\ \frac {\partial v}{\partial x} & \frac {\partial v}{\partial y} \end{array} \right| = \left| \frac {\partial f}{\partial z} \right| ^ {2} - \left| \frac {\partial f}{\partial \bar {z}} \right| ^ {2}.
+\]
+
+特别地，当 $f \in H(D)$ 时，有
+
+\[
+\left| \begin{array}{c c} \frac {\partial u}{\partial x} & \frac {\partial u}{\partial y} \\ \frac {\partial v}{\partial x} & \frac {\partial v}{\partial y} \end{array} \right| = | f ^ {\prime} | ^ {2}.
+\]
+
+给出上面等式的几何意义.
+\end{problem}
+
+\begin{problem}{习题 2.2.10}{2.2 Cauchy-Riemann方程}
+设 $D$ 是域, $n$ 是自然数. 证明: $f \in C^n(D)$ 当且仅当 $\frac{\partial^n f}{\partial z^k \partial \overline{z}^{n-k}}$ 在 $D$ 上连续, $0 \leqslant k \leqslant n$.
+\end{problem}
+
+\begin{problem}{习题 2.2.11}{2.2 Cauchy-Riemann方程}
+设 $D$ 是域, $f: D \to \mathbb{C} \setminus (-\infty, 0]$ 是非常数的全纯函数, 则 $\log |f(z)|$ 和 $\arg f(z)$ 是 $D$ 上的调和函数, 而 $|f(z)|$ 不是 $D$ 上的调和函数.
+\end{problem}
+
+\begin{problem}{习题 2.2.12}{2.2 Cauchy-Riemann方程}
+设 $D, G$ 是域, $\varphi : D \to G$ 是全纯函数. 证明: 若 $u$ 是 $G$ 上的调和函数. 则 $u \circ f$ 是 $D$ 上的调和函数.
+\end{problem}
+
+\begin{problem}{习题 2.2.13}{2.2 Cauchy-Riemann方程}
+设 $u$ 是域 $D$ 上的调和函数, $\varphi$ 是 $u(D)$ 上的实函数. 证明: $\varphi \circ u$ 是 $D$ 上的调和函数当且仅当 $\varphi$ 是线性函数.
+\end{problem}
+
+\begin{problem}{习题 2.2.14}{2.2 Cauchy-Riemann方程}
+设 $D, G$ 是域，$U \in C^{2}(G), \varphi \in H(D)$，并且 $\varphi(D) \subset G$. 证明 $\Delta(u \circ \varphi) = \Delta u |\varphi'|^{2}$.
+\end{problem}
+
+\begin{problem}{习题 2.2.15}{2.2 Cauchy-Riemann方程}
+举例说明：存在 $B(0,1)\setminus\{0\}$ 上的调和函数，它不是 $B(0,1)\setminus\{0\}$ 上全纯函数的实部。
+\end{problem}
+
+\begin{problem}{习题 2.2.16}{2.2 Cauchy-Riemann方程}
+设 $f = u + \mathrm{i}v, z_0 = x_0 + \mathrm{i}y_0$. 证明：
+
+(1) 如果极限 $\lim_{z\to z_0}\operatorname{Re}\frac{f(z)-f(z_0)}{z-z_0}$ 存在，那么 $\frac{\partial u}{\partial x}(x_0,y_0)$ 和 $\frac{\partial v}{\partial y}(x_0,y_0)$ 存在，并且相等；
+
+(2) 如果极限 $\lim_{z\to z_0}\operatorname{Im}\frac{f(z)-f(z_0)}{z-z_0}$ 存在，那么 $\frac{\partial u}{\partial y}(x_0,y_0)$ 和 $\frac{\partial v}{\partial x}(x_0,y_0)$ 存在，而且
+
+\[
+\frac {\partial u}{\partial y} (x _ {0}, y _ {0}) = - \frac {\partial v}{\partial x} (x _ {0}, y _ {0}).
+\]
+\end{problem}
+
+\begin{problem}{习题 2.2.17}{2.2 Cauchy-Riemann方程}
+证明：若 $f(z)$ 在 $z_{0}$ 处实可微，并且 $\lim_{z\to z_{0}}\left|\frac{f(z)-f(z_{0})}{z-z_{0}}\right|$ 存在，则 $f(z)$ 和 $\overline{f(z)}$ 必有一个在 $z_{0}$ 处可微.
+\end{problem}
+
+\begin{problem}{习题 2.2.18}{2.2 Cauchy-Riemann方程}
+证明：若 $u(x, y)$ 是 $x, y$ 的调和多项式，则
+
+\[
+f (z) = 2 u \left(\frac {z}{2}, \frac {z}{2 i}\right) - u (0, 0)
+\]
+
+是 $\mathbb{C}$ 上的全纯函数，并且对任意 $z = x + iy \in \mathbb{C}, \operatorname{Re} f(z) = u(x, y)$.
+\end{problem}
+
+\begin{problem}{习题 2.3.1}{2.3 导数的几何意义}
+求映射 $w = \frac{z - i}{z + i}$ 在 $z_{1} = -1$ 和 $z_{2} = i$ 处的转动角和伸缩率.
+\end{problem}
+
+\begin{problem}{习题 2.3.2}{2.3 导数的几何意义}
+设 $f$ 是域 $D$ 上的全纯函数，且 $f'(z)$ 在 $D$ 上不取零值。试证：
+
+(1) 对每一个 $u_0 + \mathrm{i}v_0 \in f(D)$，曲线 $\operatorname{Re} f(z) = u_0$ 和曲线 $\operatorname{Im} f(z) = v_0$ 正交；
+
+(2) 对每一个 $r_0 \mathrm{e}^{\mathrm{i}\theta_0} \in f(D) \backslash \{0\}, -\pi < \theta_0 \leqslant \pi$，曲线 $|f(z)| = r_0$ 与曲线 $\arg f(z) = \theta_0$ 正交.
+\end{problem}
+
+\begin{problem}{习题 2.3.3}{2.3 导数的几何意义}
+设 $f$ 在 $B(0,1) \cup \{1\}$ 上全纯，并且
+
+\[
+f (B (0, 1)) \subset B (0, 1), f (1) = 1,
+\]
+
+证明 $f'(1) \geqslant 0$.
+
+（提示：在 $f'(1) \neq 0$ 的情形下，证明 $\arg f'(1) = 0$.）
+\end{problem}
+
+\begin{problem}{习题 2.3.4}{2.3 导数的几何意义}
+设 $f \in H(B(0,1))$，如果存在 $z_0 \in B(0,1) \setminus \{0\}$，使得 $f(z_0) \neq 0, f'(z_0) \neq 0$，且 $|f(z_0)| = \max_{|z| \leqslant |z_0|} |f(z)|$，那么
+
+\[
+\frac {z _ {0} f ^ {\prime} (z _ {0})}{f (z _ {0})} > 0.
+\]
+\end{problem}
+
+\begin{problem}{习题 2.4.1}{2.4 初等全纯函数}
+验证 $\overline{\mathrm{e}^z} = \mathrm{e}^{\overline{z}}$.
+\end{problem}
+
+\begin{problem}{习题 2.4.2}{2.4 初等全纯函数}
+求 $|\mathrm{e}^{z^2}|$ 和 $\arg \mathrm{e}^{z^2}$.
+\end{problem}
+
+\begin{problem}{习题 2.4.3}{2.4 初等全纯函数}
+证明：若 $\overrightarrow{e_1} = 1$，则必有 $z = 2k\pi i, k = 0, \pm 1, \cdots$.
+\end{problem}
+
+\begin{problem}{习题 2.4.4}{2.4 初等全纯函数}
+设 $f$ 是整函数，$f(0) = 1$. 证明：
+
+(1) 若 $f'(z) \equiv f(z)$ 对每个 $z \in \mathbb{C}$ 成立，则 $f(z) \equiv e^z$；
+
+(2) 若对每个 $z, w \in \mathbb{C}$, 有 $f(z + w) = f(z)f(w)$, 且 $f'(0) = 1$, 则 $f(z) \equiv \mathrm{e}^z$.
+\end{problem}
+
+\begin{problem}{习题 2.4.5}{2.4 初等全纯函数}
+试证：
+
+(1) $\overline{\operatorname{Log} z} = \operatorname{Log} \bar{z}, \forall z \in \mathbb{C} \setminus \{0\}$;
+
+(2) $\overline{\log z} = \log \bar{z}, \forall z \in \mathbb{C} \setminus (-\infty, 0]$.
+\end{problem}
+
+\begin{problem}{习题 2.4.6}{2.4 初等全纯函数}
+求 $\operatorname{Re}(\log z^2)$ 和 $\operatorname{Im}(\log z^2), z \in \mathbb{C} \setminus \{0\}$.
+\end{problem}
+
+\begin{problem}{习题 2.4.7}{2.4 初等全纯函数}
+设 $f$ 在 $\mathbb{C} \backslash (-\infty, 0]$ 中全纯，$f(1) = 0$。证明：
+
+(1) 若 $f'(z) = \mathrm{e}^{-f(z)}, z \in \mathbb{C} \setminus (-\infty, 0]$, 则 $f(z) \equiv \log z$;
+
+(2) 若 $f(zw) = f(z) + f(w), z \in \mathbb{C} \setminus (-\infty, 0], w \in (0, \infty)$, 且 $f'(1) = 1$, 则 $f(z) \equiv \log z$.
+\end{problem}
+
+\begin{problem}{习题 2.4.8}{2.4 初等全纯函数}
+证明：$f(z)=z^{2}+2z+3$ 在 $B(0,1)$ 中单叶.
+\end{problem}
+
+\begin{problem}{习题 2.4.9}{2.4 初等全纯函数}
+若 $\frac{p}{q} (q > 0)$ 是有理数，证明：$z^{\frac{p}{q}} = (\sqrt[q]{z})^p$.
+\end{problem}
+
+\begin{problem}{习题 2.4.10}{2.4 初等全纯函数}
+验证 $\overline{z^{\mu}} = \bar{z}^{\mu}$.
+\end{problem}
+
+\begin{problem}{习题 2.4.11}{2.4 初等全纯函数}
+验证 $z^{2\mu}, (z^{\mu})^{2}$ 和 $(z^{2})^{\mu}$ 是否相等，并说明理由.
+\end{problem}
+
+\begin{problem}{习题 2.4.12}{2.4 初等全纯函数}
+设 $f$ 在 $\mathbb{C}(-\infty, 0]$ 上全切，$f(1) = 1, \mu > 0$。证明：
+
+(1) 若 $f'(z) = \mu \frac{f(z)}{z}, z \in \mathbb{C} \setminus (-\infty, 0]$, 则
+
+\[
+f (z) \equiv | z | ^ {\mu} \mathrm{e} ^ {\mathrm{i} \mu \arg z};
+\]
+
+(2) 若 $f(zw) = f(z) + f(w), z \in \mathbb{C} \setminus (-\infty, 0], w \in (0, \infty)$，且 $f'(1) = \mu$，则
+
+\[
+f (z) \equiv | z | ^ {\mu} \mathrm{e} ^ {\mathrm{i} \mu \arg z}.
+\]
+\end{problem}
+
+\begin{problem}{习题 2.4.13}{2.4 初等全纯函数}
+验证 $\overline{\sin z} = \sin \bar{z}, \overline{\cos z} = \cos \bar{z}$.
+\end{problem}
+
+\begin{problem}{习题 2.4.14}{2.4 初等全纯函数}
+证明：
+
+(1) $\cos (z + w) = \cos z\cos w - \sin z\sin w;$
+
+(2) $\sin (z + w) = \sin z\cos w + \cos z\sin w.$
+\end{problem}
+
+\begin{problem}{习题 2.4.15}{2.4 初等全纯函数}
+称 $\varphi(z) = \frac{1}{2}\left(z + \frac{1}{z}\right)$ 为 Rokovsky 函数. 证明下面四个域都是 $\varphi$ 的单叶性域：
+
+(1) 上半平面 $\{z \in \mathbb{C} : \operatorname{Im} z > 0\}$;
+
+(2) 下半平面 $\{z \in \mathbb{C} : \operatorname{Im} z < 0\}$;
+
+(3) 无心单位圆盘 $\{z \in \mathbb{C} : 0 < |z| < 1\}$;
+
+(4) 单位圆盘的外部 $\{z \in \mathbb{C} : |z| > 1\}$.
+\end{problem}
+
+\begin{problem}{习题 2.4.16}{2.4 初等全纯函数}
+求上题中的四个域在映射 $\varphi(z) = \frac{1}{2}\left(z + \frac{1}{z}\right)$ 下的像.
+\end{problem}
+
+\begin{problem}{习题 2.4.17}{2.4 初等全纯函数}
+证明下面三个域都是 $\cos z$ 和 $\sin z$ 的单叶性域：
+
+(1) 条形域 $\{z \in \mathbb{C} : \theta_0 < \operatorname{Re} z < \theta_0 + \pi\}$;
+
+(2) . 半条形域 $\{z \in \mathbb{C} : \theta_0 < \Re z < \theta_0 + 2\pi, \operatorname{Im} z > 0\}$;
+
+(3) . 半条形域 $\{z \in \mathbb{C} : \theta_0 < \Re z < \theta_0 + 2\pi, \operatorname{Im} z < 0\}$.
+\end{problem}
+
+\begin{problem}{习题 2.4.18}{2.4 初等全纯函数}
+证明： $w=\cos z$  将半条形域
+
+\[
+\{z \in \mathbb {C}: 0 <  \operatorname{Re} z <  2 \pi , \operatorname{Im} z > 0 \}
+\]
+
+一一地映为 $\mathbb{C}\backslash[-1,\infty)$.
+\end{problem}
+
+\begin{problem}{习题 2.4.19}{2.4 初等全纯函数}
+证明： $w=\sin z$  将半条形域
+
+\[
+\left\{z \in \mathbb {C}: - \frac {\pi}{2} <  \operatorname{Re} z <  \frac {\pi}{2}, \operatorname{In} z > 0 \right\}
+\]
+
+一一地映为上半平面.
+\end{problem}
+
+\begin{problem}{习题 2.4.20}{2.4 初等全纯函数}
+证明 $B(0,1)$ 求 $f(z)=\frac{z}{(1-z)^2}$ 的正正性域，并求出 $f(B(0,1))$.
+\end{problem}
+
+\begin{problem}{习题 2.4.21}{2.4 初等全纯函数}
+当 $z$ 按逆时针方向沿圆周 $\{z \in \mathbb{C}: |z| = 2\}$ 旋转一圈后，计算下列函数幅角的增量：
+
+(1) $(z = 1)^{\frac{1}{2}}$;
+
+(2) $(1 + z^4)^{\frac{1}{3}}$;
+
+(3) $(z^{2} + 2z - 3)^{\frac{1}{4}}$;
+
+(4) $\left(\frac{z - 1}{z + 1}\right)^{\frac{1}{2}}$;
+
+(5) $\left(\frac{z^2 - 1}{z^2 + 5}\right)^{\frac{1}{7}}$.
+\end{problem}
+
+\begin{problem}{习题 2.4.22}{2.4 初等全纯函数}
+设 $f(z) = \frac{z^{p - 1}}{(1 - z)^p}, 0 < p < 1$. 证明：$f$ 能在域 $D = \mathbb{C} \backslash [0,1]$ 上选出单值的全纯分支.
+\end{problem}
+
+\begin{problem}{习题 2.4.23}{2.4 初等全纯函数}
+证明： $f(z)=\log\left(\frac{z^{2}-1}{z}\right)$  能在域
+
+\[
+D = \mathbb {C} \backslash ((- \infty , - 1 ] \cup [ 0, 1 ])
+\]
+
+上选出单值的全纯分支.
+\end{problem}
+
+\begin{problem}{习题 2.4.24}{2.4 初等全纯函数}
+设单叶全纯映射 $f$ 将域 $D$ 一一地映为 $G$, 证明: $G$ 的面积为
+
+\[
+\iint_ {D} | f ^ {\prime} (z) | ^ {2} \mathrm{d} x \mathrm{d} y.
+\]
+\end{problem}
+
+\begin{problem}{习题 2.4.25}{2.4 初等全纯函数}
+设 $f$ 是域 $D$ 上的单叶全纯映射，$z = \gamma(t) (\alpha \leqslant t \leqslant \beta)$ 是 $D$ 中的光滑曲线。证明：$w = f(\gamma(t))$ 的长度为
+
+\[
+\int_ {\alpha} ^ {\beta} \left| f ^ {\prime} (\gamma (t)) \right| | \gamma^ {\prime} (t) | \mathrm{d} t.
+\]
+\end{problem}
+
+\begin{problem}{习题 2.4.26}{2.4 初等全纯函数}
+设 $D$ 是 $z$ 平面上去掉线段 $[-1, i], [1, i]$ 和射线 $z = it (1 \leqslant t < \infty)$ 后所得的域，证明函数 $\log(1 - z^2)$ 能在 $D$ 上分出单值全纯分支。设 $f$ 是满足 $f(0) = 0$ 的那个分支，试计算 $f(2)$ 的值。
+\end{problem}
+
+\begin{problem}{习题 2.4.27}{2.4 初等全纯函数}
+证明函数 $\sqrt[4]{(1 - z)^3(1 + z)}$ 能在 $\mathbb{C} \backslash [-1, 1]$ 上选出一个单值全纯分支 $f$, 满足 $f(\mathrm{i}) = \sqrt{2}\mathrm{e}^{-\frac{\pi}{8}\mathrm{i}}$. 试计算 $f(-\mathrm{i})$ 的值.
+\end{problem}
+
+\begin{problem}{习题 2.5.1}{2.5 分式线性变换}
+试求把上半平面映射上半平面的分式线性变换，使得 $\infty, 0, 1$ 分别映为 $0, 1, \infty$.
+\end{problem}
+
+\begin{problem}{习题 2.5.2}{2.5 分式线性变换}
+求出把上半平面时为单位圆盘的分式线性变换，使得-1,0,1分别映为1,i,-1.
+\end{problem}
+
+\begin{problem}{习题 2.5.3}{2.5 分式线性变换}
+证明：分式线性变换 $w = \frac{dz + b}{cz + d}$ 的把上半平面映为上半平面的充要条件是 $a, b, c, d$ 都是实数，而且 $ad - bc > 0$.
+\end{problem}
+
+\begin{problem}{习题 2.5.4}{2.5 分式线性变换}
+试求把单位圆盘的外部 $\{z : |z| > 1\}$ 映为右半平面 $\{w : \operatorname{Re} w > 0\}$ 的分式线性变换，使得
+
+(1) 1, -i, -1 分别变为 i, 0, -i;
+
+(2) -i, i, 1 分别变为 i, 0, -i.
+\end{problem}
+
+\begin{problem}{习题 2.5.5}{2.5 分式线性变换}
+试求把上半平面映为自己的分式线性变换，使得实轴上的点 $x_{1}, x_{2}, x_{3} (x_{1} < x_{2} < x_{3})$ 分别映为 $0, 1, \infty$.
+\end{problem}
+
+\begin{problem}{习题 2.5.6}{2.5 分式线性变换}
+证明：$z_{1}, z_{2}$ 关于圆周 $\left|\frac{z - z_{1}}{z - z_{2}}\right| = \lambda (\lambda > 0)$ 对称.
+
+（提示：利用习题1.2中第15题的结果。）
+\end{problem}
+
+\begin{problem}{习题 2.5.7}{2.5 分式线性变换}
+设 $z_{1}, z_{2}$ 是关于圆周 $\gamma = \{z : |z - a| = R\}$ 的一对对称点，证明：$\gamma$ 可以写成
+
+\[
+\left| \frac {z - z _ {1}}{z - z _ {2}} \right| = \lambda
+\]
+
+这种形式，其中，$\lambda=\frac{iR}{|z_{2}-a|}=\frac{|z_{1}-a|}{R}$.
+\end{problem}
+
+\begin{problem}{习题 2.5.8}{2.5 分式线性变换}
+设 $z_{1} \neq z_{2}$，分式线性变换 $w = T(z) = \frac{az + b}{cz + d}$ 满足 $T(z_{j}) \neq \infty, j = 1, 2$. 证明：$T$ 把圆周 $\left|\frac{z - z_{1}}{z - z_{2}}\right| = \lambda$ 映为圆周
+
+\[
+\left| \frac {w - T (z _ {1})}{w - T (z _ {2})} \right| = \lambda \left| \frac {c z _ {2} + d}{c z _ {1} + d} \right|.
+\]
+
+（注意：本题给出了圆周及其对称点在分式线性变换下的不变性的另一个证明。）
+\end{problem}
+
+\begin{problem}{习题 2.5.9}{2.5 分式线性变换}
+证明： $z_{1},z_{2}$  关于圆周
+
+\[
+a z \overline {{{z}}} + \overline {{{\beta}}} z + \beta \overline {{{z}}} + d = 0
+\]
+
+对称的充要条件是
+
+\[
+a z _ {1} \bar {z} _ {2} + \bar {\beta} z _ {1} + \beta \bar {z} _ {2} + d = 0.
+\]
+\end{problem}
+
+\begin{problem}{习题 2.5.10}{2.5 分式线性变换}
+设 $T(z) = \frac{az + b}{cz + d}$ 需是一个分式线性变换，如果记
+
+\[
+\left( \begin{array}{c c} a & b \\ c & d \end{array} \right) ^ {- 1} = \left( \begin{array}{c c} \alpha & \beta \\ \gamma & \delta \end{array} \right),
+\]
+
+那么
+
+\[
+T ^ {- 1} (z) = \frac {\alpha z + \beta}{\gamma z + \delta}.
+\]
+\end{problem}
+
+\begin{problem}{习题 2.5.11}{2.5 分式线性变换}
+设 $T_{1}(z)=\frac{a_{1}z+b_{1}}{c_{1}z+d_{1}}$, $T_{2}(z)=\frac{a_{2}z+b_{2}}{c_{2}z+d_{2}}$ 是两个分式线性变换，如果记
+
+\[
+\left( \begin{array}{c c} a _ {1} & b _ {1} \\ c _ {1} & d _ {1} \end{array} \right) \left( \begin{array}{c c} a _ {2} & b _ {2} \\ c _ {2} & d _ {2} \end{array} \right) = \left( \begin{array}{c c} a & b \\ c & d \end{array} \right),
+\]
+
+那么
+
+\[
+(T _ {1} \circ T _ {2}) (z) = \frac {a z + b}{c x + d}.
+\]
+\end{problem}
+
+\begin{problem}{习题 2.5.12}{2.5 分式线性变换}
+设 $\Gamma$ 是过 $-1$ 和 $1$ 的圆周, $z$ 和 $w$ 都不在圆周上. 如果 $zw = 1$, 那么 $z$ 和 $w$ 必分别位于 $\Gamma$ 的内部或外部.
+\end{problem}
+
+\begin{problem}{习题 2.5.13}{2.5 分式线性变换}
+求一分式线性变换，把 $B(0,1)$ 映为 $B(0,1)$，且把 $\frac{1}{2}, 2, \frac{5}{4} + \frac{3}{4}\mathrm{i}$ 分别映为 $\frac{1}{2}, 2, \infty$.
+\end{problem}
+
+\begin{problem}{习题 2.5.14}{2.5 分式线性变换}
+求一单叶全纯映射，把沿线段 $[0,1]$ 有割缝的单位圆盘映为上半平面.
+\end{problem}
+
+\begin{problem}{习题 2.5.15}{2.5 分式线性变换}
+求一单叶全纯映射，把除去线段 $[0, 1 + i]$ 的第一象限映为上半平面.
+\end{problem}
+
+\begin{problem}{习题 2.5.16}{2.5 分式线性变换}
+求一单叶全纯映射，把半条形域
+
+\[
+\left\{z: - \frac {\pi}{2} <  \operatorname{Re} z <  \frac {\pi}{2}, \operatorname{Im} z > 0 \right\}
+\]
+
+映为上半平面，且把 $\frac{\pi}{2}, -\frac{\pi}{2}, 0$ 分别映为 $1, -1, 0$.
+\end{problem}
+
+\begin{problem}{习题 2.5.17}{2.5 分式线性变换}
+求一单叶全纯映射，把除去线段 $[a, a + hi]$ 的条形域 $\{z : 0 < \operatorname{Im} z < 1\}$ 映为条形域 $\{w : 0 < \operatorname{Im} w < 1\}$，其中，$a$ 是实数，$0 < h < 1$。
+\end{problem}
+
+\begin{problem}{习题 2.5.18}{2.5 分式线性变换}
+求一单叶全纯映射，把图 2.15 所示的月牙形域映为 $B(0,1)$.
+\begin{center}\input{figures/chapter2/fig_2_15.tex}\\[2pt]{\small 图 2.15}\end{center}
+\end{problem}
+
+\begin{problem}{习题 2.5.19}{2.5 分式线性变换}
+求一单叶全纯映射，把除去线段 $[1,2]$ 的单位园盘的外部映为上半平面.
+\end{problem}
+
+\begin{problem}{习题 2.5.20}{2.5 分式线性变换}
+求一单叶全纯映射，把 $B\left(-\frac{1}{2}, \frac{1}{2}\right)$ 和 $B\left(\frac{1}{2}, \frac{1}{2}\right)$ 的外部除去线段 $[-2i, 0]$ 所成的域（见图 2.16）映为上半平面.
+\begin{center}\input{figures/chapter2/fig_2_16.tex}\\[2pt]{\small 图 2.16}\end{center}
+\end{problem}
+
+\begin{problem}{习题 2.5.21}{2.5 分式线性变换}
+设 $0 < r < a$，求一单叶全纯映射，把域
+
+\[
+\{z \in \mathbb {C}: \operatorname{Re} z > 0, | z - a | > r \}
+\]
+
+映为同心圆环
+
+\[
+\{w \in \mathbb {C}: \rho <  | w | <  1 \}.
+\]
+\end{problem}

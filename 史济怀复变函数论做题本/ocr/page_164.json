@@ -1,0 +1,8 @@
+{
+  "page": 164,
+  "chapter": 5,
+  "pdf_mtime": 1796234140.3593824,
+  "mode": "region",
+  "regions": 22,
+  "markdown": "解 因为\n\n$$\nf (z) = \\mathrm{e} ^ {z} \\cdot \\mathrm{e} ^ {\\frac {1}{z}} = \\left(1 + z + \\frac {z ^ {2}}{2 !} + \\dots\\right) \\left(1 + \\frac {1}{z} + \\frac {1}{2 ! z ^ {2}} + \\dots\\right),\n$$\n\n这个乘积中，\\(\\frac{1}{z}\\) 的系数为\n\n$$\n1 + \\frac {1}{2 !} + \\frac {1}{2 ! 3 !} + \\frac {1}{3 ! 4 !} + \\dots ,\n$$\n\n这就是要找的残数，即\n\n$$\n\\operatorname{Res} (f, a) = \\sum_ {n = 0} ^ {\\infty} \\frac {1}{n ! (n + 1) !}.\n$$\n\n残数理论的基本定理是下面的\n\n定理 5.4.9 设 \\(D\\) 是复平面上的一个有界区域，它的边界 \\(\\gamma\\) 由一条或若干条简单闭曲线组成。如果 \\(f\\) 在 \\(D\\) 中除去孤立奇点 \\(z_{1}, \\cdots, z_{n}\\) 外是全纯的，在闭域 \\(\\overline{D}\\) 上除去 \\(z_{1}, \\cdots, z_{n}\\) 外是连续的，那么\n\n$$\n\\int_ {\\gamma} f (z) \\mathrm{d} z = 2 \\pi \\mathrm{i} \\sum_ {k = 1} ^ {n} \\operatorname{Res} (f, z _ {k}). \\tag{5.4.5}\n$$\n\n证 在 \\(D\\) 内以 \\(z_{k}(k=1,2,\\cdots,n)\\) 为中心作一小圆周 \\(\\gamma_{k}\\)，使得所有 \\(\\gamma_{k}\\) 都在 \\(D\\) 的内部，且每一个 \\(\\gamma_{k}\\) 都在其余小圆周的外部。于是由定理 3.2.5，得\n\n$$\n\\int_ {\\gamma} f (z) \\mathrm{d} z = \\sum_ {k = 1} ^ {n} \\int_ {\\gamma_ {k}} f (z) \\mathrm{d} z.\n$$\n\n再由公式 (5.4.2), 即得所要证的公式 (5.4.5).\n\n这个定理称为残数定理，它的主要贡献是把积分计算归结为残数的计算。而从命题5.4.2知道，计算残数是一个微分运算。因此，从实质上来说，残数定理把积分运算变成了微分运算，从而带来了方便。\n\n## 例5.4.10 计算积分\n\n$$\n\\int_ {\\gamma} \\frac {z}{(z ^ {2} - 1) ^ {2} (z ^ {2} + 1)} \\mathrm{d} z,\n$$\n\n这里，\\(\\gamma = \\{z : |z - 1| = \\sqrt{3}\\}\\).\n\n证 被积函数\n\n$$\nf (z) = \\frac {z}{(z ^ {2} - 1) ^ {2} (z ^ {2} + 1)}\n$$"
+}

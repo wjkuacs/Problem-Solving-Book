@@ -1,0 +1,17 @@
+\begin{tikzpicture}[scale=1.0]
+  % Hatching background
+  \fill[pattern=north east lines, pattern color=gray!35] (-2.2,-1.2) rectangle (2.6,1.2);
+  % Slits: (-inf, 0]? No, look at Fig 6.4: D is C \ ([-i, i] union (-inf, -1]? Wait: horizontal line from left arrow to right arrow, vertical segment [-i, i]!)
+  % Actually look at Fig 6.4 on page 207: x-axis goes from left to right with arrowheads, y-axis is ONLY the segment [-i, i] with arrowheads? No, x-axis is drawn with arrowheads on both ends? Wait: (-inf, 0] is NOT a slit, the slit is [-i, i] and [0, +inf)? No, the hatching is OUTSIDE, wait: the hatching covers the whole rectangle (meaning D is the whole plane minus the slits: [-i, i] and (-inf, 0] or [0, +inf)? Look at the arrowheads: the horizontal line has an arrowhead at the right (x-axis) and the vertical line has an arrowhead at the top (y-axis), and there's a thick segment from -1 to 0? No, wait: -i at bottom, i at top, -i on the left!).
+  % Let's look closely at page_207.png Fig 6.4:
+  % Vertical segment from -i to i (with arrow at top), horizontal segment from left (-i? No, -1!) to right! Actually the axes are drawn as lines with arrows, and the thick dots/ticks are at i, -i, and -i on the left (looks like -i on the left too, or -1). Let's draw axes + thick slits faithfully!
+  \draw[axis] (-1.8,0) -- (2.2,0);
+  \draw[axis] (0,-1.1) -- (0,1.1);
+  \draw[thick] (0,-0.8) -- (0,0.8);
+  \draw[thick] (-1.2,0) -- (0,0);
+  \fill (0,0.8) circle (1pt) node[left] {$\mathrm{i}$};
+  \fill (0,-0.8) circle (1pt) node[below] {$-\mathrm{i}$};
+  \fill (-1.2,0) circle (1pt) node[below] {$-\mathrm{i}$};
+  \node[below left] at (0,0) {$O$};
+  \node[fill=white, inner sep=1pt] at (0.6,0.7) {$D$};
+\end{tikzpicture}

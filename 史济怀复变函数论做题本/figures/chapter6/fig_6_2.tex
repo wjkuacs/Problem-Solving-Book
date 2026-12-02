@@ -1,0 +1,15 @@
+\begin{tikzpicture}[scale=1.0]
+  \draw[axis] (-3.2,0) -- (3.2,0) node[below] {$x$};
+  \draw[axis] (0,-0.2) -- (0,2.4) node[right] {$y$};
+  \foreach \x in {-2.4, -0.8, 0.8, 2.4} {
+    \draw[thick] (\x,0) -- (\x,1.5);
+    \fill (\x,1.5) circle (1pt);
+  }
+  \node[below] at (0,0) {$O$};
+  \node[below] at (-0.8,0) {$-\frac{\pi}{2}$};
+  \node[below] at (0.8,0) {$\frac{\pi}{2}$};
+  \node[below] at (-2.4,0) {$-\pi-\frac{\pi}{2}$};
+  \node[below] at (2.4,0) {$\pi+\frac{\pi}{2}$};
+  \node[above] at (-0.8,1.5) {$-\frac{\pi}{2}+a\mathrm{i}$};
+  \node[above] at (0.8,1.5) {$\frac{\pi}{2}+a\mathrm{i}$};
+\end{tikzpicture}

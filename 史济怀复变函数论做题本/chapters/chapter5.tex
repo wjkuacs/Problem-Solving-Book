@@ -1,0 +1,901 @@
+\bookchapter{5}{全纯函数的 Laurent 展开及其应用}
+
+\booksection{正文例题}
+
+\begin{problem}{例 5.1.3}{5.1 全纯函数的Laurent展开}
+设 $f(z)=\frac{1}{(z-1)(z-2)}$，试分别给出这个函数在 $D_{1}=\{z:1<|z|<2\}$ 和 $D_{2}=\{z:2<|z|<\infty\}$ 上的 Laurent 展开式.
+\end{problem}
+
+\begin{problem}{例 5.4.4}{5.4 残数定理}
+若 $f(z)=\frac{1}{1+z^{2}}, z=\pm i$ 都是 $f$ 的 1 阶极点，由命题 5.4.3 即得
+
+\[
+\operatorname{Res} (f, \mathrm{i}) = \lim _ {z \rightarrow \mathrm{i}} (z - \mathrm{i}) \frac {- 1}{1 + z ^ {2}} = \frac {1}{2 \mathrm{i}}
+\]
+
+\[
+\operatorname{Res} (f, - \mathrm{i}) = \lim _ {z \rightarrow - \mathrm{i}} (z + \mathrm{i}) \frac {1}{1 + z ^ {2}} = - \frac {1}{2 \mathrm{i}}.
+\]
+
+在某些情况下，下面的命题用起来更方便。
+
+命题 5.4.5 设 $f=\frac{g}{h}$，$g$ 和 $h$ 都在 $a$ 处全纯，且 $g(a) \neq 0, h(a)=0, h'(a) \neq 0$，那么
+
+\[
+\operatorname{Res} (f, a) = \frac {g (a)}{h ^ {\prime} (a)}.
+\]
+\end{problem}
+
+\begin{problem}{例 5.4.6}{5.4 残数定理}
+计算 $f(z)=\frac{\mathrm{e}^{z}}{\sin z}$ 在 $z=0$ 处的残数.
+\end{problem}
+
+\begin{problem}{例 5.4.7}{5.4 残数定理}
+计算函数 $f(z)=\frac{\mathrm{e}^{\mathrm{i}z}}{z(z^{2}+1)^{2}}$ 在 $z=-\mathrm{i}$ 处的残数.
+\end{problem}
+
+\begin{problem}{例 5.4.8}{5.4 残数定理}
+计算 $f(z)=\mathrm{e}^{z+\frac{1}{z}}$ 在 $z=0$ 处的残数.
+\end{problem}
+
+\begin{problem}{例 5.4.10}{5.4 残数定理}
+计算积分
+
+\[
+\int_ {\gamma} \frac {z}{(z ^ {2} - 1) ^ {2} (z ^ {2} + 1)} \mathrm{d} z,
+\]
+
+这里，$\gamma = \{z : |z - 1| = \sqrt{3}\}$.
+\end{problem}
+
+\begin{problem}{例 5.4.11}{5.4 残数定理}
+计算积分
+
+\[
+\int_ {| z | = 1} \frac {z ^ {2} \sin^ {2} z}{(1 - e ^ {z}) ^ {5}} d z.
+\]
+\end{problem}
+
+\begin{problem}{例 5.5.3}{5.5 利用残数定理计算定积分}
+计算积分
+
+\[
+\int_ {- \infty} ^ {\infty} \frac {x ^ {2} - x + 2}{x ^ {4} + 1 0 x ^ {2} + 9} \mathrm{d} x.
+\]
+\end{problem}
+
+\begin{problem}{例 5.5.4}{5.5 利用残数定理计算定积分}
+计算积分
+
+\[
+\int_ {- \infty} ^ {\infty} \frac {\mathrm{d} x}{(1 + x ^ {2}) ^ {n + 1}}.
+\]
+\end{problem}
+
+\begin{problem}{例 5.5.8}{5.5 利用残数定理计算定积分}
+计算积分
+
+\[
+\int_ {- \infty} ^ {\infty} \frac {\cos a x}{b ^ {2} + x ^ {2}} \mathrm{d} x (a > 0, b > 0).
+\]
+\end{problem}
+
+\begin{problem}{例 5.5.10}{5.5 利用残数定理计算定积分}
+计算积分
+
+\[
+\int_ {0} ^ {\infty} \frac {\sin x}{x} d x.
+\]
+\end{problem}
+
+\begin{problem}{例 5.5.11}{5.5 利用残数定理计算定积分}
+计算积分
+
+\[
+\int_ {0} ^ {\infty} \frac {x ^ {p - 1}}{(1 + x) ^ {m}} \mathrm{d} x,
+\]
+
+这里，m 是正整数，p 不是整数，0 < p < m.
+\end{problem}
+
+\begin{problem}{例 5.5.12}{5.5 利用残数定理计算定积分}
+计算积分
+
+\[
+\int_ {0} ^ {\infty} \frac {\log x}{(1 + x ^ {2}) ^ {2}} \mathrm{d} x.
+\]
+\end{problem}
+
+\begin{problem}{例 5.5.13}{5.5 利用残数定理计算定积分}
+计算积分
+
+\[
+\int_ {0} ^ {2 \pi} \frac {\mathrm{d} \theta}{3 + \cos \theta + 2 \sin \theta}.
+\]
+\end{problem}
+
+\begin{problem}{例 5.5.16}{5.5 利用残数定理计算定积分}
+计算积分
+
+\[
+\int_ {- 1} ^ {1} \frac {\mathrm{d} x}{\sqrt [ 3 ]{(1 + x) ^ {2} (1 - x)}}.
+\]
+\end{problem}
+
+\begin{problem}{例 5.5.17}{5.5 利用残数定理计算定积分}
+计算积分
+
+\[
+\int_ {0} ^ {1} \frac {\sqrt [ 3 ]{x ^ {2} (1 - x)}}{(1 + x) ^ {3}} \mathrm{d} x.
+\]
+\end{problem}
+
+\begin{problem}{例 5.7.5}{5.7 特殊域上的Mittag-Leffler定理、 Weierstrass因子分解定理和Blaschke 乘积}
+用极点处 Laurent 级数的主要部分表示 $\cot z - \frac{1}{z}$.
+\end{problem}
+
+\begin{problem}{例 5.7.6}{5.7 特殊域上的Mittag-Leffler定理、 Weierstrass因子分解定理和Blaschke 乘积}
+求  $\sin z$  的因子分解.
+\end{problem}
+
+\booksection{课后习题}
+
+\begin{problem}{习题 5.1.1}{5.1 全纯函数的Laurent展开}
+下列初等函数能否在指定的域 $D$ 上展开为 Laurent 级数?
+
+(1) $\cos \frac{1}{2}, D = B(0, \infty) \setminus \{0\}$;
+
+(2) $\tan z, D = B(\infty, R), R > 0$;
+
+(3) $\log \frac{z - 1}{z - 2}, D = B(\infty, 2)$;
+
+(4) $\frac{z^2}{\sin\frac{1}{z}}, D = B(0, r) \setminus \{0, r > 0,$
+
+(5) $\log \frac{1}{z - 1}, D = B(1, \infty) \backslash \{1\}$;
+
+(6) $\sqrt[3]{(z - 1)(z - 2)(z - 3)}, D = B(\infty, 3)$;
+
+(7) $\sqrt{\frac{z}{(z - 1)(z - 2)}}$, $D := B(0,2) \backslash \overline{B(0,1)}$;
+
+(8) $\mathrm{Log}\frac{(z-1)(z-2)}{(z-3)(z-5)}, D = B(0,3)\backslash\overline{B(0,2)}.$
+\end{problem}
+
+\begin{problem}{习题 5.1.2}{5.1 全纯函数的Laurent展开}
+将下列初等函数在指定的域 D 上展开为 Laurent 级数：
+
+(1) $\frac{1}{z^2(z - 1)}, D = B(1, 1) \setminus \{1\}$;
+
+(2) $\frac{1}{(z - 1)(z - 2)}, D = R(0,2)\backslash \overline{B(0,1)}$;
+
+(3) $\log \left(\frac{z - 1}{z - 2}\right), D = B(\infty, 2)$;
+
+(4) $\sqrt{(z - 1)(z - 2)}, D = B(\infty, 2)$;
+
+(5) $\frac{1}{(z - 5)^n}, n \in \mathbb{N}, D = B(\infty, 5)$;
+
+(6) $\sin \frac{z}{1 - z}, D + B(1, \infty) \backslash \{1\}$;
+
+(7) $\sqrt{\frac{z}{(z - 1)(z - 2)}}$, $D = B(0,2)\backslash \overline{B(0,1)}$;
+
+(8) $\mathrm{e}^{\frac{1}{1 - z}}, D = B(\infty, 1)$.
+\end{problem}
+
+\begin{problem}{习题 5.1.3}{5.1 全纯函数的Laurent展开}
+将 $e^{\frac{\pi}{2}(\xi - \frac{1}{\xi})}$ 上的 $\zeta$ 的函数在 $B(0, \infty) \setminus \{0\}$ 上展开为 Laurent 级数
+
+\[
+\sum_ {n = - \infty} ^ {\infty} J _ {n} (z) \zeta^ {n},
+\]
+
+称 $J_{n}(z)(n \geqslant 0)$ 为 Bessel 函数. 证明：
+
+\[
+\begin{array}{l} {J _ {n} (z) = \frac {1}{\pi} \int_ {0} ^ {\pi} \cos (n \theta - z \sin \theta) \mathrm{d} \theta} \\ {= \sum_ {k = 0} ^ {\infty} \frac {(- 1) ^ {k}}{k ! (n + k) !} \left(\frac {z}{2}\right) ^ {n + 2 k}, n \geqslant 0.} \end{array}
+\]
+\end{problem}
+
+\begin{problem}{习题 5.1.4}{5.1 全纯函数的Laurent展开}
+设 $0 < r < R < \infty, D = B(0, R) \backslash \overline{B(0, r)}$. 证明：若 $f(z) = \sum_{n=-\infty}^{\infty} a_n z^n$ 双全纯地将 $D$
+映为域 $G$，则 $G$ 的面积为
+
+\[
+\pi \sum_ {n = - \infty} ^ {\infty} n | a _ {n} | ^ {2} (R ^ {2 n} - r ^ {2 n}).
+\]
+\end{problem}
+
+\begin{problem}{习题 5.1.5}{5.1 全纯函数的Laurent展开}
+证明（面积原理）：若 $f(z)=\frac{1}{z}+\sum_{n=1}^{\infty}a_nz^n$ 是 $B(0,1)\backslash\{0\}$ 上的双全纯映射，则
+
+\[
+\sum_ {n = 1} ^ {\infty} n | a _ {n} | ^ {2} \leqslant 1.
+\]
+\end{problem}
+
+\begin{problem}{习题 5.1.6}{5.1 全纯函数的Laurent展开}
+证明：若 $f(z) := z + \sum_{n=2}^{\infty} a_n z^n$ 是 $B(0,1) \setminus \{0\}$ 上的双全纯映射，则 $|a_2| \leqslant 2$，并且 $|a_2| = 2$ 当且仅当 $f(z) = \frac{z}{(1 - \mathrm{e}^{\mathrm{i}\theta} z)^2}, \theta \in \mathbb{R}$.
+
+（提示：考虑 $z \sqrt{\frac{f(z^2)}{z^2}}$ 的一个双全纯分支。）
+\end{problem}
+
+\begin{problem}{习题 5.1.7}{5.1 全纯函数的Laurent展开}
+证明：若 $f(z)=z+\sum_{n=2}^{\infty}a_nz^n$ 是 $B(0,1)\backslash\{0\}$ 上的双全纯映射，则
+
+(1) $\frac{1 - |z|}{(1 + |z|)^3} \leqslant |f'(z)| \leqslant \frac{1 + |z|}{(1 - |z|)^3}, \forall z \in B(0, 1)$;
+
+(2) $\frac{|z|}{(1 + |z|)^2} \leqslant |f(z)| \leqslant \frac{|z|}{(1 - |z|)^2}, \forall z \in B(0,1)$, 特别地, $f(B(0,1)) \supset \frac{1}{4} B(0,1)$.
+
+(3) 上述不等式在异于零处成立，当且仅当 $f(z) = \frac{z}{(1 - \mathrm{e}^{\mathrm{i}\theta} z)^2}, \theta \in \mathbb{R}$.
+
+（说明：不等式(1)称为偏差定理；不等式(2)称为增长定理和 $\frac{1}{4}$ 掩盖定理.）
+
+（提示：利用第6题的结论.）
+\end{problem}
+
+\begin{problem}{习题 5.1.8}{5.1 全纯函数的Laurent展开}
+证明：若 $w = \varphi(z)$ 双全纯地将 $D = \{z \in \mathbb{C} : r_1 < |z| < r_2\}$ 映为 $G = \{w \in \mathbb{C} : R_1 < |w| < R_2\}$，其中，$0 < r_1 < r_2 < \infty, 0 < R_1 < R_2 < \infty$，则 $\frac{r_1}{r_2} = \frac{R_1}{R_2}$，并且 $\varphi(z) = \mathrm{e}^{\mathrm{i}\theta} \frac{R_1 z}{r_1}$ 或 $\varphi(z) = \mathrm{e}^{\mathrm{i}\theta} \frac{R_2 r_1}{z}, \theta \in \mathbb{R}$.
+
+（提示：利用第4题的结论）
+\end{problem}
+
+\begin{problem}{习题 5.2.1}{5.2 孤立奇点}
+是否存在 $\overline{B(0,1)}\backslash\{0\}$ 上的无界全纯函数 $f$，使得 $\lim_{z\to0}zf(z)=0$？
+\end{problem}
+
+\begin{problem}{习题 5.2.2}{5.2 孤立奇点}
+下列初等全纯函数有哪些奇点？指出其类别：
+
+(1) 
+
+\[
+\frac {1}{\sin z - \cos z};
+\]
+
+(2) 
+
+\[
+\frac {\mathrm{e} ^ {\frac {1}{1 - z}}}{\mathrm{e} ^ {z} - 1};
+\]
+
+(3) 
+
+\[
+\sin {\frac {1}{1 - z}};
+\]
+
+(4) 
+
+\[
+\tan z;
+\]
+
+(5) 
+
+\[
+\frac {\mathrm{e} ^ {z}}{z (1 - \mathrm{e} ^ {z})};
+\]
+
+(6) 
+
+\[
+\mathrm{e} ^ {\cot \frac {1}{z}};
+\]
+
+(7) 
+
+\[
+\sin \left(\frac {1}{\cos \frac {1}{z}}\right);
+\]
+
+(8) 
+
+\[
+\mathrm{e}^{\tan z}
+\]
+\end{problem}
+
+\begin{problem}{习题 5.2.3}{5.2 孤立奇点}
+证明：若 $z_0$ 是全纯函数 $f: B(z_0, r) \setminus \{z_0\} \to \mathbb{C} \setminus \{0\}$ 的本性奇点，则 $z_0$ 也是 $\frac{1}{f(z)}$ 的本性奇点.
+\end{problem}
+
+\begin{problem}{习题 5.2.4}{5.2 孤立奇点}
+设 $R(z)$ 是有理全部 $z_{1}, z_{2}$ 的极点，$z_{n}$ 是 $R(z)$ 在 $\mathbb{C}_{\infty}$ 上的全部不同的点，证明：若 $z_{0}$ 是全纯函数 $f: B(z_{0}, r) \setminus \{z_{0}\} \to \mathbb{C}_{\infty} \setminus \{z_{1}, \cdots, z_{n}\}$ 的本性奇点，则 $z_{0}$ 也是 $R(f(z))$ 的本性奇点。
+\end{problem}
+
+\begin{problem}{习题 5.2.5}{5.2 孤立奇点}
+设 $P_{n}(z)$ 和 $Q_{m}(z)$ 分别是 $n$ 次和 $m$ 次多项式，指出 $\infty$ 是下列有理函数的什么奇点：
+
+(1) $P_{n}(z) + Q_{m}(z)$;
+
+(2) $\frac{P_n(z)}{Q_m(z)}$;
+
+(3) $P_{n}(z)Q_{m}(z)$.
+\end{problem}
+
+\begin{problem}{习题 5.2.6}{5.2 孤立奇点}
+设 $f$ 是 $B(z_0, R) \setminus \{z_0\}$ 上非常数的全纯函数. 证明: 若 $z_0$ 是 $f$ 的零点集的极限点, 则 $z_0$ 是 $f$ 的本性奇点.
+\end{problem}
+
+\begin{problem}{习题 5.2.7}{5.2 孤立奇点}
+若 $f$ 在域 $D$ 上除了极点外，在其他点处都全纯，则称 $f$ 是 $D$ 上的亚纯函数。证明：若 $f$ 是 $B(z_0, R) \setminus \{z_0\}$ 上的亚纯函数，并且 $z_0$ 是 $f$ 的极点集的极限点，则对任意 $A \in \mathbb{C}_{\infty}$，存在收敛于 $z_0$ 的点列 $\{z_n\} \subset B(z_0, R) \setminus \{z_0\}$，使得 $\lim_{n \to \infty} f(z_n) = A$。
+\end{problem}
+
+\begin{problem}{习题 5.2.8}{5.2 孤立奇点}
+设 $f$ 在 $B(0, R) \setminus \{0\}$ 上全纯. 证明: 若 $\operatorname{Re} f(z) > 0, \forall z \in B(0, R) \setminus \{0\}$, 则 $0$ 是 $f$ 的可去奇点.
+\end{problem}
+
+\begin{problem}{习题 5.2.9}{5.2 孤立奇点}
+设 $f$ 是域 $D$ 上的亚纯函数. 证明: 对于任意 $A \in \mathbb{C}$, $\frac{f'(z)}{f(z) - A}$ 也是 $D$ 上的亚纯函数, 并且其极点都是 1 阶的 ( $f$ 为常值函数的情形除外).
+\end{problem}
+
+\begin{problem}{习题 5.2.10}{5.2 孤立奇点}
+证明：若 $f$ 是域 $D$ 上的亚纯函数，但不全纯，则存在 $R > 0$，使得 $B(\infty, R) \subset f(D)$.
+\end{problem}
+
+\begin{problem}{习题 5.2.11}{5.2 孤立奇点}
+设 $f$ 在 $\mathbb{C} \setminus \{0\}$ 上全纯，并且 $0$ 和 $\infty$ 都是 $f$ 的本性奇点。证明：若令 $A(r) = \max_{|z|=r} \operatorname{Re} f(z), 0 < r < \infty$，则
+
+\[
+\lim _ {r \rightarrow \infty} \frac {\log A (r)}{\log r} = \infty ,
+\]
+
+\[
+\lim _ {r \to 0} \frac {\log A (r)}{\log \frac {1}{r}} = \infty .
+\]
+\end{problem}
+
+\begin{problem}{习题 5.3.1}{5.3 整函数与亚纯函数}
+求出所有 $\mathbb{C}$ 上的亚纯函数 $f$，使得 $|f(z)| = 1, \forall z \in \partial B(0,1)$.
+\end{problem}
+
+\begin{problem}{习题 5.3.2}{5.3 整函数与亚纯函数}
+证明：整函数 $f(z)$ 无零点，当且仅当存在另一个整函数 $g(z)$，使得 $f(z)=\mathrm{e}^{g(z)}$
+\end{problem}
+
+\begin{problem}{习题 5.3.3}{5.3 整函数与亚纯函数}
+设 $P_{n}(z)$ 是 $n$ 次多项式，$n \in \mathbb{N}$. 证明：$\mathrm{e}^{z} = P_{n}(z)$ 有无数个零点.
+\end{problem}
+
+\begin{problem}{习题 5.3.4}{5.3 整函数与亚纯函数}
+设 $\mathrm{SL}(2,\mathbb{C}) = \left\{\begin{pmatrix} a & b \\ c & d \end{pmatrix}: ad - cb = 1\right\}$, $I = \begin{pmatrix} 1 & 0 \\ 0 & 1 \end{pmatrix}$. 证明：
+
+(1) $\mathrm{SL}(2,\mathbb{C})$ 按矩阵乘法构成一个群，$\{I, - I\}$ 是其正规子群；
+
+(2) $\begin{pmatrix} a & b \\ c & d \end{pmatrix} \mapsto \frac{az + b}{cz + d}$ 是商群 $\frac{\mathrm{SL}(2, \mathbb{C})}{\{I, -I\}}$ 与 $\mathbb{C}_{\infty}$ 的自同构群 $\operatorname{Aut}(\mathbb{C}_{\infty})$ 之间的同构.
+\end{problem}
+
+\begin{problem}{习题 5.3.5}{5.3 整函数与亚纯函数}
+设 $f(z)$ 是整函数. 证明：
+
+(1) 若 $f(\mathbb{R}) \subset \mathbb{R}, f(\mathrm{i}\mathbb{R}) \subset \mathrm{i}\mathbb{R}$，则 $f(z)$ 是奇函数；
+
+(2) 若 $f(\mathbb{R}) \subset \mathbb{R}, f(\mathrm{i}\mathbb{R}) \subset \mathbb{R}$，则 $f(z)$ 是偶函数.
+\end{problem}
+
+\begin{problem}{习题 5.3.6}{5.3 整函数与亚纯函数}
+设 $f$ 在 $C_{\infty}$ 上亚纯，其极点只有 $z = 1, z = 2$ 和 $z = \infty$。若 $f$ 在这 3 个极点处的 Laurent 展开式的主要部分分别为 $\frac{1}{z - 1}, \frac{1}{z - 2} + \frac{1}{(z - 2)^2}$ 和 $z + z^2$，并且 $f(0) = 0$，求 $f(z)$.
+\end{problem}
+
+\begin{problem}{习题 5.4.1}{5.4 残数定理}
+证明：残数定理与 Cauchy 积分公式等价.
+\end{problem}
+
+\begin{problem}{习题 5.4.2}{5.4 残数定理}
+若 $a$ 是 $B(a, R) \setminus \{a\}$ 上全纯函数 $f$ 的可去奇点，其中 $a \neq \infty$，则显然 $\operatorname{Res}(f, a) = 0$。举例说明，若 $\infty$ 是 $B(\infty, R)$ 上全纯函数 $f$ 的可去奇点，则 $\operatorname{Res}(f, \infty)$ 可能不等于零。
+\end{problem}
+
+\begin{problem}{习题 5.4.3}{5.4 残数定理}
+设 $f \in H(B(\infty, R))$. 证明：
+
+(1) 若 $\infty$ 是 $f$ 的可去奇点, 则
+
+\[
+\operatorname{Res} (f, \infty) = \lim _ {z \to \infty} z ^ {2} f ^ {\prime} (z);
+\]
+
+(2) 若 $\infty$ 是 $f$ 的 $m$ 阶极点，则
+
+\[
+\operatorname{Res} (f, \infty) = \frac {(- 1) ^ {m}}{(m + 1) !} \lim _ {z \rightarrow \infty} z ^ {m + 2} f ^ {(m + 1)} (z).
+\]
+\end{problem}
+
+\begin{problem}{习题 5.4.4}{5.4 残数定理}
+设 $f, g \in H(B(a, r)), f(a) \neq 0, a$ 是 $g$ 的 2 阶零点，计算 $\operatorname{Res}\left(\frac{f}{g}, a\right)$
+\end{problem}
+
+\begin{problem}{习题 5.4.5}{5.4 残数定理}
+设 $f$ 在 $\mathbb{C}$ 上除去孤立奇点外，在其他点处都全纯。证明：
+
+(1) 若 $f$ 是偶函数，则 $\operatorname{Res}(f, -a) = -\operatorname{Res}(f, a)$;
+
+(2) 若 $f$ 是奇函数，则 $\operatorname{Res}(f, -a) = \operatorname{Res}(f, a)$.
+\end{problem}
+
+\begin{problem}{习题 5.4.6}{5.4 残数定理}
+设 $D$ 是由有限条可求长简单闭曲线围成的域，$g \in H(D) \cap C(\overline{D})$. 证明：若
+
+(1) $f$ 在 $D$ 上亚纯, 在 $D$ 中的全部彼此不同的极点为 $w_{1}, w_{2}, \cdots, w_{m}$, 其相应的阶数分别为 $q_{1}, q_{2}, \cdots, q_{m}$;
+
+(2) $f$ 在 $\overline{D} \setminus \{w_1, w_2, \cdots, w_m\}$ 上全纯，在 $\partial D$ 上没有零点；
+
+(3) $f$ 在 $D$ 中的全部彼此不同的零点为 $z_{1}, z_{2}, \cdots, z_{n}$，其相应的阶数分别为 $p_{1}, p_{2}, \cdots, p_{n}$，则
+
+\[
+\frac {1}{2 \pi \mathrm{i}} \int_ {\partial D} g (z) \cdot \frac {f ^ {\prime} (z)}{f (z)} \mathrm{d} z := \sum_ {j = 1} ^ {n} p _ {j} g (z _ {j}) - \sum_ {j = 1} ^ {n} q _ {j} g (w _ {j}).
+\]
+
+并说明这是 Cauchy 积分公式和辐角原理的推广.
+\end{problem}
+
+\begin{problem}{习题 5.4.7}{5.4 残数定理}
+求下列初等函数在指定点的残数：
+
+(1) $\operatorname{Res}\left(\frac{\sin\alpha z}{z^3\sin\beta z},0\right)(\alpha \neq \beta ,\beta \neq 0)$;
+
+(2) $\operatorname{Res}\left(\frac{1}{(1 + z^2)^{n + 1}},\mathrm{i}\right)(n\in \mathbb{N});$
+
+(3) $\operatorname{Res}\left(\operatorname{Log} \frac{z - a}{z - b}, \infty\right) (a \neq b)$;
+
+(4) $\operatorname{Res}\left(\frac{1}{z^2} \mathrm{e}^{\frac{1}{z}} \operatorname{Log} \frac{1 - \alpha z}{1 - \beta z}, 0\right) (\alpha \neq \beta)$;
+
+(5) $\operatorname{Res}\left(z^3\cos \frac{1}{z - 2},2\right)$;
+
+(6) $\operatorname{Res}(\cot^3 z, 0)$;
+
+(7) $\operatorname{Res}\left(\frac{1}{(z - a)^n (z - b)^m}, a\right) (a \neq b, m, n \in \mathbb{N});$
+
+(8) $\operatorname{Res}\left(\frac{z^{2n}}{(1 + z)^n},\infty\right)(n\in \mathbb{N})$
+\end{problem}
+
+\begin{problem}{习题 5.4.8}{5.4 残数定理}
+指出下列初等函数在 $\mathbb{C}_{\infty}$ 中的全部孤立奇点，并求出这些初等函数在它们各自孤立奇点处的残数：
+
+(1) $\frac{1}{z^{3}-z^{5}}$; (2) $\frac{z^{3}+z^{2}+2}{z(z^{2}-1)^{2}}$;
+
+(3) $\frac{z^{2}+z-1}{z^{2}(z-1)}$; (4) $\frac{z^{n-1}}{z^{n}+a^{n}} (a \neq 0, n \in \mathbb{N})$;
+
+(5) $\frac{1}{\sin z}$; (6) $\sin \frac{z}{z+1}$;
+
+(7) $\frac{\mathrm{e}^{z}}{z(z-1)}$; (8) $\frac{\mathrm{e}^{\pi z}}{z^{2}+1}$.
+\end{problem}
+
+\begin{problem}{习题 5.4.9}{5.4 残数定理}
+设 $f, g \in H(B(0, R)) \cap C(\overline{B(0, R)})$, $g$ 在 $\partial B(0, R)$ 上无零点，$g$ 在 $B(0, R)$ 中的全部
+零点 $z_{1}, z_{2}, \cdots, z_{n}$ 都是 1 阶零点，求
+
+\[
+\frac {1}{2 \pi \mathrm{i}} \int_ {| z | = R} \frac {f (z)}{z g (z)} \mathrm{d} z.
+\]
+\end{problem}
+
+\begin{problem}{习题 5.4.10}{5.4 残数定理}
+求积分：
+
+(1) 
+
+\[
+\int_ {| z | = 2} \frac {1}{z ^ {3} (z ^ {1 0} - 2)} \mathrm{d} z;
+\]
+
+(2) 
+
+\[
+\int_ {| z | = 1} \frac {1}{(z - a) ^ {n} (z - b) ^ {n}} \mathrm{d} z (| a | <  1 <  | b |, n \in \mathbb {N});
+\]
+
+(3) 
+
+\[
+3) \int_ {0} ^ {2 \pi} \mathrm{e} ^ {\cos \theta} [ \cos (n \theta - \sin \theta) + \mathrm{i} \sin (n \theta - \sin \theta) ] \mathrm{d} \theta (n \in \mathbb {Z});
+\]
+
+(4) 
+
+\[
+\int \frac {z ^ {2} \mathrm{d} z}{\mathrm{e} ^ {2 \pi \mathrm{i} z ^ {3}} - 1} (n <  R ^ {3} <  n + 1, n \in \mathbb {N}).
+\]
+\end{problem}
+
+\begin{problem}{习题 5.4.11}{5.4 残数定理}
+计算积分
+
+(1) 
+
+\[
+\int_ {| z | = R} \sqrt {(z - a) (z - b)} \mathrm{d} z \left(a \neq b, R > \max \{| a |, | b | \}, \lim _ {z \rightarrow \infty} \frac {\sqrt {(z - a) (z - b)}}{z} = 1\right);
+\]
+
+(2) 
+
+\[
+\int_ {R} z ^ {n} \log \frac {z - a}{z - b} \mathrm{d} z (a \neq b, R > \max \{| a |, | b | \}).
+\]
+\end{problem}
+
+\begin{problem}{习题 5.4.12}{5.4 残数定理}
+设 $D$ 是由有限条可求长简单闭曲线围成的域，$f(z)$ 在 $D$ 上亚纯，在 $D$ 中的全部彼此不同的极点为 $w_{1}, w_{2}, \cdots, w_{m}$，其相应的 Laurent 展开式的主要部分为 $f_{1}(z), f_{2}(z), \cdots, f_{m}(z)$，并且在 $\overline{D} \setminus \{w_{1}, w_{2}, \cdots, w_{m}\}$ 上连续。证明：对于任意 $z \in D$，有
+
+\[
+\frac {1}{2 \pi \mathrm{i}} \int_ {\partial D} \frac {f (\zeta)}{\zeta - z} \mathrm{d} \zeta = f (z) - \sum_ {j = 1} ^ {n} f _ {j} (z).
+\]
+\end{problem}
+
+\begin{problem}{习题 5.5.1 (1)}{5.5 利用残数定理计算定积分}
+利用残数定理和 Cauchy 积分定理计算下列积分：
+\[\int_{0}^{\infty}\frac{x^{2}+1}{x^{4}+1}\,\mathrm{d}x.\]
+\end{problem}
+
+\begin{problem}{习题 5.5.1 (2)}{5.5 利用残数定理计算定积分}
+利用残数定理和 Cauchy 积分定理计算下列积分：
+\[\int_{-\infty}^{\infty}\frac{x^{2}-x+2}{x^{4}+10x^{2}+9}\,\mathrm{d}x.\]
+\end{problem}
+
+\begin{problem}{习题 5.5.1 (3)}{5.5 利用残数定理计算定积分}
+利用残数定理和 Cauchy 积分定理计算下列积分：
+\[\int_{0}^{\infty}\frac{x^{2}}{x^{4}+6x^{2}+13}\,\mathrm{d}x.\]
+\end{problem}
+
+\begin{problem}{习题 5.5.1 (4)}{5.5 利用残数定理计算定积分}
+利用残数定理和 Cauchy 积分定理计算下列积分：
+\[\int_{0}^{2\pi}\frac{1}{a+b\cos\theta}\,\mathrm{d}\theta \quad (0<b<a).\]
+\end{problem}
+
+\begin{problem}{习题 5.5.1 (5)}{5.5 利用残数定理计算定积分}
+利用残数定理和 Cauchy 积分定理计算下列积分：
+\[\int_{0}^{\frac{\pi}{2}}\frac{1}{a+\sin^{2}\theta}\,\mathrm{d}\theta \quad (a>0).\]
+\end{problem}
+
+\begin{problem}{习题 5.5.1 (6)}{5.5 利用残数定理计算定积分}
+利用残数定理和 Cauchy 积分定理计算下列积分：
+\[\int_{-\infty}^{\infty}\frac{x\cos x}{x^{2}-2x+10}\,\mathrm{d}x.\]
+\end{problem}
+
+\begin{problem}{习题 5.5.1 (7)}{5.5 利用残数定理计算定积分}
+利用残数定理和 Cauchy 积分定理计算下列积分：
+\[\int_{0}^{\infty}\frac{x\sin ax}{x^{2}+b^{2}}\,\mathrm{d}x \quad (a,b>0).\]
+\end{problem}
+
+\begin{problem}{习题 5.5.1 (8)}{5.5 利用残数定理计算定积分}
+利用残数定理和 Cauchy 积分定理计算下列积分：
+\[\int_{0}^{\infty}\frac{\cos x}{(1+x^{2})^{3}}\,\mathrm{d}x.\]
+\end{problem}
+
+\begin{problem}{习题 5.5.1 (9)}{5.5 利用残数定理计算定积分}
+利用残数定理和 Cauchy 积分定理计算下列积分：
+\[\int_{0}^{\infty}\left(\frac{\sin x}{x}\right)^{2}\mathrm{d}x.\]
+（提示：考虑 $\frac{\mathrm{e}^{2\mathrm{i}z}-1}{z^{2}}$ 沿图 5.9 所示的曲线上的积分。）
+\begin{center}\input{figures/chapter5/fig_5_9.tex}\\[2pt]{\small 图 5.9}\end{center}
+\end{problem}
+
+\begin{problem}{习题 5.5.1 (10)}{5.5 利用残数定理计算定积分}
+利用残数定理和 Cauchy 积分定理计算下列积分：
+\[\int_{0}^{\infty}\left(\frac{\sin x}{x}\right)^{3}\mathrm{d}x.\]
+（提示：考虑 $\frac{\mathrm{e}^{3\mathrm{i}z}-3\mathrm{e}^{\mathrm{i}z}+2}{z^{3}}$ 沿图 5.9 所示的曲线上的积分。）
+\begin{center}\input{figures/chapter5/fig_5_9.tex}\\[2pt]{\small 图 5.9}\end{center}
+\end{problem}
+
+\begin{problem}{习题 5.5.1 (11)}{5.5 利用残数定理计算定积分}
+利用残数定理和 Cauchy 积分定理计算下列积分：
+\[\int_{0}^{\infty}\frac{x^{p}}{1+x^{2}}\,\mathrm{d}x \quad (-1<p<1).\]
+\end{problem}
+
+\begin{problem}{习题 5.5.1 (12)}{5.5 利用残数定理计算定积分}
+利用残数定理和 Cauchy 积分定理计算下列积分：
+\[\int_{0}^{\infty}\frac{x^{p}}{x^{2}+2x\cos\lambda+1}\,\mathrm{d}x \quad (-1<p<1,\ -\pi<\lambda<\pi).\]
+\end{problem}
+
+\begin{problem}{习题 5.5.1 (13)}{5.5 利用残数定理计算定积分}
+利用残数定理和 Cauchy 积分定理计算下列积分：
+\[\int_{0}^{\infty}\frac{1}{1+x^{p}}\,\mathrm{d}x \quad (p>1).\]
+\end{problem}
+
+\begin{problem}{习题 5.5.1 (14)}{5.5 利用残数定理计算定积分}
+利用残数定理和 Cauchy 积分定理计算下列积分：
+\[\int_{-\infty}^{\infty}\frac{\mathrm{e}^{px}}{1+\mathrm{e}^{x}}\,\mathrm{d}x \quad (0<p<1).\]
+\end{problem}
+
+\begin{problem}{习题 5.5.1 (15)}{5.5 利用残数定理计算定积分}
+利用残数定理和 Cauchy 积分定理计算下列积分：
+\[\int_{0}^{1}\frac{x^{1-p}(1-x)^{p}}{1+x^{2}}\,\mathrm{d}x \quad (-1<p<2).\]
+（提示：考虑 $\frac{z^{1-p}(1-z)^{p}}{1+z^{2}}$ 沿图 5.10 所示的曲线上的积分。）
+\begin{center}\input{figures/chapter5/fig_5_10.tex}\\[2pt]{\small 图 5.10}\end{center}
+\end{problem}
+
+\begin{problem}{习题 5.5.1 (16)}{5.5 利用残数定理计算定积分}
+利用残数定理和 Cauchy 积分定理计算下列积分：
+\[\int_{0}^{1}\frac{1}{(1+x)^{2}}\sqrt{\frac{(1-x)^{3}}{x}}\,\mathrm{d}x.\]
+\end{problem}
+
+\begin{problem}{习题 5.5.1 (17)}{5.5 利用残数定理计算定积分}
+利用残数定理和 Cauchy 积分定理计算下列积分：
+\[\int_{-1}^{1}\frac{\sqrt[4]{(1-x)^{3}(1+x)}}{1+x^{2}}\,\mathrm{d}x.\]
+\end{problem}
+
+\begin{problem}{习题 5.5.1 (18)}{5.5 利用残数定理计算定积分}
+利用残数定理和 Cauchy 积分定理计算下列积分：
+\[\int_{0}^{\infty}\frac{\log x}{x^{2}+2x+2}\,\mathrm{d}x.\]
+\end{problem}
+
+\begin{problem}{习题 5.5.1 (19)}{5.5 利用残数定理计算定积分}
+利用残数定理和 Cauchy 积分定理计算下列积分：
+\[\int_{0}^{\infty}\frac{\log^{2}x}{x^{2}+a^{2}}\,\mathrm{d}x \quad (a>0).\]
+\end{problem}
+
+\begin{problem}{习题 5.5.1 (20)}{5.5 利用残数定理计算定积分}
+利用残数定理和 Cauchy 积分定理计算下列积分：
+\[\int_{0}^{\infty}\frac{\sqrt{x}\log x}{x^{2}+1}\,\mathrm{d}x.\]
+\end{problem}
+
+\begin{problem}{习题 5.5.1 (21)}{5.5 利用残数定理计算定积分}
+利用残数定理和 Cauchy 积分定理计算下列积分：
+\[\int_{0}^{\infty}\frac{\log x}{x^{2}-1}\,\mathrm{d}x.\]
+（提示：考虑 $\frac{\log z}{z^{2}-1}$ 沿图 5.11 所示的曲线上的积分。）
+\begin{center}\input{figures/chapter5/fig_5_11.tex}\\[2pt]{\small 图 5.11}\end{center}
+\end{problem}
+
+\begin{problem}{习题 5.5.1 (22)}{5.5 利用残数定理计算定积分}
+利用残数定理和 Cauchy 积分定理计算下列积分：
+\[\int_{0}^{1}\frac{1}{x+1}\log\left(\frac{1-x}{x}\right)\mathrm{d}x.\]
+\end{problem}
+
+\begin{problem}{习题 5.5.1 (23)}{5.5 利用残数定理计算定积分}
+利用残数定理和 Cauchy 积分定理计算下列积分：
+\[\int_{0}^{\infty}\log\left(\frac{\mathrm{e}^{x}+1}{\mathrm{e}^{x}-1}\right)\mathrm{d}x.\]
+\end{problem}
+
+\begin{problem}{习题 5.5.1 (24)}{5.5 利用残数定理计算定积分}
+利用残数定理和 Cauchy 积分定理计算下列积分：
+\[\int_{0}^{\infty}\frac{\sin x}{\mathrm{e}^{x}-1}\,\mathrm{d}x.\]
+（提示：考虑 $\frac{\mathrm{e}^{\mathrm{i}z}}{\mathrm{e}^{z}-1}$ 沿图 5.12 所示的曲线上的积分。）
+\begin{center}\input{figures/chapter5/fig_5_12.tex}\\[2pt]{\small 图 5.12}\end{center}
+\end{problem}
+
+\begin{problem}{习题 5.5.1 (25)}{5.5 利用残数定理计算定积分}
+利用残数定理和 Cauchy 积分定理计算下列积分：
+\[\int_{0}^{\infty}\frac{x}{\mathrm{e}^{x}+1}\,\mathrm{d}x.\]
+（提示：考虑 $\frac{z^{2}}{\mathrm{e}^{z}+1}$ 沿图 5.13 所示的曲线上的积分。）
+\begin{center}\input{figures/chapter5/fig_5_13.tex}\\[2pt]{\small 图 5.13}\end{center}
+\end{problem}
+
+\begin{problem}{习题 5.5.1 (26)}{5.5 利用残数定理计算定积分}
+利用残数定理和 Cauchy 积分定理计算下列积分：
+\[\int_{0}^{\infty}x^{n}\mathrm{e}^{-x^{\frac{1}{4}}}\sin x^{\frac{1}{4}}\,\mathrm{d}x \quad (n=0,1,2,\cdots).\]
+（提示：考虑 $z^{4n+3}\mathrm{e}^{-z+\mathrm{i}z}$ 沿图 5.14 所示的曲线上的积分。）
+\begin{center}\input{figures/chapter5/fig_5_14.tex}\\[2pt]{\small 图 5.14}\end{center}
+\end{problem}
+
+\begin{problem}{习题 5.5.1 (27)}{5.5 利用残数定理计算定积分}
+利用残数定理和 Cauchy 积分定理计算下列积分：
+\[\int_{-\infty}^{\infty}\mathrm{e}^{-(x+\mathrm{i}a)^{2}}\,\mathrm{d}x \quad (a\in\mathbb{R}).\]
+\end{problem}
+
+\begin{problem}{习题 5.5.1 (28)}{5.5 利用残数定理计算定积分}
+利用残数定理和 Cauchy 积分定理计算下列积分：
+\[\int_{0}^{\infty}\mathrm{e}^{-ax^{2}}\cos bx^{2}\,\mathrm{d}x \quad (a>0).\]
+（提示：考虑 $\mathrm{e}^{z^{2}(-a+\mathrm{i}b)}$ 沿图 5.15 所示的曲线上的积分，其中 $\varphi$ 待定。）
+\begin{center}\input{figures/chapter5/fig_5_15.tex}\\[2pt]{\small 图 5.15}\end{center}
+\end{problem}
+
+\begin{problem}{习题 5.5.1 (29)}{5.5 利用残数定理计算定积分}
+利用残数定理和 Cauchy 积分定理计算下列积分：
+\[\int_{0}^{\frac{\pi}{2}}\log\sin\theta\,\mathrm{d}\theta.\]
+（提示：先求出广义积分 $\int_{0}^{\frac{\pi}{2}}\log|\mathrm{e}^{\mathrm{i}\theta}-1|\,\mathrm{d}\theta$。）
+\end{problem}
+
+\begin{problem}{习题 5.5.1 (30)}{5.5 利用残数定理计算定积分}
+利用残数定理和 Cauchy 积分定理计算下列积分：
+\[\int_{0}^{\pi}\frac{x\sin x}{1-2a\cos x+a^{2}}\,\mathrm{d}x \quad (a>0).\]
+（提示：考虑 $\frac{z}{a-\mathrm{e}^{-\mathrm{i}z}}$ 沿图 5.16 所示的曲线上的积分。）
+\begin{center}\input{figures/chapter5/fig_5_16.tex}\\[2pt]{\small 图 5.16}\end{center}
+\end{problem}
+
+\begin{problem}{习题 5.5.1 (31)}{5.5 利用残数定理计算定积分}
+利用残数定理和 Cauchy 积分定理计算下列积分：
+\[\int_{0}^{\infty}\frac{\log(1+x^{2})}{1+x^{2}}\,\mathrm{d}x.\]
+\end{problem}
+
+\begin{problem}{习题 5.5.2}{5.5 利用残数定理计算定积分}
+设 $f(z)$ 是有理函数，在 $[0, \infty)$ 上无极点，并且 $\infty$ 是 $f(z)$ 的零点。证明：
+
+\[
+\int_ {0} ^ {\infty} \frac {f (x)}{(\log x) ^ {2} + \pi^ {2}} \mathrm{d} x = \sum_ {k = 1} ^ {n} \operatorname{Res} \left(\frac {f (z)}{\operatorname{Log} z - \pi \mathrm{i}}, a _ {k}\right),
+\]
+
+其中，$a_1 = -1, a_2, a_3, \cdots, a_n$ 是 $f(z)$ 在 $\mathbb{C}$ 中的全部彼此不同的极点，$\log z = \log |z| + i\operatorname{Arg} z, 0 < \operatorname{Arg} z < 2\pi, z \in \mathbb{C} \setminus [0, \infty)$.
+\end{problem}
+
+\begin{problem}{习题 5.6.1}{5.6 一般域上的Mittag-Leffler定理、Weierstrass因子分解定理和插值定理}
+设 $f$ 和 $g$ 都是域 $D$ 上的亚纯函数，它们的零点集和极点集相同，并且相应的零点阶数和极点阶数也相同。证明：必存在 $h \in H(D)$，使得 $\frac{f(z)}{g(z)} = \mathrm{e}^{h(z)}, \forall z \in D$。
+\end{problem}
+
+\begin{problem}{习题 5.6.2}{5.6 一般域上的Mittag-Leffler定理、Weierstrass因子分解定理和插值定理}
+设 $\{a_{n}\}$ 是域 $D$ 中互不相同并且在 $D$ 内部无极限点的点列，Laurent 级数
+
+\[
+\psi_ {n} (z) = \sum_ {j = 1} ^ {\infty} \frac {c _ {n , j}}{(z - a _ {n}) ^ {j}} (n = 1, 2, \dots)
+\]
+
+在 $D$ 上除了 $a_{n}$ 外的其他点处都全纯. 证明: 存在 $f \in H\big(D \setminus \{a_{n}: n \in \mathbb{N}\}\big)$, 使得 $f$ 在每个 $a_{n}$ 处的 Laurent 展开式的主要部分恰为 $\psi_{n}(z)$.
+\end{problem}
+
+\begin{problem}{习题 5.6.3}{5.6 一般域上的Mittag-Leffler定理、Weierstrass因子分解定理和插值定理}
+证明：$f$ 是域 $D$ 上的亚纯函数，当且仅当存在 $g, h \in H(D), h \neq 0$，使得 $f(z) = \frac{g(z)}{h(z)}, \forall z \in D$.
+\end{problem}
+
+\begin{problem}{习题 5.6.4}{5.6 一般域上的Mittag-Leffler定理、Weierstrass因子分解定理和插值定理}
+（插值定理的推广）设 $\{a_{n}\}$ 是域 $D$ 中互不相同并且在 $D$ 内部无极限点的点列，Laurent 级数
+
+\[
+\varphi_ {n} (z) = \sum_ {j = - \infty} ^ {\infty} b _ {n, j} (z - a _ {n})) ^ {j} (n = 1, 2, \dots)
+\]
+
+在 $D$ 上除了 $a_{n}$ 外的其他点处都全纯. 证明: 对于任意整数列 $\{k_{n}\}$, 必存在 $D \setminus \{a_{n}, n \in \mathbb{N}\}$ 上的全纯函数 $f$, 使得 $f$ 在每个 $a_{n}$ 处的 Laurent 展开式恰为
+
+\[
+\sum_ {j = - \infty} ^ {k _ {n}} b _ {n, j} (z - a _ {n}) ^ {j} + \sum_ {j = k _ {n} + 1} ^ {\infty} c _ {n, j} (z - a _ {n}) ^ {j}.
+\]
+\end{problem}
+
+\begin{problem}{习题 5.6.5}{5.6 一般域上的Mittag-Leffler定理、Weierstrass因子分解定理和插值定理}
+设 $a_{1}, a_{2}$ 是域 $D$ 中的两个不同点. Laurent 级数
+
+\[
+\varphi_ {n} (z) = \sum_ {j = - \infty} ^ {\infty} b _ {n, j} (z - a _ {n}) ^ {j} (n = 1, 2)
+\]
+
+在 $D$ 上除了 $a_{n}$ 外的其他点处都全纯. 举例说明, 通常不存在 $D \setminus \{a_{1}, a_{2}\}$ 上的全纯函数 $f$, 使得 $f$ 在 $a_{1}$ 和 $a_{2}$ 处的 Laurent 展开式分别为 $\varphi_{1}(z)$ 和 $\varphi_{2}(z)$.
+\end{problem}
+
+\begin{problem}{习题 5.6.6}{5.6 一般域上的Mittag-Leffler定理、Weierstrass因子分解定理和插值定理}
+证明：Weferstrass因子分并定理对一般域成立.
+\end{problem}
+
+\begin{problem}{习题 5.6.7}{5.6 一般域上的Mittag-Leffler定理、Weierstrass因子分解定理和插值定理}
+证明：插值定理对于一般的域成立.
+\end{problem}
+
+\begin{problem}{习题 5.7.1}{5.7 特殊域上的Mittag-Leffler定理、 Weierstrass因子分解定理和Blaschke 乘积}
+用极点处 Laurent 级数的主续部分表示下列 C 上的亚纯函数：
+
+(1) $\frac{1}{\mathrm{e}^z - 1}$;
+
+(2) $\frac{1}{\cos z}$;
+
+(3) $\tan z$;
+
+(4) $\frac{1}{\sin z} - \frac{1}{z}$.
+\end{problem}
+
+\begin{problem}{习题 5.7.2}{5.7 特殊域上的Mittag-Leffler定理、 Weierstrass因子分解定理和Blaschke 乘积}
+将下列整函数进行因子分解：
+
+(1) $e^z - 1$; (2) $e^{az} - e^{bz}$;
+
+(2) $\mathrm{e}^{az} - \mathrm{e}^{bz}$;
+
+(3) $\cos z$;
+
+(4) $\cos z - \sin z$.
+\end{problem}
+
+\begin{problem}{习题 5.7.3}{5.7 特殊域上的Mittag-Leffler定理、 Weierstrass因子分解定理和Blaschke 乘积}
+设 $\{a_{n}\}$ 是 $B(0, R) \setminus \{0\}$ 中互不相同的点列，$\{b_{n}\}$ 是点列 $\{a_{n}\}$ 关于圆周 $\partial B(0, R)$ 的对称点列，$\{k_{n}\}$ 是自然数列。证明：若 $\sum_{n=1}^{\infty} k_{n}(R - |a_{n}|) < \infty$，则
+
+\[
+\left\{\prod_ {j = 1} ^ {n} \left(\frac {z - a _ {j}}{z - b _ {j}}\right) ^ {k _ {j}} \right\}
+\]
+
+在 $B(0, R)$ 上内闭一致收敛于一个全纯映射 $f: B(0, R) \to B(0, 1)$，使得 $f$ 恰以 $\{a_n\}$ 为其零点集，且 $f$ 在每个 $a_n$ 处的零点阶数恰为 $k_n$。
+\end{problem}
+
+\begin{problem}{习题 5.7.4}{5.7 特殊域上的Mittag-Leffler定理、 Weierstrass因子分解定理和Blaschke 乘积}
+设 $\{a_{n}\}$ 是 $\mathbb{C} \setminus \{0\}$ 中互不相同的点列，$\{k_{n}\}$ 是自然数列。证明：若 $\sum_{n=1}^{\infty} \frac{k_{n}}{|a_{n}|}$ 收敛，则
+
+\[
+\left\{\prod_ {j = 1} ^ {n} \left(1 - \frac {z}{a _ {j}}\right) ^ {k _ {j}} \right\}
+\]
+
+在 $\mathbb{C}$ 上内闭一致收敛于一个整函数 $f$，使得 $f$ 恰以 $\{a_n\}$ 为其零点集，且 $f$ 在每个 $a_n$ 处的零点阶数恰为 $k_n$。
+
+（提示： $\sum_{n=1}^{\infty}\frac{k_n}{z-a_n}$ 在  $\mathbb{C}\backslash\{a_n:n\in\mathbb{N}\}$ 上内闭一致收敛.）
+\end{problem}
+
+\begin{problem}{习题 5.7.5}{5.7 特殊域上的Mittag-Leffler定理、 Weierstrass因子分解定理和Blaschke 乘积}
+设 $\{a_{n}\}$ 是 $\mathbb{C} \setminus \{0\}$，证明不存在自然数 $\{k_{n}\}$ 若自然数然 $k_{n}$：若存在自然数 $m$，使得 $\sum_{n=1}^{\infty} \frac{1}{|a_{n}|^{m+1}}$ 收敛，则
+
+\[
+\left\{\prod_ {j = 1} ^ {n} \left[ \left(1 - \frac {z}{a _ {j}}\right) \mathrm{e} ^ {\frac {z}{a _ {j}} + \frac {1}{2} \left(\frac {z}{a _ {j}}\right) ^ {2} + \dots + \frac {1}{n} \left(\frac {z}{a _ {j}}\right) ^ {m}} \right] ^ {k _ {j}} \right\}
+\]
+
+在 $\mathbb{C}$ 上内闭一致收敛于一个整函数 $f$，使得 $f$ 恰以 $\{a_n\}$ 为其零点集，且 $f$ 在每个 $a_n$ 处的零点阶数恰为 $k_n$。
+
+（提示： $\sum_{n=1}^{\infty} k_n \left( \frac{1}{z - a_n} + \frac{1}{a_n} + \frac{z}{a_n^2} + \cdots + \frac{z^{m-1}}{a_n^m} \right)$ 在  $\mathbb{C} \setminus \{a_n : n \in \mathbb{N}\}$ 上内闭一致收敛。）
+\end{problem}
+
+\begin{problem}{习题 5.7.6}{5.7 特殊域上的Mittag-Leffler定理、 Weierstrass因子分解定理和Blaschke 乘积}
+设 $\{a_{n}\}$ 是 $\mathbb{C} \backslash \{0\}$ 中互不相同的点列，$\{k_{n}\}$ 是自然数列。证明：若存在自然数列 $\{p_{n}\}$，使得全纯函数项级数
+
+\[
+\sum_ {m = 1} ^ {\infty} k _ {n} \left(\frac {z}{a _ {n}}\right) ^ {p _ {n} + 1}
+\]
+
+在 $\mathbb{C}$ 上绝对收敛，则
+
+\[
+\left\{\prod_ {j = 1} ^ {n} \left[ \left(1 - \frac {z}{a _ {j}}\right) \mathrm{e} ^ {\frac {z}{a _ {j}} + \frac {1}{2} \left(\frac {z}{a _ {j}}\right) ^ {2} + \dots + \frac {1}{p _ {j}} \left(\frac {z}{a _ {j}}\right) ^ {p _ {j}}} \right] ^ {k _ {j}} \right\}
+\]
+
+在 $\mathbb{C}$ 上内闭一致收敛于一个整函数 $f$，使得 $f$ 恰以 $\{a_n\}$ 为其零点集，且 $f$ 在每个 $a_n$ 处的零点阶数恰为 $k_n$。
+
+（提示： $\sum_{n=1}^{\infty}k_{n}\left(\frac{1}{z-a_{n}}+\frac{1}{a_{n}}+\frac{z}{a_{n}^{2}}+\cdots+\frac{z^{p_{n}-1}}{a_{n}^{p_{n}}}\right)$ 在 $\mathbb{C}\backslash\{a_{n}:n\in\mathbb{N}\}$ 上内闭一致收敛.）
+\end{problem}
+
+\begin{problem}{习题 5.7.7}{5.7 特殊域上的Mittag-Leffler定理、 Weierstrass因子分解定理和Blaschke 乘积}
+设 $\{a_{n}\}$ 是 $\mathbb{C} \backslash \{0\}$ 中互不相同的点列，$\{k_{n}\}$ 是自然数列。证明：若 $\lim_{n \to \infty} |a_{n}| = \infty$，则
+
+\[
+\left\{\prod_ {j = 1} ^ {n} \left[ \left(1 - \frac {z}{a _ {j}}\right) \mathrm{e} ^ {\frac {z}{a _ {j}} + \frac {1}{2} \left(\frac {z}{a _ {j}}\right) ^ {2} + \dots + \frac {1}{j k _ {j}} \left(\frac {z}{a _ {j}}\right) ^ {j k _ {j}}} \right] ^ {k _ {j}} \right\}
+\]
+
+在 $\mathbb{C}$ 上内闭一致收敛于一个整函数 $f$，使得 $f$ 恰以 $\{a_n\}$ 为其零点集，且 $f$ 在每个 $a_n$ 处的零点阶数恰为 $k_n$。
+\end{problem}
+
+\begin{problem}{习题 5.7.8}{5.7 特殊域上的Mittag-Leffler定理、 Weierstrass因子分解定理和Blaschke 乘积}
+设 $f$ 是非常数的整函数，$f$ 在 $\mathbb{C}\backslash\{0\}$ 中的点不相同的零点集是 $\{a_{n}\}$，其相应的零点阶数为 $\{k_{n}\}$，$k_{0}=\operatorname{Res}\left(\frac{f^{\prime}(z)}{f(z)},0\right)$。证明：一定存在整函数 $g$，使得
+
+\[
+f (z) = \mathrm{e} ^ {g (z)} z ^ {k _ {0}} \prod_ {n = 1} ^ {\infty} \left[ \left(1 - \frac {z}{a _ {n}}\right) \mathrm{e} ^ {\frac {z}{a _ {n}} + \frac {1}{z} \left(\frac {z}{a _ {n}}\right) ^ {2} + \dots + \frac {1}{n k _ {n}} \left(\frac {z}{a _ {n}}\right) ^ {n k _ {n}}} \right] ^ {k _ {n}}.
+\]
+\end{problem}
+
+\begin{problem}{习题 5.7.9}{5.7 特殊域上的Mittag-Leffler定理、 Weierstrass因子分解定理和Blaschke 乘积}
+设 $f$ 是有理函数，$\infty$ 是 $f$ 的至少 2 阶的零点，并且 $f$ 的全部互不相同的极点 $a_{1}, a_{2}, \cdots, a_{m}$ 都不是整数. 证明：
+
+(1) 
+
+\[
+\sum_ {n = - \infty} ^ {\infty} f (n) = - \pi \sum_ {k = 1} ^ {m} \operatorname{Res} \left(f (z) \cot \pi z, a _ {k}\right);
+\]
+
+(2) 
+
+\[
+\sum_ {n = - \infty} ^ {\infty} (- 1) ^ {n} f (n) = - \pi \sum_ {k = 1} ^ {m} \operatorname{Res} \left(\frac {f (z)}{\sin \pi z}, a _ {k}\right).
+\]
+\end{problem}
+
+\begin{problem}{习题 5.7.10}{5.7 特殊域上的Mittag-Leffler定理、 Weierstrass因子分解定理和Blaschke 乘积}
+求下列级数的和：
+
+(1) $\sum_{n=-\infty}^{\infty}\frac{1}{(a+n)^2},\sum_{n=-\infty}^{\infty}\frac{(-1)^n}{(a+n)^2}(a$不是整数);
+
+(2) $\sum_{n=0}^{\infty} \frac{1}{n^2 + a^2}, \sum_{n=0}^{\infty} \frac{(-1)^n}{n^2 + a^2} (a > 0)$;
+
+(3) 
+
+\[
+\sum_ {n = 0} ^ {\infty} \frac {(- 1) ^ {n}}{(2 n + 1) ^ {3}};
+\]
+
+(4) 
+
+\[
+\sum_ {n = 1} ^ {\infty} \frac {1}{n ^ {2 k}} (k \in \mathbb {N}).
+\]
+\end{problem}
+
+\begin{problem}{习题 5.7.11}{5.7 特殊域上的Mittag-Leffler定理、 Weierstrass因子分解定理和Blaschke 乘积}
+设 $f$ 是 $B(0, R)$ 上非常数的有界全纯函数，$\{a_n\}$ 是 $f$ 在 $B(0, R) \setminus \{0\}$ 中的互不相同的零点集，$\{k_n\}$ 是相应的零点阶数。证明：
+
+\[
+\sum_ {n = 1} ^ {\infty} k _ {n} (R - | a _ {n} |) <  \infty .
+\]
+\end{problem}
+
+\begin{problem}{习题 5.7.12}{5.7 特殊域上的Mittag-Leffler定理、 Weierstrass因子分解定理和Blaschke 乘积}
+设 $f$ 是 $B(0, R)$ 上非常数的有界全纯函数，$f$ 在 $B(0, R) \setminus \{0\}$ 中的全部互不相同的零点集为 $\{a_n\}$，相应的零点阶数为 $\{k_n\}, k_0 = \operatorname{Res} \left( \frac{f'(z)}{f(z)}, 0 \right)$. 证明：一定存在 $B(0, R)$ 上无零点的有界全纯函数 $g$，使得
+
+\[
+f (z) = g (z) z ^ {k _ {0}} \prod_ {n = 1} ^ {\infty} \left(\frac {R (a _ {n} - z)}{R ^ {2} - \bar {a} _ {n} z}\right) ^ {k _ {n}} \left(\frac {| a _ {n} |}{a _ {n}}\right) ^ {k _ {n}}, \forall z \in B (0, R).
+\]
+\end{problem}

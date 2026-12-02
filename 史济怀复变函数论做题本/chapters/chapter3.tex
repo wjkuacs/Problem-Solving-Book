@@ -1,0 +1,501 @@
+\bookchapter{3}{全纯函数的积分表示}
+
+\booksection{正文例题}
+
+\begin{problem}{例 3.1.3}{3.1 复变函数的积分}
+设可求长曲线 $z = \gamma(t) (a \leqslant t \leqslant b)$ 的起点为 $\alpha$，终点为 $\beta$，证明：
+
+\[
+\int_ {\gamma} \mathrm{d} z = \beta - \alpha ,
+\]
+
+\[
+\int_ {\gamma} z \mathrm{d} z = \frac {1}{2} (\beta^ {2} - \alpha^ {2}).
+\]
+\end{problem}
+
+\begin{problem}{例 3.1.4}{3.1 复变函数的积分}
+计算积分 $\int_{\gamma} \frac{\mathrm{d}z}{(z - a)^n}$，这里，$n$ 是任意整数，$\gamma$ 是以 $a$ 维中心、以 $r$ 为半径的圆周.
+\end{problem}
+
+\begin{problem}{例 3.2.7}{3.2 Cauchy积分定理}
+设 $y$ 是一可求长简单闭曲线，$a \neq y$，试计算积分
+
+\[
+\int_ {\gamma} \frac {\mathrm{d} z}{z - a}.
+\]
+\end{problem}
+
+\begin{problem}{例 3.2.8}{3.2 Cauchy积分定理}
+设 $\gamma$ 是一可求长简单闭曲线, $a, b \notin \gamma$, 试计算积分
+
+\[
+I = \int_ {\gamma} \frac {\mathrm{d} z}{(z - a) (z - b)}.
+\]
+\end{problem}
+
+\begin{problem}{例 3.4.5}{3.4 Cauchy积分公式}
+计算积分
+
+\[
+\int_ {| z | = 2} \frac {\mathrm{d} z}{z ^ {2} (z ^ {2} + 1 6)}.
+\]
+\end{problem}
+
+\begin{problem}{例 3.4.7}{3.4 Cauchy积分公式}
+计算积分
+
+\[
+\int_ {| z | = 2} \frac {\mathrm{d} z}{(z ^ {3} - 1) (z + 4) ^ {2}}.
+\]
+\end{problem}
+
+\booksection{课后习题}
+
+\begin{problem}{习题 3.1.1}{3.1 复变函数的积分}
+计算积分 $\int \frac{2z - 3}{z} dz$，其中，$\gamma$ 为
+
+(1) 沿圆周 $\{z : |z| = 2\}$ 的上半圆，从 -2 到 2；
+(2) 沿圆周长：$|z|=2\}$ 的下半圆，从 -2 到 2；
+
+(3) 沿圆周 $\{z : |z| = 2\}$ 的正向.
+\end{problem}
+
+\begin{problem}{习题 3.1.2}{3.1 复变函数的积分}
+计算积分 $\int_{|z|=1}^{1} \frac{dz}{z + \frac{1}{2}}$，并证明：
+
+\[
+\int_ {0} ^ {\pi} \frac {1 + 2 \cos \theta}{5 + 4 \cos \theta} \mathrm{d} \theta = 0.
+\]
+\end{problem}
+
+\begin{problem}{习题 3.1.3}{3.1 复变函数的积分}
+计算积分 $\int_{|z|=3} \frac{2z-1}{z(z-1)} dz$.
+\end{problem}
+
+\begin{problem}{习题 3.1.4}{3.1 复变函数的积分}
+如果多项式 $Q(z)$ 比多项式 $P(z)$ 高两次，试证：
+
+\[
+\lim _ {R \to \infty} \int_ {| z | = R} \frac {P (z)}{Q (z)} \mathrm{d} z = 0.
+\]
+\end{problem}
+
+\begin{problem}{习题 3.1.5}{3.1 复变函数的积分}
+计算积分 $\int z^{n}\bar{z}^{k}dz$，其中，$n, k$ 为整数.
+\end{problem}
+
+\begin{problem}{习题 3.1.6}{3.1 复变函数的积分}
+设 $f \in C^{1}(D)$, $\gamma$ 是域 $D$ 中分别以 $a$ 和 $b$ 为起点和终点的可求长曲线. 证明:
+
+\[
+\int_ {\gamma} \left\{\frac {\partial f (z)}{\partial z} \mathrm{d} z + \frac {\partial f (z)}{\partial \bar {z}} \mathrm{d} \bar {z} \right\} = f (b) - f (a).
+\]
+\end{problem}
+
+\begin{problem}{习题 3.1.7}{3.1 复变函数的积分}
+设 $\gamma$ 是可求长曲线，$\varphi$ 在 $\gamma$ 上全纯，$\Gamma = \varphi(\gamma)$. 证明：
+
+(1) $F$ 也是可求长曲线；
+
+(2) 如果 $f$ 在 $\Gamma$ 上连续, 那么
+
+\[
+\int_ {F} f (w) \mathrm{d} w = \int_ {Y} f (\varphi (z)) \varphi^ {\prime} (z) \mathrm{d} z.
+\]
+\end{problem}
+
+\begin{problem}{习题 3.1.8}{3.1 复变函数的积分}
+设 $\gamma$ 是域 $D$ 中以 $a$ 为起点、以 $b$ 为终点的可求长曲线，$f, g \in H(D) \cap C^{1}(D)$. 证明分部积分公式：
+
+\[
+\int_ {\gamma} f (z) g ^ {\prime} (z) \mathrm{d} z = f (z) g (z) \Big | _ {a} ^ {b} - \int_ {\gamma} f ^ {\prime} (z) g (z) \mathrm{d} z.
+\]
+\end{problem}
+
+\begin{problem}{习题 3.1.9}{3.1 复变函数的积分}
+设 $\gamma$ 是正时可求部的简单闭曲线，证明 $\gamma$ 内部的面积为
+
+\[
+\frac {1}{2 \mathrm{i}} \int_ {\gamma} \bar {z} \mathrm{d} z.
+\]
+\end{problem}
+
+\begin{problem}{习题 3.1.10}{3.1 复变函数的积分}
+设单叶全纯映射 $f$ 将可求长简单闭曲线 $\gamma$ 映为正向简单闭曲线 $\Gamma$, 证明: $\Gamma$ 内部的面积为
+
+\[
+\frac {1}{2 \mathrm{i}} \int_ {\gamma} \overline {{{{f (z)}}}} f ^ {\prime} (z) \mathrm{d} z.
+\]
+\end{problem}
+
+\begin{problem}{习题 3.1.11}{3.1 复变函数的积分}
+设 $f$ 在 $z_{0}$ 处连续，证明：
+
+(1) $\lim_{r\to 0}\frac{1}{2\pi}\int_0^{2\pi}f(z_0 + r\mathrm{e}^{\mathrm{i}\theta})\mathrm{d}\theta = f(z_0);$
+
+(2) $\lim_{r\to 0}\frac{1}{2\pi i}\int f + \frac{f(z)}{z - z_0} dz = f(z_0).$
+\end{problem}
+
+\begin{problem}{习题 3.1.12}{3.1 复变函数的积分}
+设 $D = \{z \in \mathbb{C} : \theta_0 < \arg(z - a) < \theta_0 + a\}, (0 < a \leq 2\pi), f$ 在 $\overline{D} \setminus \{a\}$ 上连续. 证明：
+
+(1) 如果 $\lim_{\substack{z\to a\\ z\in \overline{D}\setminus \{a\}}} (z - a)f(z) = A$ ，那么
+
+\[
+\lim_{r\to 0}\int \limits_{\substack{|z - a| = r\\ z\in \overline{D}}}f(z)\mathrm{d}z = \mathrm{i}\alpha A;
+\]
+
+(2) 如果 $\lim_{\substack{z\to \infty \\ z\in \overline{D}\setminus \{a\}}} (z - a)f(z) = B$，那么
+
+\[
+\lim_{R\to \infty}\int \limits_{\substack{|z - a| = R\\ z\in \overline{D}}}f(z)\mathrm{d}z = \mathrm{i}\alpha B;
+\]
+\end{problem}
+
+\begin{problem}{习题 3.1.13}{3.1 复变函数的积分}
+设 $D$ 是域, $f \in C^{1}(D)$. 证明: $f$ 在 $D$ 上全纯的充分必要条件是对任意 $a \in D$, 均有
+
+\[
+\lim _ {r \rightarrow 0} \frac {1}{\pi r ^ {2}} \int_ {| z - a | = r} f (z) \mathrm{d} z = 0.
+\]
+\end{problem}
+
+\begin{problem}{习题 3.2.1}{3.2 Cauchy积分定理}
+计算积分：
+
+(1) $\int \frac{|\mathrm{d}z|}{|z - a|^2}, |a| \neq r$;
+
+(2) $\int_{|z| = 2}\frac{2z - 1}{z(z - 1)}\mathrm{d}z;$
+
+(3) $\int\limits_{|z|=5}\frac{z\mathrm{d}z}{z^{4}-1};$
+
+(4) $\int \frac{\mathrm{e}^z}{z^2 + a^2}\mathrm{d}z, a > 0.$
+
+\[
+|z|=2a
+\]
+\end{problem}
+
+\begin{problem}{习题 3.2.2}{3.2 Cauchy积分定理}
+设 $f$ 在 $\{z : f < |z| < \infty\}$ 中全级，且 $\lim_{z \to \infty} z f(z) = A$。证明：
+
+\[
+\int_ {| z | = R} f (z) \mathrm{d} z = 2 \pi \mathrm{i} A,
+\]
+
+这里，$R > r$.
+\end{problem}
+
+\begin{problem}{习题 3.2.3}{3.2 Cauchy积分定理}
+设 $n$ 为正整数，试通过计算积分
+
+\[
+\int_ {| z | = 1} \left(z + \frac {1}{z}\right) ^ {n} \frac {\mathrm{d} z}{z}
+\]
+
+证明
+
+\[
+\int_ {0} ^ {2 \pi} \cos^ {2 n} \theta \mathrm{d} \theta = 2 \pi \frac {(2 n - 1) ! !}{(2 n) ! !}.
+\]
+\end{problem}
+
+\begin{problem}{习题 3.2.4}{3.2 Cauchy积分定理}
+设 $0 < r < R, f$ 在 $B(0, R)$ 中全纯. 证明：
+
+(1) $f(0) = \frac{1}{2\pi}\int_{0}^{2\pi}f(r e^{\mathrm{i}\theta})\mathrm{d}\theta ;$
+
+(2) $f(0) = \frac{1}{\pi r^2} \iint_{|z| < r} f(z) \, \mathrm{d}x \, \mathrm{d}y$.
+\end{problem}
+
+\begin{problem}{习题 3.2.5}{3.2 Cauchy积分定理}
+设 $u$ 是 $B(0, R)$ 中的调和函数，$0 < r < R$. 证明：
+
+\[
+u (0) = \frac {1}{2 \pi} \int_ {0} ^ {2 \pi} u (r e ^ {i \theta}) d \theta .
+\]
+\end{problem}
+
+\begin{problem}{习题 3.2.6}{3.2 Cauchy积分定理}
+设 $0 < r < 1$. 证明：
+
+\[
+\int_ {0} ^ {\pi} \log (1 - 2 r \cos \theta + r ^ {2}) \mathrm{d} \theta = 0.
+\]
+\end{problem}
+
+\begin{problem}{习题 3.3.1}{3.3 全纯函数的原函数}
+设 $D$ 是域，$f, g \in H(D)$. 如果 $fg'$ 在 $D$ 上有原函数 $\varphi$. 证明：$f'g$ 在 $D$ 上有原函数 $fg - \varphi$.
+\end{problem}
+
+\begin{problem}{习题 3.3.2}{3.3 全纯函数的原函数}
+设 $D$ 是域，$f$ 是 $\mathbb{R}$ 上的连续函数。如果 $f$ 对 $D$ 上有原函数，则对 $D$ 中任意可求的简单闭集 $\gamma$，均有 $\int_{\gamma} f(z) dz = 0$
+\end{problem}
+
+\begin{problem}{习题 3.3.3}{3.3 全纯函数的原函数}
+设 $f \in C^n(\mathbb{C}) \cap H(\mathbb{C})$，并且 $f^{(n)}(z) \equiv 0$。证明：$f$ 必为次数不大于 $n$ 的多项式。
+\end{problem}
+
+\begin{problem}{习题 3.3.4}{3.3 全纯函数的原函数}
+设 $\gamma$ 是从 0 到 1 且不经过 +i 的可求长曲线. 证明：
+
+\[
+\int_ {Y} \frac {\mathrm{d} z}{1 + z ^ {2}} = \frac {\pi}{4} + k \pi , k = 0, \pm 1, \pm 2, \dots .
+\]
+\end{problem}
+
+\begin{problem}{习题 3.3.5}{3.3 全纯函数的原函数}
+设 $f$ 是凸域 $D$ 上的全纯函数，如果对每点 $z \in D$，有 $\operatorname{Re} f'(z) > 0$，那么 $f$ 是 $D$ 上的单叶函数.
+\end{problem}
+
+\begin{problem}{习题 3.4.1}{3.4 Cauchy积分公式}
+计算下列积分：
+
+(1) $\int_{|z - 1| = 1}\frac{\sin z}{z^2 - 1} \mathrm{d}z;$
+
+(2) $\int_{|z|=2} \frac{dz}{1+z^2}$;
+
+(3) $\int_{x^2 + y^2 = 2y} \frac{e^{\pi z}}{(1 + z^2)^2} dz;$
+
+(4) $\int_{|z| = \frac{3}{2}}\frac{\mathrm{d}z}{(z^2 + 1)(z^2 + 4)};$
+
+(5) $\int_{|z| = 2} \frac{dz}{z^3 (z - 1)^3 (z - 3)^5}$;
+
+(6) $\int_{|z| = R}\frac{\mathrm{d}z}{(z - a)^n(z - b)}, n$ 为正整数, $a, b$ 不在圆周 $|z| = R$ 上.
+\end{problem}
+
+\begin{problem}{习题 3.4.2}{3.4 Cauchy积分公式}
+设 $\gamma$ 是可求长简单闭曲线，其内部为域 $G_{1}$，外部为域 $G_{2}$。如果 $f \in H(G_{2}) \cap C(\overline{G}_{2})$，而且
+
+\[
+\lim _ {z \to \infty} f (z) = A,
+\]
+
+那么
+
+\[
+\frac {1}{2 \pi \mathrm{i}} \int_ {\gamma} \frac {f (\zeta)}{\zeta - z} \mathrm{d} \zeta = \left\{ \begin{array}{l l} - f (z) + A, & - z \in G _ {2}, \\ A, & z \in G _ {1}, \end{array} \right.
+\]
+
+这里，$\gamma$ 关于 $G_{1}$ 取正向. 通常，称它为无界域的 Cauchy 积分公式.
+\end{problem}
+
+\begin{problem}{习题 3.4.3}{3.4 Cauchy积分公式}
+设 $D$ 是由有限条可求长简单闭曲线围成的域，$z_{1}, \cdots, z_{n}$ 是 $D$ 中 $n$ 个彼此不同的点。如果 $f \in H(D) \cap C(\overline{D})$，证明：
+
+\[
+P (z) = \frac {1}{2 \pi \mathrm{i}} \int_ {\partial D} \frac {f (\zeta)}{\omega_ {n} (\zeta)} \frac {\omega_ {n} (\zeta) - \omega_ {n} (z)}{\zeta - z} \mathrm{d} \zeta
+\]
+
+是次数不超过 $n - 1$ 的多项式，并且
+
+\[
+P (z _ {k}) = f (z _ {k}), k = 1, 2, \dots , n.
+\]
+
+其中，$\omega_{n}(z)=(z-z_{1})\cdots(z-z_{n})$.
+
+（提示： $\frac{\omega_n(\zeta) - \omega_n(z)}{\zeta - z}$ 是 $z$ 的次数不超过 $n - 1$ 的多项式.）
+\end{problem}
+
+\begin{problem}{习题 3.4.4}{3.4 Cauchy积分公式}
+称
+
+\[
+P _ {n} (z) = \frac {1}{2 ^ {n} n !} \frac {\mathrm{d} ^ {n}}{\mathrm{d} z ^ {n}} (z ^ {2} - 1) ^ {n}
+\]
+
+是 Legendre 多项式. 证明：
+
+(1) Legendre 多项式有如下的积分表示：
+
+\[
+P _ {n} (z) = \frac {1}{2 \pi \mathrm{i}} \int_ {\gamma} \frac {(\zeta^ {2} - 1) ^ {n}}{2 ^ {n} (\zeta - z) ^ {n + 1}} \mathrm{d} \zeta ,
+\]
+
+其中，$\gamma$ 是任意内部包含 $z$ 的可求长简单闭曲线；
+
+(2) 如果取
+
+\[
+\gamma = \{\zeta \in \mathbb {C}: | \zeta - x | = \sqrt {x ^ {2} - 1} \} (1 <  x <  \infty),
+\]
+
+那么有如下的 Laplace 公式：
+
+\[
+P _ {n} (x) = \frac {1}{\pi} \int_ {0} ^ {\pi} \left(x + \sqrt {x ^ {2} - 1} \cos \theta\right) ^ {n} \mathrm{d} \theta .
+\]
+\end{problem}
+
+\begin{problem}{习题 3.4.5}{3.4 Cauchy积分公式}
+设 $f \in H(B(0,1)) \cap C(\overline{B(0,1)})$. 证明：
+
+(1) $\frac{2}{\pi}\int_{0}^{2\pi}f(\mathrm{e}^{\mathrm{i}\theta})\cos^{2}\left(\frac{\theta}{2}\right)\mathrm{d}\theta = 2f(0) + f'(0);$
+(2) $\frac{2}{\pi}\int_{0}^{2\pi}f(\mathrm{e}^{\mathrm{i}\theta})\sin^{2}\left(\frac{\theta}{2}\right)\mathrm{d}\theta = 2f(0) - f'(0).$
+
+（提示：分别计算积分
+
+\[
+\frac {1}{2 \pi i} \int_ {\zeta = 1} \left(2 + \zeta + \frac {1}{\zeta}\right) f (\zeta) \frac {\mathrm{d} \zeta}{\zeta}
+\]
+
+和
+
+\[
+\frac {1}{2 \pi i} \int_ {\zeta | = 1} \left(2 - \zeta - \frac {1}{\zeta}\right) ^ {j (\zeta)} \frac {\mathrm{d} \zeta}{\zeta}
+\]
+
+即可.)
+\end{problem}
+
+\begin{problem}{习题 3.4.6}{3.4 Cauchy积分公式}
+利用上题结果证明：设 $f \in H(B(0,1)) \cap C(\overline{B(0,1)})$，且 $f(0) = 1$，$\operatorname{Re} f(z) \geqslant 0$，那么
+
+\[
+- 1 \leqslant \operatorname{Re} f ^ {\prime} (0) \leqslant 2.
+\]
+\end{problem}
+
+\begin{problem}{习题 3.4.7}{3.4 Cauchy积分公式}
+设 $f$ 在角状域 $G = \left\{z \in \mathbb{C} : 0 < \arg z < \frac{\pi}{4}\right\}$ 中全纯，在 $\overline{G}$ 上连续。如果 $f$ 在正实轴的区间 $[a, b]$ 上等于零，证明：$f$ 在 $G$ 中恒等于零。
+\end{problem}
+
+\begin{problem}{习题 3.4.8}{3.4 Cauchy积分公式}
+(Schwarz 积分公式) 设 $f \in H(B(0, R)) \cap C(\overline{B(0, R)})$, $f = u + iv$. 证明: $f$ 可用实部表示为
+
+\[
+f (z) = \frac {1}{2 \pi} \int_ {0} ^ {2 \pi} \frac {R \mathrm{e} ^ {\mathrm{i} \theta} + z}{R \mathrm{e} ^ {\mathrm{i} \theta} - z} u (R \mathrm{e} ^ {\mathrm{i} \theta}) \mathrm{d} \theta + \mathrm{i} v (0).
+\]
+\end{problem}
+
+\begin{problem}{习题 3.4.9}{3.4 Cauchy积分公式}
+设 $f \in H(B(0, R)) \cap C(\overline{B(0, R)})$, $f = \bar{u} + \mathrm{i}v$，则对任意 $0 < r \leqslant R$，有
+
+\[
+f ^ {\prime} (\theta) = \frac {1}{\pi r} \int_ {0} ^ {2 \pi} u (r e ^ {i \theta}) e ^ {- i \theta} d \theta .
+\]
+\end{problem}
+
+\begin{problem}{习题 3.5.1}{3.5 Cauchy积分公式的一些重要推论}
+设 $f$ 是有中整函数 $z_{1}, z_{2}$ 是 $B(0, r)$ 中任意两点。证明：
+
+\[
+\int_ {| z | = r} \frac {f (z)}{(z - z _ {1}) (z - z _ {2})} \mathrm{d} z = 0.
+\]
+
+并由此得出 Liouville 定理.
+\end{problem}
+
+\begin{problem}{习题 3.5.2}{3.5 Cauchy积分公式的一些重要推论}
+设 $f$ 是整函数，如果当 $z \to \infty$ 时，$f(z) = O(|z|^{\alpha})$，$\alpha \geqslant 0$，证明 $f$ 是次数不超过 $[\alpha]$ 的多项式.
+\end{problem}
+
+\begin{problem}{习题 3.5.3}{3.5 Cauchy积分公式的一些重要推论}
+设 $f$ 是域 $D$ 上的连续函数, 如果对于任意边界和内部都位于 $D$ 中的三角形域 $\Delta$, 总有 $\int_{\partial D} f(z) \mathrm{d}z = 0$, 那么 $f$ 是 $D$ 上的全纯函数.
+\end{problem}
+
+\begin{problem}{习题 3.5.4}{3.5 Cauchy积分公式的一些重要推论}
+设 $f$ 是整函数，如果
+
+\[
+f (\mathbb {C}) \subset \{z \in \mathbb {C}: \operatorname{Im} z > 0 \},
+\]
+
+证明 $f$ 是一个常值函数.
+\end{problem}
+
+\begin{problem}{习题 3.5.5}{3.5 Cauchy积分公式的一些重要推论}
+设 $f$ 是整函数，如果
+
+\[
+f (\mathbb {C}) \subset \mathbb {C} \backslash [ 0, 1 ],
+\]
+
+证明 $f$ 是一个常值函数.
+\end{problem}
+
+\begin{problem}{习题 3.5.6}{3.5 Cauchy积分公式的一些重要推论}
+设 $f$ 在域 $D$ 上全纯, $z_0 \in D$, 定义
+
+\[
+F (z) = \left\{ \begin{array}{l l} \frac {f (z) - f (z _ {0})}{z - z _ {0}}, & z \in D \backslash \{z _ {0} \}; \\ f ^ {\prime} (z _ {0}), & z = z _ {0}. \end{array} \right.
+\]
+
+证明：$F \in H(D)$.
+\end{problem}
+
+\begin{problem}{习题 3.5.7}{3.5 Cauchy积分公式的一些重要推论}
+设 $\gamma$ 是可求长曲线，$f$ 在域 $D$ 上连续，在 $D \setminus \gamma$ 上全纯。证明：$f$ 在 $D$ 上全纯。
+\end{problem}
+
+\begin{problem}{习题 3.5.8}{3.5 Cauchy积分公式的一些重要推论}
+设 $f$ 是域 $D$ 上的连续函数，如果对于任意边界和内部都位于 $D$ 中的弓形域 $G$，总有 $\int_{\partial G} f(z) \mathrm{d}z = 0$，那么 $f$ 是 $D$ 上的全纯函数。如果把弓形域换成圆盘，结论是否仍然成立？
+\end{problem}
+
+\begin{problem}{习题 3.6.1}{3.6 非齐次Cauchy积分公式}
+设 $D$ 是由有限条可求长简单闭曲线围成的域，$f \in C^{1}(\overline{D})$. 证明：
+
+(1) 
+
+\[
+\iint_{D}\frac{\partial f(\zeta)}{\partial\bar{\zeta}}\mathrm{d}\bar{\zeta}\wedge\mathrm{d}\zeta=\int_{\partial D}f(\zeta)\mathrm{d}\zeta;
+\]
+
+(2) $\iint_{\partial \zeta} \frac{\partial f(\zeta)}{\partial \zeta} \mathrm{d}\zeta \wedge \mathrm{d}\overline{\zeta} = \int_{\partial D} f(\zeta) \mathrm{d}\overline{\zeta}$.
+\end{problem}
+
+\begin{problem}{习题 3.6.2}{3.6 非齐次Cauchy积分公式}
+设 $D$ 是由有限条可求长简单闭曲线围成的域，$f, g \in C^{1}(\overline{D})$. 证明（Green 公式）：
+
+\[
+\iint_ {D} \left(\frac {\partial g (\zeta)}{\partial \zeta} - \frac {\partial f (\zeta)}{\partial \bar {\zeta}}\right) \mathrm{d} \zeta \wedge \mathrm{d} \bar {\zeta} = \int_ {\partial D} \big (f (\zeta) \mathrm{d} \zeta + g (\zeta) \mathrm{d} \bar {\zeta} \big).
+\]
+\end{problem}
+
+\begin{problem}{习题 3.6.3}{3.6 非齐次Cauchy积分公式}
+设 $D$ 是由有限条光滑简单闭曲线围成的域，$\boldsymbol{n}$ 是 $\partial D$ 的单位法向量场，指向 $D$ 的外部，$u, v \in C^{2}(\overline{D})$。证明：
+
+(1) 
+
+\[
+(1)\iint\limits_{D}u(z)\Delta v(z)\mathrm{d}x\mathrm{d}y+\iint\limits_{D}\bigg(\frac{\partial u(z)}{\partial x}\frac{\partial v(z)}{\partial x}+\frac{\partial u(z)}{\partial y}\frac{\partial v(z)}{\partial y}\bigg)\mathrm{d}x\mathrm{d}y=\int\limits_{\partial D}u(z)\frac{\partial v(z)}{\partial\boldsymbol{n}}|\mathrm{d}z|;
+\]
+
+\[
+(2)\iint\limits_{D}\left(u(z)\Delta v(z)-v(z)\Delta u(z)\right)\mathrm{d}x\mathrm{d}y=\iint\limits_{D}\left(u(z)\frac{\partial v(z)}{\partial\boldsymbol{n}}-v(z)\frac{\partial u(z)}{\partial\boldsymbol{n}}\right)|\mathrm{d}z|.
+\]
+\end{problem}
+
+\begin{problem}{习题 3.6.4}{3.6 非齐次Cauchy积分公式}
+设 $D$ 是由有限条可求长简单闭曲线围成的域，$f$ 在 $\overline{D}$ 上全纯，$z \in D$. 证明：
+
+\[
+\iint_ {D} \frac {f ^ {\prime} (\zeta)}{\bar {\zeta} - \bar {z}} \mathrm{d} \zeta \wedge \mathrm{d} \bar {\zeta} = \int_ {\partial D} \left(\frac {f (\zeta)}{\zeta - z} \mathrm{d} \zeta + \frac {f (\zeta)}{\bar {\zeta} - \bar {z}} \mathrm{d} \bar {\zeta}\right).
+\]
+\end{problem}
+
+\begin{problem}{习题 3.7.1}{3.7 一维 $\bar{\partial}$ 问题的解}
+设 $D$ 是域, $K \subset D$ 是紧集. 证明: 存在开集 $G$ 和函数 $\varphi \in C^{\infty}(D)$, 满足:
+
+(1) $K \subset G \subset \overline{G} \subset D$;
+
+(2) $0 \leqslant \varphi(z) \leqslant 1, \forall z \in D$;
+
+(3) $\varphi(z)=1, \forall z\in G;$
+
+(4) $\operatorname{supp} \varphi \subset D$.
+\end{problem}
+
+\begin{problem}{习题 3.7.2}{3.7 一维 $\bar{\partial}$ 问题的解}
+设 $D$ 是域，$f \in C^{\infty}(D)$。证明：若 $u_{0} \in C^{\infty}(D)$ 是非齐次 $\overline{\partial}$ 方程的解，即 $\frac{\partial u_{0}}{\partial \overline{z}} = f$，则该方程的解的全体为 $u_{0} + H(D)$。
+\end{problem}
+
+\begin{problem}{习题 3.7.3}{3.7 一维 $\bar{\partial}$ 问题的解}
+设 $D$ 是域, $a \in D$, $B(a, R) \subset D$, $f$ 在 $B(a, R) \setminus \{a\}$ 上全纯. 证明: 存在 $D \setminus \{a\}$ 上的全纯函数 $F$, 使得 $\lim_{z \to a} [F(z) - f(z)] = 0$, 因此 $F - f \in H(B(a, R))$.
+\end{problem}
+
+\begin{problem}{习题 3.7.4}{3.7 一维 $\bar{\partial}$ 问题的解}
+举例说明，存在 $f \in C^{\infty}(\mathbb{C})$，$\operatorname{supp} f$ 是紧集，但非齐次 $\bar{\partial}$ 方程 $\frac{\partial u}{\partial \bar{z}} = f$ 的任意解没有紧支集.
+\end{problem}

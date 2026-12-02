@@ -1,0 +1,43 @@
+\begin{tikzpicture}[scale=1.0]
+  \def\ang{38}
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (5.0,0);
+  \coordinate (C) at ({\ang}:5.0);
+  \coordinate (P) at (1.6,0);
+  \coordinate (Q) at (3.2,0);
+  \coordinate (R) at ({\ang}:1.4);
+  \coordinate (S) at ({\ang}:3.0);
+  \coordinate (M) at ($(P)!0.5!(R)$);
+  \coordinate (N) at ($(Q)!0.5!(S)$);
+  \path [name path=lineMN] (M) -- ($(M)!2.8!(N)$);
+  \path [name path=lineBC] (B) -- (C);
+  \path [name intersections={of=lineMN and lineBC, by=H}];
+
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+  \draw (P) -- (R);
+  \draw (Q) -- (S);
+  \draw (M) -- (H);
+
+  % Angle theta
+  \draw (0.55,0) arc (0:\ang:0.55);
+  \node at ({\ang/2}:0.82) {$\theta$};
+
+  % Right angle at H
+  \pic [draw, angle radius=4.5pt] {right angle=M--H--C};
+
+  % Labels
+  \node[below] at (A) {$A$};
+  \node[below] at (B) {$B$};
+  \node[above] at (C) {$C$};
+  \node[below] at (P) {$P$};
+  \node[below] at (Q) {$Q$};
+  \node[above left] at (R) {$R$};
+  \node[above left] at (S) {$S$};
+  \node[above left=-1pt] at (M) {$M$};
+  \node[below right=-1pt] at (N) {$N$};
+
+  \node[below] at ($(A)!0.5!(P)$) {$a$};
+  \node[below] at ($(P)!0.5!(Q)$) {$h$};
+  \node[above left=-1pt] at ($(A)!0.5!(R)$) {$r$};
+  \node[above left=-1pt] at ($(R)!0.5!(S)$) {$h$};
+\end{tikzpicture}

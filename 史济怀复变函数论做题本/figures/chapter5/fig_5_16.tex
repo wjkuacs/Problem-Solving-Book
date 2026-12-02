@@ -1,0 +1,14 @@
+\begin{tikzpicture}[scale=1.0]
+  \draw[axis] (-2.2,0) -- (2.2,0) node[below] {$x$};
+  \draw[axis] (0,-0.4) -- (0,2.5) node[right] {$y$};
+  \def\W{1.1}
+  \def\H{1.9}
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.5 with {\arrow{>}}}] (-\W,0) -- (\W,0);
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.5 with {\arrow{>}}}] (\W,0) -- (\W,\H);
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.5 with {\arrow{>}}}] (\W,\H) -- (-\W,\H);
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.5 with {\arrow{>}}}] (-\W,\H) -- (-\W,0);
+  \node[below left] at (0,0) {$O$};
+  \node[below] at (-\W,0) {$-\pi$};
+  \node[below] at (\W,0) {$\pi$};
+  \node[below left] at (0,\H) {$R\mathrm{i}$};
+\end{tikzpicture}

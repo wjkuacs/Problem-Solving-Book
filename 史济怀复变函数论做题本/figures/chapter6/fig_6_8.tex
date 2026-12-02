@@ -1,0 +1,21 @@
+\begin{tikzpicture}[scale=1.2]
+  \draw[thick] (0,0) circle (1);
+  % Orthogonal arcs between A (-10 deg), B (90 deg), C (220 deg)
+  % Using exact orthogonal circle geometry:
+  % A=(-10), B=(90): diff=100, half=50, R=tan(50)=1.19175, center at 40 deg, dist=1/cos(50)=1.5557
+  % Arc from B to A: angles from center 40 deg: B is at 40+180-40? Wait: easier with bend left!
+  % Even better, exact arc with clip inside unit circle:
+  \begin{scope}
+    \clip (0,0) circle (1);
+    % Fill curvilinear triangle D
+    \fill[pattern=north east lines, pattern color=gray!45]
+      (-10:1) to[bend left=22] (90:1) to[bend left=26] (220:1) to[bend left=26] (-10:1);
+    \draw[thick] (-10:1) to[bend left=22] (90:1);
+    \draw[thick] (90:1) to[bend left=26] (220:1);
+    \draw[thick] (220:1) to[bend left=26] (-10:1);
+  \end{scope}
+  \node[fill=white, inner sep=1pt] at (0,0.05) {$D$};
+  \node[right] at (-10:1) {$A$};
+  \node[above] at (90:1) {$B$};
+  \node[below left] at (220:1) {$C$};
+\end{tikzpicture}

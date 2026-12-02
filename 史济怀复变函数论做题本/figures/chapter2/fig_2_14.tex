@@ -1,0 +1,24 @@
+\begin{tikzpicture}[scale=0.14]
+  % (a) |z-3| > 9 (center 3, r=9: -6 to 12) and |z-8| < 16 (center 8, r=16: -8 to 24)
+  \begin{scope}
+    \draw[thick] (3,0) circle (9);
+    \draw[thick] (8,0) circle (16);
+    \fill (-24,0) circle (4pt) node[below] {$-24$};
+    \fill (-8,0) circle (4pt) node[left] {$-8$};
+    \fill (0,0) circle (4pt) node[below] {$O$};
+    \fill (3,0) circle (4pt) node[below] {$3$};
+    \fill (8,0) circle (4pt) node[below] {$8$};
+    \fill (12,0) circle (4pt) node[right] {$12$};
+    \fill (24,0) circle (4pt) node[right] {$24$};
+    \node at (8,-21) {(a)};
+  \end{scope}
+  % (b) 2/3 < |w| < 1
+  \begin{scope}[xshift=48cm, scale=12]
+    \draw[thick] (0,0) circle (2/3);
+    \draw[thick] (0,0) circle (1);
+    \fill (0,0) circle (0.33pt) node[below] {$O$};
+    \fill (2/3,0) circle (0.33pt) node[right] {$\frac{2}{3}$};
+    \fill (1,0) circle (0.33pt) node[right] {$1$};
+    \node at (0,-1.75) {(b)};
+  \end{scope}
+\end{tikzpicture}

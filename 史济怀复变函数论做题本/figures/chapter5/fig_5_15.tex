@@ -1,0 +1,13 @@
+\begin{tikzpicture}[scale=1.0]
+  \draw[axis] (-0.4,0) -- (2.7,0) node[below] {$x$};
+  \draw[axis] (0,-0.4) -- (0,2.5) node[right] {$y$};
+  \def\ang{38}
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.5 with {\arrow{>}}}] (0,0) -- (2.2,0);
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.5 with {\arrow{>}}}] (2.2,0) arc (0:\ang:2.2);
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.5 with {\arrow{>}}}] ({\ang}:2.2) -- (0,0);
+  \draw (0.45,0) arc (0:\ang:0.45);
+  \draw (0.52,0) arc (0:\ang:0.52);
+  \node at ({\ang/2}:0.75) {$\varphi$};
+  \node[below left] at (0,0) {$O$};
+  \node[below] at (2.2,0) {$R$};
+\end{tikzpicture}

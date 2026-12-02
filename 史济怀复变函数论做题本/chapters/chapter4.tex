@@ -1,0 +1,679 @@
+\bookchapter{4}{全纯函数的Taylor展开及其应用}
+
+\booksection{正文例题}
+
+\begin{problem}{例 4.1.10}{4.1 Weierstrass定理}
+研究函数 $\zeta(z) = \sum_{n=1}^{\infty} \frac{1}{n^z}$.
+\end{problem}
+
+\begin{problem}{例 4.2.5}{4.2 幂级数}
+级数 $\sum_{n=0}^{\infty} z^n$ 的收敛半径为 1，它在收敛圆周 $|z| = 1$ 上处处发散.
+\end{problem}
+
+\begin{problem}{例 4.2.6}{4.2 幂级数}
+级数 $\sum_{n=0}^{\infty} \frac{z^n}{n^2}$ 的收敛半径为 1，它在收敛圆周 $|z| = 1$ 上处处收敛.
+\end{problem}
+
+\begin{problem}{例 4.2.7}{4.2 幂级数}
+级数 $\sum_{n=0}^{\infty} \frac{z^n}{n}$ 的收敛半径为 1，它在 $z = 1$ 处是发散的，但在收敛圆周的其他点 $z = \mathrm{e}^{\mathrm{i}\theta} (0 < \theta < 2\pi)$ 处则是收敛的。则是因为
+
+\[
+\sum_ {n = 1} ^ {\infty} \frac {z ^ {n}}{n} = \sum_ {n = 1} ^ {\infty} \frac {\mathrm{e} ^ {i n \theta}}{n} = \sum_ {n = 1} ^ {\infty} \frac {\cos n \theta}{n} + \mathrm{i} \sum_ {n = 1} ^ {\infty} \frac {\sin n \theta}{n},
+\]
+
+由 Dirichlet 判别法知道, 实部和虚部的两个级数都是收敛的.
+
+设 $\sum_{n=0}^{\infty}a_n(z-z_0)^n$ 的收敛半径为 $R$，由定理 4.2.4，和函数
+
+\[
+f(z) = \sum_{n=0}^{\infty} a_n (z - z_0)^n
+\]
+
+是圆盘 $B(z_{0},R)$ 中的全纯函数. 再由 Weierstrass 定理, 得
+
+\[
+f ^ {\prime} (z) = \sum_ {n = 1} ^ {\infty} n a _ {n} (z - z _ {0}) ^ {n - 1},
+\]
+\end{problem}
+
+\begin{problem}{例 4.2.10}{4.2 幂级数}
+计算级数  $\sum_{n=1}^{\infty}\frac{z^{n}}{n}$  的和.
+\end{problem}
+
+\begin{problem}{例 4.4.12}{4.4 辐角原理和Rouché定理}
+求方程 $z^{8}-4z^{5}+z^{2}-1=0$ 在单位圆内的零点个数.
+\end{problem}
+
+\begin{problem}{例 4.4.13}{4.4 辐角原理和Rouché定理}
+试求方程 $z^{4}-6z+3=0$ 在圆环 $\{z:1<|z|<2\}$ 中根的个数.
+\end{problem}
+
+\begin{problem}{例 4.4.14}{4.4 辐角原理和Rouché定理}
+证明: 方程 $z^{4} + 2z^{3} - 2z + 10 = 0$ 在每个象限内各有一个根.
+\end{problem}
+
+\booksection{课后习题}
+
+\begin{problem}{习题 4.1.1}{4.1 Weierstrass定理}
+证明：复数项级数 $\sum_{n=1}^{\infty} z_n$ 收敛，当且仅当 $\sum_{n=1}^{\infty} \operatorname{Re} z_n$ 和 $\sum_{n=1}^{\infty} \operatorname{Im} z_n$ 同时收敛.
+\end{problem}
+
+\begin{problem}{习题 4.1.2}{4.1 Weierstrass定理}
+证明：若 $\{a_{n}\}$ 和 $\{b_{n}\}$ 满足条件
+
+(1) $\left\{\sum_{k=1}^{n}a_k\right\}$ 有界；
+
+(2) $\lim_{n\to \infty}b_n = 0;$
+(3) $\sum_{n=1}^{\infty}|b_n - b_{n+1}| < \infty$,
+
+则级数 $\sum_{n=1}^{\infty}a_n b_n$ 收敛，并验证这是 Dirichlet 判别法和 Abel 判别法的推广.
+\end{problem}
+
+\begin{problem}{习题 4.1.3}{4.1 Weierstrass定理}
+设 $\sum_{n=1}^{\infty} f_n(z)$ 是非空点集 $E$ 上的函数项级数. 证明: $\sum_{n=1}^{\infty} f_n(z)$ 在 $E$ 上一致收敛, 当且仅当 $\sum_{n=1}^{\infty} \operatorname{Re} f_n(z)$ 和 $\sum_{n=1}^{\infty} \operatorname{Im} f_n(z)$ 都在 $E$ 上一致收敛.
+\end{problem}
+
+\begin{problem}{习题 4.1.4}{4.1 Weierstrass定理}
+设 $0 < \alpha < \frac{\pi}{2}, -\alpha \leqslant \arg z_n \leqslant \alpha, \forall n \in \mathbb{N}$. 证明：级数 $\sum_{n=1}^{\infty} z_n, \sum_{n=1}^{\infty} \operatorname{Re} z_n$ 和 $\sum_{n=1}^{\infty} |z_n|$ 具有相同的收敛性.
+\end{problem}
+
+\begin{problem}{习题 4.1.5}{4.1 Weierstrass定理}
+设 $\operatorname{Re} z_n \geqslant 0, \forall n \in \mathbb{N}$. 证明：若 $\sum_{n=1}^{\infty} z_n$ 和 $\sum_{n=1}^{\infty} z_n^2$ 都收敛，则 $\sum_{n=1}^{\infty} |z_n|^2$ 也收敛.
+\end{problem}
+
+\begin{problem}{习题 4.1.6}{4.1 Weierstrass定理}
+设 $\sum_{n=1}^{\infty} z_n$ 是复数项级数，且 $\varlimsup_{n \to \infty} \sqrt[n]{|z_n|} = q$. 证明：
+
+(1) 若 $q < 1$，则 $\sum_{n=1}^{\infty} z_n$ 绝对收敛；
+
+(2) 若 $q > 1$，则 $\sum_{n=1}^{\infty} z_n$ 发散.
+\end{problem}
+
+\begin{problem}{习题 4.1.7}{4.1 Weierstrass定理}
+求下列函数项级数的收敛点集：
+
+(1) $\sum_{n=1}^{\infty} \frac{\cos nz}{n^2}$;
+
+(2) $\sum_{n=1}^{\infty} \frac{z^n}{1 - z^n}$.
+\end{problem}
+
+\begin{problem}{习题 4.1.8}{4.1 Weierstrass定理}
+设 $z_{n} \in \mathbb{C} \setminus \{0\}$, $\forall n \in \mathbb{N}$, 且 $\lim_{n \to \infty} \left| \frac{z_{n+1}}{z_n} \right| = q$. 证明：
+
+(1) 若 $q < 1$，则 $\sum_{n=1}^{\infty} z_n$ 绝对收敛；
+
+(2) 若 $q > 1$，则 $\sum_{n=1}^{\infty} z_n$ 可能收敛也可能发散.
+\end{problem}
+
+\begin{problem}{习题 4.1.9}{4.1 Weierstrass定理}
+(Raabe 判别法) 设 $z_n \in \mathbb{C} \setminus \{0\}$, $\forall n \in \mathbb{N}$, 且 $\lim_{n \to \infty} \left| \frac{z_{n+1}}{z_n} \right| = 1$. 证明: 若 $\varlimsup_{n \to \infty} n \left( \left| \frac{z_{n+1}}{z_n} \right| - 1 \right) < -1$, 则 $\sum_{n=1}^{\infty} z_n$ 绝对收敛.
+\end{problem}
+
+\begin{problem}{习题 4.1.10}{4.1 Weierstrass定理}
+判别下列级数的敛散性：
+
+(1) $\sum_{n=1}^{\infty} \frac{\mathrm{e}^{\mathrm{i}nz}}{n}, \operatorname{Im} z > 0$;
+
+\[
+(2)\sum_{\substack{n = 1\\ 0, - 1, - 2,\dots}}^{\infty}\frac{\alpha(\alpha + 1)\cdots(\alpha + n - 1)\beta(\beta + 1)\cdots(\beta + n - 1)}{n!\gamma(\gamma + 1)\cdots(\gamma + n - 1)}, \operatorname{Re}(\alpha + \beta - \gamma) <  0, \gamma \neq
+\]
+\end{problem}
+
+\begin{problem}{习题 4.1.11}{4.1 Weierstrass定理}
+证明： $\sum_{n = 1}^{\infty}(-1)^{n - 1}\frac{1}{n - z}$ 在 $\mathbb{C}\backslash \mathbb{N}$ 上内闭一致收敛.
+\end{problem}
+
+\begin{problem}{习题 4.1.12}{4.1 Weierstrass定理}
+设 $\sum_{n=1}^{\infty} f_n(z)$ 是域 $D$ 上的全纯函数项级数. 证明: 若 $\sum_{n=1}^{\infty} \operatorname{Re} f_n(z)$ 在 $D$ 上内闭一致收敛, 则 $\sum_{n=1}^{\infty} \operatorname{Im} f_n(z)$, 或者在 $D$ 上内闭一致收敛或者在 $D$ 上处处发散.
+\end{problem}
+
+\begin{problem}{习题 4.1.13}{4.1 Weierstrass定理}
+证明：若域 $D$ 上的全纯函数列 $\{f_n(z)\}$ 在 $D$ 上内闭一致收敛于 $f(z)$，则 $f(z)$ 在 $D$ 上全纯，并且 $\{f_n^{(k)}(z)\}$ 在 $D$ 上内闭一致收敛于 $f^{(k)}(z), \forall k \in \mathbb{N}$.
+\end{problem}
+
+\begin{problem}{习题 4.1.14}{4.1 Weierstrass定理}
+若 $\{\lambda_n\}$ 是严格单调增加，并且以 $\infty$ 为极限的正数列，则称 $\sum_{n=1}^{\infty} a_n e^{-\lambda_n z}$ 为 Dirichlet 级数。证明：
+
+(1) 若该级数在 $z_0 = x_0 + \mathrm{i}y_0$ 处收敛，则它在半平面 $\{z \in \mathbb{C} : \operatorname{Re} z > x_0\}$ 上内闭一致收敛；
+
+(2) 若该级数在 $z_0 = x_0 + \mathrm{i}y_0$ 处绝对收敛，则它在闭半平面 $\{z \in \mathbb{C} : \operatorname{Re} z \geqslant x_0\}$ 上绝对一致收敛.
+\end{problem}
+
+\begin{problem}{习题 4.2.1}{4.2 幂级数}
+设 $\sum_{n=0}^{\infty} a_n z^n$ 和 $\sum_{n=0}^{\infty} b_n z^n$ 的收敛半径分别为 $R_1$ 和 $R_2$. 证明：
+
+(1) $\sum_{n=0}^{\infty}(a_n \pm b_n)z^n$ 的收敛半径 $R \geqslant \min\{R_1, R_2\}$;
+
+(2) $\sum_{n=0}a_{n}b_{n}z^{n}$ 的收敛半径 $R \geqslant R_{1}R_{2}$,
+
+(3) $\sum_{n=0}^{\infty}\left(\sum_{k=0}^{n}a_kb_{n-k}\right)z^n$ 的收敛半径 $R\geqslant \min \{R_1,R_2\}$.
+\end{problem}
+
+\begin{problem}{习题 4.2.2}{4.2 幂级数}
+求下列幂级数的收敛半径：
+
+(1) $\sum_{n=1}^{\infty} z^{n!}$;
+
+(2) $\sum_{n=0}^{\infty} \frac{1}{2^{n^2}} z^n$;
+
+(3) $\sum_{n=0}^{\infty}[3 + (-1)^{n}]^{n}z^{n}$;
+
+(4) 
+
+\[
+\sum_ {n = 0} ^ {\infty} \frac {n ^ {n}}{n !} z ^ {n}.
+\]
+\end{problem}
+
+\begin{problem}{习题 4.2.3}{4.2 幂级数}
+证明：若 $\sum_{n=0}^{\infty} a_n z^n$ 在 $z_0 \neq 0$ 处绝对收敛，则它在 $\overline{B(0, |z_0|)}$ 上绝对一致收敛。
+\end{problem}
+
+\begin{problem}{习题 4.2.4}{4.2 幂级数}
+设正数列 $\{a_{n}\}$ 单调收敛于零. 证明：
+
+(1) $\sum_{n=1}^{\infty} a_n z^n$ 的收敛半径 $R \geqslant 1$;
+
+(2) $\sum_{n=1}^{\infty} a_n z^n$ 在 $\partial B(0, R) \setminus \{R\}$ 上处处收敛.
+\end{problem}
+
+\begin{problem}{习题 4.2.5}{4.2 幂级数}
+证明（Abel 第二定理的又一说法）：若幂级数 $f(z) = \sum_{n=0}^{\infty} a_n (z - z_0)^n$ 在多角形域 $\overline{G}$ 的每个顶点处都收敛，则它必在 $\overline{G}$ 上一致收敛。特别地，$f$ 在 $\overline{G}$ 上连续。
+\end{problem}
+
+\begin{problem}{习题 4.2.6}{4.2 幂级数}
+证明： $\sum_{n = 1}^{\infty}\frac{(-1)^{[\sqrt{n} ]}}{n} z^n$ 在其收敛圆周 $\partial B(0,1)$ 上处处收敛，但不绝对收敛.
+\end{problem}
+
+\begin{problem}{习题 4.2.7}{4.2 幂级数}
+证明：若 $f(z) = \sum_{n=0}^{\infty} a_n z^n$ 是 $B(0,1)$ 上的界全纯函数，则 $\sum_{n=0}^{\infty} |a_n|^2 < \infty$.
+\end{problem}
+
+\begin{problem}{习题 4.2.8}{4.2 幂级数}
+设 $\sum_{n=0}^{\infty} a_n z^n$ 的收敛半径 $R > 0$. 证明：
+
+(1) $\varphi(z) = \sum_{n=0}^{\infty} \frac{a_n}{n!} z^{-n}$ 是整函数；
+
+(2) 存在正数 M，使得
+
+\[
+| \varphi^ {(n)} (z) | \leq \frac {M e ^ {\frac {| z |}{R}}}{R ^ {n}}, z \in \mathbb {C}, n \in \mathbb {N}.
+\]
+\end{problem}
+
+\begin{problem}{习题 4.2.9}{4.2 幂级数}
+举例说明 Abel 第二定理的逆不成立.
+\end{problem}
+
+\begin{problem}{习题 4.2.10}{4.2 幂级数}
+设 $f(z) = \sum_{n=0}^{\infty} a_n z^n$ 将 $B(0, R)$ 一一地映为域 $G$. 证明: $G$ 的面积为 $\pi \sum_{n=1}^{\infty} n |a_n^2| R^{2n}$.
+\end{problem}
+
+\begin{problem}{习题 4.2.11}{4.2 幂级数}
+证明：幂级数 $\sum_{n=0}^{\infty} a_n (z - z_0)^n$ 在域 $D$ 上一致收敛，当且仅当它在 $\overline{D}$ 上一致收敛.
+\end{problem}
+
+\begin{problem}{习题 4.2.12}{4.2 幂级数}
+设幂级数 $f(z) = \sum_{n=0}^{\infty} a_n z^n$ 的收敛半径为 $1, z_0 \in \partial B(0,1)$. 证明: 若 $\lim_{n \to \infty} na_n = 0$, 并且 $\lim_{r \to 1} f(rz_0)$ 存在, 则 $\sum_{n=0}^{\infty} a_n z_0^n$ 收敛于 $\lim_{r \to 1} f(rz_0)$.
+\end{problem}
+
+\begin{problem}{习题 4.3.1}{4.3 全纯函数的Taylor展开}
+设 $D$ 是域, $a \in D$, 函数 $f$ 在 $D \setminus \{a\}$ 上全纯. 证明: 若 $\lim_{z \to a} (z - a)f(z) = 0$, 则 $f$ 在 $D$ 上全纯.
+\end{problem}
+
+\begin{problem}{习题 4.3.2}{4.3 全纯函数的Taylor展开}
+将 $\mathrm{e}^{\frac{z}{1 - z}}$ 在 $z = 0$ 处展开为幂级数.
+\end{problem}
+
+\begin{problem}{习题 4.3.3}{4.3 全纯函数的Taylor展开}
+证明：
+
+(1) $|\mathrm{e}^z - 1| \leqslant \mathrm{e}^{|z|} - 1 \leqslant |z| \mathrm{e}^{|z|}, \forall z \in \mathbb{C};$
+
+\[
+(3 - \mathrm{e}) | z | <  | \mathrm{e} ^ {z} - 1 | <  (\mathrm{e} - 1) | z |, 0 <  | z | <  1.
+\]
+\end{problem}
+
+\begin{problem}{习题 4.3.4}{4.3 全纯函数的Taylor展开}
+设 $f \in H(B(0, R)) \cap C(\overline{B(0, R)})$, $S_n(z) = \sum_{k=0}^{n} \frac{f^{(k)}(0)}{k!} z^k$. 证明：
+
+(1) $S_{n}(z) = \frac{1}{2\pi\mathrm{i}}\int \limits_{|\zeta | - R}f(\zeta)\frac{\zeta^{n + 1} - z^{n + 1}}{(\zeta - z)\zeta^{n + 1}}\mathrm{d}\zeta ,\forall z\in B(0,R);$
+
+(2) $f(z) - S_{n}(z) = \frac{z^{n + 1}}{2\pi\mathrm{i}}\int \limits_{|\zeta | = R}\frac{f(\zeta)}{\zeta^{n + 1}(\zeta - z)}\mathrm{d}\zeta ,\forall z\in B(0,R).$
+\end{problem}
+
+\begin{problem}{习题 4.3.5}{4.3 全纯函数的Taylor展开}
+是否存在 $f \in H(B(0,1))$，使得下述条件之一成立：
+
+(1) $f\left(\frac{1}{n}\right)=\frac{n}{n+1}, n=2,3,4\cdots;$
+(2) $f\left(\frac{1}{2n}\right)=0, f\left(\frac{1}{2n-1}\right)=1, n=1,2,3,\cdots;$
+
+(3) $f\left(\frac{1}{n}\right)=f\left(-\frac{1}{n}\right)=\frac{1}{n^{2}}, n=2,3,4,\cdots;$
+
+(4) $f\left(\frac{1}{n}\right)=f\left(-\frac{1}{n}\right)=\frac{1}{n^{3}}, n=2,3,4,\cdots.$
+\end{problem}
+
+\begin{problem}{习题 4.3.6}{4.3 全纯函数的Taylor展开}
+设 $f(z) = \sum_{n=0}^{\infty} a_n z^n$ 的收敛半径 $R > 0, 0 < r < R$, $A(r) = \max_{|z|=r} \operatorname{Re} f(z)$. 证明：
+
+(1) $a_{n}r^{n} = \frac{1}{\pi}\int_{0}^{2\pi}[\mathrm{Re}f(r\mathrm{e}^{\mathrm{i}\theta})]\mathrm{e}^{-\mathrm{i}n\theta}\mathrm{d}\theta ,\forall n\in \mathbb{N};$
+
+(2) $|a_n|r^n \leqslant 2A(r) - 2\operatorname{Re} f(0), \forall n \in \mathbb{N}.$
+\end{problem}
+
+\begin{problem}{习题 4.3.7}{4.3 全纯函数的Taylor展开}
+设 $f(z) = 1 + \sum_{n=1}^{\infty} a_n z^n$ 在 $B(0,1)$ 上全纯，并且 $\operatorname{Re} f(z) \geqslant 0, \forall z \in B(0,1)$. 证明：
+
+(1) $|a_{n}| \leqslant 2, \forall n \in \mathbb{N};$
+
+(2) $\frac{1 - |z|}{1 + |z|} \leqslant \operatorname{Re} f(z) \leqslant |f(z)| \leqslant \frac{1 + |z|}{1 - |z|}, \forall z \in B(0, 1)$;
+
+(3) $|a_1^2 - a_2| \leqslant 2, |2a_1a_2 - a_1^3 - a_3| \leqslant 2$.
+\end{problem}
+
+\begin{problem}{习题 4.3.8}{4.3 全纯函数的Taylor展开}
+证明：所在复变量的三角变量式在复变量时也成立.
+\end{problem}
+
+\begin{problem}{习题 4.3.9}{4.3 全纯函数的Taylor展开}
+证明：所有实变量的初等函数的幂级数展开式在复变量时也成立。
+\end{problem}
+
+\begin{problem}{习题 4.3.10}{4.3 全纯函数的Taylor展开}
+证明：若函数 $\frac{1}{\cos z}$ 在 $z = 0$ 处的 Taylor 级数为 $\sum_{n=0}^{\infty} (-1)^n \frac{E_{2n}}{(2n)!} z^{2n}$，则 Euler 数 $E_{2n}$ 满足关系式
+
+\[
+\begin{array}{l} E _ {0} = 1, \\ \sum_ {k = 0} ^ {n} \binom {2 n} {2 k} E _ {2 k} = 0. \end{array}
+\]
+\end{problem}
+
+\begin{problem}{习题 4.3.11}{4.3 全纯函数的Taylor展开}
+证明: 若 $\frac{z}{\mathrm{e}^z - 1}$ 在 $z = 0$ 处的 Taylor 级数为 $\sum_{n=0}^{\infty} \frac{B_n}{n!} z^n$，则 Bernoulli 数 $B_n$ 满足关系式
+
+\[
+B _ {0} = 1,
+\]
+
+\[
+\sum_ {k = 0} ^ {n} \binom {n + 1} {k} B _ {k} = 0.
+\]
+
+特别地，$B_{1}=-\frac{1}{2}$，$B_{2n+1}=0$，$\forall n \in \mathbb{N}$.
+\end{problem}
+
+\begin{problem}{习题 4.3.12}{4.3 全纯函数的Taylor展开}
+证明: 若 $\frac{1}{1 - z - z^2}$ 在 $z = 0$ 处的 Taylor 级数为 $\sum_{n=0}^{\infty} a_n z^n$，则 Fibonacci 数 $a_n$ 满足关系式
+
+\[
+a _ {0} = a _ {1} = 1,
+\]
+
+\[
+a _ {n} = a _ {n - 1} + a _ {n - 2}, \forall n \geqslant 2.
+\]
+\end{problem}
+
+\begin{problem}{习题 4.3.13}{4.3 全纯函数的Taylor展开}
+设 $D$ 是有界域，$f \in H(D) \cap C(\overline{D})$. 证明：若 $f$ 在 $\partial D$ 上不取零值，则 $f$ 在 $D$ 中只有有限个零点.
+\end{problem}
+
+\begin{problem}{习题 4.3.14}{4.3 全纯函数的Taylor展开}
+设 $D$ 是域, $a \in D$, $f \in H(D)$, 并且 $\sum_{n=0}^{\infty} f^{(n)}(a)$ 收敛. 证明:
+
+(1) $f$ 是整函数；
+
+(2) $\sum_{n=0}^{\infty} f^{(n)}(z)$ 在 $\mathbb{C}$ 上内闭一致收敛.
+\end{problem}
+
+\begin{problem}{习题 4.3.15}{4.3 全纯函数的Taylor展开}
+设 $f(x)$ 是 $(-R, R)$ 上的 $C^\infty$ 实函数。证明：$f(x)$ 能在 $(-R, R)$ 上展开为它在 $x = 0$ 处的 Taylor 级数，当且仅当存在 $[0, R)$ 上的正值函数 $M(r)$，使得当 $n \geqslant 0, |x| < r < R$ 时，成立不等式
+
+\[
+| f ^ {(n)} (x) | \leqslant \frac {M (r) n !}{(r - | x |) ^ {n + 1}}.
+\]
+
+由此可见,实变量的函数能展开为 Taylor 级数的条件是多么苛刻.
+\end{problem}
+
+\begin{problem}{习题 4.4.1}{4.4 辐角原理和Rouché定理}
+设 $D$ 是由有限条可求长简单闭曲线围成的域. 证明：若 $f, g \in H(\overline{D})$, $f$ 在 $\partial D$ 上没有零点，$f$ 在 $D$ 中的全部彼此不同的零点为 $z_1, z_2, \cdots, z_n$，其相应的阶数分别为 $k_1, k_2, \cdots, k_n$，则
+
+\[
+\frac {1}{2 \pi \mathrm{i}} \int_ {\partial D} g (z) \frac {f ^ {\prime} (z)}{f (z)} \mathrm{d} z = \sum_ {j = 1} ^ {n} k _ {j} g (z _ {j}).
+\]
+
+（说明：这是Cauchy积分公式和推广原理的推广。）
+\end{problem}
+
+\begin{problem}{习题 4.4.2}{4.4 辐角原理和Rouché定理}
+利用辐角原理证明代数学的基本定理.
+\end{problem}
+
+\begin{problem}{习题 4.4.3}{4.4 辐角原理和Rouché定理}
+设 $\lambda > 1$. 证明: 方程 $z = \lambda - e^{-z}$ 在右半平面 $\{z \in \mathbb{C} : \operatorname{Re} z > 0\}$ 中恰有一个根, 并且是正实根.
+\end{problem}
+
+\begin{problem}{习题 4.4.4}{4.4 辐角原理和Rouché定理}
+设 $0 < a_{0} < a_{1} < \cdots < a_{n}$. 证明：三角多项式
+
+\[
+a _ {0} + a _ {1} \cos \theta + a _ {2} \cos 2 \theta + \dots + a _ {n} \cos n \theta
+\]
+
+在 $(0, 2\pi)$ 中有 $2n$ 个不同的零点.
+
+（提示：首先证明 $P_{n}(z)=\sum_{k=0}^{n}a_{k}z^{k}$ 在 $B(0,1)$ 中有 $n$ 个根。）
+\end{problem}
+
+\begin{problem}{习题 4.4.5}{4.4 辐角原理和Rouché定理}
+利用 Rouché 定理证明代数学的基本定理.
+\end{problem}
+
+\begin{problem}{习题 4.4.6}{4.4 辐角原理和Rouché定理}
+设 $0 < r < 1$. 证明：当 $n$ 充分大时，多项式
+
+\[
+1 + 2 z + 3 z ^ {2} + \dots + n z ^ {n - 1}
+\]
+
+在 $B(0,r)$ 中没有根.
+\end{problem}
+
+\begin{problem}{习题 4.4.7}{4.4 辐角原理和Rouché定理}
+设 $r > 0$. 证明: 当 $n$ 充分大时, 多项式
+
+\[
+1 + z + \frac {1}{2 !} z ^ {2} + \dots + \frac {1}{n !} z ^ {n}
+\]
+
+在 $B(0,r)$ 中没有根.
+\end{problem}
+
+\begin{problem}{习题 4.4.8}{4.4 辐角原理和Rouché定理}
+设 $f(z)$ 在 $\overline{B(0,1)}$ 上全纯，并且 $f'(z)$ 在 $\partial B(0,1)$ 上无零点。证明：当 $n$ 充分大时，$F_n(z) = n\left[f\left(z + \frac{1}{n}\right) - f(z)\right]$ 与 $f'(z)$ 在 $B(0,1)$ 中的零点个数相等。
+\end{problem}
+
+\begin{problem}{习题 4.4.9}{4.4 辐角原理和Rouché定理}
+设 $D$ 是域，$f_n: D \to \mathbb{C} \setminus \{0\}$ 是全纯映射，$\forall n \in \mathbb{N}$. 证明：若 $\{f_n\}$ 在 $D$ 上内闭一致收敛于 $f$，则或者 $f(D) = \{0\}$，或者 $f(D) \subset \mathbb{C} \setminus \{0\}$.
+\end{problem}
+
+\begin{problem}{习题 4.4.10}{4.4 辐角原理和Rouché定理}
+利用上题的结论证明：若域 $D$ 上的单叶全纯函数列 $\{f_n\}$ 在 $D$ 上内闭一致收敛于 $f$，则或者 $f$ 是常数，或者 $f$ 也是 $D$ 上的单叶全纯函数。
+\end{problem}
+
+\begin{problem}{习题 4.4.11}{4.4 辐角原理和Rouché定理}
+求下列全纯函数在 $B(0,1)$ 中的零点个数：
+
+(1) $z^9 - 2z^6 + z^2 - 8z - 2$;
+
+(2) $2z^{5}-z^{3}+3z^{2}-z+8;$
+
+(3) $z^7 - 5z^4 + z^2 - 2$;
+
+(4) $e^{z} - 4z^{n} + 1$.
+\end{problem}
+
+\begin{problem}{习题 4.4.12}{4.4 辐角原理和Rouché定理}
+证明：若 $f \in H(B(0,1)) \cap C(\overline{B(0,1)})$，$f(\overline{B(0,1)}) \subset B(0,1)$，则 $f(z)$ 在 $B(0,1)$ 中有唯一的不动点.
+\end{problem}
+
+\begin{problem}{习题 4.4.13}{4.4 辐角原理和Rouché定理}
+设 $a_1, a_2, \cdots, a_n \in R(0, 1)$, $f(z) = \prod_{k=1}^{n} \frac{a_k - z}{1 - \bar{a}_k z}$. 证明：
+
+(1) 若 $b \in B(0,1)$，则 $f(z)=b$ 在 $B(0,1)$ 中恰有 $n$ 个根；
+
+(2) 若 $b \in B(\infty, 1)$，则 $f(z) = b$ 在 $B(\infty, 1)$ 中恰有 $n$ 个根.
+\end{problem}
+
+\begin{problem}{习题 4.4.14}{4.4 辐角原理和Rouché定理}
+设 $f \in H\left(\overline{B(0, R)}\right)$, $f$ 在 $\partial B(0, R)$ 上没有零点, 在 $B(0, R)$ 中的零点个数为 $N$. 证明:
+
+\[
+\max _ {| z | = R} \operatorname{Re} \left(z \frac {f ^ {\prime} (z)}{f (z)}\right) \geqslant N.
+\]
+\end{problem}
+
+\begin{problem}{习题 4.4.15}{4.4 辐角原理和Rouché定理}
+设 $f$ 是域 $D$ 上非常数的全纯函数. 证明: 存在在 $D$ 中无极限点的点列 $\{z_n\}$, 使得对每个 $z \in D \setminus \{z_n\}$, 有 $f'(z) \neq 0$.
+\end{problem}
+
+\begin{problem}{习题 4.4.16}{4.4 辐角原理和Rouché定理}
+设 $D$ 是由可求长简单闭曲线围成的单连通域，$f \in H(D) \cap C(\overline{D})$. 证明：若 $f$ 在 $\partial D$ 上取实值，则 $f$ 为常值函数. 举例说明，对于一般的单连通域 $D$, 结论不再成立.
+\end{problem}
+
+\begin{problem}{习题 4.4.17}{4.4 辐角原理和Rouché定理}
+（边界对应原理的特例）设 $D$ 是由可求长简单闭曲线 $\gamma$ 围成的单连通域，$f \in H(D) \cap C(\overline{D})$. 证明：若 $f$ 将 $\gamma$ 一一地映为简单闭曲线 $\Gamma$，则 $f$ 将 $D$ 双全纯地映为由 $\Gamma$ 围成的单连通域 $G$.
+\end{problem}
+
+\begin{problem}{习题 4.4.18}{4.4 辐角原理和Rouché定理}
+（辐角原理）设 $D$ 是由有限条可求长简单闭曲线围成的域，$f \in H(D) \cap C(\overline{D})$. 证明：若 $f$ 在 $\partial D$ 上不取零值，则 $f$ 在 $D$ 中的零点个数为
+
+\[
+\frac {1}{2 \pi} \Delta_ {\partial D} \operatorname{Arg} f (z),
+\]
+
+其中，n 阶零点视为 n 个零点.
+\end{problem}
+
+\begin{problem}{习题 4.5.1}{4.5 最大模原理和Schwarz引理}
+设 $D$ 是域，$f_n \in H(D) \cap C(\overline{D})$，$\forall n \in \mathbb{N}$. 证明：若 $\sum_{n=1}^{\infty} f_n(z)$ 在 $\partial D$ 上一致收敛，则必在 $\overline{D}$ 上一致收敛.
+\end{problem}
+
+\begin{problem}{习题 4.5.2}{4.5 最大模原理和Schwarz引理}
+设 $f \in H(B(0, R)) \cap C(\overline{B(0, R)})$, $M = \max_{|z| = R} |f(z)|$. 证明：若 $z_0 \in B(0, R) \setminus \{0\}$ 是 $f(z)$ 的零点，则
+
+\[
+R | f (0) | \leqslant (M + | f (0) |) | z _ {0} |.
+\]
+\end{problem}
+
+\begin{problem}{习题 4.5.3}{4.5 最大模原理和Schwarz引理}
+设 $z_1, z_2, \cdots, z_n \in B(\infty, 1)$. 证明：存在 $z_0 \in \partial B(0, 1)$，使得 $\prod^n |z_0 - z_k| > 1$.
+\end{problem}
+
+\begin{problem}{习题 4.5.4}{4.5 最大模原理和Schwarz引理}
+设 $f \in H(B(0,1))$. 证明：$M(r) = \max |f(z)|$ 是 $[0, R)$ 上的增函数.
+\end{problem}
+
+\begin{problem}{习题 4.5.5}{4.5 最大模原理和Schwarz引理}
+利用最大模原理证明代数学的基本定理.
+\end{problem}
+
+\begin{problem}{习题 4.5.6}{4.5 最大模原理和Schwarz引理}
+设 $f \in H(B(\infty, R)) \cap C(\overline{B(\infty, R)})$，并且 $\lim_{z \to \infty} f(z)$ 存在。证明：若 $f$ 非常数，则 $M(r) = \max_{|z| = r} |f(z)|$ 是 $[R, \infty)$ 上的严格减函数。
+\end{problem}
+
+\begin{problem}{习题 4.5.7}{4.5 最大模原理和Schwarz引理}
+设 $f$ 是域 $D$ 上非常数的全纯函数. 证明: 若 $f$ 在 $D$ 中没有零点, 则 $|f(z)|$ 在 $D$ 内不能取得最小值.
+\end{problem}
+
+\begin{problem}{习题 4.5.8}{4.5 最大模原理和Schwarz引理}
+设 $f \in H(B(0,1))$, $f(0) = 0$. 证明：$\sum f(z^n)$ 在 $B(0,1)$ 上绝对且内闭一致收敛.
+\end{problem}
+
+\begin{problem}{习题 4.5.9}{4.5 最大模原理和Schwarz引理}
+（全纯函数的 Hadamard 三圆定理）设 $0 < r_{1} < r_{2} < \infty, D = \{z \in \mathbb{C}: r_{1} < |z| < r_{2}\}, f \in H(D) \cap C(\overline{D}), M(r) = \max_{|z|=r} |f(z)| (r_{1} \leqslant r \leqslant r_{2})$. 证明：$\log M(r)$ 在 $[r_{1}, r_{2}]$ 上是 $\log r$ 的凸函数，即
+
+\[
+\log M (r) \leqslant \frac {\log r _ {2} - \log r}{\log r _ {2} - \log r _ {1}} \log M (r _ {1}) + \frac {\log r - \log r _ {1}}{\log r _ {2} - \log r _ {1}} \log M (r _ {2}).
+\]
+\end{problem}
+
+\begin{problem}{习题 4.5.10}{4.5 最大模原理和Schwarz引理}
+设 $f \in H(B(0, R)), f(B(0, R)) \subset B(0, M), f(0) = 0$. 证明：
+
+(1) $|f(z)\leqslant \frac{M}{R} |z|,|f'(0)|\leqslant \frac{M}{R},\forall z\in B(0,R)\backslash \{0\};$
+
+(2) 等号成立当且仅当 $f(z) = \frac{M}{R} \mathrm{e}^{\mathrm{i}\theta} z (\theta \in \mathbb{R})$.
+\end{problem}
+
+\begin{problem}{习题 4.5.11}{4.5 最大模原理和Schwarz引理}
+设 $f \in H(B(0,1))$, $f(0) = 0$, 并且存在 $A > 0$, 使得 $\operatorname{Re} f(z) \leqslant A, \forall z \in B(0,1)$. 证明：
+
+\[
+| f (z) | \leqslant \frac {2 A | z |}{1 - | z |}, \forall z \in B (0, 1).
+\]
+\end{problem}
+
+\begin{problem}{习题 4.5.12}{4.5 最大模原理和Schwarz引理}
+(Carathéodory 不等式) 设 $f \in H(B(0, R)) \cap C(\overline{B(0, R)})$, $M(r) = \max_{|z|=r} |f(z)|$, $A(r) = \max_{|z|=r} \operatorname{Re} f(z) (0 \leqslant r \leqslant R)$. 证明：
+
+\[
+M (r) \leqslant \frac {2 r}{R - r} A (R) + \frac {R + r}{R - r} | f (0) |, \forall r \in [ 0, R).
+\]
+\end{problem}
+
+\begin{problem}{习题 4.5.13}{4.5 最大模原理和Schwarz引理}
+设 $f \in H(B(0,1))$, $f(0) = 1$, 并且 $\operatorname{Re} f(z) \geqslant 0, \forall z \in B(0,1)$. 利用 Schwarz 引理证明：
+
+(1) $\frac{1 - |z|}{1 + |z|} \leqslant \operatorname{Re} f(z) \leqslant |f(z)| \leqslant \frac{1 + |z|}{1 - |z|}, \forall z \in B(0, 1)$;
+
+(2) 等号在 $z$ 异于零时成立，当且仅当
+
+\[
+f (z) = \frac {1 + \mathrm{e} ^ {\mathrm{i} \theta} z}{1 - \mathrm{e} ^ {\mathrm{i} \theta} z} (\theta \in \mathbb {R}).
+\]
+\end{problem}
+
+\begin{problem}{习题 4.5.14}{4.5 最大模原理和Schwarz引理}
+设 $f \in H(B(0,1))$. 证明：存在 $z_0 \in \partial B(0,1)$ 和收敛于 $z_0$ 的点列 $\{z_n\}$，使得 $\lim_{n \to \infty} f(z_n)$ 存在.
+\end{problem}
+
+\begin{problem}{习题 4.5.15}{4.5 最大模原理和Schwarz引理}
+求出所有满足条件 “ $|f(z)=1|, \forall z \in \partial B(0,1)$ ” 的整函数.
+\end{problem}
+
+\begin{problem}{习题 4.5.16}{4.5 最大模原理和Schwarz引理}
+设 $P_{n}(z)$ 是 $n$ 次多项式，$P_{n}^{*}(z)=z^{n}P_{n}\left(\frac{1}{z}\right)$. 证明：若 $P_{n}(z)$ 的所有零点都在 $B(\infty,1)$ 中，则 $P_{n}(z)+\mathrm{e}^{\mathrm{i}\theta}P_{n}^{*}(z)(\theta\in\mathbb{R})$ 的零点都在 $\partial B(0,1)$ 上.
+\end{problem}
+
+\begin{problem}{习题 4.5.17}{4.5 最大模原理和Schwarz引理}
+设 $f \in H(B(0,1)), f(B(0,1)) \subset B(0,1)$. 证明: 若 $z_1, z_2, \cdots, z_n$ 是 $f$ 在 $B(0,1)$ 中的所有彼此不同的零点, 其阶数分别为 $k_1, k_2, \cdots, k_n$, 则
+
+\[
+| f (z) | \leqslant \prod_ {j = 1} ^ {n} \left| \frac {z _ {j} - z}{1 - \bar {z} _ {j} z} \right| ^ {k _ {j}}, \forall z \in B (0, 1).
+\]
+
+特别地，有
+
+\[
+| f (0) | \leqslant \prod_ {j = 1} ^ {n} | z _ {j} | ^ {k _ {j}}.
+\]
+\end{problem}
+
+\begin{problem}{习题 4.5.18}{4.5 最大模原理和Schwarz引理}
+设 $f \in H(B(0,1)), f(B(0,1)) \subset B(0,1)$. 证明：
+
+\[
+\frac {\left| | f (0) | - | z | \right|}{1 - | f (0) | | z |} \leqslant | f (z) | \leqslant \frac {| f (0) | + | z |}{1 + | f (0) | | z |}.
+\]
+\end{problem}
+
+\begin{problem}{习题 4.5.19}{4.5 最大模原理和Schwarz引理}
+设 $f \in H(B(0,1)), f(B(0,1)) \subset B(0,M)$. 证明：
+
+\[
+M | f ^ {\prime} (0) | \leqslant M ^ {2} - | f (0) | ^ {2}.
+\]
+\end{problem}
+
+\begin{problem}{习题 4.5.20}{4.5 最大模原理和Schwarz引理}
+设 $f \in H(B(0,1))$, $f(0) = 0$, $f(B(0,1)) \subset B(0,1)$. 证明：若存在 $z_1, z_2 \in B(0,1)$，使得 $z_1 \neq z_2$, $|z_1| = |z_2|$, $f(z_1) = f(z_2)$，则
+
+\[
+| f (z _ {1}) | = | f (z _ {2}) | \leqslant | z _ {1} | ^ {2} = | z _ {2} | ^ {2}.
+\]
+
+（提示：考虑 $\left(\frac{f(z_1) - f(z)}{1 - \overline{f(z_1)}f(z)}\right)\left(\frac{1 - \bar{z}_1z}{z_1 - z}\right)\left(\frac{1 - \bar{z}_2z}{z_2 - z}\right).$）
+\end{problem}
+
+\begin{problem}{习题 4.5.21}{4.5 最大模原理和Schwarz引理}
+设 $f \in H(B(0,1)), f(0) = 0, f(B(0,1)) \subset B(0,1)$. 证明：
+
+\[
+| z | \frac {\left| | f ^ {\prime} (0) | - | z | \right|}{1 - | f ^ {\prime} (0) | | z |} \leqslant | f (z) | \leqslant | z | \frac {| f ^ {\prime} (0) | + | z |}{1 + | f ^ {\prime} (0) | | z |}.
+\]
+\end{problem}
+
+\begin{problem}{习题 4.5.22}{4.5 最大模原理和Schwarz引理}
+设 $f \in H(B(0,1)), f(B(0,1)) \subset B(0,1)$. 证明：
+
+\[
+\left| f (z) - \frac {f (0) (1 - | z | ^ {2})}{1 - | f (0) | ^ {2} | z | ^ {2}} \right| \leqslant \frac {| z | (1 - | f (0) | ^ {2})}{1 - | f (0) | ^ {2} | z | ^ {2}}.
+\]
+\end{problem}
+
+\begin{problem}{习题 4.5.23}{4.5 最大模原理和Schwarz引理}
+设 $\varphi \in \mathrm{Aut}(\mathbb{C}_{\infty})$，并且将 $\mathbb{C}_{\infty}$ 中的圆周 $v$ 仍映为圆周。证明：$\varphi$ 是分式线性变换。
+\end{problem}
+
+\begin{problem}{习题 4.5.24}{4.5 最大模原理和Schwarz引理}
+求出上半平面 $\mathbb{C}^{+} = \{z\in \mathbb{C}:\operatorname {Im}z > 0\}$ 的全纯自同构群 $\mathrm{Aut}(\mathbb{C}^{+})$
+\end{problem}
+
+\begin{problem}{习题 4.5.25}{4.5 最大模原理和Schwarz引理}
+设 $\varphi$ 将 $B(0,1)$ 双全纯地映为域 $D$, $\psi$ 将 $B(0,1)$ 双全纯地映为域 $G$. 证明：若 $f: D \to G$ 是全纯映射，$f(\varphi(0)) = \psi(0)$，则 $f[\varphi(B(0,r))] \subset \psi(B(0,r)) (0 < r < 1)$.
+\end{problem}
+
+\begin{problem}{习题 4.5.26}{4.5 最大模原理和Schwarz引理}
+设 $f \in H(B(0,1)), f(B(0,1)) \subset B(0,1)$. 证明：
+
+\[
+| f (z) - f (0) | \leqslant | z | \frac {1 - | f (0) | ^ {2}}{1 - | f (0) | | z |}.
+\]
+\end{problem}
+
+\begin{problem}{习题 4.5.27}{4.5 最大模原理和Schwarz引理}
+设 $D$ 是以原点 $O$ 为中心、以 $z_{1}, z_{2}, z_{3}, z_{4}$ 为顶点的正方形域，$f \in H(D) \cap C(\overline{D})$，$M$ 是 $|f(z)|$ 在 $\overline{D}$ 上的最大值，$m$ 是 $|f(z)|$ 在线段 $[z_{1}, z_{2}]$ 上的最大值。证明：
+
+(1) $|f(0)| \leqslant m^{\frac{1}{4}} M^{\frac{3}{4}};$
+
+(2) 在闭三角形 $\triangle Oz_{1}z_{2}$ 上也有 $|f(z)| \leqslant m^{\frac{1}{4}} M^{\frac{3}{4}}$.
+\end{problem}
+
+\begin{problem}{习题 4.5.28}{4.5 最大模原理和Schwarz引理}
+设 $D$ 是下面所述的域，$f \in H(D) \cap C(\overline{D})$，并且在 $\overline{D}$ 上有界。证明：
+
+(1) 若 $D = \{z \in \mathbb{C} : 0 < \operatorname{Im} z < 1\}$, $\lim_{\substack{\operatorname{Re} z \to \infty \\ \operatorname{Im} z = 0}} f(z) = A$, 则
+
+\[
+\lim_{\substack{\text{Re}z \to \infty \\ 0 \leqslant \operatorname{Im} z \leqslant r}} f(z) = A(0 < r < 1),
+\]
+
+(2) 若 $D = \{z \in \mathbb{C} : \theta_1 < \arg z < \theta_2\} (-\pi < \theta_1 < \theta_2 < \pi)$, $\lim_{\substack{|z| \to \infty \\ \arg z = \theta_1}} f(z) = A$, 则
+
+\[
+\lim_{\substack{|z|\to \infty \\ \theta_{1}\leq \arg z\leq \theta}}f(z) = A(\theta_{1} <  \theta < \theta_{2}),
+\]
+
+(3) $D = \{z \in \mathbb{C} : \theta_1 \min_{|z| \to 0} \arg z \leqslant z\} (-\pi < \theta_1 < \theta_2 < A, \text{则 } f(z) = A, \text{则}$
+
+\[
+\lim_{\substack{|z|\to 0\\ \theta_{1}\leqslant \arg z\leqslant \theta}}f(z) = A(\theta_{1} <  \theta < \theta_{2}).
+\]
+\end{problem}
+
+\begin{problem}{习题 4.5.29}{4.5 最大模原理和Schwarz引理}
+设 $D$ 是有界域，$f \in H(D), z_0 \in D$. 证明：若 $f(z_0) = z_0, f(D) \subset D, f'(z_0) = 1$，则 $f(z) \equiv z$.
+\end{problem}
+
+\begin{problem}{习题 4.5.30}{4.5 最大模原理和Schwarz引理}
+设 $f \in H(B(0,1))$, $f(0) = 0$, 并且 $|\operatorname{Re} f(z)| < 1$, $\forall z \in B(0,1)$. 证明：
+
+(1) $|\operatorname{Re} f(z)| \leqslant \frac{4}{\pi} \arctan |z|, \forall z \in B(0, 1)$;
+
+(2) $|\operatorname{Im}f(z)| \leqslant \frac{2}{\pi} \log \left(\frac{1 + |z|}{1 - |z|}\right), \forall z \in B(0, 1).$
+\end{problem}
+
+\begin{problem}{习题 4.5.31}{4.5 最大模原理和Schwarz引理}
+设 $f$ 在 $B(0,1) \cup \{1\}$ 上全纯，$f(0)=0$，$f(1)=1$，$f(B(0,1)) \subset B(0,1)$。证明：$f'(1) \geqslant 1$。
+\end{problem}
+
+\begin{problem}{习题 4.5.32}{4.5 最大模原理和Schwarz引理}
+设 $P$ 是一个 $k$ 次多项式, 在单位圆周上满足 $|P(\mathrm{e}^{\mathrm{i}\theta})| \leqslant 1$. 证明: 对任意单位圆盘外的 $z$, 有
+
+\[
+| P (z) | \leqslant | z | ^ {k}.
+\]
+\end{problem}

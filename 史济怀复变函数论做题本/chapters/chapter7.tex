@@ -1,0 +1,185 @@
+\bookchapter{7}{共形映射}
+
+\booksection{正文例题}
+
+\begin{problem}{例 7.3.3}{7.3 边界对应定理}
+问 $w = z^{2}$ 把由圆周 $\left|z - \frac{1}{2}\right| = \frac{1}{2}$ 围成的域变成什么样的域？
+\end{problem}
+
+\begin{problem}{例 7.4.7}{7.4 Schwarz-Christoffel公式}
+设 $G$ 是以 $w_{1}, w_{2}, w_{3}$ 为顶点，相应的顶角为 $\alpha_{1} \pi, \alpha_{2} \pi, \alpha_{3} \pi (\alpha_{1} + \alpha_{2} + \alpha_{3} = 1)$ 的三角形域，求出把上半平面映为 $G$ 的保角变换.
+\end{problem}
+
+\begin{problem}{例 7.4.8}{7.4 Schwarz-Christoffel公式}
+求一保角变换, 把上半平面映为域 $G = \left\{w : -\frac{\pi}{2} < \operatorname{Re} w < \frac{\pi}{2}, \operatorname{Im} w > 0\right\}$ (图 7.8).
+\begin{center}\input{figures/chapter7/fig_7_8.tex}\\[2pt]{\small 图 7.8}\end{center}
+\end{problem}
+
+\begin{problem}{例 7.4.9}{7.4 Schwarz-Christoffel公式}
+求一保角变换, 把带状域 $D = \{z : -\pi < \operatorname{Im} z < \pi\}$ 映为图 7.9(b) 所示的域 $G$.
+\begin{center}\input{figures/chapter7/fig_7_9.tex}\\[2pt]{\small 图 7.9}\end{center}
+\end{problem}
+
+\booksection{课后习题}
+
+\begin{problem}{习题 7.1.1}{7.1 正规族}
+设 $\{f_n\}$ 是域 $D$ 上的全纯函数列，并且在 $D$ 上内闭一致有界。证明：若 $\lim_{n \to \infty} f_n(z)$ 在 $D$ 上处处存在，则 $\{f_n\}$ 在 $D$ 上内闭一致收敛。
+\end{problem}
+
+\begin{problem}{习题 7.1.2}{7.1 正规族}
+设 $\{f_n\}$ 是域 $D$ 上的全纯函数列，并且在 $D$ 上内闭一致有界，$A = \{z = x + \mathrm{i}y \in D : x, y$ 为有理数$\}$. 证明：若 $\lim_{n \to \infty} f_n(z)$ 在 $A$ 上处处存在，则 $\{f_n\}$ 在 $D$ 上内闭一致收敛.
+\end{problem}
+
+\begin{problem}{习题 7.1.3}{7.1 正规族}
+(Vitali 定理) 设 $\{f_n\}$ 是域 $D$ 上的全纯函数列，并且在 $D$ 上内闭一致有界，$\{z_n\}$ 是 $D$ 中彼此不同的点列，$\lim_{n \to \infty} z_n = z_0 \in D$。证明：若 $\lim_{n \to \infty} f_n(z)$ 在 $\{z_n\}$ 上处处存在，则 $\{f_n\}$ 在 $D$ 上内闭一致收敛。
+\end{problem}
+
+\begin{problem}{习题 7.1.4}{7.1 正规族}
+设 $\mathcal{F}$ 是域 $D$ 上的全纯函数族，$z_0 \in D$. 证明：若
+
+(1) $\operatorname{Re} f(z) \geqslant 0, \forall z \in D, f \in \mathcal{F}$;
+
+(2) $f(z_0) = g(z_0), \forall f, g \in \mathcal{F}$,
+
+则 $\mathcal{F}$ 是 $D$ 上的正规族. 并举例说明条件 (2) 是不可去掉的.
+\end{problem}
+
+\begin{problem}{习题 7.1.5}{7.1 正规族}
+设 $\mathcal{F}$ 是域 $D$ 上的正规全纯函数族, $g$ 是整函数. 证明: $\{g \circ f : f \in \mathcal{F}\}$ 也是 $D$ 上的正规族.
+\end{problem}
+
+\begin{problem}{习题 7.1.6}{7.1 正规族}
+设 $D$ 是有界域, $0 < M < \infty$. 证明:
+
+\[
+\mathcal {F} = \left\{f \in H (D): \iint_ {D} | f (z) | ^ {2} \mathrm{d} x \mathrm{d} y \leqslant M \right\}
+\]
+
+是 $D$ 上的正规族.
+\end{problem}
+
+\begin{problem}{习题 7.1.7}{7.1 正规族}
+设 $\{f_n\}$ 是域 $D$ 上的全纯函数列，并且在 $D$ 上内闭一致有界。证明：若存在 $z_0 \in D$，使得 $\lim_{n \to \infty} f_n(z_0) = A$ 存在，并且 $f_n(D) \subset \mathbb{C} \setminus \{A\} (n \in \mathbb{N})$，则 $\{f_n\}$ 在 $D$ 上内闭一致收敛于常数 $A$。
+\end{problem}
+
+\begin{problem}{习题 7.2.1}{7.2 Riemann映射定理}
+（推广的 Liouville 定理）设 $D$ 是异于 $\mathbb{C}$ 的单连通域。证明：若 $f$ 是整函数，并且 $f(\mathbb{C}) \subset D$，则 $f$ 是常值函数。
+\end{problem}
+
+\begin{problem}{习题 7.2.2}{7.2 Riemann映射定理}
+设 $D$ 是异于 $\mathbb{C}$ 的单连通域，$a \in D$。证明：若 $f$ 将 $D$ 双全纯地映为 $B(0,1)$，并且 $f(a) = 0, f'(a) > 0$，则
+
+\[
+\min _ {z \in \partial D} | z - a | \leqslant \frac {1}{f ^ {\prime} (a)} \leqslant \max _ {z \in \partial D} | z - a |.
+\]
+
+称 $\frac{1}{f'(a)}$ 为 $D$ 在 $a$ 处的 $D$ 射半径.
+\end{problem}
+
+\begin{problem}{习题 7.2.3}{7.2 Riemann映射定理}
+设 $D$ 是异于 $\mathbb{C}$ 的单连通域，$a \in D$，$f$ 将 $D$ 双全纯地映为 $B(0,1)$，并且 $f(a) = 0, f'(a) > 0$. 证明：若 $g$ 将 $D$ 双全纯地映为 $B(0,1), p = g^{-1}(0)$，则
+
+\[
+g (z) = \frac {g ^ {\prime} (a)}{| g ^ {\prime} (a) |} \frac {f (z) - f (p)}{1 - \overline {{f (p)}} f (z)}.
+\]
+\end{problem}
+
+\begin{problem}{习题 7.2.4}{7.2 Riemann映射定理}
+设 $D$ 为异于 $\mathbb{C}$ 的凸域，$a \in D$，$\mathcal{F} = \{f \in H(D) : f(a) = 0, f'(a) > 0\}$。证明：$\mathcal{F}$ 中满足 $f(D) = B(0,1)$ 和 $\operatorname{Re} f'(z) \geqslant 0 (\forall z \in D)$ 的 $f$ 最多只有一个。
+\end{problem}
+
+\begin{problem}{习题 7.2.5}{7.2 Riemann映射定理}
+设 $D$ 是异于 $\mathbb{C}$ 的单连通域，$a \in D$，$R$ 为 $D$ 在 $a$ 处的映射半径。证明：若 $F \in H(D)$，$F(a) = 0$，$F'(a) = 1$，则 $\sup_{z \in D} |F(z)| \geqslant R$。等号成立当且仅当 $F$ 是将 $D$ 映为 $B(0, R)$ 的双全纯映射。
+\end{problem}
+
+\begin{problem}{习题 7.2.6}{7.2 Riemann映射定理}
+证明：
+
+(1) 存在 $B(0,1)$ 上的全纯函数 $f$，使得 $f(B(0,1)) = \mathbb{C}$;
+
+(2) 对于 $a \in \mathbb{C}$, 存在 $B(0,1)$ 上的全纯函数 $f$, 使得 $f(B(0,1)) = \mathbb{C} \setminus \{a\}$. 并将这里的结论与习题 6.3 的第 3 题和第 4 题作比较.
+\end{problem}
+
+\begin{problem}{习题 7.2.7}{7.2 Riemann映射定理}
+设 $D$ 是异于 $\mathbb{C}$ 的单连通域，$a \in D$，$R$ 为 $D$ 在 $a$ 处的映射半径。证明：若 $F \in H(D)$，$F(a) = 0$，$F'(a) = 1$，则
+
+\[
+\iint_ {D} | F ^ {\prime} (z) | ^ {2} \mathrm{d} x \mathrm{d} y \geqslant \pi R ^ {2}.
+\]
+
+等号成立当且仅当 $F$ 全将 $D$ 的为 $B(0,R)$ 的双全纯映射.
+\end{problem}
+
+\begin{problem}{习题 7.3.1}{7.3 边界对应定理}
+利用 Schwarz 对称原理和边界对应定理证明：将 $B(0,1)$ 映为自身的双全纯映射一定是分式线性变换.
+\end{problem}
+
+\begin{problem}{习题 7.3.2}{7.3 边界对应定理}
+证明：若 $f$ 将圆环 $\{z \in \mathbb{C} : r_1 < |z| < r_2\}$ 双全纯地映为圆环 $\{z \in \mathbb{C} : R_1 < |z| < R_2\}$，则 $f$ 将闭圆环 $\{z \in \mathbb{C} : r_1 \leqslant |z| \leqslant r_2\}$ 同胚地映为闭圆环 $\{z \in \mathbb{C} : R_1 \leqslant |z| \leqslant R_2\}$.
+\end{problem}
+
+\begin{problem}{习题 7.3.3}{7.3 边界对应定理}
+设 $D$ 是由简单闭曲线所围成的单连通域，$z_{1}, z_{2}, z_{3} \in \partial D$ 是彼此不同的三点，按 $\partial D$ 的正向排列。证明：若 $w_{1}, w_{2}, w_{3} \in \partial B(0, 1)$ 是彼此不同的三点，按 $\partial B(0, 1)$ 的正向排列，则存在唯一的 $\varphi$，将 $D$ 双全纯地映为 $B(0, 1)$，将 $\overline{D}$ 同胚地映为 $\overline{B(0, 1)}$，并且 $f(z_{k}) = w_{k}, k = 1, 2, 3$。
+\end{problem}
+
+\begin{problem}{习题 7.3.4}{7.3 边界对应定理}
+（边界对应原理）设 $D$ 是由简单闭曲线 $\gamma$ 所围成的单连通域（$\gamma$ 不必可求长），$f \in H(D) \cap C(\overline{D})$. 证明：若 $f$ 将 $\gamma$ 一一地映为简单闭曲线 $\Gamma$，则 $f$ 将 $D$ 双全纯地映为由 $\Gamma$ 所围成的单连通域 $G$. 将这里的结论与习题 4.4 中的第 17 题作比较.
+\end{problem}
+
+\begin{problem}{习题 7.3.5}{7.3 边界对应定理}
+设 $f \in H(B(0,1))$, $f(0) = 0$, $f'(0) = a > 0$. 证明：若 $f(B(0,1)) \subset B(0,1)$，则 $f$ 在 $B\left(0, \frac{a}{1 + \sqrt{1 - a^2}}\right)$ 上双全纯.
+\end{problem}
+
+\begin{problem}{习题 7.4.1}{7.4 Schwarz-Christoffel公式}
+设 $L_k = \{z = r \, \mathrm{e}^{\mathrm{i}\frac{2k\pi}{n}} : 1 \leqslant r < \infty\}$, $G = \mathbb{C} \setminus \left( \bigcup_{k=1}^{n} L_k \right)$. 求出将上半平面映为 $G$ 的双全纯映射 $\varphi$, 使得 $\varphi(\mathrm{i}) = 0$.
+
+\[
+\left(\varphi (z) = \frac {z ^ {2} + 1}{\left(\sum_ {k = 0} ^ {\lfloor \frac {n}{2} \rfloor} (- 1) ^ {k} \binom {n} {2 k} z ^ {n - 2 k}\right) ^ {\frac {2}{n}}}\right)
+\]
+\end{problem}
+
+\begin{problem}{习题 7.4.2}{7.4 Schwarz-Christoffel公式}
+证明：将 $B(0,1)$ 映为 $n$ 角形内部的双全纯映射 $\varphi$ 具有形状
+
+\[
+\varphi (z) = C _ {0} \int_ {z _ {0}} ^ {z} \prod_ {k = 1} ^ {n} (\zeta - a _ {k}) ^ {\alpha_ {k} - 1} \mathrm{d} \zeta + C _ {1},
+\]
+
+其中，$a_{1}, a_{2}, \cdots, a_{n} \in \partial B(0, 1)$ 是与该 $n$ 角形顶点相对应的点；$\alpha_{1}\pi, \alpha_{2}\pi, \cdots, \alpha_{n}\pi$ 是该 $n$ 角形的内角：$z_{0} \in B(0, 1)$.
+\end{problem}
+
+\begin{problem}{习题 7.4.3}{7.4 Schwarz-Christoffel公式}
+设 $G$ 是正 $n$ 角形，$O$ 是它的中心，1 是它的一个顶点。求出将 $B(0,1)$ 映为 $G$ 的双全纯映射 $\varphi$，使得 $\varphi(0)=0, \varphi'(0)>0$.
+
+\[
+\left(\varphi (z) = \frac {n}{B (\frac {1}{n} , 1 - \frac {2}{n})} \int_ {0} ^ {z} (1 - \zeta^ {n}) ^ {- \frac {2}{n}} \mathrm{d} \zeta\right)
+\]
+\end{problem}
+
+\begin{problem}{习题 7.4.4}{7.4 Schwarz-Christoffel公式}
+证明：将上半平面映为 $\mathbb{C}_{\infty}$ 中的 $n$ 角形外部的单叶亚纯函数 $\varphi$ 具有形状
+
+\[
+\varphi (z) = C _ {0} \int_ {z _ {0}} ^ {z} \prod_ {k = 1} ^ {n} (\zeta - a _ {k}) ^ {\alpha_ {k} - 1} \frac {1}{(\zeta - a _ {0}) (\zeta - \overline {{{{a _ {0}}}}})} \mathrm{d} \zeta + C _ {1},
+\]
+
+其中，$a_1, a_2, \cdots, a_n \in \mathbb{R}$ 是与该 $n$ 角形顶点相对应的点；$\alpha_1\pi, \alpha_2\pi, \cdots, \alpha_n\pi$ 是该 $n$ 角形的外角；$a_0 = \varphi^{-1}(\infty)$，$\mathrm{Im} z_0 > 0$.
+\end{problem}
+
+\begin{problem}{习题 7.4.5}{7.4 Schwarz-Christoffel公式}
+设 $G = \mathbb{C}_{\infty} \setminus ([0,1] \cup [0, e^{\mathrm{i}\frac{2\pi}{3}}] \cup [0, e^{-\mathrm{i}\frac{2\pi}{3}}])$, $\operatorname{Im} z_0 > 0$. 求出将上半平面映为 $G$ 的单叶亚纯映射 $\varphi$, 使得 $\varphi(z_0) = \infty$.
+
+\[
+\left(\varphi (z) = \frac {[ (z - z _ {0}) ^ {3} - 3 y _ {0} ^ {2} (z - x _ {0}) ] ^ {\frac {2}{3}}}{(z - x _ {0}) ^ {2} + y _ {0} ^ {2}}\right)
+\]
+\end{problem}
+
+\begin{problem}{习题 7.4.6}{7.4 Schwarz-Christoffel公式}
+设 $L_{1}, L_{2}, \cdots, L_{n}$ 是以 $O$ 为端点的 $n$ 条线段，它们彼此仅在 $O$ 处相交，$\operatorname{Im} a_{0} > 0$。证明：将上半平面映为 $G = \mathbb{C}_{\infty} \setminus \left( \bigcup_{k=1}^{n} L_{k} \right)$，并且将 $a_{0}$ 映为 $\infty$ 的单叶亚纯函数 $\varphi$ 具有形状
+
+\[
+\varphi (z) = C \frac {\prod_ {k = 1} ^ {n} (z - a _ {k}) ^ {\alpha_ {k}}}{(z - a _ {0}) (z - \overline {{{{a _ {0}}}}})},
+\]
+
+其中， $a_{1},a_{2},\cdots,a_{n}\in\mathbb{R};\alpha_{1},\alpha_{2},\cdots,\alpha_{n}>0$ ，并且 $\sum_{k=1}^{n}\alpha_{k}=2$ .
+\end{problem}

@@ -1,0 +1,17 @@
+\begin{tikzpicture}[scale=1.0]
+  \draw[axis] (-0.4,0) -- (3.8,0) node[below] {$x$};
+  \draw[axis] (0,-0.4) -- (0,2.2) node[right] {$y$};
+  \def\R{3.2}
+  \def\H{1.6}
+  \def\r{0.38}
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.5 with {\arrow{>}}}] (\r,0) -- (\R,0);
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.5 with {\arrow{>}}}] (\R,0) -- (\R,\H);
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.5 with {\arrow{>}}}] (\R,\H) -- (\r,\H);
+  \draw[thick] (\r,\H) arc (0:-90:\r);
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.5 with {\arrow{>}}}] (0,{\H-\r}) -- (0,\r);
+  \draw[thick] (0,\r) arc (90:0:\r);
+  \node[below left] at (0,0) {$O$};
+  \node[below] at (\r,0) {$r$};
+  \node[below] at (\R,0) {$R$};
+  \node[left] at (0,\H) {$2\pi\mathrm{i}$};
+\end{tikzpicture}

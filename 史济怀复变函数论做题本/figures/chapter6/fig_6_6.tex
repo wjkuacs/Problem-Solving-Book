@@ -1,0 +1,15 @@
+\begin{tikzpicture}[scale=0.9]
+  \fill[pattern=north east lines, pattern color=gray!35] (-3.2,-1.6) rectangle (3.2,1.6);
+  \draw[thick] (-3.2,0) -- (-0.7,0);
+  \draw[thick] (0.7,0) -- (3.2,0);
+  \foreach \x in {-2.1, -0.7, 0.7, 2.1} {
+    \draw[thick] (\x,-1.2) -- (\x,1.2);
+    \fill (\x,1.2) circle (1pt);
+    \fill (\x,-1.2) circle (1pt);
+  }
+  \node[below left, fill=white, inner sep=1pt] at (-2.1,0) {$-\frac{3\pi}{2}$};
+  \node[below left, fill=white, inner sep=1pt] at (-0.7,0) {$-\frac{\pi}{2}$};
+  \node[below right, fill=white, inner sep=1pt] at (0.7,0) {$\frac{\pi}{2}$};
+  \node[below right, fill=white, inner sep=1pt] at (2.1,0) {$\frac{3\pi}{2}$};
+  \node[fill=white, inner sep=1pt] at (0,0.6) {$D$};
+\end{tikzpicture}

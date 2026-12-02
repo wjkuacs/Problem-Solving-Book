@@ -1,0 +1,12 @@
+\begin{tikzpicture}[scale=1.0]
+  \draw[axis] (-2.6,0) -- (2.6,0) node[below] {$x$};
+  \draw[axis] (0,-0.4) -- (0,2.5) node[right] {$y$};
+  % Contour: from -R to -r, small upper semicircle (clockwise from 180 to 0), from r to R, large upper semicircle (CCW from 0 to 180)
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.5 with {\arrow{>}}}] (-2.0,0) -- (-0.45,0);
+  \draw[thick] (-0.45,0) arc (180:0:0.45);
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.5 with {\arrow{>}}}] (0.45,0) -- (2.0,0);
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.35 with {\arrow{>}}}] (2.0,0) arc (0:180:2.0);
+  \node[below left=1pt] at (0,0) {$O$};
+  \node[below] at (0.45,0) {$r$};
+  \node[below] at (2.0,0) {$R$};
+\end{tikzpicture}

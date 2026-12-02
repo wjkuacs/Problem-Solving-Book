@@ -1,0 +1,22 @@
+\begin{tikzpicture}[scale=1.6]
+  % Crescent domain between upper semicircle |z|=1 and circular arc from -1 to 1 with angle pi/3 at -1
+  % Upper semicircle: center (0,0), radius 1, from 180 to 0 deg
+  % Lower arc: passes through (-1,0) and (1,0), tangent at (-1,0) has slope tan(pi/3)?
+  % Wait: angle between tangent to upper semicircle (vertical, 90 deg) and tangent to lower arc at -1 is pi/3? Or angle with x-axis is pi/3?
+  % Looking at Fig 2.15: the arc from (-1,0) to (1,0) makes angle pi/3 with the x-axis? No, wait: tangent at (-1,0) is drawn, and the angle between the vertical line (tangent to |z|=1) and the tangent to the lower arc is NOT pi/3, the angle between the x-axis and the tangent to the lower arc is pi/3? Wait: visually, the angle between the vertical arrow and the tangent is ~pi/3? Actually, if the lower arc has center (0, -sqrt(3)) and radius 2, then at (-1,0) the radius vector is (-1, sqrt(3)) (120 deg), so tangent is 30 deg from horizontal (pi/6), which is pi/3 from vertical!
+  % Let's check: in the figure, the angle arc is between the vertical arrow and the tangent line, OR between the x-axis and the tangent line? It's between the vertical arrow and the tangent line? No, it's between the tangent line and the x-axis? Wait: the angle arc goes from the x-axis (horizontal) up to the tangent line, and it's ~30 deg, wait no: the lower arc is shallow, its tangent is around 20-30 deg! Let's draw a nice shallow arc with center (0, -sqrt(3)), radius 2, from 120 to 60 deg (angle with vertical is pi/3 = 60 deg, angle with horizontal is 30 deg), OR center (0, -1/sqrt(3)), radius 2/sqrt(3) (angle with horizontal is 60 deg = pi/3). Looking at Fig 2.15, the lower arc is very shallow (~15-25 deg from horizontal), so the angle pi/3 is between the vertical tangent (drawn with an arrow!) and the tangent to the lower arc!
+  \draw[->] (-1,0) -- (-1,1.15);
+  \draw[thick] (1,0) arc (0:180:1);
+  \draw[thick] (-1,0) arc (120:60:2);
+  % Tangent line to lower arc at (-1,0): slope 30 deg
+  \draw (-1,0) -- ++(25:0.85);
+  % Angle arc from tangent (25 deg) to vertical (90 deg)
+  \draw (-1,0) ++(25:0.32) arc (25:90:0.32);
+  \node at (-0.79, 0.42) {$\frac{\pi}{3}$};
+  % Baseline
+  \draw (-1.08,0) -- (1.08,0);
+  \fill (-1,0) circle (0.8pt) node[below] {$-1$};
+  \fill (0,0) circle (0.8pt) node[below] {$O$};
+  \fill (1,0) circle (0.8pt) node[below] {$1$};
+  \fill (0,1) circle (0.8pt) node[above] {$\mathrm{i}$};
+\end{tikzpicture}

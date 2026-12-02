@@ -1,0 +1,18 @@
+\begin{tikzpicture}[scale=1.0]
+  \draw[axis] (-2.5,0) -- (2.5,0) node[below] {$x$};
+  \draw[axis] (0,-2.3) -- (0,2.3) node[right] {$y$};
+  % Outer circle radius 2 (CCW)
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.15 with {\arrow{>}}}] (0,0) circle (1.9);
+  % Dogbone around [0, 1]
+  \def\a{0.0}
+  \def\b{1.0}
+  \def\r{0.28}
+  \draw[thick] (\a,{-\r}) arc (270:90:\r);
+  \draw[thick] (\b,{-\r}) arc (-90:90:\r);
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.5 with {\arrow{>}}}] (\a,\r) -- (\b,\r);
+  \draw[thick, postaction={decorate}, decoration={markings, mark=at position 0.5 with {\arrow{<}}}] (\a,-\r) -- (\b,-\r);
+  \fill (\a,0) circle (1pt) node[below, fill=white, inner sep=0.5pt] {$O$};
+  \fill (\b,0) circle (1pt) node[below, fill=white, inner sep=0.5pt] {$1$};
+  \node[below left] at (-0.28,0) {$-r$};
+  \node[below right] at (1.9,0) {$R$};
+\end{tikzpicture}

@@ -1,0 +1,512 @@
+\bookchapter{1}{复数与复变函数}
+
+\booksection{正文例题}
+
+\begin{problem}{例 1.2.1}{1.2 复数的几何表示}
+在图 1.3 的三角形中, $AB = AC$, $PQ = RS$, $M$ 和 $N$ 分别是 $PR$ 和 $QS$ 的中点. 证明: $MN \perp BC$.
+\begin{center}\input{figures/chapter1/fig_1_3.tex}\\[2pt]{\small 图 1.3}\end{center}
+\end{problem}
+
+\begin{problem}{例 1.2.2}{1.2 复数的几何表示}
+证明: 平面上四点  $z_{1}, z_{2}, z_{3}, z_{4}$  共圆的充要条件为
+
+\[
+\operatorname{Im} \left(\frac {z _ {1} - z _ {3}}{z _ {1} - z _ {4}} / \frac {z _ {2} - z _ {3}}{z _ {2} - z _ {4}}\right) = 0. 
+\]
+\end{problem}
+
+\booksection{课后习题}
+
+\begin{problem}{习题 1.1.1}{1.1 复数的定义及其运算}
+证明命题 1.1.3 中的 (1), (2), (3), (5).
+\end{problem}
+
+\begin{problem}{习题 1.1.2}{1.1 复数的定义及其运算}
+设 $z_{1}, \cdots, z_{n}$ 是任意 $n$ 个复数，证明：
+
+\[
+\left| z _ {1} + \dots + z _ {n} \right| \leqslant \left| z _ {1} \right| + \dots + \left| z _ {n} \right|,
+\]
+
+并给出不等式中等号成立的条件.
+\end{problem}
+
+\begin{problem}{习题 1.1.3}{1.1 复数的定义及其运算}
+证明：
+
+\[
+\frac {1}{\sqrt {2}} \left(| \operatorname{Re} z | + | \operatorname{Im} z |\right) \leqslant | z | \leqslant | \operatorname{Re} z | + | \operatorname{Im} z |.
+\]
+\end{problem}
+
+\begin{problem}{习题 1.1.4}{1.1 复数的定义及其运算}
+若 $|z_1| = \lambda |z_2|$, $\lambda > 0$, 证明：
+
+\[
+\left| z _ {1} - \lambda^ {2} z _ {2} \right| = \lambda \left| z _ {1} - z _ {2} \right|.
+\]
+\end{problem}
+
+\begin{problem}{习题 1.1.5}{1.1 复数的定义及其运算}
+设 $|a| < 1$，证明：若 $|z| = 1$，则
+
+\[
+\left| \frac {z - a}{1 - \bar {a} z} \right| = 1.
+\]
+\end{problem}
+
+\begin{problem}{习题 1.1.6}{1.1 复数的定义及其运算}
+设 $|a| < 1, |z| < 1$，证明：
+
+(1) $\left|\frac{z - a}{1 - \bar{a}z}\right| < 1$;
+
+(2) $1 - \left|\frac{z - a}{1 - \bar{a}z}\right|^2 = \frac{(1 - |a|^2)(1 - |z|^2)}{|1 - \bar{a}z|^2};$
+
+(3) $\frac{\left||z| - |a|\right|}{1 - |a||z|} \leqslant \left|\frac{z - a}{1 - \bar{a}z}\right| \leqslant \frac{|z| + |a|}{1 + |a||z|}$.
+\end{problem}
+
+\begin{problem}{习题 1.1.7}{1.1 复数的定义及其运算}
+设 $z_{1}, \cdots, z_{n}, w_{1}, \cdots, w_{n}$ 是任意 $2n$ 个复数，证明复数形式的 Lagrange 等式：
+
+\[
+\left| \sum_ {j = 1} ^ {n} z _ {j} w _ {j} \right| ^ {2} = \bigg (\sum_ {j = 1} ^ {n} | z _ {j} | ^ {2} \bigg) \bigg (\sum_ {j = 1} ^ {n} | w _ {j} | ^ {2} \bigg) - \sum_ {1 \leqslant j <  k \leqslant n} \left| z _ {j} \overline {{{w}}} _ {k} - z _ {k} \overline {{{w}}} _ {j} \right| ^ {2},
+\]
+
+并由此推出 Cauchy 不等式：
+
+\[
+\left| \sum_ {j = 1} ^ {n} z _ {j} w _ {j} \right| ^ {2} \leqslant \bigg (\sum_ {j = 1} ^ {n} | z _ {j} | ^ {2} \bigg) \bigg (\sum_ {j = 1} ^ {n} | w _ {j} | ^ {2} \bigg).
+\]
+
+不等式中等号成立的条件是什么？
+\end{problem}
+
+\begin{problem}{习题 1.1.8}{1.1 复数的定义及其运算}
+设 $z_{1}, \cdots, z_{n}$ 是任意 $n$ 个复数，证明必有 $\{1, 2, \cdots, n\}$ 的子集 $E$，使得
+
+\[
+\left| \sum_ {j \in E} z _ {j} \right| \geqslant \frac {1}{6} \sum_ {j = 1} ^ {n} | z _ {j} |.
+\]
+\end{problem}
+
+\begin{problem}{习题 1.2.1}{1.2 复数的几何表示}
+把复数 $z = 1 + \cos \theta + \mathrm{i}\sin \theta$ 写成三角形式.
+\end{problem}
+
+\begin{problem}{习题 1.2.2}{1.2 复数的几何表示}
+问 $n$ 取何值时有 $(1 + \mathrm{i})^n = (1 - \mathrm{i})^n$？
+\end{problem}
+
+\begin{problem}{习题 1.2.3}{1.2 复数的几何表示}
+证明：
+
+\[
+\sum_ {k = 0} ^ {n} \cos k \theta = \frac {\sin \frac {\theta}{2} + \sin \left(n + \frac {1}{2}\right) \theta}{2 \sin \frac {\theta}{2}}, \quad \sum_ {k = 0} ^ {n} \sin k \theta = \frac {\cos \frac {\theta}{2} - \cos \left(n + \frac {1}{2}\right) \theta}{2 \sin \frac {\theta}{2}}.
+\]
+\end{problem}
+
+\begin{problem}{习题 1.2.4}{1.2 复数的几何表示}
+证明：$\triangle z_{1}z_{2}z_{3}$ 和 $\triangle w_{1}w_{2}w_{3}$ 同向相似的充分必要条件为
+
+\[
+\left| \begin{array}{c c c} z _ {1} & w _ {1} & 1 \\ z _ {2} & w _ {2} & 1 \\ z _ {3} & w _ {3} & 1 \end{array} \right| = 0.
+\]
+\end{problem}
+
+\begin{problem}{习题 1.2.5}{1.2 复数的几何表示}
+设 $z_{1} \neq z_{2}$，证明：
+
+(1) $z$ 位于以 $z_{1}$ 和 $z_{2}$ 为端点的开线段上，当且仅当存在 $\lambda \in (0,1)$，使得
+
+\[
+z = \lambda z _ {1} + (1 - \lambda) z _ {2};
+\]
+
+(2) $z$ 位于以 $z_{1}$ 和 $z_{2}$ 为端点的开圆弧上，当且仅当存在 $\theta (0 < |\theta| < \pi)$，使得
+
+\[
+\arg \frac {z - z _ {1}}{z - z _ {2}} = \theta .
+\]
+\end{problem}
+
+\begin{problem}{习题 1.2.6}{1.2 复数的几何表示}
+证明：三点 $z_{1}, z_{2}, z_{3}$ 共线的充要条件为
+
+\[
+\left| \begin{array}{c c c} z _ {1} & \overline {{z}} _ {1} & 1 \\ z _ {2} & \overline {{z}} _ {2} & 1 \\ z _ {3} & \overline {{z}} _ {3} & 1 \end{array} \right| = 0.
+\]
+\end{problem}
+
+\begin{problem}{习题 1.2.7}{1.2 复数的几何表示}
+图1.5是三个边长为1的正方形，证明：
+
+\[
+\angle A O D + \angle B O D + \angle C O D = \frac {\pi}{2}.
+\]
+\begin{center}\input{figures/chapter1/fig_1_5.tex}\\[2pt]{\small 图 1.5}\end{center}
+\end{problem}
+
+\begin{problem}{习题 1.2.8}{1.2 复数的几何表示}
+图 1.6 中, $ABED$, $ACFG$ 是正方形, $AH \perp BC$, $M$ 是 $DG$ 的中点. 证明: $M, A, H$ 三点共线.
+\begin{center}\input{figures/chapter1/fig_1_6.tex}\\[2pt]{\small 图 1.6}\end{center}
+\end{problem}
+
+\begin{problem}{习题 1.2.9}{1.2 复数的几何表示}
+在平行四边形 $ABCD$ 中（见图 1.7），如果
+
+\[
+\overline {{{{A C}}}} ^ {2} \cdot \overline {{{{B D}}}} ^ {2} = \overline {{{{A B}}}} ^ {4} + \overline {{{{A D}}}} ^ {4},
+\]
+
+那么这个平行四边形的锐角等于 $\frac{\pi}{4}$.
+\begin{center}\input{figures/chapter1/fig_1_7.tex}\\[2pt]{\small 图 1.7}\end{center}
+\end{problem}
+
+\begin{problem}{习题 1.2.10}{1.2 复数的几何表示}
+证明：
+
+\[
+\left| z _ {1} + z _ {2} \right| ^ {2} + \left| z _ {1} - z _ {2} \right| ^ {2} = 2 \bigl (\left| z _ {1} \right| ^ {2} + \left| z _ {2} \right| ^ {2} \bigr),
+\]
+
+并说明等式的几何意义.
+\end{problem}
+
+\begin{problem}{习题 1.2.11}{1.2 复数的几何表示}
+设 $z_{1}, \cdots, z_{n}$ 是单位圆周（以原点为中心、半径为 1 的圆周）上的 $n$ 个点，如果 $z_{1}, \cdots, z_{n}$ 是正 $n$ 边形的 $n$ 个顶点，证明：
+
+\[
+z _ {1} + \dots + z _ {n} = 0.
+\]
+\end{problem}
+
+\begin{problem}{习题 1.2.12}{1.2 复数的几何表示}
+设 $z_{1}, z_{2}, z_{3}$ 是单位圆周上的三个点，证明：这三个点是一正三角形三个顶点的充要条件为
+
+\[
+z _ {1} + z _ {2} + z _ {3} = 0.
+\]
+\end{problem}
+
+\begin{problem}{习题 1.2.13}{1.2 复数的几何表示}
+设 $z_{1}, z_{2}, z_{3}, z_{4}$ 是单位圆周上的四个点，证明：这四个点是一矩形顶点的充要条件为
+
+\[
+z _ {1} + z _ {2} + z _ {3} + z _ {4} = 0.
+\]
+\end{problem}
+
+\begin{problem}{习题 1.2.14}{1.2 复数的几何表示}
+设 $L$ 是由方程
+
+\[
+a z \overline {{{z}}} + \overline {{{\beta}}} z + \beta \overline {{{z}}} + d = 0
+\]
+
+所确定的点的轨迹，其中 $a, d$ 是实数，$\beta$ 是复数。证明：
+
+(1) 当 $a = 0, \beta \neq 0$ 时, $L$ 是直线;
+
+(2) 当 $a \neq 0, |\beta|^2 - ad > 0$ 时，$L$ 是一圆周。并求出该圆周的圆心和半径。
+\end{problem}
+
+\begin{problem}{习题 1.2.15}{1.2 复数的几何表示}
+设 $z_{1} \neq z_{2}, 0 < \lambda \neq 1$，证明由方程
+
+\[
+\left| \frac {z - z _ {1}}{z - z _ {2}} \right| = \lambda
+\]
+
+所确定的点 $z$ 的轨迹是一圆周（通常称为 Apollonius 圆），该圆周的圆心 $a$ 和半径 $R$ 分别为
+
+\[
+a = \frac {z _ {1} - \lambda^ {2} z _ {2}}{1 - \lambda^ {2}}, R = \frac {\lambda | z _ {1} - z _ {2} |}{| 1 - \lambda^ {2} |}.
+\]
+
+并问 $\lambda = 1$ 时它的轨迹是什么？
+\end{problem}
+
+\begin{problem}{习题 1.2.16}{1.2 复数的几何表示}
+如果 $z_{1}, \cdots, z_{n}$ 都位于过原点的直线的一侧，证明 $\frac{1}{z_{1}}, \cdots, \frac{1}{z_{n}}$ 也必位于该直线的某一侧，且满足
+
+\[
+z _ {1} + \dots + z _ {n} \neq 0, \quad \frac {1}{z _ {1}} + \dots + \frac {1}{z _ {n}} \neq 0.
+\]
+\end{problem}
+
+\begin{problem}{习题 1.2.17}{1.2 复数的几何表示}
+设 $z_{1}, \cdots, z_{n}$ 是一个凸 $n$ 边形的 $n$ 个顶点，如果 $a$ 满足关系
+
+\[
+\frac {1}{z _ {1} - a} + \dots + \frac {1}{z _ {n} - a} = 0,
+\]
+
+那么 $a$ 必在这个凸 $n$ 边形的内部.
+\end{problem}
+
+\begin{problem}{习题 1.2.18}{1.2 复数的几何表示}
+证明：
+
+\[
+\sin \frac {\pi}{n} \sin \frac {2 \pi}{n} \dots \sin \frac {(n - 1) \pi}{n} = \frac {n}{2 ^ {n - 1}}.
+\]
+
+（提示：考虑方程式 $(z + 1)^{n} = 1$ 的 $n - 1$ 个不为零的根的乘积.）
+\end{problem}
+
+\begin{problem}{习题 1.2.19}{1.2 复数的几何表示}
+设 $0 < \theta < \frac{\pi}{2}$, $P_{m}(x) = \sum_{k=0}^{m} (-1)^{k} \binom{2m+1}{2k+1} x^{m-k}$. 证明：
+
+\[
+\sin (2 m + 1) \theta = \sin^ {2 m + 1} \theta P _ {m} (\cot^ {2} \theta).
+\]
+\end{problem}
+
+\begin{problem}{习题 1.2.20}{1.2 复数的几何表示}
+利用上题结果证明：
+
+(1) $\sum_{k=1}^{m}\cot^2\frac{k\pi}{2m+1} = \frac{m(2m-1)}{3};$
+
+(2) $\prod_{k=1}^{m}\cot^2\frac{k\pi}{2m+1} = \frac{1}{2m+1}$.
+\end{problem}
+
+\begin{problem}{习题 1.3.1}{1.3 扩充平面与复数的球面表示}
+证明：在复数的球面表示下，z 和  $\frac{1}{z}$  的球面像关于复平面对称.
+\end{problem}
+
+\begin{problem}{习题 1.3.2}{1.3 扩充平面与复数的球面表示}
+证明：在复数的球面表示下，z 和 w 的球面像是直径对点当且仅当 $z\overline{w} = -1$
+\end{problem}
+
+\begin{problem}{习题 1.3.3}{1.3 扩充平面与复数的球面表示}
+证明：在复数的球面表示下， $C_{\infty}$ 中的点z和w的球面像间的距离为
+
+\[
+\frac {2 | z - w |}{\sqrt {\left(| z | ^ {2} + 1\right) \left(| w | ^ {2} + 1\right)}}.
+\]
+\end{problem}
+
+\begin{problem}{习题 1.3.4}{1.3 扩充平面与复数的球面表示}
+证明：在复数的球面表示下，若 $\begin{pmatrix} a & b \\ c & d \end{pmatrix}$ 是二阶酉方阵，则 $\mathbb{C}_{\infty}$ 的变换 $w = \frac{az + b}{cz + d}$ 诱导了球面绕球心的一个旋转.
+\end{problem}
+
+\begin{problem}{习题 1.3.5}{1.3 扩充平面与复数的球面表示}
+证明：在复数的球面平示下，球面上的圆是对应于复平面上的圆或直线，反之亦然。
+\end{problem}
+
+\begin{problem}{习题 1.3.6}{1.3 扩充平面与复数的球面表示}
+证明：在复数的球面表示下，复平面上两条光滑曲线在交点处的夹角与它们的球面像在交点处的夹角相等.
+\end{problem}
+
+\begin{problem}{习题 1.4.1}{1.4 复数列的极限}
+设 $z_0 \notin (-\infty, 0], z_n \neq 0, \forall n \in \mathbb{N}$. 证明：复数列 $\{z_n\}$ 收敛到 $z_0$ 的充要条件是 $\lim_{n \to \infty} |z_n| = |z_0|$ 和 $\lim_{n \to \infty} \arg z_n = \arg z_0$.
+\end{problem}
+
+\begin{problem}{习题 1.4.2}{1.4 复数列的极限}
+设 $z = x + iy \in \mathbb{C}$，证明：
+
+\[
+\lim _ {n \rightarrow \infty} \left(1 + \frac {z}{n}\right) ^ {n} = \mathrm{e} ^ {x} (\cos y + \mathrm{i} \sin y).
+\]
+\end{problem}
+
+\begin{problem}{习题 1.4.3}{1.4 复数列的极限}
+证明：如果 $\lim_{n\to\infty}z_n = z_0$，则
+
+\[
+\lim _ {n \to \infty} \frac {z _ {1} + z _ {2} + \cdots + z _ {n}}{n} = z _ {0}.
+\]
+\end{problem}
+
+\begin{problem}{习题 1.4.4}{1.4 复数列的极限}
+证明：若 $\lim_{n\to \infty}z_n = z_0, \lim_{n\to \infty}w_n = w_0$，则
+
+\[
+\lim _ {n \rightarrow \infty} \frac {1}{n} \sum_ {k = 1} ^ {n} z _ {k} w _ {n - k} = z _ {0} w _ {0}.
+\]
+\end{problem}
+
+\begin{problem}{习题 1.4.5}{1.4 复数列的极限}
+设无穷三角阵
+
+\[
+\begin{array}{l l l} a _ {1 1} & & \\ a _ {2 1} & a _ {2 2} & \\ a _ {3 1} & a _ {3 2} & a _ {3 3} \\ \dots & \dots & \dots \end{array}
+\]
+
+满足
+(1) 对任意固定的 $k, \lim_{n \to \infty} a_{nk} = a_k$ 存在；
+
+(2) $\lim_{n\to \infty}\sum_{k = 1}^{n}a_{nk}$ 存在；
+
+(3) $\sum_{k=1}^{n}|a_{nk}| \leqslant M < \infty, \forall n \in \mathbb{N}$.
+
+证明：若复数列 $\{z_{n}\}$ 收敛，则 $\lim_{n\to \infty}\sum_{k = 1}^{n}a_{nk}z_k$ 存在.
+\end{problem}
+
+\begin{problem}{习题 1.5.1}{1.5 开集、闭集和紧集}
+证明：一个平面点集的孤立点的全体至多可列.
+\end{problem}
+
+\begin{problem}{习题 1.5.2}{1.5 开集、闭集和紧集}
+设 $E \subset \mathbb{C}$ 是非空点集，$z, w \in \mathbb{C}$. 证明：
+
+\[
+\left| d (z, E) - d (w, E) \right| \leqslant | z - w |
+\]
+
+成立，而
+
+\[
+\left| d (z, E) - d (w, E) \right| \leqslant d (z - w, E)
+\]
+
+不成立.
+\end{problem}
+
+\begin{problem}{习题 1.5.3}{1.5 开集、闭集和紧集}
+指出下列点集的内部、边界、闭包和导集：
+
+(1) $\mathbb{N} = \{k : k$ 为自然数$\}$;
+
+(2) $E = \left\{\frac{1}{k}: k \text{为自然数}\right\}$;
+
+(3) $D = B(1,1)\cup B(-1,1);$
+
+(4) $G = \{z\in \mathbb{C}:1 <   |z|\leqslant 2\} ;$
+
+(5) $\mathbb{C}$.
+\end{problem}
+
+\begin{problem}{习题 1.5.4}{1.5 开集、闭集和紧集}
+指出下列点集中哪些是开集，哪些是闭集，哪些是紧集：
+
+(1) $\mathbb{Z} = \{k : k \text{为整数}\}$;
+
+(2) E 为有限集；
+
+(3) $D = \{z \in \mathbb{C} : \mathrm{Im} z > 0\} \setminus \left(\bigcup_{k=-\infty}^{\infty} F_k\right)$, 其中, $F_k = \{z \in \mathbb{C} : z = k + \mathrm{i}y, 0 \leqslant y \leqslant 1\}$;
+
+(4) $G = B(0,1)\backslash \left\{\frac{1}{k + 1} : k\ \mbox{\songti 为自然数}\right\}$;
+
+(5) $\mathbb{C} \backslash B(\infty, R)$.
+\end{problem}
+
+\begin{problem}{习题 1.5.5}{1.5 开集、闭集和紧集}
+证明：若 $D$ 为开集，则 $D' = \overline{D} = \partial D \cup D$.
+\end{problem}
+
+\begin{problem}{习题 1.5.6}{1.5 开集、闭集和紧集}
+设 $\Lambda$ 是指标集，$\{D_{\alpha}\}_{\alpha \in \Lambda}$ 是开集族，$\{F_{\alpha}\}_{\alpha \in \Lambda}$ 是闭集族。证明：$\bigcup_{\alpha \in \Lambda} D_{\alpha}$ 是开集，$\bigcap_{\alpha \in \Lambda} F_{\alpha}$ 是闭集。
+\end{problem}
+
+\begin{problem}{习题 1.5.7}{1.5 开集、闭集和紧集}
+证明：有限开集的交是开集，有限闭集的并是闭集。
+\end{problem}
+
+\begin{problem}{习题 1.5.8}{1.5 开集、闭集和紧集}
+设 $D$ 是开集, $F \subset D$ 是非空紧集. 证明:
+
+(1) $d(F, \partial D) > 0$;
+
+(2) 对任意 $0 < \delta < d(F, \partial D)$，存在 $F$ 中的点 $z_1, z_2, \cdots, z_n$，使得 $F \subset \bigcup_{k=1}^{n} B(z_k, \delta) \subset D$，并且
+
+\[
+d \left(\bigcup_ {k = 1} ^ {n} B (z _ {k}, \delta), \partial D\right) \geqslant d (F, \partial D) - \delta .
+\]
+\end{problem}
+
+\begin{problem}{习题 1.5.9}{1.5 开集、闭集和紧集}
+证明：若 $E$ 是闭集，$F$ 是紧集，则存在 $z_0 \in E, w_0 \in F$，使得 $d(E, F) = |z_0 - w_0|$。将 $F$ 换成闭集后是否还存在这样的 $z_0$ 和 $w_0$？
+\end{problem}
+
+\begin{problem}{习题 1.5.10}{1.5 开集、闭集和紧集}
+证明：若 $E \subset \mathbb{C}$ 既是开集，又是闭集，则 $E$ 是空集或 $E = \mathbb{C}$.
+\end{problem}
+
+\begin{problem}{习题 1.6.1}{1.6 曲线和域}
+满足下列条件的点 $z$ 所组成的点集是什么？如果是域，说明它是单连通域还是多连通域？
+
+(1) $\operatorname{Re} z = 1$;
+
+(2) $\operatorname{Im} z < -5$;
+
+(3) $|z - \mathrm{i}| + |z + \mathrm{i}| = 5;$
+
+(4) $|z - i| \leqslant |2 + i|$;
+
+(5) $\arg (z - 1) = \frac{\pi}{6}$;
+
+(6) $|z| < 1$, $\operatorname{Im} z > \frac{1}{2}$;
+
+(7) $\left|\frac{z - 1}{z + 1}\right| \leqslant 2$;
+
+(8) $0 < \arg \frac{z - i}{z + i} < \frac{\pi}{4}$.
+\end{problem}
+
+\begin{problem}{习题 1.6.2}{1.6 曲线和域}
+证明：非空点集 $E \subset \mathbb{R}$ 为连通集，当且仅当 $E$ 是一个区间.
+\end{problem}
+
+\begin{problem}{习题 1.6.3}{1.6 曲线和域}
+设 $E$ 是非空点集，$A$ 是 $E$ 的非空子集。若 $A$ 是连通的，并且不存在 $E$ 的连通子集真包含 $A$，则称 $A$ 是 $E$ 的连通分支。证明：开集的连通分支仍然是开集，闭集的连通分支仍然是闭集。
+\end{problem}
+
+\begin{problem}{习题 1.6.4}{1.6 曲线和域}
+设 $E$ 是非空点集，$\varepsilon > 0$。若对于 $E$ 中的任意两点 $a, b$，存在 $E$ 中的有限个点 $a = z_0, z_1, \cdots, z_n = b$，使得 $|z_k - z_{k-1}| < \varepsilon$ 成立（$1 \leqslant k \leqslant n$），则称 $E$ 为 $\varepsilon$-连通的。证明：紧集连通的充要条件是，对任意 $\varepsilon > 0$，它都是 $\varepsilon$-连通的。并举例说明将紧集改为闭集后结论不再成立。
+\end{problem}
+
+\begin{problem}{习题 1.6.5}{1.6 曲线和域}
+证明: 若 $D$ 是有界单连通域, 则 $\partial D$ 连通. 举例说明, 若 $D$ 是无界单连通域, 则 $\partial D$ 可能不连通.
+\end{problem}
+
+\begin{problem}{习题 1.7.1}{1.7 复变函数的极限和连续性}
+证明：若 $E$ 是紧集，$f:E \to \mathbb{C}$ 连续，则 $f$ 在 $E$ 上一致连续.
+\end{problem}
+
+\begin{problem}{习题 1.7.2}{1.7 复变函数的极限和连续性}
+证明：若 $D$ 是单连通域，$0 \notin D$，则必存在 $D$ 上的连续函数 $\varphi(z)$，使得 $\varphi(z) \in \operatorname{Arg} z, \forall z \in D$. $\varphi(z)$ 称为 $\operatorname{Arg} z$ 在 $D$ 上的一个单值连续分支.
+\end{problem}
+
+\begin{problem}{习题 1.7.3}{1.7 复变函数的极限和连续性}
+证明：若 $E$ 是紧集，$f$ 在 $E$ 上连续，则 $f(E)$ 也是紧集。将紧集换成闭集，结论是否成立？
+\end{problem}
+
+\begin{problem}{习题 1.7.4}{1.7 复变函数的极限和连续性}
+设 $f$ 是域 $D$ 上的连续函数，并且对任意 $z_0 \in \partial D$, $\lim_{z \to z_0} f(z)$ 存在，证明：
+
+\[
+F (z) = \left\{ \begin{array}{l l} f (z) & z \in D; \\ \lim _ {\zeta \rightarrow z} f (\zeta), & z \in \partial D \end{array} \right.
+\]
+
+在 $\overline{D}$ 上连续.
+\end{problem}
+
+\begin{problem}{习题 1.7.5}{1.7 复变函数的极限和连续性}
+证明：若 $f$ 在域 $D$ 上一致连续，则对任意 $z_0 \in \partial D$，$\lim_{z \to z_0} f(z)$ 存在。
+\end{problem}
+
+\begin{problem}{习题 1.7.6}{1.7 复变函数的极限和连续性}
+研究 $f(z) = \frac{1}{1 - z}$ 和 $g(z) = \frac{1}{1 + z^2}$ 在 $\mathcal{B}(0,1)$ 上的连续性与一致连续性.
+\end{problem}
+
+\begin{problem}{习题 1.7.7}{1.7 复变函数的极限和连续性}
+设连续映射 $f:E\to \mathbb{C}$ 满足
+
+\[
+f (z) \neq f (w), \quad \forall z, w \in E, z \neq w,
+\]
+
+则称 $f$ 是 $E$ 上的一一连续映射. 证明: 若 $E$ 是紧集, $f$ 是 $E$ 上的一一连续映射, 则 $f^{-1}: f(E) \to E$ 也是一一连续映射, 即 $f: E \to F(E)$ 是一个同胚映射. 将紧集换成闭集, 结论是否成立?
+\end{problem}
+
+\begin{problem}{习题 1.7.8}{1.7 复变函数的极限和连续性}
+证明：
+
+(1) 存在连续映射将 $[0,1]$ 映为 $\partial B(0,1)$;
+
+(2) 不存在一一连续映射将 $[0,1]$ 映为 $\partial B(0,1)$.
+\end{problem}
+
+\begin{problem}{习题 1.7.9}{1.7 复变函数的极限和连续性}
+设 $f$ 是域 $D$ 上的复变函数, $z_0 \in \partial D$. 若 $\lim_{z \to z_0} f(z) = A$ 存在, 则称 $A$ 是 $f$ 在 $z_0$ 处的边界值, 记为 $f(z_0) = A$. 举例说明, 存在开正方形 $G$ 上的同胚映射, 其不能在 $G$ 上处处都有边界值.
+\end{problem}

@@ -1,0 +1,8 @@
+{
+  "page": 174,
+  "chapter": 5,
+  "pdf_mtime": 1796234140.3593824,
+  "mode": "region",
+  "regions": 19,
+  "markdown": "注意,如果 \\(f\\) 是偶函数, \\(\\int_{0}^{\\infty} f(x) \\mathrm{d}x\\) 的值可以通过等式\n\n$$\n\\int_ {0} ^ {\\infty} f (x) \\mathrm{d} x = \\frac {1}{2} \\int_ {- \\infty} ^ {\\infty} f (x) \\mathrm{d} x.\n$$\n\n从 \\(\\int_{-\\infty}^{\\infty} f(x) \\, dx\\) 的值得到，就像上面的例子那样。如果 \\(f\\) 不是偶函数，这个方法就不行了。下面就来讨论计算 \\(\\int_{0}^{\\infty} f(x) \\, dx\\) 的方法。\n\n## 5.5.2 \\(\\int_0^\\infty f(x)\\mathrm{d}x\\) 型积分\n\n用残数定理计算 \\(\\int_0^\\infty f(x)\\mathrm{d}x\\) 这种类型的积分，往往要借助于对数函数，不像计算 \\(\\int_{-\\infty}^{\\infty}f(x)\\mathrm{d}x\\) 型积分直接. 我们通过下面两个例子来说明这种方法.\n\n## 例5.5.11 计算积分\n\n$$\n\\int_ {0} ^ {\\infty} \\frac {x ^ {p - 1}}{(1 + x) ^ {m}} \\mathrm{d} x,\n$$\n\n这里，m 是正整数，p 不是整数，0 < p < m.\n\n解 取 \\(f(z)=\\frac{z^{p-1}}{(1+z)^m}\\)，因为 \\(p\\) 不是整数，所以\n\n$$\nz ^ {p - 1} = \\mathrm{e} ^ {(p - 1) \\log z}\n$$\n\n是一个多值函数. 在复平面上, 取正实轴作割线得一域, \\(z^{p-1}\\) 在这个域中能分出单值的全纯分支. 今取定在正实轴上沿取实值的那个全纯分支, 即主支: \\(z^{p-1} = \\mathrm{e}^{(p-1)\\log z}\\). 让 \\(f(z) = \\frac{\\mathrm{e}^{(p-1)\\log z}}{(1+z)^m}\\) 沿如下的闭曲线 \\(\\Gamma\\) 积分: 先沿正实轴的上沿从 \\(\\rho\\) 到 \\(R (0 < \\rho < 1 < R < \\infty)\\), 再按反时针方向, 沿以原点为中心、\\(R\\) 为半径的圆周 \\(\\gamma_R\\) 回到出发处, 再沿正实轴的下沿从 \\(R\\) 到 \\(\\rho\\), 最后按顺时针方向沿以原点为中心、\\(\\rho\\) 为半径的圆周 \\(\\gamma_\\rho\\) 回到原来的出发处 (图 5.4). 在正实轴上沿, 有\n\n$$\nf (z) = \\frac {\\mathrm{e} ^ {(p - 1) \\log x}}{(1 + x) ^ {m}} = \\frac {x ^ {p - 1}}{(1 + x) ^ {m}};\n$$\n\n在正实轴下沿，由于\n\n$$\n\\log z = \\log | z | + 2 \\pi \\mathrm{i},\n$$\n\n所以\n\n$$\n\\mathrm{e} ^ {(p - 1) \\log z} = \\mathrm{e} ^ {(p - 1) (\\log x + 2 \\pi \\mathrm{i})} = x ^ {p - 1} \\mathrm{e} ^ {(p - 1) 2 \\pi \\mathrm{i}} = \\mathrm{e} ^ {2 p \\pi \\mathrm{i}} x ^ {p - 1},\n$$"
+}

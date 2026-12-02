@@ -1,0 +1,33 @@
+\begin{tikzpicture}[scale=0.95]
+  \coordinate (B) at (0,0);
+  \coordinate (C) at (2.2,0);
+  \coordinate (A) at (0.8,1.5);
+  \coordinate (H) at (0.8,0);
+
+  % Square on AB (outward: rotate B-A by -90 or A-B by +90)
+  \coordinate (E) at ($(B)!1!90:(A)$);
+  \coordinate (D) at ($(A)!1!-90:(B)$);
+  % Square on AC (outward: rotate C-A by +90)
+  \coordinate (F) at ($(C)!1!-90:(A)$);
+  \coordinate (G) at ($(A)!1!90:(C)$);
+  \coordinate (M) at ($(D)!0.5!(G)$);
+
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+  \draw (A) -- (D) -- (E) -- (B);
+  \draw (A) -- (G) -- (F) -- (C);
+  \draw (D) -- (G);
+  \draw (M) -- (H);
+
+  % Right angle at H
+  \draw (H) rectangle ++(0.16,0.16);
+
+  \node[right=2pt,yshift=2pt] at (A) {$A$};
+  \node[below left] at (B) {$B$};
+  \node[below right] at (C) {$C$};
+  \node[above left] at (D) {$D$};
+  \node[left] at (E) {$E$};
+  \node[right] at (F) {$F$};
+  \node[above] at (G) {$G$};
+  \node[above] at (M) {$M$};
+  \node[below] at (H) {$H$};
+\end{tikzpicture}
