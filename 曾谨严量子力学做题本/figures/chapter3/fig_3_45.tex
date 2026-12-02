@@ -1,0 +1,7 @@
+\begin{tikzpicture}[scale=0.85, >=Latex]
+\draw[axis] (-0.2,0) -- (2.8,0) node[below] {$x$};
+\draw[axis] (0,-0.2) -- (0,2.5) node[left] {$V(x)$};
+\draw[thick] plot[domain=0.28:2.55,samples=80] (\x, {0.45*(1.1/\x - \x/1.1)^2});
+\node[below left] at (0,0) {$0$};
+\node[below] at (1.1,0) {$a$};
+\end{tikzpicture}

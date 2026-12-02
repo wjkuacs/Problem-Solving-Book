@@ -1,0 +1,112 @@
+\bookchapter{10}{力学量本征值的代数解法}
+
+\begin{problem}{练习 10.1.1}{第 10 章\quad 正文练习}
+证明在谐振子能量本征态 $\ket{n}$ 下（取自然单位 $\hbar=m=\omega=1$），
+\[
+\bar{x} = \bar{p} = 0, \qquad \overline{x^2} = \overline{p^2} = n + \frac{1}{2},
+\]
+以及 $\Delta x \cdot \Delta p = \left(n + \frac{1}{2}\right)\hbar$。
+\end{problem}
+
+\begin{problem}{练习 10.1.2}{第 10 章\quad 正文练习}
+设 $H = \frac{5}{3}a^+a + \frac{2}{3}(a^2 + a^{+2})$，$[a, a^+] = 1$，求 $H$ 的本征值。
+
+提示：作幺正变换，$b^+ = \lambda a^+ + \mu a$（$\lambda, \mu$ 为待定的实参数），要求 $[b, b^+] = 1$，并使 $H$ 化为 $H = Kb^+b + c$（$K, c$ 为待定常数）。
+\end{problem}
+
+\begin{problem}{练习 10.4.1}{第 10 章\quad 正文练习}
+利用 CG 系数的对称性及 $\braket{j_1 m_1 0\,0}{j_3 m_3} = \delta_{j_1 j_3}\delta_{m_1 m_3}$，证明：
+\[
+\braket{j\,m\,j\,-m}{0\,0} = \frac{(-1)^{j-m}}{\sqrt{2j+1}}.
+\]
+\end{problem}
+
+\begin{problem}{例 10.4.1}{第 10 章\quad 正文例题}
+设单粒子能级的定态波函数是 $(\vec{j}^2, j_z)$ 的本征态，记为 $\phi_{jm}$，能级与 $m$ 无关，为 $(2j+1)$ 重简并。设有两个全同粒子处于此能级上，证明：
+\begin{enumerate}
+  \item 交换对称态和反对称态的数目分别为 $(j+1)(2j+1)$ 和 $j(2j+1)$；
+  \item 无论粒子是 Bose 子或 Fermi 子，体系的总角动量 $J$ 必为偶数（对于 Bose 子，$J = 2j, 2j-2, \cdots, 2, 0$；对于 Fermi 子，$J = 2j-1, 2j-3, \cdots, 2, 0$）。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{例 10.4.2}{第 10 章\quad 正文例题}
+设原子中有两个价电子，处于能级 $E_{nl}$ 上。在 $LS$ 耦合方案中，证明 $L+S$ 必为偶数，讨论 $L$、$S$ 及总角动量 $J$ 的可能取值。并与 $jj$ 耦合方案比较，讨论所得态数是否相同。
+\end{problem}
+
+\begin{problem}{习题 10.1}{第 10 章\quad 课后习题}
+设算符 $F$ 与角动量算符 $\vec{J}$ 对易，证明：
+\begin{enumerate}
+  \item 在 $(\vec{J}^2, J_z)$ 共同本征态 $\ket{jm}$ 下，$F$ 平均值与磁量子数 $m$ 无关；
+  \item 在给定 $j$ 的 $\ket{jm}$ 态所张开的 $(2j+1)$ 维子空间中，$F$ 可表示成常数矩阵。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 10.2}{第 10 章\quad 课后习题}
+在 $(\vec{J}^2, J_z)$ 的共同本征态 $\ket{jm}$ 下，证明：
+\begin{enumerate}
+  \item $J_x$ 和 $J_y$ 的任何奇幂次式的平均值为 $0$；
+  \item 在 $\ket{jm}$ 态下，测量 $J_x$ 或 $J_y$，可能取值为 $m' = j, j-1, \cdots, -j+1, -j$，证明 $J_x$ 或 $J_y$ 取 $\pm m'$ 的概率相等。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 10.3}{第 10 章\quad 课后习题}
+设 $\vec{J}$ 为角动量算符，$\vec{n}$ 与 $\vec{J}$ 对易，证明 $[\vec{J}, \vec{J}\cdot\vec{n}] = \mathrm{i}\vec{n}\times\vec{J}$（取 $\hbar = 1$）。
+\end{problem}
+
+\begin{problem}{习题 10.4}{第 10 章\quad 课后习题}
+设 $\vec{J}$ 为角动量算符，$\vec{A}$ 为矢量算符，满足代数关系 $[J_\alpha, A_\beta] = \mathrm{i}\varepsilon_{\alpha\beta\gamma}A_\gamma$（取 $\hbar = 1$）。证明：
+\begin{enumerate}
+  \item $\vec{A}\times\vec{J} + \vec{J}\times\vec{A} = 2\mathrm{i}\vec{A}$；
+  \item $[\vec{J}, \vec{J}\cdot\vec{A}] = 0$，$[\vec{J}^2, \vec{A}] = \mathrm{i}(\vec{A}\times\vec{J} - \vec{J}\times\vec{A})$；
+  \item $\vec{J}\times\vec{J}\times\vec{A} = (\vec{J}\cdot\vec{A})\vec{J} - \vec{J}^2\vec{A} + \mathrm{i}\vec{J}\times\vec{A}$，$(\vec{A}\times\vec{J})\times\vec{J} = \vec{J}(\vec{A}\cdot\vec{J}) - \vec{A}\vec{J}^2 + \mathrm{i}\vec{A}\times\vec{J}$；
+  \item $[\vec{J}^2, [\vec{J}^2, \vec{A}]] = 2(\vec{J}^2\vec{A} + \vec{A}\vec{J}^2) - 4\vec{J}(\vec{J}\cdot\vec{A})$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 10.5}{第 10 章\quad 课后习题}
+设 $\vec{J}$ 为角动量算符，$\vec{A}$ 为矢量算符，满足 $[J_\alpha, A_\beta] = \mathrm{i}\varepsilon_{\alpha\beta\gamma}A_\gamma\ (\hbar = 1)$，证明：
+\begin{enumerate}
+  \item 在 $(\vec{J}^2, J_z)$ 共同本征态 $\ket{jm}$ 下，$(\vec{J}\cdot\vec{A})$ 的平均值与磁量子数 $m$ 无关；
+  \item $\bra{jm'}\vec{A}\ket{jm} = \bra{jm'}\vec{J}\ket{jm}\frac{\langle\vec{J}\cdot\vec{A}\rangle}{j(j+1)}$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 10.6}{第 10 章\quad 课后习题}
+证明（$\hbar = 1$）：
+\begin{enumerate}
+  \item $J_z^n J_{\pm} = J_{\pm}(J_z \pm 1)^n\ (n=0,1,2,\cdots)$；
+  \item $\exp(\mathrm{i}\lambda J_z)J_x\exp(-\mathrm{i}\lambda J_z) = J_x\cos\lambda - J_y\sin\lambda$，$\exp(\mathrm{i}\lambda J_z)J_y\exp(-\mathrm{i}\lambda J_z) = J_x\sin\lambda + J_y\cos\lambda$。
+\end{enumerate}
+提示：利用 $J_z J_{\pm} = J_{\pm}(J_z \pm 1)$，由此证明 $f(J_z)J_{\pm} = J_{\pm}f(J_z \pm 1)$，其中 $f(J_z)$ 是可以展开成 $J_z$ 正幂级数的任何函数，从而证明 $\exp(\mathrm{i}\lambda J_z)J_{\pm}\exp(-\mathrm{i}\lambda J_z) = J_{\pm}\exp(\mp\mathrm{i}\lambda)$。
+\end{problem}
+
+\begin{problem}{习题 10.7}{第 10 章\quad 课后习题}
+设 $\vec{n}$ 为任意方向单位矢量，$J_n = \vec{J}\cdot\vec{n}$，$\lambda$ 为实数，证明（取 $\hbar = 1$）：
+\[
+\exp(\mathrm{i}\lambda J_n)\vec{J}\exp(-\mathrm{i}\lambda J_n) = \vec{n}J_n + (\vec{n}\times\vec{J})\times\vec{n}\cos\lambda + (\vec{n}\times\vec{J})\sin\lambda.
+\]
+\end{problem}
+
+\begin{problem}{习题 10.8}{第 10 章\quad 课后习题}
+两个角动量大小相等，耦合成总角动量 $\vec{J} = \vec{j}_1 + \vec{j}_2$。设处于 $(\vec{j}_1^2, \vec{j}_2^2, \vec{J}^2, J_z)$ 的共同本征态 $\ket{jjJM}$ 下，并设 $J = M = 0$，求测 $J_{1z}$ 和 $J_{2z}$ 的可能测值和相应的概率。
+\end{problem}
+
+\begin{problem}{习题 10.9}{第 10 章\quad 课后习题}
+设角动量 $\vec{j}_1$ 与 $\vec{j}_2$ 耦合，$\vec{J} = \vec{j}_1 + \vec{j}_2$，处于 $(\vec{j}_1^2, \vec{j}_2^2, \vec{J}^2, J_z)$ 的共同本征态 $\ket{j_1 j_2 JM}$。试计算 $\vec{j}_1$ 与 $\vec{j}_2$ 的平均值。
+\end{problem}
+
+\begin{problem}{习题 10.10}{第 10 章\quad 课后习题}
+同上题，求 $\bra{j_1 j_2 J' M'}\vec{J}_1\ket{j_1 j_2 JM} \neq 0$ 条件对量子数 $JM$ 的限制，即 $\Delta J = J' - J$，$\Delta M = M' - M$ 的允许值。
+\end{problem}
+
+\begin{problem}{习题 10.11}{第 10 章\quad 课后习题}
+设体系处于 $(\vec{J}^2, J_z)$ 的共同本征态 $\ket{j, m=j} = \ket{jj}$。设 $z'$ 轴与 $z$ 轴夹角为 $\theta$，求在 $\ket{jj}$ 态下测得 $J_{z'} = j$ 的概率 $P(\theta)$。先讨论 $j = 1/2$ 的情况，然后讨论一般情况。
+\end{problem}
+
+\begin{problem}{习题 10.12}{第 10 章\quad 课后习题}
+设粒子处于 $(\vec{l}^2, l_z)$ 的共同本征态 $Y_2^0$，求 $l_x$ 的可能测值及相应的概率。
+\end{problem}
+
+\begin{problem}{习题 10.13}{第 10 章\quad 课后习题}
+在 $(\vec{l}^2, l_z)$ 表象中，$l = 1$ 的子空间是几维？求 $l_x$ 在此子空间中的矩阵表示式。再利用矩阵形式求出 $l_x$ 的本征值及本征态。
+\end{problem}

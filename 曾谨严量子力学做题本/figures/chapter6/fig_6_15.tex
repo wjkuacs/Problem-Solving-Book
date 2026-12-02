@@ -1,0 +1,8 @@
+\begin{tikzpicture}[scale=0.85, >=Latex]
+\draw[axis] (-0.2,0) -- (3.8,0) node[below] {$r$};
+\draw[axis] (0,-0.2) -- (0,2.7) node[left] {$V(r)$};
+\draw[thick] plot[domain=0.45:3.2,samples=80] (\x, {0.22*\x*\x + 0.55/(\x*\x)});
+\draw[dashed] (1.257,0) -- (1.257,0.696);
+\node[below left] at (0,0) {$0$};
+\node[below] at (1.257,0) {$r_0=(A/B)^{1/4}$};
+\end{tikzpicture}

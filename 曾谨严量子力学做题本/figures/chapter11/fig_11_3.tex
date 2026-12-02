@@ -1,0 +1,15 @@
+\begin{tikzpicture}[scale=0.9, >=Latex]
+\draw[axis] (-1.8,0) -- (2.2,0) node[right] {$z$};
+\coordinate (A) at (-1.2,0);
+\coordinate (B) at (1.2,0);
+\coordinate (E1) at (-0.9,1.25);
+\coordinate (E2) at (0.9,1.45);
+\draw[thick] (A) -- node[left] {$r_1$} (E1) -- node[above] {$r_{12}$} (E2) -- node[right] {$r_2$} (B);
+\draw[thick] (A) -- node[below right,pos=0.45] {$r_{a2}$} (E2);
+\draw[thick] (B) -- node[below left,pos=0.45] {$r_{b1}$} (E1);
+\fill (A) circle (1.5pt) node[below] {$a$};
+\fill (B) circle (1.5pt) node[below] {$b$};
+\node[below] at (0,0) {$R$};
+\fill (E1) circle (1.5pt) node[above left] {$1(x_1,y_1,z_1)$};
+\fill (E2) circle (1.5pt) node[above right] {$2(x_2,y_2,z_2)$};
+\end{tikzpicture}

@@ -1,0 +1,151 @@
+\bookchapter{13}{散射理论}
+
+\begin{problem}{练习 13.4.1}{第 13 章\quad 正文练习}
+在分波法中，当只考虑 $\mathrm{s}$ 波与 $\mathrm{p}$ 波时，试求微分散射截面 $\sigma(\theta)$，并讨论角分布有何特点。
+\end{problem}
+
+\begin{problem}{练习 13.4.2}{第 13 章\quad 正文练习}
+能量为 $1\,\mathrm{keV}$ 的电子，对原子（$a \approx 10^{-8}\,\mathrm{cm}$）散射，大致要计算多少分波？
+\end{problem}
+
+\begin{problem}{练习 13.4.3}{第 13 章\quad 正文练习}
+对于低能粒子被球方势阱的散射，验证当 $V_0 \to \infty$（无限深球方势阱）时，低能粒子的散射截面与半径为 $a$ 的刚球的散射截面相同。
+\end{problem}
+
+\begin{problem}{习题 13.1}{第 13 章\quad 课后习题}
+用 Born 一级近似，求在下列势场中的散射微分散截面：
+\begin{enumerate}
+  \item $V(r) = \begin{cases} -V_0, & r < a, \\ 0, & r > a; \end{cases}$
+  \item $V(r) = V_0\exp(-\alpha r^2)\ (\alpha > 0)$；
+  \item $V(r) = \chi\exp(-\alpha r)/r\ (\alpha > 0)$；
+  \item $V(r) = V_0\exp(-\alpha r)\ (\alpha > 0)$；
+  \item $V(r) = \alpha/r^2$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 13.2}{第 13 章\quad 课后习题}
+证明散射波幅的 Born 二级修正表示式为
+\[
+f^{(2)}(\theta) = \left(\frac{2m}{\hbar^2}\right)^2\frac{1}{4\pi}\cdot\frac{1}{(2\pi)^3}\int\frac{V(\vec{k}-\vec{k}')V(\vec{k}'-\vec{k}_0)}{k'^2 - k^2}\,\dd^3 k',
+\]
+其中 $V(\vec{q}) = \int \exp(-\mathrm{i}\vec{q}\cdot\vec{r})V(\vec{r})\,\dd^3 r$。
+\end{problem}
+
+\begin{problem}{习题 13.3}{第 13 章\quad 课后习题}
+用 Born 近似处理快速电子对氢原子（处于基态）的散射，证明：
+\begin{enumerate}
+  \item 氢原子的形状因子为 $F(\theta) = \left(1 + \frac{q^2 a^2}{4}\right)^{-2}$，其中 $q = 2k\sin(\theta/2)$，$k = \sqrt{2\mu E}/\hbar$，$a = \hbar^2/\mu e^2$（Bohr 半径）；
+  \item 微分散截面为 $\sigma(\theta) = \frac{4a^2(8 + q^2 a^2)^2}{(4 + q^2 a^2)^4}$；
+  \item 总截面为 $\sigma_t = \frac{\pi a^2}{3}\frac{7k^4 a^4 + 18k^2 a^2 + 12}{(k^2 a^2 + 1)^3}$；
+  \item 在高能极限下，$\sigma_t \approx \frac{7\pi}{3k^2}$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 13.4}{第 13 章\quad 课后习题}
+质量为 $\mu$ 的粒子被球壳势场 $V(r) = \gamma\delta(r-a)$ 散射，在高能散射情况下，可用 Born 近似计算其散射波幅和截面，给出计算结果。
+\end{problem}
+
+\begin{problem}{习题 13.5}{第 13 章\quad 课后习题}
+用 Born 近似法计算粒子对 $\delta$ 势 $V(r) = V_0\delta(\vec{r})$ 的散射截面。截面有何特点？并与低能粒子的散射截面及 Coulomb 势的散射截面的特点比较。
+\end{problem}
+
+\begin{problem}{习题 13.6}{第 13 章\quad 课后习题}
+质量为 $m$、自旋为 $\frac{1}{2}$、能量为 $E$ 的两个全同粒子，从相反方向入射（质心系即实验室坐标系），发生弹性散射。设粒子之间作用势为 Yukawa 势 $V(r) = \frac{\beta}{r}\exp(-\alpha r)\ (\alpha > 0)$。两个粒子均未极化。
+\begin{enumerate}
+  \item 设入射能很大（$ka \gg 1$），用 Born 近似求散射截面；
+  \item 设在 $\theta$ 和 $\pi-\theta$ 方向同时测两个出射粒子，求它们处于自旋三重态（$S=1$）的概率，以及两个粒子自旋都向上的概率。如 $E \to 0$，两个粒子自旋都向上的概率又如何？
+  \item 讨论 Born 近似对能量 $E$ 的要求。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 13.7}{第 13 章\quad 课后习题}
+设中性原子的电荷分布为球对称，密度 $\rho(r)$ 具有如下性质：$r \to \infty$，$\rho(r)$ 迅速趋于 $0$，且 $\int\rho(r)\,\dd^3 x = 0$，但 $\int\rho(r)r^2\,\dd^3 x = A \neq 0$（正负电荷分布不均匀）。今有质量为 $m$、荷电 $e$ 粒子沿 $z$ 轴方向入射，受到此电荷分布所产生静电场的散射。试用 Born 近似计算向前散射（$\theta=0$）的微分散截面。
+\end{problem}
+
+\begin{problem}{习题 13.8}{第 13 章\quad 课后习题}
+考虑中子束对双原子分子 $\mathrm{H}_2$ 的散射。中子束沿 $z$ 轴方向入射，两个氢原子核位于 $x = \pm a$ 处，中子与电子无相互作用，中子与氢原子核（即质子）之间的短程作用取为
+\[
+V(\vec{r}) = -V_0[\delta(x-a)\delta(y)\delta(z) + \delta(x+a)\delta(y)\delta(z)].
+\]
+为简单起见，不考虑反冲，试用 Born 一级近似公式计算散射波幅及微分散截面。
+\end{problem}
+
+\begin{problem}{习题 13.9}{第 13 章\quad 课后习题}
+质量为 $\mu$ 的粒子被中心势 $V(r) = \frac{\alpha}{r^2}\ (\alpha > 0)$ 散射。
+\begin{enumerate}
+  \item 求各分波的相移 $\delta_l$；
+  \item 设作用势较弱 $8\mu\alpha/\hbar^2 \ll 1$，求相移、散射波幅和截面的表达式；
+  \item 用 Born 近似计算散射波幅和截面，并与 (2) 结果比较。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 13.10}{第 13 章\quad 课后习题}
+质量为 $\mu$ 的粒子被球壳势场 $V(r) = \gamma\delta(r-a)$ 散射，求各分波的相移 $\delta_l$，并和刚球散射的结果比较。
+\end{problem}
+
+\begin{problem}{习题 13.11}{第 13 章\quad 课后习题}
+粒子被势场 $V(r) = \alpha/r^4\ (\alpha > 0)$ 散射，求低能极限下（只考虑 $\mathrm{s}$ 波）散射的散射长度、相移、散射波幅和截面。
+
+提示：引进无量纲变量 $\xi = \hbar r/\sqrt{2\mu\alpha}$。
+\end{problem}
+
+\begin{problem}{习题 13.12}{第 13 章\quad 课后习题}
+粒子被势场 $V(r) = -\frac{\hbar^2}{\mu}\left[\frac{\lambda}{\cosh(\lambda r)}\right]^2$ 散射，求低能散射（只考虑 $\mathrm{s}$ 波）的截面。
+\end{problem}
+
+\begin{problem}{习题 13.13}{第 13 章\quad 课后习题}
+计及 $\mathrm{s}$ 波、$\mathrm{p}$ 波及 $\mathrm{d}$ 波情况下，给出截面与散射角 $\theta$ 的依赖关系的一般表示式。
+\end{problem}
+
+\begin{problem}{习题 13.14}{第 13 章\quad 课后习题}
+求中子--中子低能（$E \to 0$）$\mathrm{s}$ 波的散射截面。设中子--中子作用势为
+\[
+V = \begin{cases} \vec{\sigma}_1\cdot\vec{\sigma}_2 V_0, & r < a\ (V_0 > 0), \\ 0, & r > a. \end{cases}
+\]
+设入射中子及靶中子均未极化。
+\end{problem}
+
+\begin{problem}{习题 13.15}{第 13 章\quad 课后习题}
+慢中子对氢分子散射。设散射波幅近似等于中子被两个质子散射的波幅之和，即散射波幅算符可表示成
+\[
+f = \frac{f_1 + 3f_3}{2} + \frac{f_3 - f_1}{4}\big[\vec{\sigma}_n\cdot(\vec{\sigma}_{p1} + \vec{\sigma}_{p2})\big].
+\]
+令 $\vec{S} = \frac{1}{2}(\vec{\sigma}_{p1} + \vec{\sigma}_{p2})$（取 $\hbar = 1$），表示两个质子总自旋。
+\begin{enumerate}
+  \item 证明 $(\vec{\sigma}_n\cdot\vec{S})^2 = \vec{S}^2 - \vec{\sigma}_n\cdot\vec{S}$；
+  \item 证明 $\hat{f} = \frac{1}{4}[(3f_3+f_1)^2 + (5f_3^2-3f_1^2-2f_1 f_3)(\vec{\sigma}_n\cdot\vec{S}) + (f_3-f_1)^2\vec{S}^2]$；
+  \item 对于正氢分子（$S=1$），总截面 $\sigma_{\text{正}} = \pi(11f_3^2 + 3f_1^2 + 2f_3 f_1)$。对于仲氢分子（$S=0$），$\sigma_{\text{仲}} = \pi(3f_3 + f_1)^2$。从而证明 $\sigma_{\text{正}}/\sigma_{\text{仲}} = 1 + \frac{2(f_3 - f_1)^2}{(3f_3 + f_1)^2}$；
+  \item 常温下，氢气中约 $\frac{3}{4}$ 为正氢，$\frac{1}{4}$ 为仲氢，求总截面平均值。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 13.16}{第 13 章\quad 课后习题}
+质量为 $m$ 的粒子被一个很重的靶粒子散射，两粒子的自旋均为 $1/2$。设相互作用势为 $V = A\vec{s}_1\cdot\vec{s}_2\delta(\vec{r})$，$\vec{r} = \vec{r}_1 - \vec{r}_2$，$A$ 是很小的常量，因此可以用 Born 一级近似来处理。设入射粒子的自旋“向上”，靶粒子的自旋取向为无规分布，求散射总截面以及散射后粒子自旋仍然保持“向上”的概率。
+\end{problem}
+
+\begin{problem}{习题 13.17}{第 13 章\quad 课后习题}
+考虑 $\mathrm{np}$ 低能 $\mathrm{s}$ 波散射，相移与自旋态有关。三重态和单态下的 $\mathrm{s}$ 波相移分别记为 $\delta_t$ 和 $\delta_s$。设入射中子自旋指向前进方向（$z$ 轴），靶质子则未极化。试求：
+\begin{enumerate}
+  \item 中子自旋取向不变的散射截面；
+  \item 中子自旋反向的散射截面；
+  \item 总截面。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 13.18}{第 13 章\quad 课后习题}
+能量为 $E = \hbar^2 k^2/2\mu$ 的粒子被一个非定域势 $V(\vec{r}, \vec{r}')$ 散射，波函数满足方程
+\[
+(\nabla^2 + k^2)\psi(\vec{r}) = \frac{2\mu}{\hbar^2}\int V(\vec{r}, \vec{r}')\psi(\vec{r}')\,\dd^3 r'. \tag{1}
+\]
+设 $V$ 可分离变量如下：
+\[
+\frac{2\mu}{\hbar^2}V(\vec{r}, \vec{r}') = -\lambda U(r)U(r'). \tag{2}
+\]
+证明：只有 $\mathrm{s}$ 波对散射有贡献，并证明在 Born 近似下散射波幅可表示为（注意，与角度无关！）
+\[
+f(k) = 4\pi\lambda |U(k)|^2\left[1 - \frac{2\lambda}{\pi}\int\frac{|U(k')|^2}{k^2 - k'^2 + \mathrm{i}\epsilon}\,\dd^3 k'\right], \qquad \epsilon \to 0^+,
+\]
+其中 $U(k) = \int_{0}^{\infty} U(r)\frac{\sin kr}{kr}r^2\,\dd r$。
+
+提示：势场是轴对称的，不仅入射波为轴对称，散射波也是轴对称。令 $\psi(r,\theta) = \sum_{l} R_l(r)Y_l^0(\theta)$ 代入式 (1)，利用式 (2)，由于 $\int Y_l^0(\theta)\,\dd\Omega = 0$（对 $l \neq 0$），只有 $\mathrm{s}$ 波对式 (1) 右边积分有贡献。
+\end{problem}

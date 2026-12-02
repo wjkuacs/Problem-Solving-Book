@@ -1,0 +1,250 @@
+\bookchapter{11}{束缚定态微扰论}
+
+\begin{problem}{例 11.2.2}{第 11 章\quad 正文例题}
+设氢原子处于基态，沿 $z$ 方向加上均匀电场 $\mathcal{E}$，电场可视为微扰，试求基态波函数的一级修正和能量的二级修正、电偶极矩和极化率。
+\end{problem}
+
+\begin{problem}{例 11.2.4}{第 11 章\quad 正文例题}
+氦原子及类氦离子（$\mathrm{Li}^+, \mathrm{Be}^{2+}, \mathrm{B}^{3+}, \mathrm{C}^{4+}$ 等）原子核带电 $+Ze$，核外有两个电子。若采用原子单位（$\hbar=m_e=e=1$），原子的 Hamilton 量为（忽略原子核运动）
+\[
+H = -\frac{1}{2}(\nabla_1^2 + \nabla_2^2) - \frac{Z}{r_1} - \frac{Z}{r_2} + \frac{1}{r_{12}},
+\]
+如图 11.2 所示。把两个电子间的 Coulomb 排斥能 $H' = \frac{1}{r_{12}}$ 看作微扰，试用一级微扰论计算氦原子（及类氦离子）的基态能量。
+\begin{center}
+\input{figures/chapter11/fig_11_2.tex}
+\par\smallskip{\small 图 11.2\quad 氦原子}
+\end{center}
+\end{problem}
+
+\begin{problem}{例 11.2.5}{第 11 章\quad 正文例题}
+两个处于基态的氢原子，当它们的核间距 $R$ 比 Bohr 半径 $a$ 大得多时（图 11.3），忽略电子交换对称性，用二级微扰论求两原子之间的 Van der Waals 相互作用能（证明 $E^{(2)} = -A/R^6$，$A>0$）。
+\begin{center}
+\input{figures/chapter11/fig_11_3.tex}
+\par\smallskip{\small 图 11.3}
+\end{center}
+\end{problem}
+
+\begin{problem}{例 11.3.1}{第 11 章\quad 正文例题}
+不计电子自旋时，氢原子第一激发态（$n=2$）为四重简并态。将氢原子置于均匀外电场 $\mathcal{E}$（沿 $z$ 轴方向）中，试用简并态微扰论计算 $n=2$ 能级的一级 Stark 分裂及相应的零级近似波函数。
+\end{problem}
+
+\begin{problem}{习题 11.1}{第 11 章\quad 课后习题}
+设非简谐振子的 Hamilton 量为
+\[
+H = -\frac{\hbar^2}{2\mu}\frac{\dd^2}{\dd x^2} + \frac{1}{2}\mu\omega_0^2 x^2 + \beta x^3 \qquad (\beta\text{ 为实常数}).
+\]
+取 $H_0 = -\frac{\hbar^2}{2\mu}\frac{\dd^2}{\dd x^2} + \frac{1}{2}\mu\omega_0^2 x^2$，$H' = \beta x^3$，试用微扰论计算其能量（准到二级近似）及能量本征函数（准到一级近似）。
+\end{problem}
+
+\begin{problem}{习题 11.2}{第 11 章\quad 课后习题}
+一维谐振子 Hamilton 量表示为
+\[
+H_0 = -\frac{\hbar^2}{2\mu}\frac{\dd^2}{\dd x^2} + \frac{1}{2}\mu\omega^2 x^2.
+\]
+设加上一个微扰 $H' = \frac{\lambda}{2}\mu\omega^2 x^2\ (\lambda \ll 1)$，试用微扰论求能级的修正（到三级近似），并和精确解比较。
+\end{problem}
+
+\begin{problem}{习题 11.3}{第 11 章\quad 课后习题}
+各向同性谐振子势 $V(r) = \frac{1}{2}\mu\omega^2 r^2$ 中的粒子，受到微扰作用
+\[
+H' = \lambda xyz + \frac{\lambda^2}{\hbar\omega}x^2 y^2 z^2 \qquad (\lambda\text{ 为小常数}).
+\]
+\begin{enumerate}
+  \item 用微扰论计算基态能级的修正（准确到 $\lambda^2$）；
+  \item 对于一级近似下的基态，计算 $\langle\vec{r}\rangle$，对此结果做物理解释。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 11.4}{第 11 章\quad 课后习题}
+自旋为 $\frac{1}{2}$ 的三维各向同性谐振子，处于基态。设粒子受到微扰 $H' = \lambda\vec{\sigma}\cdot\vec{r}$ 作用，求能级修正（二级近似）。
+\end{problem}
+
+\begin{problem}{习题 11.5}{第 11 章\quad 课后习题}
+自旋为 $0$ 的两个全同粒子在谐振子势中运动，
+\[
+H_0 = -\frac{\hbar^2}{2\mu}\left(\frac{\partial^2}{\partial x_1^2} + \frac{\partial^2}{\partial x_2^2}\right) + \frac{1}{2}\mu\omega^2(x_1^2 + x_2^2).
+\]
+设粒子之间有相互作用 $H' = V_0\exp[-\beta^2(x_1-x_2)^2]$，试用微扰论求体系的基态能级修正（一级近似）。
+\end{problem}
+
+\begin{problem}{习题 11.6}{第 11 章\quad 课后习题}
+设有自由粒子在长度为 $L$ 的一维区域中运动，波函数满足周期性边条件 $\psi(-L/2) = \psi(L/2)$，波函数形式可取为
+\[
+\psi_+^{(0)} = \sqrt{\frac{2}{L}}\cos kx, \qquad \psi_-^{(0)} = \sqrt{\frac{2}{L}}\sin kx, \qquad k = \frac{2\pi n}{L},\quad n = 0,1,2,\cdots.
+\]
+设粒子还受到一个“陷阱”的作用，$H'(x) = -V_0\exp(-x^2/a^2)$，$a \ll L$，试用简并微扰论计算能量一级修正。
+\end{problem}
+
+\begin{problem}{习题 11.7}{第 11 章\quad 课后习题}
+一维无限深势阱（$0 < x < a$）中的粒子，受到微扰
+\[
+H'(x) = \begin{cases} 2\lambda\frac{x}{a}, & 0 < x < a/2, \\ 2\lambda\left(1 - \frac{x}{a}\right), & a/2 < x < a \end{cases}
+\]
+的作用，求基态能量的一级修正。
+\end{problem}
+
+\begin{problem}{习题 11.8}{第 11 章\quad 课后习题}
+在一维无限深势阱
+\[
+V(x) = \begin{cases} 0, & 0 < x < a, \\ \infty, & x < 0,\ x > a \end{cases}
+\]
+中运动的粒子，受到微扰 $H'$ 的作用，
+\[
+H'(x) = \begin{cases} -b, & 0 < x < a/2, \\ +b, & a/2 < x < a. \end{cases}
+\]
+求波函数的一级近似解，并讨论粒子在空间位置概率分布的改变。
+\end{problem}
+
+\begin{problem}{习题 11.9}{第 11 章\quad 课后习题}
+一个粒子在二维无限深势阱
+\[
+V(x,y) = \begin{cases} 0, & 0 < x, y < a, \\ \infty, & \text{其他地方} \end{cases}
+\]
+中运动，设加上微扰 $H' = \lambda xy\ (0 \leqslant x, y \leqslant a)$，求基态及第一激发态的能量修正。
+\end{problem}
+
+\begin{problem}{习题 11.10}{第 11 章\quad 课后习题}
+实际原子核不是一个点电荷，它有一定的大小，假设可以视为一个均匀分布的球。测量表明，电荷分布半径 $R = r_{0p} Z^{1/3}$，$r_{0p} = 1.635\times 10^{-13}\,\mathrm{cm}$。试用微扰论估计这种（非点电荷）效应对原子的 $1\mathrm{s}$ 能级的修正。（假设 $1\mathrm{s}$ 电子波函数近似取为类氢原子的 $1\mathrm{s}$ 态波函数。）
+
+提示：均匀分布于半径为 $R$ 的球内的电荷 $Ze$ 产生的静电势为
+\[
+\phi(r) = \begin{cases} \frac{Ze}{R}\left(\frac{3}{2} - \frac{1}{2}\frac{r^2}{R^2}\right), & r < R, \\ Ze/r, & r > R. \end{cases}
+\]
+\end{problem}
+
+\begin{problem}{习题 11.11}{第 11 章\quad 课后习题}
+同上题，若视核电荷 $Ze$ 为球壳分布（半径 $R$），则
+\[
+\phi(r) = \begin{cases} Ze/R, & r < R, \\ Ze/r, & r > R, \end{cases}
+\qquad\text{而}\qquad
+H' = \begin{cases} Ze^2\left(\frac{1}{r} - \frac{1}{R}\right), & r < R, \\ 0, & r > R. \end{cases}
+\]
+求 $1\mathrm{s}$ 能级的微扰一级修正。
+\end{problem}
+
+\begin{problem}{习题 11.12}{第 11 章\quad 课后习题}
+考虑 $\mu$ 原子，它是一个 $\mu^-$ 粒子取代一个电子而形成的原子，$m_\mu = 207 m_e$。
+\begin{enumerate}
+  \item 计算 $\mu^-$ 粒子的圆轨道（$l = n-1$）半径，与核半径比较，估算原子序数 $Z$ 多大时，$\mu^-$ 轨道半径将与核半径相等；
+  \item 对于轻核（$Z$ 较小），估算原子核电荷的有限分布对 $\mu^-\ 1\mathrm{s}$ 能级的影响。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 11.13}{第 11 章\quad 课后习题}
+均匀带电小球（半径 $r_0$）在外静电场中获得势能
+\[
+U(r) = V(r) + \frac{1}{6}r_0^2\nabla^2 V(r) + \cdots,
+\]
+$r$ 为球心所在位置，$V(r)$ 是把小球换为点电荷情况下在静电场中的势能。氢原子中，视电子为点电荷，则它与原子核之间 Coulomb 势能为 $V = -e^2/r$。如视电子为带电 $(-e)$ 的小球，半径 $r_0 = e^2/m_e c^2$（经典电子半径），则势能应改为 $U(r)$。如把 $r_0^2$ 项视为微扰，求 $1\mathrm{s}$ 和 $2\mathrm{p}$ 能级的微扰修正（相当于 Lamb 移动）。
+
+提示：$H' = \frac{2\pi}{3}e^2 r_0^2\delta(\vec{r})$。
+\end{problem}
+
+\begin{problem}{习题 11.14}{第 11 章\quad 课后习题}
+讨论类氢原子的 $n=2$ 能级在下列微扰下的能级分裂：
+\[
+H' = xyf(r) \qquad (f(r)\text{ 无奇异性}).
+\]
+提示：不计及微扰时，$n=2$ 能级为 $4$ 重简并（不考虑自旋）。$H'$ 选择定则 $\Delta m = \pm 2$。
+\end{problem}
+
+\begin{problem}{习题 11.15}{第 11 章\quad 课后习题}
+氢原子的 $n=2$ 能级的精细结构如图 11.8 所示，
+\[
+\Delta = E(2\mathrm{p}_{3/2}) - E(2\mathrm{p}_{1/2}) = \frac{1}{32}\alpha^4 m_e c^2 = 4.5\times 10^{-5}\,\mathrm{eV},
+\]
+其中 $\alpha = e^2/\hbar c \approx 1/137$ 为精细结构常数。将氢原子置于“弱”电场中，求一级微扰下能级的分裂，此处“弱”的含义是什么？
+\begin{center}
+\input{figures/chapter11/fig_11_8.tex}
+\par\smallskip{\small 图 11.8}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 11.16}{第 11 章\quad 课后习题}
+单价电子原子处于某种离子点阵中，周围离子对价电子的作用势可近似表示成
+\[
+H' = V_0\left(x^4 + y^4 + z^4 - \frac{3}{5}r^4\right),
+\]
+可视为微扰。设价电子处于 $3\mathrm{d}$ 态，它的正交归一波函数取为
+\begin{align*}
+\psi_1 &= \frac{1}{2}(y^2 - z^2)f(r), & \psi_2 &= \frac{1}{2\sqrt{3}}(2x^2 - y^2 - z^2)f(r), \\
+\psi_3 &= yzf(r), & \psi_4 &= zxf(r), & \psi_5 &= xyf(r).
+\end{align*}
+讨论微扰一级近似下，$3\mathrm{d}$ 能级的分裂及分裂后的简并度。
+\end{problem}
+
+\begin{problem}{习题 11.17}{第 11 章\quad 课后习题}
+对于氢原子的 $\mathrm{s}$ 态（$l=0$），原子核（质子）与电子的超精细相互作用表示为 $H' = -\frac{8\pi}{3}\vec{\mu}_p\cdot\vec{\mu}_e\delta(\vec{r})$，$\vec{r}$ 是核和电子的相对距离，$\vec{\mu}_p = g_p\frac{e}{2m_p c}\vec{s}_p$（其中 $g_p = 5.586$），$\vec{\mu}_e = -2\frac{e}{2m_e c}\vec{s}_e$ 分别是质子与电子的磁矩，$\vec{s}_p$ 和 $\vec{s}_e$ 分别为它们的自旋。试计算 $H'$ 引起的氢原子基态的超精细分裂（见图 11.9）。
+\begin{center}
+\input{figures/chapter11/fig_11_9.tex}
+\par\smallskip{\small 图 11.9}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 11.18}{第 11 章\quad 课后习题}
+处于超精细结构基态（$1\mathrm{s}, F=0$）的氢原子，置于均匀弱磁场 $\vec{B}$（沿 $z$ 轴方向）中，相互作用势的主要部分为 $H' = -\vec{B}\cdot(\vec{\mu}_e+\vec{\mu}_p) = -B(\mu_e+\mu_p)_z \approx -B\mu_{ez}$（因为 $\mu_e \gg \mu_p$）。计算能级移动 $E(B)$。定义原子的磁化率 $\alpha_B = -\left(\frac{\partial^2 E(B)}{\partial B^2}\right)_{B=0}$，求出 $\alpha_B$。
+\end{problem}
+
+\begin{problem}{习题 11.19}{第 11 章\quad 课后习题}
+在中心力场中的两个粒子，均处于 $\mathrm{s}$ 态（$l_1 = l_2 = 0$）。粒子 $1$ 自旋为 $1$，内禀磁矩 $\vec{\mu}_1 = -\mu\vec{s}_1$；粒子 $2$ 自旋为 $\frac{1}{2}$，无内禀磁矩。设两粒子有相互作用 $A\vec{s}_1\cdot\vec{s}_2\ (A > 0)$。此外还受到均匀外磁场 $B$ 作用，粒子轨道运动不考虑。
+\begin{enumerate}
+  \item $B = 0$ 时，求体系能级（选择适当守恒量完全集）；
+  \item 磁场很强情况下（略去 $A\vec{s}_1\cdot\vec{s}_2$）求体系能级；
+  \item 求体系能级的精确解，并就强磁场和弱磁场情况给出近似公式，和微扰论结果比较。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 11.20}{第 11 章\quad 课后习题}
+设在 $H_0$ 表象中，$H$ 的矩阵为
+\[
+\begin{pmatrix} E_1^{(0)} & 0 & a \\ 0 & E_2^{(0)} & b \\ a^* & b^* & E_3^{(0)} \end{pmatrix}, \qquad E_1^{(0)} < E_2^{(0)} < E_3^{(0)}.
+\]
+试用微扰论求能量的二级修正。
+\end{problem}
+
+\begin{problem}{习题 11.21}{第 11 章\quad 课后习题}
+设在 $H_0$ 表象中，
+\[
+H = \begin{pmatrix} E_1^{(0)} + a & b \\ b & E_2^{(0)} + a \end{pmatrix} \qquad (a, b\text{ 为实数}).
+\]
+用微扰论求能级修正（到二级近似），并严格求解，与微扰论计算值比较。
+\end{problem}
+
+\begin{problem}{习题 11.22}{第 11 章\quad 课后习题}
+一体系在无微扰时有两条能级，其中一条是二重简并，在 $H_0$ 表象中
+\[
+H_0 = \begin{pmatrix} E_1^{(0)} & 0 & 0 \\ 0 & E_1^{(0)} & 0 \\ 0 & 0 & E_2^{(0)} \end{pmatrix}, \qquad E_2^{(0)} > E_1^{(0)}.
+\]
+在计及微扰后，Hamilton 量表示为
+\[
+H = \begin{pmatrix} E_1^{(0)} & 0 & a \\ 0 & E_1^{(0)} & b \\ a^* & b^* & E_2^{(0)} \end{pmatrix}.
+\]
+\begin{enumerate}
+  \item 用微扰论求 $H$ 本征值，准到二级近似；
+  \item 把 $H$ 严格对角化，求 $H$ 的精确的本征值，然后进行比较。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 11.23}{第 11 章\quad 课后习题}
+设在 $H_0$ 表象中，$H_0$ 的矩阵表示为
+\[
+H_0 = \begin{pmatrix} 2\varepsilon_1 & 0 & 0 & \cdots \\ 0 & 2\varepsilon_2 & 0 & \cdots \\ 0 & 0 & 2\varepsilon_3 & \cdots \\ \cdots & \cdots & \cdots & \cdots \end{pmatrix}
+\]
+是 $n\times n$ 矩阵，$\varepsilon_i \neq \varepsilon_j$。又设微扰 $H'$ 为
+\[
+H' = \begin{pmatrix} -1 & -1 & -1 & \cdots \\ -1 & -1 & -1 & \cdots \\ \cdots & \cdots & \cdots & \cdots \end{pmatrix},
+\]
+即所有矩阵元均为 $-1$，求 $H = H_0 + H'$ 的本征值与本征函数。
+
+提示：久期方程可化简为 $\sum_{i=1}^{n}\frac{1}{E - 2\varepsilon_i} = -1$。
+\end{problem}
+
+\begin{problem}{习题 11.24}{第 11 章\quad 课后习题}
+设 $H$ 的矩阵表示式为
+\[
+H = \begin{pmatrix} 2\varepsilon_1 - 1 & -1 & -1 & -1 \\ -1 & 2\varepsilon_2 - 1 & -1 & -1 \\ -1 & -1 & 2\varepsilon_3 - 1 & 0 \\ -1 & -1 & 0 & 2\varepsilon_4 - 1 \end{pmatrix}.
+\]
+利用上题结果及微扰论，计算 $H$ 的本征值。
+
+提示：试选 $H' = \begin{pmatrix} 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & 1 \\ 0 & 0 & 1 & 0 \end{pmatrix}$，试问 $H_0 = H - H'$ 为何形式？
+\end{problem}

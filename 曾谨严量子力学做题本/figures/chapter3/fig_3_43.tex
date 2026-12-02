@@ -1,0 +1,19 @@
+\begin{tikzpicture}[scale=0.9, >=Latex]
+\draw[axis] (-1.6,0) -- (2.0,0) node[below] {$x$};
+\draw[axis] (0,-1.8) -- (0,1.9) node[right] {$y$};
+\foreach \y in {-1.6,-1.4,...,1.6} {
+  \draw (0,\y) -- (0.16,\y+0.12);
+}
+\draw[thick,postaction={decorate},decoration={markings,mark=at position 0.55 with {\arrow{Latex}}}] (-1.2,-1.6) -- (0,0);
+\draw[thick,postaction={decorate},decoration={markings,mark=at position 0.55 with {\arrow{Latex}}}] (0,0) -- (-1.2,1.6);
+\draw[thick,postaction={decorate},decoration={markings,mark=at position 0.6 with {\arrow{Latex}}}] (0,0) -- (1.8,0.85);
+\draw (-0.55,0) arc (180:233:0.55);
+\node at (-0.75,-0.25) {$\theta$};
+\draw (-0.55,0) arc (180:127:0.55);
+\node at (-0.75,0.25) {$\theta$};
+\draw (0.65,0) arc (0:25:0.65);
+\node at (0.85,0.22) {$\varphi$};
+\node[right] at (-0.75,-1.35) {入射};
+\node[right] at (-0.75,1.4) {反射};
+\node[above] at (1.05,0.55) {折射};
+\end{tikzpicture}

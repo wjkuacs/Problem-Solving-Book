@@ -1,0 +1,253 @@
+\bookchapter{6}{中心力场}
+
+\begin{problem}{练习 6.1.1}{第 6 章\quad 正文练习}
+对于两体问题（质量分别为 $m_1, m_2$，约化质量 $\mu = \frac{m_1 m_2}{m_1+m_2}$，总质量 $M = m_1+m_2$，质心坐标 $\vec{R} = \frac{m_1\vec{r}_1+m_2\vec{r}_2}{M}$，相对坐标 $\vec{r} = \vec{r}_1-\vec{r}_2$），证明下列关系式：
+\begin{align*}
+\vec{p} &= \mu\dot{\vec{r}} = \frac{1}{M}(m_2\vec{p}_1 - m_1\vec{p}_2) \qquad (\text{相对动量}), \\
+\vec{P} &= M\dot{\vec{R}} = \vec{p}_1 + \vec{p}_2 \qquad (\text{总动量}), \\
+\vec{L} &= \vec{l}_1 + \vec{l}_2 = \vec{r}_1\times\vec{p}_1 + \vec{r}_2\times\vec{p}_2 = \vec{R}\times\vec{P} + \vec{r}\times\vec{p} \qquad (\text{总角动量}), \\
+T &= \frac{\vec{p}_1^2}{2m_1} + \frac{\vec{p}_2^2}{2m_2} = \frac{\vec{P}^2}{2M} + \frac{\vec{p}^2}{2\mu} \qquad (\text{总动能}).
+\end{align*}
+\end{problem}
+
+\begin{problem}{练习 6.1.2}{第 6 章\quad 正文练习}
+试求两体系统的总动量 $\vec{P} = \vec{p}_1 + \vec{p}_2$ 及总角动量 $\vec{L} = \vec{l}_1 + \vec{l}_2$ 在 $\vec{R},\vec{r}$ 表象中的算符表示。
+\end{problem}
+
+\begin{problem}{练习 6.2.1}{第 6 章\quad 正文练习}
+对于半径为 $a$ 的无限深球方势阱，从一般径向方程出发，针对 $l = 0$ 情况求出能量本征值公式。
+\end{problem}
+
+\begin{problem}{练习 6.2.2}{第 6 章\quad 正文练习}
+对于半径为 $a$ 的无限深球方势阱，证明 $l = 1$ 的径向本征值方程的根 $x_{n_r l} = ka$ 可以由 $x = \tan x$ 解出。
+\end{problem}
+
+\begin{problem}{练习 6.3.1}{第 6 章\quad 正文练习}
+证明：处于基态的三维各向同性谐振子的最概然半径 $r = 1/\alpha$（其中 $\alpha = \sqrt{\mu\omega/\hbar}$）。
+\end{problem}
+
+\begin{problem}{练习 6.4.1}{第 6 章\quad 正文练习}
+证明：
+\[
+\sum_{m=-l}^{l} Y_l^{*m}(\theta,\varphi)Y_l^m(\theta,\varphi) = \text{常数}\ (\text{与 }\theta,\varphi\text{ 无关}),
+\]
+由此证明在 $(nl)$ 能级上填满电子的情况下，电荷分布是各向同性的。
+\end{problem}
+
+\begin{problem}{例 6.5.2}{第 6 章\quad 正文例题}
+设有两个一维势阱，$V_1(x) \leqslant V_2(x)$（对所有 $x$）。在两势阱中都存在束缚能级，分别为 $E_{1n}$ 和 $E_{2n}\ (n=1,2,3,\cdots)$，试利用 Hellmann-Feynman 定理证明：
+\[
+E_{1n} \leqslant E_{2n}.
+\]
+\end{problem}
+
+\begin{problem}{练习 6.5.1}{第 6 章\quad 正文练习}
+对于对数中心势 $V(r) = V_0\ln(r/r_0)\ (V_0, r_0 > 0)$，试作尺度变换 $r' = \sqrt{\mu}r$ 来证明任意两个束缚定态能级之间的间距 $E_n - E_{n'}$ 不依赖于粒子质量 $\mu$。
+\end{problem}
+
+\begin{problem}{练习 6.6.1}{第 6 章\quad 正文练习}
+粒子在二维无限深方势阱
+\[
+V(x,y) = \begin{cases} 0, & 0 < x, y < a, \\ \infty, & \text{其他区域} \end{cases}
+\]
+中运动。试求其能级与波函数，分析能级的简并度；能级简并度可否大于一般二维中心势？如何理解其对称性？
+\end{problem}
+
+\begin{problem}{练习 6.7.1}{第 6 章\quad 正文练习}
+对于一维对称幂函数势阱
+\[
+V(x) = -k|x|^\nu \qquad (\nu < 0),
+\]
+$x = 0$ 是奇点，试求基态能级。
+
+提示：分别讨论 $\nu \leqslant -1$ 和 $\nu > -1$ 两种情况。
+\end{problem}
+
+\begin{problem}{习题 6.1}{第 6 章\quad 课后习题}
+质量为 $\mu$ 的粒子在中心力场
+\[
+V(r) = -\frac{\alpha}{r^s} \qquad (\alpha > 0)
+\]
+中运动，证明存在束缚态的条件为 $0 < s < 2$；再进一步证明在 $E \sim 0^-$ 附近存在无限多条束缚态能级。
+
+提示：利用位力定理和不确定度关系。
+\end{problem}
+
+\begin{problem}{习题 6.2}{第 6 章\quad 课后习题}
+质量为 $\mu$ 的粒子在球方势阱
+\[
+V(r) = \begin{cases} 0, & r < a, \\ V_0, & r \geqslant a \end{cases}
+\]
+中运动。设 $V_0$ 逐渐从小到大变化：
+\begin{enumerate}
+  \item 求出出现一个新的束缚能级（即 $E_{n_r l} \approx V_0 - 0$）的条件；
+  \item 求出现第一个束缚态对 $V_0 a^2$ 的限制；
+  \item 若 $V_0$ 很大，估算束缚态总数 $N$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 6.3}{第 6 章\quad 课后习题}
+质量为 $\mu$ 的粒子在球壳势阱
+\[
+V(r) = -\gamma\delta(r - a) \qquad (\gamma, a > 0)
+\]
+中运动，求存在束缚态的条件。
+\end{problem}
+
+\begin{problem}{习题 6.4}{第 6 章\quad 课后习题}
+对于中心力场 $V(r)$ 中的任何一个束缚态，证明
+\[
+\left\langle\frac{\dd V}{\dd r}\right\rangle - \left\langle\frac{\vec{l}^2}{\mu r^3}\right\rangle = \frac{2\pi\hbar^2}{\mu}|\psi(0)|^2,
+\]
+并解释其经典力学含义。
+
+提示：利用 $\left[\frac{\partial}{\partial r}, H\right] = \frac{\hbar^2}{\mu r^2}\frac{\partial}{\partial r} - \frac{\vec{l}^2}{\mu r^3} + \frac{\dd V}{\dd r}$。
+\end{problem}
+
+\begin{problem}{习题 6.5}{第 6 章\quad 课后习题}
+对于氢原子基态，求 $\Delta x$、$\Delta p_x$，验证不确定度关系。
+\end{problem}
+
+\begin{problem}{习题 6.6}{第 6 章\quad 课后习题}
+对于氢原子的各 $\mathrm{s}$ 态（$nlm = n00$），计算 $\Delta x$、$\Delta p_x$，讨论 $n \gg 1$ 情况。
+\end{problem}
+
+\begin{problem}{习题 6.7}{第 6 章\quad 课后习题}
+求出氢原子基态波函数在动量表象中的表示式。
+
+提示：利用 $\int \exp(-\alpha r + \mathrm{i}\vec{\beta}\cdot\vec{r})\,\dd^3 x = \frac{8\pi\alpha}{(\alpha^2+\beta^2)^2}$。
+\end{problem}
+
+\begin{problem}{习题 6.8}{第 6 章\quad 课后习题}
+在动量表象中写出氢原子的能量本征方程。
+\end{problem}
+
+\begin{problem}{习题 6.9}{第 6 章\quad 课后习题}
+设氢原子处于基态，求电子处于经典力学禁区（$E - V = T < 0$）的概率。
+\end{problem}
+
+\begin{problem}{习题 6.10}{第 6 章\quad 课后习题}
+根据氢原子光谱的理论，讨论：
+\begin{enumerate}
+  \item 电子偶素（positronium，指 $\mathrm{e}^+\mathrm{e}^-$ 束缚态）的能级；
+  \item $\mu$ 原子（muonic atom）的能谱；
+  \item $\mu$ 子偶素（muonium，指 $\mu^+\mu^-$ 束缚态）的能谱。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 6.11}{第 6 章\quad 课后习题}
+对于类氢原子（核电荷 $Ze$），计算处于束缚态 $\psi_{nlm}$ 下的电子的 $\langle r^\lambda\rangle$，$\lambda = -1, -2, -3$。
+
+提示：利用位力定理求 $\langle r^{-1}\rangle$，利用 Hellmann-Feynman 定理求 $\langle r^{-2}\rangle$，利用习题 6.4 求 $\langle r^{-3}\rangle$。
+\end{problem}
+
+\begin{problem}{习题 6.12}{第 6 章\quad 课后习题}
+对于类氢原子的 $(H, \vec{l}^2, l_z)$ 的共同本征态 $\psi_{nlm}$，试从径向方程证明 $\langle r^\lambda\rangle$ 之间的下列递推关系：
+\[
+\frac{\lambda+1}{n^2}\langle r^\lambda\rangle - (2\lambda+1)\frac{a}{Z}\langle r^{\lambda-1}\rangle + \frac{\lambda}{4}\left[(2l+1)^2 - \lambda^2\right]\frac{a^2}{Z^2}\langle r^{\lambda-2}\rangle = 0,
+\]
+给出此关系式成立的条件，并计算 $\langle r^\lambda\rangle\ (\lambda = 2, 1, -1, -2, -3, -4)$。
+\end{problem}
+
+\begin{problem}{习题 6.13}{第 6 章\quad 课后习题}
+电荷为 $Ze$ 的原子核突然发生 $\beta^-$ 衰变，核电荷变成 $(Z+1)e$。求衰变前原子 $Z$ 中的一个 $\mathrm{K}$ 电子（$1\mathrm{s}$ 轨道上的电子）在衰变后仍然保持在新原子的 $\mathrm{K}$ 轨道的概率。
+\end{problem}
+
+\begin{problem}{习题 6.14}{第 6 章\quad 课后习题}
+对于类氢原子（核电荷 $Ze$）的 $l = n-1\ (n_r = 0)$ 轨道，计算：
+\begin{enumerate}
+  \item 最概然半径；
+  \item 平均半径；
+  \item 涨落 $\Delta r$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 6.15}{第 6 章\quad 课后习题}
+对于氢原子中的“圆轨道”，即 $(n, n-1, m)$ 态，求电子在经典禁区（$V > E$）中的概率。
+\end{problem}
+
+\begin{problem}{习题 6.16}{第 6 章\quad 课后习题}
+设碱金属原子中的价电子所受原子实（原子核 $+$ 满壳层电子）的作用可近似表示为
+\[
+V(r) = -\frac{e^2}{r} - \lambda\frac{e^2 a}{r^2}, \qquad 0 < \lambda \ll 1,
+\]
+$a$ 为 Bohr 半径，求价电子的能级，并与氢原子能级作比较。
+\end{problem}
+
+\begin{problem}{习题 6.17}{第 6 章\quad 课后习题}
+证明一个球方势阱（半径 $a$，深度 $V_0$）恰好具有一条 $l \neq 0$ 的能级的条件是：$V_0$ 与 $a$ 满足
+\[
+\mathrm{j}_{l-1}\left(\sqrt{\frac{2\mu V_0}{\hbar^2}}\,a\right) = 0.
+\]
+\end{problem}
+
+\begin{problem}{习题 6.18}{第 6 章\quad 课后习题}
+采用平面极坐标系，求出轴对称谐振子势中粒子的能量本征值及本征函数，并讨论能级的简并度。
+\end{problem}
+
+\begin{problem}{习题 6.19}{第 6 章\quad 课后习题}
+设粒子在无限长的圆筒中运动，筒半径为 $a$，求粒子能量本征值。
+\end{problem}
+
+\begin{problem}{习题 6.20}{第 6 章\quad 课后习题}
+粒子在半径为 $a$、高为 $h$ 的圆筒中运动。粒子在筒内是自由的，在筒壁及筒外势能为无限大。求粒子的能量本征值。
+\end{problem}
+
+\begin{problem}{习题 6.21}{第 6 章\quad 课后习题}
+设 $V(r) = -V_0\exp(-r/a)\ (V_0 > 0)$，求基态（$l = 0$）的波函数。
+
+提示：作变量替换 $\xi = \exp(-r/2a)$。
+\end{problem}
+
+\begin{problem}{习题 6.22}{第 6 章\quad 课后习题}
+设 $V(r) = -\frac{\alpha}{r} + \frac{A}{r^2}\ (\alpha, A > 0)$，求粒子的能量本征值。
+\end{problem}
+
+\begin{problem}{习题 6.23}{第 6 章\quad 课后习题}
+设 $V(r) = Br^2 + A/r^2$（图 6.15），其中 $A, B > 0$，求粒子的能量本征值。
+\begin{center}
+\input{figures/chapter6/fig_6_15.tex}
+\par\smallskip{\small 图 6.15}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 6.24}{第 6 章\quad 课后习题}
+在原子核（荷电 $Ze$）周围运动的 $Z$ 电子体系，Hamilton 量（忽略自旋与相对论效应）表示为
+\[
+H = T + V, \qquad T = \sum_{i=1}^{Z}\frac{1}{2\mu}\vec{p}_i^2\ (\text{动能算符}), \qquad V = -Ze^2\sum_{i=1}^{Z}\frac{1}{r_i} + e^2\sum_{i<j}^{Z}\frac{1}{|\vec{r}_i - \vec{r}_j|}.
+\]
+对于体系的任一束缚态，证明位力定理表示为
+\[
+\langle T\rangle = -\frac{1}{2}\langle V\rangle = -E.
+\]
+\end{problem}
+
+\begin{problem}{习题 6.25}{第 6 章\quad 课后习题}
+粒子在 Hulthen 势场
+\[
+V(r) = -\frac{V_0}{\exp(r/a) - 1} \qquad (V_0, a > 0)
+\]
+中运动，证明其束缚态能级 $E_n$ 满足不等式
+\[
+E_n > -\frac{\mu V_0^2 a^2}{2n^2\hbar^2}, \qquad n = 1, 2, 3, \cdots.
+\]
+提示：与 Coulomb 势场 $V_C(r) = -V_0 a/r$ 中能级比较。
+\end{problem}
+
+\begin{problem}{习题 6.26}{第 6 章\quad 课后习题}
+荷电 $q$ 的一维谐振子处于均匀电场 $\mathcal{E}$ 中，Hamilton 量为
+\[
+H = \frac{p^2}{2m} + \frac{1}{2}m\omega^2 x^2 - q\mathcal{E}x.
+\]
+利用 HF 定理，求其束缚能级 $E_n$。
+
+提示：利用 Heisenberg 方程，计算 $\langle x\rangle_n$，然后取 $\mathcal{E}$ 为参数，利用 HF 定理。
+\end{problem}
+
+\begin{problem}{习题 6.27}{第 6 章\quad 课后习题}
+质量为 $\mu$ 的粒子在中心力场中运动，$V(r) = \lambda r^\nu\ (\nu > -2,\ \lambda/\nu > 0)$。试利用 HF 定理及位力定理分析能级构造式对于 $\lambda$、$\mu$、$\hbar$ 的依赖关系。
+\end{problem}
+
+\begin{problem}{习题 6.28}{第 6 章\quad 课后习题}
+一维粒子在势场 $V(x) = V_0\left|\frac{x}{a}\right|^\nu\ (V_0, a > 0)$ 中运动，讨论 $\nu \to \infty$ 时能级对各参数的依赖关系。
+\end{problem}

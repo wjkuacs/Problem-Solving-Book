@@ -1,0 +1,28 @@
+\begin{tikzpicture}[scale=0.85, >=Latex]
+% (a) 两端转折点均为光滑势壁
+\begin{scope}[shift={(0,0)}]
+  \draw[->] (-0.3,1.5) -- (3.3,1.5) node[below] {$x$};
+  \draw[thick] (0.1,2.3) .. controls (0.6,0.1) and (2.2,0.1) .. (2.9,2.3);
+  \node[below left] at (0.38,1.5) {$a$};
+  \node[below right] at (2.55,1.5) {$b$};
+  \node[right] at (2.35,0.65) {$V(x)$};
+  \node at (1.5,-0.4) {(a)};
+\end{scope}
+% (b) 左端刚性壁，右端光滑势壁
+\begin{scope}[shift={(4.2,0)}]
+  \draw[thick] (0,0) -- (0,2.5);
+  \fill[wall] (-0.2,0) rectangle (0,2.5);
+  \draw[thick] (0,0.05) .. controls (0.8,0.1) and (1.3,1.2) .. (1.8,2.4);
+  \node[right] at (1.1,1.0) {$V(x)$};
+  \node at (0.9,-0.4) {(b)};
+\end{scope}
+% (c) 两端均为刚性壁
+\begin{scope}[shift={(7.2,0)}]
+  \draw[thick] (0,0) -- (0,2.5);
+  \fill[wall] (-0.2,0) rectangle (0,2.5);
+  \draw[thick] (0,0.05) -- (2.2,0.05);
+  \draw[thick] (2.2,0) -- (2.2,2.5);
+  \fill[wall] (2.2,0) rectangle (2.4,2.5);
+  \node at (1.1,-0.4) {(c)};
+\end{scope}
+\end{tikzpicture}

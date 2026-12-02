@@ -1,0 +1,54 @@
+\bookchapter{7}{粒子在电磁场中的运动}
+
+\begin{problem}{练习 7.2.1}{第 7 章\quad 正文练习}
+在均匀磁场 $\vec{B} = (0,0,B)$（取对称规范 $\vec{A} = \frac{1}{2}\vec{B}\times\vec{r}$）中，忽略电子在 $z$ 方向的自由运动，并令
+\[
+q = -\frac{c}{eB}\left(\hat{P}_x - \frac{eB}{2c}y\right), \qquad p = \left(\hat{P}_y + \frac{eB}{2c}x\right).
+\]
+证明 $[q, p] = \mathrm{i}\hbar$，并由此求出电子的 Landau 能级。
+\end{problem}
+
+\begin{problem}{练习 7.2.2}{第 7 章\quad 正文练习}
+同上题，令
+\[
+q' = \left(\hat{P}_y - \frac{eB}{2c}x\right), \qquad p' = -\frac{c}{eB}\left(\hat{P}_x + \frac{eB}{2c}y\right).
+\]
+同样证明 $[q', p'] = \mathrm{i}\hbar$，且 $(q', p')$ 与 $(q, p)$ 对易，即 $[q', q] = [q', p] = 0$，$[p', q] = [p', p] = 0$。
+\end{problem}
+
+\begin{problem}{习题 7.1}{第 7 章\quad 课后习题}
+证明粒子速度算符 $\hat{\vec{v}} = \frac{1}{\mu}\left(\hat{\vec{P}} - \frac{q}{c}\vec{A}\right)$ 各分量满足下列对易关系：
+\[
+[\hat{v}_x, \hat{v}_y] = \frac{\mathrm{i}\hbar q}{\mu^2 c}B_z, \qquad [\hat{v}_y, \hat{v}_z] = \frac{\mathrm{i}\hbar q}{\mu^2 c}B_x, \qquad [\hat{v}_z, \hat{v}_x] = \frac{\mathrm{i}\hbar q}{\mu^2 c}B_y,
+\]
+即 $\hat{\vec{v}}\times\hat{\vec{v}} = \frac{\mathrm{i}\hbar q}{\mu^2 c}\vec{B}$。再证明
+\[
+[\hat{\vec{v}}, \hat{\vec{v}}^2] = \frac{\mathrm{i}\hbar q}{\mu^2 c}(\hat{\vec{v}}\times\vec{B} - \vec{B}\times\hat{\vec{v}}).
+\]
+在只有磁场的情况下，把 Hamilton 量写成 $H = \frac{\mu}{2}\hat{\vec{v}}^2$，由此证明
+\[
+\mu\frac{\dd}{\dd t}\hat{\vec{v}} = \frac{q}{2c}(\hat{\vec{v}}\times\vec{B} - \vec{B}\times\hat{\vec{v}}),
+\]
+并解释其物理意义。
+\end{problem}
+
+\begin{problem}{习题 7.2}{第 7 章\quad 课后习题}
+荷电 $q$、质量为 $\mu$ 的粒子在均匀外磁场 $\vec{B}$ 中运动，Hamilton 量为
+\[
+H = \frac{1}{2\mu}\left(\hat{\vec{P}} - \frac{q}{c}\vec{A}\right)^2 = \frac{1}{2}\mu\hat{\vec{v}}^2, \qquad \hat{\vec{v}} = \frac{1}{\mu}\left(\hat{\vec{P}} - \frac{q}{c}\vec{A}\right).
+\]
+假设 $\vec{B}$ 沿 $z$ 轴方向，只考虑粒子在 $xy$ 平面中的运动，令
+\[
+\hat{Q} = \sqrt{\frac{\mu^2 c}{\hbar q B}}\,\hat{v}_x, \qquad \hat{P} = \sqrt{\frac{\mu^2 c}{\hbar q B}}\,\hat{v}_y \qquad (q > 0),
+\]
+证明 $[\hat{Q}, \hat{P}] = \mathrm{i}$，且 $H = \frac{1}{2}\mu(\hat{v}_x^2 + \hat{v}_y^2) = \frac{1}{2}(\hat{Q}^2 + \hat{P}^2)\hbar\omega_c$（其中 $\omega_c = qB/\mu c$ 为回旋角频率）。由此求出其能量本征值（Landau 能级）。
+\end{problem}
+
+\begin{problem}{习题 7.3}{第 7 章\quad 课后习题}
+求互相垂直的均匀电场和磁场中的带电粒子的能量本征值。
+
+提示：设电场沿 $y$ 方向，$\vec{\mathcal{E}} = (0, \mathcal{E}, 0)$，磁场沿 $z$ 方向，选 Landau 规范，$\vec{A} = (-By, 0, 0)$，则在 $xy$ 平面内运动粒子的 Hamilton 量为
+\[
+H = \frac{1}{2M}\left[\left(\hat{P}_x + \frac{qB}{c}y\right)^2 + \hat{P}_y^2\right] - q\mathcal{E}y.
+\]
+\end{problem}

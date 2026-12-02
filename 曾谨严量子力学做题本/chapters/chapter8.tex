@@ -1,0 +1,81 @@
+\bookchapter{8}{表象变换与量子力学的矩阵形式}
+
+\begin{problem}{练习 8.2.1}{第 8 章\quad 正文练习}
+根据谐振子的能量表象中 $x$ 的矩阵，用矩阵乘法求出 $x^2$ 的矩阵。
+\end{problem}
+
+\begin{problem}{练习 8.2.2}{第 8 章\quad 正文练习}
+设粒子处于宽度为 $a$ 的无限深方势阱中，求能量表象中粒子的坐标及动量的矩阵表示。
+\end{problem}
+
+\begin{problem}{练习 8.4.1}{第 8 章\quad 正文练习}
+利用表象变换，从 $x_{x'x''} = \bra{x'}x\ket{x''} = x'\delta(x' - x'')$ 计算 $x_{p'p''}$，并类似计算 $p_{x'x''}$。
+\end{problem}
+
+\begin{problem}{练习 8.4.2}{第 8 章\quad 正文练习}
+设粒子的 Hamilton 量 $H = \frac{p^2}{2m} + V(x)$，$V(x)$ 可以对 $x$ 做 Taylor 展开，证明：
+\begin{align*}
+H_{x'x''} &= \bra{x'}H\ket{x''} = -\frac{\hbar^2}{2m}\frac{\partial^2}{\partial x'^2}\delta(x' - x'') + V(x')\delta(x' - x''), \\
+H_{p'p''} &= \frac{p'^2}{2m}\delta(p' - p'') + V\left(\mathrm{i}\hbar\frac{\partial}{\partial p'}\right)\delta(p' - p'').
+\end{align*}
+\end{problem}
+
+\begin{problem}{习题 8.1}{第 8 章\quad 课后习题}
+设矩阵 $A$、$B$、$C$ 满足 $A^2 = B^2 = C^2 = 1$，$BC - CB = \mathrm{i}A$。
+\begin{enumerate}[label=(\alph*)]
+  \item 求证 $AB + BA = AC + CA = 0$；
+  \item 在 $A$ 表象中，求出 $B$、$C$ 的矩阵（设无简并）。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 8.2}{第 8 章\quad 课后习题}
+矩阵 $A$ 和 $B$ 满足 $A^2 = 0$，$AA^+ + A^+A = 1$，$B = A^+A$。
+\begin{enumerate}
+  \item 证明 $B^2 = B$；
+  \item 在 $B$ 表象中求出 $A$ 的矩阵表示式。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 8.3}{第 8 章\quad 课后习题}
+厄米算符 $A$ 与 $B$，满足 $A^2 = B^2 = 1$，$AB + BA = 0$。求：
+\begin{enumerate}
+  \item 在 $A$ 表象中 $A$ 与 $B$ 的矩阵表示式，并求 $B$ 的本征函数表示式；
+  \item 在 $B$ 表象中 $A$ 与 $B$ 的矩阵表示式，并求 $A$ 的本征函数表示式；
+  \item $A$ 表象到 $B$ 表象的幺正变换矩阵 $S$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 8.4}{第 8 章\quad 课后习题}
+设 $K = LM$，$LM - ML = 1$，$\varphi$ 为 $K$ 的本征矢，即 $K\varphi = \lambda\varphi$，$\lambda$ 为本征值。证明 $u \equiv L\varphi$ 与 $v \equiv M\varphi$ 也是 $K$ 的本征函数，相应的本征值分别为 $\lambda - 1$ 与 $\lambda + 1$。
+\end{problem}
+
+\begin{problem}{习题 8.5}{第 8 章\quad 课后习题}
+设任何一个厄米矩阵能用一个幺正变换对角化。由此证明，两个厄米矩阵能用同一个幺正变换对角化的充要条件是它们彼此对易。
+\end{problem}
+
+\begin{problem}{习题 8.6}{第 8 章\quad 课后习题}
+证明：
+\begin{enumerate}
+  \item 若一个 $N$ 阶矩阵与所有 $N$ 阶对角矩阵对易，则必为对角矩阵；
+  \item 若它与所有 $N$ 阶矩阵对易，则必为常数矩阵。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 8.7}{第 8 章\quad 课后习题}
+证明，对于矩阵 $A$、$B$、$C$、$\cdots$，
+\begin{align*}
+\det(AB) &= \det A \cdot \det B, \\
+\det(S^{-1}AS) &= \det A, \\
+\mathrm{tr}(AB) &= \mathrm{tr}(BA), \\
+\mathrm{tr}(ABC) &= \mathrm{tr}(CAB) = \mathrm{tr}(BCA), \\
+\mathrm{tr}(S^{-1}AS) &= \mathrm{tr}\,A.
+\end{align*}
+由此说明矩阵的 $\det$ 及 $\mathrm{tr}$ 不因表象而异，即矩阵的本征值之积不因表象而异以及矩阵的本征值之和不因表象而异。
+\end{problem}
+
+\begin{problem}{习题 8.8}{第 8 章\quad 课后习题}
+设 $A$ 为厄米或幺正矩阵（因而均可以对角化），证明：在任何表象中
+\[
+\det\exp(A) = \exp(\mathrm{tr}\,A).
+\]
+\end{problem}

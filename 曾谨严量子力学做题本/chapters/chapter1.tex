@@ -1,0 +1,111 @@
+\bookchapter{1}{量子力学的诞生}
+
+\begin{problem}{练习 1.4.2}{第 1 章\quad 正文练习}
+一个自由电子具有能量 $10\,\mathrm{eV}$，求其波长。（注：在非相对论情况下，质量为 $m$、能量为 $E$ 的自由粒子，de Broglie 波长 $\lambda = h/p = h/\sqrt{2mE}$。）
+\end{problem}
+
+\begin{problem}{练习 1.4.3}{第 1 章\quad 正文练习}
+一个具有 $5\,\mathrm{MeV}$ 能量的 $\alpha$ 粒子穿过原子时，可否用经典力学来处理？设枪弹质量为 $20\,\mathrm{g}$，飞行速度为 $1000\,\mathrm{m/s}$，求其 de Broglie 波长，并讨论有无必要用波动力学来处理。
+\end{problem}
+
+\begin{problem}{练习 1.4.4}{第 1 章\quad 正文练习}
+对于高速运动粒子（$E \gg mc^2$），$E = \sqrt{p^2c^2+m^2c^4} \approx pc$，de Broglie 波长为
+\[
+\lambdabar = \frac{\lambda}{2\pi} = \frac{\hbar c}{E} \approx \frac{200}{E},
+\]
+式中 $E$ 用 $\mathrm{MeV}$ 为单位，$\lambdabar$ 用 $\mathrm{fm}$ 为单位。设想用高能电子散射去探测原子核或核子的电荷分布的细节，对电子能量 $E$ 有何要求？（核子大小 $\approx 1\,\mathrm{fm}$，中等原子核的半径 $\approx 5\,\mathrm{fm}$。）
+\end{problem}
+
+\begin{problem}{练习 1.4.5}{第 1 章\quad 正文练习}
+有人提出，如让宏观粒子的速度不断变慢（$v \to 0$），则 de Broglie 波长将不断变长，因而可以观测到粒子的波动性。你对此有何看法？
+\end{problem}
+
+\begin{problem}{习题 1.1}{第 1 章\quad 课后习题}
+试用量子化条件，求谐振子的能量。谐振子势能 $V(x)$ 取为
+\[
+V(x) = \frac{1}{2}m\omega^2 x^2.
+\]
+提示：
+\[
+\oint p\,\dd x = 2\int_{-a}^{a} \sqrt{2m\left(E - \frac{1}{2}m\omega^2 x^2\right)}\,\dd x, \qquad a = \sqrt{2E / m\omega^2},
+\]
+或设 $x = a\sin\omega t$，$p = m\dot{x} = ma\omega\cos\omega t$，用 $\oint p\,\dd x = nh$，求出 $a = \sqrt{nh / \pi m\omega}$，代入谐振子能量。
+\end{problem}
+
+\begin{problem}{习题 1.2}{第 1 章\quad 课后习题}
+用量子化条件求限制在箱内运动的粒子的能量。箱的长宽高分别为 $a$、$b$ 和 $c$。
+\end{problem}
+
+\begin{problem}{习题 1.3}{第 1 章\quad 课后习题}
+平面转子的转动惯量为 $I$，求它的能量允许值。
+\end{problem}
+
+\begin{problem}{习题 1.4}{第 1 章\quad 课后习题}
+有一个带电 $q$、质量为 $m$ 的粒子在平面内运动，垂直于平面方向有磁场 $B$。求粒子能量允许值。
+\end{problem}
+
+\begin{problem}{习题 1.5}{第 1 章\quad 课后习题}
+用量子力学可以证明（WKB 近似，见本书卷 II 第 2 章），对于下列不同形式的势阱（图 1.11），量子化条件略有不同。
+\begin{enumerate}[label=(\alph*)]
+  \item $\oint p\,\dd x = \left(n + \frac{1}{2}\right)h,\quad n=0,1,2,\cdots,\quad p = \sqrt{2m[E - V(x)]}$；
+  \item $\oint p\,\dd x = \left(n + \frac{3}{4}\right)h,\quad n=0,1,2,\cdots$；
+  \item $\oint p\,\dd x = (n + 1)h,\quad n=0,1,2,\cdots$，或 $\oint p\,\dd x = nh,\quad n=1,2,3,\cdots$。
+\end{enumerate}
+\begin{center}
+\input{figures/chapter1/fig_1_11.tex}
+\par\smallskip{\small 图 1.11}
+\end{center}
+利用上述公式，计算在下列势阱中粒子的能量允许值：
+\begin{enumerate}
+  \item 势阱 $V(x) = g|x|$（见图 1.12）。先进行量纲分析，然后求能量允许值。
+  \item $V(x) = \begin{cases} \infty, & x < 0, \\ e\mathcal{E}x, & x > 0, \end{cases}$ $\mathcal{E}$ 为均匀电场强度，$-e$ 为粒子电荷（见图 1.13）。
+\end{enumerate}
+\begin{center}
+\begin{minipage}[b]{0.45\textwidth}\centering
+\input{figures/chapter1/fig_1_12.tex}
+\par\smallskip{\small 图 1.12}
+\end{minipage}
+\hfill
+\begin{minipage}[b]{0.45\textwidth}\centering
+\input{figures/chapter1/fig_1_13.tex}
+\par\smallskip{\small 图 1.13}
+\end{minipage}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 1.6}{第 1 章\quad 课后习题}
+中心力场 $V(r)$ 中，角动量为 $0$ 的粒子（在经典力学中这是什么图像？）的能量量子化条件为
+\[
+2\int_{0}^{\infty} \sqrt{2m[E - V(r)]}\,\dd r = \left(n + \frac{3}{4}\right)h, \qquad n = 0,1,2,\cdots.
+\]
+设 $V(r) = -\frac{e^2}{r}$（Coulomb 场），求粒子能量允许值。
+\end{problem}
+
+\begin{problem}{习题 1.7}{第 1 章\quad 课后习题}
+对于高速运动粒子（静质量 $m$），能量及动量由下式给出：
+\[
+E = \frac{mc^2}{\sqrt{1 - v^2/c^2}} \quad (v\text{ 是粒子速度}), \qquad p = \frac{mv}{\sqrt{1 - v^2/c^2}} = \frac{Ev}{c^2}.
+\]
+试根据 Hamilton 量 $H = E = \sqrt{m^2c^4 + p^2c^2}$ 及正则方程来验证这两式。由此求出粒子速度与 de Broglie 波的群速之间关系。计算其相速，并证明相速大于光速 $c$。
+
+提示：利用 $v_i = \frac{\partial H}{\partial p_i}$。
+\end{problem}
+
+\begin{problem}{习题 1.8}{第 1 章\quad 课后习题}
+按照特殊相对论，粒子能量、动量和质量的关系式 $E^2 = p^2c^2 + m^2c^4$，求：
+\begin{enumerate}
+  \item 非相对论近似下的能量展开式；
+  \item 在极高速情况下（高能物理实验中经常碰到）能量的近似展开，并讨论无静质量（$m=0$）粒子（例如光子）的情形。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 1.9}{第 1 章\quad 课后习题}
+\begin{enumerate}
+  \item 试用 Fermat 最短光程原理导出光的折射定律：$n_1\sin\alpha_1 = n_2\sin\alpha_2$（见图 1.14）。
+  \item 光的波动说的拥护者曾经向光的微粒论者提出下列非难：如认为光是“粒子”，则其运动遵守最小作用原理，$\delta\int p\,\dd l = 0$。若认为 $p=mv$，则 $\delta\int v\,\dd l = 0$，$p$ 指粒子“动量”，$v$ 指粒子“速度”。这样将导出下列折射定律：$n_1\sin\alpha_2 = n_2\sin\alpha_1$，这明显违反实验事实。即使考虑相对论效应，对于自由粒子，$p = Ev/c^2$ 仍然成立，$E$ 是粒子能量，从一种介质到另一种介质，$E$ 不改变。因此，仍然得到 $\delta\int v\,\dd l = 0$。矛盾依然存在。你怎样解决这矛盾？
+\end{enumerate}
+\begin{center}
+\input{figures/chapter1/fig_1_14.tex}
+\par\smallskip{\small 图 1.14}
+\end{center}
+\end{problem}

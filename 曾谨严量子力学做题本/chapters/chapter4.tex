@@ -1,0 +1,396 @@
+\bookchapter{4}{力学量用算符表达}
+
+\begin{problem}{练习 4.1.1}{第 4 章\quad 正文练习}
+证明：
+\[
+[\hat{p}_\alpha, f(\vec{r})] = -\mathrm{i}\hbar\frac{\partial f}{\partial x_\alpha} \qquad (\alpha = 1,2,3).
+\]
+\end{problem}
+
+\begin{problem}{练习 4.1.2}{第 4 章\quad 正文练习}
+令 $\hat{l}_{\pm} = \hat{l}_x \pm \mathrm{i}\hat{l}_y$，证明：
+\[
+\hat{l}_z\hat{l}_{\pm} = \hat{l}_{\pm}(\hat{l}_z \pm \hbar), \qquad \text{即} \qquad [\hat{l}_z, \hat{l}_{\pm}] = \pm\hbar\hat{l}_{\pm}.
+\]
+\end{problem}
+
+\begin{problem}{练习 4.1.3}{第 4 章\quad 正文练习}
+证明：
+\[
+[\hat{l}_\alpha, r^2] = 0, \qquad [\hat{l}_\alpha, \hat{p}^2] = 0, \qquad [\hat{l}_\alpha, \vec{r}\cdot\hat{\vec{p}}] = 0 \qquad (\alpha = x,y,z,\ \vec{r}\cdot\hat{\vec{p}} \equiv x\hat{p}_x + y\hat{p}_y + z\hat{p}_z).
+\]
+\end{problem}
+
+\begin{problem}{练习 4.1.4}{第 4 章\quad 正文练习}
+证明：
+\[
+\hat{l}_{\pm}\hat{l}_{\mp} = \hat{\vec{l}}^2 - \hat{l}_z^2 \pm \hbar\hat{l}_z, \qquad [\hat{l}_+, \hat{l}_-] = 2\hbar\hat{l}_z.
+\]
+\end{problem}
+
+\begin{problem}{练习 4.1.5}{第 4 章\quad 正文练习}
+证明：
+\[
+[\hat{p}_x^2, f(x)] = -\hbar^2\frac{\partial^2 f}{\partial x^2} - 2\mathrm{i}\hbar\frac{\partial f}{\partial x}\hat{p}_x.
+\]
+\end{problem}
+
+\begin{problem}{练习 4.1.6}{第 4 章\quad 正文练习}
+证明：$[\hat{\vec{l}}, V(r)] = 0$，其中 $V(r)$ 是径向坐标 $r$ 的函数。
+\end{problem}
+
+\begin{problem}{练习 4.1.7}{第 4 章\quad 正文练习}
+证明：
+\[
+\hat{T} = -\frac{\hbar^2}{2m}\frac{1}{r^2}\frac{\partial}{\partial r}r^2\frac{\partial}{\partial r} + \frac{\hat{\vec{l}}^2}{2mr^2} = \frac{\hat{p}_r^2}{2m} + \frac{\hat{\vec{l}}^2}{2mr^2},
+\]
+其中 $\hat{p}_r = -\mathrm{i}\hbar\left(\frac{\partial}{\partial r} + \frac{1}{r}\right)$。
+\end{problem}
+
+\begin{problem}{练习 4.1.8}{第 4 章\quad 正文练习}
+设 $\hat{A}$ 和 $\hat{B}$ 之逆算符都存在，证明：$(\hat{A}\hat{B})^{-1} = \hat{B}^{-1}\hat{A}^{-1}$。
+\end{problem}
+
+\begin{problem}{练习 4.1.9}{第 4 章\quad 正文练习}
+证明：$\exp\left(a\frac{\dd}{\dd x}\right)f(x) = f(x + a)$。
+\end{problem}
+
+\begin{problem}{练习 4.1.10}{第 4 章\quad 正文练习}
+证明在 $x$ 表象中，$\widetilde{\hat{p}}_x = -\hat{p}_x$。
+\end{problem}
+
+\begin{problem}{练习 4.1.11}{第 4 章\quad 正文练习}
+证明：$\widetilde{(\hat{A}\hat{B})} = \widetilde{\hat{B}}\widetilde{\hat{A}}$（$\hat{A}$ 与 $\hat{B}$ 是任意两个算符）。
+\end{problem}
+
+\begin{problem}{练习 4.1.12}{第 4 章\quad 正文练习}
+证明：$\hat{p}_x^+ = \hat{p}_x$。
+\end{problem}
+
+\begin{problem}{练习 4.1.13}{第 4 章\quad 正文练习}
+证明：
+\[
+(\hat{A}\hat{B}\hat{C}\cdots)^* = \hat{A}^*\hat{B}^*\hat{C}^*\cdots, \qquad (\hat{A}\hat{B}\hat{C}\cdots)^+ = \cdots\hat{C}^+\hat{B}^+\hat{A}^+.
+\]
+\end{problem}
+
+\begin{problem}{练习 4.1.14}{第 4 章\quad 正文练习}
+证明 $\hat{T} = \hat{\vec{p}}^2/2m$、$\hat{\vec{l}} = \vec{r}\times\hat{\vec{p}}$ 是厄米算符。
+\end{problem}
+
+\begin{problem}{练习 4.1.15}{第 4 章\quad 正文练习}
+设 $\hat{A}$ 和 $\hat{B}$ 为厄米算符，证明 $\frac{1}{2}(\hat{A}\hat{B} + \hat{B}\hat{A})$ 及 $\frac{1}{2\mathrm{i}}(\hat{A}\hat{B} - \hat{B}\hat{A})$ 也是厄米算符。由此证明，任何算符 $\hat{O}$ 可以分解为 $\hat{O} = \hat{O}_+ + \mathrm{i}\hat{O}_-$，其中 $\hat{O}_+ = \frac{1}{2}(\hat{O} + \hat{O}^+)$，$\hat{O}_- = \frac{1}{2\mathrm{i}}(\hat{O} - \hat{O}^+)$ 都是厄米算符。
+\end{problem}
+
+\begin{problem}{练习 4.3.1}{第 4 章\quad 正文练习}
+对于一维自由粒子，$\hat{p}_x = -\mathrm{i}\hbar\frac{\partial}{\partial x}$ 是否构成一个 CSCO？$\hat{H} = \frac{1}{2m}\hat{p}_x^2$ 可否选为一个 CSCO？
+
+定义空间反射算符 $\hat{P}$，$\hat{P}\psi(x) = \psi(-x)$。显然 $\hat{P}^2\psi(x) = \hat{P}\psi(-x) = \psi(x)$，所以 $\hat{P}^2 = 1$，因而 $\hat{P}$ 的本征值为 $\pm 1$，相应的本征态分别称为偶宇称态和奇宇称态。对于一维自由粒子，可否取 $(\hat{H}, \hat{P})$ 为一个 CSCO？如果可以，试写出其共同本征态。
+\end{problem}
+
+\begin{problem}{练习 4.3.2}{第 4 章\quad 正文练习}
+对于平面转子，可否选 $\hat{L}_z = -\mathrm{i}\hbar\frac{\partial}{\partial\varphi}$ 为一个 CSCO？可否选 $\hat{H} = -\frac{\hbar^2}{2I}\frac{\partial^2}{\partial\varphi^2}$ 为一个 CSCO？可否选 $(\hat{H}, \hat{P}_\varphi)$ 为一个 CSCO？这里 $\hat{P}_\varphi$ 是在 $xy$ 平面中对 $x$ 轴的镜象反射算符，$\hat{P}_\varphi\psi(\varphi) = \psi(-\varphi)$，或 $\hat{P}_\varphi\psi(x,y) = \psi(x,-y)$。可以证明 $\hat{P}_\varphi$ 的本征值为 $\pm 1$。
+\end{problem}
+
+\begin{problem}{练习 4.3.3}{第 4 章\quad 正文练习}
+对于三维自由粒子，$\hat{H} = \frac{1}{2m}(\hat{p}_x^2 + \hat{p}_y^2 + \hat{p}_z^2)$，$\hat{H}$ 是否构成一个 CSCO？$(\hat{p}_x, \hat{p}_y, \hat{p}_z)$ 是否构成一个 CSCO？$(\hat{H}, \hat{\vec{l}}^2, \hat{l}_z)$ 可否选为一个 CSCO？$(x,y,z)$ 可否选为一个 CSCO？如果可以，写出它们的共同本征态。$(x, y, \hat{p}_z)$ 可否选为一个 CSCO？如果可以，写出它们的共同本征态。
+\end{problem}
+
+\begin{problem}{习题 4.1}{第 4 章\quad 课后习题}
+证明 $F(p) = \sum_{n=0}^{\infty} A_n p^n$（$A_n$ 实数）是厄米算符。
+\end{problem}
+
+\begin{problem}{习题 4.2}{第 4 章\quad 课后习题}
+证明 $\sum_{n,m=0}^{\infty} A_{n,m}\frac{p^n x^m + x^m p^n}{2}$（$A_{n,m}$ 实数）是厄米算符。
+\end{problem}
+
+\begin{problem}{习题 4.3}{第 4 章\quad 课后习题}
+设 $[q, p] = \mathrm{i}\hbar$，$f(q)$ 是 $q$ 的可微函数，证明：
+\begin{enumerate}
+  \item $[q, p^2 f] = 2\mathrm{i}\hbar pf$；
+  \item $[q, pfp] = \mathrm{i}\hbar(fp + pf)$；
+  \item $[q, fp^2] = 2\mathrm{i}\hbar fp$；
+  \item $[p, p^2 f] = \frac{\hbar}{\mathrm{i}}p^2 f'$；
+  \item $[p, pfp] = \frac{\hbar}{\mathrm{i}}pf'p$；
+  \item $[p, fp^2] = \frac{\hbar}{\mathrm{i}}f'p^2$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4.4}{第 4 章\quad 课后习题}
+设算符 $A$ 和 $B$ 与它们的对易式 $[A, B]$ 都对易，证明：
+\[
+[A, B^n] = nB^{n-1}[A, B], \qquad [A^n, B] = nA^{n-1}[A, B].
+\]
+\end{problem}
+
+\begin{problem}{习题 4.5}{第 4 章\quad 课后习题}
+证明：
+\[
+[A, B^n] = \sum_{s=0}^{n-1} B^s [A, B] B^{n-s-1},
+\]
+并由此证明 $[q, p^n] = n\mathrm{i}\hbar p^{n-1}$，$q$、$p$ 是一维体系的正则坐标及相应的正则动量。
+\end{problem}
+
+\begin{problem}{习题 4.6}{第 4 章\quad 课后习题}
+设 $F(x,p)$ 是 $x_k$ 和 $p_k$ 的整函数，证明：
+\[
+[p_k, F] = \frac{\hbar}{\mathrm{i}}\frac{\partial F}{\partial x_k}, \qquad [x_k, F] = \mathrm{i}\hbar\frac{\partial F}{\partial p_k}.
+\]
+整函数是指 $F(x,p)$ 可以展开成 $F(x,p) = \sum_{m,n}\left(\sum_{k,l=1}^{3} C_{kl}^{nm} x_k^m p_l^n\right)$，$C_{kl}^{nm}$ 是数值系数。
+\end{problem}
+
+\begin{problem}{习题 4.7}{第 4 章\quad 课后习题}
+证明 $\lim_{\hbar\to 0}\frac{[A, B]}{\mathrm{i}\hbar} = \{A, B\}$，其中 $A(p,q)$、$B(p,q)$ 是经典正则动量 $p$ 和坐标 $q$ 的函数，上式左边是相应的算符。
+\end{problem}
+
+\begin{problem}{习题 4.8}{第 4 章\quad 课后习题}
+证明：当 $x \to \pm\infty$ 时若 $\frac{\partial^n}{\partial x^n}\psi$ 并不趋于 $0$，则 $\left(\frac{\hbar}{\mathrm{i}}\frac{\partial}{\partial x}\right)^{n+1}$ 不一定是厄米算符。
+\end{problem}
+
+\begin{problem}{习题 4.9}{第 4 章\quad 课后习题}
+设力学量 $\hat{A}$ 满足的最简单的代数方程为
+\[
+f(\hat{A}) = \hat{A}^n + C_1\hat{A}^{n-1} + C_2\hat{A}^{n-2} + \cdots + C_n = 0,
+\]
+$C_1, C_2, \cdots, C_n$ 是常系数。证明 $\hat{A}$ 有 $n$ 个本征值，它们都是 $f(x) = 0$ 的根。
+\end{problem}
+
+\begin{problem}{习题 4.10}{第 4 章\quad 课后习题}
+定义反对易式 $[A, B]_+ = AB + BA$，证明：
+\begin{align*}
+[AB, C] &= A[B, C]_+ - [A, C]_+ B, \\
+[A, BC] &= [A, B]_+ C - B[A, C]_+,
+\end{align*}
+并与下列二式比较：
+\begin{align*}
+[AB, C] &= A[B, C] + [A, C]B, \\
+[A, BC] &= [A, B]C + B[A, C].
+\end{align*}
+（上列代数恒等式在计算 Fermi 子算符的对易式时极为有用。）
+\end{problem}
+
+\begin{problem}{习题 4.11}{第 4 章\quad 课后习题}
+设 $\vec{A}$、$\vec{B}$、$\vec{C}$ 为矢量算符，$\vec{A}$ 的直角坐标分量记为 $A_\alpha$（$\alpha=1,2,3$），其余类推。$\vec{A}$、$\vec{B}$ 的标积和矢积定义为
+\[
+\vec{A}\cdot\vec{B} = \sum_{\alpha} A_\alpha B_\alpha, \qquad (\vec{A}\times\vec{B})_\gamma = \sum_{\alpha\beta}\varepsilon_{\alpha\beta\gamma} A_\alpha B_\beta,
+\]
+$\varepsilon_{\alpha\beta\gamma}$ 为 Levi-Civita 符号。试验证：
+\begin{align*}
+\vec{A}\cdot(\vec{B}\times\vec{C}) &= (\vec{A}\times\vec{B})\cdot\vec{C} = \sum_{\alpha\beta\gamma}\varepsilon_{\alpha\beta\gamma} A_\alpha B_\beta C_\gamma, \\
+[\vec{A}\times(\vec{B}\times\vec{C})]_\alpha &= \vec{A}\cdot(B_\alpha\vec{C}) - (\vec{A}\cdot\vec{B})C_\alpha, \\
+[(\vec{A}\times\vec{B})\times\vec{C}]_\alpha &= \vec{A}\cdot(B_\alpha\vec{C}) - A_\alpha(\vec{B}\cdot\vec{C}).
+\end{align*}
+\end{problem}
+
+\begin{problem}{习题 4.12}{第 4 章\quad 课后习题}
+设 $\vec{A}$、$\vec{B}$ 为矢量算符，$F$ 为标量算符，证明：
+\begin{align*}
+[F, \vec{A}\cdot\vec{B}] &= [F, \vec{A}]\cdot\vec{B} + \vec{A}\cdot[F, \vec{B}], \\
+[F, \vec{A}\times\vec{B}] &= [F, \vec{A}]\times\vec{B} + \vec{A}\times[F, \vec{B}].
+\end{align*}
+\end{problem}
+
+\begin{problem}{习题 4.13}{第 4 章\quad 课后习题}
+设 $F$ 是由 $\vec{r}$ 与 $\vec{p}$ 构成的标量算符，证明：
+\[
+[\vec{l}, F] = \mathrm{i}\hbar\frac{\partial F}{\partial\vec{p}}\times\vec{p} - \mathrm{i}\hbar\vec{r}\times\frac{\partial F}{\partial\vec{r}}.
+\]
+\end{problem}
+
+\begin{problem}{习题 4.14}{第 4 章\quad 课后习题}
+证明：
+\begin{align*}
+\vec{p}\times\vec{l} + \vec{l}\times\vec{p} &= 2\mathrm{i}\hbar\vec{p}, \\
+\mathrm{i}\hbar(\vec{p}\times\vec{l} - \vec{l}\times\vec{p}) &= [\vec{l}^2, \vec{p}].
+\end{align*}
+\end{problem}
+
+\begin{problem}{习题 4.15}{第 4 章\quad 课后习题}
+证明：
+\begin{align*}
+\vec{r}\cdot\vec{l} &= \vec{l}\cdot\vec{r} = 0, & \vec{p}\cdot\vec{l} &= \vec{l}\cdot\vec{p} = 0, \\
+(\vec{l}\times\vec{p})\cdot\vec{p} &= 0, & \vec{p}\cdot(\vec{p}\times\vec{l}) &= 0, \\
+(\vec{p}\times\vec{l})\cdot\vec{p} &= 2\mathrm{i}\hbar\vec{p}^2, & \vec{p}\cdot(\vec{l}\times\vec{p}) &= 2\mathrm{i}\hbar\vec{p}^2, \\
+(\vec{p}\times\vec{l})\cdot\vec{l} &= 0, & \vec{l}\cdot(\vec{l}\times\vec{p}) &= 0, \\
+(\vec{l}\times\vec{p})\cdot\vec{l} &= 0, & \vec{l}\cdot(\vec{p}\times\vec{l}) &= 0, \\
+\vec{p}\times(\vec{l}\times\vec{p}) &= -(\vec{l}\times\vec{p})\times\vec{p} = \vec{l}^2\vec{p}^2.
+\end{align*}
+\end{problem}
+
+\begin{problem}{习题 4.16}{第 4 章\quad 课后习题}
+证明：
+\begin{align*}
+\left[\vec{p}, \frac{1}{r}\right] &= \mathrm{i}\hbar\frac{\vec{r}}{r^3}, & [\vec{p}, r^2] &= -2\mathrm{i}\hbar\vec{r}, \\
+\left[\vec{p}^2, \frac{1}{r}\right] &= 2\hbar^2\frac{1}{r^2}\frac{\partial}{\partial r}, & [\vec{p}^2, r^2] &= -4\hbar^2 r\frac{\partial}{\partial r} - 6\hbar^2, \\
+[\vec{p}^2, \vec{r}] &= -2\mathrm{i}\hbar\vec{p}, & \left[\vec{p}^2, \frac{\vec{r}}{r}\right] &= 2\hbar^2\left(\frac{\vec{r}}{r^3} + \frac{\vec{r}}{r^2}\frac{\partial}{\partial r} - \frac{1}{r}\nabla\right).
+\end{align*}
+\end{problem}
+
+\begin{problem}{习题 4.17}{第 4 章\quad 课后习题}
+定义径向动量算符 $p_r = \frac{1}{2}\left(\frac{1}{r}\vec{r}\cdot\vec{p} + \vec{p}\cdot\vec{r}\frac{1}{r}\right)$，证明：
+\begin{enumerate}
+  \item $p_r^+ = p_r$；
+  \item $p_r = -\mathrm{i}\hbar\left(\frac{\partial}{\partial r} + \frac{1}{r}\right)$；
+  \item $[r, p_r] = \mathrm{i}\hbar$；
+  \item $p_r^2 = -\hbar^2\left(\frac{\partial^2}{\partial r^2} + \frac{2}{r}\frac{\partial}{\partial r}\right) = -\hbar^2\frac{1}{r^2}\frac{\partial}{\partial r}r^2\frac{\partial}{\partial r}$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4.18}{第 4 章\quad 课后习题}
+证明：
+\begin{align*}
+\vec{l}^2 &= r^2\vec{p}^2 - (\vec{r}\cdot\vec{p})^2 + \mathrm{i}\hbar\vec{r}\cdot\vec{p}, \\
+\vec{p}^2 &= \frac{1}{r^2}\vec{l}^2 + p_r^2 = \frac{1}{r^2}\vec{l}^2 - \hbar^2\left(\frac{\partial^2}{\partial r^2} + \frac{2}{r}\frac{\partial}{\partial r}\right).
+\end{align*}
+\end{problem}
+
+\begin{problem}{习题 4.19}{第 4 章\quad 课后习题}
+证明：
+\begin{align*}
+(\vec{l}\times\vec{p})\cdot\frac{\vec{r}}{r} &= -\frac{\vec{l}^2}{r}, \\
+\frac{\vec{r}}{r}\cdot(\vec{l}\times\vec{p}) &= -\frac{\vec{l}^2}{r} + 2\hbar\frac{\partial}{\partial r}, \\
+\frac{\vec{r}}{r}\times(\vec{l}\times\vec{p}) + (\vec{l}\times\vec{p})\times\frac{\vec{r}}{r} &= 2\mathrm{i}\hbar\frac{\vec{l}}{r}.
+\end{align*}
+\end{problem}
+
+\begin{problem}{习题 4.20}{第 4 章\quad 课后习题}
+证明：
+\begin{align*}
+(\vec{l}\times\vec{p})^2 &= (\vec{p}\times\vec{l})^2 = -(\vec{l}\times\vec{p})\cdot(\vec{p}\times\vec{l}) = \vec{l}^2\vec{p}^2, \\
+-(\vec{p}\times\vec{l})\cdot(\vec{l}\times\vec{p}) &= \vec{l}^2\vec{p}^2 + 4\hbar^2\vec{p}^2, \\
+(\vec{l}\times\vec{p})\times(\vec{l}\times\vec{p}) &= -\mathrm{i}\hbar\vec{l}^2\vec{p}^2.
+\end{align*}
+\end{problem}
+
+\begin{problem}{习题 4.21}{第 4 章\quad 课后习题}
+利用不确定度关系估计谐振子的基态能量。
+\end{problem}
+
+\begin{problem}{习题 4.22}{第 4 章\quad 课后习题}
+利用不确定度关系估计类氢原子中电子的基态能量（设原子核带电 $+Ze$）。
+\end{problem}
+
+\begin{problem}{习题 4.23}{第 4 章\quad 课后习题}
+质量为 $m$ 的粒子在势场 $V(r) = -\lambda/r^{3/2}\ (\lambda > 0)$ 中运动，试用不确定度关系估算其基态能量。
+\end{problem}
+
+\begin{problem}{习题 4.24}{第 4 章\quad 课后习题}
+在一维对称势阱中，粒子至少存在一个束缚态（见 3.2 节）。在给定势阱深度 $V_0$ 情况下，减小势阱宽度 $a$，使 $a^2 \ll \hbar^2/mV_0$。粒子动量不确定度 $\Delta p < \sqrt{mV_0}$，而位置不确定度 $\Delta x \approx a$，因此，下列关系式似乎成立：$\Delta x\cdot\Delta p \approx \sqrt{mV_0}\,a \ll \hbar$，这似与不确定度关系有矛盾。以上论证的错误何在？
+\end{problem}
+
+\begin{problem}{习题 4.25}{第 4 章\quad 课后习题}
+证明在不连续谱的能量本征态下，动量平均值为 $0$。
+\end{problem}
+
+\begin{problem}{习题 4.26}{第 4 章\quad 课后习题}
+证明对于任何两个量子态 $\psi$ 及 $\varphi$，满足下面 Schwarz 不等式：
+\[
+|(\psi, \varphi)| \leqslant \sqrt{(\psi, \psi)(\varphi, \varphi)}.
+\]
+\end{problem}
+
+\begin{problem}{习题 4.27}{第 4 章\quad 课后习题}
+设 $H$ 为正定的厄米算符，$u$ 与 $v$ 为二任意态，证明：
+\[
+|(u, Hv)|^2 \leqslant (u, Hu)(v, Hv).
+\]
+\end{problem}
+
+\begin{problem}{习题 4.28}{第 4 章\quad 课后习题}
+求证力学量 $x$ 与 $F(p_x)$ 的不确定度关系：
+\[
+\sqrt{\overline{(\Delta x)^2}\cdot\overline{(\Delta F)^2}} \geqslant \frac{\hbar}{2}\left|\overline{\frac{\partial F}{\partial p_x}}\right|.
+\]
+\end{problem}
+
+\begin{problem}{习题 4.29}{第 4 章\quad 课后习题}
+求证在 $\hat{l}_z$ 的本征态下，$\bar{l}_x = \bar{l}_y = 0$。
+
+提示：利用 $\hat{l}_y\hat{l}_z - \hat{l}_z\hat{l}_y = \mathrm{i}\hbar\hat{l}_x$，两边求平均值。
+\end{problem}
+
+\begin{problem}{习题 4.30}{第 4 章\quad 课后习题}
+设粒子处于 $Y_l^m(\theta,\varphi)$ 状态，求 $\overline{\Delta l_x^2}$ 及 $\overline{\Delta l_y^2}$。
+\end{problem}
+
+\begin{problem}{习题 4.31}{第 4 章\quad 课后习题}
+设体系处于 $\psi = c_1 Y_1^1 + c_2 Y_2^0$ 态，求：
+\begin{enumerate}[label=(\alph*)]
+  \item $l_z$ 的可能测值及平均值；
+  \item $\vec{l}^2$ 的可能测值及相应的概率；
+  \item $l_x$ 及 $l_y$ 的可能测值及相应的概率。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4.32}{第 4 章\quad 课后习题}
+求证在 $\hat{l}_z$ 的本征态下，角动量沿与 $z$ 轴成 $\theta$ 角的方向上的分量的平均值为 $m\hbar\cos\theta$。
+\end{problem}
+
+\begin{problem}{习题 4.33}{第 4 章\quad 课后习题}
+设属于某能级 $E$ 有三个简并态（$\varphi_1, \varphi_2, \varphi_3$），彼此线性无关，但不正交。试找出三个彼此正交归一化的波函数。它们是否还简并？
+\end{problem}
+
+\begin{problem}{习题 4.34}{第 4 章\quad 课后习题}
+设 $\lambda$ 是一个小量，算符 $\hat{A}$ 之逆 $\hat{A}^{-1}$ 存在，求证：
+\[
+(\hat{A} - \lambda\hat{B})^{-1} = \hat{A}^{-1} + \lambda\hat{A}^{-1}\hat{B}\hat{A}^{-1} + \lambda^2\hat{A}^{-1}\hat{B}\hat{A}^{-1}\hat{B}\hat{A}^{-1} + \cdots.
+\]
+\end{problem}
+
+\begin{problem}{习题 4.35}{第 4 章\quad 课后习题}
+设算符 $\hat{A}(\xi)$ 依赖于一个连续变化的参数 $\xi$，它对 $\xi$ 的导数定义为
+\[
+\frac{\dd}{\dd\xi}\hat{A}(\xi) = \lim_{\epsilon\to 0}\frac{\hat{A}(\xi+\epsilon) - \hat{A}(\xi)}{\epsilon}.
+\]
+证明：
+\begin{enumerate}
+  \item 设 $\hat{A}(\xi)$ 与 $\hat{B}(\xi)$ 对 $\xi$ 可导，则 $\frac{\dd}{\dd\xi}(\hat{A}\hat{B}) = \frac{\dd\hat{A}}{\dd\xi}\hat{B} + \hat{A}\frac{\dd\hat{B}}{\dd\xi}$；
+  \item 设 $\hat{A}$ 之逆存在，$\hat{A}$ 对 $\xi$ 可导，则 $\frac{\dd}{\dd\xi}\hat{A}^{-1} = -\hat{A}^{-1}\frac{\dd\hat{A}}{\dd\xi}\hat{A}^{-1}$；
+  \item $\frac{\dd}{\dd\xi}\exp(\mathrm{i}\hat{O}\xi) = \mathrm{i}\hat{O}\exp(\mathrm{i}\hat{O}\xi)$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4.36}{第 4 章\quad 课后习题}
+设 $A$ 为无量纲算符，$\xi$ 与 $\eta$ 为参量。定义 $\exp(\xi\hat{A}) = \sum_{n=0}^{\infty}\frac{\xi^n}{n!}\hat{A}^n$，证明：
+\begin{enumerate}
+  \item $\frac{\dd}{\dd\xi}\exp(\xi\hat{A}) = \hat{A}\exp(\xi\hat{A}) = \exp(\xi\hat{A})\cdot\hat{A}$；
+  \item $\exp[(\xi + \eta)\hat{A}] = \exp(\xi\hat{A})\cdot\exp(\eta\hat{A})$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4.37}{第 4 章\quad 课后习题}
+给定算符 $\hat{A}$、$\hat{B}$，令 $\hat{C}_0 = \hat{B}$，$\hat{C}_1 = [\hat{A}, \hat{B}]$，$\hat{C}_2 = [\hat{A}, \hat{C}_1] = [\hat{A}, [\hat{A}, \hat{B}]]$，$\cdots$，证明：
+\[
+\mathrm{e}^{\hat{A}}\hat{B}\mathrm{e}^{-\hat{A}} = \sum_{n=0}^{\infty}\frac{1}{n!}\hat{C}_n.
+\]
+提示：令 $f(\lambda) = \mathrm{e}^{\lambda\hat{A}}\hat{B}\mathrm{e}^{-\lambda\hat{A}}$，按 $\lambda$ 幂级数展开，然后令 $\lambda = 1$。
+\end{problem}
+
+\begin{problem}{习题 4.38}{第 4 章\quad 课后习题}
+设 $\hat{A}$ 与 $\hat{B}$ 不对易，令 $\hat{C} = [\hat{A}, \hat{B}]$，设 $\hat{C}$ 与 $\hat{A}$ 和 $\hat{B}$ 都对易，即 $[\hat{A}, \hat{C}] = 0$，$[\hat{B}, \hat{C}] = 0$。证明：
+\[
+[\hat{A}, \hat{B}^n] = n\hat{C}\hat{B}^{n-1}, \qquad [\hat{A}, \mathrm{e}^{\lambda\hat{B}}] = \lambda\hat{C}\mathrm{e}^{\lambda\hat{B}} \qquad (\lambda\text{ 为参数}).
+\]
+特例：$[\hat{A}, \mathrm{e}^{\hat{B}}] = \hat{C}\mathrm{e}^{\hat{B}}$，$[\hat{A}, f(\hat{B})] = \hat{C}f'(\hat{B})$，$f(x)$ 是可以表示成 $x$ 正幂级数展开的函数。
+\end{problem}
+
+\begin{problem}{习题 4.39}{第 4 章\quad 课后习题}
+同上题，证明公式：
+\[
+\mathrm{e}^{\hat{A}+\hat{B}} = \mathrm{e}^{\hat{A}}\mathrm{e}^{\hat{B}}\mathrm{e}^{-\frac{1}{2}\hat{C}} = \mathrm{e}^{\hat{B}}\mathrm{e}^{\hat{A}}\mathrm{e}^{\frac{1}{2}\hat{C}},
+\]
+及更一般形式：
+\[
+\mathrm{e}^{\lambda(\hat{A}+\hat{B})} = \mathrm{e}^{\lambda\hat{A}}\mathrm{e}^{\lambda\hat{B}}\mathrm{e}^{-\frac{1}{2}\lambda^2\hat{C}} = \mathrm{e}^{\lambda\hat{B}}\mathrm{e}^{\lambda\hat{A}}\mathrm{e}^{\frac{1}{2}\lambda^2\hat{C}} \qquad (\lambda\text{ 为参数}).
+\]
+\end{problem}
+
+\begin{problem}{习题 4.40}{第 4 章\quad 课后习题}
+设 $U$ 为幺正算符，证明：
+\begin{enumerate}
+  \item $U$ 可以分解为 $U = A + \mathrm{i}B$，$A = \frac{1}{2}(U^+ + U)$，$B = \frac{\mathrm{i}}{2}(U^+ - U)$，$A^2 + B^2 = 1$，而且 $[A, B] = 0$；
+  \item 进一步证明 $U$ 可以表示为 $U = \exp(\mathrm{i}H)$，$H$ 为厄米算符。
+
+  提示：由于 $[A, B] = 0$，可以找它们的共同本征函数。
+\end{enumerate}
+\end{problem}

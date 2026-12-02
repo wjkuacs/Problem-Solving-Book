@@ -1,0 +1,379 @@
+\bookchapter{9}{自旋}
+
+\begin{problem}{练习 9.1.1}{第 9 章\quad 正文练习}
+证明：$\sigma_x\sigma_y\sigma_z = \mathrm{i}$。
+\end{problem}
+
+\begin{problem}{练习 9.1.2}{第 9 章\quad 正文练习}
+证明：
+\[
+(\vec{\sigma}\cdot\vec{A})(\vec{\sigma}\cdot\vec{B}) = \vec{A}\cdot\vec{B} + \mathrm{i}\vec{\sigma}\cdot(\vec{A}\times\vec{B}),
+\]
+其中 $\vec{A}$ 和 $\vec{B}$ 是与 $\vec{\sigma}$ 对易的任何两个矢量算符。
+\end{problem}
+
+\begin{problem}{练习 9.1.3}{第 9 章\quad 正文练习}
+证明：
+\begin{align*}
+(\vec{\sigma}\cdot\vec{p})^2 &= \vec{p}^2 \qquad (\vec{p}\text{ 为动量算符}), \\
+(\vec{\sigma}\cdot\vec{l})^2 &= \vec{l}^2 - \vec{\sigma}\cdot\vec{l} \qquad (\vec{l}\text{ 为轨道角动量算符}),
+\end{align*}
+并由此证明 $\vec{\sigma}\cdot\vec{l}$ 的本征值为 $l$ 和 $-(l+1)$，$l=0,1,2,\cdots$（取 $\hbar=1$）。
+\end{problem}
+
+\begin{problem}{练习 9.1.4}{第 9 章\quad 正文练习}
+设算符 $\vec{A}$ 与 $\vec{\sigma}$ 对易，证明：
+\[
+\vec{\sigma}(\vec{\sigma}\cdot\vec{A}) - \vec{A} = \vec{A} - (\vec{\sigma}\cdot\vec{A})\vec{\sigma} = \mathrm{i}\vec{A}\times\vec{\sigma}.
+\]
+\end{problem}
+
+\begin{problem}{练习 9.1.5}{第 9 章\quad 正文练习}
+令 $\sigma_{\pm} = \frac{1}{2}(\sigma_x \pm \mathrm{i}\sigma_y)$，证明：
+\[
+\sigma_{\pm}^2 = 0, \qquad [\sigma_+, \sigma_-] = \sigma_z, \qquad [\sigma_z, \sigma_{\pm}] = \pm\sigma_{\pm}\ (\text{即 }\sigma_z\sigma_{\pm} = \sigma_{\pm}(\sigma_z \pm 1)).
+\]
+\end{problem}
+
+\begin{problem}{练习 9.1.6}{第 9 章\quad 正文练习}
+证明：
+\[
+\mathrm{e}^{\mathrm{i}\vec{\sigma}\cdot\vec{A}} = \cos A + \mathrm{i}\vec{\sigma}\cdot\hat{\vec{A}}\sin A,
+\]
+其中 $A = |\vec{A}|$，$\hat{\vec{A}} = \vec{A}/A$ 表示 $\vec{A}$ 方向的单位矢量，$\vec{A}$ 是与 $\vec{\sigma}$ 对易的任何矢量。特别是 $\exp(\mathrm{i}\sigma_z\theta) = \cos\theta + \mathrm{i}\sigma_z\sin\theta$。
+
+提示：利用 $\sigma_x^2 = \sigma_y^2 = \sigma_z^2 = 1$。
+\end{problem}
+
+\begin{problem}{练习 9.1.7}{第 9 章\quad 正文练习}
+令 $\sigma_{\pm} = \frac{1}{2}(\sigma_x \pm \mathrm{i}\sigma_y)$，在 Pauli 表象中 $\sigma_+ = \begin{pmatrix} 0 & 1 \\ 0 & 0 \end{pmatrix}$，$\sigma_- = \begin{pmatrix} 0 & 0 \\ 1 & 0 \end{pmatrix}$。设 $\alpha = \begin{pmatrix} 1 \\ 0 \end{pmatrix}$，$\beta = \begin{pmatrix} 0 \\ 1 \end{pmatrix}$，证明：
+\begin{align*}
+\sigma_x\alpha &= \beta, & \sigma_x\beta &= \alpha, \\
+\sigma_y\alpha &= \mathrm{i}\beta, & \sigma_y\beta &= -\mathrm{i}\alpha, \\
+\sigma_+\alpha &= 0, & \sigma_+\beta &= \alpha, \\
+\sigma_-\alpha &= \beta, & \sigma_-\beta &= 0.
+\end{align*}
+\end{problem}
+
+\begin{problem}{练习 9.1.8}{第 9 章\quad 正文练习}
+令 $P_{\pm} = \frac{1}{2}(1 \pm \sigma_z)$。
+\begin{enumerate}
+  \item 证明：$P_+ + P_- = 1$，$P_+^2 = P_+$，$P_-^2 = P_-$，$P_+P_- = P_-P_+ = 0$；
+  \item 在 $\sigma_z$ 表象中，写出 $P_{\pm}$ 的矩阵表示式；
+  \item 证明：$P_+\begin{pmatrix} a \\ b \end{pmatrix} = a\begin{pmatrix} 1 \\ 0 \end{pmatrix}$，$P_-\begin{pmatrix} a \\ b \end{pmatrix} = b\begin{pmatrix} 0 \\ 1 \end{pmatrix}$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{练习 9.1.9}{第 9 章\quad 正文练习}
+设 $\vec{A}$、$\vec{B}$、$\vec{C}$ 是与 $\vec{\sigma}$ 对易的算符，证明：
+\begin{align*}
+\mathrm{Tr}(\vec{\sigma}\cdot\vec{A}) &= 0, \\
+\mathrm{Tr}[(\vec{\sigma}\cdot\vec{A})(\vec{\sigma}\cdot\vec{B})] &= 2\vec{A}\cdot\vec{B}, \\
+\mathrm{Tr}[(\vec{\sigma}\cdot\vec{A})(\vec{\sigma}\cdot\vec{B})(\vec{\sigma}\cdot\vec{C})] &= 2\mathrm{i}(\vec{A}\times\vec{B})\cdot\vec{C} = 2\mathrm{i}\vec{A}\cdot(\vec{B}\times\vec{C}).
+\end{align*}
+设 $\vec{A}$ 和 $\vec{B}$ 为常矢，则
+\begin{align*}
+\mathrm{Tr}\,\mathrm{e}^{\mathrm{i}\vec{\sigma}\cdot\vec{A}} &= 2\cos A \qquad (A = |\vec{A}|), \\
+\mathrm{Tr}(\mathrm{e}^{\mathrm{i}\vec{\sigma}\cdot\vec{A}}\mathrm{e}^{\mathrm{i}\vec{\sigma}\cdot\vec{B}}) &= 2\cos A\cos B - 2\frac{\vec{A}\cdot\vec{B}}{AB}\sin A\sin B.
+\end{align*}
+\end{problem}
+
+\begin{problem}{练习 9.1.10}{第 9 章\quad 正文练习}
+证明找不到一个表象，在其中：
+\begin{enumerate}[label=(\alph*)]
+  \item 三个 Pauli 矩阵均为实矩阵；或
+  \item 二个是纯虚矩阵，而另一个为实矩阵。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{练习 9.1.11}{第 9 章\quad 正文练习}
+证明 $\sigma_x, \sigma_y, \sigma_z$ 及 $I$（$2\times 2$ 单位矩阵）构成 $2\times 2$ 矩阵的完全集，即任何 $2\times 2$ 矩阵均可用它们的线性组合来表达。任何 $2\times 2$ 矩阵 $M$ 可表示成
+\[
+M = \frac{1}{2}\big[(\mathrm{Tr}\,M)I + \mathrm{Tr}(M\vec{\sigma})\cdot\vec{\sigma}\big].
+\]
+提示：利用 $\mathrm{Tr}\,I = 2$，$\mathrm{Tr}\,\vec{\sigma} = 0$。
+\end{problem}
+
+\begin{problem}{练习 9.1.12}{第 9 章\quad 正文练习}
+设 $A\vec{\sigma} = \vec{\sigma}A$，证明 $A$ 为 $0$ 或常数矩阵。
+\end{problem}
+
+\begin{problem}{练习 9.1.13}{第 9 章\quad 正文练习}
+设 $A\vec{\sigma} = -\vec{\sigma}A$，证明 $A = 0$。
+\end{problem}
+
+\begin{problem}{练习 9.2.1}{第 9 章\quad 正文练习}
+证明：
+\[
+\vec{\sigma}\cdot\vec{l} = \sigma_z l_z + \sigma_+ l_- + \sigma_- l_+,
+\]
+其中 $l_{\pm} = l_x \pm \mathrm{i}l_y$，$\sigma_{\pm} = \frac{1}{2}(\sigma_x \pm \mathrm{i}\sigma_y)$。
+\end{problem}
+
+\begin{problem}{练习 9.2.2}{第 9 章\quad 正文练习}
+证明：$\sum_{m=-l}^{l}\bra{lm}Q_{zz}\ket{lm} = 0$（其中 $Q_{zz} = 3z^2 - r^2$）。
+
+提示：$\sum_{m=-l}^{l} m^2 = \frac{1}{3}l(l+1)(2l+1)$。
+\end{problem}
+
+\begin{problem}{练习 9.4.1}{第 9 章\quad 正文练习}
+证明：
+\[
+(\vec{\sigma}_1\cdot\vec{\sigma}_2)^2 = 3 - 2(\vec{\sigma}_1\cdot\vec{\sigma}_2),
+\]
+并利用此结果，求 $(\vec{\sigma}_1\cdot\vec{\sigma}_2)$ 的两个本征值。
+\end{problem}
+
+\begin{problem}{练习 9.4.2}{第 9 章\quad 正文练习}
+利用 $\vec{S}^2 = \frac{\hbar^2}{2}(3 + \vec{\sigma}_1\cdot\vec{\sigma}_2)$，求 $(\vec{\sigma}_1\cdot\vec{\sigma}_2)$ 本征值，与上题比较，并证明：
+\[
+\vec{\sigma}_1\cdot\vec{\sigma}_2\chi_{1M_S} = \chi_{1M_S}, \qquad \vec{\sigma}_1\cdot\vec{\sigma}_2\chi_{00} = -3\chi_{00}.
+\]
+\end{problem}
+
+\begin{problem}{练习 9.4.3}{第 9 章\quad 正文练习}
+令 $P_{12} = \frac{1}{2}(1 + \vec{\sigma}_1\cdot\vec{\sigma}_2)$，证明：
+\[
+P_{12}\chi_{1M_S} = \chi_{1M_S}, \qquad P_{12}\chi_{00} = -\chi_{00}.
+\]
+$P_{12}$ 有何物理意义？再证明（取 $\hbar = 1$）：$P_{12}^2 = 1$，$P_{12} = \vec{S}^2 - 1$。
+\end{problem}
+
+\begin{problem}{练习 9.4.4}{第 9 章\quad 正文练习}
+令
+\[
+P_3 = \frac{1}{4}(3 + \vec{\sigma}_1\cdot\vec{\sigma}_2) = \frac{1}{2}(1 + P_{12}), \qquad P_1 = \frac{1}{4}(1 - \vec{\sigma}_1\cdot\vec{\sigma}_2) = \frac{1}{2}(1 - P_{12}).
+\]
+证明：
+\begin{align*}
+P_3\chi_{1M_S} &= \chi_{1M_S}, & P_3\chi_{00} &= 0, \\
+P_1\chi_{1M_S} &= 0, & P_1\chi_{00} &= \chi_{00},
+\end{align*}
+并证明 $P_3^2 = P_3$，$P_1^2 = P_1$，$P_3P_1 = 0$（$P_3$ 与 $P_1$ 分别为三重态和单态的投影算符）。
+\end{problem}
+
+\begin{problem}{练习 9.4.5}{第 9 章\quad 正文练习}
+令（取 $\hbar = 1$）
+\[
+S_{12} = \frac{3(\vec{\sigma}_1\cdot\vec{r})(\vec{\sigma}_2\cdot\vec{r})}{r^2} - (\vec{\sigma}_1\cdot\vec{\sigma}_2), \qquad \vec{r} = \vec{r}_1 - \vec{r}_2.
+\]
+\begin{enumerate}
+  \item 求证：$S_{12} = 6(\vec{S}\cdot\vec{r})^2/r^2 - 2\vec{S}^2$，$S_{12}^2 = 6 + 2\vec{\sigma}_1\cdot\vec{\sigma}_2 - 2S_{12} = 4\vec{S}^2 - 2S_{12}$（因此，$S_{12}$ 的任何次幂均可表示为 $S_{12}$ 与 $\vec{\sigma}_1\cdot\vec{\sigma}_2$ 的线性组合）；
+  \item 求证：$[S_{12}, \vec{S}^2] = 0$，$[S_{12}, \vec{J}] = 0$（这里 $\vec{S} = \vec{s}_1+\vec{s}_2$，$\vec{J} = \vec{l}+\vec{S}$，$\vec{l} = \vec{r}\times\vec{p}$，$\vec{r}=\vec{r}_1-\vec{r}_2$，$\vec{p}=\vec{p}_1+\vec{p}_2$）；
+  \item 求 $S_{12}$ 的本征值；
+  \item 证明对空间各方向求平均后，$S_{12}$ 的平均值为 $0$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{练习 9.4.6}{第 9 章\quad 正文练习}
+自旋为 $\hbar/2$ 的二粒子组成的体系，处于自旋单态 $\chi_{00}$。设 $\vec{a}$ 与 $\vec{b}$ 是空间任意两个方向。粒子 $1$ 的自旋沿 $\vec{a}$ 方向的分量 $\vec{\sigma}_1\cdot\vec{a}$ 与粒子 $2$ 的自旋沿 $\vec{b}$ 方向的分量 $\vec{\sigma}_2\cdot\vec{b}$ 有确切的关联。证明：
+\[
+\bra{\chi_{00}}(\vec{\sigma}_1\cdot\vec{a})(\vec{\sigma}_2\cdot\vec{b})\ket{\chi_{00}} = -(\vec{a}\cdot\vec{b}).
+\]
+提示：利用 $P_{12}\chi_{00} = -\chi_{00}$，可得 $\bra{\chi_{00}}(\vec{\sigma}_1+\vec{\sigma}_2)\ket{\chi_{00}} = 0$。
+\end{problem}
+
+\begin{problem}{习题 9.1}{第 9 章\quad 课后习题}
+在 $\sigma_z$ 表象中，求 $\sigma_x$ 的本征态。
+\end{problem}
+
+\begin{problem}{习题 9.2}{第 9 章\quad 课后习题}
+在 $\sigma_z$ 表象中，求 $\vec{\sigma}\cdot\vec{n}$ 的本征态，$\vec{n}(\sin\theta\cos\varphi, \sin\theta\sin\varphi, \cos\theta)$ 是 $(\theta,\varphi)$ 方向的单位矢量。
+\end{problem}
+
+\begin{problem}{习题 9.3}{第 9 章\quad 课后习题}
+在自旋态 $\chi_{1/2}(s_z) = \begin{pmatrix} 1 \\ 0 \end{pmatrix}$ 下，求 $\overline{\Delta s_x^2}$ 与 $\overline{\Delta s_y^2}$。
+\end{problem}
+
+\begin{problem}{习题 9.4}{第 9 章\quad 课后习题}
+具有两个电子的原子处于自旋单态（$S=0$），证明自旋-轨道耦合作用 $\xi(r)\vec{s}\cdot\vec{l}$ 对能量无贡献。
+\end{problem}
+
+\begin{problem}{习题 9.5}{第 9 章\quad 课后习题}
+设两个自旋为 $1/2$ 的粒子的相互作用为
+\[
+V(r) = V_c(r) + V_T(r) S_{12},
+\]
+第一项为中心力，第二项为张量力。证明：
+\begin{enumerate}[label=(\alph*)]
+  \item 宇称 $\pi$、总自旋 $\vec{S}^2$、总角动量 $\vec{J}^2$ 及 $J_z$ 均为守恒量，但 $\vec{L}^2$ 与 $\vec{S}$ 不是守恒量；
+  \item 在自旋单态下，张量力为零。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 9.6}{第 9 章\quad 课后习题}
+自旋为 $s$ 的两个粒子，对称的与反对称的自旋波函数各有几个？$s=1/2$ 与 $s=3/2$ 情况下，对称与反对称自旋态各有几个？
+\end{problem}
+
+\begin{problem}{习题 9.7}{第 9 章\quad 课后习题}
+\begin{enumerate}
+  \item 设电子处于自旋态 $\chi_{1/2}\ (\sigma_z=1)$，求 $\sigma_n = \vec{\sigma}\cdot\vec{n}$ 的可能测值及相应的概率，$\vec{n} = (n_x, n_y, n_z)$ 是单位矢量；
+  \item 对于 $\sigma_n = +1$ 的自旋态，求 $\vec{\sigma}$ 各分量的可能测值及相应的概率，以及 $\vec{\sigma}$ 的平均值。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 9.8}{第 9 章\quad 课后习题}
+满足 $U^+U = UU^+ = 1$，$\det U = 1$ 的 $n$ 维矩阵称为 $\mathrm{SU}_n$ 矩阵。求 $\mathrm{SU}_2$ 的一般形式。
+\end{problem}
+
+\begin{problem}{习题 9.9}{第 9 章\quad 课后习题}
+讨论下列算符是否存在。如存在，将它表示成 $\sigma_x, \sigma_y, \sigma_z$ 和 $1$ 的线性叠加：
+\begin{enumerate}
+  \item $(1+\sigma_x)^{1/2}$；
+  \item $(1+\sigma_x+\mathrm{i}\sigma_y)^{1/2}$；
+  \item $(1+\sigma_x)^{-1}$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 9.10}{第 9 章\quad 课后习题}
+化简 $\exp(\mathrm{i}\lambda\sigma_z)\sigma_\alpha\exp(-\mathrm{i}\lambda\sigma_z)$，$\alpha=x,y$，$\lambda$ 为常数。
+\end{problem}
+
+\begin{problem}{习题 9.11}{第 9 章\quad 课后习题}
+设 $f(\sigma_z)$ 是可以展开成 $\sigma_z$ 幂级数的任意函数。证明：
+\[
+f(\sigma_z)\sigma_{\pm} = \sigma_{\pm} f(\sigma_z \pm 2).
+\]
+特例：$\exp(\xi\sigma_z)\sigma_{\pm} = \sigma_{\pm}\exp(\xi\sigma_z)\exp(\pm 2\xi)$（$\xi$ 为常数）。
+
+提示：$\sigma_z\sigma_{\pm} = \sigma_{\pm}(\sigma_z \pm 2)$。
+\end{problem}
+
+\begin{problem}{习题 9.12}{第 9 章\quad 课后习题}
+设 $\lambda$ 为常数，$\vec{n}$ 为任意方向的单位矢量，证明：
+\[
+\exp(\mathrm{i}\lambda\sigma_n)\vec{\sigma}\exp(-\mathrm{i}\lambda\sigma_n) = \sigma_n\vec{n} + (\vec{n}\times\vec{\sigma})\times\vec{n}\cos 2\lambda + (\vec{n}\times\vec{\sigma})\sin 2\lambda,
+\]
+式中 $\sigma_n = \vec{\sigma}\cdot\vec{n}$。
+\end{problem}
+
+\begin{problem}{习题 9.13}{第 9 章\quad 课后习题}
+自旋为 $\hbar/2$、内禀磁矩为 $\mu_0$ 的粒子，在空间分布均匀但随时间改变的磁场 $\vec{B}(t)$ 中运动，证明粒子的波函数可以表示成空间函数与自旋函数之积，写出它们满足的波动方程。
+
+提示：$H = H_0 - \mu_0\vec{\sigma}\cdot\vec{B}$，$H_0 = \frac{1}{2\mu}\left(\vec{P} - \frac{q}{c}\vec{A}\right)^2 + q\phi$。
+\end{problem}
+
+\begin{problem}{习题 9.14}{第 9 章\quad 课后习题}
+同上题，设 $\vec{B}$ 沿 $z$ 轴方向，在 $t=0$ 时，自旋波函数为
+\[
+\begin{pmatrix} a(0) \\ b(0) \end{pmatrix} = \begin{pmatrix} \mathrm{e}^{-\mathrm{i}\alpha}\cos\delta \\ \mathrm{e}^{\mathrm{i}\alpha}\sin\delta \end{pmatrix}.
+\]
+求 $\begin{pmatrix} a(t) \\ b(t) \end{pmatrix}$，它是自旋沿什么方向分量的本征态？在这个态下求自旋的三个分量的平均值 $\bar{s}_x, \bar{s}_y, \bar{s}_z$。
+\end{problem}
+
+\begin{problem}{习题 9.15}{第 9 章\quad 课后习题}
+与上两题类似，设磁场大小不变，但磁场在 $xy$ 平面中以下列规律变化：
+\[
+B_x = B\cos\omega t, \qquad B_y = B\sin\omega t, \qquad B_z = 0.
+\]
+求粒子的自旋波函数。
+\end{problem}
+
+\begin{problem}{习题 9.16}{第 9 章\quad 课后习题}
+设自旋为 $1/2$ 的粒子在磁场 $\vec{B}(t)$ 中运动，求证在 Heisenberg 表象中自旋随时间的变化为
+\[
+\frac{\dd}{\dd t}\vec{s}(t) = \frac{g_s e}{2mc}\vec{s}\times\vec{B},
+\]
+式中 $m$ 为粒子质量，$e$ 为电荷，$g_s$ 为自旋 $g$ 因子（对于电子 $g_s = -2$）。设 $\vec{B} = B_0\vec{k}$ 是沿 $z$ 轴方向的常磁场，求解 $\vec{s}(t)$。
+\end{problem}
+
+\begin{problem}{习题 9.17}{第 9 章\quad 课后习题}
+有一个定域电子（作为近似模型，不考虑轨道运动），受到沿 $x$ 轴方向的均匀磁场 $B$ 的作用，Hamilton 量表示为
+\[
+H = \frac{eB}{\mu c}s_x = \frac{e\hbar B}{2\mu c}\sigma_x.
+\]
+设 $t=0$ 时，电子自旋“向上”（即 $s_z = \hbar/2$），求 $t > 0$ 时 $\vec{s}$ 的平均值。
+\end{problem}
+
+\begin{problem}{习题 9.18}{第 9 章\quad 课后习题}
+设有一个自旋为 $\hbar/2$ 的粒子，磁矩 $\vec{\mu} = \mu_0\vec{\sigma}$，置于均匀磁场 $\vec{B}$ 中，$\vec{B}$ 方向为 $\vec{n}(n_x, n_y, n_z)$。设 $t=0$ 时粒子沿正 $z$ 轴方向极化（$\sigma_z = 1$，即 $\langle\vec{\sigma}\rangle_{t=0} = \vec{e}_z$），求 $t > 0$ 时粒子的极化矢量 $\langle\vec{\sigma}\rangle_t$。
+\end{problem}
+
+\begin{problem}{习题 9.19}{第 9 章\quad 课后习题}
+自旋为 $\hbar/2$ 的粒子，磁矩 $\vec{\mu} = \mu_0\vec{\sigma}$，处于沿 $z$ 轴方向的均匀磁场 $\vec{B}_0$ 中，设 $t \geqslant 0$ 时，再加上一个旋转磁场 $\vec{B}_1(t)$，方向垂直于 $z$ 轴，$\vec{B}_1(t) = B_1\cos(2\omega_0 t)\vec{e}_x - B_1\sin(2\omega_0 t)\vec{e}_y$（$\omega_0 = \mu_0 B_0/\hbar$）。设初始时（$t=0$）体系处于 $s_x = \hbar/2$ 的本征态 $\chi_{1/2}$，求 $t > 0$ 时体系的自旋波函数以及自旋反向所需的时间。
+\end{problem}
+
+\begin{problem}{习题 9.20}{第 9 章\quad 课后习题}
+自旋为 $1/2$ 的粒子，极化矢量 $\vec{P}$ 定义为 $\vec{P} = \langle\vec{\sigma}\rangle$。
+\begin{enumerate}
+  \item 设 $t=0$ 时，自旋态为 $\chi(0) = \begin{pmatrix} \cos\delta\exp(-\mathrm{i}\alpha) \\ \sin\delta\exp(\mathrm{i}\alpha) \end{pmatrix}$，$\delta, \alpha$ 为非负实数，$\delta \leqslant \pi/2$，$\alpha \leqslant \pi$，求 $\vec{P}$ 的空间方位角 $(\theta_0, \varphi_0)$；
+  \item 设粒子受到 $z$ 方向均匀磁场 $B(t)$ 作用，$H = -\mu_0\sigma_z B(t)$，求 $\vec{P}$ 随时间变化的规律。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 9.21}{第 9 章\quad 课后习题}
+自旋为 $1/2$ 的粒子，$(\vec{l}^2, \vec{j}^2, j_z)$ 的共同本征函数记为 $\phi_{ljm_j}$。在 $l$ 取确定值的态空间中定义
+\[
+\Lambda_l^+ = \frac{l+1+\vec{\sigma}\cdot\vec{l}}{2l+1}, \qquad \Lambda_l^- = \frac{l-\vec{\sigma}\cdot\vec{l}}{2l+1}.
+\]
+证明：
+\begin{enumerate}
+  \item $\Lambda_l^+ + \Lambda_l^- = 1$；
+  \item $(\Lambda_l^+)^2 = \Lambda_l^+$，$(\Lambda_l^-)^2 = \Lambda_l^-$，$\Lambda_l^+\Lambda_l^- = \Lambda_l^-\Lambda_l^+ = 0$；
+  \item $\Lambda_l^+\phi_{l,l+1/2,m_j} = \phi_{l,l+1/2,m_j}$，$\Lambda_l^+\phi_{l,l-1/2,m_j} = 0$；$\Lambda_l^-\phi_{l,l-1/2,m_j} = \phi_{l,l-1/2,m_j}$，$\Lambda_l^-\phi_{l,l+1/2,m_j} = 0$。
+\end{enumerate}
+说明 $\Lambda_l^{\pm}$ 的物理意义。
+\end{problem}
+
+\begin{problem}{习题 9.22}{第 9 章\quad 课后习题}
+给定 $j, m_j$ 后，$(\vec{l}^2, \vec{j}^2, j_z)$ 的共同本征函数 $\phi_{ljm_j}$ 有两种，相应于 $l = j \pm 1/2$，在 $(\theta, \varphi, s_z)$ 表象中可表示成
+\begin{align*}
+\phi_{jm_j}^A &= \frac{1}{\sqrt{2l+1}}\begin{pmatrix} \sqrt{l+m+1}\,Y_l^m \\ \sqrt{l-m}\,Y_l^{m+1} \end{pmatrix} \qquad (l = j-1/2,\ m_j = m+1/2), \\
+\phi_{jm_j}^B &= \frac{1}{\sqrt{2l'+1}}\begin{pmatrix} -\sqrt{l'-m}\,Y_{l'}^m \\ \sqrt{l'+m+1}\,Y_{l'}^{m+1} \end{pmatrix} \qquad (l' = j+1/2,\ l' \neq 0,\ m_j = m+1/2),
+\end{align*}
+分别相应于两种不同宇称。定义 $\sigma_r = \vec{\sigma}\cdot\vec{r}/r$，证明取适当相角后，
+\[
+\sigma_r\phi_{jm_j}^A = -\phi_{jm_j}^B, \qquad \sigma_r\phi_{jm_j}^B = -\phi_{jm_j}^A.
+\]
+提示：$\sigma_r$ 为奇宇称算符（赝标量），$[\vec{\sigma}, \sigma_r] = 2\mathrm{i}\frac{1}{r}\vec{r}\times\vec{\sigma}$，$[\vec{l}, \sigma_r] = -\mathrm{i}\frac{1}{r}\vec{r}\times\vec{\sigma}$，$[\vec{j}, \sigma_r] = 0$。
+\end{problem}
+
+\begin{problem}{习题 9.23}{第 9 章\quad 课后习题}
+自旋为 $1/2$ 的粒子，处于 $(\vec{l}^2, \vec{j}^2, j_z)$ 的共同本征态下，证明：
+\[
+\langle\vec{\sigma}\rangle = \langle\vec{j}\rangle\left[\frac{j(j+1)-l(l+1)+3/4}{j(j+1)}\right] \qquad (\text{取 }\hbar = 1).
+\]
+提示：$\phi_{ljm_j}$ 也是 $\vec{\sigma}\cdot\vec{l}$ 的本征态，并利用 $(\vec{\sigma}\cdot\vec{l})\vec{\sigma} + \vec{\sigma}(\vec{\sigma}\cdot\vec{l}) = 2\vec{l}$，$(\vec{\sigma}\cdot\vec{l})^2 + (\vec{\sigma}\cdot\vec{l}) - \vec{l}^2 = 0$。
+\end{problem}
+
+\begin{problem}{习题 9.24}{第 9 章\quad 课后习题}
+电子的磁矩算符可表为 $\vec{\mu} = \vec{\mu}_l + \vec{\mu}_s = -\frac{e}{2m_e c}(\vec{l} + 2\vec{s})$。电子磁矩的实验观测值 $\mu$ 定义为
+\[
+\mu = \bra{ljm_j}\mu_z\ket{ljm_j}\big|_{m_j=j} = \bra{ljj}\mu_z\ket{ljj}.
+\]
+求 $\mu$。
+\end{problem}
+
+\begin{problem}{习题 9.25}{第 9 章\quad 课后习题}
+证明 $[S_{12}, \vec{S}^2] = 0$，$[S_{12}, \vec{J}] = 0$，其中 $\vec{J} = \vec{S}+\vec{l}$，$\vec{l}$ 为体系的轨道角动量，在质心坐标系中 $\vec{l} = \vec{r}\times\vec{p} = -\mathrm{i}\hbar\vec{r}\times\nabla$，$\vec{r} = \vec{r}_1-\vec{r}_2$，$S_{12}$ 定义见 9.4.1 节练习 5。
+\end{problem}
+
+\begin{problem}{习题 9.26}{第 9 章\quad 课后习题}
+由两个非全同粒子（自旋都是 $1/2$）组成的体系，已知粒子 $1$ 处于 $s_{1z} = 1/2$ 的本征态，粒子 $2$ 处于 $s_{2z} = 1/2$ 的本征态，求体系总自旋 $\vec{S}^2$ 的可能测值及相应的概率。
+\end{problem}
+
+\begin{problem}{习题 9.27}{第 9 章\quad 课后习题}
+自旋为 $\frac{1}{2}$ 的两个定域的非全同粒子的相互作用能为（$\hbar = 1$）$H = A\vec{s}_1\cdot\vec{s}_2$（不考虑轨道运动）。设 $t=0$ 时，粒子 $1$ 自旋“向上”（$s_{1z} = 1/2$），粒子 $2$ 自旋“向下”（$s_{2z} = -1/2$）。求任意时刻 $t > 0$ 时：
+\begin{enumerate}
+  \item 粒子 $1$ 自旋“向上”的概率；
+  \item 粒子 $1$ 和 $2$ 自旋均向上的概率；
+  \item 总自旋 $S=1$ 和 $0$ 的概率；
+  \item $\vec{s}_1$ 和 $\vec{s}_2$ 的平均值。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 9.28}{第 9 章\quad 课后习题}
+两个自旋为 $1/2$ 粒子组成的体系，置于均匀外磁场中，取磁场方向为 $z$ 轴方向，则体系 Hamilton 量可表示成（忽略轨道运动）$H = a\sigma_{1z} + b\sigma_{2z} + c\vec{\sigma}_1\cdot\vec{\sigma}_2$，$a, b, c$ 为常数，$H$ 中第一、二项表示粒子内禀磁矩与外磁场的相互作用，第三项表示两个粒子之间自旋-自旋相互作用。求 $H$ 的本征值。
+\end{problem}
+
+\begin{problem}{习题 9.29}{第 9 章\quad 课后习题}
+自旋为 $1/2$ 的三个非全同粒子组成的体系，Hamilton 量为 $H = A\vec{s}_1\cdot\vec{s}_2 + B(\vec{s}_1+\vec{s}_2)\cdot\vec{s}_3$（$A, B$ 为实常数），试找出体系的守恒量，求能量本征值及能级简并度（取 $\hbar = 1$）。
+\end{problem}
+
+\begin{problem}{习题 9.30}{第 9 章\quad 课后习题}
+同上题，但 $A = B$，即 $H = A(\vec{s}_1\cdot\vec{s}_2 + \vec{s}_2\cdot\vec{s}_3 + \vec{s}_3\cdot\vec{s}_1)$（$A$ 为实常数）。
+\begin{enumerate}
+  \item 求体系的能级和简并度；
+  \item 找一组定恒量完全集，求出其共同本征态。
+\end{enumerate}
+\end{problem}

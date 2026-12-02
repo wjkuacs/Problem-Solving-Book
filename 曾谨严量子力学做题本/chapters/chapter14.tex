@@ -1,0 +1,142 @@
+\bookchapter{14}{其他近似方法}
+
+\begin{problem}{练习 14.1.1}{第 14 章\quad 正文练习}
+设体系的 Hamilton 量为 $H$，$\phi$ 为基态的试探波函数（已归一化）。令 $K_n = \bra{\phi}H^n\ket{\phi}\ (n=1,2,\cdots)$，$E_0$ 为体系的基态能量，证明：
+\[
+K_1 - \sqrt{K_2 - K_1^2} \leqslant E_0 \leqslant K_1.
+\]
+\end{problem}
+
+\begin{problem}{例 14.1.1}{第 14 章\quad 正文例题}
+设荷电多粒子体系处于定态，证明体系的动能平均值 $\overline{T}$ 和 Coulomb 相互作用的平均值 $\overline{V}$ 满足下列关系（位力定理）：
+\[
+2\overline{T} + \overline{V} = 0.
+\]
+\end{problem}
+
+\begin{problem}{例 14.1.2}{第 14 章\quad 正文例题}
+对于类氦离子（核电荷 $+Ze$，两个电子），取基态试探波函数为
+\[
+\Phi(\vec{r}_1,\vec{r}_2,\lambda) = \frac{\lambda^3}{\pi}\exp[-\lambda(r_1+r_2)],
+\]
+其中 $\lambda = Z - \sigma$ 为变分参数（$\sigma$ 刻画屏蔽效应）。试用变分法求最优的 $\lambda$、基态能量以及电离能。
+\end{problem}
+
+\begin{problem}{练习 14.1.2}{第 14 章\quad 正文练习}
+证明在 Hartree 方法中，体系的总能量为
+\[
+H = \sum_{i}\varepsilon_i - \frac{1}{2}\sum_{i\neq j}\iint \dd^3 x_i\,\dd^3 x_j\,\frac{|\phi_{k_i}(\vec{r}_i)|^2|\phi_{k_j}(\vec{r}_j)|^2}{r_{ij}} \neq \sum_{i}\varepsilon_i,
+\]
+并说明上式的物理意义。
+\end{problem}
+
+\begin{problem}{练习 14.2.1}{第 14 章\quad 正文练习}
+由两个全同原子核组成的分子，如原子核自旋为 $s$，则转动光谱中的明线与暗线的强度比为 $(s+1)/s$，试证明之。
+\end{problem}
+
+\begin{problem}{练习 14.2.2}{第 14 章\quad 正文练习}
+比较 $\mathrm{H}_2$、$\mathrm{D}_2$、$\mathrm{O}_2$ 及 $\mathrm{HD}$ 诸分子的转动光谱线的强度变化规律（$\mathrm{D}$ 原子核自旋为 $\hbar$，$\mathrm{O}$ 原子核自旋为零）。
+\end{problem}
+
+\begin{problem}{练习 14.2.3}{第 14 章\quad 正文练习}
+设原子核 ${}_4^8\mathrm{Be}$ 可以看成两个 $\alpha$ 粒子组成（$\alpha$ 粒子自旋为零），相对运动的轨道角动量量子数用 $L$ 表示。证明 $L$ 必为偶数。
+\end{problem}
+
+\begin{problem}{习题 14.1}{第 14 章\quad 课后习题}
+试用变分法求一维谐振子的基态波函数和能量。
+
+提示：建议试探波函数取为 $\exp(-\lambda x^2)$，$\lambda$ 是待定参数。
+\end{problem}
+
+\begin{problem}{习题 14.2}{第 14 章\quad 课后习题}
+一维谐振子，取自然单位（$\hbar=m=\omega=1$），Hamilton 量可表示成 $H = -\frac{1}{2}\frac{\dd^2}{\dd x^2} + \frac{1}{2}x^2$。取基态试探波函数为
+\[
+\psi = \begin{cases} N\left(1 - \frac{|x|}{a}\right), & |x| < a, \\ 0, & |x| > a, \end{cases}
+\]
+$a$ 为变分参数，$N$ 为归一化常数。求基态能量，并与精确解比较。
+\end{problem}
+
+\begin{problem}{习题 14.3}{第 14 章\quad 课后习题}
+一维非简谐振子，$H = -\frac{\hbar^2}{2m}\frac{\dd^2}{\dd x^2} + \lambda x^4$。假设处于基态，试用简谐振子的波函数
+\[
+\psi_0(x) = \frac{\sqrt{\alpha}}{\pi^{1/4}}\exp\left(-\frac{1}{2}\alpha^2 x^2\right)
+\]
+为试探波函数，$\alpha$ 为变分参数，求基态能量。
+\end{problem}
+
+\begin{problem}{习题 14.4}{第 14 章\quad 课后习题}
+设 $\phi$ 为基态的试探波函数，$\psi_0$ 是真实的基态波函数，两者均已归一化。令 $\epsilon = 1 - |\braket{\psi_0}{\phi}|^2$ 表示 $\phi$ 偏离 $\psi_0$ 的程度。令 $E = \bra{\phi}H\ket{\phi}$，证明 $E - E_0 \geqslant (E_1 - E_0)\epsilon$，其中 $E_1$ 和 $E_0$ 分别是体系真实的第一激发态和基态能量。
+\end{problem}
+
+\begin{problem}{习题 14.5}{第 14 章\quad 课后习题}
+设试探波函数 $\varphi$ 与本征函数 $\Psi_E$ 差一个小量，即 $\varphi = \Psi_E + \epsilon f\ (\epsilon \ll 1)$，$\Psi_E$ 及 $f$ 已归一化。证明 $\overline{H} = (\varphi, H\varphi)$ 与本征值 $E$ 之差为 $O(\epsilon^2)$。
+\end{problem}
+
+\begin{problem}{习题 14.6}{第 14 章\quad 课后习题}
+设不加微扰前体系的 Hamilton 量 $H_0$ 的基态能量和波函数分别记为 $E_0$ 和 $\psi_0$（已归一化）。设体系受到微扰 $H'$，$H = H_0 + H'$。取试探波函数为 $\psi(\lambda) = N(1 + \lambda H')\psi_0$，$\lambda$ 为变分参数，$N$ 为归一化常数。试用变分法求 $H$ 基态能量的上限，计算时保留二级小量。
+\end{problem}
+
+\begin{problem}{习题 14.7}{第 14 章\quad 课后习题}
+设 Hamilton 量 $H$ 的最低的 $(n-1)$ 个本征函数已知，写出变分法的试探波函数的形式，用以求出第 $n$ 条能级的上界。
+\end{problem}
+
+\begin{problem}{习题 14.8}{第 14 章\quad 课后习题}
+设氢原子的基态试探波函数取为
+\[
+\psi(\lambda, r) = N\exp[-\lambda(r/a)^2], \qquad a = \frac{\hbar^2}{\mu e^2},
+\]
+$N$ 为归一化常数，$\lambda$ 为变分参数。求基态能量，并与精确解比较。
+\end{problem}
+
+\begin{problem}{习题 14.9}{第 14 章\quad 课后习题}
+处于基态的氢原子，受到沿 $z$ 轴方向的均匀电场 $\mathcal{E}$ 的作用，试用变分法计算其极化率。试探波函数取为 $(1 + \lambda z)\psi_{100}$，$\lambda$ 为变分参数。设电场 $\mathcal{E}$ 较弱，计算时略去 $\mathcal{E}$ 的高次项。
+\end{problem}
+
+\begin{problem}{习题 14.10}{第 14 章\quad 课后习题}
+粒子在一维势场 $V(x)$ 中运动，$V(x) < 0$。当 $x \to \pm\infty$ 时，$V(x) \to 0$。用变分法证明，至少存在一个束缚态（$E < 0$）。
+
+提示：建议取试探波函数为 $\psi(\lambda, x) = \frac{\sqrt{\lambda}}{\pi^{1/4}}\exp(-\lambda^2 x^2/2)$（已归一化），$\lambda > 0$。
+\end{problem}
+
+\begin{problem}{习题 14.11}{第 14 章\quad 课后习题}
+粒子在无限深方势阱（$-a < x < +a$）中运动，试选用多项式形式波函数为试探波函数，求基态能量，并和精确解比较。
+
+提示：基态为偶宇称，可先尝试 $\psi(x) = c_0 + c_2(x/a)^2$，再尝试含变分参数 $\lambda$ 的 $\psi(\lambda, x) = N\left[1 + \lambda\left(\frac{x}{a}\right)^2 - (1+\lambda)\left(\frac{x}{a}\right)^4\right]$（已满足边条件 $\psi(\pm a)=0$）。
+\end{problem}
+
+\begin{problem}{习题 14.12}{第 14 章\quad 课后习题}
+同上题，求第一激发态的能量，并与精确解比较。
+
+提示：第一激发态宇称为奇，可取 $\psi(x) = N\left[\left(\frac{x}{a}\right) + \lambda\left(\frac{x}{a}\right)^3 - (1+\lambda)\left(\frac{x}{a}\right)^5\right]$。
+\end{problem}
+
+\begin{problem}{习题 14.13}{第 14 章\quad 课后习题}
+转动惯量为 $I$、具有电偶极矩 $D$ 的空间转子，自由转动时，Hamilton 量表示为 $H_0 = \vec{L}^2/2I$。设转子置于均匀电场（沿 $z$ 轴方向）中，则受到作用 $H' = -D\mathcal{E}\cos\theta$，$\theta$ 是电偶极矩 $\vec{D}$ 与电场方向的夹角。
+\begin{enumerate}
+  \item 写出 $H_0$ 的本征值与本征函数；
+  \item 视 $H'$ 为微扰，求基态能级（到二级微扰修正）；
+  \item 取试探波函数为 $\psi = N(1 + \lambda H')\psi_0$，$\psi_0$ 为 $H_0$ 基态波函数，$\lambda$ 为变分参数。求基态能量，并与微扰论计算结果比较。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 14.14}{第 14 章\quad 课后习题}
+质量为 $\mu$ 的粒子在具有空间反射不变性的势场 $V(x) = F|x|\ (F > 0)$ 中运动。分别取下列类型试探波函数求基态能量：
+\begin{enumerate}
+  \item $\psi = \sqrt{\lambda}\exp(-\lambda|x|)$；
+  \item $\psi = N\exp(-\alpha^2 x^2/2)$；
+  \item $\psi = \begin{cases} N\left(1 - \frac{|x|}{a}\right), & |x| < a, \\ 0, & |x| > a, \end{cases}$ $N$ 为归一化常数，$a$ 为变分参数。
+\end{enumerate}
+并与精确解比较，给予物理上说明。
+\end{problem}
+
+\begin{problem}{习题 14.15}{第 14 章\quad 课后习题}
+设在氘核中，质子与中子的作用表示成 $V(r) = -A\exp(-r/a)$（$A = 32.7\,\mathrm{MeV}$，$a = 2.16\times 10^{-13}\,\mathrm{cm}$）。氘核内部的中子与质子的相对运动波函数试取为 $R(r) = N\exp(-\lambda r/2a)$，$\lambda$ 为变分参数，$N = \sqrt{\lambda^3/2a^3}$ 为归一化常数。用变分法计算氘核的基态能量。
+\end{problem}
+
+\begin{problem}{习题 14.16}{第 14 章\quad 课后习题}
+设氘核中质子与中子的作用为 Yukawa 势 $V(r) = -V_0\exp\left(-\frac{r}{a}\right)\Big/\left(\frac{r}{a}\right)\ (V_0, a > 0)$。取试探波函数 $\psi \sim \exp(-\lambda r/2a)$，求基态能量。
+\end{problem}
+
+\begin{problem}{习题 14.17}{第 14 章\quad 课后习题}
+氢原子置于均匀外电场 $\mathcal{E}$（沿 $z$ 轴方向）中，外场作用 $H' = e\mathcal{E}z$。取试探波函数为 $\psi = N(1 + \lambda H')\psi_0$，$\psi_0$ 是无外电场时的基态波函数（即 $\psi_{100}$），求基态能量和电极化率，和微扰论计算结果比较。
+\end{problem}

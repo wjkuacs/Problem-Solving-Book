@@ -1,0 +1,235 @@
+\bookchapter{5}{力学量随时间的演化与对称性}
+
+\begin{problem}{例 5.5.2}{第 5 章\quad 正文例题}
+设有自旋为零的两个粒子，所处状态可以用两个波包 $\varphi_1(x)$ 与 $\varphi_2(x)$ 描述（为简单起见，取为一维粒子）。设 $\varphi_1$ 与 $\varphi_2$ 在空间不重叠（如图 5.5），两粒子的相互作用为 $V(|x_1 - x_2|)$，试分别在不考虑交换对称性、交换对称和交换反对称三种情况下计算相互作用的平均值。
+\begin{center}
+\input{figures/chapter5/fig_5_5.tex}
+\par\smallskip{\small 图 5.5}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 5.1}{第 5 章\quad 课后习题}
+证明：力学量 $A$（不含显含 $t$）的平均值对时间的二次微商为
+\[
+-\hbar^2\frac{\dd^2}{\dd t^2}\overline{A} = \overline{[[A, H], H]} \qquad (H\text{ 是 Hamilton 量}).
+\]
+\end{problem}
+
+\begin{problem}{习题 5.2}{第 5 章\quad 课后习题}
+证明：在不连续的能量本征态（束缚定态）下，不显含 $t$ 的物理量（算符）对 $t$ 的导数的平均值为 $0$。
+\end{problem}
+
+\begin{problem}{习题 5.3}{第 5 章\quad 课后习题}
+证明：对于波包（一维），有
+\[
+\frac{\dd}{\dd t}\overline{x^2} = \frac{1}{m}(\overline{xp} + \overline{px}).
+\]
+\end{problem}
+
+\begin{problem}{习题 5.4}{第 5 章\quad 课后习题}
+对于一维运动粒子，设 $H = p^2/2m + V(x)$，
+\begin{enumerate}
+  \item 利用 $[x, p] = \mathrm{i}\hbar$，证明：
+  \[
+  \frac{\dd}{\dd t}\overline{x^2} = \frac{1}{m}\overline{(xp + px)}, \qquad \frac{\dd}{\dd t}\overline{p^2} = -\overline{\left(p\frac{\partial V}{\partial x} + \frac{\partial V}{\partial x}p\right)}.
+  \]
+  \item 定义 $\delta x = x - \bar{x}$，$(\Delta x)^2 = \overline{(\delta x)^2} = \overline{(x - \bar{x})^2} = \overline{x^2} - \bar{x}^2$，$\delta p = p - \bar{p}$，$(\Delta p)^2 = \overline{(\delta p)^2} = \overline{(p - \bar{p})^2} = \overline{p^2} - \bar{p}^2$，证明：
+  \begin{align*}
+  \frac{\dd}{\dd t}(\Delta x)^2 &= \frac{1}{m}[\overline{(xp + px)} - 2\bar{x}\bar{p}], \\
+  \frac{\dd}{\dd t}(\Delta p)^2 &= -[\overline{(p\dot{p} + \dot{p}p)} - 2\bar{p}\bar{\dot{p}}],
+  \end{align*}
+  式中 $\dot{p} = \frac{\dd}{\dd t}p = m\ddot{x}$。
+  \item 定义 $\delta\dot{x} = \dot{x} - \bar{\dot{x}}$，$\delta\dot{p} = \dot{p} - \bar{\dot{p}}$，证明：
+  \begin{align*}
+  \frac{\dd}{\dd t}(\Delta x)^2 &= \overline{(\delta x\,\delta\dot{x} + \delta\dot{x}\,\delta x)}, \qquad \frac{\dd}{\dd t}(\Delta p)^2 = \overline{(\delta p\,\delta\dot{p} + \delta\dot{p}\,\delta p)}, \\
+  \frac{\dd}{\dd t}\Delta(xp) &\equiv \frac{\dd}{\dd t}\overline{(\delta x\,\delta p + \delta p\,\delta x)} = \overline{(\delta\dot{x}\,\delta p + \delta x\,\delta\dot{p} + \delta\dot{p}\,\delta x + \delta p\,\delta\dot{x})}.
+  \end{align*}
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 5.5}{第 5 章\quad 课后习题}
+多粒子系，如不受外力，Hamilton 量表示成
+\[
+H = \sum_{i}\frac{\vec{p}_i^2}{2m_i} + \sum_{i<j} V(|\vec{r}_i - \vec{r}_j|).
+\]
+证明：总动量 $\vec{P} = \sum_{i}\vec{p}_i$ 守恒。
+\end{problem}
+
+\begin{problem}{习题 5.6}{第 5 章\quad 课后习题}
+多粒子系，如所受外力矩为 $0$，证明总角动量 $\vec{L} = \sum_{i}\vec{l}_i$ 守恒。
+\end{problem}
+
+\begin{problem}{习题 5.7}{第 5 章\quad 课后习题}
+证明：对于经典力学体系，若 $A$ 与 $B$ 为守恒量，则 $\{A, B\}$（Poisson 括号）也是守恒量（但不一定是新的守恒量）。对于量子力学体系，若 $\hat{A}$ 与 $\hat{B}$ 为守恒量，则 $[\hat{A}, \hat{B}]$ 也是守恒量（不一定是新的守恒量）。
+\end{problem}
+
+\begin{problem}{习题 5.8}{第 5 章\quad 课后习题}
+\[
+D_x(a) = \exp(-\mathrm{i}a p_x/\hbar) = \exp\left(-a\frac{\partial}{\partial x}\right)
+\]
+表示体系沿 $x$ 方向的平移距离 $a$ 的算符，设 $f(x)$ 与 $D_x(a)$ 对易，求 $f(x)$ 的一般形式。
+\end{problem}
+
+\begin{problem}{习题 5.9}{第 5 章\quad 课后习题}
+证明：周期场中的 Bloch 波函数（见 3.8 节）
+\[
+\varphi(x) = \exp(\mathrm{i}kx)\phi_k(x), \qquad \phi_k(x + a) = \phi_k(x)
+\]
+是 $D_x(a)$ 的本征态，相应本征值为 $\exp(-\mathrm{i}ka)$。
+\end{problem}
+
+\begin{problem}{习题 5.10}{第 5 章\quad 课后习题}
+设 $\psi_m^{(0)}$ 是 $\hat{l}_z$ 本征态，相应本征值为 $m$（取 $\hbar = 1$），证明
+\[
+\psi_m = \exp(-\mathrm{i}\hat{l}_z\varphi)\exp(-\mathrm{i}\hat{l}_y\theta)\psi_m^{(0)}
+\]
+是 $\hat{l}_n = \hat{l}_x\sin\theta\cos\varphi + \hat{l}_y\sin\theta\sin\varphi + \hat{l}_z\cos\theta$ 的本征态（见图 5.6）。
+\begin{center}
+\input{figures/chapter5/fig_5_6.tex}
+\par\smallskip{\small 图 5.6}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 5.11}{第 5 章\quad 课后习题}
+采用 Heisenberg 图像，对于一维谐振子，计算 $[x(t_1), x(t_2)]$、$[p(t_1), p(t_2)]$ 及 $[x(t_1), p(t_2)]$。
+\end{problem}
+
+\begin{problem}{习题 5.12}{第 5 章\quad 课后习题}
+设 Hamilton 算符表示为
+\[
+H = \frac{l_x^2}{2J_1} + \frac{l_y^2}{2J_2} + \frac{l_z^2}{2J_3} - (a_1 x + a_2 y + a_3 z).
+\]
+\begin{enumerate}
+  \item 写出 $\vec{r}$ 和 $\vec{l}$（角动量）的 Heisenberg 方程；
+  \item 若 $J_1 = J_2$，$a_1 = a_2 = 0$，列出主要的守恒量。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 5.13}{第 5 章\quad 课后习题}
+设 $H = \frac{\vec{p}^2}{2\mu} + \omega l_z$，求 $\vec{l}$ 和 $\vec{p}$ 的 Heisenberg 方程，以及它们的平均值随时间变化的规律。
+\end{problem}
+
+\begin{problem}{习题 5.14}{第 5 章\quad 课后习题}
+\begin{enumerate}
+  \item 设 $U(t)$ 为幺正算符，对 $t$ 可微，证明 $\mathrm{i}\hbar\frac{\dd U}{\dd t}$ 可以表示成
+  \[
+  \mathrm{i}\hbar\frac{\dd U}{\dd t} = HU,
+  \]
+  其中 $H$ 为厄米算符。
+  \item 设 $\mathrm{i}\hbar\frac{\dd U}{\dd t} = HU$ 成立，$H$ 为厄米算符，证明 $UU^+$ 满足方程
+  \[
+  \mathrm{i}\hbar\frac{\dd}{\dd t}(UU^+) = [H, UU^+],
+  \]
+  进而再证明，如 $t = t_0$ 时 $U(t_0)$ 为幺正算符，则 $U(t)$ 总是幺正算符。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 5.15}{第 5 章\quad 课后习题}
+验证积分方程
+\[
+\hat{B}(t) = \hat{B}_0 + \mathrm{i}\left[\hat{A}, \int_{0}^{t}\hat{B}(\tau)\,\dd\tau\right]
+\]
+有下列解：
+\[
+\hat{B}(t) = \exp(\mathrm{i}\hat{A}t)B(0)\exp(-\mathrm{i}\hat{A}t),
+\]
+其中 $\hat{A}$ 与时间无关。
+\end{problem}
+
+\begin{problem}{习题 5.16}{第 5 章\quad 课后习题}
+证明：在 Galileo 变换下，Schrödinger 方程具有不变性，即设惯性坐标系 $K'$ 以速度 $v$ 相对于惯性系 $K$（沿正 $x$ 轴方向）运动（图 5.7），空间任何一点在两个坐标系中的坐标满足
+\[
+\begin{cases} x = x' + vt',\quad y = y',\quad z = z', \\ t' = t, \end{cases}
+\]
+势能在 $K'$、$K$ 两坐标系中的表示式有下列关系：$V'(x', t') = V'(x - vt, t) = V(x, t)$。
+\begin{center}
+\input{figures/chapter5/fig_5_7.tex}
+\par\smallskip{\small 图 5.7}
+\end{center}
+证明：若在 $K'$ 中 Schrödinger 方程为 $\mathrm{i}\hbar\frac{\partial\psi'}{\partial t'} = \left(-\frac{\hbar^2}{2m}\frac{\partial^2}{\partial x'^2} + V'\right)\psi'$，则在 $K$ 中 $\mathrm{i}\hbar\frac{\partial\psi}{\partial t} = \left(-\frac{\hbar^2}{2m}\frac{\partial^2}{\partial x^2} + V\right)\psi$，其中
+\[
+\psi(x, t) = \exp\left[\mathrm{i}\left(\frac{mv}{\hbar}x - \frac{mv^2}{2\hbar}t\right)\right]\psi'(x - vt, t).
+\]
+\end{problem}
+
+\begin{problem}{习题 5.17}{第 5 章\quad 课后习题}
+设体系能量本征态记为 $\ket{n}$，$H\ket{n} = E_n\ket{n}$，力学量 $A$ 在能量表象中矩阵元记为 $A_{kn} = \bra{k}A\ket{n}$，证明：
+\[
+\left(\frac{\dd A}{\dd t}\right)_{kn} = \mathrm{i}\omega_{kn} A_{kn}, \qquad \text{其中} \quad \omega_{kn} = \frac{E_k - E_n}{\hbar}.
+\]
+\end{problem}
+
+\begin{problem}{习题 5.18}{第 5 章\quad 课后习题}
+设 $H = \vec{p}^2/2\mu + V(\vec{r})$，试用纯矩阵的运算，证明下列求和规则：
+\[
+\sum_{n}(E_n - E_m)|x_{nm}|^2 = \frac{\hbar^2}{2\mu},
+\]
+其中 $x$ 是 $\vec{r}$ 的一个 Cartesian 分量，$\sum_{n}$ 指对一切可能态求和，$E_n$ 是相应于 $n$ 态的能量。
+
+提示：求 $[H, x]$，$[[H, x], x]$，然后求矩阵元 $\bra{n}[[H, x], x]\ket{m}$。
+\end{problem}
+
+\begin{problem}{习题 5.19}{第 5 章\quad 课后习题}
+设 $F(\vec{r}, \vec{p})$ 为厄米算符，证明在能量表象中的求和规则：
+\[
+\sum_{n}(E_n - E_k)|F_{nk}|^2 = \frac{1}{2}\bra{k}[F, [H, F]]\ket{k}.
+\]
+\end{problem}
+
+\begin{problem}{习题 5.20}{第 5 章\quad 课后习题}
+对任意算符 $F(\vec{r}, \vec{p})$ 及其厄米共轭 $F^+$，证明在能量表象中有下列求和规则：
+\[
+\sum_{n}(E_n - E_k)(|F_{nk}|^2 + |F_{kn}|^2) = \bra{k}[F^+, [H, F]]\ket{k}.
+\]
+\end{problem}
+
+\begin{problem}{习题 5.21}{第 5 章\quad 课后习题}
+对于一维运动粒子，设 $H = \frac{p^2}{2\mu} + V(x)$，设 $F(x)$ 为 $x$ 的可微函数，证明：
+\[
+\sum_{n}(E_n - E_k)|F_{nk}|^2 = \frac{\hbar^2}{2\mu}\bra{k}|F'|^2\ket{k}.
+\]
+特例：令 $F(x) = x$，则 $\sum_{n}(E_n - E_k)|x_{nk}|^2 = \frac{\hbar^2}{2\mu}$。推广到三维运动粒子，$H = \vec{p}^2/2\mu + V(\vec{r})$，设 $F(\vec{r})$ 为可微函数，证明：
+\[
+\sum_{n}(E_n - E_k)|\bra{n}F\ket{k}|^2 = \frac{\hbar^2}{2\mu}\bra{k}|\nabla F|^2\ket{k}.
+\]
+\end{problem}
+
+\begin{problem}{习题 5.22}{第 5 章\quad 课后习题}
+一维运动粒子，$H = p^2/2\mu + V(x)$，设 $\lambda$ 为实参数，证明在能量表象中：
+\[
+\sum_{n}(E_n - E_k)|\bra{n}\exp(\mathrm{i}\lambda x)\ket{k}|^2 = \frac{\hbar^2\lambda^2}{2\mu}.
+\]
+\end{problem}
+
+\begin{problem}{习题 5.23}{第 5 章\quad 课后习题}
+设 $F(\vec{r}, \vec{p})$ 为任意算符，$F^+$ 为其厄米共轭，证明在能量表象中的求和规则：
+\[
+\sum_{n}(E_n - E_k)^2 |F_{nk}|^2 = \bra{k}[H, F][H, F]^+\ket{k}.
+\]
+如 $F$ 为厄米算符，则
+\[
+\sum_{n}(E_n - E_k)^2 |F_{nk}|^2 = -\bra{k}[H, F]^2\ket{k}.
+\]
+\end{problem}
+
+\begin{problem}{习题 5.24}{第 5 章\quad 课后习题}
+对于一维粒子，$H = p^2/2\mu + V(x)$，证明求和规则：
+\[
+\sum_{n}(E_n - E_k)^2 |x_{nk}|^2 = -2\hbar^2\frac{\partial E_k}{\partial\mu}.
+\]
+\end{problem}
+
+\begin{problem}{习题 5.25}{第 5 章\quad 课后习题}
+对于中心力场中粒子的 $\mathrm{s}$ 态（$l=0$）和 $\mathrm{p}$ 态（$l=1$），证明：
+\[
+\sum_{n}(E_{n'\mathrm{s}} - E_{n\mathrm{p}})^2 |z_{n'\mathrm{s}, n\mathrm{p}}|^2 = \frac{2\hbar^2}{3\mu}\left\langle\frac{\vec{p}^2}{2\mu}\right\rangle_{n'\mathrm{s}}.
+\]
+如中心力场 $V(r) \propto r^\nu$，利用位力（virial）定理，进一步证明：
+\[
+\sum_{n}(E_{n'\mathrm{s}} - E_{n\mathrm{p}})^2 |z_{n'\mathrm{s}, n\mathrm{p}}|^2 = \frac{2\nu}{3(2+\nu)}\frac{\hbar^2}{\mu}E_{n'\mathrm{s}}.
+\]
+\end{problem}
+
+\begin{problem}{习题 5.26}{第 5 章\quad 课后习题}
+对于一维谐振子，试利用能级公式、位力（virial）定理及求和规则，计算矩阵元 $x_{nk}$。
+\end{problem}

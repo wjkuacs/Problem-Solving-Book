@@ -1,0 +1,320 @@
+\bookchapter{3}{一维定态问题}
+
+\begin{problem}{练习 3.1.1}{第 3 章\quad 正文练习}
+对于三维情况，试证明一维定态一般性质的定理 1$\sim$4（即：能量本征值为实数；简并时本征函数可取为实函数；若势能具有空间反演对称性，则能量本征函数可取具有确定宇称；非简并束缚态必具有确定宇称）。
+\end{problem}
+
+\begin{problem}{练习 3.2.1}{第 3 章\quad 正文练习}
+设粒子限制在二维无限深势阱中运动，
+\[
+V(x,y) = \begin{cases} 0, & 0 < x < a,\ 0 < y < b, \\ \infty, & \text{其他地方}. \end{cases}
+\]
+设 $a = b$，求粒子的能量本征值与本征函数，并讨论能级的简并度。
+\end{problem}
+
+\begin{problem}{练习 3.2.2}{第 3 章\quad 正文练习}
+设粒子限制在三维矩形“匣子”中运动，即
+\[
+V(x,y,z) = \begin{cases} 0, & 0 < x < a,\ 0 < y < b,\ 0 < z < c, \\ \infty, & \text{其他地方}. \end{cases}
+\]
+设 $a = b = c$，求粒子的能量本征值与本征函数，并讨论能级的简并度。
+\end{problem}
+
+\begin{problem}{练习 3.2.3}{第 3 章\quad 正文练习}
+对于一维（宽度 $L$）、二维（$a=b=L$）、三维（$a=b=c=L$）无限深方势阱中的粒子，在大量子数情况下，分别讨论它们的态密度 $\rho(E) = \frac{\dd N}{\dd E}$，即单位能量范围中的态数，并讨论 $\rho(E)$ 对能量 $E$、参数 $L$、质量 $m$ 的依赖关系。
+\end{problem}
+
+\begin{problem}{练习 3.2.4}{第 3 章\quad 正文练习}
+试取一维无限深势阱的中心为坐标原点，即
+\[
+V(x) = \begin{cases} 0, & |x| < a/2, \\ \infty, & |x| > a/2. \end{cases}
+\]
+求其能量本征值与能量本征函数的表示式。
+\end{problem}
+
+\begin{problem}{练习 3.2.5}{第 3 章\quad 正文练习}
+一维无限深势阱 $V(x)=\begin{cases} 0, & |x|<a/2 \\ \infty, & |x|>a/2 \end{cases}$ 中的粒子，处于基态（$n=1$），
+\[
+\psi_1(x) = \begin{cases} \sqrt{\frac{2}{a}}\cos\frac{\pi x}{a}, & |x| < a/2, \\ 0, & |x| > a/2. \end{cases}
+\]
+试讨论其动量和能量的概率分布。
+\end{problem}
+
+\begin{problem}{练习 3.4.1}{第 3 章\quad 正文练习}
+利用 Hermite 多项式的递推关系，求证：
+\begin{align*}
+x\psi_n(x) &= \frac{1}{\alpha}\left[\sqrt{\frac{n}{2}}\psi_{n-1}(x) + \sqrt{\frac{n+1}{2}}\psi_{n+1}(x)\right], \\
+x^2\psi_n(x) &= \frac{1}{2\alpha^2}\left[\sqrt{n(n-1)}\psi_{n-2}(x) + (2n+1)\psi_n(x) + \sqrt{(n+1)(n+2)}\psi_{n+2}(x)\right],
+\end{align*}
+并由此证明在 $\psi_n$ 态下，谐振子的 $\bar{x} = 0$，$\overline{V} = E_n/2$。
+\end{problem}
+
+\begin{problem}{练习 3.4.2}{第 3 章\quad 正文练习}
+利用 Hermite 多项式的求导递推公式，证明：
+\begin{align*}
+\frac{\dd}{\dd x}\psi_n(x) &= \alpha\left(\sqrt{\frac{n}{2}}\psi_{n-1}(x) - \sqrt{\frac{n+1}{2}}\psi_{n+1}(x)\right), \\
+\frac{\dd^2}{\dd x^2}\psi_n(x) &= \frac{\alpha^2}{2}\left[\sqrt{n(n-1)}\psi_{n-2}(x) - (2n+1)\psi_n(x) + \sqrt{(n+1)(n+2)}\psi_{n+2}(x)\right],
+\end{align*}
+并证明在 $\psi_n$ 态下，$\bar{p} = 0$，$\overline{T} = \overline{p^2/2\mu} = E_n/2$。
+\end{problem}
+
+\begin{problem}{练习 3.4.3}{第 3 章\quad 正文练习}
+在谐振子本征态 $\psi_n$ 下，计算 $\Delta x = \sqrt{\overline{(x-\bar{x})^2}}$，$\Delta p_x = \sqrt{\overline{(p_x-\bar{p}_x)^2}}$ 及 $\Delta x\cdot\Delta p_x$，并与不确定度关系比较。
+\end{problem}
+
+\begin{problem}{练习 3.4.4}{第 3 章\quad 正文练习}
+带电 $q$ 的谐振子，若再受到均匀外电场 $\mathcal{E}$ 的作用，
+\[
+V(x) = \frac{1}{2}\mu\omega_0^2 x^2 - q\mathcal{E}x,
+\]
+求能量本征值和本征函数。
+\end{problem}
+
+\begin{problem}{练习 3.4.5}{第 3 章\quad 正文练习}
+设谐振子初态为 $\psi(x,0) = A\sum_{n=0}^{\infty}\left(\frac{1}{\sqrt{2}}\right)^n\psi_n(x)$。
+\begin{enumerate}[label=(\alph*)]
+  \item 求归一化常数 $A$；
+  \item 求 $\psi(x,t)$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 3.1}{第 3 章\quad 课后习题}
+粒子在一维势场 $V(x)$ 中运动，证明属于不同能级的束缚态波函数彼此正交。
+\end{problem}
+
+\begin{problem}{习题 3.2}{第 3 章\quad 课后习题}
+对于无限深势阱中运动的粒子（见图 3.2），证明：
+\[
+\bar{x} = \frac{a}{2}, \qquad \overline{(x - \bar{x})^2} = \frac{a^2}{12}\left(1 - \frac{6}{n^2\pi^2}\right),
+\]
+并证明当 $n \to \infty$ 时，以上结果与经典结论一致。
+\begin{center}
+\input{figures/chapter3/fig_3_2.tex}
+\par\smallskip{\small 图 3.2}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 3.3}{第 3 章\quad 课后习题}
+设粒子处于无限深势阱（图 3.2）中，状态用波函数 $\psi(x) = Ax(x-a)$ 描述，$A = \sqrt{30}a^{-5/2}$ 是归一化常数。求：
+\begin{enumerate}[label=(\alph*)]
+  \item 粒子取不同能量的概率分布 $w_n$；
+  \item 能量平均值及涨落。
+\end{enumerate}
+提示：令 $\psi(x) = \sum_{n} C_n\psi_n(x)$，$\psi_n = \sqrt{\frac{2}{a}}\sin\frac{n\pi}{a}x\ (n=1,2,3,\cdots)$，计算 $w_n = |C_n|^2$。利用
+\[
+\sum_{n=1,3,5,\cdots}\frac{1}{n^4} = \frac{\pi^4}{96}, \qquad \sum_{n=1,3,5,\cdots}\frac{1}{n^2} = \frac{\pi^2}{8}.
+\]
+\end{problem}
+
+\begin{problem}{习题 3.4}{第 3 章\quad 课后习题}
+一维无限深势阱中粒子，设初态
+\[
+\psi(x,0) = \frac{1}{\sqrt{2}}[\psi_1(x) + \psi_2(x)].
+\]
+求 $\psi(x,t)$、$\bar{x}(t)$、$\overline{H}$ 及 $\overline{H^2}$。
+\end{problem}
+
+\begin{problem}{习题 3.5}{第 3 章\quad 课后习题}
+一维无限深方势阱（图 3.2）中的粒子，设处于 $\psi_n(x)$ 态。求其动量分布概率。当 $n \gg 1$ 时，与经典粒子运动比较。
+\end{problem}
+
+\begin{problem}{习题 3.6}{第 3 章\quad 课后习题}
+求在不对称方势阱（图 3.37）中的粒子的能级。
+\begin{center}
+\input{figures/chapter3/fig_3_37.tex}
+\par\smallskip{\small 图 3.37\quad 不对称方势阱}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 3.7}{第 3 章\quad 课后习题}
+粒子在深度为 $V_0$、宽度为 $a$ 的对称方势阱中运动（图 3.4）。求：
+\begin{enumerate}
+  \item 在阱口附近刚好出现一条束缚能级（即 $E \approx V_0$）的条件；
+  \item 束缚能级总数，并与无限深势阱比较，用不确定度关系定性说明。
+\end{enumerate}
+\begin{center}
+\input{figures/chapter3/fig_3_4.tex}
+\par\smallskip{\small 图 3.4}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 3.8}{第 3 章\quad 课后习题}
+同上题，设粒子处于第 $n$ 个束缚态 $\psi_n, E_n$，如 $V_0 \gg E_n$，计算粒子在阱外出现的概率。
+\end{problem}
+
+\begin{problem}{习题 3.9}{第 3 章\quad 课后习题}
+设粒子在一维无限深势阱中运动，试求粒子作用于势阱壁上的平均力。
+
+提示：先考虑有限深势阱（图 3.38），然后让深度 $V_0 \to \infty$。粒子对壁的作用力
+\[
+F(x) = \frac{\partial V}{\partial x} = V_0\left[\delta\left(x - \frac{a}{2}\right) + \delta\left(x + \frac{a}{2}\right)\right].
+\]
+\begin{center}
+\input{figures/chapter3/fig_3_38.tex}
+\par\smallskip{\small 图 3.38}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 3.10}{第 3 章\quad 课后习题}
+考虑粒子（$E > 0$）在下列势阱（图 3.39）壁（$x = 0$）处的反射系数：
+\[
+V(x) = \begin{cases} -V_0, & x < 0, \\ 0, & x > 0. \end{cases}
+\]
+\begin{center}
+\input{figures/chapter3/fig_3_39.tex}
+\par\smallskip{\small 图 3.39}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 3.11}{第 3 章\quad 课后习题}
+试证明对于任意势垒（如图 3.40），粒子的反射系数 $R$ 及透射系数 $S$ 满足 $R + S = 1$（取 $E > V_0$）。
+\begin{center}
+\input{figures/chapter3/fig_3_40.tex}
+\par\smallskip{\small 图 3.40}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 3.12}{第 3 章\quad 课后习题}
+设 $V(x) = \frac{-V_0}{\exp(x/a) + 1}$（图 3.41），求反射系数 $R$。
+
+提示：作变换 $\xi = -\exp(-x/a)$。
+\begin{center}
+\input{figures/chapter3/fig_3_41.tex}
+\par\smallskip{\small 图 3.41}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 3.13}{第 3 章\quad 课后习题}
+考虑粒子对方势垒的散射，如图 3.42（$E < V_0$）。
+\begin{enumerate}
+  \item 设入射波为单色平面波 $\exp[\mathrm{i}(kx - \omega t)]$，$\omega = E/\hbar = \hbar k^2/2m$，求反射波函数。
+  \item 设入射波为波包，
+  \[
+  \psi_i(x,t) = \int_{0}^{\infty}\dd k\,A(k)\exp[\mathrm{i}(kx - \omega t)],
+  \]
+  其中 $A(k)$ 是以 $k_0$ 为对称中心的分布较窄的函数。设 $\psi_i$ 是宽度很窄（$\Delta x$ 很小）的波包，求反射波函数，写出反射波包中心的运动方程，并求反射弛豫时间。
+\end{enumerate}
+\begin{center}
+\input{figures/chapter3/fig_3_42.tex}
+\par\smallskip{\small 图 3.42}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 3.14}{第 3 章\quad 课后习题}
+能量为 $E$ 的平行粒子束以 $\theta$ 角入射到 $x = 0$ 界面，如图 3.43。在 $x < 0$ 区域 $V = 0$，$x > 0$ 区域 $V = V_0$。试分析粒子束的反射和折射。
+\begin{center}
+\input{figures/chapter3/fig_3_43.tex}
+\par\smallskip{\small 图 3.43}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 3.15}{第 3 章\quad 课后习题}
+粒子在图 3.44 所示势场中运动，
+\[
+V(x) = \begin{cases} V_0, & |x| < a, \\ 0, & a < |x| < L, \\ \infty, & |x| > L. \end{cases}
+\]
+\begin{enumerate}
+  \item 求能级公式；
+  \item 讨论极限情况：$a \to 0$，$V_0 \to \infty$，但 $2aV_0 = \gamma$（有限值）。
+\end{enumerate}
+\begin{center}
+\input{figures/chapter3/fig_3_44.tex}
+\par\smallskip{\small 图 3.44}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 3.16}{第 3 章\quad 课后习题}
+设质量为 $m$ 的粒子在下列势阱中运动：
+\[
+V(x) = \begin{cases} \infty, & x < 0, \\ \frac{1}{2}m\omega^2 x^2, & x > 0. \end{cases}
+\]
+求粒子的能级。
+\end{problem}
+
+\begin{problem}{习题 3.17}{第 3 章\quad 课后习题}
+设在一维无限深势阱（图 3.2）中运动的粒子的状态用
+\[
+\psi(x) = \frac{4}{\sqrt{a}}\sin\frac{\pi x}{a}\cos^2\frac{\pi x}{a}
+\]
+描述，求粒子能量的可能测值及相应的概率。
+\end{problem}
+
+\begin{problem}{习题 3.18}{第 3 章\quad 课后习题}
+写出在动量表象中谐振子的 Schrödinger 方程，并求出动量概率分布。
+\end{problem}
+
+\begin{problem}{习题 3.19}{第 3 章\quad 课后习题}
+质量为 $m$ 的粒子处于谐振子势 $V_1(x) = \frac{1}{2}Kx^2\ (K > 0)$ 的基态。
+\begin{enumerate}
+  \item 如弹性系数突然增大一倍，即势场突然变为 $V_2(x) = Kx^2$，随即测量粒子能量，求粒子处于 $V_2$ 势场的基态的概率。
+  \item 势场由 $V_1$ 突变为 $V_2$ 后，不进行测量，经过一段时间 $\tau$ 后，让势场重新恢复成 $V_1$。问 $\tau$ 取什么值时，粒子正好恢复到原来势场 $V_1$ 的基态（概率 $100\%$）？
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 3.20}{第 3 章\quad 课后习题}
+设粒子在周期场 $V(x) = V_0\cos bx$ 中运动，写出它在 $p$ 表象中的 Schrödinger 方程。
+\end{problem}
+
+\begin{problem}{习题 3.21}{第 3 章\quad 课后习题}
+设势场（见图 3.45）
+\[
+V(x) = V_0\left(\frac{a}{x} - \frac{x}{a}\right)^2 \qquad (a, x > 0),
+\]
+求粒子能级与波函数，并证明其能谱形状与谐振子相似。
+\begin{center}
+\input{figures/chapter3/fig_3_45.tex}
+\par\smallskip{\small 图 3.45}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 3.22}{第 3 章\quad 课后习题}
+在动量表象中，求解 $\delta$ 势阱 $V(x) = -\gamma\delta(x)$ 的束缚能级和本征函数。计算 $\Delta x$、$\Delta p$，验证不确定度关系。
+\end{problem}
+
+\begin{problem}{习题 3.23}{第 3 章\quad 课后习题}
+在动量表象中计算粒子（能量 $E > 0$）对于势垒 $V(x) = \gamma\delta(x)$ 的透射系数，并与坐标表象中的计算结果进行比较。
+\end{problem}
+
+\begin{problem}{习题 3.24}{第 3 章\quad 课后习题}
+粒子在双 $\delta$ 势阱中运动（图 3.46），
+\[
+V(x) = -\gamma[\delta(x + a) + \delta(x - a)],
+\]
+求束缚态能级公式。
+\begin{center}
+\input{figures/chapter3/fig_3_46.tex}
+\par\smallskip{\small 图 3.46\quad 双 $\delta$ 势阱}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 3.25}{第 3 章\quad 课后习题}
+粒子在势场（图 3.47）
+\[
+V(x) = \begin{cases} \gamma\delta(x), & |x| < a, \\ \infty, & |x| > a \end{cases}
+\]
+中运动（即无限深势阱中央有一个 $\delta$ 势垒），求能级公式，并讨论 $\gamma$ 很大和很小的极限情况。
+\begin{center}
+\input{figures/chapter3/fig_3_47.tex}
+\par\smallskip{\small 图 3.47}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 3.26}{第 3 章\quad 课后习题}
+粒子以能量 $E$ 入射到一个双 $\delta$ 势垒（图 3.48）
+\[
+V(x) = \gamma[\delta(x) + \delta(x - a)],
+\]
+求反射和透射概率以及发生完全透射的条件。
+\begin{center}
+\input{figures/chapter3/fig_3_48.tex}
+\par\smallskip{\small 图 3.48\quad 双 $\delta$ 势垒}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 3.27}{第 3 章\quad 课后习题}
+质量为 $m$ 的粒子束以动量 $p = \hbar k$ 从 $x = -\infty$ 入射，碰到周期性 $\delta$ 势垒，
+\[
+V(x) = \gamma\sum_{n=0}^{\infty}\delta(x - na), \qquad a > 0,
+\]
+求发生完全反射的动量值。
+\end{problem}
