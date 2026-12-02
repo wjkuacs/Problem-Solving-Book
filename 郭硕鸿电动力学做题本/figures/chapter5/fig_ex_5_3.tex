@@ -1,0 +1,28 @@
+\begin{tikzpicture}[scale=1.0]
+  % Linear oscillating electric quadrupole (Fig 5-8)
+  % Vertical connecting wire
+  \draw[thick] (0, -1.6) -- (0, 1.6);
+
+  % Top sphere (+Q)
+  \draw[thick, fill=white] (0, 1.6) circle (0.11);
+  \node[left, font=\small] at (-0.18, 1.6) {$+Q$};
+
+  % Middle sphere (-2Q)
+  \draw[thick, fill=white] (0, 0) circle (0.20);
+  \node[left, font=\small] at (-0.25, 0) {$-2Q$};
+
+  % Bottom sphere (+Q)
+  \draw[thick, fill=white] (0, -1.6) circle (0.11);
+  \node[left, font=\small] at (-0.18, -1.6) {$+Q$};
+
+  % Current arrows
+  \draw[current] (0, 0.55) -- (0, 1.05) node[midway, left, black, font=\small] {$I$};
+  \draw[current] (0, -0.55) -- (0, -1.05) node[midway, left, black, font=\small] {$I$};
+
+  % Distance markers l
+  \draw[thin] (0.35, 1.6) -- (0.65, 1.6);
+  \draw[thin] (0.35, 0) -- (0.65, 0);
+  \draw[thin] (0.35, -1.6) -- (0.65, -1.6);
+  \draw[<->, >=Latex, thin] (0.52, 0) -- (0.52, 1.6) node[midway, fill=white, inner sep=1.5pt, font=\small] {$l$};
+  \draw[<->, >=Latex, thin] (0.52, -1.6) -- (0.52, 0) node[midway, fill=white, inner sep=1.5pt, font=\small] {$l$};
+\end{tikzpicture}

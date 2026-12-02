@@ -1,0 +1,21 @@
+\begin{tikzpicture}[scale=1.0]
+  % Grounded conducting plane with hemispherical boss of radius a and point charge Q at height b (Problem 2-11)
+  % Plane
+  \draw[thick] (-2.2, 0) -- (2.2, 0);
+  % Hemispherical boss
+  \fill[gray!15] (0.85, 0) arc (0:180:0.85) -- cycle;
+  \draw[thick] (0.85, 0) arc (0:180:0.85);
+  % Ground ticks
+  \foreach \x in {-2.0, -1.7, ..., 2.0} {
+    \draw[thin] (\x, 0) -- (\x-0.12, -0.18);
+  }
+  % Symmetry axis
+  \draw[dashed_line] (0, 0) -- (0, 2.55);
+  % Radius a
+  \draw[->, >=Latex] (0, 0) -- (40:0.85) node[midway, below right, inner sep=1pt, font=\small] {$a$};
+  % Point charge Q at height b
+  \node[dot_node] (Q) at (0, 2.2) {};
+  \node[right, font=\small] at (0.08, 2.2) {$Q$};
+  % Distance b
+  \draw[<->, >=Latex, thin] (-0.35, 0) -- (-0.35, 2.2) node[midway, left, font=\small] {$b$};
+\end{tikzpicture}

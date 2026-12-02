@@ -1,0 +1,266 @@
+{
+  "page": "page_073",
+  "source_file": "d:\\Work\\Problem-Solving-Book\\_work\\guoshuohong_ed\\pages\\page_073.png",
+  "mode": "region",
+  "result": {
+    "mode": "region",
+    "regions": 19,
+    "markdown": "其中 \\(\\langle \\varphi \\rangle_{S}\\) 是电势在界面 \\(S\\) 上的平均值.\n\n由(2.5.18)式的第5.20数，可见，只要林函区域一般森林函数，则一般边值问题就得到解决。但是，求解林函数本身一般不是容易的，只有当区域具有简单几何形状时才能得出解的解。上列的镜像函数是解格林函数的一种方法\n\n格林函数法也可以用来解拉普拉斯方程的边值问题. 当 \\(\\rho = 0\\) 时, (2.5.18) 式和 (2.5.20) 式就是拉普拉斯方程的相应边值问题的解.\n\n例 2.12 在无穷大导体平面上有半径为 \\(a\\) 的圆，圆内和圆外用极狭窄的绝缘环绝缘。设圆内电势为 \\(V_{0}\\)，导体板其余部分电势为 0，求上半空间的电势。\n\n解 以圆心为点到z系点的距离，轴与平板的垂R为x'点到z轴的距离，x点的直角坐标为\\((R\\cos\\phi,R\\sin\\phi,z)\\)，\\(x'\\)点的直角坐标为\\((R'\\cos\\phi',R'\\sin\\phi',z')\\)，上半空间格林函数(2.5.11)式用z坐标表列出\n\n$$\n\\begin{array}{l} G (x, x ^ {\\prime}) = \\frac {1}{4 \\pi \\varepsilon_ {0}} \\left[ \\frac {1}{\\sqrt {R ^ {2} + z ^ {2} + R ^ {\\prime 2} + z ^ {\\prime 2} - 2 z z ^ {\\prime} - 2 R R ^ {\\prime} \\cos (\\phi - \\phi^ {\\prime})}} - \\right. \\\\ \\left. \\frac {1}{\\sqrt {R ^ {2} + z ^ {2} + R ^ {\\prime 2} + z ^ {\\prime 2} + 2 z z ^ {\\prime} - 2 R R ^ {\\prime} \\cos (\\phi - \\phi^ {\\prime})}} \\right] \\end{array} \\tag{2.5.21}\n$$\n\n因为在上半空间 \\(\\rho = 0\\)，因此这个问题是拉普拉斯方程第一类边值问题。由(2.5.18)式，上半空间的电势为\n\n$$\n\\varphi (\\boldsymbol {x}) = - \\varepsilon_ {0} \\oint_ {s} \\varphi (\\boldsymbol {x} ^ {\\prime}) \\frac {\\partial}{\\partial n ^ {\\prime}} G (\\boldsymbol {x} ^ {\\prime}, \\boldsymbol {x}) \\mathrm{d} S ^ {\\prime} \\tag{2.5.22}\n$$\n\n积分面 \\(S\\) 是 \\(z' = 0\\) 的无穷大平面. 法线沿 \\(-z'\\) 方向. 先计算格林函数的法向导数:\n\n$$\n- \\frac {\\partial G}{\\partial n ^ {\\prime}} = \\frac {\\partial G}{\\partial z ^ {\\prime}} \\Bigg | _ {r ^ {\\prime} = 0} = \\frac {1}{2 \\pi \\varepsilon_ {0}} \\frac {z}{\\left[ R ^ {2} + z ^ {2} + R ^ {\\prime 2} - 2 R R ^ {\\prime} \\cos (\\phi - \\phi^ {\\prime}) \\right] ^ {3 / 2}} \\tag{2.5.23}\n$$\n\n由于 \\(S\\) 上只有圆内部分电势不为零，因此(2.5.22)式中的积分只需对 \\(r \\leqslant a\\) 积分.\n\n$$\n\\begin{array}{l} - \\varepsilon_ {0} \\int \\frac {\\partial G}{\\partial n ^ {\\prime}} \\varphi (x ^ {\\prime}) \\mathrm{d} S ^ {\\prime} \\\\ = \\frac {V _ {0}}{2 \\pi} \\int_ {0} ^ {\\pi} R ^ {\\prime} \\mathrm{d} R ^ {\\prime} \\int_ {0} ^ {2 \\pi} \\mathrm{d} \\phi^ {\\prime} \\frac {z}{[ R ^ {2} + z ^ {2} + R ^ {\\prime 2} - 2 R R ^ {\\prime} \\cos (\\phi - \\phi^ {\\prime}) ] ^ {3 / 2}} \\\\ = \\frac {V _ {0}}{2 \\pi} \\int_ {0} ^ {\\pi} R ^ {\\prime} \\mathrm{d} R ^ {\\prime} \\int_ {0} ^ {2 \\pi} \\mathrm{d} \\phi^ {\\prime} \\frac {1}{(R ^ {2} + z ^ {2}) ^ {3 / 2}} \\left[ 1 + \\frac {R ^ {\\prime 2} - 2 R R ^ {\\prime} \\cos (\\phi - \\phi^ {\\prime})}{R ^ {2} + z ^ {2}} \\right] ^ {- 3 / 2} \\end{array}\n$$\n\n当 \\(R^2 + z^2 \\gg a^2\\) 时，可以把被积函数展开，得\n\n$$\n\\begin{array}{l} \\varphi (x) = \\frac {V _ {0} z}{2 \\pi \\left(R ^ {2} + z ^ {2}\\right) ^ {3 / 2}} \\int_ {0} ^ {a} R ^ {\\prime} \\mathrm {d} R ^ {\\prime} \\cdot \\int_ {0} ^ {2 \\pi} \\mathrm {d} \\phi^ {\\prime} \\left[ 1 - \\frac {3}{2} \\frac {R ^ {\\prime 2} - 2 R R ^ {\\prime} \\cos \\left(\\phi - \\phi^ {\\prime}\\right)}{R ^ {2} + z ^ {2}} + \\right. \\\\ \\frac {1 5}{8} \\frac {\\left[ R ^ {\\prime 2} - 2 R R ^ {\\prime} \\cos \\left(\\phi - \\phi^ {\\prime}\\right) \\right] ^ {2}}{\\left(R ^ {2} + z ^ {2}\\right) ^ {2}} + \\dots ] \\\\ = \\frac {V _ {0} a ^ {2}}{2} \\frac {z}{\\left(R ^ {2} + z ^ {2}\\right) ^ {3 / 2}} \\left[ 1 - \\frac {3}{4} \\frac {a ^ {2}}{R ^ {2} + z ^ {2}} + \\frac {1 5 R ^ {2} a ^ {2}}{8 \\left(R ^ {2} + z ^ {2}\\right) ^ {2}} + \\dots \\right] \\\\ \\end{array}\n$$",
+    "region_results": [
+      {
+        "bbox": [
+          727,
+          31,
+          887,
+          45
+        ],
+        "label": "header",
+        "bucket": "text",
+        "ok": true,
+        "ms": 530,
+        "chars": 13
+      },
+      {
+        "bbox": [
+          899,
+          33,
+          921,
+          44
+        ],
+        "label": "number",
+        "bucket": "text",
+        "ok": true,
+        "ms": 750,
+        "chars": 2
+      },
+      {
+        "bbox": [
+          84,
+          84,
+          440,
+          101
+        ],
+        "label": "text",
+        "bucket": "text",
+        "ok": true,
+        "ms": 750,
+        "chars": 54
+      },
+      {
+        "bbox": [
+          85,
+          110,
+          920,
+          177
+        ],
+        "label": "text",
+        "bucket": "text",
+        "ok": true,
+        "ms": 1655,
+        "chars": 105
+      },
+      {
+        "bbox": [
+          84,
+          185,
+          917,
+          228
+        ],
+        "label": "text",
+        "bucket": "text",
+        "ok": true,
+        "ms": 2061,
+        "chars": 82
+      },
+      {
+        "bbox": [
+          84,
+          235,
+          917,
+          278
+        ],
+        "label": "text",
+        "bucket": "text",
+        "ok": true,
+        "ms": 1936,
+        "chars": 85
+      },
+      {
+        "bbox": [
+          85,
+          286,
+          918,
+          352
+        ],
+        "label": "text",
+        "bucket": "text",
+        "ok": true,
+        "ms": 2360,
+        "chars": 139
+      },
+      {
+        "bbox": [
+          201,
+          361,
+          795,
+          450
+        ],
+        "label": "display_formula",
+        "bucket": "formula",
+        "ok": true,
+        "ms": 3860,
+        "chars": 399
+      },
+      {
+        "bbox": [
+          826,
+          421,
+          910,
+          438
+        ],
+        "label": "formula_number",
+        "bucket": "text",
+        "ok": true,
+        "ms": 2780,
+        "chars": 8
+      },
+      {
+        "bbox": [
+          81,
+          458,
+          914,
+          500
+        ],
+        "label": "text",
+        "bucket": "text",
+        "ok": true,
+        "ms": 1000,
+        "chars": 61
+      },
+      {
+        "bbox": [
+          339,
+          511,
+          658,
+          544
+        ],
+        "label": "display_formula",
+        "bucket": "formula",
+        "ok": true,
+        "ms": 1891,
+        "chars": 210
+      },
+      {
+        "bbox": [
+          826,
+          518,
+          910,
+          534
+        ],
+        "label": "formula_number",
+        "bucket": "text",
+        "ok": true,
+        "ms": 1452,
+        "chars": 8
+      },
+      {
+        "bbox": [
+          80,
+          554,
+          776,
+          570
+        ],
+        "label": "text",
+        "bucket": "text",
+        "ok": true,
+        "ms": 983,
+        "chars": 60
+      },
+      {
+        "bbox": [
+          223,
+          579,
+          778,
+          617
+        ],
+        "label": "display_formula",
+        "bucket": "formula",
+        "ok": true,
+        "ms": 2375,
+        "chars": 275
+      },
+      {
+        "bbox": [
+          826,
+          587,
+          909,
+          604
+        ],
+        "label": "formula_number",
+        "bucket": "text",
+        "ok": true,
+        "ms": 1969,
+        "chars": 8
+      },
+      {
+        "bbox": [
+          80,
+          625,
+          796,
+          642
+        ],
+        "label": "text",
+        "bucket": "text",
+        "ok": true,
+        "ms": 952,
+        "chars": 62
+      },
+      {
+        "bbox": [
+          200,
+          651,
+          791,
+          783
+        ],
+        "label": "display_formula",
+        "bucket": "formula",
+        "ok": true,
+        "ms": 4905,
+        "chars": 673
+      },
+      {
+        "bbox": [
+          79,
+          791,
+          460,
+          810
+        ],
+        "label": "text",
+        "bucket": "text",
+        "ok": true,
+        "ms": 4750,
+        "chars": 37
+      },
+      {
+        "bbox": [
+          165,
+          819,
+          821,
+          954
+        ],
+        "label": "display_formula",
+        "bucket": "formula",
+        "ok": true,
+        "ms": 5375,
+        "chars": 755
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2643,
+      "completion_tokens": 1583,
+      "total_tokens": 4226
+    },
+    "layout_ms": 2952,
+    "concurrency": 2
+  }
+}

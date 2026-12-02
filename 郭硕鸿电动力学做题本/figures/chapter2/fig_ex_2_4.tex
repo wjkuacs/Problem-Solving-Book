@@ -1,0 +1,32 @@
+\begin{tikzpicture}[scale=1.0]
+  % Two concentric conducting spherical shells with two dielectrics (Fig 2-4)
+  % Outer shell (hatched ring)
+  \fill[ground] (0,0) circle (2.0);
+  \draw[thick] (0,0) circle (2.0);
+  \fill[white] (0,0) circle (1.75);
+  \draw[thick] (0,0) circle (1.75);
+
+  % Inner shell (hatched ring)
+  \fill[ground] (0,0) circle (0.68);
+  \draw[thick] (0,0) circle (0.68);
+  \fill[white] (0,0) circle (0.48);
+  \draw[thick] (0,0) circle (0.48);
+
+  % Vertical dividing line between left (eps1) and right (eps2)
+  \draw[thick] (0, 0.68) -- (0, 1.75);
+  \draw[thick] (0, -0.68) -- (0, -1.75);
+
+  % Radial electric field arrows
+  \foreach \ang in {115, 145, 180, 215, 245} {
+    \draw[efield] (\ang:0.74) -- (\ang:1.68);
+  }
+  \foreach \ang in {-65, -35, 0, 35, 65} {
+    \draw[efield] (\ang:0.74) -- (\ang:1.68);
+  }
+
+  % Labels
+  \node[font=\small] at (-1.22, 0.55) {$\varepsilon_1$};
+  \node[font=\small] at (1.22, 0.55) {$\varepsilon_2$};
+  \node[font=\small] at (-0.28, 1.25) {$\vec{E}_1$};
+  \node[font=\small] at (0.28, 1.25) {$\vec{E}_2$};
+\end{tikzpicture}

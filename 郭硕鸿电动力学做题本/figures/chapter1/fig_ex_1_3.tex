@@ -1,0 +1,33 @@
+\begin{tikzpicture}[scale=1.05]
+  % Parallel plate capacitor with two dielectric layers (Fig 1-16)
+  % Bottom plate
+  \fill[ground] (0,0) rectangle (4.5,0.22);
+  \draw[thick] (0,0) -- (4.5,0) -- (4.5,0.22) -- (0,0.22) -- cycle;
+  \node[left] at (-0.1, 0.11) {$+\sigma_{\mathrm{f}}$};
+
+  % Dielectric 1 (lower)
+  \draw[thick] (0,0.22) -- (0,1.15);
+  \draw[thick] (4.5,0.22) -- (4.5,1.15);
+  \node[right] at (4.6, 0.68) {$\varepsilon_1$};
+
+  % Interface
+  \draw[thick] (0,1.15) -- (4.5,1.15);
+
+  % Dielectric 2 (upper)
+  \draw[thick] (0,1.15) -- (0,2.08);
+  \draw[thick] (4.5,1.15) -- (4.5,2.08);
+  \node[right] at (4.6, 1.62) {$\varepsilon_2$};
+
+  % Top plate
+  \fill[ground] (0,2.08) rectangle (4.5,2.30);
+  \draw[thick] (0,2.08) -- (4.5,2.08) -- (4.5,2.30) -- (0,2.30) -- cycle;
+  \node[left] at (-0.1, 2.19) {$-\sigma_{\mathrm{f}}$};
+
+  % Electric field arrows
+  \foreach \x in {0.65, 1.35, 2.25, 3.15, 3.85} {
+    \draw[efield] (\x, 0.25) -- (\x, 1.12);
+    \draw[efield] (\x, 1.18) -- (\x, 2.05);
+  }
+  \node[fill=white, inner sep=1.5pt, font=\small] at (2.25, 0.68) {$\vec{E}_1$};
+  \node[fill=white, inner sep=1.5pt, font=\small] at (2.25, 1.62) {$\vec{E}_2$};
+\end{tikzpicture}

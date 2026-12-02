@@ -1,0 +1,279 @@
+{
+  "page": "page_109",
+  "source_file": "d:\\Work\\Problem-Solving-Book\\_work\\guoshuohong_ed\\pages\\page_109.png",
+  "mode": "region",
+  "result": {
+    "mode": "region",
+    "regions": 20,
+    "markdown": "强度最多只是 \\(\\rho\\) 的函数，即 \\(B_{1} = B_{1}(\\rho)e_{z}\\)，它满足方程 \\(\\nabla \\cdot B_{1} = 0\\)。因外部 \\(J = 0\\)，故方程 \\(\\nabla \\times B_{1} = 0\\)，由此有 \\(\\partial B_{1}(\\rho) / \\partial \\rho = 0\\)，可知 \\(B_{1}(\\rho)\\) 只能是常量。在 \\(\\rho \\to \\infty\\) 处，原外场应当基本上不受影响，于是有\n\n$$\n\\boldsymbol {B} _ {1} = B _ {0} \\boldsymbol {e} _ {s} \\tag{3.5.26}\n$$\n\n在柱体内，将矢量方程(3.5.9)式中的 \\(\\lambda_{L}\\) 换为 \\(\\lambda_{p}\\)。由对称性，柱体内的磁感应强度也只能是 \\(\\rho\\) 的函数，即 \\(B_{2}=B_{2}(\\rho)e_{z}\\)，它也满足 \\(\\nabla\\cdot B_{2}=0\\)。现在，(3.5.9)式简化为标量方程：\n\n$$\n\\frac {\\mathrm{d} ^ {2} B _ {2} (\\rho)}{\\mathrm{d} \\rho^ {2}} + \\frac {1}{\\rho} \\frac {\\mathrm{d} B _ {2} (\\rho)}{\\mathrm{d} \\rho} - \\kappa^ {2} B _ {2} (\\rho) = 0 \\tag{3.5.27}\n$$\n\n这是零阶虚宗量贝塞 \\(B_{0}\\) 方程，有限 \\(\\kappa = 1 / \\lambda_{0}\\)，应值为 0 即 \\(B_{0}\\) 应值为 0，故此方程的解应为 \\(P_{2} = C_{0}(\\kappa\\rho)e_{2}\\)，其中 \\(C\\) 为常数，\\(\\lambda_{0}\\) 为零阶虚宗量贝塞函数。在 \\(\\rho = a\\) 即柱体表面，由边值关系（图 5.5）式数解一，可确定函数 \\(C = B_{0}/\\rho_{0}(a)\\)。于是\n\n$$\n\\boldsymbol {B} _ {2} = B _ {0} \\frac {\\mathrm{I} _ {0} (\\kappa \\rho)}{\\mathrm{I} _ {0} (\\kappa a)} \\boldsymbol {e} _ {z} \\tag{3.5.28}\n$$\n\n再由(3.5.7)式的第二式，得柱体内超导电流密度为\n\n$$\n\\boldsymbol {J} _ {\\mathrm{s}} = - \\frac {\\kappa B _ {0}}{\\mu_ {0}} \\frac {\\mathrm{I} _ {1} (\\kappa \\rho)}{\\mathrm{I} _ {0} (\\kappa a)} \\boldsymbol {e} _ {\\phi} \\tag{3.5.29}\n$$\n\n讨论 ① 当圆柱半径 \\(a \\gg\\) 有效穿透深度 \\(\\lambda_{p}\\)，即 \\(\\kappa a = a / \\lambda_{p} \\gg 1\\)，可在柱面附近将虚宗量贝塞尔函数作渐近展开，得 \\(\\mathrm{I}_{0}(\\kappa \\rho) / \\mathrm{I}_{0}(\\kappa a) \\approx \\mathrm{e}^{-\\kappa (\\dot{a} - \\rho)}\\)。可见 \\(B_{2}\\) 和 \\(J_{s}\\) 都是随着透入深度增加即 \\(\\rho\\) 的减小而指数衰减。② 超导电流 \\(J_{s}\\) 在柱体内产生的磁场沿 \\(-e_{z}\\) 方向，部分地抵消了进入柱体内的外磁场，导致总磁感应强度 \\(B_{2}\\) 随着透入深度增加而衰减。③ 将 \\(J_{s}\\) 积分，可得单位长度超导电流为 \\(-(B_{0} / \\mu_{0}) [1 - \\mathrm{I}_{0}^{-1}(\\kappa a)] e_{\\phi}\\)。④ 当 \\(\\kappa \\alpha \\rightarrow \\infty\\)，\\(\\mathrm{I}_{0}^{-1}(\\kappa a) \\rightarrow 0\\)，超导电流理想化为面电流，密度为 \\(\\alpha_{s} = -(B_{0} / \\mu_{0}) e_{\\phi}\\)，它在柱内产生的磁场为 \\(B_{s} = -B_{0} e_{z}\\)，因此完全抵消了进入柱内的原外场，使 \\(B_{2} = 0\\)，这是理想迈斯纳态。\n\n如果超导体的边界为球面，也可以提出一系列问题，比如磁铁或电流环与超导球同时存在时，求解磁场分布以及它们之间的相互作用力。解决这些问题，需要求解球坐标中的矢量亥姆霍兹方程(3.5.9)式。对此，人们已经建立了系统的方法 $^{①}$。\n\n(2) 理想迈斯纳态下场分布的求解 此时超导体内部 \\(B=0, J_{s}=0\\)。超导电流视为面电流。只需求解外部的磁场，它必须满足静磁场的基本方程和边值关系（3.5.15）式。根据已知的场源，可以选择磁标势法、镜像法或其他方法求解。\n\n例 3.8 半径为 \\(a\\)、处于理想迈斯纳态的超导球置于均匀磁场 \\(B_{0}\\) 中. 求外部真空中的磁场分布, 以及球面的超导电流密度.\n\n解 此问题类似于在均匀电场中放入导体球(见 §2.3 例 2.7). 球外 \\(B=\\mu_{0}H\\)，磁场方程为 \\(\\nabla\\times H=0, \\nabla\\cdot B=\\mu_{0}\\nabla\\cdot H=0\\)，可引入磁标势 \\(\\varphi\\)，使 \\(H=-\\nabla\\varphi\\)，且 \\(\\varphi\\) 满足方程 \\(\\nabla^{2}\\varphi=0\\)。以球心为坐标原点，令 \\(B_{0}=B_{0}e_{z}\\)。由轴对称性，且 \\(R\\to\\infty\\) 处，\\(\\varphi\\to-H_{0}R\\cos\\theta\\)，方程 \\(\\nabla^{2}\\varphi=0\\) 的解应有形式",
+    "region_results": [
+      {
+        "bbox": [
+          648,
+          30,
+          883,
+          45
+        ],
+        "label": "header",
+        "bucket": "text",
+        "ok": true,
+        "ms": 735,
+        "chars": 17
+      },
+      {
+        "bbox": [
+          894,
+          32,
+          916,
+          43
+        ],
+        "label": "number",
+        "bucket": "text",
+        "ok": true,
+        "ms": 422,
+        "chars": 2
+      },
+      {
+        "bbox": [
+          75,
+          84,
+          912,
+          128
+        ],
+        "label": "text",
+        "bucket": "text",
+        "ok": true,
+        "ms": 2219,
+        "chars": 244
+      },
+      {
+        "bbox": [
+          451,
+          136,
+          540,
+          153
+        ],
+        "label": "display_formula",
+        "bucket": "formula",
+        "ok": true,
+        "ms": 2436,
+        "chars": 57
+      },
+      {
+        "bbox": [
+          827,
+          135,
+          912,
+          151
+        ],
+        "label": "formula_number",
+        "bucket": "text",
+        "ok": true,
+        "ms": 813,
+        "chars": 8
+      },
+      {
+        "bbox": [
+          73,
+          160,
+          918,
+          205
+        ],
+        "label": "text",
+        "bucket": "text",
+        "ok": true,
+        "ms": 1750,
+        "chars": 165
+      },
+      {
+        "bbox": [
+          329,
+          211,
+          662,
+          254
+        ],
+        "label": "display_formula",
+        "bucket": "formula",
+        "ok": true,
+        "ms": 2686,
+        "chars": 167
+      },
+      {
+        "bbox": [
+          827,
+          225,
+          912,
+          242
+        ],
+        "label": "formula_number",
+        "bucket": "text",
+        "ok": true,
+        "ms": 1500,
+        "chars": 8
+      },
+      {
+        "bbox": [
+          73,
+          262,
+          914,
+          332
+        ],
+        "label": "text",
+        "bucket": "text",
+        "ok": true,
+        "ms": 2391,
+        "chars": 235
+      },
+      {
+        "bbox": [
+          416,
+          339,
+          574,
+          379
+        ],
+        "label": "display_formula",
+        "bucket": "formula",
+        "ok": true,
+        "ms": 3016,
+        "chars": 125
+      },
+      {
+        "bbox": [
+          826,
+          350,
+          910,
+          366
+        ],
+        "label": "formula_number",
+        "bucket": "text",
+        "ok": true,
+        "ms": 1172,
+        "chars": 8
+      },
+      {
+        "bbox": [
+          72,
+          387,
+          545,
+          405
+        ],
+        "label": "text",
+        "bucket": "text",
+        "ok": true,
+        "ms": 686,
+        "chars": 26
+      },
+      {
+        "bbox": [
+          397,
+          412,
+          587,
+          453
+        ],
+        "label": "display_formula",
+        "bucket": "formula",
+        "ok": true,
+        "ms": 1545,
+        "chars": 164
+      },
+      {
+        "bbox": [
+          825,
+          423,
+          910,
+          439
+        ],
+        "label": "formula_number",
+        "bucket": "text",
+        "ok": true,
+        "ms": 1391,
+        "chars": 8
+      },
+      {
+        "bbox": [
+          73,
+          458,
+          913,
+          634
+        ],
+        "label": "text",
+        "bucket": "text",
+        "ok": true,
+        "ms": 5454,
+        "chars": 679
+      },
+      {
+        "bbox": [
+          71,
+          638,
+          913,
+          709
+        ],
+        "label": "text",
+        "bucket": "text",
+        "ok": true,
+        "ms": 6313,
+        "chars": 116
+      },
+      {
+        "bbox": [
+          73,
+          714,
+          912,
+          785
+        ],
+        "label": "text",
+        "bucket": "text",
+        "ok": true,
+        "ms": 2405,
+        "chars": 119
+      },
+      {
+        "bbox": [
+          71,
+          789,
+          910,
+          836
+        ],
+        "label": "text",
+        "bucket": "text",
+        "ok": true,
+        "ms": 2092,
+        "chars": 73
+      },
+      {
+        "bbox": [
+          75,
+          839,
+          910,
+          915
+        ],
+        "label": "text",
+        "bucket": "text",
+        "ok": true,
+        "ms": 3530,
+        "chars": 325
+      },
+      {
+        "bbox": [
+          103,
+          941,
+          646,
+          960
+        ],
+        "label": "footnote",
+        "bucket": "text",
+        "ok": true,
+        "ms": 3250,
+        "chars": 76
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2847,
+      "completion_tokens": 1517,
+      "total_tokens": 4364
+    },
+    "layout_ms": 2952,
+    "concurrency": 2
+  }
+}

@@ -1,0 +1,28 @@
+\begin{tikzpicture}[scale=1.0]
+  % Coaxial transmission line (Fig 1-17a)
+  % Outer cylinder cross section (front face)
+  \draw[thick, fill=gray!10] (0,0) circle (1.65);
+  \draw[thick, fill=white] (0,0) circle (1.35);
+  % Inner conductor cross section (front face)
+  \draw[thick, fill=gray!35] (0,0) circle (0.45);
+
+  % 3D perspective lines extending back-right
+  \draw[thick] (50:1.65) -- ++(2.2, 0.55);
+  \draw[thick] (-50:1.65) -- ++(2.2, 0.55);
+  \draw[thick] ($(2.2, 0.55) + (-50:1.65)$) arc (-50:50:1.65);
+
+  % Radii a and b
+  \draw[->, >=Latex, thin] (0,0) -- (150:0.45) node[midway, above, font=\scriptsize] {$a$};
+  \draw[->, >=Latex, thin] (0,0) -- (-135:1.35) node[pos=0.7, left, font=\scriptsize] {$b$};
+
+  % Radial E arrows
+  \foreach \ang in {30, 90, 210, 270, 330} {
+    \draw[efield] (\ang:0.52) -- (\ang:1.28);
+  }
+  % Azimuthal H dashed circle
+  \draw[bfield, dashed, ->] (0:0.92) arc (0:340:0.92);
+
+  % Legend
+  \draw[efield] (0.2, -2.1) -- (0.9, -2.1) node[right, black, font=\small] {$\vec{E}$};
+  \draw[bfield, dashed] (0.2, -2.5) -- (0.9, -2.5) node[right, black, font=\small] {$\vec{H}$};
+\end{tikzpicture}

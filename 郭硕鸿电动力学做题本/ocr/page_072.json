@@ -1,0 +1,370 @@
+{
+  "page": "page_072",
+  "source_file": "d:\\Work\\Problem-Solving-Book\\_work\\guoshuohong_ed\\pages\\page_072.png",
+  "mode": "region",
+  "result": {
+    "mode": "region",
+    "regions": 27,
+    "markdown": "$$\n\\vec {\\nabla} ^ {2} \\varphi = - \\frac {1}{\\varepsilon_ {0}} \\rho \\tag{2.5.14}\n$$\n\n取 \\(\\psi\\) 为格林函数 \\(G(x, x')\\)，它满足方程(2.5.8)，为方便起见，我们把格林公式中的积分变量 \\(x\\) 改为 \\(x'\\)，\\(G\\) 中的 \\(x\\) 与 \\(x'\\) 互换，得\n\n$$\n\\begin{array}{l} \\int_ {V} [ G (\\boldsymbol {x} ^ {\\prime}, \\boldsymbol {x}) \\nabla^ {\\prime 2} \\varphi (\\boldsymbol {x} ^ {\\prime}) - \\varphi (\\boldsymbol {x} ^ {\\prime}) \\nabla^ {\\prime 2} G (\\boldsymbol {x} ^ {\\prime}, \\boldsymbol {x}) ] \\mathrm{d} V ^ {\\prime} \\\\ = \\oint_ {S} \\left[ G (\\boldsymbol {x} ^ {\\prime}, \\boldsymbol {x}) \\frac {\\partial \\varphi (\\boldsymbol {x} ^ {\\prime})}{\\partial n ^ {\\prime}} - \\varphi (\\boldsymbol {x} ^ {\\prime}) \\frac {\\partial}{\\partial n ^ {\\prime}} G (\\boldsymbol {x} ^ {\\prime}, \\boldsymbol {x}) \\right] \\mathrm{d} S ^ {\\prime} \\end{array} \\tag{2.5.15}\n$$\n\n由(2.5.8)式和(2.5.4)式，上式左边第二项为\n\n$$\n\\frac {1}{\\varepsilon_ {0}} \\int \\varphi (\\boldsymbol {x} ^ {\\prime}) \\delta (\\boldsymbol {x} ^ {\\prime} - \\boldsymbol {x}) \\mathrm{d} V ^ {\\prime} = \\frac {1}{\\varepsilon_ {0}} \\varphi (\\boldsymbol {x})\n$$\n\n(2.5.15)式左边第一项用(2.5.14)式代人，即得\n\n$$\n\\begin{array}{l} \\varphi (\\boldsymbol {x}) = \\int_ {V} G (\\boldsymbol {x} ^ {\\prime}, \\boldsymbol {x}) \\rho (\\boldsymbol {x} ^ {\\prime}) \\mathrm{d} V ^ {\\prime} + \\varepsilon_ {0} \\oint_ {S} \\left[ G (\\boldsymbol {x} ^ {\\prime}, \\boldsymbol {x}) \\frac {\\partial \\varphi}{\\partial n ^ {\\prime}} - \\right. \\\\ \\left. \\varphi (\\boldsymbol {x} ^ {\\prime}) \\frac {\\partial}{\\partial n ^ {\\prime}} G (\\boldsymbol {x} ^ {\\prime}, \\boldsymbol {x}) \\right] \\mathrm{d} S ^ {\\prime} \\end{array} \\tag{2.5.16}\n$$\n\n在第一类边值问题中，格林函数满足边界条件\n\n$$\nG (\\boldsymbol {x} ^ {\\prime}, \\boldsymbol {x}) = 0, \\quad \\text {当} \\boldsymbol {x} ^ {\\prime} \\text {在} S \\text {上} \\tag{2.5.17}\n$$\n\n由(2.5.16)式得第一类边值问题的解：\n\n$$\n\\begin{array}{l} \\varphi (\\boldsymbol {x}) = \\int_ {V} G \\left(\\boldsymbol {x} ^ {\\prime}, \\boldsymbol {x}\\right) \\rho \\left(\\boldsymbol {x} ^ {\\prime}\\right) \\mathrm {d} V ^ {\\prime} - \\\\ \\varepsilon_ {0} \\oint_ {S} \\varphi \\left(\\boldsymbol {x} ^ {\\prime}\\right) \\frac {\\partial}{\\partial n ^ {\\prime}} G \\left(\\boldsymbol {x} ^ {\\prime}, \\boldsymbol {x}\\right) \\mathrm {d} S ^ {\\prime} \\\\ \\end{array} \\tag{2.5.18}\n$$\n\n由此公式，只要知道格林函数 \\(G(x', x)\\)，在给定边界上的 \\(\\varphi|_{s}\\) 值情形下就可算出区域内的 \\(\\varphi(x)\\)，因而第一类边值问题完全解决。\n\n对第二类边值问题，由于 \\(G(x', x)\\) 是 \\(x\\) 点处单位点电荷所产生的电势，其电场强度通量在边界面 \\(S\\) 上应等于 \\(\\frac{1}{\\varepsilon_0}\\)，即\n\n$$\n- \\oint_ {S} \\frac {\\partial G (\\boldsymbol {x} ^ {\\prime} , \\boldsymbol {x})}{\\partial \\boldsymbol {r} ^ {\\prime}} d S ^ {\\prime} = \\frac {1}{\\varepsilon_ {0}}\n$$\n\n满足上式的最简单的边界条件是(2.5.7)式，即\n\n$$\n\\left. \\frac {\\partial G (x ^ {\\prime} , x)}{\\partial n ^ {\\prime}} \\right| _ {x ^ {\\prime} \\in S} = - \\frac {1}{\\varepsilon_ {0} S} \\tag{2.5.19}\n$$\n\n其中 S 是界面的总面积. 由 (2.5.16) 式得第二类边值问题的解：\n\n$$\n\\begin{array}{l} \\varphi (x) = \\int_ {V} G (x ^ {\\prime}, x) \\rho (x ^ {\\prime}) \\mathrm{d} V + \\\\ \\sum_ {s} \\oint_ {s} G (x ^ {\\prime}, x) \\frac {\\partial \\varphi (x ^ {\\prime})}{\\partial n ^ {s}} \\mathrm{d} s + \\langle \\varphi \\rangle_ {s} \\end{array} \\tag{2.5.20}\n$$",
+    "region_results": [
+      {
+        "bbox": [
+          129,
+          33,
+          153,
+          45
+        ],
+        "label": "number",
+        "bucket": "text",
+        "ok": true,
+        "ms": 422,
+        "chars": 2
+      },
+      {
+        "bbox": [
+          160,
+          32,
+          312,
+          47
+        ],
+        "label": "header",
+        "bucket": "text",
+        "ok": true,
+        "ms": 655,
+        "chars": 7
+      },
+      {
+        "bbox": [
+          476,
+          87,
+          586,
+          124
+        ],
+        "label": "display_formula",
+        "bucket": "formula",
+        "ok": true,
+        "ms": 827,
+        "chars": 68
+      },
+      {
+        "bbox": [
+          855,
+          97,
+          937,
+          114
+        ],
+        "label": "formula_number",
+        "bucket": "text",
+        "ok": true,
+        "ms": 891,
+        "chars": 8
+      },
+      {
+        "bbox": [
+          125,
+          132,
+          943,
+          175
+        ],
+        "label": "text",
+        "bucket": "text",
+        "ok": true,
+        "ms": 1266,
+        "chars": 107
+      },
+      {
+        "bbox": [
+          306,
+          186,
+          756,
+          262
+        ],
+        "label": "display_formula",
+        "bucket": "formula",
+        "ok": true,
+        "ms": 3844,
+        "chars": 587
+      },
+      {
+        "bbox": [
+          854,
+          236,
+          936,
+          254
+        ],
+        "label": "formula_number",
+        "bucket": "text",
+        "ok": true,
+        "ms": 3155,
+        "chars": 8
+      },
+      {
+        "bbox": [
+          126,
+          270,
+          531,
+          288
+        ],
+        "label": "text",
+        "bucket": "text",
+        "ok": true,
+        "ms": 764,
+        "chars": 27
+      },
+      {
+        "bbox": [
+          380,
+          297,
+          677,
+          335
+        ],
+        "label": "display_formula",
+        "bucket": "formula",
+        "ok": true,
+        "ms": 1702,
+        "chars": 207
+      },
+      {
+        "bbox": [
+          128,
+          341,
+          550,
+          360
+        ],
+        "label": "text",
+        "bucket": "text",
+        "ok": true,
+        "ms": 1719,
+        "chars": 29
+      },
+      {
+        "bbox": [
+          308,
+          371,
+          749,
+          450
+        ],
+        "label": "display_formula",
+        "bucket": "formula",
+        "ok": true,
+        "ms": 2922,
+        "chars": 486
+      },
+      {
+        "bbox": [
+          851,
+          424,
+          934,
+          441
+        ],
+        "label": "formula_number",
+        "bucket": "text",
+        "ok": true,
+        "ms": 2702,
+        "chars": 8
+      },
+      {
+        "bbox": [
+          165,
+          458,
+          565,
+          477
+        ],
+        "label": "text",
+        "bucket": "text",
+        "ok": true,
+        "ms": 625,
+        "chars": 20
+      },
+      {
+        "bbox": [
+          402,
+          484,
+          657,
+          502
+        ],
+        "label": "display_formula",
+        "bucket": "formula",
+        "ok": true,
+        "ms": 1172,
+        "chars": 121
+      },
+      {
+        "bbox": [
+          850,
+          484,
+          933,
+          501
+        ],
+        "label": "formula_number",
+        "bucket": "text",
+        "ok": true,
+        "ms": 1125,
+        "chars": 8
+      },
+      {
+        "bbox": [
+          127,
+          509,
+          466,
+          527
+        ],
+        "label": "text",
+        "bucket": "text",
+        "ok": true,
+        "ms": 719,
+        "chars": 21
+      },
+      {
+        "bbox": [
+          396,
+          538,
+          693,
+          610
+        ],
+        "label": "display_formula",
+        "bucket": "formula",
+        "ok": true,
+        "ms": 2483,
+        "chars": 407
+      },
+      {
+        "bbox": [
+          850,
+          584,
+          932,
+          602
+        ],
+        "label": "formula_number",
+        "bucket": "text",
+        "ok": true,
+        "ms": 2358,
+        "chars": 8
+      },
+      {
+        "bbox": [
+          126,
+          621,
+          935,
+          664
+        ],
+        "label": "text",
+        "bucket": "text",
+        "ok": true,
+        "ms": 1188,
+        "chars": 94
+      },
+      {
+        "bbox": [
+          124,
+          670,
+          935,
+          731
+        ],
+        "label": "text",
+        "bucket": "text",
+        "ok": true,
+        "ms": 1907,
+        "chars": 99
+      },
+      {
+        "bbox": [
+          429,
+          741,
+          632,
+          779
+        ],
+        "label": "display_formula",
+        "bucket": "formula",
+        "ok": true,
+        "ms": 2047,
+        "chars": 164
+      },
+      {
+        "bbox": [
+          124,
+          787,
+          536,
+          805
+        ],
+        "label": "text",
+        "bucket": "text",
+        "ok": true,
+        "ms": 1436,
+        "chars": 24
+      },
+      {
+        "bbox": [
+          429,
+          812,
+          630,
+          852
+        ],
+        "label": "display_formula",
+        "bucket": "formula",
+        "ok": true,
+        "ms": 1327,
+        "chars": 136
+      },
+      {
+        "bbox": [
+          850,
+          825,
+          932,
+          842
+        ],
+        "label": "formula_number",
+        "bucket": "text",
+        "ok": true,
+        "ms": 1202,
+        "chars": 8
+      },
+      {
+        "bbox": [
+          123,
+          858,
+          677,
+          877
+        ],
+        "label": "text",
+        "bucket": "text",
+        "ok": true,
+        "ms": 797,
+        "chars": 37
+      },
+      {
+        "bbox": [
+          333,
+          888,
+          682,
+          963
+        ],
+        "label": "display_formula",
+        "bucket": "formula",
+        "ok": true,
+        "ms": 2141,
+        "chars": 257
+      },
+      {
+        "bbox": [
+          850,
+          938,
+          934,
+          955
+        ],
+        "label": "formula_number",
+        "bucket": "text",
+        "ok": true,
+        "ms": 1905,
+        "chars": 8
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2952,
+      "completion_tokens": 1346,
+      "total_tokens": 4298
+    },
+    "layout_ms": 3436,
+    "concurrency": 2
+  }
+}

@@ -1,0 +1,344 @@
+{
+  "page": "page_026",
+  "source_file": "d:\\Work\\Problem-Solving-Book\\_work\\guoshuohong_ed\\pages\\page_026.png",
+  "mode": "region",
+  "result": {
+    "mode": "region",
+    "regions": 25,
+    "markdown": "由于 \\(r = |x - x'| = \\sqrt{(x - x')^2 + (y - y')^2 + (z - z')^2}\\)，因而对 \\(r\\) 的函数而言，对 \\(x\\) 微分与对 \\(x'\\) 微分仅差一负号，因此上式可写为\n\n$$\n\\nabla \\cdot \\boldsymbol {A} = - \\frac {\\mu_ {0}}{4 \\pi} \\int_ {V} J (\\boldsymbol {x} ^ {\\prime}) \\cdot \\nabla^ {\\prime} \\frac {1}{r} d V ^ {\\prime}\n$$\n\n用附录(I.19)式得\n\n$$\n\\nabla \\cdot \\boldsymbol {A} = - \\frac {\\mu_ {0}}{4 \\pi} \\int_ {V} \\nabla^ {\\prime} \\cdot \\left[ \\boldsymbol {J} (\\boldsymbol {x} ^ {\\prime}) \\frac {1}{r} \\right] \\mathrm{d} V ^ {\\prime} + \\frac {\\mu_ {0}}{4 \\pi} \\int_ {V} \\frac {1}{r} \\nabla^ {\\prime} \\cdot \\boldsymbol {J} (\\boldsymbol {x} ^ {\\prime}) \\mathrm{d} V ^ {\\prime}\n$$\n\n上式右边第一项可电流为面积，没有由于积分区均包括所流电流在内，没有电流通过区域V的界面S，因而这面积分为零。在右边第二项中，恒恒定电流的连续性有 \\( V' \\cdot J(x') = 0 \\)，在这积分\n\n$$\n\\nabla \\cdot \\boldsymbol {A} ^ {\\prime} = 0 \\tag{1.2.17}\n$$\n\n再计算 \\(\\nabla^{2}A\\)。由(1.2.15)式，有\n\n$$\n\\nabla^ {2} \\boldsymbol {A} = \\frac {\\mu_ {0}}{4 \\pi} \\int_ {V} \\boldsymbol {J} (\\boldsymbol {x} ^ {\\prime}) \\nabla^ {2} \\frac {1}{r} \\mathrm{d} V ^ {\\prime} = - \\frac {\\mu_ {0}}{4 \\pi} \\int_ {V} \\boldsymbol {J} (\\boldsymbol {x} ^ {\\prime}) \\nabla \\cdot \\frac {\\boldsymbol {r}}{r ^ {3}} \\mathrm{d} V ^ {\\prime}\n$$\n\n由直接计算，当 \\(r \\neq 0\\) 时 \\(\\nabla \\cdot \\frac{1}{r^3} = 0\\)，因此上式的积积函数只可能在 \\(x' = x\\) 点处不为零，因而体积为仅需对点 \\(x\\) 点的小球积分。这时可得 \\(f(x') = f(x)\\)，推出积分等于外，而\n\n$$\n\\int_ {V} \\nabla \\cdot \\frac {\\boldsymbol {r}}{r ^ {3}} \\mathrm{d} V ^ {\\prime} = - \\int_ {V} \\nabla^ {\\prime} \\cdot \\frac {\\boldsymbol {r}}{r ^ {3}} \\mathrm{d} V ^ {\\prime} = - \\oint_ {S} \\frac {\\boldsymbol {r}}{r ^ {3}} \\cdot \\mathrm{d} S ^ {\\prime}\n$$\n\n注意 \\(r\\) 是由源点 \\(x'\\) 指向场点 \\(x\\) 的矢径，它和面元 \\(dS'\\) 反向，因此上式为\n\n$$\n- \\oint_ {S} \\frac {\\boldsymbol {r}}{r ^ {3}} \\cdot \\mathrm{d} \\boldsymbol {S} ^ {\\prime} = \\oint_ {S} \\frac {1}{r ^ {2}} \\mathrm{d} S ^ {\\prime} = \\oint \\mathrm{d} \\Omega = 4 \\pi\n$$\n\n因此得\n\n$$\n\\nabla^ {2} \\boldsymbol {A} = - \\mu_ {0} \\boldsymbol {J} \\tag{1.2.18}\n$$\n\n把(1.2.17)式和(1.2.18)式代入(1.2.16)式得\n\n$$\n\\nabla \\times \\boldsymbol {B} = \\mu_ {0} \\boldsymbol {J} \\tag{1.2.11}\n$$\n\n由以上推导可13式场的微方程(1.2)是式和(1.3)式是毕奥-萨伐尔定律的推论。毕奥-萨伐尔定律在恒定电流情况下成立。实践证明，\\(\\nabla \\cdot B = 0\\) 在一般变化磁场下也是成立的，而 \\(\\nabla \\times B = 0\\) 只在恒定情况下成立，在一般情况下需要推广。\n\n例 1.2 恒定电流 I 均匀分布于半径为 a 的无穷长直导线内, 求空间各点的磁场强度, 并由此计算磁场的旋度.\n\n解 在与导线共线的平面上作一半径为r的圆，圆心在导线轴上。由对称性，在圆周各点的磁感应强度有相同数值，并沿圆周环绕方向。当 \\(t > 0\\) 时，通过圆内的总电流为 \\(I\\)，用安培环路定理得\n\n$$\n\\oint_ {L} \\boldsymbol {B} \\cdot \\mathrm{d} \\boldsymbol {l} = 2 \\pi r B = \\mu_ {0} I\n$$",
+    "region_results": [
+      {
+        "bbox": [
+          98,
+          30,
+          121,
+          42
+        ],
+        "label": "number",
+        "bucket": "text",
+        "ok": true,
+        "ms": 452,
+        "chars": 2
+      },
+      {
+        "bbox": [
+          127,
+          29,
+          391,
+          44
+        ],
+        "label": "header",
+        "bucket": "text",
+        "ok": true,
+        "ms": 764,
+        "chars": 15
+      },
+      {
+        "bbox": [
+          91,
+          85,
+          923,
+          131
+        ],
+        "label": "text",
+        "bucket": "text",
+        "ok": true,
+        "ms": 1422,
+        "chars": 117
+      },
+      {
+        "bbox": [
+          364,
+          139,
+          654,
+          175
+        ],
+        "label": "display_formula",
+        "bucket": "formula",
+        "ok": true,
+        "ms": 2172,
+        "chars": 152
+      },
+      {
+        "bbox": [
+          94,
+          185,
+          282,
+          202
+        ],
+        "label": "text",
+        "bucket": "text",
+        "ok": true,
+        "ms": 1342,
+        "chars": 11
+      },
+      {
+        "bbox": [
+          239,
+          212,
+          779,
+          248
+        ],
+        "label": "display_formula",
+        "bucket": "formula",
+        "ok": true,
+        "ms": 2280,
+        "chars": 331
+      },
+      {
+        "bbox": [
+          95,
+          256,
+          928,
+          324
+        ],
+        "label": "text",
+        "bucket": "text",
+        "ok": true,
+        "ms": 3016,
+        "chars": 102
+      },
+      {
+        "bbox": [
+          465,
+          327,
+          557,
+          348
+        ],
+        "label": "display_formula",
+        "bucket": "formula",
+        "ok": true,
+        "ms": 1485,
+        "chars": 47
+      },
+      {
+        "bbox": [
+          836,
+          329,
+          923,
+          347
+        ],
+        "label": "formula_number",
+        "bucket": "text",
+        "ok": true,
+        "ms": 750,
+        "chars": 8
+      },
+      {
+        "bbox": [
+          96,
+          357,
+          373,
+          375
+        ],
+        "label": "text",
+        "bucket": "text",
+        "ok": true,
+        "ms": 811,
+        "chars": 32
+      },
+      {
+        "bbox": [
+          281,
+          385,
+          738,
+          419
+        ],
+        "label": "display_formula",
+        "bucket": "formula",
+        "ok": true,
+        "ms": 2563,
+        "chars": 314
+      },
+      {
+        "bbox": [
+          96,
+          437,
+          927,
+          495
+        ],
+        "label": "text",
+        "bucket": "text",
+        "ok": true,
+        "ms": 3375,
+        "chars": 143
+      },
+      {
+        "bbox": [
+          316,
+          503,
+          708,
+          537
+        ],
+        "label": "display_formula",
+        "bucket": "formula",
+        "ok": true,
+        "ms": 2920,
+        "chars": 255
+      },
+      {
+        "bbox": [
+          98,
+          547,
+          713,
+          565
+        ],
+        "label": "text",
+        "bucket": "text",
+        "ok": true,
+        "ms": 2282,
+        "chars": 57
+      },
+      {
+        "bbox": [
+          356,
+          574,
+          673,
+          608
+        ],
+        "label": "display_formula",
+        "bucket": "formula",
+        "ok": true,
+        "ms": 1922,
+        "chars": 183
+      },
+      {
+        "bbox": [
+          100,
+          619,
+          170,
+          636
+        ],
+        "label": "text",
+        "bucket": "text",
+        "ok": true,
+        "ms": 1405,
+        "chars": 3
+      },
+      {
+        "bbox": [
+          457,
+          642,
+          570,
+          660
+        ],
+        "label": "display_formula",
+        "bucket": "formula",
+        "ok": true,
+        "ms": 719,
+        "chars": 60
+      },
+      {
+        "bbox": [
+          839,
+          642,
+          924,
+          659
+        ],
+        "label": "formula_number",
+        "bucket": "text",
+        "ok": true,
+        "ms": 811,
+        "chars": 8
+      },
+      {
+        "bbox": [
+          99,
+          668,
+          527,
+          686
+        ],
+        "label": "text",
+        "bucket": "text",
+        "ok": true,
+        "ms": 827,
+        "chars": 32
+      },
+      {
+        "bbox": [
+          456,
+          692,
+          571,
+          709
+        ],
+        "label": "display_formula",
+        "bucket": "formula",
+        "ok": true,
+        "ms": 1047,
+        "chars": 60
+      },
+      {
+        "bbox": [
+          839,
+          691,
+          925,
+          708
+        ],
+        "label": "formula_number",
+        "bucket": "text",
+        "ok": true,
+        "ms": 766,
+        "chars": 8
+      },
+      {
+        "bbox": [
+          100,
+          717,
+          929,
+          787
+        ],
+        "label": "text",
+        "bucket": "text",
+        "ok": true,
+        "ms": 1655,
+        "chars": 149
+      },
+      {
+        "bbox": [
+          100,
+          792,
+          930,
+          836
+        ],
+        "label": "text",
+        "bucket": "text",
+        "ok": true,
+        "ms": 2061,
+        "chars": 57
+      },
+      {
+        "bbox": [
+          100,
+          842,
+          931,
+          910
+        ],
+        "label": "text",
+        "bucket": "text",
+        "ok": true,
+        "ms": 1750,
+        "chars": 98
+      },
+      {
+        "bbox": [
+          416,
+          920,
+          613,
+          950
+        ],
+        "label": "display_formula",
+        "bucket": "formula",
+        "ok": true,
+        "ms": 1750,
+        "chars": 88
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2873,
+      "completion_tokens": 1277,
+      "total_tokens": 4150
+    },
+    "layout_ms": 2907,
+    "concurrency": 2
+  }
+}

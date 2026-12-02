@@ -1,0 +1,28 @@
+\begin{tikzpicture}[scale=1.0]
+  % Light sphere and moving frame Sigma' (Fig 6-3)
+  \draw[thick] (0,0) circle (1.6);
+
+  % Horizontal x-axis
+  \draw[axis] (-2.2, 0) -- (2.4, 0) node[below, font=\small] {$x$};
+
+  % Vertical axis for Sigma
+  \draw[axis] (0, -1.9) -- (0, 2.0) node[above, font=\small] {$\Sigma$};
+  \node[below left, font=\small] at (0,0) {$O$};
+
+  % Vertical axis for Sigma'
+  \draw[axis] (0.55, -1.9) -- (0.55, 2.0) node[above, font=\small] {$\Sigma'$};
+  \node[below right, font=\small] at (0.55,0) {$O'$};
+
+  % Velocity arrow v
+  \draw[vec] (0.65, 1.75) -- (1.35, 1.75) node[midway, above, font=\small] {$v$};
+
+  % Points P1, P2, P on circle
+  \node[dot_node] at (1.6, 0) {};
+  \node[below right, font=\small] at (1.6, 0) {$P_1$};
+
+  \node[dot_node] at (-1.6, 0) {};
+  \node[below left, font=\small] at (-1.6, 0) {$P_2$};
+
+  \node[dot_node] at (45:1.6) {};
+  \node[above right, font=\small] at (45:1.6) {$P$};
+\end{tikzpicture}

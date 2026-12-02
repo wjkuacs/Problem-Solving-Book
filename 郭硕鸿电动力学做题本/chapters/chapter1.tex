@@ -1,0 +1,168 @@
+\chapter{电磁现象的普遍规律}
+
+\section{正文例题}
+
+\begin{problem}{例 1.1}{第一章 $\cdot$ 正文例题}
+电荷 $Q$ 均匀分布于半径为 $a$ 的球体内，求各点的电场强度，并由此直接计算电场的散度。
+\end{problem}
+
+\begin{problem}{例 1.2}{第一章 $\cdot$ 正文例题}
+恒定电流 $I$ 均匀分布于半径为 $a$ 的无穷长直导线内，求空间各点的磁场强度，并由此计算磁场的旋度。
+\end{problem}
+
+\begin{problem}{例 1.3}{第一章 $\cdot$ 正文例题}
+无穷大平行板电容器内有两层介质（图 1-16），极板上电荷面密度为 $\pm\sigma_{\mathrm{f}}$，求电场和束缚电荷分布。
+\begin{center}
+\input{figures/chapter1/fig_ex_1_3.tex}
+
+{\small 图 1-16}
+\end{center}
+\end{problem}
+
+\begin{problem}{例 1.4}{第一章 $\cdot$ 正文例题}
+同轴传输线内导线半径为 $a$，外导线半径为 $b$，两导线间为均匀绝缘介质（图 1-17）。导线载有电流 $I$，两导线间的电压为 $U$。
+\begin{enumerate}[label=(\arabic*)]
+  \item 忽略导线的电阻，计算介质中的能流密度 $\vec{S}$ 和传输功率；
+  \item 计及内导线的有限电导率，计算通过内导线表面进入导线内的能流，证明它等于导线的损耗功率。
+\end{enumerate}
+\begin{center}
+\input{figures/chapter1/fig_ex_1_4.tex}
+
+{\small 图 1-17}
+\end{center}
+\end{problem}
+
+\section{课后习题}
+
+\begin{problem}{习题 1.1}{第一章 $\cdot$ 课后习题}
+根据算符 $\nabla$ 的微分性与矢量性，推导下列公式：
+\[
+  \nabla(\vec{A} \cdot \vec{B}) = \vec{B} \times (\nabla \times \vec{A}) + (\vec{B} \cdot \nabla)\vec{A} + \vec{A} \times (\nabla \times \vec{B}) + (\vec{A} \cdot \nabla)\vec{B}
+\]
+\[
+  \vec{A} \times (\nabla \times \vec{A}) = \frac{1}{2}\nabla A^2 - (\vec{A} \cdot \nabla)\vec{A}
+\]
+\end{problem}
+
+\begin{problem}{习题 1.2}{第一章 $\cdot$ 课后习题}
+设 $u$ 是空间坐标 $x, y, z$ 的函数，证明：
+\[
+  \nabla f(u) = \frac{\mathrm{d}f}{\mathrm{d}u}\nabla u
+\]
+\[
+  \nabla \cdot \vec{A}(u) = \nabla u \cdot \frac{\mathrm{d}\vec{A}}{\mathrm{d}u}
+\]
+\[
+  \nabla \times \vec{A}(u) = \nabla u \times \frac{\mathrm{d}\vec{A}}{\mathrm{d}u}
+\]
+\end{problem}
+
+\begin{problem}{习题 1.3}{第一章 $\cdot$ 课后习题}
+设 $r = \sqrt{(x - x')^2 + (y - y')^2 + (z - z')^2}$ 为源点 $\vec{x}'$ 到场点 $\vec{x}$ 的距离，$\vec{r}$ 的方向规定为从源点指向场点。
+\begin{enumerate}[label=(\arabic*)]
+  \item 证明下列结果，并体会对源变数求微商 $\left(\nabla' = \vec{e}_x \frac{\partial}{\partial x'} + \vec{e}_y \frac{\partial}{\partial y'} + \vec{e}_z \frac{\partial}{\partial z'}\right)$ 与对场变数求微商 $\left(\nabla = \vec{e}_x \frac{\partial}{\partial x} + \vec{e}_y \frac{\partial}{\partial y} + \vec{e}_z \frac{\partial}{\partial z}\right)$ 的关系：
+  \[
+    \nabla r = -\nabla' r = \frac{\vec{r}}{r}
+  \]
+  \[
+    \nabla \frac{1}{r} = -\nabla' \frac{1}{r} = -\frac{\vec{r}}{r^3}
+  \]
+  \[
+    \nabla \times \frac{\vec{r}}{r^3} = 0
+  \]
+  \[
+    \nabla \cdot \frac{\vec{r}}{r^3} = -\nabla' \cdot \frac{\vec{r}}{r^3} = 0 \quad (r \neq 0)
+  \]
+  （最后一式在 $r = 0$ 点不成立，见第二章 \S 5）。
+  \item 求 $\nabla \cdot \vec{r}$、$\nabla \times \vec{r}$、$(\vec{a} \cdot \nabla)\vec{r}$、$\nabla(\vec{a} \cdot \vec{r})$、$\nabla \cdot [\vec{E}_0 \sin(\vec{k} \cdot \vec{r})]$ 及 $\nabla \times [\vec{E}_0 \sin(\vec{k} \cdot \vec{r})]$，其中 $\vec{a}$、$\vec{k}$ 及 $\vec{E}_0$ 均为常矢量。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 1.4}{第一章 $\cdot$ 课后习题}
+应用数学中的高斯定理证明：
+\[
+  \int_V \mathrm{d}V\, \nabla \times \vec{f} = \oint_S \mathrm{d}\vec{S} \times \vec{f}
+\]
+应用斯托克斯（Stokes）定理 $\left(\oint_L \vec{f} \cdot \mathrm{d}\vec{l} = \int_S (\nabla \times \vec{f}) \cdot \mathrm{d}\vec{S}\right)$ 证明：
+\[
+  \int_S \mathrm{d}\vec{S} \times \nabla \varphi = \oint_L \mathrm{d}\vec{l}\, \varphi
+\]
+\end{problem}
+
+\begin{problem}{习题 1.5}{第一章 $\cdot$ 课后习题}
+已知一个电荷系统的电偶极矩定义为
+\[
+  \vec{p}(t) = \int_V \rho(\vec{x}', t)\vec{x}'\,\mathrm{d}V'
+\]
+利用电荷守恒定律 $\nabla \cdot \vec{J} + \frac{\partial \rho}{\partial t} = 0$ 证明 $\vec{p}$ 的变化率为
+\[
+  \frac{\mathrm{d}\vec{p}}{\mathrm{d}t} = \int_V \vec{J}(\vec{x}', t)\,\mathrm{d}V'
+\]
+\end{problem}
+
+\begin{problem}{习题 1.6}{第一章 $\cdot$ 课后习题}
+若 $\vec{m}$ 是常矢量，证明除 $R = 0$ 点以外，矢量 $\vec{A} = \frac{\vec{m} \times \vec{R}}{R^3}$ 的旋度等于标量 $\varphi = \frac{\vec{m} \cdot \vec{R}}{R^3}$ 的梯度的负值，即
+\[
+  \nabla \times \vec{A} = -\nabla \varphi \quad (R \neq 0)
+\]
+其中 $R$ 为坐标原点到场点的距离，$\vec{R}$ 的方向由原点指向场点。
+\end{problem}
+
+\begin{problem}{习题 1.7}{第一章 $\cdot$ 课后习题}
+有一内外半径分别为 $r_1$ 和 $r_2$ 的空心介质球，介质的电容率为 $\varepsilon$。使介质内均匀带电，静止自由电荷密度为 $\rho_{\mathrm{f}}$，求：
+\begin{enumerate}[label=(\arabic*)]
+  \item 空间各点的电场；
+  \item 极化体电荷和极化面电荷分布。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 1.8}{第一章 $\cdot$ 课后习题}
+内外半径分别为 $r_1$ 和 $r_2$ 的无穷长中空导体圆柱，沿轴向流有恒定均匀自由电流 $\vec{J}_{\mathrm{f}}$，导体的磁导率为 $\mu$。求磁感应强度和磁化电流。
+\end{problem}
+
+\begin{problem}{习题 1.9}{第一章 $\cdot$ 课后习题}
+证明均匀介质内部的极化电荷体密度 $\rho_{\mathrm{p}}$ 总是等于自由电荷体密度 $\rho_{\mathrm{f}}$ 的 $-\left(1 - \frac{\varepsilon_0}{\varepsilon}\right)$ 倍。
+\end{problem}
+
+\begin{problem}{习题 1.10}{第一章 $\cdot$ 课后习题}
+证明两个闭合的恒定电流圈之间的相互作用力大小相等，方向相反（但两个电流元之间的相互作用力一般并不服从牛顿第三定律）。
+\end{problem}
+
+\begin{problem}{习题 1.11}{第一章 $\cdot$ 课后习题}
+平行板电容器内有两层介质，它们的厚度分别为 $l_1$ 和 $l_2$，电容率为 $\varepsilon_1$ 和 $\varepsilon_2$，今在两板接上电动势为 $\mathcal{E}$ 的电池，求：
+\begin{enumerate}[label=(\arabic*)]
+  \item 电容器两板上的自由电荷面密度 $\omega_{\mathrm{f}}$；
+  \item 介质分界面上的自由电荷面密度 $\omega_{\mathrm{f}}$。
+\end{enumerate}
+若介质是漏电的，电导率分别为 $\sigma_1$ 和 $\sigma_2$，当电流达到恒定时，上述两问题的结果如何？
+\end{problem}
+
+\begin{problem}{习题 1.12}{第一章 $\cdot$ 课后习题}
+证明：
+\begin{enumerate}[label=(\arabic*)]
+  \item 当两种绝缘介质的分界面上不带自由面电荷时，电场线的曲折满足
+  \[
+    \frac{\tan \theta_2}{\tan \theta_1} = \frac{\varepsilon_2}{\varepsilon_1}
+  \]
+  其中 $\varepsilon_1$ 和 $\varepsilon_2$ 分别为两种介质的电容率，$\theta_1$ 和 $\theta_2$ 分别为界面两侧电场线与法线的夹角。
+  \item 当两种导电介质内流有恒定电流时，分界面上电场线的曲折满足
+  \[
+    \frac{\tan \theta_2}{\tan \theta_1} = \frac{\sigma_2}{\sigma_1}
+  \]
+  其中 $\sigma_1$ 和 $\sigma_2$ 分别为两种介质的电导率。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 1.13}{第一章 $\cdot$ 课后习题}
+试用边值关系证明：在绝缘介质与导体的分界面上，在静电情况下，导体外表面的电场线总是垂直于导体表面；在恒定电流情况下，导体内表面电场线总是平行于导体表面。
+\end{problem}
+
+\begin{problem}{习题 1.14}{第一章 $\cdot$ 课后习题}
+内外半径分别为 $a$ 和 $b$ 的无限长圆柱形电容器，单位长度电荷为 $\lambda_{\mathrm{f}}$，板间填充电导率为 $\sigma$ 的非磁性物质。
+\begin{enumerate}[label=(\arabic*)]
+  \item 证明在介质中任何一点传导电流与位移电流严格抵消，因此内部无磁场；
+  \item 求 $\lambda_{\mathrm{f}}$ 随时间的衰减规律；
+  \item 求与轴相距为 $r$ 的地方的能量耗散功率密度；
+  \item 求长度为 $l$ 的一段介质总的能量耗散功率，并证明它等于这段的静电能减少率。
+\end{enumerate}
+\end{problem}

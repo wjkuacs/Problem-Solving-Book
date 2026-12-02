@@ -1,0 +1,357 @@
+{
+  "page": "page_060",
+  "source_file": "d:\\Work\\Problem-Solving-Book\\_work\\guoshuohong_ed\\pages\\page_060.png",
+  "mode": "region",
+  "result": {
+    "mode": "region",
+    "regions": 26,
+    "markdown": "坐标系中用分离变量求解拉普拉斯方程。最典型的坐标系有球坐标系和柱坐标系。这是我们写出用球坐标系得到的通解形式(见附录Ⅱ)。球坐标用 $(R, \\theta, \\phi)$ 表示，$R$ 为半径，$\\theta$ 为极角，$\\phi$ 为方位角。拉普拉斯方程在坐标中的通解\n\n$$\n\\begin{array}{l} \\varphi (R, \\theta , \\phi) = \\sum_ {n, m} \\left(a _ {n m} R ^ {n} + \\frac {b _ {n m}}{R ^ {n + 1}}\\right) P _ {n} ^ {m} (\\cos \\theta) \\cos m \\phi + \\\\ \\sum_ {n, m} \\left(c _ {n m} R ^ {n} + \\frac {d _ {n m}}{R ^ {n + 1}}\\right) P _ {n} ^ {m} (\\cos \\theta) \\sin m \\phi \\end{array} \\tag{2.3.2}\n$$\n\n式中 \\(n\\) 从 0 到无穷大求和，\\(m\\) 从 0 到 \\(n\\) 求和；\\(a_{nm}\\)、\\(b_{nm}\\)、\\(c_{nm}\\) 和 \\(d_{nm}\\) 为任意常数，在具体问题中由边界条件定出。\\(P_n^m(\\cos \\theta)\\) 为连带勒让德（Legendre）函数。若该问题中具有对称轴，取此轴为极轴，则电势 \\(\\varphi\\) 不依赖于方位角 \\(\\phi\\)，此情形下通解为\n\n$$\n\\varphi = \\sum_ {n} \\left(a _ {n} R ^ {n} + \\frac {b _ {n}}{R ^ {n + 1}}\\right) P _ {n} (\\cos \\theta) \\tag{2.3.3}\n$$\n\n\\( P_{n}(\\cos\\theta) \\) 为勒让德函数， \\( a_{n} \\) 和 \\( b_{n} \\) 是任意常数，由边界条件确定.\n\n在每一个没有由通布的(2.3)内，φ满足解已由拉斯.2)，已解已由(2.3.2)式或(2.3.3)式给出，剩下的问题就是由边界条件满足这些求解中所含的任意常数，得到满足边界条件的特殊表面。举一些具体例子，确定特解方法。\n\n例 2.5 一个内径和外径分别为 \\(R_{2}\\) 和 \\(R_{3}\\) 的导体球壳，带电荷 Q，同心地包围着一个半径为 \\(R_{1}\\) 的导体球 \\((R_{1}<R_{2})\\)。使这个导体球接地，求空间各点的电势和这个导体球的感应电荷。\n\n解 此问题有球对称性,电势 \\(\\varphi\\) 不依赖于角度 \\(\\theta\\) 和 \\(\\phi\\),因此可以只取(2.3.3)式的 \\(n=0\\) 项.设导体壳外和壳内的电势为\n\n$$\n\\begin{array}{l} \\varphi_ {1} = a + \\frac {b}{R} (R > R _ {3}) \\\\ \\varphi_ {2} = c + \\frac {d}{R} (R _ {2} > R > R _ {1}) \\end{array} \\tag{2.3.4}\n$$\n\n边界条件为：\n\n(1) 因内导体球接地，故有\n\n$$\n\\varphi_ {2} \\mid_ {R = R _ {1}} = \\varphi_ {1} \\mid_ {R \\rightarrow \\infty} = 0 \\tag{2.3.5}\n$$\n\n(2) 因整个导体球壳为等势体，故有\n\n$$\n\\varphi_ {2} \\mid_ {R = R _ {2}} = \\varphi_ {1} \\mid_ {R = R _ {3}} \\tag{2.3.6}\n$$\n\n(3) 球壳带总电荷 Q，因而\n\n$$\n- \\oint_ {R = R _ {3}} \\frac {\\partial \\varphi_ {1}}{\\partial R} R ^ {2} \\mathrm{d} \\Omega + \\oint_ {R = R _ {2}} \\frac {\\partial \\varphi_ {2}}{\\partial R} R ^ {2} \\mathrm{d} \\Omega = \\frac {\\Omega}{\\varepsilon_ {0}} \\tag{2.3.7}\n$$\n\n把(2.3.4)式代人这些边界条件中，得\n\n$$\na = 0, \\quad c + \\frac {d}{R _ {1}} = 0\n$$",
+    "region_results": [
+      {
+        "bbox": [
+          118,
+          33,
+          142,
+          45
+        ],
+        "label": "number",
+        "bucket": "text",
+        "ok": true,
+        "ms": 422,
+        "chars": 2
+      },
+      {
+        "bbox": [
+          149,
+          31,
+          307,
+          45
+        ],
+        "label": "header",
+        "bucket": "text",
+        "ok": true,
+        "ms": 688,
+        "chars": 9
+      },
+      {
+        "bbox": [
+          116,
+          84,
+          949,
+          153
+        ],
+        "label": "text",
+        "bucket": "text",
+        "ok": true,
+        "ms": 1577,
+        "chars": 135
+      },
+      {
+        "bbox": [
+          299,
+          164,
+          762,
+          251
+        ],
+        "label": "display_formula",
+        "bucket": "formula",
+        "ok": true,
+        "ms": 3452,
+        "chars": 300
+      },
+      {
+        "bbox": [
+          870,
+          224,
+          945,
+          241
+        ],
+        "label": "formula_number",
+        "bucket": "text",
+        "ok": true,
+        "ms": 2422,
+        "chars": 7
+      },
+      {
+        "bbox": [
+          116,
+          262,
+          948,
+          334
+        ],
+        "label": "text",
+        "bucket": "text",
+        "ok": true,
+        "ms": 2186,
+        "chars": 207
+      },
+      {
+        "bbox": [
+          386,
+          343,
+          673,
+          381
+        ],
+        "label": "display_formula",
+        "bucket": "formula",
+        "ok": true,
+        "ms": 2797,
+        "chars": 105
+      },
+      {
+        "bbox": [
+          869,
+          354,
+          944,
+          371
+        ],
+        "label": "formula_number",
+        "bucket": "text",
+        "ok": true,
+        "ms": 1172,
+        "chars": 7
+      },
+      {
+        "bbox": [
+          118,
+          391,
+          679,
+          409
+        ],
+        "label": "text",
+        "bucket": "text",
+        "ok": true,
+        "ms": 1030,
+        "chars": 72
+      },
+      {
+        "bbox": [
+          116,
+          417,
+          949,
+          485
+        ],
+        "label": "text",
+        "bucket": "text",
+        "ok": true,
+        "ms": 1952,
+        "chars": 109
+      },
+      {
+        "bbox": [
+          119,
+          493,
+          948,
+          537
+        ],
+        "label": "text",
+        "bucket": "text",
+        "ok": true,
+        "ms": 2469,
+        "chars": 125
+      },
+      {
+        "bbox": [
+          116,
+          545,
+          950,
+          587
+        ],
+        "label": "text",
+        "bucket": "text",
+        "ok": true,
+        "ms": 2219,
+        "chars": 93
+      },
+      {
+        "bbox": [
+          399,
+          598,
+          664,
+          680
+        ],
+        "label": "display_formula",
+        "bucket": "formula",
+        "ok": true,
+        "ms": 2047,
+        "chars": 137
+      },
+      {
+        "bbox": [
+          870,
+          653,
+          945,
+          669
+        ],
+        "label": "formula_number",
+        "bucket": "text",
+        "ok": true,
+        "ms": 1375,
+        "chars": 7
+      },
+      {
+        "bbox": [
+          117,
+          687,
+          239,
+          705
+        ],
+        "label": "text",
+        "bucket": "text",
+        "ok": true,
+        "ms": 514,
+        "chars": 6
+      },
+      {
+        "bbox": [
+          161,
+          714,
+          402,
+          731
+        ],
+        "label": "text",
+        "bucket": "text",
+        "ok": true,
+        "ms": 563,
+        "chars": 14
+      },
+      {
+        "bbox": [
+          429,
+          739,
+          636,
+          759
+        ],
+        "label": "display_formula",
+        "bucket": "formula",
+        "ok": true,
+        "ms": 1047,
+        "chars": 84
+      },
+      {
+        "bbox": [
+          872,
+          740,
+          946,
+          757
+        ],
+        "label": "formula_number",
+        "bucket": "text",
+        "ok": true,
+        "ms": 983,
+        "chars": 7
+      },
+      {
+        "bbox": [
+          161,
+          765,
+          485,
+          783
+        ],
+        "label": "text",
+        "bucket": "text",
+        "ok": true,
+        "ms": 672,
+        "chars": 18
+      },
+      {
+        "bbox": [
+          446,
+          791,
+          618,
+          812
+        ],
+        "label": "display_formula",
+        "bucket": "formula",
+        "ok": true,
+        "ms": 1094,
+        "chars": 71
+      },
+      {
+        "bbox": [
+          872,
+          792,
+          947,
+          809
+        ],
+        "label": "formula_number",
+        "bucket": "text",
+        "ok": true,
+        "ms": 969,
+        "chars": 7
+      },
+      {
+        "bbox": [
+          161,
+          817,
+          402,
+          834
+        ],
+        "label": "text",
+        "bucket": "text",
+        "ok": true,
+        "ms": 625,
+        "chars": 15
+      },
+      {
+        "bbox": [
+          364,
+          845,
+          705,
+          884
+        ],
+        "label": "display_formula",
+        "bucket": "formula",
+        "ok": true,
+        "ms": 1719,
+        "chars": 220
+      },
+      {
+        "bbox": [
+          873,
+          856,
+          948,
+          874
+        ],
+        "label": "formula_number",
+        "bucket": "text",
+        "ok": true,
+        "ms": 1639,
+        "chars": 7
+      },
+      {
+        "bbox": [
+          118,
+          892,
+          458,
+          909
+        ],
+        "label": "text",
+        "bucket": "text",
+        "ok": true,
+        "ms": 672,
+        "chars": 20
+      },
+      {
+        "bbox": [
+          443,
+          918,
+          621,
+          956
+        ],
+        "label": "display_formula",
+        "bucket": "formula",
+        "ok": true,
+        "ms": 922,
+        "chars": 43
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 2969,
+      "completion_tokens": 1099,
+      "total_tokens": 4068
+    },
+    "layout_ms": 3030,
+    "concurrency": 2
+  }
+}
