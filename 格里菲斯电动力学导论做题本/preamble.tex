@@ -20,6 +20,7 @@
 \fancyhead[R]{\small\nouppercase{\leftmark}}
 \fancyfoot[C]{\thepage}
 \newcommand{\bookchapter}[2]{\clearpage\setcounter{chapter}{#1}\markboth{第 #1 章\quad #2}{}\phantomsection\addcontentsline{toc}{chapter}{第 #1 章\quad #2}}
+\newcommand{\booksection}[1]{\clearpage\phantomsection\addcontentsline{toc}{section}{#1}}
 \newcommand{\bookappendix}[1]{\clearpage\markboth{附录\quad #1}{}\phantomsection\addcontentsline{toc}{chapter}{附录\quad #1}}
 \newcounter{probidx}
 \newenvironment{problem}[2]{%
