@@ -1,0 +1,16 @@
+\begin{tikzpicture}[>=Latex, scale=1.0]
+  \coordinate (O) at (0,0);
+  \draw[->, thin] (O) -- (-1.2,-0.95) node[left] {$x$};
+  \draw[->, thin] (O) -- (2.1,0) node[below] {$y$};
+  \draw[->, thin] (O) -- (0,2.8) node[left] {$z$};
+
+  \coordinate (L) at (-0.85,1.95);
+  \coordinate (R) at (0.85,1.95);
+  \fill[gray!30] (O) -- (L) arc[start angle=160, end angle=20, radius=0.9] -- cycle;
+  \draw[thick] (O) -- (L) (O) -- (R);
+  \draw[thick] (0,1.95) ellipse (0.85 and 0.25);
+  \draw[thick] (L) arc[start angle=160, end angle=20, radius=0.9];
+  \draw[thin] (0,0.7) arc[start angle=90, end angle=66, radius=0.7];
+  \node[right] at (0.05,0.85) {$30^\circ$};
+  \node[right] at (0.5,0.95) {$R$};
+\end{tikzpicture}

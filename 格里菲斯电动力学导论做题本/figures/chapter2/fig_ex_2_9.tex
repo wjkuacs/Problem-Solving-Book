@@ -1,0 +1,15 @@
+\begin{tikzpicture}[>=Latex, scale=1.0]
+  \shade[ball color=gray!30] (0,0) circle (1.4);
+  \draw[thick] (0,0) circle (1.4);
+  \fill[white] (-0.35,-0.2) .. controls (-0.75,0.15) and (-0.25,0.65) .. (0.25,0.45)
+    .. controls (0.75,0.25) and (0.55,-0.35) .. (0.05,-0.45)
+    .. controls (-0.2,-0.5) and (-0.2,-0.3) .. cycle;
+  \draw[thick] (-0.35,-0.2) .. controls (-0.75,0.15) and (-0.25,0.65) .. (0.25,0.45)
+    .. controls (0.75,0.25) and (0.55,-0.35) .. (0.05,-0.45)
+    .. controls (-0.2,-0.5) and (-0.2,-0.3) .. cycle;
+  \fill (0.05,0.05) circle (1.6pt) node[left=2pt] {$q$};
+  \draw[->, thin] (0,0) -- (2.1,1.35) node[midway, above left=-1pt] {$r$};
+  \fill (2.1,1.35) circle (1.5pt) node[right=2pt] {$P$};
+  \node[below left=1pt] at (-1.1,-0.9) {导体};
+  \draw[->, thin] (1.1,-1.1) node[below right=-1pt] {空洞} -- (0.3,-0.25);
+\end{tikzpicture}

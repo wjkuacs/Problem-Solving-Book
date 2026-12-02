@@ -1,0 +1,18 @@
+\begin{tikzpicture}[>=Stealth, scale=1.0]
+  % Axes
+  \draw[->] (-1.8,0) -- (1.9,0) node[below] {$x$};
+  \draw[->] (0,-1.8) -- (0,1.9) node[left] {$y$};
+
+  % Circle
+  \draw[thick] (0,0) circle (1.35);
+
+  % Rotating dipole at angle 22 deg
+  \draw[->, very thick] ({-1.35*cos(22)},{-1.35*sin(22)}) -- ({1.35*cos(22)},{1.35*sin(22)});
+  \fill ({1.35*cos(22)},{1.35*sin(22)}) circle (2pt) node[above right] {$+q$};
+  \fill ({-1.35*cos(22)},{-1.35*sin(22)}) circle (2pt) node[below left] {$-q$};
+  \node[above left] at ({0.5*cos(22)},{0.5*sin(22)}) {$\vec{p}$};
+
+  % Angle omega t
+  \draw (0.65,0) arc (0:22:0.65);
+  \node[right] at (0.65,0.16) {$\omega t$};
+\end{tikzpicture}

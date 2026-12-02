@@ -1,0 +1,17 @@
+\begin{tikzpicture}[>=Stealth, scale=1.0]
+  % Axes
+  \draw[->] (-0.4,0) -- (3.8,0) node[below] {$z$};
+  \draw[->] (0,-1.2) -- (0,1.3) node[left] {$x$};
+
+  % Velocity v
+  \draw[->, very thick] (0,0) -- (1.1,0) node[above] {$\vec{v}$};
+
+  % Forward radiation lobes (upper and lower)
+  \draw[thick, rotate=18] (1.6,0) ellipse (1.6 and 0.36);
+  \draw[thick, rotate=-18] (1.6,0) ellipse (1.6 and 0.36);
+
+  % Angle theta_max
+  \draw[thin, dashed] (0,0) -- (3.2,{3.2*tan(18)});
+  \draw (1.5,0) arc (0:18:1.5);
+  \node[right] at (1.55,0.22) {$\theta_{\mbox{\songti 极大}}$};
+\end{tikzpicture}

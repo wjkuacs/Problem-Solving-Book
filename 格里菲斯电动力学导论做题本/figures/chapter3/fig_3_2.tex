@@ -1,0 +1,19 @@
+\begin{tikzpicture}[>=Latex, scale=0.95]
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (1.7,0);
+  \coordinate (C) at (1.7,1.7);
+  \coordinate (D) at (0,1.7);
+  \coordinate (E) at (0.6,0.5);
+  \coordinate (F) at (2.3,0.5);
+  \coordinate (G) at (2.3,2.2);
+  \coordinate (H) at (0.6,2.2);
+
+  \draw[thick] (A) -- (B) -- (C) -- (D) -- cycle;
+  \draw[thick] (B) -- (F) -- (G) -- (C);
+  \draw[thick] (D) -- (H) -- (G);
+  \draw[dashed, thin] (A) -- (E) -- (F) (E) -- (H);
+
+  \foreach \pt/\pos/\lbl in {A/below left/$q$, B/below/$q$, C/above right/$q$, D/left/$q$, E/above left/$q$, F/below right/$q$, G/above right/$q$, H/above/$q$}{
+    \fill (\pt) circle (1.6pt) node[\pos=1pt] {\lbl};
+  }
+\end{tikzpicture}

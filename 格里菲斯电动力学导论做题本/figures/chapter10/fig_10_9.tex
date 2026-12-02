@@ -1,0 +1,16 @@
+\begin{tikzpicture}[>=Stealth, scale=1.0]
+  % Horizontal trajectory line
+  \draw[thin] (-0.5,0) -- (3.6,0);
+
+  % Charge q at origin
+  \fill (0,0) circle (2pt) node[below] {$q$};
+  \draw[->, very thick] (0,0) -- (1.6,0) node[midway, below] {$\vec{v}$};
+
+  % Vector R to field point
+  \draw[->, thick] (0,0) -- (2.2,1.6) node[midway, above left] {$\vec{R}$};
+  \fill (2.2,1.6) circle (1.5pt);
+
+  % Angle theta
+  \draw (0.65,0) arc (0:36:0.65);
+  \node at (0.88,0.28) {$\theta$};
+\end{tikzpicture}

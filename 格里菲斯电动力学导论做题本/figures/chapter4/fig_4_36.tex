@@ -1,0 +1,31 @@
+\begin{tikzpicture}[>=Latex, scale=0.85]
+  % 图 4.35
+  \begin{scope}[shift={(-4.0,0)}]
+    \fill[gray!25] (-1.3,-1.0) rectangle (1.3,0);
+    \fill[white] (0,0) circle (0.62);
+    \draw[thick] (0,0) circle (0.62);
+    \draw[->, thin] (0,0) -- (45:0.62) node[midway, above left=-1pt] {$R$};
+    \fill (0,0) circle (1.2pt);
+    \draw[thin] (110:0.62) -- (110:1.05) node[above left=-1pt] {$V_0$};
+    \node at (0,-1.45) {图 4.35};
+  \end{scope}
+  % 图 4.36 a)
+  \begin{scope}[shift={(0.2,0)}]
+    \fill[gray!25] (-1.3,-1.0) .. controls (-0.8,0.2) and (-0.2,0.5) .. (0,0.5)
+      .. controls (0.4,0.5) and (0.9,-0.1) .. (1.3,-0.3) -- (1.3,-1.0) -- cycle;
+    \fill[white] (0,0) circle (0.62);
+    \draw[thick] (0,0) circle (0.62);
+    \fill (0,0) circle (1.2pt);
+    \draw[thin] (110:0.62) -- (110:1.05) node[above left=-1pt] {$V_0$};
+    \node at (0,-1.45) {图 4.36a};
+  \end{scope}
+  % 图 4.36 b)
+  \begin{scope}[shift={(4.4,0)}]
+    \fill[gray!25] (-1.3,-1.0) .. controls (-0.7,0.4) and (0.6,0.6) .. (1.3,-0.2) -- (1.3,-1.0) -- cycle;
+    \fill[white] (-0.25,0.15) -- (0.35,0.25) -- (0.45,-0.35) -- (-0.35,-0.25) -- cycle;
+    \draw[thick] (-0.25,0.15) -- (0.35,0.25) -- (0.45,-0.35) -- (-0.35,-0.25) -- cycle;
+    \fill (0.05,-0.05) circle (1.2pt);
+    \draw[thin] (0.15,0.22) -- (0.35,0.85) node[right=1pt] {$V_0$};
+    \node at (0,-1.45) {图 4.36b};
+  \end{scope}
+\end{tikzpicture}

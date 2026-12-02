@@ -1,0 +1,13 @@
+\begin{tikzpicture}[>=Latex, scale=1.0]
+  \coordinate (A) at (-1.4,-0.5);
+  \coordinate (B) at (0.8,-0.5);
+  \coordinate (C) at (1.5,0.4);
+  \coordinate (D) at (-0.7,0.4);
+  \draw[thick] (A) -- (B) -- (C) -- (D) -- cycle;
+  \draw[thin] (A) ++(0,-0.25) -- ++(0,-0.3) (B) ++(0,-0.25) -- ++(0,-0.3);
+  \draw[<->, thin] (-1.4,-0.9) -- (0.8,-0.9) node[midway, below=1pt] {$a$};
+  \fill (0.05,-0.05) circle (1.2pt);
+  \draw[dashed, thin] (0.05,-0.05) -- (0.05,1.65);
+  \fill (0.05,1.65) circle (1.5pt) node[right=2pt] {$P$};
+  \node[right=2pt] at (0.05,0.85) {$z$};
+\end{tikzpicture}

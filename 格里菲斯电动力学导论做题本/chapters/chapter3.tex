@@ -1,0 +1,434 @@
+\bookchapter{3}{特殊技术}
+
+\begin{problem}{习题 3.1}{}
+求出一个半径为 $R$ 的球面上由一个球内点电荷所产生的电势的平均值（同前面一样计算，只不过现在 $z < R$）。（当然，对现在的情况，球内区域不满足拉普拉斯方程。）证明，一般有
+\[
+V_{\mbox{\songti 平均}} = V_{\mbox{\songti 球心}} + \frac{Q_{\mathrm{enc}}}{4\pi\varepsilon_0 R}
+\]
+式中，$V_{\mbox{\songti 球心}}$ 是所有球外电荷在球心处产生的电势；$Q_{\mathrm{enc}}$ 是球面所包围的总电荷。
+\end{problem}
+
+\begin{problem}{习题 3.2}{}
+用一句话，论述 Earnshaw 定理的合理性：仅由静电力，一个带电粒子不能处于稳定的平衡状态。作为一个例子，考虑固定电荷在一个立方体顶角的放置，如图 3.4 所示。看起来，由于来自于每个顶角的斥力，一个位于中心的正电荷可以自动地悬浮在空中。这“静电瓶子”的漏洞在哪里？［为利用核聚变作为实际的能源，必须加热等离子体（雾化带电粒子）到一个极高的温度——足以融化任何接触坩埚的温度。Earnshaw 定理指出静电约束也不能解决问题。幸运的是，可以用磁场约束热等离子体。］
+\begin{center}
+\input{figures/chapter3/fig_3_2.tex}\\
+{\small 图 3.4}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 3.3}{}
+在球坐标下，对 $V$ 仅依赖于 $r$ 的情况，求出拉普拉斯方程的一般解。对柱坐标系，假定 $V$ 仅依赖于 $s$，做同样的计算。
+\end{problem}
+
+\begin{problem}{例题 3.1}{}
+证明由导体材料所包围空间中，只要该空间中没有电荷存在，则电势是个常数。
+\end{problem}
+
+\begin{problem}{习题 3.4}{}
+证明当电荷密度 $\rho$ 给定，在每一个边界上 $V$ 或其法线导数 $\partial V/\partial n$ 之一是给定的时，电场是唯一确定的。不要假设边界是导体，也不要假设 $V$ 在任何边界面上是常数。
+\end{problem}
+
+\begin{problem}{习题 3.5}{}
+利用格林恒等式（习题 1.60c），设 $T = U = V_3$，可以给出第二唯一性定理的一个更优美的证明。给出证明细节。
+\end{problem}
+
+\begin{problem}{例题 3.2}{}
+一个点电荷 $q$ 距一个半径为 $R$ 的接地导体球的球心为 $a$（见图 3.12）。求出球外的电势。
+\begin{center}
+\input{figures/chapter3/fig_ex_3_2.tex}\\
+{\small 图 3.12}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 3.6}{}
+如图 3.14 所示，求出作用在电荷 $+q$ 上的力。（$xy$ 面是接地导体。）
+\begin{center}
+\input{figures/chapter3/fig_3_6.tex}\\
+{\small 图 3.14}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 3.7}{}
+\begin{enumerate}
+\item 利用余弦定理证明式（3.17）可以写成
+\[
+V(r, \theta) = \frac{1}{4\pi\varepsilon_0}\left[\frac{q}{\sqrt{r^2 + a^2 - 2ra\cos\theta}} - \frac{q}{\sqrt{R^2 + (ra/R)^2 - 2ra\cos\theta}}\right]
+\]
+式中，$r$ 和 $\theta$ 是通常的球坐标；$z$ 轴是沿通过 $q$ 的直线。在这种形式下，当 $r = R$ 时，$V = 0$ 表示得更清楚。
+\item 作为 $\theta$ 的函数，求出球面上的诱导电荷面密度。对其积分求出总诱导电荷。（它应该为多大？）
+\item 计算这个构型的能量。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 3.8}{}
+在例题 3.2 中我们假设了导体球是接地的（$V = 0$）。但是如果增添第二个镜像电荷，同样的考虑可以处理一个具有任意电势 $V_0$（当然是相对于无限远处）球的情况。你应当用什么样的电荷？应该把它放在哪里？求出点电荷 $q$ 同一个中性导体球的吸引力。
+\end{problem}
+
+\begin{problem}{习题 3.9}{$!$}
+一条无限长均匀带电线，电荷线密度为 $\lambda$，它距一个接地导体板距离为 $d$。（可设带电线平行于 $x$ 轴并位于 $x$ 轴上方，导体板为 $xy$ 平面。）
+\begin{enumerate}
+\item 求出导体板上方的电势。
+\item 求出导体板上的诱导电荷的面密度。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 3.10}{}
+两个半无限大接地导体板一端相接形成一个直角。在它们之间的区域有一个点电荷 $q$，位置如图 3.15 所示。构造镜像构型，计算这个区域内的电势。你应当用什么样的电荷？应该把它放在哪里？作用在 $q$ 上的力是什么？把 $q$ 从无限远处移到所示位置需做多少功？假定两板形成的角度不是 $90^{\circ}$，而是另外的一些角度，你还能用镜像法求解问题吗？如果不能，对什么样的特殊角度仍然可以用镜像法求解？
+\begin{center}
+\input{figures/chapter3/fig_3_10.tex}\\
+{\small 图 3.15}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 3.11}{$!$}
+两个长直铜管，每一个半径为 $R$，两管中心距离为 $2d$。一个管的电势为 $V_0$，另一个的为 $-V_0$（见图 3.16）。求出所有地方的电势。［建议：利用习题 2.47 的结果。］
+\begin{center}
+\input{figures/chapter3/fig_3_11.tex}\\
+{\small 图 3.16}
+\end{center}
+\end{problem}
+
+\begin{problem}{例题 3.3}{}
+两个无限大接地金属平板平行于 $xz$ 平面放置，一个位于 $y = 0$，另一个位于 $y = a$（见图 3.17）。在 $x = 0$ 两板的左端点，被与两板绝缘的无限长带封闭，带子上维持特定的电势 $V_0(y)$。求出这个“夹缝”中的电势。
+\begin{center}
+\input{figures/chapter3/fig_ex_3_3.tex}\\
+{\small 图 3.17}
+\end{center}
+\end{problem}
+
+\begin{problem}{例题 3.4}{}
+两个无限长接地金属板，分别在 $y = 0$ 和 $y = a$ 放置，在 $x = \pm b$ 的侧边连接有电势为 $V_0$ 的两个金属带，如图 3.20 所示（在每个角有薄细绝缘层防止四块金属之间短接）。求出这个矩形管中的电势。
+\begin{center}
+\input{figures/chapter3/fig_ex_3_4.tex}\\
+{\small 图 3.20}
+\end{center}
+\end{problem}
+
+\begin{problem}{例题 3.5}{}
+一个无限长矩形金属管（边长分别为 $a$ 和 $b$），在其 $x = 0$ 的端口维持有电势 $V_0(y, z)$，如图 3.22 所示。求出管内的电势。
+\begin{center}
+\input{figures/chapter3/fig_ex_3_5.tex}\\
+{\small 图 3.22}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 3.12}{}
+如果例题 3.3 中 $x = 0$ 边界是由两个金属带组成的：一个从 $y = 0$ 到 $y = a/2$，电势为 $V_0$；另一个从 $y = a/2$ 到 $y = a$，电势为 $-V_0$。求出这个无限狭缝中的电势。
+\end{problem}
+
+\begin{problem}{习题 3.13}{}
+假设例题 3.3 无限长狭缝中 $x = 0$ 处的带是一个电势为 $V_0$ 的导体，求出它的电荷面密度 $\sigma(y)$。
+\end{problem}
+
+\begin{problem}{习题 3.14}{}
+一个矩形管，平行于 $z$ 轴放置（从 $-\infty$ 到 $\infty$），它在 $y = 0, y = a, x = 0$ 的三个面是接地金属面。在 $x = b$ 的第四个面维持电势 $V_0(y)$。
+\begin{enumerate}
+\item 给出一个管内电势的一般公式。
+\item 对 $V_0(y) = V_0$（常数）情况，求出电势。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 3.15}{}
+一个立方体盒子（边长为 $a$）有五个面是连接在一起接地的（见图 3.23）。顶面是与其他面绝缘的一特殊金属面，电势为 $V_0$，求出盒内的电势。
+\begin{center}
+\input{figures/chapter3/fig_3_15.tex}\\
+{\small 图 3.23}
+\end{center}
+\end{problem}
+
+\begin{problem}{例题 3.6}{}
+在一个半径为 $R$ 的中空球面上，电势为 $V_0(\theta)$。求出球内的电势。
+\end{problem}
+
+\begin{problem}{例题 3.7}{}
+仍给定半径为 $R$ 的球面上的电势 $V_0(\theta)$，但是现在我们想求球面外的电势，假定球外没有电荷分布。
+\end{problem}
+
+\begin{problem}{例题 3.8}{}
+一个不带电的半径为 $R$ 的金属球放入一个均匀外电场 $\vec{E} = E_0\hat{z}$ 中。［电场将把正电荷推向“北半球”面，而“南半球”面将出现负电荷（见图 3.24）。这些诱导电荷反过来将扰动球面附近的电场。］求出球外区域的电势。
+\begin{center}
+\input{figures/chapter3/fig_ex_3_8.tex}\\
+{\small 图 3.24}
+\end{center}
+\end{problem}
+
+\begin{problem}{例题 3.9}{}
+在半径为 $R$ 的球壳上分布有电荷面密度为 $\sigma_0(\theta)$ 的电荷。求出球壳内外的电势。
+\end{problem}
+
+\begin{problem}{习题 3.16}{}
+由罗德里格公式［式（3.62）］导出 $P_3(x)$，并验证 $P_3(\cos\theta)$ 满足 $l = 3$ 的角方程［式（3.60）］。由直接积分验证 $P_3$ 与 $P_1$ 是正交的。
+\end{problem}
+
+\begin{problem}{习题 3.17}{}
+\begin{enumerate}
+\item 假定在一个球面上电势是一个常数 $V_0$。利用例题 3.6 和例题 3.7 的结果求出球面内外的电势。（当然，你们预先知道答案——这仅是为了验证方法的一致性。）
+\item 利用例题 3.9 的结果求出一个带有均匀面电荷分布 $\sigma_0$ 的球壳内外的电势。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 3.18}{}
+一个球面（半径为 $R$）上的电势为
+\[
+V_0 = k\cos 3\theta
+\]
+式中，$k$ 是一个常数。求出球面内外的电势以及球面上的电荷面密度 $\sigma(\theta)$。（假定球内和球外没有电荷分布。）
+\end{problem}
+
+\begin{problem}{习题 3.19}{}
+假定一个球面上的电势为 $V_0(\theta)$，并且球内球外没有电荷分布。证明球面上的电荷面密度为
+\[
+\sigma(\theta) = \frac{\varepsilon_0}{2R}\sum_{l=0}^{\infty} (2l + 1)^2 C_l P_l(\cos\theta)
+\]
+式中
+\[
+C_l = \int_0^{\pi} V_0(\theta) P_l(\cos\theta)\sin\theta\,\mathrm{d}\theta
+\]
+\end{problem}
+
+\begin{problem}{习题 3.20}{}
+一个带电金属球（电荷为 $Q$，半径为 $R$）置于均匀外电场 $E_0$ 中，求出球外的电势。清楚地解释你把电势的零点设在哪里。
+\end{problem}
+
+\begin{problem}{习题 3.21}{}
+在习题 2.25 中你们求出了一个均匀带电盘轴线上的电势：
+\[
+V(r, 0) = \frac{\sigma}{2\varepsilon_0}(\sqrt{r^2 + R^2} - r)
+\]
+\begin{enumerate}
+\item 利用这个结果以及 $P_l(1) = 1$ 的事实，对带电盘不在轴线上的电势，计算在展开式（3.72）中的前三项，假设 $r > R$。
+\item 利用式（3.66），用同样的方法求出 $r < R$ 的电势。［注意：你必须把内部区域分成两个半球，一个在盘上面，一个在盘下面。不要假定两个半球的系数 $A_l$ 是一样的。］
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 3.22}{}
+一个半径为 $R$ 的球壳在“北半球”带有均匀的面电荷，电荷面密度为 $\sigma_0$，在“南半球”也带有均匀的面电荷，电荷面密度为 $-\sigma_0$。求出球壳内外的电势，明确给出到 $A_6$ 和 $B_6$ 的系数。
+\end{problem}
+
+\begin{problem}{习题 3.23}{}
+在柱坐标系中由分离变量法求解拉普拉斯方程，假定不依赖 $z$（柱对称性）。［确信你求出了径向方程的所有解；特别是，你的结果包含无限长线电荷的情况，（当然）我们已经知道了这种情况的答案。］
+\end{problem}
+
+\begin{problem}{习题 3.24}{}
+一个半径为 $R$ 的无限长金属管，置于均匀外场 $E_0$ 中，电场方向与金属管轴线成直角。求出管外的电势以及管表面上的诱导电荷面密度。［利用你在习题 3.23 得到的结果。］
+\end{problem}
+
+\begin{problem}{习题 3.25}{}
+一个半径为 $R$ 的无限长柱体表面分布有电荷面密度
+\[
+\sigma(\phi) = a\sin 5\phi
+\]
+（式中 $a$ 是一个常数）（见图 3.25）。求出柱面内外的电势。［利用你在习题 3.23 得到的结果。］
+\begin{center}
+\input{figures/chapter3/fig_3_25.tex}\\
+{\small 图 3.25}
+\end{center}
+\end{problem}
+
+\begin{problem}{例题 3.10}{}
+一个（物理的）电偶极子是由两个相距为 $d$，带电荷量相同但是符号相反的电荷 $(\pm q)$ 构成的。求出远离电偶极子处的近似电势。
+\end{problem}
+
+\begin{problem}{习题 3.26}{}
+一个半径为 $R$ 的球，球心位于原点，载有电荷密度
+\[
+\rho(r, \theta) = k\frac{R}{r^2}(R - 2r)\sin\theta
+\]
+式中，$k$ 是一个常数；$r$，$\theta$ 是通常的球坐标。求出远离球且位于 $z$ 轴上的点的近似电势。
+\end{problem}
+
+\begin{problem}{习题 3.27}{}
+四个粒子（一个带电为 $q$，一个为 $3q$，另两个为 $-2q$）如图 3.31 放置，每一个距原点距离为 $a$。求出远离原点处电势的简单近似表达式。（用球坐标表示你的结果。）
+\begin{center}
+\input{figures/chapter3/fig_3_27.tex}\\
+{\small 图 3.31}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 3.28}{}
+在例题 3.9 中，对半径为 $R$、电荷面密度 $\sigma = k\cos\theta$ 的球壳，我们求出了严格的电势。
+\begin{enumerate}
+\item 计算这个电荷分布的偶极矩。
+\item 对远离球壳的点，求出近似电势，并与严格解［式（3.87）］比较。对高阶极矩你可以得出什么样的结论？
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 3.29}{}
+对例题 3.10 中的偶极子，把 $1/r_{\pm}$ 展开到 $(d/r)^3$，利用这个确定电势中的四极矩项和八极矩项。
+\end{problem}
+
+\begin{problem}{习题 3.30}{}
+两个点电荷，$3q$ 和 $-q$ 相距为 $a$。对图 3.35 所示的每一种电荷安置方法，求出（i）单极矩，（ii）偶极矩，（iii）大 $r$ 处的近似电势（用球坐标）（包括单极项和偶极项的贡献）。
+\begin{center}
+\input{figures/chapter3/fig_3_30.tex}\\
+{\small 图 3.35}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 3.31}{}
+一个“纯粹”的偶极子 $\vec{p}$ 位于原点，指向 $z$ 方向。
+\begin{enumerate}
+\item 作用在位于 $(a, 0, 0)$（直角坐标系）的点电荷 $q$ 上的力是什么？
+\item 作用在位于 $(0, 0, a)$（直角坐标系）的点电荷 $q$ 上的力是什么？
+\item 把点电荷 $q$ 从 $(a, 0, 0)$ 移动到 $(0, 0, a)$ 所需的功为多少？
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 3.32}{}
+三个点电荷如图 3.38 安置，每一个距原点距离为 $a$。求出远离原点处的近似电场。用球坐标表示你的答案，计算到多极展开中的最低两项。
+\begin{center}
+\input{figures/chapter3/fig_3_32.tex}\\
+{\small 图 3.38}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 3.33}{}
+证明一个（“纯粹”）偶极子的电场［式（3.103）］可以写为不依赖于坐标系的形式
+\[
+\vec{E}_{\mbox{\songti 偶极}}(\vec{r}) = \frac{1}{4\pi\varepsilon_0}\frac{1}{r^3}\left[3(\vec{p}\cdot\hat{r})\hat{r} - \vec{p}\right]
+\]
+\end{problem}
+
+\begin{problem}{习题 3.34}{补充习题}
+一个质量为 $m$、带电为 $q$ 的粒子，从与一个无限大接地导体平板距离为 $d$ 处由静止开始释放。求这个粒子碰击到板的时间为多少？
+\end{problem}
+
+\begin{problem}{习题 3.35}{补充习题}
+两个无限大接地导体平板平行放置，相距为 $a$。一个点电荷 $q$ 位于两板之间，距其中一个距离为 $x$。求出作用在 $q$ 上的力。对特殊情况 $a \to \infty$ 和 $x = a/2$ 验证所得结果是正确的。（求出诱导面电荷不是很容易的事。）
+\end{problem}
+
+\begin{problem}{习题 3.36}{补充习题}
+两条长直线，载有均匀分布异号电荷，电荷线密度为 $\pm\lambda$。两直线分别放置在一个长导体柱的两边（见图 3.39）。导体柱（不载有净电荷）半径为 $R$，带电线距导体柱轴线的距离为 $a$。求出 $\vec{r}$ 点处的电势。
+\begin{center}
+\input{figures/chapter3/fig_3_36.tex}\\
+{\small 图 3.39}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 3.37}{补充习题}
+一个半径为 $a$ 的导体球，电势为 $V_0$。一个半径为 $b$（$b > a$）的薄球壳包围着导体球，在球壳上分布有电荷面密度
+\[
+\sigma(\theta) = k\cos\theta
+\]
+式中，$k$ 是一个常数；$\theta$ 是通常的球坐标。
+\begin{enumerate}
+\item 求出（i）$r > b$，（ii）$a < r < b$ 区域内的电势。
+\item 求出导体球表面上的诱导电荷面密度 $\sigma_i(\theta)$。
+\item 这个体系的总电荷为多少？验证你的答案与大 $r$ 处 $V$ 的行为是一致的。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 3.38}{补充习题}
+电荷 $+Q$ 沿 $z$ 从 $z = -a$ 到 $z = +a$ 均匀分布。证明对 $r > a$，$\vec{r}$ 点处的电势为
+\[
+V(r, \theta) = \frac{Q}{4\pi\varepsilon_0}\frac{1}{r}\left[1 + \frac{1}{3}\left(\frac{a}{r}\right)^2 P_2(\cos\theta) + \frac{1}{5}\left(\frac{a}{r}\right)^4 P_4(\cos\theta) + \cdots\right]
+\]
+\end{problem}
+
+\begin{problem}{习题 3.39}{补充习题}
+一个半径为 $R$ 的长柱壳上半壳载有均匀分布的电荷，电荷面密度为 $\sigma_0$，下半壳载有均匀分布的电荷面密度为 $-\sigma_0$ 的电荷（见图 3.40）。求出柱壳内外的电势。
+\begin{center}
+\input{figures/chapter3/fig_3_39.tex}\\
+{\small 图 3.40}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 3.40}{补充习题}
+一个细绝缘杆，端点位于 $z = -a$ 和 $z = +a$，细杆载有均匀电荷，电荷线密度为 $\lambda$。对下列情况求出多极展开电势中的首项：（a）$\lambda = k\cos(\pi z/2a)$，（b）$\lambda = k\sin(\pi z/a)$，（c）$\lambda = k\cos(\pi z/a)$，式中 $k$ 为常数。
+\end{problem}
+
+\begin{problem}{习题 3.41}{$\bullet$\quad 补充习题}
+证明一个半径为 $R$ 的球内由球内所有电荷所产生的平均电场为
+\[
+\vec{E}_{\mathrm{ave}} = -\frac{1}{4\pi\varepsilon_0}\frac{\vec{p}}{R^3}
+\]
+式中，$\vec{p}$ 是总偶极矩。有几种方法证明这个优美的结果。这里是其中一个：
+\begin{enumerate}
+\item 证明一个位于球内点 $\vec{r}$ 处的单电荷 $q$ 所产生的平均电场等于球内均匀电荷分布 $\rho = -q/\left(\frac{4}{3}\pi R^3\right)$ 在 $\vec{r}$ 处产生的电场，为
+\[
+\frac{1}{4\pi\varepsilon_0}\frac{1}{\left(\frac{4}{3}\pi R^3\right)}\int \frac{q}{\scriptr^2}\hat{\scriptr}\,\mathrm{d}\tau'
+\]
+式中，$\hat{\scriptr}$ 为从 $\vec{r}$ 到 $\mathrm{d}\tau'$ 的单位矢量。
+\item 后者可由高斯定理（见习题 2.12）得出。以 $q$ 的偶极矩表示结果。
+\item 证明由所有外部电荷在球内产生的平均电场等于它们在球心处产生的电场。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 3.42}{补充习题}
+利用式（3.103），对半径为 $R$、球心在原点的球体计算一个偶极子的平均电场。首先进行角积分。［注意：在积分前，你必须以 $\hat{x}$、$\hat{y}$、$\hat{z}$ 表示 $\hat{r}$ 和 $\hat{\theta}$（见书后附录）。如果你不明白为什么，重读 1.4.1 小节的讨论。］与式（3.105）所给的普遍定理比较你的结果。这里的差别与偶极子的电场在 $r = 0$ 发散有关。角积分为零，但是径向积分为无限大，所以我们确实不知道怎么得出答案。为克服这个困境，把式（3.103）应用于一个半径为 $\varepsilon$ 的微小球体的外部——则它对 $\vec{E}_{\mathrm{ave}}$ 的贡献为零，贡献完全来自于 $\varepsilon$ 球内的电场。
+\begin{enumerate}
+\item[(b)] 为了使普遍定理［式（3.105）］成立，$\varepsilon$ 球内的电场必须是什么？［提示：由于 $\varepsilon$ 是任意小的，我们讨论的是某个东西，它在 $r = 0$ 是无限大的，但是对一个无限小体积的积分是有限值。］
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 3.43}{补充习题}
+\begin{enumerate}
+\item 假定一个电荷分布 $\rho_1(\vec{r})$ 产生了一个电势 $V_1(\vec{r})$，另外一个电荷分布 $\rho_2(\vec{r})$ 产生了一个电势 $V_2(\vec{r})$。［对我所关注的，这两种情况也许没有任何共性——也许 1 是一个均匀带电球，2 是一个平行板电容器。请明白 $\rho_1$ 和 $\rho_2$ 不是存在于同一时间的；我们谈论的是两个不同的问题，在一个中仅 $\rho_1$ 存在，在另一个中仅 $\rho_2$ 存在。］证明格林互易定理（Green's reciprocity theorem）：
+\[
+\int_{\mbox{\songti 整个空间}} \rho_1 V_2\,\mathrm{d}\tau = \int_{\mbox{\songti 整个空间}} \rho_2 V_1\,\mathrm{d}\tau
+\]
+［提示：用两种方法计算 $\int \vec{E}_1 \cdot \vec{E}_2\,\mathrm{d}\tau$，首先写出 $\vec{E}_1 = -\nabla V_1$，利用分部积分把求导转移为对 $\vec{E}_2$ 求导。再写出 $\vec{E}_2 = -\nabla V_2$，利用分部积分把求导转移为对 $\vec{E}_1$ 求导。］
+\item 假定你有两个分开的导体（见图 3.41）。一方面，如果你使导体 $a$ 带电 $Q$（保持导体 $b$ 不带电），使得导体 $b$ 的电势为 $V_{ab}$。另一方面，如果你使导体 $b$ 带电 $Q$（保持导体 $a$ 不带电），使得导体 $a$ 的电势为 $V_{ba}$。利用格林互易定理证明 $V_{ab} = V_{ba}$（一个令人吃惊的结果，因为我们对两导体的形状和安置没有作任何假设）。
+\end{enumerate}
+\begin{center}
+\input{figures/chapter3/fig_3_43.tex}\\
+{\small 图 3.41}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 3.44}{补充习题}
+利用格林互易定理（习题 3.43）求解下面两个问题。［提示：对分布 1，使用实际的情况；对分布 2，移去 $q$，设一个导体的电势为 $V_0$。］
+\begin{enumerate}
+\item 一个平行板电容器的两板都接地，两板间的距离为 $d$。一个点电荷 $q$ 放置在两板之间，距 $1$ 板的距离为 $x$。求出每一板上的诱导电荷。
+\item 两个同心的接地导体球壳（半径分别为 $a$ 和 $b$），一个点电荷 $q$ 放置在两球壳之间 $r$ 处（$a < r < b$），求出每个球面上的诱导电荷。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 3.45}{补充习题}
+\begin{enumerate}
+\item 证明多极展开中的四极矩项可以写为
+\[
+V_{\mbox{\songti 四极}}(\vec{r}) = \frac{1}{4\pi\varepsilon_0}\frac{1}{2r^3}\sum_{i,j=1}^3 \hat{r}_i \hat{r}_j Q_{ij}
+\]
+式中
+\[
+Q_{ij} \equiv \int \left[3r'_i r'_j - (r')^2\delta_{ij}\right]\rho(\vec{r}')\,\mathrm{d}\tau'
+\]
+这里
+\[
+\delta_{ij} = \begin{cases}
+1, & \mbox{\songti 如果 } i = j \\
+0, & \mbox{\songti 如果 } i \neq j
+\end{cases}
+\]
+是克罗内克 $\delta$ 符号，$Q_{ij}$ 是电荷分布的四极矩。
+\item 对图 3.30 所给的构型求出 $Q_{ij}$ 的九个分量（假定正方形的边长为 $a$，放于 $xy$ 平面，中心在原点）。
+\end{enumerate}
+\begin{center}
+\input{figures/chapter3/fig_3_45.tex}\\
+{\small 图 3.30}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 3.46}{补充习题}
+在例题 3.8 中我们求出了放置于一个均匀外电场 $E_0$ 的导体球（半径为 $R$）的球外电场。现在用镜像法求解这个问题，并验证你的结果与式（3.76）一致。［提示：利用例题 3.2，但是放置另外一个电荷，$-q$，径向方向上与 $q$ 相反。让 $a \to \infty$，并使 $(1/4\pi\varepsilon_0)(2q/a^2) = -E_0$ 保持常数。］
+\end{problem}
+
+\begin{problem}{习题 3.47}{$!$\quad 补充习题}
+对例题 3.4 中的无限长矩形管，假定底面（$y = 0$）和两个侧面（$x = \pm b$）上的电势为零，但是顶面（$y = a$）的电势为非零常数 $V_0$。求出管内的电势。［注释：这是习题 3.14(b) 的一个旋转情况，但是在例题 3.4 中对 $y$ 用正弦函数，对 $x$ 用双曲函数。它是一个不寻常的情况，对其必须包含 $k = 0$。当 $k = 0$ 时从求式（3.26）的一般解开始。］
+\end{problem}
+
+\begin{problem}{习题 3.48}{$!$\quad 补充习题}
+\begin{enumerate}
+\item 一个横截面为正四方形（边长为 $a$）的长金属管，管的三侧面接地，另一侧面（与其他三面绝缘）维持常数电势 $V_0$。求出相对于 $V_0$ 面的面上单位长度的电荷。［提示：利用习题 3.14 和习题 3.47 的结果。］
+\item 一个横截面为圆形（半径为 $R$）的长金属管，管面沿圆周分为相等的四份，其中三份接地，余下的一份维持常数电势 $V_0$。求出相对于 $V_0$ 面的面上单位长度的电荷。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 3.49}{补充习题}
+如图 3.36 所示，一个理想的电偶极子位于原点，方向沿 $z$ 轴方向。一个电荷从 $xy$ 平面上的一点由静止开始释放。证明它在一个半圆弧上往复运动，就像挂在原点的一个单摆一样。
+\begin{center}
+\input{figures/chapter3/fig_3_49.tex}\\
+{\small 图 3.36}
+\end{center}
+\end{problem}

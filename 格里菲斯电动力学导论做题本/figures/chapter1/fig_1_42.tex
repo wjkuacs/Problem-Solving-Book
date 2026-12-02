@@ -1,0 +1,21 @@
+\begin{tikzpicture}[>=Latex, scale=1.0]
+  \coordinate (O) at (0,0);
+  \draw[->, thin] (O) -- (-1.4,-1.05) node[left] {$x$};
+  \draw[->, thin] (O) -- (2.5,0) node[below] {$y$};
+  \draw[->, thin] (O) -- (0,3.1) node[left] {$z$};
+
+  \coordinate (Px) at (-0.75,-0.56);
+  \coordinate (Py) at (1.35,0);
+  \coordinate (Pxz) at (-0.75,2.04);
+  \coordinate (Pyz) at (1.35,2.6);
+
+  \draw[thick] (Px) to[bend right=25] (Py);
+  \draw[thick] (Pxz) to[bend right=25] (Pyz);
+  \draw[thick] (Pxz) to[bend left=18] (Pyz);
+  \draw[thick] (Px) -- (Pxz) (Py) -- (Pyz);
+  \draw[thick] (0,2.6) -- (Pxz) (0,2.6) -- (Pyz);
+
+  \node[above left=1pt] at (Px) {$2$};
+  \node[above right=1pt] at (Py) {$2$};
+  \node[left=1pt] at (0,2.6) {$5$};
+\end{tikzpicture}

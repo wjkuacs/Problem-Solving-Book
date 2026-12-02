@@ -1,0 +1,31 @@
+\begin{tikzpicture}[>=Latex, scale=0.9]
+  % a)
+  \begin{scope}[shift={(-2.8,0)}]
+    \draw[thick] (-0.9,-0.7) -- (-0.9,-0.1) (-0.9,0.1) -- (-0.9,0.7) -- (0.9,0.7) -- (0.9,0.25);
+    \draw[thick] (0.9,-0.25) -- (0.9,-0.7) -- (-0.9,-0.7);
+    \draw[thick] (-1.15,0.1) -- (-0.65,0.1) (-1.15,-0.1) -- (-0.65,-0.1);
+    \node[left=2pt] at (-1.1,0.25) {$+Q$};
+    \node[left=2pt] at (-1.1,-0.25) {$-Q$};
+    \draw[thick] (0.78,-0.25) rectangle (1.02,0.25);
+    \node[right=2pt] at (1.05,0) {$R$};
+    \draw[->, thin] (0,0.4) arc[start angle=90, end angle=350, radius=0.35];
+    \node at (0,0) {$I$};
+    \node at (0,-1.15) {a)};
+  \end{scope}
+  % b)
+  \begin{scope}[shift={(2.8,0)}]
+    \draw[thick] (-0.9,-0.7) -- (-0.9,-0.08) (-0.9,0.08) -- (-0.9,0.7) -- (0.9,0.7) -- (0.9,0.45);
+    \draw[thick] (0.9,0.25) -- (0.9,0.05) (0.9,-0.45) -- (0.9,-0.7) -- (-0.9,-0.7);
+    \draw[thick] (-1.2,0.08) -- (-0.6,0.08) (-1.02,-0.08) -- (-0.78,-0.08);
+    \node[left=2pt] at (-1.15,0.05) {$V_0$};
+    \draw[thick] (0.65,0.45) -- (1.15,0.45) (0.65,0.25) -- (1.15,0.25);
+    \node[left=2pt] at (0.65,0.35) {$C$};
+    \node[right=2pt] at (1.15,0.45) {$+Q$};
+    \node[right=2pt] at (1.15,0.2) {$-Q$};
+    \draw[thick] (0.78,-0.45) rectangle (1.02,0.05);
+    \node[right=2pt] at (1.05,-0.2) {$R$};
+    \draw[->, thin] (0,0.4) arc[start angle=90, end angle=350, radius=0.35];
+    \node at (0,0) {$I$};
+    \node at (0,-1.15) {b)};
+  \end{scope}
+\end{tikzpicture}

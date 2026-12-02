@@ -1,0 +1,17 @@
+\begin{tikzpicture}[>=Latex, scale=1.0]
+  \coordinate (O) at (0,0);
+  \draw[->, thin] (O) -- (-1.3,-1.0) node[left] {$x$};
+  \draw[->, thin] (O) -- (2.7,0) node[below] {$y$};
+  \draw[->, thin] (O) -- (0,2.7) node[left] {$z$};
+
+  \coordinate (P020) at (1.8,0);
+  \coordinate (P002) at (0,1.8);
+
+  \fill[gray!22] (O) -- (P020) -- (P002) -- cycle;
+  \draw[->, thick] (O) -- (P020);
+  \draw[->, thick] (P020) -- (P002);
+  \draw[->, thick] (P002) -- (O);
+
+  \node[below=2pt] at (P020) {$2$};
+  \node[left=2pt] at (P002) {$2$};
+\end{tikzpicture}

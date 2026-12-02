@@ -1,0 +1,25 @@
+\begin{tikzpicture}[>=Latex, scale=1.05]
+  % Isometric-like axes matching Griffiths Fig 1.11
+  \coordinate (O) at (0,0);
+  \coordinate (X) at (-1.5,-1.1);
+  \coordinate (Y) at (2.8,-0.15);
+  \coordinate (Z) at (0,2.7);
+  \coordinate (Px) at (-0.9,-0.66);
+  \coordinate (Py) at (1.9,-0.10);
+  \coordinate (Pz) at (0,2.1);
+
+  \fill[gray!28] (Px) -- (Py) -- (Pz) -- cycle;
+  \draw[thick] (Px) -- (Py) -- (Pz) -- cycle;
+
+  \draw[->, thin] (O) -- (X) node[left] {$x$};
+  \draw[->, thin] (O) -- (Y) node[below] {$y$};
+  \draw[->, thin] (O) -- (Z) node[left] {$z$};
+
+  \node[above left, inner sep=1pt] at (Px) {$1$};
+  \node[below, inner sep=2pt] at (Py) {$2$};
+  \node[left, inner sep=2pt] at (Pz) {$3$};
+
+  % Normal vector n-hat starting from the shaded plane
+  \coordinate (Pmid) at (0.45,0.62);
+  \draw[->, thick] (Pmid) -- ++(1.35,1.15) node[below right=1pt] {$\hat{n}$};
+\end{tikzpicture}

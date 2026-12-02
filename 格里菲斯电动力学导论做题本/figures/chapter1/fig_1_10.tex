@@ -1,0 +1,26 @@
+\begin{tikzpicture}[>=Latex, scale=0.95]
+  % a) Translation
+  \begin{scope}[shift={(-3.2,0)}]
+    \coordinate (O) at (0,0);
+    \coordinate (O2) at (1.0,0);
+    \draw[->, thin] (O) -- ++(0,2.2) node[left] {$z$};
+    \draw[->, thin] (O) -- ++(2.6,0) node[below] {$y$};
+    \draw[->, thin] (O) -- ++(-1.2,-1.0) node[left] {$x$};
+    \draw[->, thin] (O2) -- ++(0,2.2) node[right] {$\bar{z}$};
+    \draw[->, thin] (O2) -- ++(2.0,0) node[below] {$\bar{y}$};
+    \draw[->, thin] (O2) -- ++(-1.2,-1.0) node[right] {$\bar{x}$};
+    \draw[decorate, decoration={brace, amplitude=4pt}] (0.05,0.15) -- (0.95,0.15) node[midway, above=4pt] {$a$};
+    \node at (0.6,-1.5) {a)};
+  \end{scope}
+  % b) Inversion
+  \begin{scope}[shift={(3.2,0)}]
+    \coordinate (O) at (0,0);
+    \draw[->, thin] (O) -- ++(0,1.9) node[left] {$z$};
+    \draw[->, thin] (O) -- ++(1.9,0) node[below] {$y$};
+    \draw[->, thin] (O) -- ++(-1.1,-0.95) node[left] {$x$};
+    \draw[->, thin] (O) -- ++(0,-1.7) node[right] {$\bar{z}$};
+    \draw[->, thin] (O) -- ++(-1.7,0) node[below] {$\bar{y}$};
+    \draw[->, thin] (O) -- ++(1.1,0.95) node[right] {$\bar{x}$};
+    \node at (0,-2.05) {b)};
+  \end{scope}
+\end{tikzpicture}

@@ -1,0 +1,12 @@
+\begin{tikzpicture}[>=Latex, scale=0.95]
+  \fill[gray!25] (-1.4,-0.8) rectangle (1.4,0.8);
+  \fill[white] (-1.4,-0.35) rectangle (1.4,0.35);
+  \draw[thick] (-1.4,0.8) -- (1.4,0.8) (-1.4,-0.8) -- (1.4,-0.8);
+  \draw[thick] (-1.4,0.35) -- (1.4,0.35) (-1.4,-0.35) -- (1.4,-0.35);
+  \draw[thick] (-1.4,0) ellipse (0.28 and 0.8);
+  \draw[thick] (-1.4,0) ellipse (0.14 and 0.35);
+  \draw[thick] (1.4,-0.8) arc[start angle=-90, end angle=90, x radius=0.28, y radius=0.8];
+  \draw[->, thin] (-1.4,0) -- (-1.4,0.35) node[midway, left=1pt] {$a$};
+  \draw[->, thin] (0,0) -- (0,0.8) node[midway, right=1pt] {$b$};
+  \draw[decorate, decoration={brace, amplitude=4pt}] (-1.4,1.0) -- (1.4,1.0) node[midway, above=5pt] {$L$};
+\end{tikzpicture}

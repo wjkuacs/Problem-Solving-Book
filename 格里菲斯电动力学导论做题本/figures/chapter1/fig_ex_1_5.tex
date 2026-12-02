@@ -1,0 +1,28 @@
+\begin{tikzpicture}[>=Latex, scale=0.9]
+  % a) Vortex field
+  \begin{scope}[shift={(-3.4,0)}]
+    \draw[->, thin] (0,-1.2) -- (0,1.9) node[left] {$z$};
+    \draw[->, thin] (-1.8,0) -- (2.1,0) node[below] {$y$};
+    \draw[->, thin] (0.9,0.75) -- (-1.1,-0.95) node[left] {$x$};
+    \foreach \r in {0.65,1.25}{
+      \foreach \ang in {20,80,140,200,260,320}{
+        \pgfmathsetmacro{\dx}{-sin(\ang)*0.45}
+        \pgfmathsetmacro{\dy}{cos(\ang)*0.22}
+        \draw[->, thin] ({\r*cos(\ang)},{\r*0.42*sin(\ang)}) -- ++(\dx,\dy);
+      }
+    }
+    \node at (0,-1.6) {a)};
+  \end{scope}
+  % b) Shear field v_b = x y-hat
+  \begin{scope}[shift={(3.0,0)}]
+    \draw[->, thin] (0,-1.4) -- (0,2.1) node[left] {$z$};
+    \draw[->, thin] (-2.0,0) -- (2.3,0) node[below] {$y$};
+    \draw[->, thin] (1.1,0.95) -- (-1.4,-1.2) node[left] {$x$};
+    \foreach \s/\len in {-0.8/-0.7, -0.4/-0.35, 0.4/0.35, 0.8/0.7}{
+      \foreach \yy in {-0.9, 0.1, 1.1}{
+        \draw[->, thin] ({\yy+\s*0.9}, {\s*0.7}) -- ++(\len, 0);
+      }
+    }
+    \node at (0,-1.6) {b)};
+  \end{scope}
+\end{tikzpicture}

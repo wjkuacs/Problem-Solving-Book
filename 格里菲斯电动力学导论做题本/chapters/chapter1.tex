@@ -1,0 +1,619 @@
+\bookchapter{1}{矢量分析}
+
+\begin{problem}{例题 1.1}{}
+设 $\vec{C} = \vec{A} - \vec{B}$（见图 1.7），计算 $\vec{C}$ 与它自己的点积。
+\begin{center}
+\input{figures/chapter1/fig_ex_1_1.tex}\\
+{\small 图 1.7}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 1.1}{}
+利用式（1.1）和式（1.4）及适当的作图，证明点积和叉积满足分配率：
+\begin{enumerate}
+\item 当三个矢量在同一个平面内。
+\item 一般情况。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 1.2}{}
+叉积满足结合率吗？即
+\[
+(\vec{A} \times \vec{B}) \times \vec{C} \stackrel{?}{=} \vec{A} \times (\vec{B} \times \vec{C})
+\]
+如果满足，请证明它；如果不满足，给出一个反例。
+\end{problem}
+
+\begin{problem}{例题 1.2}{}
+求出一立方体两面对角线之间的夹角。
+\end{problem}
+
+\begin{problem}{习题 1.3}{}
+求出立方体体对角线之间的夹角。
+\end{problem}
+
+\begin{problem}{习题 1.4}{}
+利用叉积求出垂直于如图 1.11 所示平面的单位矢量 $\hat{n}$ 的分量。
+\begin{center}
+\input{figures/chapter1/fig_1_4.tex}\\
+{\small 图 1.11}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 1.5}{}
+把式（1.17）两边以分量形式写出来证明 $BAC - CAB$ 规则。
+\end{problem}
+
+\begin{problem}{习题 1.6}{}
+证明：
+\[
+\left[ \vec{A} \times (\vec{B} \times \vec{C}) \right] + \left[ \vec{B} \times (\vec{C} \times \vec{A}) \right] + \left[ \vec{C} \times (\vec{A} \times \vec{B}) \right] = 0\text{。}
+\]
+在什么条件下有 $\vec{A} \times (\vec{B} \times \vec{C}) = (\vec{A} \times \vec{B}) \times \vec{C}$？
+\end{problem}
+
+\begin{problem}{习题 1.7}{}
+求出从源点 $(2,8,7)$ 到场点 $(4,6,8)$ 的间隔矢量 $\vec{\scriptr}$，给出它的大小 $\scriptr$，构造单位矢量 $\hat{\scriptr}$。
+\end{problem}
+
+\begin{problem}{习题 1.8}{}
+\begin{enumerate}
+\item 证明点积在二维转动矩阵变换［式（1.29）］下是不变的（即证明 $\overline{A}_y\overline{B}_y + \overline{A}_z\overline{B}_z = A_yB_y + A_zB_z$）。
+\item 为使矢量 $\vec{A}$ 的长度在变换下保持不变（对所有矢量 $\vec{A}$），三维转动矩阵元 $(R_{ij})$［式（1.30）］必须受到什么限制？
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 1.9}{}
+求出绕通过原点和点 $(1,1,1)$ 的轴转动 $120^{\circ}$ 的变换矩阵 $\boldsymbol{R}$。假设你从点 $(1,1,1)$ 向原点看，转动是顺时针的。
+\end{problem}
+
+\begin{problem}{习题 1.10}{}
+\begin{enumerate}
+\item 在坐标变换（$\bar{x} = x$，$\bar{y} = y - a$，$\bar{z} = z$）下（见图 1.16a），矢量的分量是如何变换的？
+\item 在坐标逆变换（$\bar{x} = -x$，$\bar{y} = -y$，$\bar{z} = -z$）下（见图 1.16b），矢量的分量是如何变换的？
+\item 在坐标逆变换下，两个矢量的叉积是如何变换的？（由于这个“反常”行为，两个矢量叉积所形成的矢量称为赝矢量）两个赝矢量的叉积是一个矢量，还是一个赝矢量？给出力学中的两个赝矢量。
+\item 在坐标逆变换下标量三重积如何？（这样的标量称为赝标量。）
+\end{enumerate}
+\begin{center}
+\input{figures/chapter1/fig_1_10.tex}\\
+{\small 图 1.16}
+\end{center}
+\end{problem}
+
+\begin{problem}{例题 1.3}{}
+求出 $r = \sqrt{x^2 + y^2 + z^2}$（位置矢量的大小）的梯度。
+\end{problem}
+
+\begin{problem}{习题 1.11}{}
+求出下列函数的梯度：
+\begin{enumerate}
+\item $f(x, y, z) = x^2 + y^3 + z^4$。
+\item $f(x, y, z) = x^2 y^3 z^4$。
+\item $f(x, y, z) = \mathrm{e}^x \sin(y) \ln(z)$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 1.12}{}
+某座山各处的高度（以英尺计量，1 英尺 $= 0.3048\text{ m}$）由函数
+\[
+h(x, y) = 10\left(2xy - 3x^2 - 4y^2 - 18x + 28y + 12\right)
+\]
+给出，式中 $x$ 是距南哈德利以东的距离，$y$ 是距它以北的距离（以 mile 为单位）。
+\begin{enumerate}
+\item 山顶处于何处？
+\item 山的高度是多少？
+\item 在距南哈德利东 $1\text{ mile}$、北 $1\text{ mile}$ 的点的斜率是多少（以英尺/英里表示）？在哪一点，什么方向的斜率最大？
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 1.13}{$\bullet$}
+设 $\vec{\scriptr}$ 是从固定点 $(x', y', z')$ 到点 $(x, y, z)$ 的间隔矢量，$\scriptr$ 是它的长度。证明：
+\begin{enumerate}
+\item $\nabla (\scriptr^2) = 2\vec{\scriptr}$。
+\item $\nabla (1 / \scriptr) = -\frac{\hat{\scriptr}}{\scriptr^2}$。
+\item $\nabla (\scriptr^n)$ 的一般表示是什么？
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 1.14}{$!$}
+设 $f$ 仅是两个变量 $(y, z)$ 的函数。证明在转动变换式（1.29）下梯度 $\nabla f = (\partial f / \partial y)\hat{y} + (\partial f / \partial z)\hat{z}$ 的变换满足矢量变换规律。［提示：$(\partial f / \partial \bar{y}) = (\partial f / \partial y)(\partial y / \partial \bar{y}) + (\partial f / \partial z)(\partial z / \partial \bar{y})$，对 $\partial f / \partial \bar{z}$ 有类似公式。我们知道 $\bar{y} = y\cos\phi + z\sin\phi$，$\bar{z} = -y\sin\phi + z\cos\phi$；由此求出 $y, z$（作为 $\bar{y}, \bar{z}$ 的函数），计算出 $\partial y / \partial \bar{y}$，$\partial z / \partial \bar{y}$ 等。］
+\end{problem}
+
+\begin{problem}{例题 1.4}{}
+设图 1.18 中的矢量函数为 $\vec{v}_a = \vec{r} = x\hat{x} + y\hat{y} + z\hat{z}$，$\vec{v}_b = \hat{z}$，$\vec{v}_c = z\hat{z}$。计算它们的散度。
+\begin{center}
+\input{figures/chapter1/fig_ex_1_4.tex}\\
+{\small 图 1.18}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 1.15}{}
+计算下列矢量函数的散度：
+\begin{enumerate}
+\item $\vec{v}_a = x^2\hat{x} + 2xz^2\hat{y} - 2xz\hat{z}$。
+\item $\vec{v}_b = xy\hat{x} + 2yz\hat{y} + 3xz\hat{z}$。
+\item $\vec{v}_c = y^2\hat{x} + (2xy + z^2)\hat{y} + 2yz\hat{z}$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 1.16}{$\bullet$}
+画出矢量函数
+\[
+\vec{v} = \frac{\hat{r}}{r^2}
+\]
+的草图，并计算出它的散度。结果可能会使你惊讶……你可以解释它吗？
+\end{problem}
+
+\begin{problem}{习题 1.17}{$!$}
+对二维情况，证明在转动变换下散度的变换满足标量的变换规律。［提示：利用式（1.29）求出 $\bar{v}_y$，$\bar{v}_z$，利用习题 1.14 的方法计算出散度。你的目标是证明 $\partial\bar{v}_y/\partial\bar{y} + \partial\bar{v}_z/\partial\bar{z} = \partial v_y/\partial y + \partial v_z/\partial z$。］
+\end{problem}
+
+\begin{problem}{例题 1.5}{}
+设图 1.19a 中所画的矢量函数为 $\vec{v}_a = -y\hat{x} + x\hat{y}$，图 1.19b 中所画的矢量函数为 $\vec{v}_b = x\hat{y}$。计算它们的旋度。
+\begin{center}
+\input{figures/chapter1/fig_ex_1_5.tex}\\
+{\small 图 1.19}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 1.18}{}
+计算习题 1.15 中矢量函数的旋度。
+\end{problem}
+
+\begin{problem}{习题 1.19}{}
+构造一个在任何点散度和旋度都为零的矢量函数。（当然，一个常矢量满足这些要求，不过请给出一个更有趣的矢量函数。）
+\end{problem}
+
+\begin{problem}{习题 1.20}{}
+证明积规则（i），（iv）和（v）。
+\end{problem}
+
+\begin{problem}{习题 1.21}{}
+\begin{enumerate}
+\item 如果 $\vec{A}$、$\vec{B}$ 是矢量函数，那么 $(\vec{A}\cdot\nabla)\vec{B}$ 的含义是什么？（即，以 $\vec{A}$、$\vec{B}$、$\nabla$ 的直角分量表示出 $(\vec{A}\cdot\nabla)\vec{B}$ 的直角分量形式。）
+\item 计算 $(\hat{r}\cdot\nabla)\hat{r}$，其中 $\hat{r}$ 是由式（1.21）定义的径向单位矢量。
+\item 对习题 1.15 中的矢量函数，计算 $(\vec{v}_a\cdot\nabla)\vec{v}_b$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 1.22}{}
+（仅对喜欢做题者）证明积规则（ii）和（vi）。参考习题 1.21 中 $(\vec{A}\cdot\nabla)\vec{B}$ 的定义。
+\end{problem}
+
+\begin{problem}{习题 1.23}{}
+推导矢量或标量除以一个标量的三个规则。
+\end{problem}
+
+\begin{problem}{习题 1.24}{}
+\begin{enumerate}
+\item 对矢量函数
+\[
+\vec{A} = x\hat{x} + 2y\hat{y} + 3z\hat{z};\quad \vec{B} = 3y\hat{x} - 2x\hat{y}
+\]
+验证积规则（iv）（分别计算每一项）。
+\item 对积规则（ii）做同样的计算。
+\item 对（vi）做同样的计算。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 1.25}{}
+计算下列函数的拉普拉斯：
+\begin{enumerate}
+\item $T_a = x^2 + 2xy + 3z + 4$。
+\item $T_b = \sin x\sin y\sin z$。
+\item $T_c = \mathrm{e}^{-5x}\sin 4y\cos 3z$。
+\item $\vec{v} = x^2\hat{x} + 3xz^2\hat{y} - 2xz\hat{z}$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 1.26}{}
+证明旋度的散度总是为零。用习题 1.15 中的函数 $\vec{v}_a$ 验证。
+\end{problem}
+
+\begin{problem}{习题 1.27}{}
+证明梯度的旋度总是为零。用习题 1.11 中的函数（b）验证它。
+\end{problem}
+
+\begin{problem}{例题 1.6}{}
+分别沿着图 1.21 所给的两条路径（1）和（2）从点 $a=(1,1,0)$ 到点 $b=(2,2,0)$ 对函数 $\vec{v} = y^2\hat{x} + 2x(y+1)\hat{y}$ 计算线积分。从点 $a$ 到点 $b$ 然后再回到点 $a$ 的回路积分 $\oint \vec{v}\cdot\mathrm{d}\vec{l}$ 是什么？
+\begin{center}
+\input{figures/chapter1/fig_ex_1_6.tex}\\
+{\small 图 1.21}
+\end{center}
+\end{problem}
+
+\begin{problem}{例题 1.7}{}
+对于图 1.23 所示的立方体（边长为 $2$）的五个面（底面除外），对函数 $\vec{v} = 2xz\hat{x} + (x + 2)\hat{y} + y(z^2 - 3)\hat{z}$ 作面积分，如图中箭头所示，以外指和上指方向为正方向。
+\begin{center}
+\input{figures/chapter1/fig_ex_1_7.tex}\\
+{\small 图 1.23}
+\end{center}
+\end{problem}
+
+\begin{problem}{例题 1.8}{}
+对于图 1.24 所示的三棱体，对函数 $T = xyz^2$ 进行体积分。
+\begin{center}
+\input{figures/chapter1/fig_ex_1_8.tex}\\
+{\small 图 1.24}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 1.28}{}
+从原点到点 $(1,1,1)$ 沿所给三种不同路径对函数 $\vec{v} = x^2\hat{x} + 2yz\hat{y} + y^2\hat{z}$ 进行线积分：
+\begin{enumerate}
+\item $(0,0,0)\to (1,0,0)\to (1,1,0)\to (1,1,1)$；
+\item $(0,0,0)\to (0,0,1)\to (0,1,1)\to (1,1,1)$；
+\item $(0,0,0)\to (1,1,1)$；
+\item 先沿（a）路径出发再沿（b）路径返回的闭合路径积分是什么？
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 1.29}{}
+对于例题 1.7 中的函数，对立方体的底面进行面积分，设上指方向为正方向。对这个函数，这个面积分仅依赖于边界围线吗？这个立方体的总通量是什么（包括底面）？［注意：对闭合面外指方向是正方向，所以底面的正方向是下指的。］
+\end{problem}
+
+\begin{problem}{习题 1.30}{}
+对顶角位于 $(0,0,0)$、$(1,0,0)$、$(0,1,0)$、$(0,0,1)$ 的正四面体，对函数 $T = z^2$ 计算体积分。
+\end{problem}
+
+\begin{problem}{例题 1.9}{}
+对 $T = xy^2$，$a$ 为原点 $(0,0,0)$，$b$ 为 $(2,1,0)$，验证梯度的基本定理。
+\end{problem}
+
+\begin{problem}{习题 1.31}{}
+用 $T = x^2 + 4xy + 2yz^3$，点 $a = (0,0,0)$，点 $b = (1,1,1)$，对图 1.28 所给的三条路径验证梯度的基本定理：
+\begin{enumerate}
+\item $(0,0,0)\to (1,0,0)\to (1,1,0)\to (1,1,1)$；
+\item $(0,0,0)\to (0,0,1)\to (0,1,1)\to (1,1,1)$；
+\item 抛物线路径 $z = x^2$，$y = x$。
+\end{enumerate}
+\begin{center}
+\input{figures/chapter1/fig_1_31.tex}\\
+{\small 图 1.28}
+\end{center}
+\end{problem}
+
+\begin{problem}{例题 1.10}{}
+对图 1.29 所示的单位立方体和函数
+\[
+\vec{v} = y^2\hat{x} + (2xy + z^2)\hat{y} + (2yz)\hat{z}
+\]
+验证散度定理。
+\begin{center}
+\input{figures/chapter1/fig_ex_1_10.tex}\\
+{\small 图 1.29}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 1.32}{}
+对图 1.30 所示边长为 $2$ 的立方体和函数 $\vec{v} = (xy)\hat{x} + (2yz)\hat{y} + (3xz)\hat{z}$，验证散度定理。
+\begin{center}
+\input{figures/chapter1/fig_1_32.tex}\\
+{\small 图 1.30}
+\end{center}
+\end{problem}
+
+\begin{problem}{例题 1.11}{}
+设 $\vec{v} = (2xz + 3y^2)\hat{y} + (4yz^2)\hat{z}$，对图 1.33 所示的平方面验证斯托克斯定理。
+\begin{center}
+\input{figures/chapter1/fig_ex_1_11.tex}\\
+{\small 图 1.33}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 1.33}{}
+对函数 $\vec{v} = (xy)\hat{x} + (2yz)\hat{y} + (3xz)\hat{z}$ 及图 1.34 所给三角形面积验证斯托克斯定理。
+\begin{center}
+\input{figures/chapter1/fig_1_33.tex}\\
+{\small 图 1.34}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 1.34}{}
+对例题 1.11 中的函数和边界线验证斯托克斯定理，不过现在对图 1.35 所示的 $5$ 个面作积分。立方盒子的后背是敞开的。
+\begin{center}
+\input{figures/chapter1/fig_1_34.tex}\\
+{\small 图 1.35}
+\end{center}
+\end{problem}
+
+\begin{problem}{例题 1.12}{}
+计算积分
+\[
+\int_0^{\infty} x\mathrm{e}^{-x}\,\mathrm{d}x
+\]
+\end{problem}
+
+\begin{problem}{习题 1.35}{}
+\begin{enumerate}
+\item 证明
+\[
+\int_S f(\nabla \times \vec{A})\cdot \mathrm{d}\vec{a} = \int_S [\vec{A} \times (\nabla f)]\cdot \mathrm{d}\vec{a} + \oint_{\mathcal{P}} f\vec{A}\cdot \mathrm{d}\vec{l}\text{。}
+\]
+\item 证明
+\[
+\int_V \vec{B}\cdot (\nabla \times \vec{A})\,\mathrm{d}\tau = \int_V \vec{A}\cdot (\nabla \times \vec{B})\,\mathrm{d}\tau + \oint_S (\vec{A} \times \vec{B})\cdot \mathrm{d}\vec{a}\text{。}
+\]
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{例题 1.13}{}
+求出半径为 $R$ 的球体的体积。
+\end{problem}
+
+\begin{problem}{习题 1.36}{}
+求出以 $x, y, z$ 表示的 $r, \theta, \phi$ 的表示式［即，式（1.62）的逆变式］。
+\end{problem}
+
+\begin{problem}{习题 1.37}{$\bullet$}
+以直角坐标系的单位矢量 $\hat{x}$、$\hat{y}$、$\hat{z}$ 表示球坐标系的单位矢量 $\hat{r}$、$\hat{\theta}$、$\hat{\phi}$［也就是推导出式（1.64）］。用几种方法验证你的结果（$\hat{r}\cdot\hat{r} \stackrel{?}{=} 1$，$\hat{\theta}\cdot\hat{\phi} \stackrel{?}{=} 0$，$\hat{r}\times\hat{\theta} \stackrel{?}{=} \hat{\phi}$，$\cdots$）。另外求出逆变式，用 $\hat{r}$、$\hat{\theta}$、$\hat{\phi}$ 表示 $\hat{x}$、$\hat{y}$、$\hat{z}$。
+\end{problem}
+
+\begin{problem}{习题 1.38}{$\bullet$}
+\begin{enumerate}
+\item 对函数 $\vec{v}_1 = r^2\hat{r}$ 验证散度定理，体积选为中心在原点、半径为 $R$ 的球体。
+\item 同样对函数 $\vec{v}_2 = (1/r^2)\hat{r}$ 计算（如果你对结果感到惊讶，回顾习题 1.16）。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 1.39}{}
+求函数
+\[
+\vec{v} = (r\cos\theta)\hat{r} + (r\sin\theta)\hat{\theta} + (r\sin\theta\cos\phi)\hat{\phi}
+\]
+的散度。对这个函数验证散度定理，体积选取如图 1.40 所示的倒置半球体，球心在原点，半径为 $R$，放置在 $xy$ 平面上。
+\begin{center}
+\input{figures/chapter1/fig_1_39.tex}\\
+{\small 图 1.40}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 1.40}{}
+求函数 $T = r(\cos\theta + \sin\theta\cos\phi)$ 的梯度和拉普拉斯算子。把 $T$ 变换到直角坐标系，用式（1.42）验证拉普拉斯算子。从点 $(0,0,0)$ 到点 $(0,0,2)$ 用图 1.41 所给路径，对这个函数检验梯度定理。
+\begin{center}
+\input{figures/chapter1/fig_1_40.tex}\\
+{\small 图 1.41}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 1.41}{}
+用 $(\hat{x}, \hat{y}, \hat{z})$ 表示出 $(\hat{s}, \hat{\phi}, \hat{z})$［即推导出式（1.75）］。求出逆变式，即用 $(\hat{s}, \hat{\phi}, \hat{z})$ 表示出 $(\hat{x}, \hat{y}, \hat{z})$。
+\end{problem}
+
+\begin{problem}{习题 1.42}{}
+\begin{enumerate}
+\item 求出函数
+\[
+\vec{v} = s(2 + \sin^2\phi)\hat{s} + s\sin\phi\cos\phi\hat{\phi} + 3z\hat{z}
+\]
+的散度。
+\item 对这个函数验证散度定理，体积为图 1.43 所示的 $1/4$ 圆柱体（半径为 $2$，高度为 $5$）。
+\item 求 $\vec{v}$ 的旋度。
+\end{enumerate}
+\begin{center}
+\input{figures/chapter1/fig_1_42.tex}\\
+{\small 图 1.43}
+\end{center}
+\end{problem}
+
+\begin{problem}{例题 1.14}{}
+计算积分
+\[
+\int_0^3 x^3\delta(x - 2)\,\mathrm{d}x\text{。}
+\]
+\end{problem}
+
+\begin{problem}{例题 1.15}{}
+证明
+\[
+\delta(kx) = \frac{1}{|k|}\delta(x)
+\]
+式中，$k$ 为任意（非零）常数。（特别地，有 $\delta(-x) = \delta(x)$。）
+\end{problem}
+
+\begin{problem}{习题 1.43}{}
+计算下列积分：
+\begin{enumerate}
+\item $\int_2^6 (3x^2 - 2x - 1)\delta(x - 3)\,\mathrm{d}x$。
+\item $\int_0^5 \cos x\,\delta(x - \pi)\,\mathrm{d}x$。
+\item $\int_0^3 x^3\delta(x + 1)\,\mathrm{d}x$。
+\item $\int_{-\infty}^{\infty} \ln(x + 3)\delta(x + 2)\,\mathrm{d}x$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 1.44}{}
+计算下列积分：
+\begin{enumerate}
+\item $\int_{-2}^2 (2x + 3)\delta(3x)\,\mathrm{d}x$。
+\item $\int_0^2 (x^3 + 3x + 2)\delta(1 - x)\,\mathrm{d}x$。
+\item $\int_{-1}^1 9x^2\delta(3x + 1)\,\mathrm{d}x$。
+\item $\int_{-\infty}^a \delta(x - b)\,\mathrm{d}x$。（考虑 $a$ 大于或小于 $b$ 两种情况。）
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 1.45}{}
+\begin{enumerate}
+\item 证明
+\[
+x\frac{\mathrm{d}}{\mathrm{d}x}\bigl(\delta(x)\bigr) = -\delta(x)
+\]
+［提示：利用分部积分。］
+\item 设 $\theta(x)$ 为阶梯函数
+\[
+\theta(x) \equiv \begin{cases}
+1, & x > 0 \\
+0, & x \leqslant 0
+\end{cases}
+\]
+证明 $\mathrm{d}\theta/\mathrm{d}x = \delta(x)$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{例题 1.16}{}
+计算积分
+\[
+J = \int_V (r^2 + 2)\nabla \cdot \left(\frac{\hat{r}}{r^2}\right)\mathrm{d}\tau
+\]
+式中，$V$ 是半径为 $R$，球心在原点的球。
+\end{problem}
+
+\begin{problem}{习题 1.46}{}
+\begin{enumerate}
+\item 写出处在 $\vec{r}'$ 的点电荷 $q$ 的体电荷密度 $\rho(\vec{r})$ 表示式，要保证 $\rho(\vec{r})$ 的体积积分为 $q$。
+\item 一个点电荷 $-q$ 处在原点，另一个点电荷 $+q$ 处在 $\vec{a}$ 点，写出这个电偶极子的体电荷密度。
+\item 一个球心在原点、半径为 $R$ 的无限薄球壳，总电荷为 $Q$，均匀分布在球壳上，它的体电荷密度是多少？［注意：体电荷密度对整个空间的积分必须等于 $Q$。］
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 1.47}{}
+计算下列积分：
+\begin{enumerate}
+\item $\int_{\mbox{\songti 整个空间}} (r^2 + \vec{r}\cdot\vec{a} + a^2)\delta^3(\vec{r} - \vec{a})\,\mathrm{d}\tau$，其中 $\vec{a}$ 是一个常矢量，$a$ 是它的量值。
+\item $\int_V |\vec{r} - \vec{b}|^2 \delta^3(5\vec{r})\,\mathrm{d}\tau$，式中 $V$ 是中心在原点、边长为 $2$ 的立方体，$\vec{b} = 4\hat{y} + 3\hat{z}$。
+\item $\int_V [r^4 + r^2(\vec{r}\cdot\vec{c}) + c^4]\delta^3(\vec{r} - \vec{c})\,\mathrm{d}\tau$，式中 $V$ 是球心在原点、半径为 $R$ 的球；$\vec{c} = 5\hat{x} + 3\hat{y} + 2\hat{z}$，$c$ 是它的量值。
+\item $\int_V \vec{r}\cdot(\vec{d} - \vec{r})\delta^3(\vec{e} - \vec{r})\,\mathrm{d}\tau$，式中 $\vec{d} = (1, 2, 3)$，$\vec{e} = (3, 2, 1)$，$V$ 是半径为 $1.5$、球心在 $(2, 2, 2)$ 的球。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 1.48}{}
+同例题 1.16 一样，用两种方法计算积分
+\[
+J = \int_V \mathrm{e}^{-r}\left(\nabla \cdot \frac{\hat{r}}{r^2}\right)\mathrm{d}\tau
+\]
+式中，$V$ 是半径为 $R$、球心在原点的球。
+\end{problem}
+
+\begin{problem}{习题 1.49}{}
+\begin{enumerate}
+\item 设 $\vec{F}_1 = x^2\hat{z}$，$\vec{F}_2 = x\hat{x} + y\hat{y} + z\hat{z}$，计算它们的散度和旋度。哪一个可以表示为一个标量的梯度？请给出一个标势。哪一个可以表示为一个矢量的旋度？请给出一个适当的矢量势。
+\item 证明 $\vec{F}_3 = yz\hat{x} + xz\hat{y} + xy\hat{z}$ 既可以表示为一个标量的梯度，也可以表示为一个矢量的旋度。给出标势和矢势。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 1.50}{}
+由定理 1 证明 $\text{(d)}\Rightarrow\text{(a)}$，$\text{(a)}\Rightarrow\text{(c)}$，$\text{(c)}\Rightarrow\text{(b)}$，$\text{(b)}\Rightarrow\text{(c)}$ 以及 $\text{(c)}\Rightarrow\text{(a)}$。
+\end{problem}
+
+\begin{problem}{习题 1.51}{}
+由定理 2 证明 $\text{(d)}\Rightarrow\text{(a)}$，$\text{(a)}\Rightarrow\text{(c)}$，$\text{(c)}\Rightarrow\text{(b)}$，$\text{(b)}\Rightarrow\text{(c)}$ 以及 $\text{(c)}\Rightarrow\text{(a)}$。
+\end{problem}
+
+\begin{problem}{习题 1.52}{}
+\begin{enumerate}
+\item 在习题 1.15 中哪一个矢量可以被表示为一个标量的梯度？给出一个标量函数。
+\item 在习题 1.15 中哪一个矢量可以被表示为一个矢量的旋度？给出一个矢量函数。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 1.53}{补充习题}
+对函数
+\[
+\vec{v} = r^2\cos\theta\hat{r} + r^2\cos\phi\hat{\theta} - r^2\cos\theta\sin\phi\hat{\phi}
+\]
+验证散度定理，体积为半径为 $R$ 的 $1/8$ 球体（图 1.48），注意要把所选体积的所有表面都考虑到。
+\begin{center}
+\input{figures/chapter1/fig_1_53.tex}\\
+{\small 图 1.48}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 1.54}{补充习题}
+对函数 $\vec{v} = ay\hat{x} + bx\hat{y}$（$a, b$ 为常数）验证斯托克斯定理，面的边界线选为处在 $xy$ 平面、半径为 $R$、圆心在原点的圆周线。
+\end{problem}
+
+\begin{problem}{习题 1.55}{补充习题}
+对图 1.49 所示的三角路径对函数
+\[
+\vec{v} = 6\hat{x} + yz^2\hat{y} + (3y + z)\hat{z}
+\]
+进行线积分。利用斯托克斯定理验证答案。
+\begin{center}
+\input{figures/chapter1/fig_1_55.tex}\\
+{\small 图 1.49}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 1.56}{补充习题}
+对图 1.50 所示路径（点的位置标记是它们的直角坐标）对函数
+\[
+\vec{v} = (r\cos^2\theta)\hat{r} - (r\cos\theta\sin\theta)\hat{\theta} + 3r\hat{\phi}
+\]
+进行线积分。可用柱坐标或球坐标。利用斯托克斯定理验证答案。
+\begin{center}
+\input{figures/chapter1/fig_1_56.tex}\\
+{\small 图 1.50}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 1.57}{补充习题}
+对图 1.51 所示的三角平面对函数 $\vec{v} = y\hat{z}$ 验证斯托克斯定理。
+\begin{center}
+\input{figures/chapter1/fig_1_57.tex}\\
+{\small 图 1.51}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 1.58}{补充习题}
+对图 1.52 所示的“冰淇淋”状体积（顶面是球心在原点、半径为 $R$ 的球面部分）对函数
+\[
+\vec{v} = (r^2\sin\theta)\hat{r} + (4r^2\cos\theta)\hat{\theta} + (r^2\tan\theta)\hat{\phi}
+\]
+验证散度定理。
+\begin{center}
+\input{figures/chapter1/fig_1_58.tex}\\
+{\small 图 1.52}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 1.59}{补充习题}
+这里有两个关于基本定理的优美检验：
+\begin{enumerate}
+\item 把梯度定理的推论 2 与斯托克斯定理（现在用 $\vec{v} = \nabla T$）结合，证明所得结果与你已经知道的二次导数结果是一致的。
+\item 把斯托克斯定理的推论 2 与散度定理结合，证明所得结果是我们已知的结果。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 1.60}{$\bullet$\quad 补充习题}
+尽管梯度、散度和旋度定理是矢量微积分的基本积分定理，但从它们还可以得到一些如下推理：
+\begin{enumerate}
+\item $\int_V (\nabla T)\,\mathrm{d}\tau = \oint_S T\,\mathrm{d}\vec{a}$。［提示：在散度定理中，令 $\vec{v} = \vec{c}T$，其中 $\vec{c}$ 是一个常矢量，然后利用乘积求导规则。］
+\item $\int_V (\nabla \times \vec{v})\,\mathrm{d}\tau = -\oint_S \vec{v} \times \mathrm{d}\vec{a}$。［提示：在散度定理中以 $\vec{v} \times \vec{c}$ 取代 $\vec{v}$。］
+\item $\int_V [T\nabla^2 U + (\nabla T)\cdot (\nabla U)]\,\mathrm{d}\tau = \oint_S (T\nabla U)\cdot \mathrm{d}\vec{a}$。［提示：在散度定理中令 $\vec{v} = T\nabla U$。］
+\item $\int_V (T\nabla^2 U - U\nabla^2 T)\,\mathrm{d}\tau = \oint_S (T\nabla U - U\nabla T)\cdot \mathrm{d}\vec{a}$。［评注：此式称为格林定理，它可直接由（c）导出，而（c）有时称为格林恒等式。］
+\item $\int_S (\nabla T) \times \mathrm{d}\vec{a} = -\oint_{\mathcal{P}} T\,\mathrm{d}\vec{l}$。［提示：在斯托克斯定理中令 $\vec{v} = \vec{c}T$。］
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 1.61}{$\bullet$\quad 补充习题}
+积分
+\[
+\vec{a} \equiv \int_S \mathrm{d}\vec{a}
+\]
+有时称为面 $S$ 的矢量面积。显然，如果 $S$ 恰好是平坦的，则 $|\vec{a}|$ 就是普通的（标量）面积。
+\begin{enumerate}
+\item 求出半径为 $R$ 的半球面的矢量面积。
+\item 证明对任何闭合曲面都有 $\vec{a} = 0$。［提示：利用习题 1.60(a)。］
+\item 证明对任何具有相同边界线的面 $\vec{a}$ 都是相同的。
+\item 证明
+\[
+\vec{a} = \frac{1}{2}\oint \vec{r} \times \mathrm{d}\vec{l}
+\]
+式中，积分是沿着边界线的。［提示：证明此题的一个方法是画一个顶点在原点的圆锥面。把圆锥面分割为无限小的三角形 V 形条，每一条的顶点在原点，对边是 $\mathrm{d}\vec{l}$，然后应用叉积的几何解释（图 1.8）。］
+\item 证明对任何常矢量 $\vec{c}$ 都有
+\[
+\oint (\vec{c}\cdot\vec{r})\,\mathrm{d}\vec{l} = \vec{a} \times \vec{c}
+\]
+［提示：在习题 1.60(e) 中令 $T = \vec{c}\cdot\vec{r}$。］
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 1.62}{$\bullet$\quad 补充习题}
+\begin{enumerate}
+\item 求出函数
+\[
+\vec{v} = \frac{\hat{r}}{r}
+\]
+的散度。首先像式（1.84）那样直接计算。像式（1.85）那样，利用散度定理验证你的结果。它同函数 $\hat{r}/r^2$ 那样在原点为 $\delta$ 函数吗？$r^n\hat{r}$ 散度的一般公式是什么？
+\item 求出 $r^n\hat{r}$ 的旋度。用习题 1.60(b) 验证你的结果。
+\end{enumerate}
+\end{problem}

@@ -1,0 +1,30 @@
+\begin{tikzpicture}[>=Stealth, scale=1.0]
+  % Cylinder body (radius a = 0.7, length L = 3.8)
+  \fill[gray!18] (-1.9,-0.7) rectangle (1.9,0.7);
+  \fill[gray!28] (-1.9,0) ellipse (0.25 and 0.7);
+  \draw[thick] (-1.9,0.7) -- (1.9,0.7);
+  \draw[thick] (-1.9,-0.7) -- (1.9,-0.7);
+  \draw[thick] (-1.9,0) ellipse (0.25 and 0.7);
+  \draw[thick] (1.9,-0.7) arc (-90:90:0.25 and 0.7);
+  \draw[dashed] (1.9,0.7) arc (90:270:0.25 and 0.7);
+
+  % Radius a
+  \draw[->] (-1.9,0) -- (-1.9,0.7) node[midway, left] {$a$};
+  \fill (-1.9,0) circle (1.2pt);
+
+  % Length L
+  \draw[<->] (-1.9,-1.05) -- (1.9,-1.05) node[midway, fill=white, inner sep=1.5pt] {$L$};
+  \draw[thin, gray] (-1.9,-0.75) -- (-1.9,-1.15);
+  \draw[thin, gray] (1.9,-0.75) -- (1.9,-1.15);
+
+  % Current I
+  \draw[->, thick] (-0.4,-0.38) -- (0.6,-0.38) node[midway, above] {$I$};
+
+  % E vector above wire
+  \draw[->, thick] (-0.3,0.92) -- (0.7,0.92) node[midway, above] {$\vec{E}$};
+
+  % B loop around wire + S inward
+  \draw[->, thick] (0.15,0.68) arc (90:-200:0.22 and 0.68);
+  \node[right] at (0.38,-0.15) {$\vec{B}$};
+  \draw[->, thick] (0,0.7) -- (0,0.18) node[left, pos=0.6] {$\vec{S}$};
+\end{tikzpicture}

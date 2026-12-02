@@ -1,0 +1,580 @@
+\bookchapter{5}{静磁学}
+
+\begin{problem}{例题 5.1}{}
+带电量为 $Q$、质量为 $m$ 的粒子，以速率 $v$ 在均匀磁场 $\vec{B}$ 中作逆时针圆周运动。导出圆周运动半径 $R$ 及回旋方程；若初始速度中有平行于磁场 $\vec{B}$ 的分量 $v_{\parallel}$，说明粒子的运动轨迹。
+\end{problem}
+
+\begin{problem}{例题 5.2}{圆滚线运动}
+如果我们引入一个均匀电场，其方向垂直于磁场，则粒子的轨迹更奇特。例如，设 $\vec{B}$ 沿 $x$ 轴方向，$\vec{E}$ 沿 $z$ 轴方向，如图 5.7 所示。让一个粒子由原点从静止开始释放，它的轨迹是什么？
+\begin{center}
+\input{figures/chapter5/fig_ex_5_2.tex}\\
+{\small 图 5.7}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 5.1}{}
+一个带电为 $q$ 的粒子入射到均匀磁场 $\vec{B}$ 中（方向指向纸内），磁场使粒子偏离原来的入射轨道，偏离距离为 $d$，如图 5.8 所示。粒子带正电荷还是负电荷？用参数 $a$、$d$、$B$ 和 $q$ 表示出粒子的动量。
+\begin{center}
+\input{figures/chapter5/fig_5_1.tex}\\
+{\small 图 5.8}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 5.2}{}
+求出并草画出例题 5.2 中粒子的轨迹，如果粒子从原点出发且初始速度为：
+\begin{enumerate}
+\item $\vec{v}(0) = (E/B)\hat{y}$，
+\item $\vec{v}(0) = (E/2B)\hat{y}$，
+\item $\vec{v}(0) = (E/B)(\hat{y} + \hat{z})$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 5.3}{}
+在 1897 年，汤姆孙（Thomson）通过测量阴极射线的荷质比发现了电子（实际上为带电为 $q$，质量为 $m$ 的电子束），其方法如下：
+\begin{enumerate}
+\item 首先他使粒子束通过均匀的电场 $\vec{E}$ 和磁场 $\vec{B}$（它们是相互垂直的而且都垂直于电子束）。调整电场直到粒子束无偏转，那么粒子的速度为多少呢？（用 $E$ 和 $B$ 来表示。）
+\item 然后他撤掉电场，在磁场的单独作用下使粒子束偏转，测量轨道半径 $R$。若用参数 $E$、$B$ 和 $R$ 表示，那么粒子的荷质比 $(q/m)$ 是什么？
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{例题 5.3}{}
+一个矩形导线框，线框平面垂直于地面，下框边挂着一个质量为 $m$ 的物体，上框边处在垂直纸面向里的均匀磁场 $\vec{B}$ 中，如图 5.10 所示。问：在线圈中通入多大的电流 $I$，才能使向上的磁力与重力平衡（线框质量不计）？
+\begin{center}
+\input{figures/chapter5/fig_ex_5_3.tex}\\
+{\small 图 5.10}
+\end{center}
+\end{problem}
+
+\begin{problem}{例题 5.4}{}
+\begin{enumerate}
+\item 如图 5.15 所示，在横截面上均匀分布的电流 $I$ 流过半径为 $a$ 的圆柱导线，求体电流密度 $\vec{J}$。
+\item 假设导线中的电流密度正比于到中心轴的距离 $s$，$J = ks$（式中，$k$ 为常数），求出导线中的总电流 $I$。
+\end{enumerate}
+\begin{center}
+\input{figures/chapter5/fig_ex_5_4.tex}\\
+{\small 图 5.15}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 5.4}{}
+假设在某个区域磁场形式为
+\[
+\vec{B} = kz\hat{x}
+\]
+（式中，$k$ 为常数）。一个边长为 $a$ 的方形线框，处在 $yz$ 平面内，中心在原点，如果通入逆时针的电流 $I$（沿 $x$ 轴向下看）。求作用在线框的力。
+\end{problem}
+
+\begin{problem}{习题 5.5}{}
+电流 $I$ 沿半径为 $a$ 的导线流动：
+\begin{enumerate}
+\item 如果电流均匀分布在导线表面上，那么面电流密度 $K$ 为多少？
+\item 如果体电流密度分布反比于到中心轴的距离，那么 $J$ 为什么？
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 5.6}{}
+\begin{enumerate}
+\item 一个留声机唱片表面有均匀的电荷面密度 $\sigma$。如果它以角速度 $\omega$ 旋转，那么离中心距离为 $r$ 处的面电流密度 $K$ 为多少？
+\item 电荷 $Q$ 均匀分布在半径为 $R$ 的固体球内，中心在原点，并以恒定角速度 $\omega$ 绕 $z$ 轴旋转。求出球内任意点 $(r, \theta, \phi)$ 处的电流密度 $\vec{J}$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 5.7}{}
+对空间体积 $V$ 内的电荷和电流分布，证明
+\[
+\int_V \vec{J}\,\mathrm{d}\tau = \frac{\mathrm{d}\vec{p}}{\mathrm{d}t}\text{。}
+\]
+\end{problem}
+
+\begin{problem}{例题 5.5}{}
+一个长直导线，通有稳恒电流 $I$，求距离导线为 $s$ 处的磁场（见图 5.18）。
+\begin{center}
+\input{figures/chapter5/fig_ex_5_5.tex}\\
+{\small 图 5.18}
+\end{center}
+\end{problem}
+
+\begin{problem}{例题 5.6}{}
+半径为 $R$ 的线圈，通有稳恒电流 $I$，找出距离其中心距离为 $z$ 处的磁场（见图 5.21）。
+\begin{center}
+\input{figures/chapter5/fig_ex_5_6.tex}\\
+{\small 图 5.21}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 5.8}{}
+\begin{enumerate}
+\item 求出通有稳恒电流 $I$ 的方形线框中心的磁场，设 $R$ 为中心到边的距离（见图 5.22）。
+\item 求出通有稳恒电流 $I$ 的 $n$ 边规则多边形线框中心的磁场，同样 $R$ 为中心到边的距离。
+\item 用 $n \to \infty$ 验证圆形线圈的情况。
+\end{enumerate}
+\begin{center}
+\input{figures/chapter5/fig_5_8.tex}\\
+{\small 图 5.22}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 5.9}{}
+对图 5.23 所示的每个稳恒电流构型，求出 $P$ 点处的磁场。
+\begin{center}
+\input{figures/chapter5/fig_5_9.tex}\\
+{\small 图 5.23}
+\end{center}
+\end{problem}
+
+\begin{problem}{例题 5.7}{}
+一长直导线通有稳恒电流 $I$，求距离导线 $s$ 处的磁场（见图 5.32）。（我们在例题 5.5 中用毕奥-萨伐尔定律求解过同样的问题。）
+\begin{center}
+\input{figures/chapter5/fig_ex_5_7.tex}\\
+{\small 图 5.32}
+\end{center}
+\end{problem}
+
+\begin{problem}{例题 5.8}{}
+无限大的薄平板处于 $xy$ 平面上，其面电流密度为 $\vec{K} = K\hat{x}$（见图 5.33），求出它的磁场。
+\begin{center}
+\input{figures/chapter5/fig_ex_5_8.tex}\\
+{\small 图 5.33}
+\end{center}
+\end{problem}
+
+\begin{problem}{例题 5.9}{}
+半径为 $R$ 的密绕长螺线管线圈，单位长度上的匝数为 $n$，通有稳恒电流 $I$（见图 5.34），求出螺线管内外的磁场。
+\begin{center}
+\input{figures/chapter5/fig_ex_5_9.tex}\\
+{\small 图 5.34}
+\end{center}
+\end{problem}
+
+\begin{problem}{例题 5.10}{}
+如图 5.38 所示，一个环形密绕螺线管线圈，每匝都可以认为是一个闭合圈，共 $N$ 匝，通有稳恒电流 $I$。只要横截面形状沿环保持一样，证明这样的环产生的磁场方向无论在线圈内部还是外部都是沿环绕方向的，并求出磁场大小。
+\begin{center}
+\input{figures/chapter5/fig_ex_5_10.tex}\\
+{\small 图 5.38}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 5.13}{}
+半径为 $a$ 的柱形导体内通有稳恒电流 $I$（见图 5.40），求出柱体内部和外部的磁场，如果：
+\begin{enumerate}
+\item 电流均匀分布在导体的外表面。
+\item 电流密度 $\vec{J}$ 正比于距中心轴线的距离 $s$。
+\end{enumerate}
+\begin{center}
+\input{figures/chapter5/fig_5_13.tex}\\
+{\small 图 5.40}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 5.14}{}
+一个大平板的厚度从 $z = -a$ 到 $z = a$，它的电流密度为 $\vec{J} = J\hat{x}$（见图 5.41）。作为 $z$ 的函数，求出平板内外的磁场。
+\begin{center}
+\input{figures/chapter5/fig_5_14.tex}\\
+{\small 图 5.41}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 5.15}{}
+如图 5.42 所示，两个载有稳恒电流 $I$ 的同轴螺线管中电流方向相反。里面的细螺线管（半径为 $a$）单位长度上有 $n_1$ 匝线圈，外面的粗螺线管（半径为 $b$）单位长度上有 $n_2$ 匝线圈，求出下列区域内的磁场：（i）细螺线管的内部，（ii）两螺线管之间的部分，（iii）粗螺线管的外部。
+\begin{center}
+\input{figures/chapter5/fig_5_15.tex}\\
+{\small 图 5.42}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 5.16}{}
+如图 5.43 所示，一个大平行板电容器，上极板有均匀电荷 $\sigma$，下极板有均匀电荷 $-\sigma$，两极板以恒定速度 $v$ 运动：
+\begin{enumerate}
+\item 求出两极板间及两极板外区域的磁场。
+\item 求出作用在上极板单位面积上的磁力及其方向。
+\item 为了使磁力和电场力平衡，速度 $v$ 应为多大？
+\end{enumerate}
+\begin{center}
+\input{figures/chapter5/fig_5_16.tex}\\
+{\small 图 5.43}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 5.17}{}
+证明无论无限长螺线管的横截面为什么形状，只要该形状沿着螺线管是不变的，则磁场方向总是平行于螺线管中心轴线。这样的螺线管线圈内部和外部的磁场为多大？证明当环形螺线管的半径为无限大时，它的一部分可以看做直螺线管，环形螺线管内的磁场式（5.58）变为直螺线管内的磁场。
+\end{problem}
+
+\begin{problem}{习题 5.18}{}
+当计算一个安培闭合回路包围的电流时，一般情况下，需计算积分
+\[
+I_{\mathrm{enc}} = \int_S \vec{J}\cdot \mathrm{d}\vec{a}
+\]
+棘手的是，会有无穷多个表面共用这样一个边界线，我们应该选用哪一个？
+\end{problem}
+
+\begin{problem}{习题 5.19}{}
+\begin{enumerate}
+\item 设每个原子贡献一个自由电子，求出铜的电荷密度 $\rho$（查阅必要的物理常数）。
+\item 计算直径为 $1\text{ mm}$、带有电流 $1\text{ A}$ 的铜导线中的平均电子速度。［注意：这是一个相当慢的速度。那么如何解释打长途电话的情况呢？］
+\item 相距为 $1\text{ cm}$ 的这样两根载流导线的吸引力为多少？
+\item 如果你能用某种方法移走导线中静止的正离子，那么电场排斥力将为多少？它为磁力的多少倍？
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 5.20}{}
+安培定理满足旋度的散度等于零的普遍规则［式（1.46）］吗？证明，一般来讲，安培定理对非静磁学不成立。另外的三个麦克斯韦方程中有这样的“缺陷”吗？
+\end{problem}
+
+\begin{problem}{习题 5.21}{}
+假设真的存在磁单极子。你将如何修正麦克斯韦方程和洛伦兹力定律去反映它们的存在？如果你有几个可行的方案，列举它们，并设想如何从实验上判定哪一个是正确的。
+\end{problem}
+
+\begin{problem}{例题 5.11}{}
+一半径为 $R$ 的球壳，表面带有均匀电荷，电荷面密度为 $\sigma$，当它以恒定角速度 $\omega$ 旋转时，求出它在 $\vec{r}$ 点产生的矢势（见图 5.45）。
+\begin{center}
+\input{figures/chapter5/fig_ex_5_11.tex}\\
+{\small 图 5.45}
+\end{center}
+\end{problem}
+
+\begin{problem}{例题 5.12}{}
+一个半径为 $R$ 的无限长螺线管，单位长度内有 $n$ 匝线圈，通有电流 $I$，求出矢势。
+\end{problem}
+
+\begin{problem}{习题 5.22}{}
+一段有限长直导线通有电流 $I$，它所产生的磁矢势为多少？［使导线沿 $z$ 轴，从 $z_1$ 到 $z_2$，利用式（5.64）。］验证你的结果是与式（5.35）一致的。
+\end{problem}
+
+\begin{problem}{习题 5.23}{}
+用柱坐标表示，电流密度为多大才能产生磁矢势 $\vec{A} = k\hat{\phi}$（其中 $k$ 为常量）？
+\end{problem}
+
+\begin{problem}{习题 5.24}{}
+如果 $\vec{B}$ 是均匀的，证明 $\vec{A}(\vec{r}) = -\frac{1}{2}(\vec{r} \times \vec{B})$，即验证 $\nabla \cdot \vec{A} = 0$，$\nabla \times \vec{A} = \vec{B}$。这结果唯一吗？是否还有其他磁矢势也具有同样的散度和旋度？
+\end{problem}
+
+\begin{problem}{习题 5.25}{}
+\begin{enumerate}
+\item 通过任何你能想到的方法（尽量简短），求出距离带电流 $I$ 的无限长直导线 $s$ 处的磁矢势，验证 $\nabla \cdot \vec{A} = 0$ 和 $\nabla \times \vec{A} = \vec{B}$。
+\item 求出导线内部的磁势，设导线半径为 $R$ 且电流分布均匀。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 5.26}{}
+求出例题 5.8 中平面电流板上下表面的磁矢势。
+\end{problem}
+
+\begin{problem}{习题 5.27}{}
+\begin{enumerate}
+\item 应用散度公式，验证式（5.63）与式（5.61）一致。
+\item 应用旋度公式，验证式（5.63）与式（5.45）一致。
+\item 应用拉普拉斯算子，验证式（5.63）和式（5.62）一致。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 5.28}{}
+假设你想定义一个载流导线附近的磁标势 $U$［式（5.65）］。首先，你必须是在离开导线的区域（导线内 $\nabla \times \vec{B} \neq 0$）；但这还不充分。如图 5.47 所示，对一条从 $a$ 点开始环绕导线到 $b$ 点的闭合路径（$a = b$）应用安培定理，发现磁标势不是单值（即 $U(a) \neq U(b)$，虽然它们代表同一物理点）。作为一个例子，求出一个无限长直导线的磁标势。（为了避免磁标势的多值情况，你必须限制在没有导线穿过的单连通区域，从而不可能有环绕电线的闭合回路。）
+\begin{center}
+\input{figures/chapter5/fig_5_28.tex}\\
+{\small 图 5.47}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 5.29}{}
+应用例题 5.11 中的结果，对总电荷为 $Q$，电荷均匀分布，且以恒定角速度 $\omega$ 旋转的半径为 $R$ 的球，求出球内磁场。
+\end{problem}
+
+\begin{problem}{习题 5.30}{}
+\begin{enumerate}
+\item 完成 1.6.2 小节中定理 2 的证明。该定理为：任何散度为零的矢量场 $\vec{F}$ 都可以表示为一个矢势 $\vec{A}$ 的旋度。你所要做的就是找出 $A_x, A_y, A_z$，使得：（i）$\partial A_z/\partial y - \partial A_y/\partial z = F_x$；（ii）$\partial A_x/\partial z - \partial A_z/\partial x = F_y$；（iii）$\partial A_y/\partial x - \partial A_x/\partial y = F_z$。这里有一种方法：选择 $A_x = 0$，解出（ii）和（iii）中的 $A_y$ 和 $A_z$。注意所得的“积分常数”本身现在是 $y$ 和 $z$ 的函数——所谓常数仅是对于 $x$ 而言的。现在把所得到的 $A_y$ 和 $A_z$ 代入（i），并利用 $\nabla \cdot \vec{F} = 0$ 可以得到
+\[
+A_y = \int_0^x F_z(x', y, z)\,\mathrm{d}x';\quad A_z = \int_0^y F_x(0, y', z)\,\mathrm{d}y' - \int_0^x F_y(x', y, z)\,\mathrm{d}x'
+\]
+\item 通过直接求导，验证你在（a）中得到的 $\vec{A}$ 满足 $\nabla \times \vec{A} = \vec{F}$。$\vec{A}$ 是无散的吗？
+\item 作为一个例子，设 $\vec{F} = y\hat{x} + z\hat{y} + x\hat{z}$。计算 $\vec{A}$，并证明 $\nabla \times \vec{A} = \vec{F}$（进一步的讨论见习题 5.51）。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 5.31}{}
+\begin{enumerate}
+\item 对例题 5.9 中的电流构型，验证式（5.74）。
+\item 对例题 5.11 中的电流构型，验证式（5.75）和式（5.76）。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 5.32}{}
+利用式（5.61）、式（5.74）和式（5.75）证明式（5.76）。［建议：在表面建立直角坐标系并使 $z$ 轴垂直于表面，$x$ 轴平行于电流。］
+\end{problem}
+
+\begin{problem}{例题 5.13}{}
+如图 5.52 所示，有“书页形”闭合线路，每边边长都为 $w$，通有电流 $I$，求它的磁偶极矩。
+\begin{center}
+\input{figures/chapter5/fig_ex_5_13.tex}\\
+{\small 图 5.52}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 5.33}{$\bullet$}
+证明一个磁偶极子的磁场可以写为不依赖坐标系的形式
+\[
+\vec{B}_{\mbox{\songti 偶极}}(\vec{r}) = \frac{\mu_0}{4\pi}\frac{1}{r^3}\left[3(\vec{m}\cdot\hat{r})\hat{r} - \vec{m}\right]\text{。}
+\]
+\end{problem}
+
+\begin{problem}{习题 5.34}{}
+一个半径为 $R$ 的圆形线框，处于 $xy$ 平面内，圆心在原点，通有电流 $I$，其方向从 $z$ 轴正方向看为逆时针方向。
+\begin{enumerate}
+\item 它的磁偶极矩为多少？
+\item 远离原点处的磁场（近似）为多少？
+\item 证明对于 $z$ 轴上的点，当 $z \gg R$ 时，你的答案与精确解一致（例题 5.6）。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 5.35}{}
+一个半径为 $R$ 的留声机唱片，带有均匀的面电荷 $\sigma$，以恒定角速度 $\omega$ 旋转，求出它的磁偶极矩。
+\end{problem}
+
+\begin{problem}{习题 5.36}{}
+对例题 5.11 中的旋转球壳，求出它的磁偶极矩。证明对于 $r > R$ 点处的矢势是理想磁偶极矩的势。
+\end{problem}
+
+\begin{problem}{习题 5.37}{}
+边长为 $w$、带有电流 $I$ 的方形线框，求其中心轴上 $z$ 点处的磁场。证明：当 $z \gg w$ 时，用磁偶极矩近似，它约化为磁偶极矩的磁场。
+\end{problem}
+
+\begin{problem}{习题 5.38}{补充习题}
+可能你们已注意到，既然平行电流相互吸引，单根导线中的电流将收缩到沿着中心轴线的一条细束上。然而在实际中，电流一般将均匀地分布于导线中，你们如何解释这个？如果正电荷（密度 $\rho_+$）是静止的，负电荷（密度 $\rho_-$）以速度 $v$ 运动（这些都与距离轴线的远近无关），证明 $\rho_- = -\rho_+\gamma^2$，其中 $\gamma \equiv 1/\sqrt{1 - (v/c)^2}$，$c^2 = 1/\mu_0\varepsilon_0$。如果导线整体上是中性的，那么补偿电荷处在什么地方？
+\end{problem}
+
+\begin{problem}{习题 5.39}{补充习题}
+如图 5.56 所示，处在方向指向纸外的均匀磁场 $\vec{B}$ 中的矩形导体，通有向右流动的电流 $I$。
+\begin{enumerate}
+\item 如果运动电荷为正电荷，磁场将使它们向哪个方向偏移？偏移将导致电荷在上下表面的积累，它将反过来产生一个电场力去平衡磁力，当两个力抵消时将处于平衡状态。（这个现象叫做霍尔效应。）
+\item 求出导体上下面的电势差（霍尔电压），用 $B$、$v$（电荷速度）以及导体相关尺寸表示。
+\item 如果运动电荷为负电荷，那么你又将如何分析？［霍尔效应是检测材料中运动电荷正负的典型方法。］
+\end{enumerate}
+\begin{center}
+\input{figures/chapter5/fig_5_39.tex}\\
+{\small 图 5.56}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 5.40}{补充习题}
+一形状不规则的平面导线（见图 5.57），一部分处于均匀磁场 $\vec{B}$ 中，磁场如阴影区域所示，方向垂直于导线所在平面。导线通有电流 $I$。证明作用在导线上的磁力为 $F = IBw$，其中 $w$ 为弦宽。把此结果推广到磁场区域本身形状是不规则的情况，力的方向朝哪？
+\begin{center}
+\input{figures/chapter5/fig_5_40.tex}\\
+{\small 图 5.57}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 5.41}{补充习题}
+一个圆对称磁场（$\vec{B}$ 仅依赖于到中心轴的距离），方向垂直于纸面，处在图 5.58 阴影区域内。如果总磁通量（$\int \vec{B}\cdot \mathrm{d}\vec{a}$）为零，证明一个从磁场中心出发的带电粒子将沿径向从边缘射出（只要它能逃脱磁场区——如果初始速度太大，它也许永远作简单的圆周运动）。反过来，一个粒子瞄准圆心从外面入射，它将击中圆心，尽管粒子可能走过一条弯曲的路径才到达圆心。［提示：用洛伦兹力定律计算粒子获得的总角动量。］
+\begin{center}
+\input{figures/chapter5/fig_5_41.tex}\\
+{\small 图 5.58}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 5.42}{补充习题}
+对一个半径为 $R$、面电荷密度为 $\sigma$、以角速度 $\omega$ 自转的带电球壳（例题 5.11），计算南北半球之间的相互吸引磁力。
+\end{problem}
+
+\begin{problem}{习题 5.43}{补充习题}
+质量为 $m$、带电荷量为 $q_e$ 的粒子在一个（假想的）静止在原点的磁单极子 $q_m$ 所产生的磁场
+\[
+\vec{B} = \frac{\mu_0}{4\pi}\frac{q_m}{r^2}\hat{r}
+\]
+中运动。
+\begin{enumerate}
+\item 求出该粒子的加速度，用 $q_e q_m$、$m$、$\vec{r}$（该粒子的位置）和 $\vec{v}$（它的速度）来表示你的答案。
+\item 证明速度 $v = |\vec{v}|$ 是一个运动常量。
+\item 证明矢量
+\[
+\vec{Q} \equiv m(\vec{r} \times \vec{v}) - \frac{\mu_0 q_e q_m}{4\pi}\hat{r}
+\]
+是一个运动恒量。［提示：把它对时间进行求导——利用（a）中所得的运动方程——证明导数为零。］
+\item 选择球坐标 $(r, \theta, \phi)$ 并让 $z$ 轴沿 $\vec{Q}$ 方向。
+\begin{enumerate}
+\item[(i)] 计算 $\vec{Q}\cdot\hat{\phi}$，证明 $\theta$ 是一个运动恒量（所以 $q_e$ 在一个锥形表面运动——Poincaré 在 1896 年首次发现这个现象）；
+\item[(ii)] 计算 $\vec{Q}\cdot\hat{r}$，证明 $Q$ 的大小为
+\[
+Q = \frac{\mu_0}{4\pi}\left|\frac{q_e q_m}{\cos\theta}\right|\text{；}
+\]
+\item[(iii)] 计算 $\vec{Q}\cdot\hat{\theta}$，证明
+\[
+\frac{\mathrm{d}\phi}{\mathrm{d}t} = \frac{k}{r^2}
+\]
+并确定常数 $k$。
+\end{enumerate}
+\item 在球坐标中表示出 $v^2$，得出下列形式的轨迹方程
+\[
+\frac{\mathrm{d}r}{\mathrm{d}\phi} = f(r)
+\]
+（即确定函数 $f(r)$）。
+\item 对这个方程求 $r(\phi)$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 5.44}{$!$\quad 补充习题}
+半径为 $R$ 的无限长螺线管，单位长度绕有 $n$ 匝线圈，通有电流 $I$。用毕奥-萨伐尔定律（更方便的是用适用于面电流的式（5.39））求出螺线管内外的磁场。
+\end{problem}
+
+\begin{problem}{习题 5.45}{补充习题}
+一个半圆形导线带有稳恒电流 $I$（它必须与其他导线连接形成完整电流回路，但是这里我们不用考虑这个），求在另一半圆上 $P$ 点的磁场（见图 5.59）。
+\begin{center}
+\input{figures/chapter5/fig_5_45.tex}\\
+{\small 图 5.59}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 5.46}{补充习题}
+圆形电流中心轴线上的磁场是非常不均匀的（随着距中心点距离的增加而迅速减小）。你可以用两个相距为 $d$ 的同样的圆电流来产生一个非常接近均匀的磁场（见图 5.60）。
+\begin{enumerate}
+\item 作为 $z$ 的函数求出磁场 $\vec{B}$，证明在两圆电流之间的中点（$z = 0$ 处）$\partial B/\partial z$ 为零。现在，如果你把 $d$ 选取得正好使 $B$ 的二阶导数在中点也为零，这种安排就是亥姆霍兹线圈，是一种在实验室中产生相对均匀的磁场非常有效的方法。
+\item 在中点处用 $\partial^2 B/\partial z^2 = 0$ 来决定 $d$，找出中心处的磁场。
+\end{enumerate}
+\begin{center}
+\input{figures/chapter5/fig_5_46.tex}\\
+{\small 图 5.60}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 5.47}{$!$\quad 补充习题}
+对习题 5.6 中的（a）转动圆盘，（b）转动球，求出轴线上 $z > R$ 处的磁场。
+\end{problem}
+
+\begin{problem}{习题 5.48}{补充习题}
+假设你想求出距离一个圆电流中心为 $r$ 处的磁场，这点并不在圆心的正上方（见图 5.61）。你可能会选择坐标方向使 $\vec{r}$ 处在 $yz$ 平面内的 $(0, y, z)$ 处。源点为 $(R\cos\phi', R\sin\phi', 0)$，$\phi'$ 从 $0$ 变化到 $2\pi$。给出用来计算 $B_x$、$B_y$、$B_z$ 的积分式并计算出 $B_x$。
+\begin{center}
+\input{figures/chapter5/fig_5_48.tex}\\
+{\small 图 5.61}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 5.49}{补充习题}
+在静磁学处理中“源电流”（产生磁场的电流）和“接收电流”（感受磁力的电流）是非对称的，这使得两电流之间的相互作用磁力符合牛顿第三定律的表现不是很明显。证明：由毕奥-萨伐尔定律［式（5.32）］和洛伦兹力定律［式（5.16）］，线圈 1 作用在线圈 2 上的磁力（见图 5.62）可以写为
+\[
+\vec{F}_2 = -\frac{\mu_0}{4\pi}I_1 I_2 \oiint \frac{\hat{\scriptr}}{\scriptr^2}\,\mathrm{d}l_1\,\mathrm{d}l_2
+\]
+从这种形式可以清晰看出 $\vec{F}_2 = -\vec{F}_1$，因为当 1 和 2 的角色互换时，$\hat{\scriptr}$ 的方向反向。
+\begin{center}
+\input{figures/chapter5/fig_5_49.tex}\\
+{\small 图 5.62}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 5.50}{补充习题}
+\begin{enumerate}
+\item 有一种方法可弥补图 5.48 中的“缺失联系”，就是去探讨 $\vec{A}$ 的定义方程（$\nabla \cdot \vec{A} = 0$，$\nabla \times \vec{A} = \vec{B}$）和 $\vec{B}$ 的麦克斯韦方程（$\nabla \cdot \vec{B} = 0$，$\nabla \times \vec{B} = \mu_0 \vec{J}$）之间的类比。显然，$\vec{A}$ 对 $\vec{B}$ 的依赖与 $\vec{B}$ 对 $\mu_0 \vec{J}$ 的依赖（即毕奥-萨伐尔定律）是以同样的方式。基于这个观察，写出用 $\vec{B}$ 来表示 $\vec{A}$ 的公式。
+\item 对你（a）中所得结果的电场类比是：
+\[
+V(\vec{r}) = -\frac{1}{4\pi}\int \frac{\vec{E}(\vec{r}')\cdot\hat{\scriptr}}{\scriptr^2}\,\mathrm{d}\tau'
+\]
+通过分析类似性求出这个式子。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 5.51}{补充习题}
+另一种去填补图 5.48 中的“缺失联系”的方法是找出一个相应于式（2.21）的静磁学类比，一个显然的候选是
+\[
+\vec{A}(\vec{r}) = \int_{\mathcal{O}}^{\vec{r}} (\vec{B} \times \mathrm{d}\vec{l})
+\]
+\begin{enumerate}
+\item 对最简单的可能情况——均匀磁场 $\vec{B}$，验证这个公式（以原点作为参考点 $\mathcal{O}$）。这个结果与习题 5.24 一致吗？你可以在公式前引入因子 $\frac{1}{2}$ 来消除这个问题，但是方程的缺陷会更加明显。
+\item 通过对图 5.63 所示的矩形闭合回路计算 $\oint (\vec{B} \times \mathrm{d}\vec{l})$，去证明 $\int (\vec{B} \times \mathrm{d}\vec{l})$ 不是独立于路径的。
+\end{enumerate}
+就我所知，沿着这些路径我们可做的最好的是下面一对方程：
+（i）$V(\vec{r}) = -\vec{r} \cdot \int_0^1 \vec{E}(\lambda\vec{r})\,\mathrm{d}\lambda$，
+（ii）$\vec{A}(\vec{r}) = -\vec{r} \times \int_0^1 \lambda\vec{B}(\lambda\vec{r})\,\mathrm{d}\lambda$。
+\begin{enumerate}
+\item[(c)] 利用（ii）求出均匀磁场 $\vec{B}$ 的矢势。
+\item[(d)] 用（ii）求出载流 $I$ 的无限长直导线的矢势。（ii）是否自动满足 $\nabla \cdot \vec{A} = 0$？
+\end{enumerate}
+\begin{center}
+\input{figures/chapter5/fig_5_51.tex}\\
+{\small 图 5.63}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 5.52}{补充习题}
+\begin{enumerate}
+\item 对“纯粹”磁偶极子构造它的磁标势 $U(\vec{r})$。
+\item 对旋转的球壳（例题 5.11）构造它的磁标势。［提示：对 $r > R$，这是个“纯粹”的磁偶极子的磁场，你可以通过比较式（5.67）和式（5.85）看出。］
+\item 试着对一个旋转球内部作同样的探讨。［提示：如果你解答了习题 5.29，你就已经知道了磁场；让它等于 $-\nabla U$，并求解 $U$，麻烦是什么？］
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 5.53}{补充习题}
+正如 $\nabla \cdot \vec{B} = 0$ 可使我们通过矢势的旋度表示 $\vec{B}$（$\vec{B} = \nabla \times \vec{A}$），因此 $\nabla \cdot \vec{A} = 0$ 可使我们将 $\vec{A}$ 自身作为“更高”势的旋度：$\vec{A} = \nabla \times \vec{W}$。
+\begin{enumerate}
+\item 求出 $\vec{W}$ 的一般方程形式（作为对 $\vec{B}$ 的积分），当在 $\infty$ 处 $\vec{B} \to 0$ 它也成立。
+\item 求出均匀磁场 $\vec{B}$ 的 $\vec{W}$。［提示：见习题 5.24。］
+\item 求出无限长直螺线管内部和外部的 $\vec{W}$。［见例题 5.12。］
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 5.54}{补充习题}
+证明下面的唯一性定理：如果在一个体积 $V$ 内指定了电流密度 $\vec{J}$，以及磁矢势 $\vec{A}$ 或磁场 $\vec{B}$ 在 $V$ 的表面 $S$ 上的值，则在体积 $V$ 内磁场本身被唯一地确定。［提示：首先用散度定理去证明
+\[
+\int \left\{(\nabla \times \vec{U})\cdot(\nabla \times \vec{V}) - \vec{U}\cdot[\nabla \times (\nabla \times \vec{V})]\right\}\mathrm{d}\tau = \oint [\vec{U} \times (\nabla \times \vec{V})]\cdot \mathrm{d}\vec{a}
+\]
+式中，$\vec{U}$ 和 $\vec{V}$ 为任意矢量函数。］
+\end{problem}
+
+\begin{problem}{习题 5.55}{补充习题}
+一个磁偶极矩 $\vec{m} = -m_0\hat{z}$ 放置在原点并处于另一个均匀磁场 $\vec{B} = B_0\hat{z}$ 中，证明：存在一个中心在原点的球面，没有磁场线穿过它。求出球的半径，描绘出球内和球外的磁场线。
+\end{problem}
+
+\begin{problem}{习题 5.56}{补充习题}
+如图 5.64 所示，一个质量为 $M$ 环形圈，带有均匀分布的电荷 $Q$，绕着它的轴线旋转。
+\begin{enumerate}
+\item 找出磁偶极矩与角动量之比，这叫做旋磁比。
+\item 对于一个均匀旋转球，它的旋磁比为多少？［这不需要新的计算；仅仅将球分解为无限多的环状，再应用（a）的结果。］
+\item 根据量子力学，电子的自旋角动量为 $\frac{1}{2}\hbar$，其中 $\hbar$ 为普朗克常量。以 $\text{A}\cdot\text{m}^2$ 为单位，电子的磁偶极矩为多少？
+\end{enumerate}
+\begin{center}
+\input{figures/chapter5/fig_5_56.tex}\\
+{\small 图 5.64}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 5.57}{补充习题}
+\begin{enumerate}
+\item 证明，一个半径为 $R$ 的球，由球内稳恒电流产生的磁场对球的平均值为
+\[
+\vec{B}_{\mbox{\songti 平均}} = \frac{\mu_0}{4\pi}\frac{2\vec{m}}{R^3}
+\]
+式中，$\vec{m}$ 为球的总磁偶极矩。与静电学的结果式（3.105）相比较。［提示：将 $\vec{B}$ 用 $\nabla \times \vec{A}$ 表示并应用习题 1.60(b)，然后代入式（5.63），先进行表面积分 $\int \frac{1}{\scriptr}\,\mathrm{d}a = \frac{4}{3}\pi r'$。］
+\item 证明由球外部稳恒电流产生的平均磁场与它们在球心处产生的磁场是一样的。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 5.58}{补充习题}
+一个半径为 $R$ 的均匀带电球，总电荷量为 $Q$，球绕着 $z$ 轴以角速度 $\omega$ 旋转。
+\begin{enumerate}
+\item 球的磁偶极矩为多少？
+\item 求出球内部的平均磁场（见习题 5.57）。
+\item 对 $r \gg R$，求出点 $(r, \theta)$ 处的近似磁矢势。
+\item 求出球外部一点 $(r, \theta)$ 处的精确磁矢势，验证它与（c）的结果一致。［提示：参考例题 5.11。］
+\item 求出球内部一点 $(r, \theta)$ 处的磁场，验证它与（b）的结果一致。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 5.59}{补充习题}
+利用式（5.86），对一个中心在原点、半径为 $R$ 的球，计算一个磁偶极子的平均磁场。首先进行对角度的积分。将你的结果与习题 5.57 中的一般定理进行比较。解释差异，说明式（5.87）怎样能够被修正去解决在 $r = 0$ 处的不确定。（如果你进展不顺利，参考习题 3.42。）
+\end{problem}
+
+\begin{problem}{习题 5.60}{补充习题}
+我做出了一个线电流矢势的多极展开，因为这是最普通的类型，在某些方面，这也是最容易处理的。对体电流密度 $\vec{J}$：
+\begin{enumerate}
+\item 写出类似于式（5.78）的多极展开。
+\item 写出磁单极子的磁矢势，证明它为零。
+\item 应用式（1.107）和式（5.84），证明磁偶极矩可以写为
+\[
+\vec{m} = \frac{1}{2}\int (\vec{r} \times \vec{J})\,\mathrm{d}\tau\text{。}
+\]
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 5.61}{补充习题}
+一个半径为 $R$、长为 $L$ 的细玻璃棒，表面有均匀电荷 $\sigma$。它关于其中心轴线以角速度 $\omega$ 旋转，找出距离棒中心轴线为 $s$ 处的磁场，$s \gg R$（见图 5.66）。［提示：将它看成许多磁偶极子来处理。］
+\begin{center}
+\input{figures/chapter5/fig_5_61.tex}\\
+{\small 图 5.66}
+\end{center}
+\end{problem}

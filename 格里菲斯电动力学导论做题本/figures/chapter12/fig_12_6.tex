@@ -1,0 +1,19 @@
+\begin{tikzpicture}[>=Stealth, scale=1.0]
+  % Star trajectory from a to b
+  \fill (0.9,2.3) circle (1.8pt) node[right] {$a$};
+  \fill (0,0.9) circle (1.8pt) node[left] {$b$};
+  \draw[->, very thick] (0.9,2.3) -- (0,0.9) node[midway, left] {$v$};
+
+  % Line of sight from a to Earth (vertical)
+  \draw[->, thin] (0.9,2.3) -- (0.9,-0.5);
+  % Line of sight from b to Earth
+  \draw[->, thin] (0,0.9) -- (0,-0.5);
+  \node[below] at (0.45,-0.5) {\small 对地球};
+
+  % Transverse distance Delta s
+  \draw[dashed] (0,0.9) -- (0.9,0.9) node[midway, below] {$\Delta s$};
+
+  % Angle theta
+  \draw (0.9,1.75) arc (-90:-123:0.55);
+  \node at (0.72,1.6) {$\theta$};
+\end{tikzpicture}

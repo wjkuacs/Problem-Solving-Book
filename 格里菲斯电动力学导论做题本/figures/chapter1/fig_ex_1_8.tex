@@ -1,0 +1,20 @@
+\begin{tikzpicture}[>=Latex, scale=1.0]
+  \coordinate (O) at (0,0);
+  \draw[->, thin] (O) -- (-1.45,-1.15) node[left] {$x$};
+  \draw[->, thin] (O) -- (2.5,0) node[below] {$y$};
+  \draw[->, thin] (O) -- (0,2.7) node[left] {$z$};
+
+  \coordinate (Px) at (-0.8,-0.63);
+  \coordinate (Py) at (1.35,0);
+  \coordinate (Pz) at (0,2.0);
+  \coordinate (Pxz) at (-0.8,1.37);
+  \coordinate (Pyz) at (1.35,2.0);
+
+  \draw[thick] (O) -- (Px) -- (Py) -- cycle;
+  \draw[thick] (Pz) -- (Pxz) -- (Pyz) -- cycle;
+  \draw[thick] (Px) -- (Pxz) (Py) -- (Pyz);
+
+  \node[above left=1pt] at (Px) {$1$};
+  \node[below=1pt] at (Py) {$1$};
+  \node[above=1pt] at (0.35,2.0) {$3$};
+\end{tikzpicture}

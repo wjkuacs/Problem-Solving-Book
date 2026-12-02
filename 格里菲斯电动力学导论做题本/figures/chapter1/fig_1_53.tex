@@ -1,0 +1,26 @@
+\begin{tikzpicture}[>=Latex, scale=0.95]
+  \coordinate (O) at (0,0);
+  \draw[->, thin] (O) -- (-1.65,-1.25) node[left] {$x$};
+  \draw[->, thin] (O) -- (2.9,0) node[below] {$y$};
+  \draw[->, thin] (O) -- (0,2.8) node[left] {$z$};
+
+  \coordinate (Px) at (-1.25,-0.95);
+  \coordinate (Py) at (2.2,0);
+  \coordinate (Pz) at (0,2.2);
+
+  \draw[thick] (O) -- (Px) (O) -- (Py) (O) -- (Pz);
+  \draw[thick] (Px) to[bend right=22] (Py);
+  \draw[thick] (Py) arc[start angle=0, end angle=90, radius=2.2];
+  \draw[thick] (Px) to[bend left=28] (Pz);
+
+  % Latitude/longitude mesh lines for 1/8 sphere
+  \draw[thin, gray!75] (-0.5,-0.38) to[bend right=20] (0.9,0) to[bend right=15] (0,0.9);
+  \draw[thin, gray!75] (-0.9,-0.68) to[bend right=21] (1.6,0) to[bend right=18] (0,1.6);
+  \draw[thin, gray!75] (0,2.2) to[bend left=18] (-0.6,-0.72);
+  \draw[thin, gray!75] (0,2.2) to[bend left=12] (0.45,-0.45);
+  \draw[thin, gray!75] (0,2.2) to[bend left=6] (1.45,-0.2);
+
+  \node[below right=1pt] at (Px) {$R$};
+  \node[above=1pt] at (Py) {$R$};
+  \node[right=1pt] at (Pz) {$R$};
+\end{tikzpicture}

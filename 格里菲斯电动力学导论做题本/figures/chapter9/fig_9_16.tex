@@ -1,0 +1,25 @@
+\begin{tikzpicture}[>=Stealth, scale=1.0]
+  \begin{axis}[
+    width=7.5cm, height=5.2cm,
+    axis lines=middle,
+    xmin=0, xmax=98,
+    ymin=-0.45, ymax=1.05,
+    xtick={20,40,60,80},
+    xticklabels={$20^\circ$,$40^\circ$,$60^\circ$,$80^\circ$},
+    ytick={-0.4,-0.2,0,0.2,0.4,0.6,0.8,1.0},
+    xlabel={$\theta_{\mathrm{I}}$},
+    every axis x label/.style={at={(ticklabel* cs:1.0)}, anchor=west},
+    domain=0:90, samples=90,
+    clip=false
+  ]
+    % n1=1, n2=1.5 -> alpha = sqrt(1 - (sin(x)/1.5)^2)/cos(x), beta = 1.5
+    % E_0T / E_0I = 2/(alpha + 1.5)
+    \addplot[thick, black] {2/(sqrt(1 - (sin(x)/1.5)^2)/cos(x) + 1.5)};
+    \node at (axis cs:32,0.82) {$\frac{E_{0\mathrm{T}}}{E_{0\mathrm{I}}}$};
+    % E_0R / E_0I = (alpha - 1.5)/(alpha + 1.5)
+    \addplot[thick, black] {(sqrt(1 - (sin(x)/1.5)^2)/cos(x) - 1.5)/(sqrt(1 - (sin(x)/1.5)^2)/cos(x) + 1.5)};
+    \node at (axis cs:32,-0.26) {$\frac{E_{0\mathrm{R}}}{E_{0\mathrm{I}}}$};
+    % Brewster angle ~ 56.3 deg
+    \draw[->] (axis cs:56.3,0.16) node[above] {$\theta_{\mathrm{B}}$} -- (axis cs:56.3,0.02);
+  \end{axis}
+\end{tikzpicture}

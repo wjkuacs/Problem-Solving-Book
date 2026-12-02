@@ -1,0 +1,22 @@
+\begin{tikzpicture}[>=Latex, scale=1.0]
+  \coordinate (O) at (0,0);
+  \draw[->, thin] (O) -- (-1.45,-1.1) node[left] {$x$};
+  \draw[->, thin] (O) -- (2.6,0) node[below] {$y$};
+  \draw[->, thin] (O) -- (0,2.6) node[left] {$z$};
+
+  \coordinate (P100) at (-0.85,-0.65);
+  \coordinate (P010) at (1.7,0);
+  \coordinate (P110) at (0.85,-0.65);
+  \coordinate (P001) at (0,1.7);
+  \coordinate (P101) at (-0.85,1.05);
+  \coordinate (P011) at (1.7,1.7);
+  \coordinate (P111) at (0.85,1.05);
+
+  \draw[thick] (P100) -- (P110) -- (P111) -- (P101) -- cycle;
+  \draw[thick] (P110) -- (P010) -- (P011) -- (P111);
+  \draw[thick] (P101) -- (P001) -- (P011);
+
+  \node[above left=1pt] at (P100) {$2$};
+  \node[above right=1pt] at (P010) {$2$};
+  \node[left=1pt] at (P001) {$2$};
+\end{tikzpicture}

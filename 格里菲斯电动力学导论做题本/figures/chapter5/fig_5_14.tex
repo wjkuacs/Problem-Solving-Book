@@ -1,0 +1,14 @@
+\begin{tikzpicture}[>=Latex, scale=0.95]
+  \draw[->, thin] (0,-1.0) -- (0,1.7) node[left] {$z$};
+  \draw[->, thin] (-1.6,0) -- (2.0,0) node[below] {$y$};
+  \draw[->, thin] (0.9,0.7) -- (-1.4,-1.05) node[left] {$x$};
+  \fill[gray!35] (-1.0,-0.4) -- (0.6,-0.4) -- (1.2,0.15) -- (-0.4,0.15) -- cycle;
+  \fill[gray!20] (-1.0,-0.4) rectangle (0.6,-0.75);
+  \fill[gray!28] (0.6,-0.4) -- (1.2,0.15) -- (1.2,-0.2) -- (0.6,-0.75) -- cycle;
+  \draw[thick] (-1.0,-0.75) rectangle (0.6,-0.4);
+  \draw[thick] (0.6,-0.4) -- (1.2,0.15) -- (1.2,-0.2) -- (0.6,-0.75);
+  \draw[thick] (-1.0,-0.4) -- (-0.4,0.15) -- (1.2,0.15);
+  \draw[->, thick] (-0.4,-0.55) -- (-0.95,-0.95) node[right=2pt] {$\vec{J}$};
+  \node[left=2pt] at (-1.0,-0.4) {$+a$};
+  \node[left=2pt] at (-1.0,-0.75) {$-a$};
+\end{tikzpicture}

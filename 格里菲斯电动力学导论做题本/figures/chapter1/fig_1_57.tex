@@ -1,0 +1,19 @@
+\begin{tikzpicture}[>=Latex, scale=1.0]
+  \coordinate (O) at (0,0);
+  \draw[->, thin] (O) -- (-1.4,-1.05) node[left] {$x$};
+  \draw[->, thin] (O) -- (2.9,0) node[below] {$y$};
+  \draw[->, thin] (O) -- (0,2.5) node[left] {$z$};
+
+  \coordinate (Px) at (-0.85,-0.65);
+  \coordinate (Py) at (2.1,0);
+  \coordinate (Pz) at (0,1.5);
+
+  \fill[gray!22] (Px) -- (Py) -- (Pz) -- cycle;
+  \draw[->, thick] (Px) -- (Py);
+  \draw[->, thick] (Py) -- (Pz);
+  \draw[->, thick] (Pz) -- (Px);
+
+  \node[below right=1pt] at (Px) {$(a,0,0)$};
+  \node[below=2pt] at (1.55,0) {$(0,2a,0)$};
+  \node[above right=1pt] at (Pz) {$(0,0,a)$};
+\end{tikzpicture}

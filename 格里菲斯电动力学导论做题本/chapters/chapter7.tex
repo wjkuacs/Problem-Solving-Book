@@ -1,0 +1,668 @@
+\bookchapter{7}{电动力学}
+
+\begin{problem}{例题 7.1}{}
+一个横截面积为 $A$、长度为 $L$ 的圆柱状电阻器是由电导率为 $\sigma$ 的材料制造的（见图 7.1；横截面并不需要是圆形的，但假定横截面的形状是保持不变的）。如果两端的电势都是常数，而两端之间的电势差是 $V$，流过的电流为多大？
+\begin{center}
+\input{figures/chapter7/fig_ex_7_1.tex}\\
+{\small 图 7.1}
+\end{center}
+\end{problem}
+
+\begin{problem}{例题 7.2}{}
+两个同心长圆柱（半径为 $a$ 和 $b$）被电导率为 $\sigma$ 的材料分开（见图 7.2）。如果维持这两个圆柱之间的电势差为 $V$，在长度 $L$ 内，从一个圆柱流向另一个圆柱的电流为多大？
+\begin{center}
+\input{figures/chapter7/fig_ex_7_2.tex}\\
+{\small 图 7.2}
+\end{center}
+\end{problem}
+
+\begin{problem}{例题 7.3}{}
+证明例题 7.1 中的电场是均匀的。
+\end{problem}
+
+\begin{problem}{习题 7.1}{}
+两个半径分别为 $a$ 和 $b$ 的同心金属球壳，被电导率为 $\sigma$ 的弱导电材料分开（见图 7.4a）。
+\begin{enumerate}
+\item 如果它们之间保持电势差 $V$，从一个球壳流向另一个的电流多大？
+\item 球壳之间的电阻多大？
+\item 注意如果 $b \gg a$，外层球壳的半径（$b$）是无关的。你怎么解释这个事实？利用这个观察结果解决下述问题：设有半径为 $a$ 的两个金属球，被浸没在足够深的海水中并且离得相当远（见图 7.4b），如果两金属球之间的电势差为 $V$，求从一个球流向另一个球的电流（这个设置可以用来测量海水的电导率）。
+\end{enumerate}
+\begin{center}
+\input{figures/chapter7/fig_7_1.tex}\\
+{\small 图 7.4}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 7.2}{}
+一个电容器 $C$ 被充电到电势为 $V_0$；在 $t = 0$ 时刻这个电容器与一个电阻 $R$ 连接，并且开始放电（见图 7.5a）。
+\begin{enumerate}
+\item 求出电容器极板上的电荷随时间的变化 $Q(t)$ 及流经电阻的电流 $I(t)$。
+\item 电容器中最初存储的能量为多少［式（2.55）］？通过积分式（7.7），证实电阻释放的热量与电容器损失的能量相等。
+\end{enumerate}
+现在设想给电容器充电，将电容器（和电阻）在 $t = 0$ 时刻连接到一个固定电压为 $V_0$ 的电池上（见图 7.5b）。
+\begin{enumerate}
+\item[(c)] 计算充电时的 $Q(t)$ 和 $I(t)$。
+\item[(d)] 求出电池的能量输出（$\int V_0 I\,\mathrm{d}t$）。确定电阻上耗散的热量。最终储存在电容中的能量有多大？电池所做的功中有多大部分作为电容器中的能量出现？［注意答案与 $R$ 无关！］
+\end{enumerate}
+\begin{center}
+\input{figures/chapter7/fig_7_2.tex}\\
+{\small 图 7.5}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 7.3}{}
+\begin{enumerate}
+\item 两块金属物体嵌在电导率为 $\sigma$ 的弱导电材料中（见图 7.6）。证明它们之间的电阻与这种分布的电容有关：
+\[
+R = \frac{\varepsilon_0}{\sigma C}\text{。}
+\]
+\item 假设你在 $1$ 与 $2$ 之间接上一个电池，并且将它们充电至电势差为 $V_0$。如果你断开电池，电荷会逐渐泄露。证明 $V(t) = V_0 \mathrm{e}^{-t/\tau}$，并且得到用 $\varepsilon_0$ 和 $\sigma$ 表示的时间常数 $\tau$。
+\end{enumerate}
+\begin{center}
+\input{figures/chapter7/fig_7_3.tex}\\
+{\small 图 7.6}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 7.4}{}
+假设在例题 7.2 中分隔圆柱的材料的电导率不是均匀的；具体来说，$\sigma(s) = k/s$，其中 $k$ 为某个常数。求出两个圆柱之间的电阻。［提示：因为 $\sigma$ 是位置的函数，式（7.5）不再成立，在这个电阻介质中电流密度不为零，而 $E$ 不会按 $1/s$ 变化。但是我们确实知道对稳恒电流，流经每个柱面的 $I$ 是相同的。从这种途径求出它。］
+\end{problem}
+
+\begin{problem}{习题 7.5}{}
+一节电动势为 $\mathcal{E}$、内阻为 $r$ 的电池接入一个可变的“负载”电阻 $R$。如果你想要将尽可能大的功率输送到负载上，你应该选择多大的电阻 $R$？（当然，你无法改变 $\mathcal{E}$ 和 $r$。）
+\end{problem}
+
+\begin{problem}{习题 7.6}{}
+如图 7.9 所示，一个高度为 $h$ 的矩形导线框的一端放入一个平行板电容器的极板之间，线框平面与电场 $\vec{E}$ 平行。另一端则放在电场基本为零的相当远的外面。这个回路中电动势多大？如果总电阻为 $R$，电流为多大？并解释（警告：这是个有陷阱的问题，所以要小心：如果你创造出了一台永动机，肯定有什么地方是错误的）。
+\begin{center}
+\input{figures/chapter7/fig_7_6.tex}\\
+{\small 图 7.9}
+\end{center}
+\end{problem}
+
+\begin{problem}{例题 7.4}{}
+一个半径为 $a$ 的金属碟以角速度 $\omega$ 绕垂直于圆心的轴在一个方向向上的均匀磁场 $\vec{B}$ 中转动。一个电阻的一端连接到轴上，另一端通过滑动接头连接到金属碟的外边缘，构成一个回路（见图 7.14）。求电阻中的电流。
+\begin{center}
+\input{figures/chapter7/fig_ex_7_4.tex}\\
+{\small 图 7.14}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 7.7}{}
+一根质量为 $m$ 的金属棒在两个相距 $l$ 的平行导电导轨上无摩擦地滑动（见图 7.16）。一个电阻 $R$ 连接在两个导轨之间，而一个方向指向纸面的均匀磁场 $\vec{B}$ 充满了整个区域。
+\begin{enumerate}
+\item 如果该棒以速度 $v$ 向右运动，电阻中的电流有多大？它向哪个方向流动？
+\item 棒上受到的磁力多大？朝哪个方向？
+\item 如果棒在 $t = 0$ 时刻开始以速度 $v_0$ 运动，随后自行滑动，在稍后时刻 $t$ 它的速度是多大？
+\item 这根棒的初始动能，毫无疑问，是 $\frac{1}{2}mv_0^2$。验证传递到电阻上的能量恰好为 $\frac{1}{2}mv_0^2$。
+\end{enumerate}
+\begin{center}
+\input{figures/chapter7/fig_7_7.tex}\\
+{\small 图 7.16}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 7.8}{}
+一个正方形导线框（边长 $a$）平放在桌子上，它的一边距一条带有电流 $I$ 的长直导线的距离为 $s$，如图 7.17 所示。
+\begin{enumerate}
+\item 求出穿过线框的 $\vec{B}$ 的通量。
+\item 如果现在有人以速度 $v$ 将线框平直拉离导线，产生的电动势多大？电流朝哪个方向（顺时针或逆时针）流动？
+\item 如果线框是以速度 $v$ 被拉向右边，而不是远离呢？
+\end{enumerate}
+\begin{center}
+\input{figures/chapter7/fig_7_8.tex}\\
+{\small 图 7.17}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 7.9}{}
+对一个给定的边界线可有无穷多个不同的面与之相匹配，但是，在定义通过一个闭合回路的磁通量 $\Phi = \int \vec{B}\cdot \mathrm{d}\vec{a}$ 时，我从来没有指定应该使用哪一个具体的面。对这个明显的疏忽进行补证。
+\end{problem}
+
+\begin{problem}{习题 7.10}{}
+在方向向右的匀强磁场 $\vec{B}$ 中，一个正方形线框（边长 $a$）绕垂直轴以角速度 $\omega$ 旋转（见图 7.18）。求出这个交流发电机的 $\mathcal{E}(t)$。
+\begin{center}
+\input{figures/chapter7/fig_7_10.tex}\\
+{\small 图 7.18}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 7.11}{}
+一个由厚铝板剪成的正方形线框的上半部被放置在一个匀强磁场 $\vec{B}$ 中，在重力作用下下落（见图 7.19）。（在这个示意图中，阴影区表示磁场；$\vec{B}$ 方向指向纸面。）如果磁场为 $1\text{ T}$（一个相当标准的实验室中的磁场），求出线框离开磁场区域时的最终速度（以 $\text{m/s}$ 为单位）。求出作为时间函数的线框速度。需要多久（以 $\text{s}$ 为单位）来达到，比如说，$90\%$ 的最终速度？如果你在这个回路中剪出一个微小的缝隙，从而破坏了电路，会发生什么？［注：线框的尺寸被消去了；以题中所给单位求出具体数值。］
+\begin{center}
+\input{figures/chapter7/fig_7_11.tex}\\
+{\small 图 7.19}
+\end{center}
+\end{problem}
+
+\begin{problem}{例题 7.5}{}
+一个长为 $L$、半径为 $a$ 的长圆柱磁铁带有平行于其轴的均匀磁化强度 $\vec{M}$。该圆柱以恒定速度 $\vec{v}$ 穿过直径稍大的圆形导线环（见图 7.21）。将环中感生出来的电动势作为时间的函数画出。
+\begin{center}
+\input{figures/chapter7/fig_ex_7_5.tex}\\
+{\small 图 7.21}
+\end{center}
+\end{problem}
+
+\begin{problem}{例题 7.6}{}
+“跳跃的环”演示。如果你在一个铁柱上绕一个螺线管线圈（铁柱在这里是用来加强磁场的），在其顶部放置一个金属环，然后通上电，这个环会在空中跳好几英尺高（见图 7.23）。为什么？
+\begin{center}
+\input{figures/chapter7/fig_ex_7_6.tex}\\
+{\small 图 7.23}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 7.12}{}
+一个半径为 $a$ 的长螺线管，由一个交变电流驱动，所以内部的磁场是正弦函数：$\vec{B}(t) = B_0\cos(\omega t)\hat{z}$。一个半径为 $a/2$、电阻为 $R$ 的环形导线线圈，被放置于螺线管内部，并与之同轴。求出回路中作为时间函数的感应电流。
+\end{problem}
+
+\begin{problem}{习题 7.13}{}
+一个边长为 $a$ 的正方形导线线框，置于 $xy$ 平面的第一象限，并且其中一角在原点处。在这个区域中有一个随时间变化的非匀强磁场 $\vec{B}(y, t) = ky^3 t^2\hat{z}$（其中 $k$ 为一个常数）。求出回路中的感应电动势。
+\end{problem}
+
+\begin{problem}{习题 7.14}{}
+作为一个课堂演示，一个短圆柱棒状磁铁从一个大约 $2\text{ m}$ 长、半径稍大的垂直铝管中落下。磁铁用了若干秒才到达底部，然而另一个完全一样但未被磁化的铁块只用了不到 $1\text{ s}$ 就到达了底部。解释为什么磁铁下落要慢得多。
+\end{problem}
+
+\begin{problem}{例题 7.7}{}
+一个方向竖直向上的匀强磁场 $\vec{B}(t)$，位于图 7.24 的圆形阴影区域中。如果 $\vec{B}$ 是随时间变化的，感应电场为多大？
+\begin{center}
+\input{figures/chapter7/fig_ex_7_7.tex}\\
+{\small 图 7.24}
+\end{center}
+\end{problem}
+
+\begin{problem}{例题 7.8}{}
+电荷线密度为 $\lambda$ 的线电荷被粘在半径为 $b$ 的轮缘上，该轮随后被水平悬挂，如图 7.25 所示，所以它可以自由转动（那些辐条是用一些不导电物质制作的——可能是木头）。从圆心到半径为 $a$ 的区域中，存在一个方向向上的匀强磁场 $\vec{B}_0$。现在除去磁场。会发生什么？
+\begin{center}
+\input{figures/chapter7/fig_ex_7_8.tex}\\
+{\small 图 7.25}
+\end{center}
+\end{problem}
+
+\begin{problem}{例题 7.9}{}
+一根无限长直导线载有缓慢变化的电流 $I(t)$。作为距导线距离为 $s$ 的函数，求出感应电场。
+\end{problem}
+
+\begin{problem}{习题 7.15}{}
+一个半径为 $a$、每单位长度匝数为 $n$ 的长螺线管通有一个沿 $\hat{\phi}$ 方向且随时间变化的电流 $I(t)$。在准静态近似下，求出距轴 $s$ 处（螺线管内部和外部）的电场（大小和方向）。
+\end{problem}
+
+\begin{problem}{习题 7.16}{}
+一个交变电流 $I = I_0\cos(\omega t)$ 流经一个长直导线，然后沿着一个半径为 $a$ 的同轴导电管流回。
+\begin{enumerate}
+\item 感应电场指向哪个方向（径向、切向还是纵向）？
+\item 假定当 $s \to \infty$ 时电场趋近于零，得到 $E(s, t)$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 7.17}{}
+一个半径为 $a$、单位长度带有 $n$ 匝线圈的长螺线管，被一个电阻为 $R$ 的导线框环绕，如图 7.27 所示。
+\begin{enumerate}
+\item 如果螺线管中的电流以一个固定速率变大（$\mathrm{d}I/\mathrm{d}t = k$），在线框中流动多大的电流，它从哪个方向（左或右）通过电阻？
+\item 如果螺线管中的电流是固定的，但是将螺线管从线框中抽出，然后以相反的方向重新插入，通过电阻的总电荷量是多少？
+\end{enumerate}
+\begin{center}
+\input{figures/chapter7/fig_7_17.tex}\\
+{\small 图 7.27}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 7.18}{}
+一个边长为 $a$、电阻为 $R$ 的正方形线框，位于距离一条带有电流 $I$ 的无限长直导线 $s$ 处（见图 7.28）。现在有人剪断了导线，所以 $I$ 下降到零。在这个正方形线框中感应电流会朝着哪个方向流动？在这个电流流动期间通过线框中的一给定点的总电荷量是多少？如果你不喜欢这个剪刀模型，可逐渐降低电流：
+\[
+I(t) = \begin{cases}
+(1 - \alpha t)I, & \mbox{\songti 对于 } 0 \leqslant t \leqslant 1/\alpha \\
+0, & \mbox{\songti 对于 } t > 1/\alpha
+\end{cases}
+\]
+\begin{center}
+\input{figures/chapter7/fig_7_18.tex}\\
+{\small 图 7.28}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 7.19}{}
+一个内径为 $a$、外径为 $a + w$、高为 $h$ 的环形螺线管其横截面为矩形。它共有 $N$ 匝密绕线圈，而电流以固定速率（$\mathrm{d}I/\mathrm{d}t = k$）增长。如果 $w$ 与 $h$ 都远小于 $a$，求出环形中心上方点 $z$ 的电场。［提示：利用法拉第场与静磁场之间的相似性，并参考例题 5.6。］
+\end{problem}
+
+\begin{problem}{例题 7.10}{}
+一个短螺线管（长度 $l$，半径 $a$，每单位长度上有 $n_1$ 匝）位于一个非常长的螺线管的轴上（半径 $b$，每单位长度上有 $n_2$ 匝），如图 7.31 所示。在短螺线管中通有电流 $I$，则通过长螺线管的磁通量有多大？
+\begin{center}
+\input{figures/chapter7/fig_ex_7_10.tex}\\
+{\small 图 7.31}
+\end{center}
+\end{problem}
+
+\begin{problem}{例题 7.11}{}
+求出横截面为矩形的环形螺线管的自感（内径 $a$，外径 $b$，高 $h$），该螺线管总共有 $N$ 匝线圈。
+\end{problem}
+
+\begin{problem}{例题 7.12}{}
+假设一节电池（提供一个恒定电动势 $\mathcal{E}_0$）被连入一个电阻为 $R$、电感为 $L$ 的电路（见图 7.34）。流过的电流是什么？
+\begin{center}
+\input{figures/chapter7/fig_ex_7_12.tex}\\
+{\small 图 7.34}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 7.20}{}
+一个小导线框（半径 $a$）位于一个大导线框（半径 $b$）的中心上方距离 $z$ 处，如图 7.36 所示。两个线框平面平行，且垂直于它们的共同轴线。
+\begin{enumerate}
+\item 假设在大线框中通有电流 $I_0$。求出通过小线框的磁通量。（小线框是如此之小，以至于你可以认为大线框的磁场基本上是均匀的。）
+\item 假设在小线框中通有电流 $I_0$。求出通过大线框的磁通量。（小线框很小，你可以将其视为磁偶极子。）
+\item 求出互感，并且确认 $M_{12} = M_{21}$。
+\end{enumerate}
+\begin{center}
+\input{figures/chapter7/fig_7_20.tex}\\
+{\small 图 7.36}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 7.21}{}
+一个边长为 $a$ 的正方形导线框，位于两个相距 $3a$ 的长直导线的正中间，并且它们位于同一平面。（实际上，这两根长导线可以是一个很大的矩形回路的长边，但是两个短边距离如此之远，以至于可以忽略它们。）在这个正方形线框中的一个顺时针流动的电流 $I$ 正在逐渐增大：$\mathrm{d}I/\mathrm{d}t = k$（一个常数）。求出大回路中的感应电动势。感应电流会朝哪个方向流动？
+\end{problem}
+
+\begin{problem}{习题 7.22}{}
+求出一个半径为 $R$、每单位长度带有 $n$ 匝的长直螺线管每单位长度的自感。
+\end{problem}
+
+\begin{problem}{习题 7.23}{}
+尝试计算图 7.37 所示的“发夹形”回路的自感。（忽略两端的贡献；磁通量中的绝大部分来自图中的长直部分。）为了得到确切的答案，假定导线有一个极小的半径 $\varepsilon$，并且忽略通过导线自身的磁通量。
+\begin{center}
+\input{figures/chapter7/fig_7_23.tex}\\
+{\small 图 7.37}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 7.24}{}
+一个交变电流 $I_0\cos(\omega t)$（振幅为 $0.5\text{ A}$，频率为 $60\text{ Hz}$）流过一个直导线，该导线沿着一个横截面为矩形的环形螺线管线圈（内径为 $1\text{ cm}$，外径为 $2\text{ cm}$，高为 $1\text{ cm}$，$1000$ 匝）的轴放置。这个环形螺线管线圈连接有一个 $500\text{ }\Omega$ 的电阻。
+\begin{enumerate}
+\item 在准静态近似下，环形螺线管线圈中会感应出多大的电动势？求出电阻中的电流 $I_r(t)$。
+\item 计算环形螺线管线圈中由电流 $I_r(t)$ 产生的反电动势。这个反电动势与（a）中的“直接”电动势的振幅比为多大？
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 7.25}{}
+一个电容 $C$ 被充电到电势为 $V$，并且连接到一个电感器 $L$ 上，如图 7.38 所示。在 $t = 0$ 时刻合上开关 $S$。作为时间的函数，求出电路中的电流。如果将一个电阻 $R$ 与 $C$ 和 $L$ 串联起来，你的答案会如何变化？
+\begin{center}
+\input{figures/chapter7/fig_7_25.tex}\\
+{\small 图 7.38}
+\end{center}
+\end{problem}
+
+\begin{problem}{例题 7.13}{}
+如图 7.39 所示，一个长同轴电缆带有电流 $I$（电流沿着半径为 $a$ 的内圆柱的表面流出，然后沿着半径为 $b$ 的外柱面流回）。求出存储在一段长为 $l$ 的电缆内的能量。
+\begin{center}
+\input{figures/chapter7/fig_ex_7_13.tex}\\
+{\small 图 7.39}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 7.26}{}
+求出储存在一个长螺线管（半径 $R$，电流 $I$，每单位长度 $n$ 匝）中长度为 $l$ 的一段中的能量：
+\begin{enumerate}
+\item 利用式（7.29）（你已经在习题 7.22 中求出了 $L$）；
+\item 利用式（7.30）（你在例题 5.12 中已经求出了 $\vec{A}$）；
+\item 利用式（7.34）；
+\item 利用式（7.33）（选取从半径 $a < R$ 直到 $b > R$ 的圆柱管作为你的积分体积）。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 7.27}{}
+利用式（7.34），计算例题 7.11 中环形螺线管中储存的能量。利用这个结果来检验式（7.27）。
+\end{problem}
+
+\begin{problem}{习题 7.28}{}
+一个长电缆带有一个沿同一方向且在其（圆形）横截面上均匀分布的电流。电流沿着表面流回（有一层非常薄的绝缘套分开这两个电流）。求出每单位长度的自感。
+\end{problem}
+
+\begin{problem}{习题 7.29}{}
+假设图 7.40 中的电路已经连通了很长一段时间，这时，在时刻 $t = 0$，突然转动开关 $S$，断开电池。
+\begin{enumerate}
+\item 在随后任意时刻 $t$ 的电流多大？
+\item 传递给电阻的总能量多大？
+\item 证明这个能量与最初存储在电感中的能量相等。
+\end{enumerate}
+\begin{center}
+\input{figures/chapter7/fig_7_29.tex}\\
+{\small 图 7.40}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 7.30}{}
+两个小线框，各有面积 $a_1$ 和 $a_2$，相距 $r$（见图 7.41）。
+\begin{enumerate}
+\item 求出它们的互感。［提示：将它们当做磁偶极子处理，然后利用式（5.87）。］你的式子与式（7.23）一致吗？
+\item 假设一个电流 $I_1$ 在回路 1 中流动，而我们打算在回路 2 中建立一个电流 $I_2$。为了保持回路 1 中流动的电流 $I_1$，必须要克服互感电动势做多少功？依据这个结果，对式（6.35）作出评价。
+\end{enumerate}
+\begin{center}
+\input{figures/chapter7/fig_7_30.tex}\\
+{\small 图 7.41}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 7.31}{}
+一个半径为 $a$ 的粗导线，其横截面上均匀分布有稳恒电流 $I$。导线中有一个宽度 $w \ll a$ 的窄间隙，从而形成了一个如图 7.43 所示的平行板电容器。求出间隙中距离轴 $s < a$ 处的磁场。
+\begin{center}
+\input{figures/chapter7/fig_7_31.tex}\\
+{\small 图 7.43}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 7.32}{}
+先前的问题是一个充电电容器的虚构模型，以避免与分布在极板平面上的非均匀电流有关的困难。对一个更现实的模型，假设细导线连接到两个极板的中心（见图 7.44a）。同样，电流 $I$ 是恒定的，电容器的半径为 $a$，而极板之间的间距 $w \ll a$。假定电流的流动可保证极板上在任何给定时刻有均匀的面电荷，且在 $t = 0$ 时刻电流为零。
+\begin{enumerate}
+\item 作为 $t$ 的函数求出极板之间的电场。
+\item 求出通过位于两极板正中间的平面上的半径为 $s$ 的圆的位移电流。将这个圆当做你的“安培闭合回路”，并取回路所围的平面，求出距离轴 $s$ 处的磁场。
+\item 重复（b）的计算，但是这次使用图 7.44b 所示的圆柱面，该面向左延伸穿过极板到电容器之外，右端不闭合。注意通过这个面的位移电流为零，对 $I_{\mathrm{enc}}$ 的存在有两个贡献。
+\end{enumerate}
+\begin{center}
+\input{figures/chapter7/fig_7_32.tex}\\
+{\small 图 7.44}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 7.33}{}
+参见习题 7.16，对那个问题正确答案是
+\[
+\vec{E}(s, t) = \frac{\mu_0 I_0 \omega}{2\pi}\sin(\omega t)\ln\left(\frac{a}{s}\right)\hat{z}
+\]
+\begin{enumerate}
+\item 求出位移电流密度 $\vec{J}_d$。
+\item 将其积分从而得到总位移电流 $I_d = \int \vec{J}_d\cdot \mathrm{d}\vec{a}$。
+\item 比较 $I_d$ 和 $I_0$。（它们的比率多大？）如果外圆柱面是，比如说，直径 $2\text{ mm}$，为了使 $I_d$ 为 $I$ 的 $1\%$，频率应该为多高？
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 7.34}{}
+假设
+\[
+\vec{E}(\vec{r}, t) = -\frac{1}{4\pi\varepsilon_0}\frac{q}{r^2}\theta(vt - r)\hat{r};\quad \vec{B}(\vec{r}, t) = 0
+\]
+（$\theta$ 函数是在习题 1.45b 中定义的）。证明这些场满足所有的麦克斯韦方程，并且确定 $\rho$ 和 $\vec{J}$。描述产生这些场的物理环境。
+\end{problem}
+
+\begin{problem}{习题 7.35}{}
+假设磁荷（$q_m$）的“库仑定律”写为
+\[
+\vec{F} = \frac{\mu_0}{4\pi}\frac{q_{m1} q_{m2}}{\scriptr^2}\hat{\scriptr}
+\]
+给出一个磁单极子 $q_m$ 以速度 $\vec{v}$ 通过电场 $\vec{E}$ 和磁场 $\vec{B}$ 时的力定律。
+\end{problem}
+
+\begin{problem}{习题 7.36}{}
+设想一个磁单极子 $q_m$ 通过一个自感为 $L$ 的无电阻回路。在回路中会感应出多大的电流？
+\end{problem}
+
+\begin{problem}{习题 7.37}{}
+海水在 $\nu = 4 \times 10^8\text{ Hz}$ 的频率下的介电常数为 $\varepsilon = 81\varepsilon_0$，磁导率为 $\mu = \mu_0$，电阻率为 $\rho = 0.23\text{ }\Omega\cdot\text{m}$。传导电流与位移电流之间的比率为多大？［提示：考虑一个浸泡在海水中由电压 $V_0\cos(2\pi\nu t)$ 驱动的平行板电容器。］
+\end{problem}
+
+\begin{problem}{习题 7.38}{补充习题}
+两个非常大的金属板之间保持距离 $d$，一个电势为零，另一个电势为 $V_0$（见图 7.48）。一个半径为 $a$（$a \ll d$）的金属球被切成两半，而其中一个半球被放置在接地的极板上，所以它的电势也同样为零。如果两个极板之间的区域充满均匀电导率为 $\sigma$ 的弱导电材料，流到半球上的电流为多大？［提示：研究例题 3.8。］
+\begin{center}
+\input{figures/chapter7/fig_7_38.tex}\\
+{\small 图 7.48}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 7.39}{补充习题}
+两个半径都为 $a$ 的长直铜管之间保持距离 $2d$（见图 7.49）。其中一个电势为 $V_0$，另一个电势为 $-V_0$。铜管周围的空间充满了均匀电导率为 $\sigma$ 的弱导电材料。求出从一个管流向另一个的每单位长度上的电流。［提示：参考习题 3.11。］
+\begin{center}
+\input{figures/chapter7/fig_7_39.tex}\\
+{\small 图 7.49}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 7.40}{补充习题}
+一个课本上常见的问题是要求你计算一个圆锥形物体的电阻，这个物体的电阻率为 $\rho$，长度为 $L$，一端的半径为 $a$，另一端的半径为 $b$（见图 7.50）。圆锥体两端是平的等势面。建议将圆锥切为厚度为 $\mathrm{d}z$ 的圆柱形碟片，得到每个碟片的电阻，然后积分得到总电阻。
+\begin{enumerate}
+\item 用这种方法计算 $R$。
+\item 解释为什么这个方法从根本上来说是有缺陷的。
+\item 如果假设两端是以圆锥体顶点为球心的球面，计算这种情况下的电阻。（令 $L$ 为两端处球冠圆心之间的距离。）
+\end{enumerate}
+\begin{center}
+\input{figures/chapter7/fig_7_40.tex}\\
+{\small 图 7.50}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 7.41}{补充习题}
+设想一个无限长圆柱形薄板，其电阻率均匀且半径为 $a$。如图 7.51 所示，一个位于 $\phi = \pm\pi$ 处的狭缝（与电池相对应）被保持在电势 $\pm V_0/2$，在圆柱表面上流有稳恒电流。于是，根据欧姆定律，$V(a, \phi) = \frac{V_0\phi}{2\pi}$（$-\pi < \phi < +\pi$）。
+\begin{enumerate}
+\item 利用柱坐标下的分离变量法，求出圆柱内部和圆柱外部的 $V(s, \phi)$。
+\item 求出圆柱面上的电荷面密度。
+\end{enumerate}
+\begin{center}
+\input{figures/chapter7/fig_7_41.tex}\\
+{\small 图 7.51}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 7.42}{补充习题}
+在理想导体中，电导率无穷大，所以 $\vec{E} = 0$［式（7.3）］，任何净电荷都位于导体表面上（正如在静电学情形中，位于非理想导体的表面那样）。
+\begin{enumerate}
+\item 证明理想导体内部磁场是恒定的（$\partial\vec{B}/\partial t = 0$）。
+\item 证明通过理想导电回路的磁通量是常数。
+\end{enumerate}
+超导体是一种理想导体，但具有内部的（常数）$\vec{B}$ 事实上为零的特殊性质。（这里的“磁通量排斥”被称为迈斯纳效应。）
+\begin{enumerate}
+\item[(c)] 证明超导体中的电流被限制在表面上。
+\item[(d)] 超导性在高于某个确定的临界温度（$T_c$）时消失，这个温度对于不同的材料是不同的。假设你有一个温度高于其临界温度的球（半径 $a$），然后，你将它保持在一个均匀磁场 $B_0\hat{z}$ 中并逐渐将其冷却到低于 $T_c$ 的温度。作为极角 $\theta$ 的函数，求出感应面电流密度 $\vec{K}$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 7.43}{补充习题}
+一个超导性（习题 7.42）为人所熟知的演示是，在一块超导材料上方悬浮着一块磁铁。这个现象可以利用镜像法分析。将磁铁作为一个理想磁偶极子 $\vec{m}$ 处理，该磁偶极子在原点上方 $z$ 处（并且限制其方向为 $z$ 方向），然后认为超导体占据了 $xy$ 平面以下的整个半空间。由于迈斯纳效应，对于 $z \leqslant 0$ 处 $\vec{B} = 0$，而且因为 $\vec{B}$ 是无散度的，法线方向（$z$）分量是连续的，所以在界面的稍上方 $B_z = 0$。作为超导体的替身，将镜像构造为在 $-z$ 处放置一个相同的磁偶极子时，满足边界条件；这两个不同的布置在 $z > 0$ 区域产生相同的磁场。
+\begin{enumerate}
+\item 镜像磁偶极子应该指向哪个方向（$+z$ 还是 $-z$）？
+\item 求出由超导体上的感应电流而产生的施加在磁铁上的力（这也就是说，由镜像磁偶极子产生的力）。将其设定为与 $Mg$ 相等（其中 $M$ 是磁铁的质量），从而得到磁铁将会“悬浮”的高度。［提示：参考习题 6.3。］
+\item 超导体表面（$xy$ 平面）上的感应电流可以由关于 $\vec{B}$ 切线分量的边界条件式（5.74）得到：$\vec{B} = \mu_0(\vec{K} \times \hat{z})$。利用你通过镜像法得到的磁场，证明
+\[
+\vec{K} = -\frac{3mrh}{2\pi(r^2 + h^2)^{5/2}}\hat{\phi}
+\]
+式中，$r$ 为距原点的距离（此处 $h$ 为磁铁悬浮高度）。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 7.44}{补充习题}
+如果一个悬浮在无限大超导平面上的磁偶极子（习题 7.43）可以自由旋转，它将会朝哪个方向转动？它将会在平面上悬浮多高？
+\end{problem}
+
+\begin{problem}{习题 7.45}{补充习题}
+在一个匀强磁场 $\vec{B} = B_0\hat{z}$ 中，一个半径为 $a$ 的理想导电球壳绕着 $z$ 轴以角速度 $\omega$ 旋转。计算其“北极”与赤道之间产生的电动势。
+\end{problem}
+
+\begin{problem}{习题 7.46}{补充习题}
+参考习题 7.11（如果有用的话，利用习题 5.40 的结果）：
+\begin{enumerate}
+\item 是方向如图 7.19 所示的方形线框下落得更快，还是将其绕指出纸面的轴旋转 $45^{\circ}$ 后下落得更快？求出两者最终速度之比。如果你让线框下落，在下落过程中，它会转向哪个方向？
+\item 一个圆形线框以其（与上不同的）最终速度需要花多长时间才能穿过磁场的底部？
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 7.47}{补充习题}
+\begin{enumerate}
+\item 利用法拉第定律与安培定理之间的相似性，以及毕奥-萨伐尔定律，证明对于法拉第感应电场
+\[
+\vec{E}(\vec{r}, t) = -\frac{1}{4\pi}\frac{\partial}{\partial t}\int \frac{\vec{B}(\vec{r}', t)\times\hat{\scriptr}}{\scriptr^2}\,\mathrm{d}\tau'\text{。}
+\]
+\item 参考习题 5.50a，证明
+\[
+\vec{E} = -\frac{\partial\vec{A}}{\partial t}
+\]
+式中，$\vec{A}$ 为磁矢势。通过对两边同取旋度验证该结果。
+\item 一个半径为 $R$ 的球壳带有均匀的电荷面密度为 $\sigma$ 的电荷。它绕着一个固定轴，以缓慢随时间变化的角速度 $\omega(t)$ 转动。求出球内部及外部的电场。［提示：这里有两部分的贡献，由于电荷而产生的库仑场，以及由于变化的 $\vec{B}$ 而产生的法拉第电场。参考例题 5.11，并且利用式（7.66）。］
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 7.48}{补充习题}
+经历回旋运动的电子可以通过增大磁场进行加速；伴随产生的电场会产生一个切向加速度。这就是电子感应加速器的原理。有人想要在这个过程中保持轨道半径恒定。证明这可以通过设计这样一个磁场实现，其轨道区域上的平均磁场为周围磁场的两倍（见图 7.52）。假定电子在零场中从静止开始运动，并且设备关于轨道的中心是对称的。（同样假定电子的速度始终远远低于光速，所以非相对论力学是适用的。）［提示：把式（5.3）对时间求导，并利用 $F = ma = qE_0$。］
+\begin{center}
+\input{figures/chapter7/fig_7_48.tex}\\
+{\small 图 7.52}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 7.49}{补充习题}
+一个原子中的电子（电荷 $q$）在半径为 $r$ 的轨道上围绕核（电荷量 $Q$）运动；向心加速度，当然，是由不同符号电荷之间的吸引力提供的。现在垂直于轨道平面缓慢施加一个小磁场 $\mathrm{d}\vec{B}$。证明由感应电场提供的动能增加量 $\mathrm{d}T$，正好可以维持电子在相同半径 $r$ 上的圆周运动。
+\end{problem}
+
+\begin{problem}{习题 7.50}{补充习题}
+一个长螺线管中的电流随时间线性增加，所以磁通量与 $t$ 成比例：$\Phi = \alpha t$。如图 7.53 所示，两个电压表，连同电阻（$R_1$ 和 $R_2$），接在沿螺线管直径方向相对的两点（$A$ 和 $B$）。这两个电压表上的读数分别为多少？假设这两个电压表是流过的电流可以忽略的理想电压表（它们有巨大的内阻），而电压表记录两个接头之间通过表的 $\int_a^b \vec{E}\cdot \mathrm{d}\vec{l}$。
+\begin{center}
+\input{figures/chapter7/fig_7_50.tex}\\
+{\small 图 7.53}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 7.51}{补充习题}
+在动生电动势的讨论中（7.1.3 小节），假定导线回路（见图 7.10）有电阻 $R$；于是产生的电流为 $I = vBh/R$。但是如果导线是由理想导体制作的，即 $R$ 为零，那将会怎样？在这个情况下电流只被与回路的自感 $L$ 有关的反电动势（通常该电动势与 $IR$ 相比是可以忽略的）所限制。证明在这个体系中回路（质量 $m$）作简谐运动，并且求出其频率。
+\end{problem}
+
+\begin{problem}{习题 7.52}{补充习题}
+\begin{enumerate}
+\item 使用纽曼公式（7.22）计算图 7.36 中构型的互感，假设 $a$ 非常小（$a \ll b, a \ll z$）。将你的答案与习题 7.20 比较。
+\item 对于一般情形（未假设 $a$ 很小）证明
+\[
+M = \frac{\mu_0\pi\beta}{2}\sqrt{ab\beta}\left(1 + \frac{15}{8}\beta^2 + \cdots\right)
+\]
+式中
+\[
+\beta \equiv \frac{ab}{z^2 + a^2 + b^2}\text{。}
+\]
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 7.53}{补充习题}
+两个线圈以使两个线圈的每一匝通过的磁通量相等的方式沿着一圆柱缠绕。（在实际中，这是通过在圆柱中穿过一个铁芯实现的；这个方法有浓缩磁通量的效果。）初级线圈有 $N_1$ 匝，而次级线圈有 $N_2$ 匝（见图 7.54）。如果初级线圈中的电流 $I$ 正在改变，证明次级线圈中的电动势由下式给出
+\[
+\frac{\mathcal{E}_2}{\mathcal{E}_1} = \frac{N_2}{N_1}
+\]
+式中，$\mathcal{E}_1$ 是初级线圈的（反）电动势。
+\begin{center}
+\input{figures/chapter7/fig_7_53.tex}\\
+{\small 图 7.54}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 7.54}{补充习题}
+一个变压器（习题 7.53）有振幅为 $V_1$ 的输入 AC 电压，并且输出振幅为 $V_2$ 的输出电压，该大小由匝数比决定（$V_2/V_1 = N_2/N_1$）。如果 $N_2 > N_1$，则输出电压比输入电压更大。为什么这没有违背能量守恒定律？答案：电能是电压与电流的乘积；显然，如果电压上升，电流必须下降。此问题的目的是来清楚地看看在简化过的模型中这是如何发生的。
+\begin{enumerate}
+\item 在理想变压器中，初级线圈与次级线圈的每一匝线圈都通过相同的磁通量。证明在这个情形下 $M^2 = L_1 L_2$，其中 $M$ 为两个线圈之间的互感，而 $L_1$、$L_2$ 为它们的自感。
+\item 假设初级线圈由 AC 电压 $V_{\mbox{\songti 输入}} = V_1\cos(\omega t)$ 驱动，而次级线圈连接到一个电阻 $R$。证明这两个电流满足关系
+\[
+L_1\frac{\mathrm{d}I_1}{\mathrm{d}t} + M\frac{\mathrm{d}I_2}{\mathrm{d}t} = V_1\cos(\omega t);\quad L_2\frac{\mathrm{d}I_2}{\mathrm{d}t} + M\frac{\mathrm{d}I_1}{\mathrm{d}t} = -I_2 R\text{。}
+\]
+\item 利用（a）中的结果，解出关于 $I_1(t)$ 和 $I_2(t)$ 的这两个方程。（假设 $I_1$ 没有 DC 成分。）
+\item 证明输出电压（$V_{\mbox{\songti 输出}} = I_2 R$）除以输入电压（$V_{\mbox{\songti 输入}}$）等于匝数比：$V_{\mbox{\songti 输出}}/V_{\mbox{\songti 输入}} = N_2/N_1$。
+\item 计算输入功率（$P_{\mbox{\songti 输入}} = V_{\mbox{\songti 输入}} I_1$）与输出功率（$P_{\mbox{\songti 输出}} = V_{\mbox{\songti 输出}} I_2$），并证明它们关于一个完整周期的平均值相等。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 7.55}{补充习题}
+假设 $\vec{J}(\vec{r})$ 不随时间变化但 $\rho(\vec{r}, t)$ 不是——可能存在的情况，例如，在电容器的充电过程中。
+\begin{enumerate}
+\item 证明在任何点的电荷密度都是时间的线性函数：
+\[
+\rho(\vec{r}, t) = \rho(\vec{r}, 0) + \dot{\rho}(\vec{r}, 0)t
+\]
+式中，$\dot{\rho}(\vec{r}, 0)$ 为在 $t = 0$ 时刻 $\rho$ 对于时间的导数。
+\item 证明
+\[
+\vec{B}(\vec{r}) = \frac{\mu_0}{4\pi}\int \frac{\vec{J}(\vec{r}')\times\hat{\scriptr}}{\scriptr^2}\,\mathrm{d}\tau'
+\]
+遵守带有麦克斯韦位移电流项的安培定理。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 7.56}{补充习题}
+一根带有电流 $I$ 的无限长直导线的磁场可以通过下列方法从安培-麦克斯韦定理的位移电流项得到：设想由一个带有长度为 $\varepsilon$ 的微小缺口的均匀线电荷 $\lambda$ 沿着 $z$ 轴以速度 $v$ 运动构成电流（所以 $I = \lambda v$），该缺口在时刻 $t = 0$ 到达原点。在下一个时刻（直到 $t = \varepsilon/v$），没有真实的电流通过一个 $xy$ 平面上的环形安培回路，但是由于缺口中“缺失”的电荷，存在位移电流。
+\begin{enumerate}
+\item 对于 $xy$ 平面上距离原点 $s$ 处的点，利用库仑定律计算由一段从 $z_1 = vt - \varepsilon$ 到 $z_2 = vt$ 的带有均匀电荷线密度 $-\lambda$ 的一段导线产生的电场的 $z$ 分量。
+\item 求出这个电场通过 $xy$ 平面上一个半径为 $a$ 的圆环的通量。
+\item 求出通过这个圆环的位移电流。证明在缺口宽度趋近于零的极限下，$I_d$ 等于 $I$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 7.57}{补充习题}
+一个带有稳恒电流 $I$ 的长直导线外部的磁场为 $\vec{B} = \frac{\mu_0}{2\pi}\frac{I}{s}\hat{\phi}$，导线内部的电场是匀强的：$\vec{E} = \frac{I\rho}{\pi a^2}\hat{z}$，式中 $\rho$ 为电阻率，$a$ 为导线半径。假设电流沿着一个半径为 $b$ 的理想的接地同轴圆柱面导电流回（见图 7.55）。在 $a < s < b$ 的区域中，电势 $V(s, z)$ 满足拉普拉斯方程，并有边界条件
+\[
+\text{(i) } V(a, z) = -\frac{I\rho z}{\pi a^2};\quad \text{(ii) } V(b, z) = 0
+\]
+假设 $V(s, z)$ 与 $z$ 成比例：$V(s, z) = z f(s)$。根据这一假设：
+\begin{enumerate}
+\item 求出 $V(s, z)$。
+\item 求出 $\vec{E}(s, z)$。
+\item 计算导线表面上的电荷面密度 $\sigma(z)$。
+\end{enumerate}
+\begin{center}
+\input{figures/chapter7/fig_7_57.tex}\\
+{\small 图 7.55}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 7.58}{补充习题}
+某输电线路由两条宽度为 $w$、相距很小的距离 $h \ll w$ 的薄金属“带”构成。电流沿着其中一条流出，然后沿着另一条流回。电流在带的表面上是均匀分布的。
+\begin{enumerate}
+\item 求出每单位长度的电容 $C$。
+\item 求出每单位长度的电感 $L$。
+\item 乘积 $LC$ 在数值上有多大？（在传输线的理论中，这个乘积与沿着导线传输的脉冲的速度有关：$v = 1/\sqrt{LC}$。）
+\item 如果这两条导线相互之间用介电常数为 $\varepsilon$、磁导率为 $\mu$ 的不导电材料绝缘，此时乘积 $LC$ 为多大？传播速度多大？［提示：见例题 4.6；当一个电容器浸入磁导率为 $\mu$ 的线性材料中时，$L$ 按照什么因子改变？］
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 7.59}{补充习题}
+证明阿法万（Alfv\'en）定理：在理想导电流体中（例如，自由电子气），通过任意随流体流动的闭合回路的磁通量在所有时刻保持恒定。（磁场线，实际上，被“冻结”在流体中。）
+\begin{enumerate}
+\item 利用式（7.2）形式的欧姆定律，以及法拉第定律，证明如果 $\sigma = \infty$ 但是 $\vec{J}$ 有限，则
+\[
+\frac{\partial\vec{B}}{\partial t} = \nabla \times (\vec{v} \times \vec{B})\text{。}
+\]
+\item 令 $S$ 为在时刻 $t$ 以回路 $\mathcal{P}$ 为边界的面，而 $S'$ 为在时刻 $t + \mathrm{d}t$ 以新位置 $\mathcal{P}'$ 的回路为边界的面（见图 7.56）。磁通量的变化为
+\[
+\mathrm{d}\Phi = \int_{S'} \vec{B}(t + \mathrm{d}t)\cdot \mathrm{d}\vec{a} - \int_S \vec{B}(t)\cdot \mathrm{d}\vec{a}
+\]
+证明
+\[
+\int_{S'} \vec{B}(t + \mathrm{d}t)\cdot \mathrm{d}\vec{a} + \int_{\mathcal{R}} \vec{B}(t + \mathrm{d}t)\cdot \mathrm{d}\vec{a} = \int_S \vec{B}(t + \mathrm{d}t)\cdot \mathrm{d}\vec{a}
+\]
+（式中，$\mathcal{R}$ 为连接 $\mathcal{P}$ 和 $\mathcal{P}'$ 的“带”），因此（对于无限小的 $\mathrm{d}t$）
+\[
+\mathrm{d}\Phi = \mathrm{d}t \int_S \frac{\partial\vec{B}}{\partial t}\cdot \mathrm{d}\vec{a} - \int_{\mathcal{R}} \vec{B}(t + \mathrm{d}t)\cdot \mathrm{d}\vec{a}
+\]
+利用 7.1.3 小节中的方法将第二个积分改写为
+\[
+\mathrm{d}t \int_{\mathcal{P}} (\vec{B} \times \vec{v})\cdot \mathrm{d}\vec{l}
+\]
+并且援引斯托克斯定理，可以得到结论
+\[
+\frac{\mathrm{d}\Phi}{\mathrm{d}t} = \int_S \left(\frac{\partial\vec{B}}{\partial t} - \nabla \times (\vec{v} \times \vec{B})\right)\cdot \mathrm{d}\vec{a}
+\]
+连同（a）中的结果，这样就证明了阿法万定理。
+\end{enumerate}
+\begin{center}
+\input{figures/chapter7/fig_7_59.tex}\\
+{\small 图 7.56}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 7.60}{补充习题}
+\begin{enumerate}
+\item 证明带有磁荷项的麦克斯韦方程组［式（7.43）］在二元变化下保持不变：
+\[
+\begin{cases}
+\vec{E}' = \vec{E}\cos\alpha + c\vec{B}\sin\alpha \\
+c\vec{B}' = c\vec{B}\cos\alpha - \vec{E}\sin\alpha \\
+c q'_e = c q_e\cos\alpha + q_m\sin\alpha \\
+q'_m = q_m\cos\alpha - c q_e\sin\alpha
+\end{cases}
+\]
+式中，$c \equiv 1/\sqrt{\varepsilon_0\mu_0}$，而 $\alpha$ 是在“$E/B$ 空间”中的一个任意转动角。荷和流密度按照与 $q_m$ 和 $q_e$ 相同的方式变换。［特别地，这意味着如果你知道某个电荷分布产生的电场，你可以直接（利用 $\alpha = 90^{\circ}$）写下相应分布的磁荷产生的磁场。］
+\item 证明力定律（习题 7.35）
+\[
+\vec{F} = q_e(\vec{E} + \vec{v}\times\vec{B}) + q_m\left(\vec{B} - \frac{1}{c^2}\vec{v}\times\vec{E}\right)
+\]
+同样在二元变化下保持不变。
+\end{enumerate}
+\end{problem}

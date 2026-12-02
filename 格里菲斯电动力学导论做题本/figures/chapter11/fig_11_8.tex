@@ -1,0 +1,22 @@
+\begin{tikzpicture}[>=Stealth, scale=1.0]
+  % Axes
+  \draw[->] (0,-0.4) -- (0,2.5) node[left] {$z$};
+  \draw[->] (0,0) -- (-1.6,-1.2) node[below left] {$x$};
+  \draw[->] (0,0) -- (1.8,-1.2) node[below right] {$y$};
+
+  % Wire loop in xy-plane (ellipse)
+  \draw[thick] (0,0) ellipse (1.25 and 0.45);
+  % Radius b
+  \draw[->] (0,0) -- (0.7,-0.37) node[midway, above right] {$b$};
+  % dl' segment
+  \draw[->, very thick] (0.55,-0.40) -- (0.85,-0.33) node[below right] {$\mathrm{d}\vec{l}'$};
+  % phi' angle
+  \draw (-0.42,-0.32) arc (220:300:0.45 and 0.16);
+  \node[below] at (-0.15,-0.46) {$\phi'$};
+
+  % Field point r in xz-plane
+  \draw[->, thick] (0,0) -- (-1.2,1.9) node[midway, left] {$\vec{r}$};
+  \draw[->, thick] (0.7,-0.37) -- (-1.2,1.9) node[midway, left] {$\vec{\scriptr}$};
+  \draw (0,0.75) arc (90:122:0.75) node[midway, above] {$\theta$};
+  \draw (-0.32,0.5) arc (122:180:0.4) node[left] {$\psi$};
+\end{tikzpicture}

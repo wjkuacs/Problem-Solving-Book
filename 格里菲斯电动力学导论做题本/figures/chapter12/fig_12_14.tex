@@ -1,0 +1,22 @@
+\begin{tikzpicture}[>=Stealth, scale=1.0]
+  % Water surface
+  \draw[decorate, decoration={snake, amplitude=1pt, segment length=6pt}] (-1.2,0.5) -- (2.2,0.5);
+  % Boat hull
+  \draw[thick, fill=white] (-0.5,0.5) -- (-0.35,0.32) -- (1.15,0.32) -- (1.4,0.5) -- cycle;
+  % Mast at angle theta
+  \draw[very thick] (0.65,0.5) -- (-0.15,1.45);
+  \draw[thin] (0.65,0.5) -- (0.25,1.25);
+  \draw (0.25,0.5) arc (180:130:0.4);
+  \node at (0.05,0.72) {$\theta$};
+  % Velocity v
+  \draw[->, very thick] (1.45,0.45) -- (2.05,0.45) node[right] {$v$};
+
+  % Pier + observer below
+  \draw[thick] (-1.1,-0.9) -- (-0.35,-0.25) -- (0.15,-0.25) -- (-0.6,-0.9);
+  \foreach \y in {-0.8,-0.65,-0.5,-0.35} {
+    \draw[thin] ({-1.1+(\y+0.9)*1.15},\y) -- ({-0.6+(\y+0.9)*1.15},\y);
+  }
+  \draw[thick] (-0.25,-0.25) -- (-0.25,-0.05);
+  \draw[thick] (-0.1,-0.25) -- (-0.1,-0.05);
+  \fill (-0.175,0.08) circle (0.09);
+\end{tikzpicture}

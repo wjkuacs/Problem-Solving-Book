@@ -1,0 +1,12 @@
+\begin{tikzpicture}[>=Latex, scale=0.95]
+  \fill[gray!22] (-1.8,-0.45) rectangle (1.8,0.45);
+  \draw[thick] (-1.8,0.45) -- (1.8,0.45) (-1.8,-0.45) -- (1.8,-0.45);
+  \foreach \x in {-1.2,-1.0,-0.8,-0.6}{
+    \draw[thick] (\x,-0.48) .. controls (\x+0.12,-0.15) and (\x+0.12,0.15) .. (\x,0.48);
+  }
+  \foreach \x in {0.6,0.8,1.0,1.2}{
+    \draw[thick] (\x,-0.48) .. controls (\x+0.12,-0.15) and (\x+0.12,0.15) .. (\x,0.48);
+  }
+  \node[below=2pt] at (-0.9,-0.55) {初级 ($N_1$)};
+  \node[below=2pt] at (0.9,-0.55) {次级 ($N_2$)};
+\end{tikzpicture}

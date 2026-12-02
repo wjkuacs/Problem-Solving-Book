@@ -1,0 +1,21 @@
+\begin{tikzpicture}[>=Stealth, scale=1.0]
+  % Road
+  \draw[thick] (-3.2,0) -- (3.2,0);
+
+  % Police car (left)
+  \draw[thick, fill=gray!15] (-2.6,0.12) -- (-2.5,0.35) -- (-2.1,0.55) -- (-1.45,0.55) -- (-1.15,0.35) -- (-0.95,0.3) -- (-0.95,0.12) -- cycle;
+  \draw[thick, fill=white] (-2.3,0.12) circle (0.14);
+  \draw[thick, fill=white] (-1.25,0.12) circle (0.14);
+  \fill (-2.3,0.12) circle (1.5pt);
+  \fill (-1.25,0.12) circle (1.5pt);
+  \node[font=\tiny\bfseries] at (-1.78,0.28) {POLICE};
+  \draw[->, thick] (-0.85,0.25) -- (-0.35,0.25);
+
+  % Escaping car (right)
+  \draw[thick, fill=gray!55] (0.95,0.12) -- (1.05,0.32) -- (1.45,0.5) -- (2.1,0.5) -- (2.4,0.32) -- (2.6,0.25) -- (2.6,0.12) -- cycle;
+  \draw[thick, fill=white] (1.25,0.12) circle (0.14);
+  \draw[thick, fill=white] (2.3,0.12) circle (0.14);
+  \fill (1.25,0.12) circle (1.5pt);
+  \fill (2.3,0.12) circle (1.5pt);
+  \draw[->, thick] (2.7,0.25) -- (3.15,0.25);
+\end{tikzpicture}

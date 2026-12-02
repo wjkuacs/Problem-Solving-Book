@@ -1,0 +1,10 @@
+\begin{tikzpicture}[>=Latex, scale=0.9]
+  \fill[gray!18] (-0.55,-1.2) rectangle (0.55,1.2);
+  \draw[thick] (-0.55,-1.2) -- (-0.55,1.2) (0.55,-1.2) -- (0.55,1.2);
+  \foreach \y in {-0.9,-0.6,-0.3,0,0.3,0.6,0.9}{
+    \draw[thick] (-0.55,\y) .. controls (-0.2,\y+0.12) and (0.2,\y+0.12) .. (0.55,\y);
+  }
+  \draw[->, thin] (-0.55,0.6) -- (-0.55,0.6);
+  \draw[->, thin] (0,0) -- (0.55,0) node[midway, below=1pt] {$R$};
+  \node[left=2pt] at (-0.6,0.6) {$I$};
+\end{tikzpicture}

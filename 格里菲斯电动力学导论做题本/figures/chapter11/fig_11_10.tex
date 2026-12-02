@@ -1,0 +1,25 @@
+\begin{tikzpicture}[>=Stealth, scale=1.0]
+  % Axes
+  \draw[->] (0,-1.5) -- (0,1.9) node[left] {$z$};
+  \draw[->] (0,0) -- (2.7,0) node[below] {$y$};
+
+  % Upper dipole +p0 cos(wt)
+  \draw[->, very thick] (0,0.35) -- (0,0.95);
+  \node[left] at (0,0.65) {$+p_{0}\cos\omega t$};
+  % Lower dipole -p0 cos(wt)
+  \draw[->, very thick] (0,-0.35) -- (0,-0.95);
+  \node[left] at (0,-0.65) {$-p_{0}\cos\omega t$};
+
+  % Distance d
+  \draw[<->] (-0.25,-0.65) -- (-0.25,0.65) node[midway, left] {$d$};
+
+  % Point P and vectors r, r_+, r_-
+  \fill (2.3,1.45) circle (1.5pt) node[above right] {$P$};
+  \draw[->, thick] (0,0) -- (2.3,1.45) node[midway, above left] {$\vec{r}$};
+  \draw[->, thin] (0,0.65) -- (2.3,1.45) node[midway, above] {$\vec{\scriptr}_{+}$};
+  \draw[->, thin] (0,-0.65) -- (2.3,1.45) node[midway, below right] {$\vec{\scriptr}_{-}$};
+
+  % Angle theta
+  \draw (0,0.42) arc (90:32:0.42);
+  \node at (0.3,0.48) {$\theta$};
+\end{tikzpicture}

@@ -1,0 +1,46 @@
+\begin{tikzpicture}[>=Stealth, scale=1.0]
+  % Outer and inner coaxial conductors
+  \fill[gray!18] (-2.2,-0.22) rectangle (2.2,0.22);
+  \draw[thick] (-2.2,0.95) -- (2.2,0.95);
+  \draw[thick] (-2.2,-0.95) -- (2.2,-0.95);
+  \draw[thick] (-2.2,0.22) -- (2.2,0.22);
+  \draw[thick] (-2.2,-0.22) -- (2.2,-0.22);
+
+  % Left battery V
+  \draw[thick] (-2.2,0.95) -- (-2.6,0.95) -- (-2.6,0.12);
+  \draw[thick] (-2.2,-0.95) -- (-2.6,-0.95) -- (-2.6,-0.12);
+  \draw[thick] (-2.85,0.12) -- (-2.35,0.12);
+  \draw[very thick] (-2.72,-0.12) -- (-2.48,-0.12);
+  \node[left] at (-2.85,0) {$V$};
+
+  % Right resistor R
+  \draw[thick] (2.2,0.95) -- (2.6,0.95) -- (2.6,0.25);
+  \draw[thick] (2.2,-0.95) -- (2.6,-0.95) -- (2.6,-0.25);
+  \draw[thick] (2.48,-0.25) rectangle (2.72,0.25);
+  \node[right] at (2.75,0) {$R$};
+
+  % Charges on inner and outer conductors
+  \foreach \x in {-1.8,-1.1,-0.4,0.3,1.0,1.7} {
+    \node[font=\scriptsize] at (\x,0.11) {$+$};
+    \node[font=\scriptsize] at (\x,-0.11) {$+$};
+    \node[font=\scriptsize] at (\x,0.82) {$-$};
+    \node[font=\scriptsize] at (\x,-0.82) {$-$};
+  }
+
+  % Currents I
+  \draw[->, thick] (-0.3,0) -- (0.6,0) node[above] {$I$};
+  \draw[->, thick] (0.5,1.15) -- (-0.4,1.15) node[midway, above] {$I$};
+  \draw[->, thick] (0.5,-1.15) -- (-0.4,-1.15) node[midway, below] {$I$};
+
+  % Radii a and b
+  \draw[->] (-2.0,0) -- (-2.0,0.22) node[midway, left] {$a$};
+  \draw[->] (-1.65,0) -- (-1.65,0.95) node[pos=0.75, left] {$b$};
+
+  % Length l
+  \draw[<->] (-2.2,-1.5) -- (2.2,-1.5) node[midway, fill=white, inner sep=1.5pt] {$l$};
+  \draw[thin, gray] (-2.2,-1.0) -- (-2.2,-1.6);
+  \draw[thin, gray] (2.2,-1.0) -- (2.2,-1.6);
+
+  % z axis
+  \draw[->, dashed] (2.4,0.5) -- (3.3,0.5) node[right] {$z$};
+\end{tikzpicture}

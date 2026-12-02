@@ -1,0 +1,10 @@
+\begin{tikzpicture}[>=Latex, scale=0.95]
+  \fill[gray!28] (-1.3,-0.35) rectangle (1.3,0.35);
+  \draw[thick] (-1.3,0.35) -- (1.3,0.35) (-1.3,-0.35) -- (1.3,-0.35);
+  \foreach \x in {-1.0,-0.75,...,1.0}{
+    \draw[thin] (\x,0.35) .. controls (\x+0.1,0.1) and (\x+0.1,-0.1) .. (\x,-0.35);
+  }
+  \draw[thick] (-0.3,-0.75) -- (0.3,-0.75) -- (0.3,0.75) -- (-0.3,0.75) -- cycle;
+  \draw[fill=white] (-0.15,-0.83) rectangle (0.15,-0.67);
+  \node[below=2pt] at (0,-0.85) {$R$};
+\end{tikzpicture}

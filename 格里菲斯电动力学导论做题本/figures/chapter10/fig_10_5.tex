@@ -1,0 +1,20 @@
+\begin{tikzpicture}[>=Stealth, scale=1.0]
+  % Axes
+  \draw[->] (-2.5,0) -- (2.5,0) node[below] {$x$};
+  \draw[->] (0,-0.2) -- (0,2.5) node[left] {$y$};
+
+  % Inner and outer semicircular arcs (radii a=0.8, b=2.0)
+  \draw[thick] (0.8,0) arc (0:180:0.8);
+  \draw[thick] (-0.8,0) -- (-2.0,0);
+  \draw[thick] (0.8,0) -- (2.0,0);
+  \draw[thick] (2.0,0) arc (0:180:2.0);
+
+  % Current arrows
+  \draw[->, thick] (1.414,1.414) -- (1.28,1.54);
+  \node[above right] at (1.35,1.48) {$I$};
+  \draw[->, thick] (-1.35,1.48) -- (-1.48,1.35);
+
+  % Radii a and b
+  \draw[->] (0,0) -- (30:0.8) node[midway, below right] {$a$};
+  \draw[->] (0,0) -- (55:2.0) node[pos=0.65, left] {$b$};
+\end{tikzpicture}

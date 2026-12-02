@@ -1,0 +1,17 @@
+\begin{tikzpicture}[>=Latex, scale=1.0]
+  \draw[->, thin] (0,0) -- (3.2,0) node[below] {$x$};
+  \draw[->, thin] (0,0) -- (0,3.0) node[left] {$y$};
+  \draw (1,0.08) -- (1,-0.08) node[below] {$1$};
+  \draw (2,0.08) -- (2,-0.08) node[below] {$2$};
+  \draw (0.08,1) -- (-0.08,1) node[left] {$1$};
+  \draw (0.08,2) -- (-0.08,2) node[left] {$2$};
+  \coordinate (A) at (1,1);
+  \coordinate (C) at (2,1);
+  \coordinate (B) at (2,2);
+  \fill (A) circle (1.5pt) node[below left=1pt] {$a$};
+  \fill (B) circle (1.5pt) node[above right=1pt] {$b$};
+  \draw[->, thick] (A) -- (C) node[midway, below=2pt] {(i)};
+  \draw[->, thick] (C) -- (B) node[midway, right=2pt] {(ii)};
+  \node[below right=2pt] at (C) {(1)};
+  \draw[->, thick] (A) -- (B) node[midway, above left=1pt] {(2)};
+\end{tikzpicture}

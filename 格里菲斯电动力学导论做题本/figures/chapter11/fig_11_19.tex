@@ -1,0 +1,25 @@
+\begin{tikzpicture}[>=Stealth, scale=1.0]
+  % Ceiling
+  \draw[thick] (-1.2,2.4) -- (1.2,2.4);
+  \foreach \x in {-1.1,-0.9,...,1.1} {
+    \draw[thin] (\x,2.4) -- (\x+0.12,2.55);
+  }
+
+  % Spring
+  \draw[thick, decorate, decoration={coil, aspect=0.45, segment length=4.5pt, amplitude=4pt}] (0,2.4) -- (0,1.2);
+  \node[right] at (0.2,1.8) {$k$};
+
+  % Charge q
+  \fill (0,1.2) circle (2pt) node[right] {$q$};
+
+  % Floor parallelogram with circle of radius R
+  \draw[thick] (-1.6,-0.5) -- (1.0,-0.5) -- (1.8,0.3) -- (-0.8,0.3) -- cycle;
+  \draw[thick] (0,-0.1) ellipse (0.85 and 0.25);
+  \fill (0,-0.1) circle (1.2pt);
+  \draw[->] (0,-0.1) -- (0.72,-0.22) node[midway, below] {$R$};
+
+  % Height h
+  \draw[<->] (-0.65,-0.1) -- (-0.65,1.2) node[midway, left] {$h$};
+  \draw[thin, dashed] (0,1.2) -- (-0.75,1.2);
+  \draw[thin, dashed] (0,-0.1) -- (-0.75,-0.1);
+\end{tikzpicture}

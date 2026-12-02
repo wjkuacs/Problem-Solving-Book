@@ -1,0 +1,24 @@
+\begin{tikzpicture}[>=Stealth, scale=1.0]
+  % Axes
+  \draw[->] (0,0) -- (0,1.9) node[left] {$y$};
+  \draw[->] (0,0) -- (2.1,0) node[below] {$x$};
+  \draw[->] (0,0) -- (-1.3,-1.3) node[below left] {$z$};
+
+  % Upper plate (-sigma)
+  \fill[gray!50] (-0.5,0.6) -- (1.1,0.6) -- (1.6,1.1) -- (0.0,1.1) -- cycle;
+  \draw[thick] (-0.5,0.6) -- (1.1,0.6) -- (1.6,1.1) -- (0.0,1.1) -- cycle;
+  \node at (0.55,0.85) {$-\sigma$};
+
+  % Lower plate (+sigma)
+  \fill[gray!40] (-0.5,-0.35) -- (1.1,-0.35) -- (1.6,0.15) -- (0.0,0.15) -- cycle;
+  \draw[thick] (-0.5,-0.35) -- (1.1,-0.35) -- (1.6,0.15) -- (0.0,0.15) -- cycle;
+  \node at (0.55,-0.1) {$+\sigma$};
+
+  % Velocities v0 to the left
+  \draw[->, thick] (-0.35,0.85) -- (-1.1,0.85) node[left] {$v_{0}$};
+  \draw[->, thick] (-0.35,-0.1) -- (-1.1,-0.1) node[left] {$v_{0}$};
+
+  % Dimensions l and w
+  \node[below] at (0.3,-0.4) {$l$};
+  \node[right] at (1.38,-0.1) {$w$};
+\end{tikzpicture}

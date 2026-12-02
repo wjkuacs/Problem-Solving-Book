@@ -1,0 +1,17 @@
+\begin{tikzpicture}[>=Stealth, scale=1.0]
+  % Infinite sheet (parallelogram)
+  \draw[thick] (-2.2,-0.8) -- (1.3,-0.8) -- (2.4,0.4) -- (-1.1,0.4) -- cycle;
+  \node[right] at (-2.0,-0.6) {$\sigma$};
+
+  % Surface current K and velocity v
+  \draw[->, thick] (0.6,-0.25) -- (1.2,-0.25) node[right] {$v$};
+  \draw[->, thick] (0.1,-0.05) -- (0.65,-0.05) node[left, pos=0.1] {$K$};
+
+  % Square loop (l x l) above sheet
+  \draw[thick] (-0.45,0.45) -- (-0.45,1.25) -- (0.35,1.45) -- (0.35,0.65) -- cycle;
+  \node[below] at (-0.05,0.52) {$l$};
+  \node[left] at (-0.45,0.85) {$l$};
+
+  % Magnetic dipole moment m upward
+  \draw[->, very thick] (0,1.0) -- (0,1.95) node[left] {$\vec{m}$};
+\end{tikzpicture}

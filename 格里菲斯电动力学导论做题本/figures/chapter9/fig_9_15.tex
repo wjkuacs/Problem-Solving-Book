@@ -1,0 +1,35 @@
+\begin{tikzpicture}[>=Stealth, scale=1.0]
+  % Interface along x-axis (vertical)
+  \draw[->] (0,-2.1) -- (0,2.2) node[right] {$x$};
+  \draw[->] (-2.0,0) -- (2.3,0) node[below] {$z$};
+  % Hatching on interface
+  \foreach \y in {-1.8,-1.5,...,1.8} {
+    \draw[thin, gray] (0,\y) -- (0.14,\y-0.14);
+  }
+  \node[draw, circle, inner sep=1pt, font=\scriptsize] at (-0.3,-1.6) {1};
+  \node[draw, circle, inner sep=1pt, font=\scriptsize] at (0.35,-1.6) {2};
+
+  % Incident ray
+  \draw[->, thick] (-1.6,-1.6) -- (0,0);
+  \node[above left] at (-0.8,-0.8) {$\vec{k}_{\mathrm{I}}$};
+  \draw[->, thick] (-1.15,-1.15) -- (-1.45,-0.85) node[above left] {$\vec{E}_{\mathrm{I}}$};
+  \fill (-1.15,-1.15) circle (1.5pt);
+  \node[below right] at (-1.15,-1.15) {$\vec{B}_{\mathrm{I}}$};
+  \draw (0,-0.6) arc (-90:-135:0.6) node[midway, below] {$\theta_{\mathrm{I}}$};
+
+  % Reflected ray
+  \draw[->, thick] (0,0) -- (-1.6,1.6);
+  \node[below left] at (-0.85,0.85) {$\vec{k}_{\mathrm{R}}$};
+  \draw[->, thick] (-1.05,1.05) -- (-0.75,1.35) node[above right] {$\vec{E}_{\mathrm{R}}$};
+  \draw (-1.05,1.05) circle (2.2pt);
+  \node[above left] at (-1.1,1.15) {$\vec{B}_{\mathrm{R}}$};
+  \draw (0,0.6) arc (90:135:0.6) node[midway, above] {$\theta_{\mathrm{R}}$};
+
+  % Transmitted ray
+  \draw[->, thick] (0,0) -- (1.8,0.85);
+  \node[below right] at (1.05,0.5) {$\vec{k}_{\mathrm{T}}$};
+  \draw[->, thick] (1.25,0.59) -- (1.08,0.95) node[above] {$\vec{E}_{\mathrm{T}}$};
+  \fill (1.25,0.59) circle (1.5pt);
+  \node[below right] at (1.25,0.52) {$\vec{B}_{\mathrm{T}}$};
+  \draw (0.7,0) arc (0:25:0.7) node[right, pos=0.6] {$\theta_{\mathrm{T}}$};
+\end{tikzpicture}

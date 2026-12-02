@@ -1,0 +1,16 @@
+\begin{tikzpicture}[>=Stealth, scale=1.0]
+  % Airplane
+  \draw[thick] (-1.2,0.9) -- (0.3,0.9) -- (0.7,1.05) -- (0.2,1.15) -- (-1.1,1.15) -- (-1.35,1.4) -- (-1.5,1.4) -- (-1.35,1.05) -- cycle;
+  \draw[thick] (-0.3,1.15) -- (-0.65,1.45) -- (-0.45,1.45) -- (0,1.15);
+  \draw[thick] (-0.3,0.9) -- (-0.75,0.55) -- (-0.55,0.55) -- (0,0.9);
+  \foreach \x in {-0.95,-0.8,...,0.15} {
+    \fill (\x,1.03) circle (0.7pt);
+  }
+  \draw[->, thick] (0.9,1.05) -- (1.6,1.05) node[right] {$\frac{12}{13}c$};
+
+  % Baseline: Brother and Sophie 500 km apart
+  \draw[thick] (-1.8,0) -- (1.8,0);
+  \fill (-1.35,0) circle (1.8pt) node[above=2pt] {\small 哥哥};
+  \fill (1.35,0) circle (1.8pt) node[above=2pt] {\small 索菲};
+  \draw[<->] (-1.35,-0.32) -- (1.35,-0.32) node[midway, fill=white, inner sep=1.5pt] {\small $500\,\mathrm{km}$};
+\end{tikzpicture}

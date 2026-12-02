@@ -1,0 +1,32 @@
+\begin{tikzpicture}[>=Stealth, scale=1.0]
+  % Axes
+  \draw[->] (0,-1.5) -- (0,1.7) node[left] {$x$};
+  \draw[->] (-1.6,0) -- (2.9,0) node[below] {$z$};
+
+  % Glass slab (from z=0 to z=d)
+  \fill[gray!15] (0,-1.4) rectangle (1.1,1.4);
+  \draw[thick] (0,-1.4) -- (0,1.4);
+  \draw[thick] (1.1,-1.4) -- (1.1,1.4);
+  \node[below left] at (0,-0.05) {$0$};
+  \node[below right] at (1.1,-0.05) {$d$};
+
+  % Labels: water, glass, air
+  \node at (-0.8,-1.25) {\small 水};
+  \node at (0.55,-1.25) {\small 玻璃};
+  \node at (1.95,-1.25) {\small 空气};
+
+  % Fish in water
+  \draw[thick] (-0.95,0.22) .. controls (-0.75,0.38) and (-0.55,0.34) .. (-0.42,0.22)
+               .. controls (-0.55,0.10) and (-0.75,0.06) .. (-0.95,0.22) -- (-1.12,0.32) -- (-1.12,0.12) -- cycle;
+  \fill (-0.55,0.25) circle (1pt);
+  % Bubbles
+  \draw (-0.55,0.48) circle (1.2pt);
+  \draw (-0.62,0.68) circle (1.6pt);
+  \draw (-0.48,0.92) circle (1.8pt);
+
+  % Eye in air
+  \draw[thick] (2.15,0.22) -- (1.85,0.34);
+  \draw[thick] (2.15,0.22) -- (1.85,0.10);
+  \draw[thick] (1.92,0.31) arc (140:220:0.15);
+  \fill (1.88,0.22) circle (1.5pt);
+\end{tikzpicture}

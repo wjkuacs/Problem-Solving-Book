@@ -1,0 +1,23 @@
+\begin{tikzpicture}[>=Latex, scale=0.9]
+  % a)
+  \begin{scope}[shift={(-3.0,0)}]
+    \fill[gray!25] (0,0) circle (1.05);
+    \fill[white] (0,0) circle (0.5);
+    \draw[thick] (0,0) circle (1.05);
+    \draw[thick] (0,0) circle (0.5);
+    \draw[->, thin] (0,0) -- (45:0.5) node[midway, above left=-1pt] {$a$};
+    \draw[->, thin] (0,0) -- (-30:1.05) node[midway, below left=1pt] {$b$};
+    \node at (0,-1.45) {a)};
+  \end{scope}
+  % b)
+  \begin{scope}[shift={(2.6,0)}]
+    \fill[gray!22] (-1.8,-0.9) rectangle (1.8,0.9);
+    \shade[ball color=gray!45] (-0.95,0) circle (0.35);
+    \shade[ball color=gray!45] (0.95,0) circle (0.35);
+    \draw[thick] (-0.95,0) circle (0.35);
+    \draw[thick] (0.95,0) circle (0.35);
+    \draw[->, thin] (-0.95,0) -- (-0.95,0.35) node[above=1pt] {$a$};
+    \draw[->, thin] (0.95,0) -- (0.95,0.35) node[above=1pt] {$a$};
+    \node at (0,-1.45) {b)};
+  \end{scope}
+\end{tikzpicture}
