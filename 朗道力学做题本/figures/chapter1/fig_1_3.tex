@@ -1,0 +1,16 @@
+\begin{tikzpicture}[scale=1.05]
+  \coordinate (O) at (0,0);
+  \def\R{1.05}
+  \coordinate (P) at ({\R*cos(48)},{\R*sin(48)});
+  \coordinate (Q) at ({\R*cos(-35)},{\R*sin(-35)});
+  \coordinate (M) at ($(Q)+({2.0*sin(30)},{-2.0*cos(30)})$);
+  \draw[thick] (O) circle (\R);
+  \draw[->,thin] (O) -- node[above left=-2pt] {$a$} (P);
+  \draw[axis] (O) -- (2.3,0) node[right] {$x$};
+  \draw[axis] (O) -- (0,-2.8) node[right] {$y$};
+  \draw[dashed] (Q) -- ($(Q)+(0,-1.4)$);
+  \draw[thick] (Q) -- (M);
+  \fill (M) circle (2.8pt) node[right=3pt] {$m$};
+  \coordinate (Qv) at ($(Q)+(0,-1)$);
+  \pic[draw,angle radius=6mm,angle eccentricity=1.35,"$\varphi$" {font=\small}] {angle = Qv--Q--M};
+\end{tikzpicture}

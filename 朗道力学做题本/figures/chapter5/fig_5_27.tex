@@ -1,0 +1,9 @@
+\begin{tikzpicture}[scale=1.0]
+  \draw[axis] (-0.8,0) -- (3.4,0) node[below] {$t$};
+  \draw[axis] (0,-0.9) -- (0,1.5) node[right] {$F$};
+  \draw[very thick] (-0.6,0) -- (0,0);
+  \draw[very thick,domain=0:2.2,samples=80] plot (\x, {0.75*sin(180*\x/1.1)});
+  \draw[very thick] (2.2,0) -- (3.0,0);
+  \node[below left] at (0,0) {$O$};
+  \node[above] at (2.2,0) {$T$};
+\end{tikzpicture}

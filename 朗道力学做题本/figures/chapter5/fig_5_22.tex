@@ -1,0 +1,12 @@
+\begin{tikzpicture}[scale=1.05]
+  \coordinate (A) at (1.5, 2.2);
+  \coordinate (M) at (0.3, 0);
+  \draw[thick] (-0.6,0) -- (2.8,0);
+  \draw[dashed] (A) -- node[right] {$l$} (1.5,0);
+  \draw[spring] (A) -- (M);
+  \fill (A) circle (2pt) node[right=2pt] {$A$};
+  \filldraw[fill=white,thick] (M) circle (3pt);
+  \fill (M) circle (1.5pt);
+  \node[below=4pt] at (M) {$m$};
+  \node[below=4pt] at (1.0,0) {$x$};
+\end{tikzpicture}

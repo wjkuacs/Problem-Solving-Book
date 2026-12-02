@@ -1,0 +1,18 @@
+\begin{tikzpicture}[scale=1.05]
+  \def\a{2.1}
+  \def\th{30}
+  \coordinate (A) at (0, {\a*cos(\th)});
+  \coordinate (L) at ({-\a*sin(\th)}, 0);
+  \coordinate (R) at ({\a*sin(\th)}, 0);
+  \coordinate (B) at (0, {-\a*cos(\th)});
+  \draw[thin] (0, {\a*cos(\th)+0.6}) -- (0, {-\a*cos(\th)-0.7});
+  \draw[thick] (A) -- node[above left=-1pt] {$a$} (L) -- node[below left=-1pt] {$a$} (B) -- node[below right=-1pt] {$a$} (R) -- node[above right=-1pt] {$a$} (A);
+  \filldraw[fill=white,thick] (L) circle (3.2pt);
+  \fill (L) ++(1.5pt,0) arc (0:180:1.5pt) -- cycle;
+  \fill (L) circle (2.6pt) node[left=4pt] {$m_1$};
+  \fill (R) circle (2.6pt) node[right=4pt] {$m_1$};
+  \filldraw[fill=black!80] ($(B)+(-3pt,-7pt)$) rectangle ($(B)+(3pt,7pt)$);
+  \node[right=4pt] at (B) {$m_2$};
+  \node[right=2pt] at (A) {$A$};
+  \pic[draw,angle radius=6.5mm,angle eccentricity=1.35,"$\theta$" {font=\small}] {angle = B--A--R};
+\end{tikzpicture}

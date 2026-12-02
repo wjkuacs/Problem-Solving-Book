@@ -1,0 +1,13 @@
+\begin{tikzpicture}[scale=1.05]
+  \coordinate (O) at (0,0);
+  \coordinate (A) at ({2.2*cos(42)},{2.2*sin(42)});
+  \coordinate (B) at ({4.4*cos(42)},0);
+  \draw[axis] (O) -- (4.0,0) node[below] {$x$};
+  \draw[axis] (O) -- (0,2.0) node[left] {$y$};
+  \draw[very thick] (O) -- node[above left] {$l$} (A) -- node[above right] {$l$} (B);
+  \fill (O) circle (2pt) node[below left] {$O$};
+  \fill (A) circle (2pt) node[above] {$A$};
+  \fill (B) circle (2pt) node[below] {$B$};
+  \coordinate (Ox) at (1,0);
+  \pic[draw,angle radius=5.5mm,angle eccentricity=1.4,"$\varphi$" {font=\small}] {angle = Ox--O--A};
+\end{tikzpicture}

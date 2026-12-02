@@ -1,0 +1,16 @@
+\begin{tikzpicture}[scale=1.05]
+  \coordinate (O) at (0,0);
+  \coordinate (A) at (0, 2.9);
+  \coordinate (M) at ({1.5*sin(28)}, {1.5*cos(28)});
+  \fill[wall] (-0.5, -0.22) rectangle (0.5, 0);
+  \draw[thick] (-0.5,0) -- (0.5,0);
+  \draw[thin] (O) -- (0, 3.1);
+  \draw[dashed] (-0.8, {1.5*cos(16)}) arc (106:50:1.5);
+  \draw[thick] (O) -- node[left] {$r$} (M);
+  \draw[spring] (A) -- (M);
+  \fill (A) circle (2pt) node[left=2pt] {$A$};
+  \node[left] at (0, 2.15) {$l$};
+  \fill (M) circle (2.8pt) node[right=3pt] {$m$};
+  \coordinate (Ov) at (0,1);
+  \pic[draw,angle radius=5.5mm,angle eccentricity=1.38,"$\varphi$" {font=\small}] {angle = M--O--Ov};
+\end{tikzpicture}

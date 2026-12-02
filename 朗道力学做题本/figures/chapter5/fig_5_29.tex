@@ -1,0 +1,12 @@
+\begin{tikzpicture}[scale=1.05]
+  \coordinate (B)  at (0,0);
+  \coordinate (A1) at ({1.9*sin(62)}, {1.9*cos(62)});
+  \coordinate (A3) at ({-1.9*sin(62)}, {1.9*cos(62)});
+  \draw[dashed] (-2.2,0) -- (2.2,0) node[right] {$X$};
+  \draw[dashed] (0,-0.3) -- (0,1.6) node[right] {$Y$};
+  \draw[thick] (A3) -- (B) -- (A1);
+  \fill (A3) circle (2.8pt) node[above=3pt] {$A$} node[below=3pt] {$3$};
+  \filldraw[fill=white,thick] (B) circle (2.8pt) node[below=4pt] {$B$} node[above right=2pt] {$2$};
+  \fill (A1) circle (2.8pt) node[above=3pt] {$A$} node[below=3pt] {$1$};
+  \pic[draw,angle radius=5mm,angle eccentricity=1.45,"$2\alpha$" {font=\small}] {angle = A1--B--A3};
+\end{tikzpicture}

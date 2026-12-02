@@ -1,0 +1,20 @@
+\begin{tikzpicture}[scale=1.0]
+  \fill[wall] (-0.25,0) rectangle (0,2.2);
+  \fill[wall] (-0.25,-0.25) rectangle (2.2,0);
+  \draw[thick] (0,0) -- (0,2.2);
+  \draw[thick] (0,0) -- (2.2,0);
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (1.85,0);
+  \coordinate (C) at (0,2.15);
+  \coordinate (D) at (-0.42,2.64);
+  \draw[very thick] (B) -- (D);
+  \draw[thin] (A) -- (B);
+  \draw[dashed] (0,2.15) -- (0,1.5);
+  \node[below left] at (A) {$A$};
+  \node[below] at (B) {$B$};
+  \node[below left] at (C) {$C$};
+  \node[above right] at (D) {$D$};
+  \node[left] at (-0.25,1.1) {$h$};
+  \coordinate (Cv) at (0,1.0);
+  \pic[draw,angle radius=5.5mm,angle eccentricity=1.4,"$\alpha$" {font=\small}] {angle = Cv--C--B};
+\end{tikzpicture}

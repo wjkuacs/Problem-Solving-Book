@@ -1,0 +1,15 @@
+\begin{tikzpicture}[scale=1.05]
+  \def\R{1.9}
+  \def\a{0.75}
+  \coordinate (O) at (0,0);
+  \coordinate (C) at ({(\R-\a)*sin(-38)},{-(\R-\a)*cos(-38)});
+  \draw[thick] (-148:\R) arc (-148:-32:\R);
+  \draw[wall] (-148:\R) arc (-148:-32:\R) -- (-32:{\R+0.25}) arc (-32:-148:{\R+0.25}) -- cycle;
+  \draw[thick] (C) circle (\a);
+  \draw[thin] (O) -- (C);
+  \draw[dashed] (O) -- (0,-\R);
+  \draw[->,thin] (O) -- node[above right=-1pt] {$R$} (18:\R);
+  \draw[->,thin] (C) -- node[above left=-2pt] {$a$} ($(C)+(-145:\a)$);
+  \coordinate (Ov) at (0,-1);
+  \pic[draw,angle radius=5.5mm,angle eccentricity=1.35,"$\varphi$" {font=\small}] {angle = C--O--Ov};
+\end{tikzpicture}

@@ -1,0 +1,16 @@
+\begin{tikzpicture}[scale=1.05]
+  \coordinate (A) at (-1.1,0);
+  \coordinate (B) at (1.1,0);
+  \coordinate (C) at (0.15,0.75);
+  \coordinate (T) at (0,2.7);
+  \draw[thick] (A) -- (B) -- (T) -- cycle;
+  \draw[thin] (A) -- (C) -- (B);
+  \draw[thin] (C) -- (T);
+  \node[below] at (0,0) {$a$};
+  \node[above left=-2pt] at (-0.4,0.35) {$a$};
+  \node[above right=-2pt] at (0.6,0.35) {$a$};
+  \filldraw[fill=white,thick] (A) circle (2.8pt) node[below left=1pt] {$m_1$};
+  \filldraw[fill=white,thick] (B) circle (2.8pt) node[below right=1pt] {$m_1$};
+  \filldraw[fill=white,thick] (C) circle (2.8pt) node[above right=1pt] {$m_1$};
+  \filldraw[fill=white,thick] (T) circle (2.8pt) node[above=2pt] {$m_2$};
+\end{tikzpicture}

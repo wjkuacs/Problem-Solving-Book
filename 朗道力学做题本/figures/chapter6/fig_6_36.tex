@@ -1,0 +1,13 @@
+\begin{tikzpicture}[scale=1.05]
+  \coordinate (L) at (-1.4,0);
+  \coordinate (R) at (1.4,0);
+  \coordinate (T) at (0,1.6);
+  \draw[dashed] (0,-0.4) -- (0,2.0) node[right] {$x_2$};
+  \draw[dashed] (-2.0,0.5) -- (2.0,0.5) node[below] {$x_1$};
+  \draw[thick] (L) -- (R) -- (T) -- cycle;
+  \node[right] at (0,0.9) {$h$};
+  \node[below] at (0,-0.1) {$a$};
+  \filldraw[fill=white,thick] (L) circle (2.8pt) node[below left=1pt] {$m_1$};
+  \filldraw[fill=white,thick] (R) circle (2.8pt) node[below right=1pt] {$m_1$};
+  \filldraw[fill=white,thick] (T) circle (2.8pt) node[right=3pt] {$m_2$};
+\end{tikzpicture}

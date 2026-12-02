@@ -1,0 +1,14 @@
+\begin{tikzpicture}[scale=1.05]
+  \fill[wall] (-1.6,-0.22) rectangle (1.6,0);
+  \draw[thick] (-1.6,0) -- (1.6,0);
+  \coordinate (A) at (-1.1,0);
+  \coordinate (B) at (1.1,0);
+  \coordinate (C) at (0,2.5);
+  \coordinate (M) at ($(A)!0.5!(C)$);
+  \draw[very thick] (A) -- (C) -- (B);
+  \draw[thin] (A) -- (B);
+  \filldraw[fill=white,thick] (C) circle (2.5pt) node[above=2pt] {$C$};
+  \node[above left] at (A) {$A$};
+  \node[above right] at (B) {$B$};
+  \draw[->,thick] (M) -- ++(0,-0.9) node[right] {$F$};
+\end{tikzpicture}
