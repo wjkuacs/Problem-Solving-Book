@@ -10,15 +10,15 @@
   % Bent rod abc (double-line polygon)
   \draw[fill=white, thick]
     (0.5,0.92) -- (2.3,0.92) -- (3.85,1.82) -- (3.92,1.70) -- (2.33,0.78) -- (0.5,0.78) -- cycle;
-  \node[below=2pt] at (0.5,0.78) {$a$};
-  \node[below=2pt] at (2.3,0.78) {$b$};
-  \node[above right=1pt] at (3.9,1.8) {$c$};
+  \node[below=2pt, fill=white, inner sep=1pt] at (0.5,0.78) {$a$};
+  \node[below=2pt, fill=white, inner sep=1pt] at (2.3,0.78) {$b$};
+  \node[above right=1pt, fill=white, inner sep=1pt] at (3.9,1.8) {$c$};
 
   % Horizontal reference line and 30 deg angle
   \draw[thin] (2.33,0.78) -- (4.4,0.78);
   \draw (3.0,0.78) arc[start angle=0, end angle=30, radius=0.67];
-  \node[fill=white, inner sep=1pt, font=\footnotesize] at (3.35,0.98) {$30^\circ$};
+  \node[fill=white, inner sep=1.5pt, font=\footnotesize] at (3.35,0.98) {$30^\circ$};
 
   % Velocity v
-  \draw[thick, ->] (3.25,1.4) -- (4.3,1.4) node[above=2pt, pos=0.6] {$\bm{v}$};
+  \draw[thick, ->] (3.25,1.4) -- (4.3,1.4) node[above=2pt, pos=0.6, fill=white, inner sep=1pt] {$\bm{v}$};
 \end{tikzpicture}

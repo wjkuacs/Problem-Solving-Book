@@ -1,9 +1,0 @@
-\begin{tikzpicture}[>=Stealth, scale=0.9]
-  % Toroid filled with magnetic medium
-  \draw[thick, fill=gray!18] (0,0) ellipse (1.8cm and 1.1cm);
-  \draw[thick, fill=white] (0,0) ellipse (1.0cm and 0.55cm);
-  \foreach \ang in {0, 15, ..., 345} {
-    \draw[thin] (\ang:1.0cm and 0.55cm) -- (\ang+8:1.8cm and 1.1cm);
-  }
-  \draw[->] (0,0) -- (1.4,0) node[midway, above, font=\small] {$R$};
-\end{tikzpicture}
