@@ -1,0 +1,14 @@
+% 原书图10.2，反射点法线与入射方向夹角alpha；theta为散射角。
+\begin{tikzpicture}[>=Latex,scale=.8,font=\small]
+\coordinate (O) at (0,0);\coordinate (P) at (140:1.35);
+\draw (O) circle (1.35);\fill (O) circle(1pt) node[below] {$O$};
+\draw[->] (-4,0)--(1.9,0) node[right] {$z$};
+\draw[->] (-4,.868)--(-2,.868);\draw (-2,.868)--(P);
+\draw[->,thick] (P)--++(100:2.1);
+\draw[dashed] (P)--++(0:1.25);\draw[dashed] (O)--(P)--++(140:.8);
+\node at (-.45,.55) {$R$};
+\draw[<->] (-3.75,0)--(-3.75,.868) node[midway,left] {$b$};
+\draw (140:.55) arc(140:180:.55) node[midway,left] {$\alpha$};
+\draw ($(P)+(0:.55)$) arc(0:100:.55) node[midway,above right] {$\theta$};
+\node[below] at (-1,-1.55) {图 10.2};
+\end{tikzpicture}

@@ -1,0 +1,10 @@
+\begin{tikzpicture}[x=1cm,y=1cm]
+\draw(0,0)rectangle(7,4.6);
+\foreach \yy/\lab in {0/{10^{-8}},.92/{10^{-4}},1.84/{1},2.76/{10^4},3.68/{10^8},4.6/{10^{12}}}{\draw[gray!45](0,\yy)--(7,\yy);\node[left]at(0,\yy){$\lab$};}
+\foreach \xx/\lab in {0/4,3.07/5,5.3/6,7/7}{\draw(\xx,0)--(\xx,-.08)node[below]{$\lab$};}
+\node[below]at(3.5,-.35){$E/\mathrm{MeV}$};\node[rotate=90,anchor=center]at(-.9,2.3){$\tau_{1/2}/\mbox{年}$};
+\draw(.7,4.38)--(7,.35);\draw(.2,4.4)--(7,.05);
+\foreach \xx/\yy/\lab in {1.02/4.16/{\mathrm U^{238}},2.06/3.56/{236},2.77/3.12/{234},4.15/2.32/{232},5.39/1.58/{230},6.8/.77/{228}}{\draw[fill=white](\xx,\yy)circle(2pt);\node[above right,font=\scriptsize]at(\xx,\yy){$\lab$};}
+\foreach \xx/\yy/\lab in {.37/4.28/{\mathrm{Th}^{232}},2.61/3.02/{230},4.39/1.89/{228},6.17/.85/{226}}{\draw[fill=white](\xx,\yy)circle(2pt);\node[below left,font=\scriptsize]at(\xx,\yy){$\lab$};}
+\node[below,font=\scriptsize]at(3.5,-.85){原图9.6重绘：横向位置按 $1/\sqrt E$ 排列；点位为读图值。};
+\end{tikzpicture}

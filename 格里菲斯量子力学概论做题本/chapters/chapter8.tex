@@ -1,0 +1,223 @@
+\bookchapter{8}{变分原理}
+\begin{problem}{例题 8.1}{}
+求解一维谐振子的基态能量：
+\[\hat H=-\frac{\hbar^2}{2m}\frac{\dd^2}{\dd x^2}+\frac12m\omega^2x^2.\]
+\end{problem}
+\begin{problem}{例题 8.2}{}
+求解处于 $\delta$ 函数势的粒子基态能量：
+\[H=-\frac{\hbar^2}{2m}\frac{\dd^2}{\dd x^2}-\alpha\delta(x).\]
+\end{problem}
+\begin{problem}{例题 8.3}{}
+取三角形函数为尝试波函数（见图8.1），求一维无限方势阱基态能量的上限。
+\[\psi(x)=\begin{cases}Ax,&0\le x\le a/2,\\A(a-x),&a/2\le x\le a,\\0,&\mbox{其他地方},\end{cases}\]
+其中 $A$ 由归一化确定。
+\begin{center}\input{figures/chapter8/fig_ex_8_3.tex}\end{center}
+\end{problem}
+\begin{problem}{习题 8.1}{$\ast$}
+利用高斯尝试波函数（式（8.2））求出下列情况下所能得到的基态能量的最低上限：（a）线性势能：$V(x)=\alpha|x|$；（b）四次方势能：$V(x)=\alpha x^4$。
+\end{problem}
+\begin{problem}{习题 8.2}{$\ast\ast$}
+取如下形式的尝试波函数：$\psi(x)=A/(x^2+b^2)$，求一维谐振子的 $E_{\rm gs}$ 的最佳上限，其中 $A$ 由归一化确定，$b$ 为可调参数。
+\end{problem}
+\begin{problem}{习题 8.3}{}
+取三角形函数为尝试波函数（式（8.10），中心在原点），$a$ 为可调参数，求 $\delta$ 函数势 $V(x)=-\alpha\delta(x)$ 的最佳上限 $E_{\rm gs}$。
+\end{problem}
+\begin{problem}{习题 8.4}{}
+\begin{enumerate}
+\item 证明变分原理有如下推论：如果 $\langle\psi|\psi_{\rm gs}\rangle=0$，则 $\langle H\rangle\ge E_{\rm fe}$，其中 $E_{\rm fe}$ 是第一激发态的能量。评注：如果可以找到一个尝试波函数和严格的基态正交的话，我们就能得到第一激发态的能量上限。一般来说，很难保证 $\psi$ 与 $\psi_{\rm gs}$ 是正交的，因为（很定地）我们并不知道后者。然而，如果势能 $V(x)$ 是 $x$ 的偶函数，则基态也同样是偶函数。因此任意奇的尝试波函数都将自动满足推论的条件。
+\item 使用下面函数为尝试波函数：$\psi(x)=Ax\mathrm e^{-bx^2}$，求一维谐振子第一激发态能量最佳上限。
+\end{enumerate}
+\end{problem}
+\begin{problem}{习题 8.5}{}
+使用你自己设计的尝试波函数，求“弹跳球”势能的基态能量上限（式（2.185）），并将其与精确结果做比较（习题2.59）：
+\[E_{\rm gs}=2.33811\left(\frac{mg^2\hbar^2}{2}\right)^{1/3}.\]
+\end{problem}
+\begin{problem}{习题 8.6}{}
+\begin{enumerate}
+\item 利用变分原理证明一阶非简并微扰理论总是高估（或者说至少从未低估过）基态能量。
+\item 根据（a），你会期望基态的二级修正总是负的。通过验证式（7.15），确认情况确实如此。
+\end{enumerate}
+\end{problem}
+\begin{problem}{习题 8.7}{}
+氦原子的基态能量取为 $E_{\rm gs}=-79.0\,\mathrm{eV}$，计算电离能（移走一个电子所需要的能量）。提示：先计算只有一个电子绕原子核 $\mathrm{He}^+$ 运动的氦离子的基态能量，然后两个能量相减。
+\end{problem}
+\begin{problem}{习题 8.8}{$\ast$}
+将本节的方法应用于 $\mathrm H^-$ 和 $\mathrm{Li}^+$ 离子（与氦原子类似，它们都包含两个电子，但核电荷分别是 $Z=1$ 和 $Z=3$），求有效（部分屏蔽）核电荷，并确定每种情况下的 $E_{\rm gs}$ 最佳上限。
+注释：在 $\mathrm H^-$ 的情况中，你会发现 $\langle H\rangle>-13.6\,\mathrm{eV}$，这表明根本不存在束缚态。因为从能量上看，这利于一个电子脱离原子核的束缚，留下中性的氢原子。这并不令人惊讶，因为电子受 $\mathrm H^-$ 原子核的吸引要比在氦核中小得多，而且电子排斥倾向于使原子分裂。然而，事实证明这是不正确的。用更复杂的尝试波函数（见习题8.25）可以证明 $E_{\rm gs}<-13.6\,\mathrm{eV}$，因此确实存在束缚态。不过，它勉强有一个束缚态，也没有束缚的激发态，$\mathrm H^-$ 没有离散的光谱（所有的跃迁都是从连续谱到连续谱）。因此，尽管它在太阳表面大量存在，但在实验室很难对它进行研究。
+\end{problem}
+\begin{problem}{习题 8.9}{$\ast$}
+计算 $D$ 和 $X$（式（8.46）和式（8.47））。用式（8.48）和式（8.49）验证你的结果。
+\end{problem}
+\begin{problem}{习题 8.10}{$\ast\ast$}
+假设在尝试波函数（式（8.38））中使用负号：
+\[\psi=A[\psi_0(\vec r)-\psi_0(\vec r\,')].\]
+对于这种情况，不需做任何新的积分，（类比式（8.52））求解 $F(x)$ 并作图，证明没有明显的结合态。（由于变分原理只给出了一个上限，这并不能证明这种状态下键不能发生，但看起来它肯定不太有希望。）
+\end{problem}
+\begin{problem}{习题 8.11}{$\ast\ast\ast$}
+由 $F(x)$ 在平衡点处的二阶导数可估算氢分子离子中两个质子振动的固有频率 $\omega$（见2.3节）。如果这个谐振子的基态能量 $\hbar\omega/2$ 超过系统的束缚能，它将会分离。证明实际上振子能量足够小，不会发生这种情况，并估计有多少个束缚振动能级。注意：你不可能得到最小值的位置，更不用说二阶导数的数值。在计算机上做数值运算。
+\end{problem}
+\begin{problem}{习题 8.12}{}
+证明反对称态（式（8.56））可以用第8.3节的分子轨道来表示，具体来说，其中一个电子置于成键轨道（式（8.38））和另一个电子置于反键轨道（式（8.53））。
+\end{problem}
+\begin{problem}{习题 8.13}{}
+验证电子–质子势能的式（8.63）。
+\end{problem}
+\begin{problem}{习题 8.14}{$\ast\ast\ast$}
+\small
+在式（8.65）和式（8.66）中，定义了两体积分 $D_2$ 和 $X_2$。为了计算 $D_2$，我们可以写成
+\[D_2=\int|\psi_0(\vec r_2\,')|^2\Phi(\vec r_2)\,\dd^3\vec r_2
+=\iiint\frac{\mathrm e^{-2\sqrt{R^2+r_2^2-2Rr_2\cos\theta_2}/a}}{\pi a^3}\Phi(\vec r_2)r_2^2\,\dd r_2\sin\theta_2\,\dd\theta_2\,\dd\phi_2,\]
+其中 $\theta_2$ 是 $\vec R$ 和 $\vec r_2$ 之间的夹角（见图8.8）。且
+\[\Phi(\vec r_2)=\int|\psi_0(\vec r_1)|^2\frac a{|\vec r_1-\vec r_2|}\,\dd^3\vec r_1.\]
+\begin{enumerate}
+\item 首先考虑 $\vec r_1$ 上的积分，取 $z$ 轴沿 $\vec r_2$ 方向（对于第一个积分而言，$\vec r_2$ 是一个常矢量）以便
+\[\Phi(\vec r_2)=\frac1{\pi a^3}\iiint\frac{a\mathrm e^{-2r_1/a}}{\sqrt{r_1^2+r_2^2-2r_1r_2\cos\theta_1}}r_1^2\,\dd r_1\sin\theta_1\,\dd\theta_1\,\dd\phi_1.\]
+先对角度积分，然后证明 $\Phi(\vec r_2)=a/r_2-(1+a/r_2)\mathrm e^{-2r_2/a}$。
+\item 将（a）中的结果代入 $D_2$ 的关系式中，并证明
+\[D_2=\frac aR-\mathrm e^{-2R/a}\left[\frac16\left(\frac Ra\right)^2+\frac34\frac Ra+\frac{11}8+\frac aR\right].\]
+同样先对角度积分。
+\end{enumerate}
+\begin{center}\input{figures/chapter8/fig_8_14.tex}\end{center}
+\end{problem}
+\begin{problem}{习题 8.15}{数值实验}
+给出 $\mathrm H_2$ 的单态和三重态的动能随 $R/a$ 的变化曲线。对电子–质子势能和电子–电子势能也做同样的事情。你会发现，对于所有的 $R$ 值，三重态的势能都比单态低。然而，由于单态的动能要小很多，所以它的总能量要低。注释：在没有消耗大的动能来调整自旋的情况下，例如原子中部分填充轨道中的两个电子，三重态的能量可能会更低。这就是洪德第一定则背后的物理原理。
+\end{problem}
+
+\begin{problem}{习题 8.16}{}
+\begin{enumerate}
+\item 使用函数 $\psi(x)=Ax(a-x)$（在 $0<x<a$ 范围内，其他地方为0）求无限深方势阱中基态束缚能级上限。
+\item 对于某实数 $p$，推广到 $\psi(x)=A[x(a-x)]^p$ 形式的函数，$p$ 的优化值是多少，基态能量的最佳上限是多少？并和精确值做比较。
+\end{enumerate}
+\end{problem}
+\begin{problem}{习题 8.17}{}
+\begin{enumerate}
+\item 利用下面形式的尝试波函数：
+\[\psi(x)=\begin{cases}A\cos(\pi x/a),&-a/2<x<a/2,\\0,&\mbox{其他地方},\end{cases}\]
+求一维谐振子的基态束缚能。$a$ 的“最优”值是多少？将 $\langle H\rangle_{\min}$ 与精确值做比较。注意：该尝试波函数在 $\pm a/2$ 处有一个“扭折”（不连续导数）；你是否需要像我在例题8.3中所做的那样考虑这一点吗？
+\item 在区间 $(-a,a)$ 中，取 $\psi(x)=B\sin(\pi x/a)$，求第一激发态束缚能级上限，并与精确值做比较。
+\end{enumerate}
+\end{problem}
+\begin{problem}{习题 8.18}{}
+\begin{enumerate}
+\item 推广习题8.2，对任意 $n$ 值使用如下尝试波函数：$\psi(x)=A/(x^2+b^2)^n$。
+\item 利用尝试波函数 $\psi(x)=Bx/(x^2+b^2)^n$，求简谐振子第一激发态能量最小上限。
+\item 注意到当 $n\to\infty$ 时，上限值趋于能量精确值。回答原因。提示：对 $n=2,n=3,n=4$ 的尝试波函数分别作图，并将它们与真实波函数（式（2.60）和式（2.63））做比较。要进行分析，从下面的等式开始：
+\[\mathrm e^z=\lim_{n\to\infty}\left(1+\frac zn\right)^n.\]
+\end{enumerate}
+\end{problem}
+\begin{problem}{习题 8.19}{}
+利用下面高斯型尝试波函数：$\psi(r)=A\mathrm e^{-br^2}$，求解氢原子基态能量的最低上限。其中 $A$ 由归一化确定，$b$ 是可调参数。
+\end{problem}
+\begin{problem}{习题 8.20}{}
+求解氢原子第一激发态能量的上限。$l=1$ 的尝试波函数将自动与基态波函数正交（见脚注6）；对于 $\psi$ 的径向部分，可以使用与习题8.19相同的函数。
+\end{problem}
+\begin{problem}{习题 8.21}{$\ast\ast$}
+若光子质量不等于零（$m_\gamma\ne0$），则库仑势可由汤川势（Yukawa potential）代替，
+\[V(r)=-\frac{e^2}{4\pi\epsilon_0}\frac{\mathrm e^{-\mu r}}r,\]
+其中 $\mu=m_\gamma c/\hbar$。利用你选择的尝试波函数，估算在这种作用势下的“氢”原子结合能。假设 $\mu a\ll1$，给出你的结果，精确至 $(\mu a)^2$ 数量级。
+\end{problem}
+\begin{problem}{习题 8.22}{}
+假设给定一个二能级量子系统，其哈密顿量 $H^0$（不含时）仅有两个本征态 $\psi_a$（具有能量 $E_a$）和 $\psi_b$（具有能量 $E_b$）。它们是正交归一化的和非简并的（假设 $E_a$ 是两个能量中较小的一个）。现引入微扰 $H'$，它有以下矩阵元：
+\[\langle\psi_a|H'|\psi_a\rangle=\langle\psi_b|H'|\psi_b\rangle=0,\qquad
+\langle\psi_a|H'|\psi_b\rangle=\langle\psi_b|H'|\psi_a\rangle=h,\]
+其中 $h$ 是某一给定常量。
+\begin{enumerate}
+\item 求微扰哈密顿量的严格本征值。
+\item 用二阶微扰理论估算微扰系统的能量。
+\item 用变分原理估算微扰系统的基态能量，尝试波函数的形式为
+\[\psi=(\cos\phi)\psi_a+(\sin\phi)\psi_b,\]
+其中 $\phi$ 为可调参数。注意：把它写成线性组合的形式是保证 $\psi$ 归一化的一种简便方法。
+\item 比较（a）、（b）和（c）各部分的答案。在这种情况下，为什么变分原理的结果会如此准确？
+\end{enumerate}
+\end{problem}
+\begin{problem}{习题 8.23}{}
+作为在习题8.22中所发展方法的一个典型例子，考虑处在均匀磁场 $\vec B=B_z\vec k$ 中的电子，其哈密顿量是（式（4.158））
+\[H^0=\frac{eB_z}{m}S_z.\]
+在式（4.161）中给出了本征旋量 $\chi_+$ 和 $\chi_-$ 以及相应的能量 $E_a$ 和 $E_b$。现引入一沿 $x$ 方向的均匀磁场作为微扰，其形式为 $H'=eB_xS_x/m$。
+\begin{enumerate}
+\item 求 $H'$ 的矩阵元，并证明它和式（8.74）有相同的结构形式。$h$ 表示什么？
+\item 利用习题8.22（b）的结果，用二阶微扰论求解新的基态能量。
+\item 利用习题8.22（c）的结果，用变分原理求解基态能量上限。
+\end{enumerate}
+\end{problem}
+\begin{problem}{习题 8.24}{$\ast\ast\ast$}
+尽管氦原子本身的薛定谔方程无法精确求解，但存在可以精确求解的“类氦”体系。简单的例子就是“橡皮筋氦”，其中由弹性力取代库仑力：
+\[\hat H=-\frac{\hbar^2}{2m}(\nabla_1^2+\nabla_2^2)+\frac12m\omega^2(r_1^2+r_2^2)-\frac\lambda4m\omega^2|\vec r_1-\vec r_2|^2.\]
+\begin{enumerate}
+\item 将可变量 $\vec r_1,\vec r_2$ 做如下代换：$\vec u=(\vec r_1+\vec r_2)/\sqrt2$，$\vec v=(\vec r_1-\vec r_2)/\sqrt2$，则系统哈密顿量变换成2个独立的三维谐振子：
+\[\hat H=\left[-\frac{\hbar^2}{2m}\nabla_u^2+\frac12m\omega^2u^2\right]+\left[-\frac{\hbar^2}{2m}\nabla_v^2+\frac12(1-\lambda)m\omega^2v^2\right].\]
+\item 系统基态能量的精确值是多少？
+\item 如果我们不知道精确解，可能倾向于将第8.2节的方法应用于哈密顿量的原始形式（式（8.78））。请照此做一下（但是不考虑屏蔽），你的结果与精确答案相比如何？
+\end{enumerate}
+\end{problem}
+\begin{problem}{习题 8.25}{$\ast\ast\ast$}
+在习题8.8中，我们发现对处理氦原子很有效的屏蔽尝试波函数（式（8.28））不足以确定负氢离子束缚态的存在。钱德拉塞卡使用了如下形式的尝试波函数：
+\[\psi(\vec r_1,\vec r_2)=A[\psi_1(r_1)\psi_2(r_2)+\psi_2(r_1)\psi_1(r_2)],\]
+其中
+\[\psi_1(r)=\sqrt{\frac{Z_1^3}{\pi a^3}}\mathrm e^{-Z_1r/a},\qquad
+\psi_2(r)=\sqrt{\frac{Z_2^3}{\pi a^3}}\mathrm e^{-Z_2r/a}.\]
+实际上，它允许了两个不同的屏蔽因子，这表明一个电子相对靠近原子核，另一个离原子核更远。（由于电子是全同粒子，空间波函数满足交换对称，与计算无关的自旋态明显是反对称的。）证明，通过巧妙地选择可调参数 $Z_1$ 和 $Z_2$，可以得到 $\langle H\rangle$ 小于 $-13.6\,\mathrm{eV}$。
+\end{problem}
+\begin{problem}{习题 8.26}{}
+核聚变的基本问题是使两个粒子靠得足够近（比如说两个氘核），以使得（短程的）核力的吸引力能够克服库仑斥力。“推土机”的方法是将粒子加热到极高的温度，让粒子随机碰撞将它们聚集在一起。一个更新的方案是 $\mu$ 子催化，在这个方案中，我们构造一个“氢分子离子”，用氘代替质子，用 $\mu$ 子代替电子，预测这种结构中氘核之间的平衡位置间距，并解释为什么 $\mu$ 子在这方面优于电子。
+\end{problem}
+\begin{problem}{习题 8.27}{$\ast\ast\ast$}
+\small
+量子点。如下图所示，粒子约束在二维十字架形区域中运动。十字架的“手臂”延伸至无穷远。十字架区域内的电势为零，外部阴影区的电势为无穷大。令人惊奇的是，这种结构允许正能量束缚态存在。
+\begin{enumerate}
+\item 证明能传播至无穷远处的最小能量为 $E_{\mbox{\songti 阈值}}=\pi^2\hbar^2/(8ma^2)$。任何低于该能量值的解都是束缚态。
+提示：沿着一个臂（例如 $x\gg a$），用分离变量法求解薛定谔方程。如果波函数可以传播至无穷远，依赖 $x$ 的部分必须是以 $\exp(\mathrm i k_xx)$ 的形式出现，其中 $k_x>0$。
+\item 用变分原理证明基态能量小于 $E_{\mbox{\songti 阈值}}$。采用下面尝试波函数（由Jim MaTavish建议）：
+\[\psi(x,y)=A\begin{cases}
+[\cos(\pi x/2a)+\cos(\pi y/2a)]\mathrm e^{-\alpha},&|x|\le a\ \mbox{且}\ |y|\le a,\\
+\cos(\pi x/2a)\mathrm e^{-\alpha|y|/a},&|x|\le a\ \mbox{且}\ |y|>a,\\
+\cos(\pi y/2a)\mathrm e^{-\alpha|x|/a},&|x|>a\ \mbox{且}\ |y|\le a,\\
+0,&\mbox{其他地方}.
+\end{cases}\]
+归一化求 $A$ 并计算 $H$ 的期望值。现在通过 $\alpha$ 求能量最小值，并证明它小于 $E_{\mbox{\songti 阈值}}$。
+提示：充分利用问题的对称性——你只需要对 $1/8$ 的区域积分就可以了，因为其他7个区域的积分是相同的。然而，请注意！尽管尝试波函数是连续的，但其导数却不连续——在连接处有“屋顶线”，你需要利用例题8.3中的技巧。
+\end{enumerate}
+\begin{center}\input{figures/chapter8/fig_8_27.tex}\end{center}
+\end{problem}
+\begin{problem}{习题 8.28}{}
+\small
+在汤川的原始理论（1934）中，质子和中子之间的“强”作用力是通过 $\pi$ 介子交换传递的，这个理论目前在核物理中依然是一个有用的近似。势能是
+\[V(r)=-r_0V_0\frac{\mathrm e^{-r/r_0}}r,\]
+其中 $r$ 是核子之间的距离，$r_0$ 的范围与介子的质量有关：$r_0=\hbar/(m_\pi c)$。问题：这个理论能解释氘核（质子和中子的束缚态）的存在吗？
+质子/中子系统的薛定谔方程为（见习题5.1）：
+\[-\frac{\hbar^2}{2\mu}\nabla^2\psi(\vec r)+V(r)\psi(\vec r)=E\psi(\vec r),\]
+其中 $\mu$ 是约化质量（质子和中子的质量几乎相同，所以它们都为 $m$），$\vec r$ 是中子相对于质子的位置：$\vec r=\vec r_n-\vec r_p$。任务是利用如下形式的变分尝试波函数：
+\[\psi_\beta(r)=A\mathrm e^{-\beta r/r_0},\]
+证明存在一个具有负能量（束缚态）的解。
+\begin{enumerate}
+\item 通过归一化 $\psi_\beta(r)$，确定 $A$ 值。
+\item 求出 $\psi_\beta(r)$ 状态下哈密顿量 $\hat H=-\hbar^2\nabla^2/(2\mu)+V$ 的期望值。
+\item 通过设 $\dd E(\beta)/\dd\beta=0$，优化尝试波函数。这告诉你 $\beta$ 是 $\gamma$ 的函数（因此是 $V_0$ 的函数，其他的都是常数），但是让我们用它来消除 $\gamma$，取而代之的是 $\beta$：
+\[E_{\min}=\frac{\hbar^2}{2\mu r_0^2}\frac{\beta^2(1-2\beta)}{3+2\beta},\qquad \gamma=\frac{2\mu r_0^2}{\hbar^2}V_0.\]
+\item 设 $\hbar^2/(2\mu r_0^2)=1$，在 $0\le\beta\le1$ 范围内绘出 $E_{\min}$ 作为 $\beta$ 的函数图像。关于氘核的结合，这说明了什么？确定存在一个束缚态的 $V_0$ 最小值是多少？（你可以查需要的质量。）实验值为52MeV。
+\end{enumerate}
+\end{problem}
+\begin{problem}{习题 8.29}{}
+束缚态的存在。（一维）势阱 $V(x)$ 为一个非正的函数（对所有的 $x$，$V(x)\le0$），且在无穷远处趋于零（当在 $x\to\pm\infty$ 时，$V(x)\to0$）。
+\begin{enumerate}
+\item 证明下列定理：如果势阱 $V_1(x)$ 至少存在一个束缚态，那么任何更深/更宽的势阱（对所有的 $x$，$V_2(x)\le V_1(x)$ 成立）也至少存在一个束缚态。提示：用 $V_1$ 的基态 $\psi_1(x)$ 作变分测试函数。
+\item 证明如下推论：任何一个一维势阱都存在一个束缚态。提示：对 $V_1$ 使用有限深方势阱（第2.6节）。
+\item 这个定理能推广到二维和三维吗？推论又是如何？提示：你可能需要复习一下习题4.11和4.51。
+\end{enumerate}
+为排除不重要的情况，我们还假设它具有非零区域。注意，就这个问题而言，无限深方势阱和谐振子都不是“势阱”，尽管它们都有束缚态。
+\end{problem}
+\begin{problem}{习题 8.30}{$\ast\ast$；数值实验}
+\small
+把能量作为变分参量的函数，进行变分计算需要求出能量最小值。总的来说，这是一个非常困难的问题。然而，如果我们合理地选择尝试波函数的形式，可以发展出一种有效的算法。特别是，假设我们使用函数 $\phi_n(x)$ 的线性组合：
+\[\psi(x)=\sum_{n=1}^{N}c_n\phi_n(x),\]
+其中 $c_n$ 是变分参数。如果全部 $\phi_n$ 是一个正交归一集（$\langle\phi_n|\phi_m\rangle=\delta_{nm}$），但 $\psi(x)$ 不一定是归一化的，则
+\[\epsilon=\frac{\langle\psi|H|\psi\rangle}{\langle\psi|\psi\rangle}=\frac{\sum_{m,n}c_m^*H_{mn}c_n}{\sum_n|c_n|^2},\qquad H_{mn}=\langle\phi_m|H|\phi_n\rangle.\]
+对 $c_j^*$ 求导数（并将结果设为0）得出 $\sum_nH_{jn}c_n=\epsilon c_j$，可以看作第 $j$ 行的本征值问题：$H\vec c=\epsilon\vec c$。矩阵 $H$ 的最小特征值给出了基态能量的上限，相应的本征矢决定了其具有式（8.88）形式的最佳变分波函数。
+\begin{enumerate}
+\item 验证式（8.90）。
+\item 将式（8.89）对 $c_j$ 求导数，证明你得到了一个和式（8.90）冗余的结果。
+\item 考虑粒子在宽度为 $a$、底部为斜边的无限深方势阱中：
+\[V(x)=\begin{cases}\infty,&x<0,\\V_0x/a,&0\le x\le a,\\\infty,&x>a.\end{cases}\]
+使用无限深方势阱中前10个定态波函数的线性组合作为基函数，$\phi_n=\sqrt{2/a}\sin(n\pi x/a)$。取 $V_0=100\hbar^2/(ma^2)$ 的情况下，确定基态能量的上限。绘制优化后的变分波函数图。
+\end{enumerate}
+\end{problem}

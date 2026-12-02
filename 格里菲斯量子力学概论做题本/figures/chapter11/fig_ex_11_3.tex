@@ -1,0 +1,8 @@
+\begin{tikzpicture}[>=Latex,x=1.2cm,y=1cm]
+\draw[->] (-.2,0)--(3.2,0) node[right]{$x$};
+\draw[->] (0,-.1)--(0,1.9) node[above]{$\psi^i(x)$};
+\draw[thick] (0,0)--(0,1.55) (1.5,0)--(1.5,1.55);
+\draw[thick,domain=0:1.5,samples=60] plot(\x,{1.2*sin(120*\x)});
+\node[below left] at (0,0){$0$};\node[below] at (1.5,0){$a$};\node[below] at (3,0){$2a$};
+\draw[->,dashed] (1.55,1.4)--(2.95,1.4);
+\end{tikzpicture}

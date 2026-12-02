@@ -1,0 +1,8 @@
+\begin{tikzpicture}[>=Latex,x=1cm,y=1cm]
+\foreach \x/\idx in {0/1,4/2}{
+\fill(\x,0)circle(1.5pt)node[above]{$+e$};
+\draw[decorate,decoration={coil,segment length=3mm,amplitude=2mm}](\x+.1,0)--(\x+1.45,0);
+\fill(\x+1.55,0)circle(1.5pt)node[above]{$-e$};
+\draw[->](\x,-.35)--(\x+1.55,-.35)node[midway,below]{$x_{\idx}$};}
+\draw[<->](0,-1)--(4,-1)node[midway,below]{$R$};
+\end{tikzpicture}

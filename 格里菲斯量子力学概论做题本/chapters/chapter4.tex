@@ -1,0 +1,651 @@
+\bookchapter{4}{三维空间中的量子力学}
+
+\begin{problem}{例题 4.1}{}
+对于无限深球势阱，
+\[V(r)=\begin{cases}0,&r\leq a,\\\infty,&r>a,\end{cases}\]
+求其波函数和能量允许值。
+\end{problem}
+
+\begin{problem}{例题 4.2}{}
+自旋为 $1/2$ 的粒子位于状态
+\[\chi=\frac1{\sqrt6}\begin{pmatrix}1+i\\2\end{pmatrix}.\]
+对 $S_z$ 和 $S_x$ 进行测量，得到 $+\hbar/2$ 和 $-\hbar/2$ 的几率是多少？
+\end{problem}
+
+\begin{problem}{例题 4.3}{}
+拉莫尔进动。假定自旋为 $1/2$ 的粒子静止在一均匀磁场中，磁场方向指向 $z$ 方向：$\vec B=B_0\vec k$。
+初态为 $\chi(0)=\begin{pmatrix}a\\b\end{pmatrix}$，$|a|^2+|b|^2=1$。基本上来说不失一般性，取 $a=\cos(\alpha/2)$、$b=\sin(\alpha/2)$，其中 $\alpha$ 是一个固定的角度。计算 $\vec S$ 期望值随时间的变化关系。
+\end{problem}
+
+\begin{problem}{例题 4.4}{}
+理论分析施特恩-格拉赫实验。在非均匀场中，除力矩外，还有另外一个力作用在磁偶极子上：
+\[\vec F=\nabla(\vec\mu\cdot\vec B).\]
+该力可以将具有特定自旋取向的粒子分离开来。想象沿着 $y$ 方向运动的一束重的中性原子，穿过一不均匀的静态磁场区域（见图 4.15）——比如说
+\[\vec B(x,y,z)=-\alpha x\vec i+(B_0+\alpha z)\vec k,\]
+式中，$B_0$ 代表一均匀的强磁场，而 $\alpha$ 描述磁场相对 $B_0$ 的一个小的偏离。（实际上，我们仅需要该场的 $z$ 分量，但遗憾的是这不可能，这样将违反电磁定律 $\nabla\cdot\vec B=0$；不管你喜欢与否，都有 $x$ 分量存在。）
+\begin{center}\input{figures/chapter4/fig_ex_4_4.tex}\end{center}
+\end{problem}
+
+\begin{problem}{例题 4.5}{}
+考虑自旋为 $1/2$ 的两个粒子——例如，处于氢原子基态的电子和质子。每个粒子状态均可自旋向上或自旋向下，所以共有四种可能性：
+\[\ket{\uparrow\uparrow}=\ket{\tfrac12\ \tfrac12\ \tfrac12\ \tfrac12},\qquad
+\ket{\uparrow\downarrow}=\ket{\tfrac12\ \tfrac12\ \tfrac12\ {-\tfrac12}},\]
+\[\ket{\downarrow\uparrow}=\ket{\tfrac12\ \tfrac12\ {-\tfrac12}\ \tfrac12},\qquad
+\ket{\downarrow\downarrow}=\ket{\tfrac12\ \tfrac12\ {-\tfrac12}\ {-\tfrac12}}.\]
+这乍看起来有点不对：$m$ 应该从 $-s$ 到 $+s$ 以整数变化，所以有 $s=1$，但是这里出现一个“额外的” $m=0$ 的状态。
+\end{problem}
+
+\begin{problem}{例题 4.6}{}
+假设一粒子约束在半径为 $b$ 的圆周上移动（如果你喜欢，可以是套在金属圆环上的珠子）。沿着轴线方向放置一半径为 $a<b$ 的螺线管，通以稳定的电流 $I$（见图 4.16）。如果螺线管足够长，则内部磁场是均匀的，外部磁场为零。但螺线管外的矢势不是零；事实上（采用方便的规范条件 $\nabla\cdot\vec A=0$），
+\[\vec A=\frac\Phi{2\pi r}\hat{\vec\phi}\quad(r>a),\]
+式中，$\Phi=\pi a^2B$ 是通过螺线管中的磁通量。同时，螺线管本身不带电，所以标势 $\varphi$ 为零。
+\begin{center}\input{figures/chapter4/fig_ex_4_6.tex}\end{center}
+\end{problem}
+
+
+\begin{problem}{习题 4.1}{$\ast$}
+\begin{enumerate}
+\item 求出算符 $\vec r$ 和 $\vec p$ 的各分量之间的正则对易关系：$[x,y]$、$[x,p_y]$、$[x,p_x]$、$[p_y,p_z]$ 等。
+\item 证明在三维情况下的埃伦费斯特定理：
+\[\frac{\dd}{\dd t}\avg{\vec r}=\frac1m\avg{\vec p},\qquad \frac{\dd}{\dd t}\avg{\vec p}=\avg{-\nabla V}.\]
+当然，上面的每个式子都代表三个方程——每个分量一个。提示：首先验证“广义的”埃伦费斯特定理在三维情况下成立，即式（3.73）。
+\item 阐述三维情况下的海森伯不确定原理。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4.2}{$\ast$}
+在直角坐标系中，利用分离变量法求解三维无限深方势阱（箱子里的一个粒子）：
+\[V(x,y,z)=\begin{cases}0,&0<x,y,z<a,\\\infty,&\mbox{\songti 其他地方。}\end{cases}\]
+\begin{enumerate}
+\item 求出定态波函数及相应的能级。
+\item 按能量增加的顺序标记不同的能量 $E_1,E_2,E_3,\ldots$。求出 $E_1$、$E_2$、$E_3$、$E_4$、$E_5$ 和 $E_6$。确定它们的简并度（即具有相同能量状态的数目）。注释：在一维情况下简并不会发生（参见习题 2.44），但在三维情况下，简并是常见的。
+\item $E_{14}$ 的简并度是多少，为什么这个情况很有趣？
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4.3}{}
+\begin{enumerate}
+\item 假设波函数 $\psi(r,\theta,\phi)=A\mathrm e^{-r/a}$，$A$ 和 $a$ 都为常数。求能量 $E$ 和势场 $V(r)$，当 $r\to\infty$ 时，$V(r)\to0$。
+\item 取 $V(0)=0$，对波函数 $\psi(r,\theta,\phi)=A\mathrm e^{-r^2/a^2}$，重复上述计算。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4.4}{$\ast$}
+利用式（4.27）、式（4.28）、式（4.32）来构建 $Y_0^0$ 和 $Y_2^1$，验证正交归一性。
+\end{problem}
+
+\begin{problem}{习题 4.5}{}
+证明：对 $\ell=m=0$，
+\[\Theta(\theta)=A\ln[\tan(\theta/2)]\]
+满足 $\theta$ 的方程（式（4.25））。这是不可接受的“第 2 个解”，请问错误出在哪里？
+\end{problem}
+
+\begin{problem}{习题 4.6}{}
+利用式（4.32）和脚注 5 证明：$Y_\ell^{-m}=(-1)^m(Y_\ell^m)^*$。
+\end{problem}
+
+\begin{problem}{习题 4.7}{$\ast$}
+利用式（4.32），求 $Y_1^1(\theta,\phi)$ 和 $Y_3^2(\theta,\phi)$。（可以从表 4.2 中得到 $P_3^2$，但是你必须从式（4.27）和式（4.28）中算出 $P_\ell^\ell$。）对于适当的 $\ell$ 和 $m$ 值，验证它们满足角方程（式（4.18））。
+\end{problem}
+
+\begin{problem}{习题 4.8}{$\ast\ast$}
+从罗德里格斯公式出发，推导勒让德多项式的正交归一化条件：
+\[\int_{-1}^1P_\ell(x)P_{\ell'}(x)\,\dd x=\frac{2}{2\ell+1}\delta_{\ell\ell'}.\]
+提示：利用分部积分。
+\end{problem}
+
+\begin{problem}{习题 4.9}{}
+\begin{enumerate}
+\item 根据定义（式（4.46）），构造出 $n_1(x)$ 和 $n_2(x)$。
+\item 当 $x\ll1$ 时，通过正弦和余弦的展开给出 $n_1(x)$ 和 $n_2(x)$ 的近似公式。验证它们在原点处趋于发散。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4.10}{}
+\begin{enumerate}
+\item 验证在 $V(r)=0$ 和 $\ell=1$ 的情况下，$Arj_1(kr)$ 满足径向方程。
+\item 当 $\ell=1$ 时，用图解法确定无限深球势阱所允许的能级。证明，对于较大的 $N$，有
+\[E_{N1}\approx\frac{\hbar^2\pi^2}{2ma^2}(N+1/2)^2.\]
+提示：首先证明 $j_1(x)=0\Rightarrow x=\tan x$。在同一张图中画出 $x$ 和 $\tan x$，找出其交点的位置。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4.11}{$\ast\ast$}
+质量为 $m$ 的粒子处在有限深球势阱中：
+\[V(r)=\begin{cases}-V_0,&r\leq a,\\0,&r>a.\end{cases}\]
+通过求解在 $\ell=0$ 条件下的径向方程给出基态能量。证明：当 $V_0a^2<\hbar^2\pi^2/8m$ 时不存在束缚态。
+\end{problem}
+
+\begin{problem}{习题 4.12}{$\ast$}
+利用递推公式（式（4.76）），求出径向波函数 $R_{30}$、$R_{31}$ 和 $R_{32}$。无须进行归一化。
+\end{problem}
+
+\begin{problem}{习题 4.13}{}
+\begin{enumerate}
+\item 把 $R_{20}$ 归一化（式（4.82）），并构造波函数 $\psi_{200}$。
+\item 把 $R_{21}$ 归一化（式（4.83）），并构造波函数 $\psi_{211}$、$\psi_{210}$、$\psi_{21,-1}$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4.14}{$\ast$}
+\begin{enumerate}
+\item 利用公式（4.88），求出前四个拉盖尔多项式。
+\item 对 $n=5$、$\ell=2$ 的情况，利用式（4.86）、式（4.87）和式（4.88），求出 $v(\rho)$。
+\item 对 $n=5$、$\ell=2$ 的情况，利用递推公式（式（4.76））重新求 $v(\rho)$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4.15}{}
+\begin{enumerate}
+\item 求基态氢原子中电子的 $\avg r$ 和 $\avg{r^2}$，将所得结果用玻尔半径表示。
+\item 求氢原子基态中电子的 $\avg x$ 和 $\avg{x^2}$。提示：这不需要重新做积分，注意 $r^2=x^2+y^2+z^2$，并利用基态的对称性。
+\item 对 $n=2$、$\ell=1$、$m=1$ 的状态，求 $\avg{x^2}$。提示：这个状态对 $x$、$y$、$z$ 轴不是对称的。利用 $x=r\sin\theta\cos\phi$ 计算。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4.16}{}
+基态氢原子 $r$ 的最概然值是多少？（答案不是零！）提示：首先你需要求出电子位于 $r$ 到 $r+\dd r$ 范围的几率大小。
+\end{problem}
+
+\begin{problem}{习题 4.17}{}
+对氢原子基态计算 $\avg{z\hat H z}$。提示：这可能需要两页纸和计算六个积分，或者只写四行且不用积分。这取决于你对计算细节的安排。快速求解可从
+\[[z,[H,z]]=2zHz-Hz^2-z^2H\]
+开始。我们的想法是对算符重新排序，使得 $\hat H$ 出现在左边或右边，因为我们知道（当然）$\hat H\psi_{100}$ 的结果。
+\end{problem}
+
+\begin{problem}{习题 4.18}{}
+氢原子初态为下列 $n=2$、$\ell=1$、$m=1$ 与 $n=2$、$\ell=1$、$m=-1$ 两个定态的线性组合：
+\[\Psi(\vec r,0)=\frac1{\sqrt2}(\psi_{211}+\psi_{21,-1}).\]
+\begin{enumerate}
+\item 构造 $\Psi(\vec r,t)$，并尽可能简化表示式。
+\item 求出势能的期望值 $\avg V$。（它是否依赖时间？）给出其表达式和具体数值，结果单位用电子伏特表示。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4.19}{$\ast$}
+类氢原子是一个电子围绕有 $Z$ 个质子的原子核运动。（$Z=1$ 是氢原子本身，$Z=2$ 是氦离子，$Z=3$ 是二价锂离子等。）求出类氢原子的玻尔能量 $E_n(Z)$、结合能 $E_1(Z)$、玻尔半径 $a(Z)$ 和里德伯常数 $R(Z)$。（结果用氢原子值相应倍数表示。）对 $Z=2$ 和 $Z=3$ 的情况，莱曼系分别处在哪个光谱区？提示：这里不需要太多计算——在势能中（式（4.52））做代换 $e^2\to Ze^2$，所以你所要做的就是在所有最终结果中进行相同的替换。
+\end{problem}
+
+\begin{problem}{习题 4.20}{}
+将地球—太阳引力系统类比为氢原子。
+\begin{enumerate}
+\item 势函数是什么（替换式（4.52））？（设地球质量为 $m$，太阳质量为 $M$。）
+\item 该体系的“玻尔半径” $a_g$ 是什么？给出其具体数值。
+\item 写出重力的“玻尔公式”，把 $E_n$ 等同于行星在半径为 $r_0$ 的圆轨道上的经典能量，证明 $n=\sqrt{r_0/a_g}$。并依此估算地球的量子数 $n$。
+\item 假设地球向下一个 $(n-1)$ 能级跃迁，将会释放多少能量（单位为焦耳）？辐射光子的波长（或者更可能是引力子的）为多少？（结果用光年表示——这个惊人的答案\emph{是}巧合吗？）
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4.21}{}
+升算符和降算符将 $m$ 的值改变一个单位：
+\[L_+f_\ell^m=(A_\ell^m)f_\ell^{m+1},\qquad L_-f_\ell^m=(B_\ell^m)f_\ell^{m-1},\]
+其中 $A_\ell^m$ 和 $B_\ell^m$ 为常数。问题：如果本征函数要归一化，它们是多少？提示：首先证明 $L_\mp$ 是 $L_\pm$ 的厄米共轭算符（因为 $L_x$ 和 $L_y$ 是可观测量，你可以假定它们是厄米算符——但如果你喜欢，就证明它）；再利用式（4.112）。注意：对梯子顶部和梯子底部会发生什么情况（即，把 $L_+$ 作用在 $f_\ell^\ell$ 上，或者把 $L_-$ 作用在 $f_\ell^{-\ell}$ 上）。
+\end{problem}
+
+\begin{problem}{习题 4.22}{$\ast$}
+\begin{enumerate}
+\item 由位置和动量的正则对易关系（式（4.10）），求下列对易关系：
+\[[L_z,x]=i\hbar y,\quad [L_z,y]=-i\hbar x,\quad [L_z,z]=0,\]
+\[[L_z,p_x]=i\hbar p_y,\quad [L_z,p_y]=-i\hbar p_x,\quad [L_z,p_z]=0.\]
+\item 利用这些结果直接从式（4.96）中得到 $[L_x,L_y]=i\hbar L_z$。
+\item 计算对易子 $[L_z,r^2]$ 和 $[L_z,p^2]$（这里 $r^2=x^2+y^2+z^2$，$p^2=p_x^2+p_y^2+p_z^2$）。
+\item 证明：假设在 $V$ 仅依赖 $r$ 的情况下，哈密顿量 $H=(p^2/2m)+V$ 与 $\vec L$ 的三个分量都对易。（这样，$H$、$L^2$、$L_z$ 是相互相容的可观测量。）
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4.23}{$\ast\ast$}
+\begin{enumerate}
+\item 证明：对于位势 $V(\vec r)$ 中的粒子，其轨道角动量 $\vec L$ 期望值的变化率等于力矩的期望值：
+\[\frac{\dd}{\dd t}\avg{\vec L}=\avg{\vec N},\qquad \vec N=\vec r\times(-\nabla V).\]
+（在转动情况下，它类似埃伦费斯特定理。）
+\item 证明对任意的球对称势都有 $\dd\avg{\vec L}/\dd t=0$。（这是角动量守恒的一种量子表述形式。）
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4.24}{$\ast$}
+\begin{enumerate}
+\item 由式（4.130）导出式（4.131）。提示：利用试探函数，否则你可能会丢掉某些项。
+\item 由式（4.129）和式（4.131）导出式（4.132）。提示：利用式（4.112）。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4.25}{$\ast$}
+\begin{enumerate}
+\item $L_+Y_\ell^\ell$ 是什么？（不允许做计算！）
+\item 利用（a）的结果，连同式（4.130）和 $L_zY_\ell^\ell=\hbar\ell Y_\ell^\ell$，确定 $Y_\ell^\ell(\theta,\phi)$ 和归一化常数。
+\item 通过直接积分确定归一化常数。将最终答案与习题 4.7 中的答案进行比较。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4.26}{}
+在习题 4.4 中，你证明了这一点：
+\[Y_2^1(\theta,\phi)=-\sqrt{15/(8\pi)}\sin\theta\cos\theta\mathrm e^{i\phi}.\]
+应用升算符求出 $Y_2^2(\theta,\phi)$。利用式（4.121）对其归一化。
+\end{problem}
+
+\begin{problem}{习题 4.27}{$\ast\ast$}
+质量分别为 $m_1$ 和 $m_2$ 的两个粒子固定在质量忽略不计、长度为 $a$ 的刚性杆的两端。这个体系的质心在三维空间自由转动（转动中心是固定的）。
+\begin{enumerate}
+\item 证明：该刚性转子的能量允许值是
+\[E_n=\frac{\hbar^2}{2I}n(n+1)\quad(n=0,1,2,\ldots),\]
+其中 $I=\frac{m_1m_2}{m_1+m_2}a^2$ 为系统的转动惯量。提示：先把（经典）能量用总角动量表示出来。
+\item 该体系的归一化波函数是什么？（用 $\theta$ 和 $\phi$ 定义转轴的方向。）第 $n$ 个能级的简并度是多少？
+\item 你预期这个系统有什么样的频谱？（给出谱线频率的公式。）
+\item 图 4.13 给出一氧化碳（CO）的一部分转动谱。相邻谱线的频率间隔 $\Delta\nu$ 是多少？查阅 $^{12}\mathrm C$ 和 $^{16}\mathrm O$ 的质量，利用 $m_1$、$m_2$ 和 $\Delta\nu$ 求出原子之间的距离。
+\end{enumerate}
+\begin{center}\input{figures/chapter4/fig_4_27.tex}\end{center}
+{\small 图 4.13\quad 一氧化碳的转动谱。横轴以谱学单位 $\mathrm{cm}^{-1}$ 表示，转换为频率需要乘以 $c=3.00\times10^{10}\,\mathrm{cm/s}$。}
+\end{problem}
+
+\begin{problem}{习题 4.28}{}
+如果电子是一个经典的固体球，半径是
+\[r_c=\frac{e^2}{4\pi\epsilon_0mc^2}\]
+（即所谓的经典电子半径，假设电子的质量可归因于其电场中储存的能量，并由爱因斯坦公式 $E=mc^2$ 给出），其角动量为 $(1/2)\hbar$，那么“赤道”上的一点运动的速度（$\mathrm{m/s}$）有多快？这个模型有意义吗？（实际上，实验上已知的电子半径要比 $r_c$ 小很多，但这只会使情况变得更糟。）
+\end{problem}
+
+\begin{problem}{习题 4.29}{}
+\begin{enumerate}
+\item 验证自旋矩阵（式（4.145）和式（4.147））满足式（4.134）的角动量基本对易关系。
+\item 证明泡利自旋矩阵（式（4.148））满足乘积定则
+\[\sigma_j\sigma_k=\delta_{jk}+i\sum_\ell\epsilon_{jk\ell}\sigma_\ell,\]
+这里指标代表 $x$、$y$ 或 $z$，$\epsilon_{jk\ell}$ 是莱维-齐维塔符号。如果 $jk\ell$ 为 $123$、$231$ 或 $312$，$\epsilon_{jk\ell}=+1$；如果为 $132$、$213$ 或 $321$，$\epsilon_{jk\ell}=-1$；其余为零。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4.30}{$\ast$}
+粒子处在自旋态
+\[\chi=A\begin{pmatrix}3i\\4\end{pmatrix}.\]
+\begin{enumerate}
+\item 求出归一化常数 $A$。
+\item 求出 $S_x$、$S_y$ 和 $S_z$ 的期望值。
+\item 求出 $\sigma_{S_x}$、$\sigma_{S_y}$ 和 $\sigma_{S_z}$ 的“不确定度”。注释：这里的 $\sigma$ 是标准方差，不是泡利矩阵！
+\item 确认你的结果符合所有三个不确定原理（当然，式（4.100）及其循环置换仅仅需要将用 $S$ 代替 $L$）。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4.31}{$\ast$}
+对普通的归一化旋量 $\chi$（式（4.139）），计算 $\avg{S_x}$、$\avg{S_y}$、$\avg{S_z}$、$\avg{S_x^2}$、$\avg{S_y^2}$ 和 $\avg{S_z^2}$。并验证 $\avg{S_x^2}+\avg{S_y^2}+\avg{S_z^2}=\avg{S^2}$。
+\end{problem}
+
+\begin{problem}{习题 4.32}{$\ast$}
+\begin{enumerate}
+\item 求出 $S_y$ 的本征值和本征旋量。
+\item 对处在一般状态 $\chi$ 上的粒子（式（4.139））测量其 $S_y$，得到的可能值有哪些，各自的几率大小是多少？验证几率之和为 1。注意：$a$ 和 $b$ 不一定是实数！
+\item 对 $S_y^2$ 进行测量，得到的可能值有哪些，各自的几率大小是多少？
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4.33}{$\ast\ast$}
+构造表示沿任意方向 $\hat{\vec r}$ 的自旋角动量矩阵的分量 $S_r$。使用球坐标系
+\[\hat{\vec r}=\sin\theta\cos\phi\,\vec i+\sin\theta\sin\phi\,\vec j+\cos\theta\,\vec k.\]
+求出 $S_r$ 的本征值和（归一化的）本征旋量。注释：你总可以在结果上乘以任意的相位因子——比如说 $\mathrm e^{i\phi}$——所以你的答案与书的答案可能不完全一样。
+\end{problem}
+
+\begin{problem}{习题 4.34}{}
+对自旋为 1 的粒子，构造其自旋矩阵（$S_x$、$S_y$ 和 $S_z$）。提示：在这种情况下，$S_z$ 有几个本征态？确定 $S_z$、$S_+$ 和 $S_-$ 作用在每个本征态的结果。仿照书中对自旋 $1/2$ 体系求解步骤。
+\end{problem}
+
+\begin{problem}{习题 4.35}{}
+在例题 4.3 中：
+\begin{enumerate}
+\item 在 $t$ 时刻，对自旋角动量的 $x$ 分量进行测量，求得到结果为 $+\hbar/2$ 的几率。
+\item 同样的问题，如果是 $y$ 方向结果是什么。
+\item 同样的问题，改为 $z$ 方向。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4.36}{$\ast\ast$}
+电子静止在振荡磁场
+\[\vec B=B_0\cos(\omega t)\,\vec k\]
+中，其中 $B_0$ 和 $\omega$ 为常数。
+\begin{enumerate}
+\item 构造该体系哈密顿量矩阵。
+\item 相对于 $x$ 轴，开始时（$t=0$）电子自旋向上（即：$\chi(0)=\chi_+^{(x)}$），求以后任意时刻的 $\chi(t)$。注意：这是一个含时的哈密顿量，所以你无法使用通常的从定态求解得到 $\chi(t)$ 的方法。凑巧的是，本题可以直接求解含时薛定谔方程（式（4.162））。
+\item 如果对 $S_x$ 进行测量，求得到 $-\hbar/2$ 的几率。
+\item 要使 $S_x$ 完全翻转所需要的最小磁场 $B_0$ 是多少？
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4.37}{$\ast$}
+\begin{enumerate}
+\item 将 $S_-$ 作用到 $\ket{10}$ 上（式（4.175）），并确认你得到 $\sqrt2\hbar\ket{1,-1}$。
+\item 将 $S_\pm$ 作用到 $\ket{00}$ 上（式（4.176）），并确认你得到零。
+\item 证明 $\ket{11}$ 和 $\ket{1,-1}$ 是 $S^2$ 具有适当本征值的本征态（式（4.175））。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4.38}{}
+夸克的自旋为 $1/2$。三个夸克结合在一起形成重子（如质子或中子）；两个夸克（或更确切说是一个夸克和一个反夸克）结合在一起形成介子（比如 $\pi$ 介子或 $K$ 介子）。假设夸克都处于基态（即轨道角动量为零）。
+\begin{enumerate}
+\item 重子可能的自旋为多少？
+\item 介子可能的自旋为多少？
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4.39}{$\ast$}
+利用 CG 系数表验证式（4.175）和式（4.176）。
+\end{problem}
+
+\begin{problem}{习题 4.40}{}
+\begin{enumerate}
+\item 处在静止状态的自旋分别为 1 和 2 的粒子，其总自旋为 3，$z$ 分量为 $\hbar$。若对自旋为 2 的粒子角动量 $z$ 分量进行测量，将会得到哪些值？每个值的几率各为多少？注释：使用 CG 表就像开始驾驶手动挡汽车一样，既可怕又令人沮丧，但一旦掌握了窍门就很容易了。
+\item 自旋向下的电子处于氢原子的 $\psi_{510}$ 态。如果能单独测量电子总角动量的平方（不包括质子自旋），将会得到哪些值？几率各为多少？
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4.41}{}
+求出 $S^2$ 和 $S_z^{(1)}$ 的对易式（$\vec S=\vec S^{(1)}+\vec S^{(2)}$）。推广你的结果来证明：
+\[[S^2,\vec S^{(1)}]=2i\hbar(\vec S^{(1)}\times\vec S^{(2)}).\]
+评注：因为 $S_z^{(1)}$ 与 $S^2$ 不对易，不能找到它们共同的本征矢。需要对 $S_z^{(1)}$ 本征态进行线性组合去构造 $S^2$ 的本征态。这就是 CG 系数（式（4.183））为我们所能做的。另一方面，根据上式明显的推论，$\vec S^{(1)}+\vec S^{(2)}$ 与 $S^2$ 对易，这仅仅验证了我们熟知的结果（见式（4.103））。
+\end{problem}
+
+\begin{problem}{习题 4.42}{$\ast\ast\ast$}
+\begin{enumerate}
+\item 利用式（4.190）和广义埃伦费斯特定理（式（3.73）），证明
+\[\frac{\dd\avg{\vec r}}{\dd t}=\frac1m\avg{\vec p-q\vec A}.\]
+提示：这代表三个方程——每一个对应一个分量，即求出 $x$ 分量，并推广你的结论。
+\item 如我们通常定义 $\avg{\vec v}$ 为 $\dd\avg{\vec r}/\dd t$（见式（1.32）），证明
+\[m\frac{\dd\avg{\vec v}}{\dd t}=q\avg{\vec E}+\frac q{2m}\avg{\vec p\times\vec B-\vec B\times\vec p}-\frac{q^2}{m}\avg{\vec A\times\vec B}.\]
+注意，$p_j$ 与 $B_k$ 不对易，所以 $(\vec p\times\vec B)\ne-(\vec B\times\vec p)$，但 $A_j$ 与 $B_k$ 对易，所以 $(\vec A\times\vec B)=-(\vec B\times\vec A)$。
+\item 特别是，若电场 $\vec E$ 和磁场 $\vec B$ 在整个波包体积中是均匀的，证明
+\[m\frac{\dd\avg{\vec v}}{\dd t}=q(\vec E+\avg{\vec v}\times\vec B),\]
+因此，正如埃伦费斯特定理中所期望的那样，速度 $\vec v$ 期望值的变化遵从洛伦兹定律。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4.43}{$\ast\ast\ast$}
+假设
+\[\vec A=\frac{B_0}2(x\vec j-y\vec i),\qquad\varphi=Kz^2,\]
+式中，$B_0$ 和 $K$ 为常数。
+\begin{enumerate}
+\item 求电场 $\vec E$ 和磁感应强度 $\vec B$。
+\item 对处在上述电磁场中质量为 $m$、电荷为 $q$ 的粒子，计算出能量允许值。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4.44}{$\ast\ast$}
+证明 $\Psi'$（式（4.197））满足薛定谔方程（式（4.191）），其中 $\vec A'$ 为矢势，$\varphi'$ 为标势（式（4.196））。
+\end{problem}
+
+\begin{problem}{习题 4.45}{}
+\begin{enumerate}
+\item 从式（4.190）导出式（4.199）。
+\item 从式（4.210）出发，导出式（4.211）。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4.46}{$\ast$}
+考虑三维谐振子，其势函数为 $V(r)=\frac12m\omega^2r^2$。
+\begin{enumerate}
+\item 证明：通过在笛卡儿坐标系中分离变量可以得到三个一维谐振子。并利用所学知识给出能量允许值。
+\item 确定 $E_n$ 的简并度 $d(n)$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4.47}{$\ast\ast\ast$}
+由于三维谐振子势（式（4.215））是球对称的，薛定谔方程可以在球坐标系中通过分离变量求解。利用幂级数法求解径向方程（如同 2.3.2 节、4.2.1 节），得到系数项的递推公式，确定能量允许值（并验证你的结果和式（4.216）一致）。在这种情况下，$N$ 与 $n$ 的关系如何？画出类似于图 4.3 和图 4.6 的草图，并确定第 $n$ 个能级的简并度。对谐振子，能级通常从 $n=0$ 开始计算。
+\end{problem}
+
+\begin{problem}{习题 4.48}{$\ast\ast$}
+\begin{enumerate}
+\item 证明三维位力定理（对于定态）：$2\avg T=\avg{\vec r\cdot\nabla V}$。提示：参考习题 3.37。
+\item 将位力定理应用到氢原子情况，并证明 $\avg T=-E_n$，$\avg V=2E_n$。
+\item 将位力定理应用到三维谐振子情况（习题 4.46），并证明在此情况下有 $\avg T=\avg V=E_n/2$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4.49}{$\ast\ast\ast$}
+注意：只有在熟悉矢量运算的情况下才尝试此题。通过推广习题 1.14 来定义（三维）几率流：
+\[\vec J=\frac{i\hbar}{2m}(\psi\nabla\psi^*-\psi^*\nabla\psi).\]
+\begin{enumerate}
+\item 证明 $\vec J$ 满足连续性方程：$\nabla\cdot\vec J=-\frac{\partial}{\partial t}|\psi|^2$，它表明局域几率守恒。由此得出（由散度定理）
+\[\int_S\vec J\cdot\dd\vec a=-\frac{\dd}{\dd t}\int_{\mathcal V}|\psi|^2\,\dd^3r,\]
+其中 $\mathcal V$ 是固定的体积，$S$ 是其边界面。换句话说：通过表面的几率流等于在体积中发现粒子的几率减少。
+\item 求氢原子处于 $n=2$、$\ell=1$、$m=1$ 态时的几率流 $\vec J$。
+\item 如果我们把 $m\vec J$ 解释为质量流，角动量是
+\[\vec L=m\int(\vec r\times\vec J)\,\dd^3r.\]
+利用该式计算位于 $\psi_{211}$ 态的 $L_z$，并对结果进行讨论。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4.50}{$\ast\ast\ast$}
+三维不含时动量空间波函数由式（3.54）的自然推广来定义：
+\[\phi(\vec p)=\frac1{(2\pi\hbar)^{3/2}}\int\mathrm e^{-i(\vec p\cdot\vec r)/\hbar}\psi(\vec r)\,\dd^3r.\]
+\begin{enumerate}
+\item 求基态氢原子（式（4.80））的动量空间波函数。提示：使用球坐标，极轴沿动量 $\vec p$ 的方向。先对 $\theta$ 积分。
+\item 验证 $\phi(\vec p)$ 是归一化的。
+\item 对氢原子基态，利用 $\phi(\vec p)$ 来计算 $\avg{p^2}$。
+\item 在此状态中，动能的期望值是什么？答案用 $E_1$ 的倍数表示，验证它和位力定理得到的结果相一致（式（4.191））。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4.51}{$\ast\ast\ast$\quad 数值实验}
+在 2.6 节中，我们注意到有限深方势阱（一维情况）无论是多浅或者多窄，都至少存在一个束缚态。习题 4.11 中已经证明了，在（三维）有限深球势阱中，如果势场足够弱，则没有束缚态。问题：对于（二维）有限深圆势阱会怎样（类似一维的情况）？证明至少存在一个束缚态。提示：查找所需要的贝塞尔函数的信息，并用计算机画图。
+\end{problem}
+
+\begin{problem}{习题 4.52}{}
+\begin{enumerate}
+\item 构造氢原子处于 $n=3$、$\ell=2$、$m=1$ 状态的空间波函数 $\psi$，所得结果仅用 $r$、$\theta$、$\phi$ 及 $a$（玻尔半径）表示——不允许用其他变量（如 $\rho$、$z$ 等），或函数（如 $Y$、$v$ 等），或常数（$A$、$c_0$ 等），或导数，但 $\pi$、$\mathrm e$、2 等允许使用。
+\item 通过对 $r$、$\theta$、$\phi$ 的积分验证波函数是归一化的。
+\item 对于这个状态，求 $r^s$ 的期望值。$s$ 在哪个范围内（正或者负）结果是有限的。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4.53}{}
+\begin{enumerate}
+\item 构造氢原子处于 $n=4$、$\ell=3$、$m=3$ 状态的空间波函数 $\psi$。结果用球坐标 $r$、$\theta$、$\phi$ 表示。
+\item 求此状态下 $\vec r$ 的期望值（如果需要，像通常一样查表积分手册）。
+\item 若你能够在这种状态的原子上对可观测量 $L^2+L_z^2$ 进行测量，可以得到哪些测量值？相应的几率是多少？
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4.54}{}
+基态氢原子中，发现电子出现在原子核内部的几率有多大？
+\begin{enumerate}
+\item 首先计算精确答案，设（式（4.80））波函数直到 $r=0$ 处都是正确，设 $b$ 为原子核半径。
+\item 将结果以小量 $\epsilon=2b/a$ 展开为幂级数，证明最低阶是三次方项：几率 $P=(4/3)(b/a)^3$。只要 $b\ll a$（确实如此），这个近似是恰当的。
+\item 或者，我们可以假设 $\psi(\vec r)$ 在原子核体积的范围内基本是一个常数，所以 $P\approx(4/3)\pi b^3|\psi(0)|^2$。验证你是否可以用这种方法得到同样的答案。
+\item 利用 $b\approx10^{-15}\,\mathrm m$ 和 $a\approx0.5\times10^{-10}\,\mathrm m$ 来估计 $P$ 的数值。粗略地讲，这代表了“电子在原子核内停留的时间的分数”。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4.55}{}
+\begin{enumerate}
+\item 用递推公式（式（4.76））证明当 $\ell=n-1$ 时，径向波函数的形式为
+\[R_{n(n-1)}=N_nr^{n-1}\mathrm e^{-r/na},\]
+并通过直接积分求出归一化常数 $N_n$。
+\item 对于形如 $\psi_{n(n-1)m}$ 的状态，计算 $\avg r$ 和 $\avg{r^2}$ 的值。
+\item 证明 $r$ 的“不确定度” $\sigma_r$ 为 $\avg r/\sqrt{2n+1}$。注意到随着 $n$ 的增加，$r$ 的弥散减小（从这个意义上讲，对于大 $n$ 而言，这个系统“开始看起来像经典的了”，具有可辨认的圆“轨道”）。画出几个 $n$ 值的径向波函数来说明这一点。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4.56}{}
+重叠谱线。根据里德伯公式（式（4.93）），氢光谱中谱线的波长由初态和末态的主量子数决定。找出两对不同主量子数 $\{n_i,n_f\}$ 却有相同的 $\lambda$。例如，$\{6851,6409\}$ 和 $\{15283,11687\}$ 就满足上述要求，但不允许再重复用这两对！
+\end{problem}
+
+\begin{problem}{习题 4.57}{}
+考虑可观测量 $A=x^2$ 和 $B=L_z$。
+\begin{enumerate}
+\item 构造关于 $\sigma_A\sigma_B$ 的不确定原理。
+\item 对于氢原子态 $\psi_{n\ell m}$，计算 $\sigma_B$。
+\item 在这种状态下，你能对 $\avg{xy}$ 得出什么结论？
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4.58}{}
+电子处在如下自旋态上：$\chi=A\begin{pmatrix}1-2i\\2\end{pmatrix}$。
+\begin{enumerate}
+\item 归一化 $\chi$ 确定常数 $A$。
+\item 测量 $S_z$ 分量，得到哪些可能的值，相应的几率是多少？$S_z$ 的期望值是什么？
+\item 测量 $S_x$ 分量，得到哪些可能的值，相应的几率是多少？$S_x$ 的期望值是什么？
+\item 测量 $S_y$ 分量，得到哪些可能的值，相应的几率是多少？$S_y$ 的期望值是什么？
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4.59}{$\ast\ast$}
+假设两个自旋为 $1/2$ 的粒子处在单态（式（4.176）），设 $S_a^{(1)}$ 为粒子 1 的自旋角动量在矢量 $\hat{\vec a}$ 方向上的分量。同样，$S_b^{(2)}$ 为粒子 2 的自旋角动量在矢量 $\hat{\vec b}$ 方向上的分量。证明：
+\[\avg{S_a^{(1)}S_b^{(2)}}=-\frac{\hbar^2}4\cos\theta,\]
+其中 $\theta$ 为矢量 $\hat{\vec a}$ 与 $\hat{\vec b}$ 之间的夹角。
+\end{problem}
+
+\begin{problem}{习题 4.60}{$\ast\ast$}
+\begin{enumerate}
+\item 当 $s_1=1/2$、$s_2$ 为任意值时，求出 CG 系数。提示：这里需要求的是下式中的 $A$ 和 $B$：
+\[\ket{sm}=A\ket{\tfrac12\ s_2\ \tfrac12\ (m-\tfrac12)}+B\ket{\tfrac12\ s_2\ {-\tfrac12}\ (m+\tfrac12)},\]
+满足 $\ket{sm}$ 是 $S^2$ 的一个本征态。使用式（4.177）至式（4.180）的方法。（例如）如果你不能计算出 $S_x^{(2)}$ 对 $\ket{s_2m_2}$ 的作用，请参考式（4.136）和式（4.147）前面的一行。
+\item 对照表 4.8 中的三个或四个条目验证这一普遍结论。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4.61}{}
+对自旋为 $3/2$ 的粒子，求 $S_x$ 的矩阵表示（用 $S_z$ 的本征态为基）。通过求解特征值方程来确定 $S_x$ 的本征值。
+\end{problem}
+
+\begin{problem}{习题 4.62}{$\ast\ast\ast$}
+推广自旋 $1/2$（式（4.145）和式（4.147））、自旋 1（习题 4.34）和自旋 $3/2$（习题 4.61）的情况，求任意自旋 $s$ 的自旋矩阵。
+\end{problem}
+
+\begin{problem}{习题 4.63}{$\ast\ast\ast$}
+按如下方法计算球谐函数的归一化因子。从 4.1.2 节知道：
+\[Y_\ell^m=K_\ell^m\mathrm e^{im\phi}P_\ell^m(\cos\theta).\]
+现在的问题是求出因子 $K_\ell^m$（我已在式（4.32）中引用，但没有给出推导）。用式（4.120）、式（4.121）和式（4.130）得到一个由 $K_\ell^m$ 表示 $K_\ell^{m+1}$ 的递推关系。通过对 $m$ 归纳确定 $K_\ell^m$，使 $K_\ell^\ell$ 达到一个常数，$C(\ell)\equiv K_\ell^\ell$。最后，利用习题 4.25 的结果来确定该常数大小。关于缔合勒让德函数的导数，你可能会发现下面的公式很有用：
+\[(1-x^2)\frac{\dd P_\ell^m}{\dd x}=-\sqrt{1-x^2}\,P_\ell^{m+1}-mxP_\ell^m.\]
+\end{problem}
+
+\begin{problem}{习题 4.64}{}
+氢原子中的电子占据自旋和位置的组合状态，
+\[R_{21}\left(\sqrt{1/3}\,Y_1^0\chi_++\sqrt{2/3}\,Y_1^1\chi_-\right).\]
+\begin{enumerate}
+\item 对轨道角动量的平方 $L^2$ 进行测量，可能得到哪些值，相应的几率是多少？
+\item 对轨道角动量的 $z$ 分量 $L_z$，结果又是如何？
+\item 对自旋角动量的平方 $S^2$，结果又是如何？
+\item 对自旋角动量 $z$ 分量 $S_z$，结果又是如何？
+\end{enumerate}
+设总角动量为 $\vec J=\vec L+\vec S$。
+\begin{enumerate}[resume]
+\item 对总角动量的平方 $J^2$ 进行测量，可能得到哪些值，相应的几率是多少？
+\item 对 $J_z$，结果又是如何？
+\item 对原子的位置进行测量，在 $r$、$\theta$、$\phi$ 处找到它的几率密度为多少？
+\item 对自旋 $z$ 分量和距原点的距离进行测量（注意：这些为相容的可观测量），发现粒子在半径 $r$ 处且自旋向上的几率密度为多少？
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4.65}{$\ast$}
+如果将三个自旋 $1/2$ 的粒子进行组合，得到的总自旋为 $3/2$ 或 $1/2$（后者可以通过两种不同的方式实现）。利用式（4.175）和式（4.176）所表示的方法，构建四重态和两个双重态：
+\[\ket{\tfrac32,\tfrac32},\quad\ket{\tfrac32,\tfrac12},\quad\ket{\tfrac32,-\tfrac12},\quad\ket{\tfrac32,-\tfrac32};\qquad
+\ket{\tfrac12,\tfrac12}_j,\quad\ket{\tfrac12,-\tfrac12}_j\quad(j=1,2).\]
+提示：第一个很容易！$\ket{\tfrac32,\tfrac32}=\ket{\uparrow\uparrow\uparrow}$；利用降算符得到四重态的其他态。对于双重态，可以从前两个单重态开始，然后添加第三个：
+\[\ket{\tfrac12,\tfrac12}_1=\frac1{\sqrt2}(\ket{\uparrow\downarrow}-\ket{\downarrow\uparrow})\ket{\uparrow}.\]
+然后再做剩下的事情（保证 $\ket{\tfrac12,\tfrac12}_2$、$\ket{\tfrac12,\tfrac12}_1$ 和 $\ket{\tfrac32,\tfrac12}$ 是相互正交的）。注意：这两个双重态不是唯一确定的——它们任意线性组合的自旋都为 $1/2$。重点是构建两个独立的双重态。
+\end{problem}
+
+\begin{problem}{习题 4.66}{}
+对一般情况下自旋为 $1/2$ 粒子的状态（式（4.139）），推导出 $S_x$ 和 $S_y$ 满足最小不确定性的条件（即在 $\sigma_{S_x}\sigma_{S_y}\geq(\hbar/2)|\avg{S_z}|$ 中取等号）。
+\end{problem}
+
+\begin{problem}{习题 4.67}{$\ast\ast$}
+磁阻挫。考虑自旋为 $1/2$ 的三个粒子排列在三角形的顶点上，其相互作用由如下哈密顿量描述：
+\[H=J(\vec S_1\cdot\vec S_2+\vec S_2\cdot\vec S_3+\vec S_3\cdot\vec S_1),\]
+其中，$J$ 为正常数。相互作用使得近邻的自旋按照反方向排列（即反铁磁，如果它们是磁偶极子），但是三角形排列意味着这三对自旋并不能同时满足这个条件（见图 4.18），这就是几何“阻挫”。
+\begin{enumerate}
+\item 证明哈密顿量可以用总自旋的平方 $S^2$ 表示，其中 $\vec S=\sum_i\vec S_i$。
+\item 求基态能量和其简并度。
+\item 考虑自旋为 $1/2$ 的四个粒子排列在正方形的顶点上，最近邻相互作用的哈密顿量为
+\[H=J(\vec S_1\cdot\vec S_2+\vec S_2\cdot\vec S_3+\vec S_3\cdot\vec S_4+\vec S_4\cdot\vec S_1).\]
+这种情况下，基态是唯一的。证明哈密顿量可以写为
+\[H=\frac J2\left[S^2-(\vec S_1+\vec S_3)^2-(\vec S_2+\vec S_4)^2\right].\]
+基态的能量为多少？
+\end{enumerate}
+\begin{center}\input{figures/chapter4/fig_4_67.tex}\end{center}
+\end{problem}
+
+\begin{problem}{习题 4.68}{$\ast\ast$}
+设想氢原子处在半径为 $b$ 的无限深球势阱的中心。取 $b$ 远大于玻尔半径 $a$；因此，在 $r=b$ 处，较低的 $n$ 个态受远处“墙”的影响不大。但由于 $u(b)=0$，可以用习题 2.61 的方法来数值求解径向方程（式（4.53））。
+\begin{enumerate}
+\item 证明 $v_j$（习题 2.61）有如下形式：
+\[v_j=-\frac{2\beta}j+\frac{\ell(\ell+1)}{j^2},\qquad \beta\equiv\frac b{(N+1)a}.\]
+\item 令 $\Delta r\ll a$（以便在势阱范围内选取合理数量的点）和 $a\ll b$（所以“墙”不会对原子造成太大的扭曲），因此 $1\ll\beta^{-1}\ll N$。
+令 $\beta=1/50$、$N=1000$。对于 $\ell=0$、$\ell=1$ 和 $\ell=2$ 求出 $H$ 的三个能量最低的本征值，并画出相应的本征函数。对比已知（玻尔）能量（式（4.70））。注释：除非波函数在 $r=b$ 之前降到零，否则这个系统的能量不能与自由氢的能量相一致，但它们作为“压缩”氢的能量本身都很有趣。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4.69}{数值实验}
+从式（4.53）开始，或者更好地从式（4.56）开始，利用“摇摆狗”方法计算氢原子的一些玻尔能级（习题 2.55）；事实上，为什么不用式（4.68）来设置 $\rho_0=2n$，并调整 $n$？我们知道，当 $n$ 为正整数时，会出现正确的解，因此你可以从 $n=0.9,1.9,2.9,\ldots$ 开始，并以小的增量增加——当你逼近 $1,2,3,\ldots$ 时，尾部应摆动。求出三个能量最低的 $n$ 值，首先是 $\ell=0$，然后是 $\ell=1$ 和 $\ell=2$。提醒：Mathematica 不能接受余数，所以你可以将分母 $\rho$ 改写为 $\rho+0.000001$。注意：$u(0)=0$ 总是成立的，但是 $u'(0)=0$ 仅在 $\ell\geq1$ 时成立（式（4.59））。所以对于 $\ell=0$，你可以使用条件 $u(0)=0$ 和 $u'(0)=1$。对于 $\ell>0$，你可能会采用条件 $u(0)=0$ 和 $u'(0)=0$，但是 Mathematica 非常懒惰，仅给出平庸解 $u(\rho)=0$。因此，采用 $u(1)=1$ 和 $u'(0)=0$ 会更合适。
+\end{problem}
+
+\begin{problem}{习题 4.70}{}
+相继自旋测量。
+\begin{enumerate}
+\item 在 $t=0$ 时，有一个较大的自旋为 $1/2$ 系综，所有的粒子都是自旋向上状态（相对于 $z$ 轴）。它们不受任何力或者力矩的影响。在 $t_1>0$ 时刻，对每一个自旋进行测量——一些沿着 $z$ 轴方向，其他的沿着 $x$ 方向（但是我们并不知道这些结果）。在 $t_2>t_1$ 时，再次对它们的自旋进行测量，这次沿着 $x$ 方向自旋向上（沿 $x$ 轴）的被保存为一个子系综（自旋向下的被丢弃）。问题：在剩下的这些粒子中（子系综中），第一次测量自旋向上的粒子（沿着 $z$ 轴或 $x$ 轴，依赖于你所测量的方向）所占据的比例为多少？
+\item 一旦你看到（a）部分的结果，它的确是很简单的。这里有一个更简洁的推广：在 $t=0$ 时，有一个自旋为 $1/2$ 的系综，所有自旋向上状态都沿着 $\hat{\vec a}$ 方向。在 $t_1>0$ 时刻测量沿 $\hat{\vec b}$ 方向的自旋（结果并未告知）。在 $t_2>t_1$ 时刻，测量沿 $\hat{\vec c}$ 方向的自旋。沿 $\hat{\vec c}$ 自旋向上的状态保存为一个子系综。在这个子系综中的粒子，在第一次测量为沿着 $\hat{\vec b}$ 自旋向上的粒子的比例为多少？提示：利用式（4.155）证明在第一次测量中得到自旋向上（沿 $\hat{\vec b}$）的几率为 $P_+=\cos^2(\theta_{ab}/2)$，（推广）在两次测量中得到自旋都向上的几率为 $P_{++}=\cos^2(\theta_{ab}/2)\cos^2(\theta_{bc}/2)$。求其他三种情况的几率（$P_{+-}$、$P_{-+}$ 和 $P_{--}$）。注意：如果第一次测量的结果是自旋向下，那么相关的角度现在是 $\theta_{bc}$ 的补角。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4.71}{}
+在分子和固体的应用中，通常采用笛卡儿坐标轴对齐表示的轨道作为基，而不是本章中采用的 $\psi_{n\ell m}$ 作为基。例如，轨道
+\[\psi_{2p_x}=\frac1{\sqrt{32\pi a^3}}\frac xa\mathrm e^{-r/2a},\quad
+\psi_{2p_y}=\frac1{\sqrt{32\pi a^3}}\frac ya\mathrm e^{-r/2a},\quad
+\psi_{2p_z}=\frac1{\sqrt{32\pi a^3}}\frac za\mathrm e^{-r/2a},\]
+为氢原子 $n=2$ 且 $\ell=1$ 的基。
+\begin{enumerate}
+\item 证明每一个轨道都可以写为轨道 $\psi_{n\ell m}$ 的线性组合，其中 $n=2$、$\ell=1$ 和 $m=-1,0,1$。
+\item 证明 $\psi_{2p_i}$ 态是对应角动量分量 $\hat L_i$ 的本征态。每个分量的本征值是多少？
+\item 画出这三个轨道的等高图（类似图 4.9）。使用 Mathematica 指令 \texttt{ContourPlot3D}。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4.72}{数值实验}
+考虑质量为 $m$、电荷量为 $q$ 和自旋为 $s$ 的粒子处于均匀磁场 $\vec B_0$ 中。磁矢势可以选择为 $\vec A=-\frac12\vec r\times\vec B_0$。
+\begin{enumerate}
+\item 验证这个矢势产生一个均匀的磁场 $\vec B_0$。
+\item 证明哈密顿量可以写为
+\[H=\frac{p^2}{2m}+q\varphi-\vec B_0\cdot(\gamma_0\vec L+\gamma\vec S)+\frac{q^2}{8m}[r^2B_0^2-(\vec r\cdot\vec B_0)^2],\]
+其中 $\gamma_0=q/2m$ 是旋磁比。注意：$\vec B_0$ 中的线性项使得磁矩（轨道和自旋）在能量上有利于沿磁场方向排列。这就是顺磁性的起源。$\vec B_0$ 的二次项会导致相反的效应：抗磁性。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4.73}{}
+用力的形式表述的例题 4.4 是施特恩-格拉赫效应的准经典解释。从式（4.169）给出的中性自旋 $1/2$ 粒子穿过磁场的哈密顿量开始，
+\[H=\frac{p^2}{2m}-\gamma\vec B\cdot\vec S,\]
+用广义的埃伦费斯特定理（式（3.73））证明
+\[m\frac{\dd^2}{\dd t^2}\avg z=\gamma\alpha\avg{S_z}.\]
+评注：式（4.170）是一个正确的量子力学陈述，这里把有关量理解为期望值。
+\end{problem}
+
+\begin{problem}{习题 4.74}{}
+实际上，无论是例题 4.4，还是习题 4.73 都没有真正解薛定谔方程。在这个习题中，我们将看到如何建立这个计算。自旋为 $1/2$ 的中性粒子穿过施特恩-格拉赫实验装置的哈密顿量为
+\[H=\frac{p^2}{2m}-\gamma\vec B\cdot\vec S,\]
+其中 $\vec B$ 由式（4.169）给出。对于自旋为 $1/2$ 粒子，包含空间和自旋两部分自由度的波函数一般形式是
+\[\Psi(\vec r,t)=\Psi_+(\vec r,t)\chi_++\Psi_-(\vec r,t)\chi_-.\]
+对于给定的基本态 $\Psi_+$，$|\Psi_+(\vec r)|^2\dd^3r$ 给出了在自旋向上的情况下在 $\vec r$ 附近发现粒子的几率。类似地，$|\Psi_-(\vec r)|^2\dd^3r$ 是自旋向下的粒子的相同的解释。
+\begin{enumerate}
+\item 将 $\Psi(\vec r,t)$ 代入薛定谔方程 $H\Psi=i\hbar\partial\Psi/\partial t$，获得一对 $\Psi_\pm$ 的耦合方程。
+\item 从例题 4.3 知道，自旋在均匀磁场 $B_0\vec k$ 中做进动。可以将这部分从解中提取出来作为系数因子，不失一般性，可以写为
+\[\Psi_\pm(\vec r,t)=\mathrm e^{\pm i\gamma B_0t/2}\widetilde\Psi_\pm(\vec r,t).\]
+求耦合方程 $\widetilde\Psi_\pm$。
+\item 如果忽略（b）中的振动项——由于其平均值为零的原因（见例题 4.4 的讨论）——可以获得非耦合方程的形式
+\[-\frac{\hbar^2}{2m}\nabla^2\widetilde\Psi_\pm+V_\pm\widetilde\Psi_\pm=i\hbar\frac\partial{\partial t}\widetilde\Psi_\pm.\]
+基于以上粒子在“势” $V_\pm$ 中的运动，解释施特恩-格拉赫实验。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4.75}{}
+考虑例题 4.6 中的系统，穿过螺线管随时间变化的通量 $\Phi(t)$。证明
+\[\psi_n(t)=\frac1{\sqrt{2\pi}}\mathrm e^{in\phi}\mathrm e^{-if(t)},\]
+其中
+\[f(t)=\frac1\hbar\int_0^t\frac{\hbar^2}{2mb^2}\left(n-\frac{q\Phi(t')}{2\pi\hbar}\right)^2\dd t',\]
+是含时薛定谔方程的解。
+\end{problem}
+
+\begin{problem}{习题 4.76}{}
+例题 4.6 中的能级移动可以从经典电动力学方面进行理解。考虑初始没有电流流进螺线管的情况。想象现在缓慢增加电流。
+\begin{enumerate}
+\item （从经典电动力学）计算由变化磁通量产生的电动势，并证明限制在环上的电荷做功的速率可以写为
+\[\frac{\dd W}{\dd\Phi}=-q\frac\omega{2\pi},\]
+其中 $\omega$ 是粒子的角速度。
+\item 对于在例题 4.6 中处在 $\psi_n$ 态的粒子，计算机械角动量的 $z$ 分量，
+\[\vec L_{\mbox{\songti 力学}}=\vec r\times m\vec v=\vec r\times(\vec p-q\vec A).\]
+注意机械角动量不是以 $\hbar$ 的整数倍量子化的。
+\item 证明（a）部分得到的结果精确地等于随着磁通量增加时，定态能量改变的速率 $\dd E_n/\dd\Phi$。
+\end{enumerate}
+\end{problem}

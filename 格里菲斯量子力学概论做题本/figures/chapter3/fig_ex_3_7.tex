@@ -1,0 +1,6 @@
+% 原书图 3.2 的定性重绘；洛伦兹型轮廓仅用于恢复钟形示意，不代表重新获取或拟合实验数据。
+\begin{tikzpicture}[x=.014cm,y=1.2cm,>=Latex]
+\draw[->](1085,0)--(1455,0)node[right]{$m\;(\mathrm{MeV}/c^2)$};\draw[->](1090,0)--(1090,1.4);
+\draw[thick,domain=1100:1430,samples=100]plot(\x,{1/(1+((\x-1232)/60)^2)});
+\foreach \x in {1100,1200,1300,1400}{\draw(\x,0)--(\x,-.04)node[below]{$\x$};}
+\end{tikzpicture}

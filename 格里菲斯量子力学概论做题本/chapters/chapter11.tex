@@ -1,0 +1,421 @@
+\bookchapter{11}{量子动力学}
+
+\begin{problem}{习题 11.1}{}
+为什么求解依赖于时间 $t$ 的含时薛定谔方程（式（11.1））不是件小事？毕竟，这是一个一阶微分方程。
+\begin{enumerate}
+\item 如果 $k$ 是常数，求解 $\dd f/\dd t=kf$，得到 $f(t)$。
+\item 如果 $k$ 本身是 $t$ 的函数，又如何？这里 $k(t)$ 和 $f(t)$ 可能还依赖于其他变量，但这无关紧要。
+\item 为什么不对具有含时哈密顿量的薛定谔方程做同样的事情？考虑
+\[\hat H(t)=\begin{cases}\hat H_1,&0<t<\tau,\\\hat H_2,&t>\tau,\end{cases}\]
+其中 $\hat H_1,\hat H_2$ 本身与时间无关。如果（b）的解满足薛定谔方程，则 $t>\tau$ 时
+\[\Psi(t)=\exp\!\left\{-\frac{i}{\hbar}[\hat H_1\tau+\hat H_2(t-\tau)]\right\}\Psi(0).\]
+另一方面，也可写成
+\[\Psi(t)=e^{-i\hat H_2(t-\tau)/\hbar}\Psi(\tau)
+=e^{-i\hat H_2(t-\tau)/\hbar}e^{-i\hat H_1\tau/\hbar}\Psi(0).\]
+这些通常为什么是不一样的？进一步研究可参见习题 11.23。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 11.2}{$\ast$}
+将氢原子置于含时电场 $\vec E=E(t)\vec k$ 中。计算微扰 $H'=eEz$ 在基态（$n=1$）与四重简并的第一激发态（$n=2$）的所有矩阵元 $H'_{ij}$，并证明对于所有这五个状态，$H'_{ii}=0$。注意：如果考虑到状态对 $z$ 是否为奇函数，只需做一个积分；在这种形式的微扰下，电子只能从基态跃迁到 $n=2$ 中的一个状态，因此若忽略更高激发态，体系通过两个状态的组合起作用。
+\end{problem}
+
+\begin{problem}{习题 11.3}{数值实验；$\ast\ast$}
+设 $c_a(0)=1,c_b(0)=0$，在不含时微扰情况下求解方程（11.17）：
+\[\dot c_a=-\frac{i}{\hbar}H'_{ab}e^{-i\omega_0t}c_b,\qquad
+\dot c_b=-\frac{i}{\hbar}H'_{ba}e^{i\omega_0t}c_a,\qquad
+\omega_0=\frac{E_b-E_a}{\hbar},\]
+这里 $H'_{aa}=H'_{bb}=0$。验证 $|c_a|^2+|c_b|^2=1$。
+微扰在 $t=0$ 时加上，在时间 $T$ 时关闭；这不会影响计算，但可对结果作合理解释。考虑只在开始和结束时测量能量所得到的跃迁含义。
+\end{problem}
+
+\begin{problem}{习题 11.4}{$\ast\ast$}
+设含时微扰采用 $\delta$ 函数形式：$\hat H'=\hat U\delta(t)$。假设 $U_{aa}=U_{bb}=0$，取 $U_{ab}=U_{ba}^{*}=\alpha$。如果 $c_a(-\infty)=1$、$c_b(-\infty)=0$，求 $c_a(t)$ 和 $c_b(t)$，并验证 $|c_a(t)|^2+|c_b(t)|^2=1$。发生跃迁（当 $t\to\infty$ 的 $P_{a\to b}$）的净几率为多少？提示：可以把 $\delta$ 函数看作一系列矩形的极限情况来处理。
+\end{problem}
+
+\begin{problem}{习题 11.5}{$\ast$}
+若你不假设 $H'_{aa}=H'_{bb}=0$。
+\begin{enumerate}
+\item 在 $c_a(0)=1,c_b(0)=0$ 的情况下，利用一阶微扰理论求 $c_a(t),c_b(t)$。取 $H'$ 的一阶近似，验证 $|c_a^{(1)}(t)|^2+|c_b^{(1)}(t)|^2=1$。
+\item 有一个更好的方法处理这个问题。令
+\[d_a\equiv e^{\frac{i}{\hbar}\int_0^tH'_{aa}(t')\dd t'}c_a,\qquad
+ d_b\equiv e^{\frac{i}{\hbar}\int_0^tH'_{bb}(t')\dd t'}c_b.\]
+证明
+\[\dot d_a=-\frac{i}{\hbar}e^{i\phi}H'_{ab}e^{-i\omega_0t}d_b,\qquad
+\dot d_b=-\frac{i}{\hbar}e^{-i\phi}H'_{ba}e^{i\omega_0t}d_a,\]
+其中
+\[\phi(t)\equiv\frac1\hbar\int_0^t[H'_{aa}(t')-H'_{bb}(t')]\dd t'.\]
+所以 $d_a,d_b$ 的方程与式（11.17）在结构上相同，除了 $H'_{ab}$ 多了因子 $e^{i\phi}$。
+\item 在一阶微扰理论中，采用（b）的方法求出 $c_a(t),c_b(t)$；再与（a）比较，讨论区别。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 11.6}{$\ast$}
+对 $c_a(0)=a,c_b(0)=b$ 的一般情况，用微扰理论求解方程（11.17）至二阶近似。
+\end{problem}
+
+\begin{problem}{习题 11.7}{$\ast\ast$}
+计算习题 11.3 中 $c_a(t),c_b(t)$ 至二阶近似，并将结果与精确解比较。
+\end{problem}
+
+\begin{problem}{习题 11.8}{$\ast$}
+考虑二能级系统，其微扰矩阵元为
+\[H'_{ab}=H_{ba}^{\prime *}=\frac{\alpha}{\sqrt\pi\tau}e^{-(t/\tau)^2},\qquad H'_{aa}=H'_{bb}=0,\]
+其中 $\tau,\alpha$ 是具有适当单位的正常数。
+\begin{enumerate}
+\item 按照一阶微扰理论，若系统在 $t=-\infty$ 时初态为 $c_a=1,c_b=0$，则在 $t=\infty$ 发现状态 $b$ 的几率是多少？
+\item 在 $\tau\to0$ 的极限下，$H'_{ab}=\alpha\delta(t)$。计算（a）中表达式的这一极限，并与习题 11.4 比较。
+\item 考虑相反的极端 $\omega_0\tau\gg1$，（a）中表达式的极限是什么？这是绝热定理的一个例子（见第11.5.2节）。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 11.9}{$\ast\ast$}
+式（11.32）的两项分别来自 $\cos(\omega t)$ 的正、负频部分。舍去其中一项，相当于将微扰写成
+\[H'_{ba}=\frac{V_{ba}}2e^{-i\omega t},\qquad H'_{ab}=\frac{V_{ab}}2e^{i\omega t}.\]
+后者来自哈密顿矩阵的厄米性。拉比指出，若计算开始时采用这种旋波近似，则方程（11.17）可精确求解，无须微扰理论，也无须弱磁场假设。
+\begin{enumerate}
+\item 用上述旋波近似求解方程（11.17），取 $c_a(0)=1,c_b(0)=0$。用拉比振荡频率
+\[\omega_r=\frac12\sqrt{(\omega-\omega_0)^2+(|V_{ab}|/\hbar)^2}\]
+表示 $c_a(t),c_b(t)$。
+\item 确定跃迁几率 $P_{a\to b}(t)$，证明它不大于1，并验证 $|c_a(t)|^2+|c_b(t)|^2=1$。
+\item 验证微扰很小时，跃迁几率简化为微扰理论结果（式（11.35）），并解释这里“微扰很小”的精确含义。
+\item 经过多长时间系统第一次回到初始状态？
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 11.10}{}
+作为向下跃迁的一种机制，自发发射与热受激发射（以黑体辐射为光源的受激发射）在竞争。证明，在室温 $T=300\,\mathrm K$ 下，热受激发射在远低于 $5\times10^{12}\,\mathrm{Hz}$ 的频率下占主导地位，而自发发射在远高于该频率时占主导地位。对于可见光，哪种机制占主导地位？
+\end{problem}
+
+\begin{problem}{习题 11.11}{}
+若已知电磁场的基态能量密度 $\rho_0(\omega)$，不需要绕道爱因斯坦的 $A,B$ 系数就可推导自发发射速率，因为这只是受激发射的特例。假定基态在每个经典模式都由一个光子组成：
+\begin{enumerate}
+\item 为求出经典模式，考虑边长为 $l$、原点位于一角的空立方体盒子。真空中电磁场满足
+\[\left(\frac1{c^2}\frac{\partial^2}{\partial t^2}-\nabla^2\right)f(x,y,z,t)=0,\]
+其中 $f$ 代表 $\vec E$ 或 $\vec B$ 的任意分量。证明：通过分离变量并在所有六个表面施加 $f=0$ 的边界条件，可求得驻波模式
+\[f_{n_xn_yn_z}=A\cos(\omega t)\sin\!\left(\frac{n_x\pi x}{l}\right)\sin\!\left(\frac{n_y\pi y}{l}\right)\sin\!\left(\frac{n_z\pi z}{l}\right),\quad
+\omega=\frac{\pi c}{l}\sqrt{n_x^2+n_y^2+n_z^2}.\]
+每个正整数三重态对应两种偏振模式。
+\item 光子能量为 $E=h\nu=\hbar\omega$，故波模的能量为
+\[E_{n_xn_yn_z}=\frac{2\pi\hbar c}{l}\sqrt{n_x^2+n_y^2+n_z^2}.\]
+若每个模式有一个光子，在 $\dd\omega$ 的频率范围内单位体积总能量是多少？写成 $l^{-3}\dd E=\rho_0(\omega)\dd\omega$ 的形式并读出 $\rho_0(\omega)$。提示：参考图5.3。
+\item 利用所得结果以及式（11.54）求自发发射速率，并与式（11.63）比较。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{例题 11.1}{}
+假设一电荷 $q$ 固定在弹簧上，约束沿 $x$ 轴振动。开始时处于谐振子状态 $\ket n$，然后通过自发发射衰变为状态 $\ket{n'}$。求允许的跃迁、发射光子的频率、第 $n$ 个定态的寿命及平均辐射功率；与相同能量的经典谐振子的平均辐射功率比较。经典加速电荷的辐射功率由拉莫尔公式 $P=q^2a^2/(6\pi\epsilon_0c^3)$ 给出。
+\end{problem}
+
+\begin{problem}{习题 11.12}{}
+激发态的半衰期 $t_{1/2}$ 是指在较大样品中有半数原子发生跃迁所需的时间。求 $t_{1/2}$ 与 $\tau$（状态的“寿命”）之间的关系。
+\end{problem}
+
+\begin{problem}{习题 11.13}{}
+计算氢原子 $n=2$ 的四个状态的寿命，以秒为单位。提示：需要计算形如 $\langle\psi_{100}|x|\psi_{200}\rangle$、$\langle\psi_{100}|y|\psi_{211}\rangle$ 等矩阵元。记住 $x=r\sin\theta\cos\phi$、$y=r\sin\theta\sin\phi$、$z=r\cos\theta$。这些积分大多数为零，开始计算之前仔细检查。
+\end{problem}
+
+\begin{problem}{习题 11.14}{}
+从 $L_z$ 与 $x,y,z$ 的对易关系
+\[[L_z,x]=i\hbar y,\qquad[L_z,y]=-i\hbar x,\qquad[L_z,z]=0,\]
+给出 $\Delta m$ 的选择定则和式（11.76）：当 $m'=m$ 时，$x,y$ 的矩阵元为零；当 $m'=m\pm1$ 时，$x$ 的矩阵元等于 $\pm i$ 乘 $y$ 的矩阵元，且 $z$ 的矩阵元为零。提示：把每个对易式夹在 $\bra{n'\ell'm'}$ 和 $\ket{n\ell m}$ 之间。
+\end{problem}
+
+\begin{problem}{习题 11.15}{$\ast\ast$}
+求 $\Delta\ell$ 的选择定则。
+\begin{enumerate}
+\item 推导对易关系
+\[[L^2,[L^2,\vec r]]=2\hbar^2(\vec rL^2+L^2\vec r).\]
+提示：先证明
+\[[L^2,z]=2i\hbar(xL_y-yL_x-i\hbar z).\]
+利用这一点，以及 $\vec r\cdot\vec L=\vec r\cdot(\vec r\times\vec p)=0$，证明
+\[[L^2,[L^2,z]]=2\hbar^2(zL^2+L^2z),\]
+从 $z$ 推广到 $\vec r$ 十分容易。
+\item 把这个对易式夹在 $\bra{n'\ell'm'}$ 和 $\ket{n\ell m}$ 之间，运算并指出其含义。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 11.16}{$\ast\ast$}
+氢原子电子处于 $n=3,\ell=0,m=0$ 的状态，经一系列电偶极跃迁衰变至基态。
+\begin{enumerate}
+\item 有哪些衰变路径？按 $\ket{300}\to\ket{n\ell m}\to\ket{n'\ell'm'}\to\cdots\to\ket{100}$ 的形式写出每条路径。
+\item 如果有许多原子处于该态，通过每条路径衰变的分支比是多少？
+\item 该态的寿命是多少？提示：一旦开始第一次跃迁，就不再处于 $\ket{300}$ 态，因此计算寿命时只需考虑每条路径的第一步。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{例题 11.2}{}
+质量为 $m$ 的粒子以波矢 $\vec k'$ 入射，经势 $V(\vec r)$ 散射（如图11.11），利用费米黄金规则求其微分散射截面。
+\begin{center}\input{figures/chapter11/fig_ex_11_2.tex}\end{center}
+\end{problem}
+
+\begin{problem}{习题 11.17}{$\ast\ast$}
+在光电效应中，若光子能量 $\hbar\omega$ 大于电子结合能，光可使原子电离。考虑氢原子基态的光电效应，电子以动量 $\hbar\vec k$ 逸出。取电子初态为氢原子基态 $\psi_0(\vec r)$（式（4.80）），终态为 $\psi_f=l^{-3/2}e^{i\vec k\cdot\vec r}$，如例题11.2。
+\begin{enumerate}
+\item 对沿 $z$ 轴方向偏振的光，使用费米黄金规则计算在偶极近似下电子射入立体角 $\dd\Omega$ 的速率。
+提示：使用 $ze^{i\vec k\cdot\vec r}=-i(\dd/\dd k_z)e^{i\vec k\cdot\vec r}$ 计算矩阵元，把 $\dd/\dd k_z$ 移出积分号，剩余积分可直接计算。
+\item 光电截面定义为
+\[\sigma(k)=\frac{R_{i\to\mathrm{all}}\hbar\omega}{\frac12\epsilon_0E_0^2c},\qquad
+\hbar\omega=\frac{\hbar^2k^2}{2m}-E_1.\]
+分子是能量吸收速率，分母是入射光强。将（a）的结果对全部角度积分，求 $R_{i\to\mathrm{all}}$ 并计算光电截面。
+\item 求紫外光波长为 $220\,\mathring{\mathrm A}$ 时的截面具体数值。注意这是入射光波长，而非散射电子波长。以 $\mathrm{Mb}$ 表示答案，$1\,\mathrm{Mb}=10^{-22}\,\mathrm{m^2}$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{例题 11.3}{}
+设粒子处在宽度为 $a$ 的无限深方势阱的基态：
+\[\psi^i(x)=\sqrt{\frac2a}\sin\!\left(\frac{\pi x}{a}\right),\qquad0<x<a.\]
+若逐渐将右壁移到 $2a$，用绝热定理说明最终状态及能量变化；再与右壁突然移动到 $2a$ 的情况比较。
+\begin{center}\input{figures/chapter11/fig_ex_11_3.tex}\end{center}
+\end{problem}
+
+\begin{problem}{例题 11.4}{}
+静止在原点、质量为 $m$、电荷为 $-e$ 的电子处于磁场中。磁场大小 $B_0$ 恒定，方向以恒定角速度 $\omega$ 扫过张角为 $\alpha$ 的圆锥：
+\[\vec B(t)=B_0[\sin\alpha\cos(\omega t)\vec i+\sin\alpha\sin(\omega t)\vec j+\cos\alpha\vec k].\]
+哈密顿算符为
+\[\hat H(t)=\frac{e}{m}\vec B\cdot\vec S
+=\frac{\hbar\omega_1}{2}\begin{pmatrix}\cos\alpha&e^{-i\omega t}\sin\alpha\\e^{i\omega t}\sin\alpha&-\cos\alpha\end{pmatrix},\qquad\omega_1=\frac{eB_0}{m}.\]
+设开始时电子沿 $\vec B(0)$ 方向自旋向上，$\chi(0)=(\cos(\alpha/2),\sin(\alpha/2))^{\mathsf T}$。求含时演化及沿瞬时磁场方向自旋向下的跃迁几率，讨论绝热极限。
+\begin{center}\input{figures/chapter11/fig_ex_11_4.tex}\end{center}
+\end{problem}
+
+\begin{problem}{习题 11.18}{$\ast$}
+质量为 $m$ 的粒子处于无限深方势阱基态（式（2.22））。势阱突然扩大到原来的2倍，即势阱右壁从 $a$ 移到 $2a$，使波函数瞬间不受干扰。对粒子能量测量：
+\begin{enumerate}
+\item 最可能的结果是什么？获得该结果的几率是多少？
+\item 下一个最可能的结果是什么，几率是多少？假设测量得到该值；关于能量守恒，你的结论是什么？
+\item 能量期望值是多少？提示：如果发现面对一个无穷级数，尝试另一种方法。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 11.19}{}
+粒子处于经典频率为 $\omega$ 的谐振子基态，此时弹性常数突然变为4倍，因此 $\omega'=2\omega$；开始时不改变波函数，随后波函数按新哈密顿量演化。测量能量仍能得到 $\hbar\omega/2$ 的几率是多少？得到 $\hbar\omega$ 的几率是多少？
+\end{problem}
+
+\begin{problem}{习题 11.20}{$\ast\ast$}
+对式（11.97）中的哈密顿量，验证式（11.103）满足含时薛定谔方程，并验证式（11.105）也满足，根据归一化要求证明系数的平方和等于1。所引公式见例题11.4及原书。
+\end{problem}
+
+\begin{problem}{习题 11.21}{$\ast$}
+在例题11.4中，求经过一个周期的贝里相位。提示：用式（11.105）求总相位改变，并减去动力学部分。需要把 $\lambda$（式（11.104））展开到 $\omega/\omega_1$ 的一阶。
+\end{problem}
+
+\begin{problem}{习题 11.22}{}
+$\delta$ 函数势阱（式（2.117））有唯一的束缚态（式（2.132））。当 $\alpha$ 由 $\alpha_1$ 逐渐变到 $\alpha_2$ 时，计算几何相位的变化。如果 $\alpha$ 以恒定速率增加（$\dd\alpha/\dd t=c$），此过程中动力学相位变化是多少？提示：将式（11.93）代入含时薛定谔方程，求解 $\dot\gamma$；假设 $\dot\alpha$ 可以忽略不计。
+\end{problem}
+
+\begin{problem}{习题 11.23}{$\ast\ast\ast$}
+\small
+在习题11.1中，$\dot f=k(t)f$ 的解为 $f(t)=e^{K(t)}f(0)$，其中 $K(t)=\int_0^tk(t')\dd t'$。这提示薛定谔方程的解可能是
+\[\Psi(t)=e^{\hat G(t)}\Psi(0),\qquad \hat G(t)=-\frac{i}{\hbar}\int_0^t\hat H(t')\dd t'.\]
+但一般 $\hat H(t_1)$ 和 $\hat H(t_2)$ 不对易，所以上式并不成立。
+\begin{enumerate}
+\item 利用上式计算 $i\hbar\partial\Psi/\partial t$。注意指数运算符表示幂级数 $e^{\hat G}=1+\hat G+\hat G^2/2!+\cdots$。证明：若 $[\hat G,\hat H]=0$，则 $\Psi$ 满足薛定谔方程。
+\item 验证在 $[\hat G,\hat H]\ne0$ 的一般情况下，修正解为
+\[\begin{aligned}
+\Psi(t)=\bigg\{1&-\frac{i}{\hbar}\int_0^t\hat H(t_1)\dd t_1\\
+&+\left(-\frac{i}{\hbar}\right)^2\int_0^t\hat H(t_1)\left[\int_0^{t_1}\hat H(t_2)\dd t_2\right]\dd t_1\\
+&+\left(-\frac{i}{\hbar}\right)^3\int_0^t\hat H(t_1)\left[\int_0^{t_1}\hat H(t_2)\left[\int_0^{t_2}\hat H(t_3)\dd t_3\right]\dd t_2\right]\dd t_1+\cdots\bigg\}\Psi(0).
+\end{aligned}\]
+每项算符均按时间顺序排列：最近的 $\hat H$ 在最左侧，$t\ge t_1\ge t_2\ge\cdots$。定义时序积
+\[T[\hat H(t_i)\hat H(t_j)]=\begin{cases}\hat H(t_i)\hat H(t_j),&t_i\ge t_j,\\\hat H(t_j)\hat H(t_i),&t_j\ge t_i,\end{cases}\]
+并类似地推广到多个算符。
+\item 证明
+\[T[\hat G\hat G]=-\frac2{\hbar^2}\int_0^t\hat H(t_1)\left[\int_0^{t_1}\hat H(t_2)\dd t_2\right]\dd t_1,\]
+并推广到 $\hat G$ 的高次幂。在指数式中用 $T[\hat G^n]$ 代替 $\hat G^n$，得到戴森公式
+\[\Psi(t)=T\!\left[e^{-\frac{i}{\hbar}\int_0^t\hat H(t')\dd t'}\right]\Psi(0).\]
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 11.24}{$\ast\ast$}
+\small
+从 $\hat H_0\psi_n=E_n\psi_n$、$\langle\psi_n|\psi_m\rangle=\delta_{nm}$ 出发，发展多能级系统的含时微扰理论。在 $t=0$ 加上 $\hat H'(t)$，总哈密顿量为 $\hat H=\hat H_0+\hat H'(t)$。
+\begin{enumerate}
+\item 将式（11.10）推广为 $\Psi(t)=\sum_nc_n(t)\psi_ne^{-iE_nt/\hbar}$，证明
+\[\dot c_m=-\frac{i}{\hbar}\sum_nc_nH'_{mn}e^{i(E_m-E_n)t/\hbar},\qquad H'_{mn}=\langle\psi_m|\hat H'|\psi_n\rangle.\]
+\item 若初态为 $\psi_N$，在一阶微扰理论中证明
+\[c_N(t)\approx1-\frac{i}{\hbar}\int_0^tH'_{NN}(t')\dd t',\qquad
+c_m(t)\approx-\frac{i}{\hbar}\int_0^tH'_{mN}(t')e^{i(E_m-E_N)t'/\hbar}\dd t'\quad(m\ne N).\]
+\item 假设 $\hat H'$ 为常量，在 $t=0$ 加上，在 $T$ 后去掉。求从 $N$ 态到 $M$ 态（$M\ne N$）的跃迁几率随 $T$ 的变化。
+\item 现在设 $\hat H'=V\cos(\omega t)$。按常规假设，证明跃迁只发生在能量 $E_M=E_N\pm\hbar\omega$ 的态上，跃迁几率为
+\[P_{N\to M}=|V_{MN}|^2\frac{\sin^2[(E_N-E_M\pm\hbar\omega)T/(2\hbar)]}{(E_N-E_M\pm\hbar\omega)^2}.\]
+\item 假设多能级系统处在非相干电磁辐射中。参考第11.2.3节，证明受激发射的跃迁几率由与两能级系统相同的公式（11.54）给出。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 11.25}{}
+对习题11.24的（c）和（d），计算 $c_m(t)$ 至二阶近似，验证归一化条件 $\sum_m|c_m(t)|^2=1$ 并讨论差别。若要计算仍留在初始状态 $\psi_N$ 的几率，使用 $|c_N(t)|^2$ 和 $1-\sum_{m\ne N}|c_m(t)|^2$ 哪个更好？
+\end{problem}
+
+\begin{problem}{习题 11.26}{}
+粒子开始（$t=0$）处于无限深方势阱第 $N$ 个态。现在势阱底部暂时上升，内部电势均匀但随时间变化：$V_0(t)$，且 $V_0(0)=V_0(T)=0$。
+\begin{enumerate}
+\item 利用式（11.116）严格求解 $c_m(t)$，证明波函数相位改变，但无跃迁发生。用 $V_0(t)$ 表示相位改变 $\phi(T)$。
+\item 用一阶微扰理论分析同一问题，并比较结果。
+\end{enumerate}
+当微扰仅在势中增加一个依赖 $t$、不依赖 $x$ 的常数时，结果与无限深方势阱本身无关。与习题1.8比较。
+\end{problem}
+
+\begin{problem}{习题 11.27}{$\ast$}
+质量为 $m$ 的粒子开始处于一维无限深方势阱基态。$t=0$ 时把一块“砖”放入势阱，使势变为
+\[V(x)=\begin{cases}V_0,&0\le x\le a/2,\\0,&a/2<x\le a,\\\infty,&\mbox{\songti 其他地方},\end{cases}\]
+其中 $V_0\ll E_1$。经过时间 $T$，砖被移走，对粒子能量测量。在一阶微扰理论中求测得能量 $E_2$ 的几率。
+\end{problem}
+
+\begin{problem}{习题 11.28}{}
+我们学习过受激发射、受激吸收和自发发射，但为什么没有自发吸收呢？
+\end{problem}
+
+\begin{problem}{习题 11.29}{$\ast\ast\ast$}
+\small
+\textbf{磁共振。}静止在稳恒磁场 $B_0\vec k$ 中、自旋为 $1/2$ 的粒子，其旋磁比为 $\gamma$，以拉莫尔频率 $\omega_0=\gamma B_0$ 开始进动。现在施加横向射频场，总磁场为
+\[\vec B=B_{\mathrm{rf}}\cos(\omega t)\vec i-B_{\mathrm{rf}}\sin(\omega t)\vec j+B_0\vec k.\]
+\begin{enumerate}
+\item 写出该体系的 $2\times2$ 哈密顿矩阵（式（4.158））。
+\item 若 $\chi(t)=(a(t),b(t))^{\mathsf T}$，证明
+\[\dot a=\frac i2(\Omega e^{i\omega t}b+\omega_0a),\qquad
+\dot b=\frac i2(\Omega e^{-i\omega t}a-\omega_0b),\qquad\Omega\equiv\gamma B_{\mathrm{rf}}.\]
+\item 从初值 $a_0,b_0$ 验证一般解为
+\[\begin{aligned}
+a(t)&=\left\{a_0\cos\frac{\omega't}{2}+\frac i{\omega'}[a_0(\omega_0-\omega)+b_0\Omega]\sin\frac{\omega't}{2}\right\}e^{i\omega t/2},\\
+b(t)&=\left\{b_0\cos\frac{\omega't}{2}+\frac i{\omega'}[b_0(\omega-\omega_0)+a_0\Omega]\sin\frac{\omega't}{2}\right\}e^{-i\omega t/2},\\
+\omega'&=\sqrt{(\omega-\omega_0)^2+\Omega^2}.
+\end{aligned}\]
+\item 若开始时自旋向上（$a_0=1,b_0=0$），求跃迁到自旋向下态的几率随时间变化的关系。
+\item 固定 $\omega_0,\Omega$，以 $\omega$ 为自变量画共振曲线
+\[P(\omega)=\frac{\Omega^2}{(\omega-\omega_0)^2+\Omega^2}.\]
+在 $\omega=\omega_0$ 时函数最大；求“半峰宽” $\Delta\omega$。
+\item 由于 $\omega_0=\gamma B_0$，可利用实验观察共振确定磁偶极矩。在核磁共振实验中，以 $10000\,\mathrm G$ 的静态磁场和振幅 $0.01\,\mathrm G$ 的射频场测量质子 $g$ 因子。共振频率及共振曲线宽度各是多少？以 $\mathrm{Hz}$ 表示（质子磁矩可参考第7.5节）。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 11.30}{$\ast\ast$}
+直接从电场中带电粒子的哈密顿量重新获得第11.2.1节结果。电磁波由势
+\[\vec A=\frac{\vec E_0}{\omega}\sin(\vec k\cdot\vec r-\omega t),\qquad\varphi=0,\qquad\vec E_0\cdot\vec k=0,\quad\omega=c|\vec k|\]
+描述。
+\begin{enumerate}
+\item 求平面波的电场和磁场。
+\item 哈密顿量写成 $H^0+H'$，其中 $H^0$ 是无电磁波时的哈密顿量。证明忽略正比于 $E_0^2$ 的项后
+\[\hat H'(t)=\frac e{2im\omega}e^{i\vec k\cdot\vec r}\vec E_0\cdot\hat{\vec p}\,e^{-i\omega t}
+-\frac e{2im\omega}e^{-i\vec k\cdot\vec r}\vec E_0\cdot\hat{\vec p}\,e^{i\omega t}.\]
+第一项对应吸收，第二项对应发射。
+\item 在偶极近似 $e^{i\vec k\cdot\vec r}\approx1$ 下，当偏振沿 $z$ 轴，证明吸收矩阵元为 $V_{ba}=-(\omega_0/\omega)\wp E_0$。与式（11.41）比较，差别是否影响第11.2.3或11.3节中的计算？为什么？提示：为将 $\vec p$ 的矩阵元转换为 $\vec r$ 的矩阵元，证明 $im[\hat H_0,\vec r]=\hbar\hat{\vec p}$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 11.31}{$\ast\ast\ast$}
+式（11.38）忽略了电场的空间变化。实际电场应为 $\vec E(\vec r,t)=\vec E_0\cos(\vec k\cdot\vec r-\omega t)$。对位于原点、满足 $\vec k\cdot\vec r\ll1$ 的原子，保留一阶修正：
+\[\vec E(\vec r,t)\approx\vec E_0[\cos(\omega t)+(\vec k\cdot\vec r)\sin(\omega t)].\]
+第一项给出允许的电偶极跃迁；第二项导致所谓禁戒的磁偶极和电四极跃迁。
+\begin{enumerate}
+\item 求禁戒跃迁的自发发射速率，不要被对极化和传播方向做平均所困扰，尽管完成计算必须做这种平均。
+\item 对一维谐振子，证明 $n\to n-2$ 的跃迁是禁戒的，适当平均后的速率为
+\[R=\frac{\hbar q^2\omega^3n(n-1)}{15\pi\epsilon_0m^2c^5}.\]
+这里 $\omega$ 是光子频率而非谐振子频率。求禁戒与允许跃迁速率之比，评论这两个术语。
+\item 对氢原子 $2S\to1S$ 跃迁，证明即便禁戒跃迁也是不可能的；事实上，所有高阶多极矩也都不可能，实际衰变为双光子发射。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 11.32}{$\ast\ast\ast$}
+证明：氢原子从 $n,\ell$ 到 $n',\ell'$ 跃迁的自发发射速率为
+\[\frac{e^2\omega_0^3I^2}{3\pi\epsilon_0\hbar c^3}
+\begin{cases}(\ell+1)/(2\ell+1),&\ell'=\ell+1,\\\ell/(2\ell+1),&\ell'=\ell-1,\end{cases}\qquad
+I\equiv\int_0^\infty r^3R_{n\ell}(r)R_{n'\ell'}(r)\dd r.\]
+原子从一个特定 $m$ 值开始，可到满足选择定则的任意 $m'$ 态；注意答案不依赖于 $m$。
+提示：先对 $\ell'=\ell+1$ 计算 $\ket{n\ell m}$ 和 $\ket{n'\ell'm'}$ 之间 $x,y,z$ 的所有非零矩阵元，并求
+\[\sum_{m'=m-1}^{m+1}|\langle n',\ell+1,m'|\vec r|n\ell m\rangle|^2.\]
+再对 $\ell'=\ell-1$ 作相同计算。下列递归公式（$m\ge0$）以及正交关系（4.33）很有用：
+\[(2\ell+1)xP_\ell^m(x)=(\ell+m)P_{\ell-1}^m(x)+(\ell-m+1)P_{\ell+1}^m(x),\]
+\[(2\ell+1)\sqrt{1-x^2}P_\ell^m(x)=P_{\ell-1}^{m+1}(x)-P_{\ell+1}^{m+1}(x).\]
+\end{problem}
+
+\begin{problem}{习题 11.33}{}
+氢原子 $21\,\mathrm{cm}$ 超精细线的自发发射速率可由式（11.63）求得，但这是磁偶极跃迁，应作替换
+\[\wp\longrightarrow\frac1cM=\frac1c\langle1|(\vec\mu_e+\vec\mu_p)|0\rangle,\qquad
+\vec\mu_e=-\frac e{m_e}\vec S_e,\quad\vec\mu_p=\frac{5.59e}{2m_p}\vec S_p.\]
+$\ket0,\ket1$ 分别为单态与三重态。由于 $m_p\gg m_e$，可忽略质子贡献，于是
+\[A=\frac{\omega_0^3e^2}{3\pi\epsilon_0\hbar c^5m_e^2}|\langle1|\vec S_e|0\rangle|^2.\]
+使用任意一个三重态，计算矩阵元模平方，代入实际数据求三重态的跃迁速率及寿命。
+\end{problem}
+
+\begin{problem}{习题 11.34}{数值实验；$\ast\ast$}
+粒子开始处于区间 $0\le x\le a$ 的无限深方势阱基态。现在一势垒慢慢竖起，稍微偏离中心：
+\[V(x)=f(t)\delta\!\left(x-\frac a2-\epsilon\right),\]
+其中 $f(t)$ 从0逐渐增到 $\infty$。按绝热定理，粒子将处于演化哈密顿量的基态。
+\begin{enumerate}
+\item 求出并画出 $t\to\infty$ 时的基态。提示：此时在 $a/2+\epsilon$ 处有一个不可穿透势垒，粒子限于势阱左侧“一半”。
+\item 求出 $t$ 时刻基态能量的超越方程。可用变量 $z=ka$、$T=maf(t)/\hbar^2$、$\delta=2\epsilon/a$、$k=\sqrt{2mE}/\hbar$。
+\item 设 $\delta=0$，图解求 $z$，证明 $T$ 从0增到 $\infty$ 时 $z$ 从 $\pi$ 变到 $2\pi$，并解释结果。
+\item 设 $\delta=0.01$，分别对 $T=0,1,5,20,100,1000$ 数值求解 $z$。
+\item 作为 $z,\delta$ 的函数求粒子位于势阱右半部分的几率 $P_r$，利用（d）的数值计算该几率并评论结果。
+\item 绘制相同 $T,\delta$ 下的基态波函数，观察势垒增加时波函数如何被压到左半部分。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 11.35}{}
+\small
+右壁以恒定速度 $v$ 膨胀的无限深方势阱可精确求解，一组完备解为
+\[\Phi_n(x,t)=\sqrt{\frac2w}\sin\!\left(\frac{n\pi x}{w}\right)
+\exp\!\left[\frac{i(mx^2v-2E_n^0at)}{2\hbar w}\right],\]
+其中 $w(t)=a+vt$ 是势阱宽度，$E_n^0=n^2\pi^2\hbar^2/(2ma^2)$ 是初始势阱第 $n$ 个能级，通解为 $\Psi(x,t)=\sum_{n=1}^\infty c_n\Phi_n(x,t)$，系数 $c_n$ 与时间无关。
+\begin{enumerate}
+\item 验证 $\Phi_n$ 满足具有适当边界条件的含时薛定谔方程。
+\item 若粒子初始为基态 $\Psi(x,0)=\sqrt{2/a}\sin(\pi x/a)$，证明
+\[c_n=\frac2\pi\int_0^\pi e^{-i\alpha z^2}\sin(nz)\sin z\,\dd z,\qquad\alpha=\frac{mva}{2\pi^2\hbar}.\]
+$\alpha$ 是度量膨胀速率的无量纲量；此积分不能用初等函数表示。
+\item 假设宽度膨胀为原来的2倍，外部时间由 $w(T_e)=2a$ 确定，内部时间是初始基态含时指数因子的周期。确定 $T_e,T_i$，证明绝热区域对应 $\alpha\ll1$，于是积分中 $e^{-i\alpha z^2}\approx1$。由此求 $c_n$、构造 $\Psi(x,t)$，验证与绝热定理一致。
+\item 证明 $\Psi(x,t)$ 的相因子可写成
+\[\theta(t)=-\frac1\hbar\int_0^tE_1(t')\dd t',\qquad E_n(t)=\frac{n^2\pi^2\hbar^2}{2mw(t)^2}.\]
+讨论结果，几何相位是多少？若势阱收缩回到原来位置，这个周期的贝里相位是多少？
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 11.36}{}
+\small
+\textbf{受驱谐振子。}质量为 $m$、频率为 $\omega$ 的一维谐振子受驱动力 $F(t)=m\omega^2f(t)$，其中 $f(t)$ 为具有长度量纲的给定函数。哈密顿量为
+\[\hat H(t)=-\frac{\hbar^2}{2m}\frac{\partial^2}{\partial x^2}+\frac12m\omega^2x^2-m\omega^2xf(t).\]
+设 $t=0$ 第一次加力，$t\le0$ 时 $f(t)=0$。
+\begin{enumerate}
+\item 设谐振子从原点由静止开始运动（$x_c(0)=\dot x_c(0)=0$），求其经典位置。
+\item 若初始量子态为无驱动力时第 $n$ 个本征态 $\psi_n(x)$，证明含时薛定谔方程的解为
+\[\Psi(x,t)=\psi_n(x-x_c)\exp\!\left\{\frac i\hbar\left[-\left(n+\frac12\right)\hbar\omega t+m\dot x_c\!\left(x-\frac{x_c}2\right)+\frac{m\omega^2}2\int_0^tf(t')x_c(t')\dd t'\right]\right\}.\]
+\item 证明 $H(t)$ 的本征函数和本征值为
+\[\psi_n(x,t)=\psi_n(x-f),\qquad E_n(t)=\left(n+\frac12\right)\hbar\omega-\frac12m\omega^2f^2.\]
+\item 在绝热近似下证明 $x_c(t)\approx f(t)$；对这里作为时间导数的约束条件给出精确绝热判据。提示：将 $\sin[\omega(t-t')]$ 写成 $(1/\omega)(\dd/\dd t')\cos[\omega(t-t')]$，用分部积分。
+\item 利用（c）（d）证明本例绝热定理 $\Psi(x,t)\approx\psi_n(x,t)e^{i\theta_n(t)}e^{i\gamma_n(t)}$。验证动力学相位的形式正确。几何相位是否符合预期？
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 11.37}{}
+\textbf{量子齐诺悖谬。}假设系统开始处于激发态 $\psi_b$，跃迁到基态 $\psi_a$ 的寿命为 $\tau$。通常对远小于 $\tau$ 的时间 $t$，跃迁几率近似为 $P_{b\to a}=t/\tau$。在 $t$ 后测量，仍在高能态的几率为 $1-t/\tau$；若确实测得高能态，波函数坍缩到 $\psi_b$，过程重新开始。在 $2t$ 时第二次测量，留在高能态的几率为 $(1-t/\tau)^2\approx1-2t/\tau$，与中途不测量相同。然而 $t$ 极小时，跃迁几率应正比于 $t^2$：$P_{b\to a}=\alpha t^2$。
+\begin{enumerate}
+\item 在后一情况下，经过2次测量仍处于高能态的几率是多少？若从未作第一次测量，经过相同时间结果如何？
+\item 在 $t=0$ 到 $t=T$ 之间以均匀、极短的间隔测量 $n$ 次，即在 $T/n,2T/n,\ldots,T$ 测量。系统仍处于高能态的几率是多少？$n\to\infty$ 的极限是多少？解释连续观测下系统永远不会衰变的含义。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 11.38}{数值实验；$\ast\ast$}
+\small
+将习题2.61的定态数值方法推广到含时薛定谔方程。离散空间后有矩阵方程 $H\psi=i\hbar\dot\psi$，解写成 $\psi(t+\Delta t)=U(\Delta t)\psi(t)$。当 $H$ 不含时，$U=e^{-iH\Delta t/\hbar}$。直接近似 $U\approx1-iH\Delta t/\hbar$ 数值不稳定，宜采用凯利形式
+\[U(\Delta t)\approx\frac{1-\frac i2\frac{\Delta t}{\hbar}H}{1+\frac i2\frac{\Delta t}{\hbar}H},\]
+从而
+\[\left(1+\frac i2\frac{\Delta t}{\hbar}H\right)\psi(t+\Delta t)=\left(1-\frac i2\frac{\Delta t}{\hbar}H\right)\psi(t).\]
+这是三对角矩阵线性方程，可高效求解。考虑质量 $m$ 的粒子在一维谐振子势中运动，数值部分取 $m=\omega=\hbar=1$。
+\begin{enumerate}
+\item 证明凯利近似精确到二阶，即与精确指数展开至 $(\Delta t)^2$ 相同；验证它是幺正矩阵。
+\item 用 $N+1=100$ 个空间网格点构造哈密顿矩阵，设无量纲长度 $\xi=\pm10$ 为边界（足够远，可令波函数为零）。数值求两个最低本征值，与精确值比较，画相应本征函数并检查归一化，必要时归一化。
+\item 取 $\Psi(0)=(\psi_0+\psi_1)/\sqrt2$，用上述递推式从 $t=0$ 演化到 $t=4\pi/\omega$，制作视频展示 $\operatorname{Re}\Psi$、$\operatorname{Im}\Psi$ 及 $|\Psi|$，与精确结果比较。提示：先确定精确的时间行为；设 $N_t\Delta t=4\pi/\omega$。为使指数近似保持不变，要 $E\Delta t/\hbar\ll1$，因此需要 $N_t\gg4\pi$，至少约100个时间步。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 11.39}{数值实验；$\ast\ast\ast$}
+当哈密顿量确实含时，只要选择足够小的 $\Delta t$，即可用习题11.38的方法研究演化，在每个时间步中点计算 $H$：
+\[\left[1+\frac i2\frac{\Delta t}{\hbar}H\!\left(t+\frac{\Delta t}2\right)\right]\psi(t+\Delta t)
+=\left[1-\frac i2\frac{\Delta t}{\hbar}H\!\left(t+\frac{\Delta t}2\right)\right]\psi(t).\]
+考虑习题11.36的受驱谐振子，$f(t)=A\sin(\Omega t)$，其中 $A$ 有长度单位，$\Omega$ 为驱动频率。取 $m=\omega=\hbar=A=1$，使用习题11.38的空间离散参数，$N_t=1000$。对 $t=0$ 处于基态的粒子制作视频，展示数值解、精确解以及从 $t=0$ 到 $t=2\pi/\omega$ 的瞬时基态变化，分别取：
+\begin{enumerate}
+\item $\Omega=\omega/5$；按绝热定理，数值解应与瞬时基态接近，允许一个相位差。
+\item $\Omega=5\omega$；结合突变微扰的知识，讨论数值解对驱动力的响应。
+\item $\Omega=6\omega/5$。
+\end{enumerate}
+\end{problem}

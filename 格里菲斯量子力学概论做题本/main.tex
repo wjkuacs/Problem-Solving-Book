@@ -1,29 +1,25 @@
-\documentclass[UTF8,a4paper,12pt,oneside,openany]{ctexbook}
-\usepackage{amsmath,amssymb,enumitem,geometry,fancyhdr,tikz,graphicx}
-\usetikzlibrary{arrows.meta}
-\usepackage[unicode,hidelinks]{hyperref}
-\geometry{left=24mm,right=24mm,top=23mm,bottom=22mm,headheight=16pt}
-\pagestyle{fancy}
-\fancyhf{}
-\fancyhead[L]{格里菲斯量子力学概论做题本}
-\fancyhead[R]{\nouppercase{\leftmark}}
-\fancyfoot[C]{\thepage}
-\renewcommand{\chaptermark}[1]{\markboth{第\thechapter 章\quad #1}{}}
-\setlength{\parindent}{2em}
-\setlength{\emergencystretch}{3em}
-\linespread{1.12}
-\setlist[enumerate]{label=(\alph*),leftmargin=2.5em,itemsep=0.3em,topsep=0.4em}
-% 每题独占一页；章名只放在页眉和 PDF 书签中，不另占章首页。
-\newcommand{\bookchapter}[2]{\clearpage\setcounter{chapter}{#1}\chaptermark{#2}\pdfbookmark[0]{第 #1 章 #2}{ch#1}}
-\newcommand{\problem}[2][]{\clearpage\phantomsection\pdfbookmark[1]{习题 #2}{p#2}\noindent{\large\bfseries 习题 #2}\if\relax\detokenize{#1}\relax\else\quad{\small #1}\fi\par\medskip}
-\newcommand{\avg}[1]{\left\langle #1\right\rangle}
-\newcommand{\dd}{\mathrm{d}}
-\newcommand{\ket}[1]{\lvert #1\rangle}
+\documentclass[11pt,a4paper,oneside,openany]{ctexbook}
+\input{preamble}
 \begin{document}
+\begin{titlepage}\centering
+\vspace*{.23\textheight}
+{\Huge\bfseries 格里菲斯《量子力学概论》\\[.6em]做题本\par}
+\vspace{1.5cm}{\Large 原书第三版\quad 例题与习题\par}
+\vspace{.8cm}{\large 第 1--12 章及线性代数附录\quad 共 550 题\quad 每页一题\par}
+\vfill{\large 姓名：\underline{\hspace{4cm}}\quad 日期：\underline{\hspace{3cm}}\par}
+\end{titlepage}
+\frontmatter\setcounter{tocdepth}{0}\tableofcontents\clearpage\mainmatter
 \input{chapters/chapter1.tex}
 \input{chapters/chapter2.tex}
-\input{chapters/chapter2_10_54.tex}
-\input{chapters/chapter2_55_64.tex}
 \input{chapters/chapter3.tex}
-\input{chapters/chapter3_09_49.tex}
+\input{chapters/chapter4.tex}
+\input{chapters/chapter5.tex}
+\input{chapters/chapter6.tex}
+\input{chapters/chapter7.tex}
+\input{chapters/chapter8.tex}
+\input{chapters/chapter9.tex}
+\input{chapters/chapter10.tex}
+\input{chapters/chapter11.tex}
+\input{chapters/chapter12.tex}
+\input{chapters/appendix.tex}
 \end{document}

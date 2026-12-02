@@ -1,0 +1,16 @@
+% 原书图12.5：a沿x轴，b在xy平面；S的极角theta、方位角phi。
+\begin{tikzpicture}[scale=.82,>=Latex,font=\small]
+\coordinate (O) at (0,0);
+\draw[->] (O)--(-2,-1.15) node[below left] {$x$};
+\draw[->] (O)--(2.65,0) node[right] {$y$};
+\draw[->] (O)--(0,2.6) node[above] {$z$};
+\draw[->,thick] (O)--(-1.25,-.72) node[below] {$\vec a$};
+\draw[->,thick] (O)--(1.45,-.4) node[right] {$\vec b$};
+\draw[->,thick] (O)--(.9,1.85) node[above right] {$\vec S$};
+\draw[dashed] (.9,1.85)--(.9,-.7)--(O);
+\draw[dashed] (.9,-.7)--(1.15,-.96);
+\draw (0,.86) arc[start angle=90,end angle=64,radius=.86] node[midway,above right] {$\theta$};
+\draw (-.75,-.43) .. controls (-.2,-.85) and (.2,-.75) .. (.48,-.37) node[midway,below] {$\phi$};
+\draw (-1.05,-.60) .. controls (-.3,-1.2) and (.9,-.95) .. (1.15,-.32) node[midway,below] {$\eta$};
+\node[below] at (.3,-1.4) {图 12.5};
+\end{tikzpicture}

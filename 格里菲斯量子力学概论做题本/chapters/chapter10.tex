@@ -1,0 +1,280 @@
+\bookchapter{10}{散射}
+
+\begin{problem}{例题 10.1}{}
+\textbf{硬球散射（Hard-sphere scattering）。}设靶是半径为 $R$ 的刚球，入射粒子是一个滚球，它被弹性散射（见图 10.2）。
+
+\textbf{整理提示：}原例题以推导形式给出碰撞参量 $b$ 与散射角 $\theta$ 的关系。请根据图中几何关系求 $\theta(b)$，并包括 $b>R$ 的情形。
+\begin{center}\input{figures/chapter10/fig_10_2.tex}\end{center}
+\end{problem}
+
+\begin{problem}{例题 10.2}{}
+\textbf{硬球散射（续上例）。}对于硬球散射（例 10.1），利用
+\[
+D(\theta)=\frac{b}{\sin\theta}\left|\frac{\dd b}{\dd\theta}\right|
+\]
+求微分散射截面。
+
+\textbf{整理提示：}原例题为计算演示，此处仅保留待计算的任务。
+\end{problem}
+
+\begin{problem}{习题 10.1}{$\ast\ast\ast$}
+\textbf{卢瑟福散射（Rutherford scattering）。}电荷量为 $q_1$、动能为 $E$ 的入射粒子被另一电荷量为 $q_2$ 的静止的重粒子散射。
+\begin{enumerate}
+\item 给出碰撞参量和散射角的关系。
+\item 求微分散射截面。
+\item 证明卢瑟福散射的总截面是无穷大。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 10.2}{$\ast$}
+针对一维和二维散射，构造与式（10.12）相对应的表达式。
+\[
+\psi(r,\theta)\approx A\left[\mathrm e^{\mathrm ikz}+f(\theta)\frac{\mathrm e^{\mathrm ikr}}r\right]\qquad(\mbox{\songti 对于大的 }r).
+\]
+\end{problem}
+
+\begin{problem}{例题 10.3}{}
+\textbf{量子硬球散射。}假定
+\[
+V(r)=\begin{cases}\infty,&r\le a,\\0,&r>a.\end{cases}
+\]
+\textbf{整理提示：}原例题以解答形式展开。求各分波振幅 $a_\ell$、总散射截面的精确级数表达式，并讨论低能极限 $ka\ll1$。可使用外部区域波函数
+\[
+\psi(r,\theta)=A\sum_{\ell=0}^{\infty}\mathrm i^\ell(2\ell+1)
+[j_\ell(kr)+\mathrm ika_\ell h_\ell^{(1)}(kr)]P_\ell(\cos\theta).
+\]
+\end{problem}
+
+\begin{problem}{习题 10.3}{}
+从式（10.32）开始，证明式（10.33）。\textbf{提示：}利用勒让德多项式的正交性，证明具有不同 $\ell$ 值的系数必须分别等于零。
+\[
+\sum_{\ell=0}^\infty\mathrm i^\ell(2\ell+1)[j_\ell(ka)+\mathrm ika_\ell h_\ell^{(1)}(ka)]P_\ell(\cos\theta)=0,
+\]
+\[
+a_\ell=\frac{\mathrm i}{k}\frac{j_\ell(ka)}{h_\ell^{(1)}(ka)}.
+\]
+\end{problem}
+
+\begin{problem}{习题 10.4}{$\ast\ast$}
+考虑球面 $\delta$ 函数壳低能散射：
+\[
+V(r)=\alpha\delta(r-a),
+\]
+其中 $\alpha$ 和 $a$ 是正常数。计算散射振幅 $f(\theta)$、微分截面 $D(\theta)$ 以及总截面 $\sigma$。假定 $ka\ll1$，从而仅有 $\ell=0$ 项起显著作用（为简化问题，从一开始就舍去所有的 $\ell\ne0$ 项）。当然，主要问题是确定 $C_0$。答案用无量纲量 $\beta\equiv2m\alpha a/\hbar^2$ 来表示。
+\end{problem}
+
+\begin{problem}{习题 10.5}{}
+质量为 $m$、能量为 $E$ 的粒子从左边入射到如下势上：
+\[
+V(x)=\begin{cases}0,&x<-a,\\-V_0,&-a\le x\le0,\\\infty,&x>0,\end{cases}
+\]
+其中 $V_0$ 是（正）常数。
+\begin{enumerate}
+\item 设入射波是 $A\mathrm e^{\mathrm ikx}$（其中 $k=\sqrt{2mE}/\hbar$，且 $E<V_0$），求反射波。
+\item 验证反射波振幅与入射波振幅相同。
+\item 对于一个非常深的势阱（$E\ll V_0$），求相移 $\delta$（式（10.40））。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 10.6}{}
+硬球散射（例题 10.3）的分波相移 $\delta_\ell$ 是多少？
+\end{problem}
+
+\begin{problem}{习题 10.7}{}
+求 $\delta$ 函数球壳势散射 $s$ 波（$\ell=0$）的分波相移 $\delta_0(k)$（习题 10.4）。假设当 $r\to0$ 时，径向波函数 $u(r)$ 趋于 $0$。
+\end{problem}
+
+\begin{problem}{习题 10.8}{}
+通过直接代入方法，验证式（10.65）满足式（10.52），即
+\[
+G(r)=-\frac{\mathrm e^{\mathrm ikr}}{4\pi r},\qquad(\nabla^2+k^2)G(\vec r)=\delta^3(\vec r).
+\]
+\textbf{提示：}$\nabla^2(1/r)=-4\pi\delta^3(\vec r)$。
+\end{problem}
+
+\begin{problem}{习题 10.9}{$\ast\ast$}
+对于适当的 $V$ 和 $E$，证明氢原子基态（式（4.80））满足积分形式的薛定谔方程（注意 $E$ 为负值，所以 $k=\mathrm i\kappa$，其中 $\kappa\equiv\sqrt{-2mE}/\hbar$）：
+\[
+\psi(\vec r)=\psi_0(\vec r)-\frac{m}{2\pi\hbar^2}\int
+\frac{\mathrm e^{\mathrm ik|\vec r-\vec r_0|}}{|\vec r-\vec r_0|}V(\vec r_0)\psi(\vec r_0)\,\dd^3r_0.
+\]
+\end{problem}
+
+\begin{problem}{例题 10.4}{}
+\textbf{低能软球散射（Low-energy soft-sphere scattering）。}设
+\[
+V(r)=\begin{cases}V_0,&r\le a,\\0,&r>a.\end{cases}
+\]
+\textbf{整理提示：}原例题为计算演示。用低能玻恩近似求散射振幅、微分截面和总截面。
+\end{problem}
+
+\begin{problem}{例题 10.5}{}
+\textbf{汤川散射（Yukawa scattering）。}汤川势（原子核内部结合的一个粗略模型）具有以下形式：
+\[
+V(r)=\beta\frac{\mathrm e^{-\mu r}}r,
+\]
+其中 $\beta$ 和 $\mu$ 是常数。
+
+\textbf{整理提示：}原例题为推导演示。用玻恩近似求散射振幅 $f(\theta)$。
+\end{problem}
+
+\begin{problem}{例题 10.6}{}
+\textbf{卢瑟福散射（Rutherford scattering）。}若令 $\beta=q_1q_2/(4\pi\epsilon_0)$ 和 $\mu=0$，那么汤川势就变成描述两个点电荷之间相互作用的库仑势。
+
+\textbf{整理提示：}利用例题 10.5 的玻恩近似结果，求散射振幅及微分截面，并与经典卢瑟福散射公式比较。
+\end{problem}
+
+\begin{problem}{习题 10.10}{$\ast$}
+在玻恩近似下，求任意能量的软球散射的散射振幅，并证明所得结果在低能极限情况下变为式（10.82）。
+\end{problem}
+
+\begin{problem}{习题 10.11}{}
+计算式（10.91）中的积分，确定右边的表达式：
+\[
+f(\theta)\approx-\frac{2m\beta}{\hbar^2\kappa}\int_0^\infty\mathrm e^{-\mu r}\sin(\kappa r)\,\dd r
+=-\frac{2m\beta}{\hbar^2(\mu^2+\kappa^2)},\qquad\kappa=2k\sin(\theta/2).
+\]
+\end{problem}
+
+\begin{problem}{习题 10.12}{$\ast\ast$}
+在玻恩近似下，计算汤川势散射的总截面，结果用能量 $E$ 的函数来表示。
+\end{problem}
+
+\begin{problem}{习题 10.13}{$\ast$}
+对于习题 10.4 中的势，
+\begin{enumerate}
+\item 在低能玻恩近似下，计算 $f(\theta)$、$D(\theta)$ 和 $\sigma$；
+\item 在玻恩近似下，计算任意能量情况下的 $f(\theta)$；
+\item 在适当的范围内，证明你的结果与习题 10.4 的答案一致。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 10.14}{}
+在冲激近似下，计算卢瑟福散射角 $\theta$（作为碰撞参量的函数），并证明在适当的极限下所得结果与精确表达式（习题 10.1（a））一致。
+\end{problem}
+
+\begin{problem}{习题 10.15}{$\ast\ast\ast$}
+在二阶玻恩近似下，计算低能软球散射的散射振幅。
+\end{problem}
+
+\begin{problem}{习题 10.16}{$\ast\ast\ast$}
+求解一维薛定谔方程的格林函数，并利用它构造其积分形式（类似于方程（10.66）式）。
+\end{problem}
+
+\begin{problem}{习题 10.17}{$\ast\ast$}
+利用习题 10.16 的结果推导一维散射的玻恩近似（在区间 $-\infty<x<\infty$ 内，原点处无“砖墙”）。也就是，选择 $\psi_0(x)=A\mathrm e^{\mathrm ikx}$，且假定 $\psi(x_0)\approx\psi_0(x_0)$ 来计算积分。证明反射系数具有如下形式：
+\[
+R\approx\left(\frac{m}{\hbar^2k}\right)^2\left|\int_{-\infty}^{\infty}\mathrm e^{2\mathrm ikx}V(x)\,\dd x\right|^2.
+\]
+\end{problem}
+
+\begin{problem}{习题 10.18}{}
+利用一维玻恩近似（习题 10.17），分别计算 $\delta$ 函数（式（2.117））和有限方势阱（式（2.148））势散射的透射系数（$T=1-R$），并将所得结果与精确解（式（2.144）和式（2.172））做比较。
+\end{problem}
+
+\begin{problem}{习题 10.19}{}
+证明光学定理（optical theorem），它将总截面和向前散射振幅的虚部联系起来：
+\[
+\sigma=\frac{4\pi}{k}\operatorname{Im}[f(0)].
+\]
+\textbf{提示：}利用式（10.47）和式（10.48）。
+\end{problem}
+
+\begin{problem}{习题 10.20}{}
+使用玻恩近似确定高斯势散射的总截面：
+\[
+V(r)=A\mathrm e^{-\mu r^2}.
+\]
+用常数 $A$、$\mu$、$m$（入射粒子质量）和 $k=\sqrt{2mE}/\hbar$ 表示你的结果。$E$ 是入射能量。
+\end{problem}
+
+\begin{problem}{习题 10.21}{}
+\small
+\textbf{中子衍射（Neutron diffraction）。}考虑在晶体中散射的中子束（见图 10.14）。中子与晶体中原子核之间的相互作用是短程的，可以近似为
+\[
+V(\vec r)=\frac{2\pi\hbar^2b}{m}\sum_i\delta^3(\vec r-\vec r_i),
+\]
+式中，$\vec r_i$ 是原子核的位置，势的强度用原子核散射长度（nuclear scattering length）$b$ 表示。
+\begin{enumerate}
+\item 在一阶玻恩近似下，证明
+\[
+\frac{\dd\sigma}{\dd\Omega}=b^2\left|\sum_i\mathrm e^{\mathrm i\vec q\cdot\vec r_i}\right|^2,\qquad\vec q\equiv\vec k-\vec k'.
+\]
+\item 考虑原子核排列在间距为 $a$ 的立方晶格上的情况。格点位置为 $\vec r_i=la\vec i+ma\vec j+na\vec k$，其中 $l$、$m$ 和 $n$ 的值都在 $0$ 到 $N-1$ 之间，所以总共有 $N^3$ 个原子核。证明
+\[
+\frac{\dd\sigma}{\dd\Omega}=b^2
+\frac{\sin^2(Nq_xa/2)\sin^2(Nq_ya/2)\sin^2(Nq_za/2)}
+{\sin^2(q_xa/2)\sin^2(q_ya/2)\sin^2(q_za/2)}.
+\]
+\item 对于几个确定的 $N$ 值（$N=1,5,10$），绘制 $\frac1N\frac{\sin^2(Nq_xa/2)}{\sin^2(q_xa/2)}$ 作为 $q_xa$ 的函数，并展示随着 $N$ 的增加，该函数描述的一系列峰会逐渐变得尖锐起来。
+\item 根据（c），对 $N$ 值很大的极限情况，除了其中一个峰值外，其他微分散射截面很小可以忽略。对整数 $l$、$m$ 和 $n$，
+\[
+\vec q=\vec G_{lmn}\equiv\frac{2\pi}{a}(l\vec i+m\vec j+n\vec k).
+\]
+矢量 $\vec G_{lmn}$ 称为倒格矢（reciprocal lattice vectors）。求出出现峰值的散射角 $\theta$。如果中子的波长等于晶格间距 $a$，则三个最小的（非零）散射角是多少？
+\end{enumerate}
+\textbf{评注：}中子衍射是确定晶体结构的一种方法（也可以使用电子和 X 射线，峰值位置的表达式同样适用）。在这问题中，我们研究了晶体的原子立方排列，但是不同的排列（例如六边形）会在不同的角度产生峰值。因此，从散射数据可以推断出晶体结构。
+\begin{center}\input{figures/chapter10/fig_10_14.tex}\end{center}
+\end{problem}
+
+\begin{problem}{习题 10.22}{$\ast\ast\ast$}
+\footnotesize
+\textbf{二维散射理论（Two-dimensional scattering theory）。}参照第 10.2 节，发展二维分波分析理论。
+\begin{enumerate}[itemsep=.15em,topsep=.2em]
+\item 在极坐标 $(r,\theta)$ 中，拉普拉斯函数是
+\[
+\nabla^2=\frac{\partial^2}{\partial x^2}+\frac{\partial^2}{\partial y^2}
+=\frac{\partial^2}{\partial r^2}+\frac1r\frac{\partial}{\partial r}+\frac1{r^2}\frac{\partial^2}{\partial\theta^2}.
+\]
+对具有方位角对称的势（$V(r,\theta)\to V(r)$），求定态薛定谔方程分离变量解。
+\item 通过求解对 $r$ 非常大时的（其中 $V(r)$ 和离心项均为零）径向方程，证明出射的径向波函数具有如下渐近形式：
+\[R(r)\sim\frac{\mathrm e^{\mathrm ikr}}{\sqrt r},\qquad k=\sqrt{2mE}/\hbar.\]
+验证 $A\mathrm e^{\mathrm ikx}$ 形式的入射波是否满足势 $V(r)=0$ 的薛定谔方程（如果使用笛卡儿坐标系，这很简单）。写出类似式（10.12）的二维形式，并将结果同习题 10.2 做比较。
+\item 构造类似方程（10.21）的方程（$V(r)=0$，但离心项不能忽略的区域中的波函数）。
+\item 对于大的 $z$，
+\[
+H_j^{(1)}(z)\sim\sqrt{2/\pi}\,\mathrm e^{-\mathrm i\pi/4}(-\mathrm i)^j\frac{\mathrm e^{\mathrm iz}}{\sqrt z}.
+\]
+利用上式证明
+\[
+f(\theta)=\sqrt{\frac2{\pi k}}\mathrm e^{-\mathrm i\pi/4}\sum_{j=-\infty}^{\infty}(-\mathrm i)^jc_j\mathrm e^{\mathrm ij\theta}.
+\]
+\item 将第 10.1.2 节中的结论应用于二维散射问题。用长度 $\dd b$ 代替面积 $\dd\sigma$，散射角的增量 $\dd\theta$ 代替立体角 $\dd\Omega$；微分横截面的作用由下式来扮演：
+\[
+D(\theta)=\left|\frac{\dd b}{\dd\theta}\right|,
+\]
+且靶的“有效”宽度（类似总截面）是 $B=\int_0^{2\pi}D(\theta)\,\dd\theta$。证明
+\[
+D(\theta)=|f(\theta)|^2,\qquad B=\frac4k\sum_{j=-\infty}^{\infty}|c_j|^2.
+\]
+\item 考虑在半径为 $a$ 的硬盘（或者一个三维圆柱形圆柱体）中的散射情况：
+\[V(r)=\begin{cases}\infty,&r\le a,\\0,&r>a.\end{cases}\]
+通过在 $r=a$ 处加上适当的边界条件，确定 $B$。你需要和瑞利公式做类比：
+\[\mathrm e^{\mathrm ikx}=\sum_{j=-\infty}^{\infty}\mathrm i^jJ_j(kr)\mathrm e^{\mathrm ij\theta}.\]
+这里 $J_j$ 是 $j$ 阶贝塞尔函数。在 $0<ka<2$ 范围内，以 $B$ 作为变量 $ka$ 的函数作绘图。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 10.23}{}
+\small
+\textbf{全同粒子的散射（Scattering of identical particles）。}单粒子从固定靶上散射的结果也适用于质心系中两个粒子的散射。由 $\psi(\vec R,\vec r)=\psi_R(\vec R)\psi_r(\vec r)$，$\psi_r(\vec r)$ 满足
+\[
+-\frac{\hbar^2}{2\mu}\nabla^2\psi_r+V(r)\psi_r=E_r\psi_r,
+\]
+（参见习题 5.1）这里 $V(r)$ 是粒子之间的相互作用（假设仅取决于它们之间的距离）。这是一个单粒子薛定谔方程（用约化质量 $\mu$ 代替 $m$）。
+\begin{enumerate}
+\item 证明如果两个粒子是全同（无自旋）玻色子，则 $\psi_r(\vec r)$ 必须是 $\vec r$ 的偶函数（见图 10.15）。
+\item 通过对称化式（10.12）（为什么这是允许的？），在这种情况下，证明散射振幅为
+\[f_B(\theta)=f(\theta)+f(\pi-\theta),\]
+式中，$f(\theta)$ 是固定靶 $V(r)$ 对质量为 $\mu$ 的单个粒子的散射振幅。
+\item 证明，对于 $\ell$ 的所有奇次幂，$f_B$ 的分波振幅均为零。
+\item 如果粒子是全同费米子（处于三重态），那么（a）至（c）的结果会有什么不同。
+\item 证明全同费米子的散射振幅在 $\pi/2$ 处为零。
+\item 画出卢瑟福散射中费米子和玻色子微分散射截面的对数（式（10.93））。
+\end{enumerate}
+\begin{center}\input{figures/chapter10/fig_10_15.tex}\end{center}
+\end{problem}
+
+\begin{problem}{习题 10.24}{}
+重做习题 10.5，但是这次用势阱代替势垒（$V_0\to-V_0$）。在（c）部分的位置，取 $\sqrt{2mV_0}\,a/\hbar=10$，绘制作 $ka$（从 $0$ 到 $20$）的函数的相移函数图。
+\end{problem}

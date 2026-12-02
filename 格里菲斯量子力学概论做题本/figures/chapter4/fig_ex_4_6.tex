@@ -1,0 +1,13 @@
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small]
+\draw[thick](-2,0)arc[start angle=180,end angle=360,x radius=2,y radius=.55];
+\draw[thick](.3,.544)..controls(1.5,.5)and(2,.3)..(2,0);
+\draw[thick](-2,0)..controls(-2,.3)and(-1.5,.5)..(-.3,.544);
+\draw(-.3,-1.6)--(-.3,1.5);\draw(.3,-1.6)--(.3,1.5);
+\foreach \y in {-1.6,-1.48,...,1.5}{\draw(-.3,\y)arc[start angle=180,end angle=360,x radius=.3,y radius=.07];}
+\draw(-.3,1.5)arc[start angle=180,end angle=0,x radius=.3,y radius=.07];
+\draw[->](0,1.6)--(0,2.1)node[above]{$\vec B$};
+\draw[->](0,-.68)--(-1.35,-.4)node[midway,below]{$b$};
+\fill(-1.42,-.388)circle(.055)node[below left]{$q$};
+\draw[<->](-.3,-1.85)--(.3,-1.85)node[midway,below]{$2a$};
+\draw[->](-.18,.63)arc[start angle=230,end angle=320,x radius=.25,y radius=.07];\node[left]at(-.3,.62){$I$};
+\end{tikzpicture}

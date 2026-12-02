@@ -1,0 +1,108 @@
+\bookchapter{12}{跋}
+
+\begin{problem}{习题 12.1}{}
+\textbf{纠缠态（Entangled states）。}纠缠态的一个经典例子是自旋单态
+$\frac{1}{\sqrt2}(\ket{\uparrow\downarrow}-\ket{\downarrow\uparrow})$：两个粒子体系的状态不能写成两个单粒子状态波函数的乘积，因此我们也无法单独讨论这两个粒子的“状态”。你可能想知道这是不是一个人为造的错误概念——也许单粒子状态的某些线性组合可以使体系退纠缠。证明下列定理：
+
+考虑两能级体系，$\ket{\phi_a}$、$\ket{\phi_b}$，且 $\langle\phi_i|\phi_j\rangle=\delta_{ij}$（例如，$\ket{\phi_a}$ 表示自旋向上、$\ket{\phi_b}$ 表示自旋向下）。对任意的单粒子状态 $\ket{\psi_r}$ 和 $\ket{\psi_s}$，两粒子体系状态
+\[
+\alpha\ket{\phi_a(1)}\ket{\phi_b(2)}+\beta\ket{\phi_b(1)}\ket{\phi_a(2)}
+\]
+（$\alpha\ne0$ 和 $\beta\ne0$）都不能表示为乘积形式 $\ket{\psi_r(1)}\ket{\psi_s(2)}$。
+
+\textbf{提示：}把 $\ket{\psi_r}$ 和 $\ket{\psi_s}$ 分别写成 $\ket{\phi_a}$ 和 $\ket{\phi_b}$ 的线性组合。
+\end{problem}
+
+\begin{problem}{习题 12.2}{}
+\textbf{爱因斯坦盒子（Einstein's Boxes）。}在 EPR 佯谬提出之前，有一个有趣的前兆，爱因斯坦提出了下面的理想实验。想象一个粒子被限制在一个盒子里（换句话说，把它当作一维无限方势阱）。它处于基态，当引入一个不可穿透的隔板时，它将盒子分成 $B_1$ 和 $B_2$ 两半，这样一来，粒子在其中任何一半中被发现的几率相同。现在，将两部分移开相距很远，对 $B_1$ 进行测量查看粒子是否在 $B_1$ 中。如果答案是肯定的，我们马上就知道，粒子不在（远处的）盒子 $B_2$ 中。
+\begin{enumerate}
+\item 爱因斯坦会怎么说呢？
+\item 哥本哈根学派是如何解释的？在对 $B_1$ 测量之后，$B_2$ 中的波函数是什么？
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 12.3}{}
+\small
+（局域）确定性（“隐变量”）理论的一个例子是……经典力学！假设我们用宏观物体（比如棒球）代替电子和质子进行贝尔实验。（通过一种双向投球机）以相反方向发射它们，其旋转矢量大小相同但方向相反（角动量），$\vec S_a$ 和 $\vec S_b=-\vec S_a$。这些都是经典物体——它们的角动量方向可以指向任何位置，且角动量的方向是在发射时已经设定好的（比如说随机的）。现在，放置在发射点两侧 $10\,\mathrm m$ 左右的探测器开始测量各自棒球的旋转矢量。然而，为了符合贝尔定理的条件，它们只记录沿 $\vec a$ 和 $\vec b$ 方向的 $S$ 分量的符号：
+\[
+A\equiv\operatorname{sign}(\vec a\cdot\vec S_a),\qquad B\equiv\operatorname{sign}(\vec b\cdot\vec S_b).
+\]
+因此，在任何给定的试验中，每个探测器仅记录 $+1$ 或 $-1$。在本题中，“隐变量”是 $\vec S_a$ 的实际方向，由极角 $\theta$ 和方位角 $\phi$ 指定：$\lambda=(\theta,\phi)$。
+\begin{enumerate}
+\item 选择如图 12.5 所示的坐标轴，$\vec a$ 和 $\vec b$ 位于 $x$--$y$ 平面内，$\vec a$ 沿 $x$ 轴方向，证明
+\[
+A(\vec a,\lambda)B(\vec b,\lambda)=-\operatorname{sign}[\cos\phi\cos(\phi-\eta)],
+\]
+其中 $\eta$ 为 $\vec a$ 和 $\vec b$ 之间的夹角（取值范围 $-\pi$ 到 $+\pi$）。
+\item 假设棒球发射（$\vec S_a$）指向任何一个方向的可能性一样，计算 $P(\vec a,\vec b)$。
+\item 在 $\eta=-\pi$ 到 $+\pi$ 范围内，作图 $P(\vec a,\vec b)$；并在同一图上绘出量子公式（式（12.4），取 $\theta\to\eta$）。$\eta$ 取什么值，该隐变量理论与量子力学结果一致？
+\item 验证你的结果满足式（12.12）所表示的贝尔不等式。\textbf{提示：}矢量 $\vec a$、$\vec b$ 和 $\vec c$ 定义单位球体表面上的三个点，贝尔不等式可以用这些点之间的距离来表示。
+\end{enumerate}
+\begin{center}\input{figures/chapter12/fig_12_5.tex}\end{center}
+\end{problem}
+
+\begin{problem}{例题 12.1}{}
+在标准基矢中
+\[
+e_1=\begin{pmatrix}1\\0\end{pmatrix},\qquad e_2=\begin{pmatrix}0\\1\end{pmatrix},
+\]
+分别表示沿 $z$ 方向的自旋向上和自旋向下（式（4.149）），构造沿 $x$ 方向电子自旋向上的密度矩阵。
+\end{problem}
+
+\begin{problem}{习题 12.4}{}
+\begin{enumerate}
+\item 证明式（12.17）至式（12.20），即纯态密度算符 $\hat\rho=\ket\Psi\bra\Psi$ 满足
+\[
+\rho^2=\rho,\qquad\rho^\dagger=\rho,\qquad \operatorname{Tr}(\rho)=1,\qquad \avg A=\operatorname{Tr}(\rho A).
+\]
+\item 证明密度算符随时间演化由下面方程确定：
+\[
+i\hbar\frac{\dd\hat\rho}{\dd t}=[\hat H,\hat\rho].
+\]
+这是由 $\hat\rho$ 来表示的薛定谔方程。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 12.5}{}
+对沿 $y$ 方向的自旋向下的电子重复例题 12.1 的计算。
+\end{problem}
+
+\begin{problem}{例题 12.2}{}
+构造一个电子处于自旋向上或自旋向下（沿 $z$ 轴方向）的密度矩阵，其自旋向上或自旋向下几率相等。
+\end{problem}
+
+\begin{problem}{习题 12.6}{}
+设混合态密度算符为 $\hat\rho=\sum_k p_k\ket{\psi_k}\bra{\psi_k}$，其中 $0\le p_k\le1$、$\sum_kp_k=1$。
+\begin{enumerate}
+\item 证明式（12.31）至式（12.34），即
+\[
+\rho^\dagger=\rho,\qquad\operatorname{Tr}(\rho)=1,\qquad\avg A=\operatorname{Tr}(\rho A),
+\]
+\[
+i\hbar\frac{\dd\hat\rho}{\dd t}=[\hat H,\hat\rho]\qquad\left(\mbox{\songti 对所有的 }k,\ \frac{\dd p_k}{\dd t}=0\right).
+\]
+\item 证明 $\operatorname{Tr}(\rho^2)\le1$，且仅当 $\rho$ 表示纯态时才等于 $1$。
+\item 证明：当且仅当 $\rho$ 表示纯态时，$\rho^2=\rho$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 12.7}{}
+\begin{enumerate}
+\item 构造电子状态处于沿 $x$ 轴自旋向上（几率为 $1/3$）或沿 $y$ 轴自旋向下（几率为 $2/3$）的密度矩阵。
+\item 对（a）中的电子，计算 $\avg{S_y}$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 12.8}{}
+\begin{enumerate}
+\item 证明自旋 $1/2$ 粒子的最常见的密度矩阵可以用 $3$ 个实数（$a_1$、$a_2$、$a_3$）表示：
+\[
+\rho=\frac12\begin{pmatrix}1+a_3&a_1-\mathrm ia_2\\a_1+\mathrm ia_2&1-a_3\end{pmatrix}
+=\frac12(1+\vec a\cdot\vec\sigma),
+\]
+其中 $\sigma_1$、$\sigma_2$、$\sigma_3$ 是 $3$ 个泡利矩阵。\textbf{提示：}它必须是厄米的，且它的迹必须是 $1$。
+\item 在文献中，$\vec a$ 称为布洛赫矢量（Bloch vector）。证明：当且仅当 $|\vec a|=1$ 时，$\rho$ 表示纯态；对于 $|\vec a|<1$，则表示混合态。\textbf{提示：}使用习题 12.6（c）结果。这样，自旋 $1/2$ 的密度矩阵对应于半径为 $1$ 的布洛赫球（Bloch sphere）中的一点。表面上的点是纯态，内部的点是混合态。
+\item 如果布洛赫矢量的尖端位于如下情况：（i）北极（$\vec a=(0,0,1)$），（ii）球体的中心（$\vec a=(0,0,0)$）和（iii）南极（$\vec a=(0,0,-1)$），对 $S_z$ 测量得到 $+\hbar/2$ 的几率是多少？
+\item 如果纯态的布洛赫矢量位于赤道上，且方位角为 $\phi$；求系统该纯态的旋量 $\chi$。
+\end{enumerate}
+\end{problem}

@@ -1,0 +1,177 @@
+\bookchapter{9}{WKB近似}
+\begin{problem}{例题 9.1}{}
+具有两个垂直壁的势阱。设有一底部凹凸不平的无限深方势阱（见图9.2）：
+\[V(x)=\begin{cases}\mbox{某些特定的函数},&0<x<a,\\\infty,&\mbox{其他地方}.\end{cases}\]
+在势阱内部假定 $E>V(x)$，利用WKB近似与两端边界条件确定能量量子化条件。
+\begin{center}\input{figures/chapter9/fig_ex_9_1.tex}\end{center}
+\end{problem}
+\begin{problem}{习题 9.1}{$\ast$}
+无限深方势阱中有一高度为 $V_0$ 且延伸至势阱一半的“搁板”，使用WKB近似确定能量允许值 $E_n$（见图7.3）：
+\[V(x)=\begin{cases}V_0,&0<x<a/2,\\0,&a/2<x<a,\\\infty,&\mbox{其他地方}.\end{cases}\]
+结果用 $V_0$ 和 $E_n^0=(n\pi\hbar)^2/(2ma^2)$（无搁板的无限深方势阱的第 $n$ 个允许能级）表示。假设 $E_1^0>V_0$，但是不能假设 $E_n\gg V_0$。将你的结果与第7.1.2节中使用一阶微扰理论得到的结果做比较。注意，当 $V_0$ 非常小（微扰理论区域）或 $n$ 非常大（WKB半经典区域）时，它们是一致的。
+\begin{center}\input{figures/chapter9/fig_9_1.tex}\end{center}
+\end{problem}
+\begin{problem}{习题 9.2}{$\ast\ast$}
+另一种推导WKB公式（式（9.10））的方法是基于 $\hbar$ 做幂级数展开。受自由粒子波函数 $\psi=A\exp(\pm\mathrm i px/\hbar)$ 的启发，写出
+\[\psi(x)=\mathrm e^{\mathrm i f(x)/\hbar},\]
+其中 $f(x)$ 为某个复函数。（注意：这里不失一般性——因为任何一非零函数都可以写成这种形式。）
+\begin{enumerate}
+\item 将此代入薛定谔方程（式（9.1）），并证明 $\mathrm i\hbar f''-(f')^2+p^2=0$。
+\item 将 $f(x)$ 按 $\hbar$ 的幂级数展开：$f(x)=f_0(x)+\hbar f_1(x)+\hbar^2f_2(x)+\cdots$，然后比较 $\hbar$ 的同次幂项系数得
+\[(f_0')^2=p^2,\qquad \mathrm i f_0''=2f_0'f_1',\qquad \mathrm i f_1''=2f_0'f_2'+(f_1')^2,\ldots.\]
+\item 解出 $f_0(x)$ 和 $f_1(x)$，并证明，取 $\hbar$ 的一次项近似时，可以重新得到式（9.10）。
+\end{enumerate}
+注意：负数的对数定义为 $\ln(-z)=\ln z+\mathrm i n\pi$，其中 $n$ 为奇数。如果这个公式对你来说是新的话，尝试在两边同时求幂，你立刻就明白它的出处了。
+\end{problem}
+\begin{problem}{例题 9.2}{}
+伽莫夫的 $\alpha$ 衰变理论。$\alpha$ 粒子带电 $2e$，受到剩余原子核（电荷 $Ze$）的库仑排斥，但首先必须克服一个已知势垒。用深度 $V_0$ 的有限深方势阱表示核束缚力，延伸到 $r_1$（即原子核半径），然后与库仑排斥势接合，如图9.5，并将逃逸机制确定为量子隧穿。对发射能量为 $E$ 的 $\alpha$ 粒子，确定外侧转折点 $r_2$，并估算其WKB隧穿因子及核衰变寿命。
+\begin{center}\input{figures/chapter9/fig_ex_9_2.tex}\end{center}
+\end{problem}
+\begin{problem}{习题 9.3}{$\ast$}
+使用式（9.23）近似计算能量为 $E$ 的粒子通过高度为 $V_0>E$ 且宽度为 $2a$ 的有限方势垒时的透射几率。将得到的答案与精确结果（习题2.33）进行比较，由WKB方法得到的结果在 $T\ll1$ 时，应简化到该结果。
+\end{problem}
+\begin{problem}{习题 9.4}{$\ast\ast$}
+利用式（9.26）和式（9.29），计算 $\mathrm U^{238}$ 和 $\mathrm{Po}^{212}$ 的寿命。提示：核物质的密度相对恒定（即所有核的密度相同），所以经验上 $r_1^3$ 与 $A$（质子数加中子数）成比例。根据经验，$r_1\approx(1.25\,\mathrm{fm})A^{1/3}$。
+发射 $\alpha$ 粒子的能量可以用爱因斯坦公式 $E=mc^2$ 推导出来：
+\[E=m_pc^2-m_dc^2-m_\alpha c^2,\]
+其中 $m_p$、$m_d$、$m_\alpha$ 分别是母核、子核和 $\alpha$ 粒子（$\mathrm{He}^4$ 核）的质量。为了弄清楚子核是什么，注意 $\alpha$ 粒子包含两个质子和两个中子，所以 $Z$ 减少2而 $A$ 减少4。查找相关的核质量。对于 $v$ 的估算，使用公式 $E=\frac12m_\alpha v^2$；这忽略了原子核内部的势能（负值），当然低估了 $v$ 值，但这是在目前这个阶段里我们所能做的最好的。顺便提及，实验中两者的寿命分别为 $6\times10^9$ 年和 $0.5\,\mu\mathrm s$。
+\end{problem}
+\begin{problem}{习题 9.5}{}
+齐纳隧穿。在半导体中，电场（如果足够大）可以在能带之间产生跃迁，这种现象称为齐纳隧穿。如图9.7所示，一均匀电场 $\vec E=-E_0\vec i$，其中 $H'=-eE_0x$，使能带和位置有关。然后电子就有可能从价带（下）隧穿到导带（上）；这种现象是齐纳二极管的基础。将带隙看作电子通过的势垒大小，根据 $E_g$ 和 $E_0$（以及 $m,\hbar,e$）求出隧穿几率。
+\begin{center}\input{figures/chapter9/fig_9_5.tex}\end{center}
+\end{problem}
+\begin{problem}{例题 9.3}{}
+单垂直壁势阱。想象由一垂直阱壁（$x=0$）和一倾斜阱壁（见图9.11）构成的势阱，在这种情况下 $\psi(0)=0$。利用WKB连接公式求其量子化条件，并考虑“半谐振子” $V(x)=\frac12m\omega^2x^2$（$x>0$；$x=0$处为硬壁）的能量允许值。
+\begin{center}\input{figures/chapter9/fig_ex_9_3.tex}\end{center}
+\end{problem}
+\begin{problem}{例题 9.4}{}
+无垂直壁势阱。对于两端均为倾斜壁的势阱，分别将向上和向下倾斜的转折点两侧的WKB波函数连接起来。对图9.12所示势阱，推导其能量量子化条件。
+\begin{center}\input{figures/chapter9/fig_ex_9_4.tex}\end{center}
+\end{problem}
+\begin{problem}{习题 9.6}{$\ast\ast$}
+重新审视“弹跳球”。考虑球（质量为 $m$）在地板上弹性弹跳这一经典问题的量子力学模拟。
+\begin{enumerate}
+\item 作为地面以上高度 $x$ 的函数，势能是多少？（对于负 $x$ 值，势是无限大，球根本无法到达。）
+\item 求解该势的薛定谔方程，结果用适当的艾里函数表示（注意 $\operatorname{Bi}(z)$ 在 $z$ 很大时发散，因此必须舍弃）。不必归一化 $\psi(x)$。
+\item 取 $g=9.80\,\mathrm{m/s^2}$，$m=0.100\,\mathrm{kg}$，以焦耳为单位求出前四个能量允许值，结果保留3位有效数字。提示：参考Milton Abramowitz和Irene A.Stegun的数学函数手册，第478页；符号定义在第450页。
+\item 在该引力场中，电子基态能量是多少？单位为eV。这个电子平均离地有多高？提示：使用位力定理求 $\langle x\rangle$。
+\end{enumerate}
+\end{problem}
+\begin{problem}{习题 9.7}{}
+使用WKB近似分析反弹球（习题9.6）。
+\begin{enumerate}
+\item 用 $m,g,\hbar$ 表示能量允许值 $E_n$。
+\item 将习题9.6（c）中给出的特定值代入，并将WKB近似得到的前四个能量值与“精确”结果进行比较。
+\item 量子数 $n$ 必须有多大才能使球的平均高度达到离地1m？
+\end{enumerate}
+\end{problem}
+\begin{problem}{习题 9.8}{$\ast$}
+利用WKB近似求解谐振子的能量允许值。
+\end{problem}
+\begin{problem}{习题 9.9}{$\ast$}
+质量为 $m$ 的粒子处于谐振子的第 $n$ 能级上（角频率 $\omega$）。
+\begin{enumerate}
+\item 求转折点 $x_2$。
+\item 在线性势能误差（式（9.33），但转折点在 $x_2$ 处）达到1\%之前，此时距转折点上方有多远距离 $d$？即，如果
+\[\frac{V(x_2+d)-V_{\rm lin}(x_2+d)}{V(x_2)}=0.01,\]
+那么，$d$ 是多少？
+\item 只要 $z\ge5$，$\operatorname{Ai}(z)$ 的渐近形式的精度为1\%。对于（b）中的 $d$ 值，求满足 $\alpha d\ge5$ 时的最小值 $n$。（对于任何大于该值的 $n$，存在一个重叠区域，其中线性势的精度可以达到1\%，而且大 $z$ 艾里函数的形式也准确到1\%。）
+\end{enumerate}
+\end{problem}
+\begin{problem}{习题 9.10}{$\ast\ast$}
+推导倾斜向下的转折点处连接公式，并证明式（9.51）。
+\end{problem}
+\begin{problem}{习题 9.11}{$\ast\ast$}
+\small
+使用适当的连接公式分析倾斜壁势垒的散射问题（见图9.13）。提示：先把WKB波函数写成以下形式：
+\[\psi(x)\approx\begin{cases}
+\dfrac1{\sqrt{p(x)}}\left[A\mathrm e^{\frac{\mathrm i}\hbar\int_{x_1}^xp(x')\dd x'}+B\mathrm e^{-\frac{\mathrm i}\hbar\int_{x_1}^xp(x')\dd x'}\right],&x<x_1,\\[6pt]
+\dfrac1{\sqrt{|p(x)|}}\left[C\mathrm e^{\frac1\hbar\int_{x_1}^x|p(x')|\dd x'}+D\mathrm e^{-\frac1\hbar\int_{x_1}^x|p(x')|\dd x'}\right],&x_1<x<x_2,\\[6pt]
+\dfrac F{\sqrt{p(x)}}\mathrm e^{\frac{\mathrm i}\hbar\int_{x_2}^xp(x')\dd x'},&x>x_2.
+\end{cases}\]
+不要假设 $C=0$。计算隧穿几率 $T=|F|^2/|A|^2$，并证明在较宽、高势垒的情况下，结果简化为式（9.23）。
+\begin{center}\input{figures/chapter9/fig_9_11.tex}\end{center}
+\end{problem}
+\begin{problem}{习题 9.12}{$\ast$；数值实验}
+对于“半谐振子”（例题9.3），绘图将能级 $n=3$ 的归一化WKB波函数与精确解波函数做比较。你必须通过尝试才能确定修补区域的宽度。注意：你可以直接求 $p(x)$ 的积分，但也可以进行数值积分。你需要对 $|\psi_{\rm WKB}|^2$ 做数值积分才能归一化波函数。
+\end{problem}
+\begin{problem}{习题 9.13}{$\ast\ast$}
+利用WKB近似求一般幂律势的能量允许值。设 $V(x)=\alpha|x|^\nu$，其中 $\nu$ 是正数。对 $\nu=2$ 验证你的结果。
+\end{problem}
+\begin{problem}{习题 9.14}{$\ast\ast$}
+对习题2.52中的势，利用WKB近似求其束缚态能量，并与精确结果比较：$-[(9/8)-(1/\sqrt2)]\hbar^2\alpha^2/m$。
+\end{problem}
+\begin{problem}{习题 9.15}{}
+对于球对称势，我们可以将WKB近似应用于径向部分求解（式（4.37））。在 $l=0$ 的情况下，将式（9.48）表示为以下形式是合理的：
+\[\int_0^{r_0}p(r)\,\dd r=(n-1/4)\pi\hbar,\]
+其中 $r_0$ 是转折点（实际上，我们将 $r=0$ 视为一无限高阱垒壁）。利用该公式估计如下对数势中粒子能量允许值：$V(r)=V_0\ln(r/a)$（$V_0$ 和 $a$ 为常数）。仅对 $l=0$ 的情况进行讨论。证明：能级间隔与质量无关。
+\end{problem}
+\begin{problem}{习题 9.16}{$\ast\ast$}
+利用式（9.52）中的WKB近似形式，
+\[\int_{r_1}^{r_2}p(r)\,\dd r=(n'-1/2)\pi\hbar,\]
+估算氢原子的束缚态能量。不要忘记有效势中的离心项（式（4.38））。下列积分可能有用：
+\[\int_a^b\frac1x\sqrt{(x-a)(b-x)}\,\dd x=\frac\pi2(\sqrt b-\sqrt a)^2.\]
+这里在 $n$ 上加了一撇，是因为没有理由假设它就对应于玻尔公式中的 $n$。相反，通过计算径向波函数中的节点数，它对给定 $l$ 的状态进行排序。在第4章给出的记号中，$n'=N=n-l$（式（4.67））。将此代入，展开平方根式 $\sqrt{1+\epsilon}=1+\epsilon/2-\epsilon^2/8+\cdots$，并将结果与玻尔公式做比较。
+\end{problem}
+
+\begin{problem}{习题 9.17}{$\ast\ast\ast$}
+\footnotesize
+如图9.14所示，考虑对称双势阱情况。我们感兴趣的是 $E<V(0)$ 的束缚态。
+\begin{enumerate}
+\item 写出如下区域的WKB波函数：（i）$x>x_2$；（ii）$x_1<x<x_2$；（iii）$0<x<x_1$。在 $x_1$ 和 $x_2$ 处加上适当连接公式（对在 $x_2$ 处的，已在式（9.47）给出；你需要自己求出 $x_1$ 处的连接公式），证明：
+\[\psi(x)\approx\begin{cases}
+\dfrac D{\sqrt{|p(x)|}}\exp\left[-\dfrac1\hbar\displaystyle\int_{x_2}^{x}|p(x')|\dd x'\right],&\text{(i)},\\[5pt]
+\dfrac{2D}{\sqrt{p(x)}}\sin\left[\dfrac1\hbar\displaystyle\int_x^{x_2}p(x')\dd x'+\dfrac\pi4\right],&\text{(ii)},\\[5pt]
+\dfrac D{\sqrt{|p(x)|}}\left[2\cos\theta\,\mathrm e^{\frac1\hbar\int_x^{x_1}|p(x')|\dd x'}+\sin\theta\,\mathrm e^{-\frac1\hbar\int_x^{x_1}|p(x')|\dd x'}\right],&\text{(iii)},
+\end{cases}\]
+其中 $\theta=\hbar^{-1}\int_{x_1}^{x_2}p(x)\dd x$。
+\item 由于 $V(x)$ 是对称的，所以只需考虑偶（$+$）和奇（$-$）波函数，对前者有 $\psi'(0)=0$，对后者 $\psi(0)=0$。证明：它们导致下列量子化条件：
+\[\tan\theta=\pm2\mathrm e^\phi,\qquad\phi=\frac1\hbar\int_{-x_1}^{x_1}|p(x')|\dd x'.\]
+该式确定了（近似的）能量允许值（注意：$E$ 含在 $x_1$ 和 $x_2$ 中，所以 $\theta$ 和 $\phi$ 均为 $E$ 的函数）。
+\item 我们对高而（或者）宽的中心势垒特别感兴趣，此时 $\phi$ 很大，所以 $\mathrm e^\phi$ 十分巨大。式（9.60）则告诉我们 $\theta$ 必须非常接近 $\pi$ 的半奇数倍。鉴于此，将 $\theta$ 记为 $\theta=(n+1/2)\pi+\epsilon$，其中 $|\epsilon|\ll1$，证明量子化条件变为
+\[\theta\approx(n+1/2)\pi\mp\tfrac12\mathrm e^{-\phi}.\]
+\item 假设每个势阱都是抛物线：
+\[V(x)=\begin{cases}\frac12m\omega^2(x+a)^2,&x<0,\\\frac12m\omega^2(x-a)^2,&x>0.\end{cases}\]
+画出此势示意图，求出 $\theta$（式（9.59）），并证明：
+\[E_n^\pm\approx(n+1/2)\hbar\omega\mp\frac{\hbar\omega}{2\pi}\mathrm e^{-\phi}.\]
+评注：如果中间势垒不可穿透（$\phi\to\infty$），得到的仅是两个分离的谐振子，能量 $E_n=(n+1/2)\hbar\omega$ 为双重简并，因为粒子可能在左边势阱中，也可能在右边势阱中。当中间势垒变为有限时（将两个势阱“连通”起来），简并度被解除。偶态 $\psi_n^+$ 的能量稍低，奇态 $\psi_n^-$ 的能量稍高。
+\item 设粒子从右边的势阱开始运动，或者更确切地说初态为
+\[\Psi(x,0)=\frac1{\sqrt2}(\psi_n^++\psi_n^-),\]
+假设相位正常地选取一任意个值，则初始粒子将集中在左边的势阱中。证明它在两个势阱之间来回振荡，周期为 $\tau=(2\pi^2/\omega)\mathrm e^\phi$。
+\item 对（d）中所描述的势，计算 $\phi$，并证明对 $V(0)\gg E$，$\phi\sim m\omega a^2/\hbar$。
+\end{enumerate}
+\begin{center}\input{figures/chapter9/fig_9_17.tex}\end{center}
+\end{problem}
+\begin{problem}{习题 9.18}{}
+斯塔克效应中的隧穿：把一个原子置于外电场中，原则上原子内的电子可隧穿，从而使原子电离。问题：在通常的斯塔克效应实验中，这种情况可能发生吗？这种可能性发生的几率可以利用一个粗略的一维模型来估算。设想粒子处在一非常深的有限势阱中（见第2.6节）。
+\begin{enumerate}
+\item 从势阱底部向上测量，基态能量是多少？假设 $V_0\gg\hbar^2/(ma^2)$。提示：这是无限深方势阱（宽度 $2a$）的基态能量。
+\item 现在引入微扰 $H'=-\alpha x$（对于处在电场 $\vec E=-\mathcal E_{\rm ext}\vec i$ 的电子，有 $\alpha=e\mathcal E_{\rm ext}$）。假设它相对较弱（$\alpha a\ll\hbar^2/(ma^2)$）。画出总势能的图像，注意粒子可以沿 $x$ 正方向隧穿。
+\item 计算隧穿因子 $\gamma$（式（9.23）），并估算粒子逃逸所需的时间（式（9.29））。
+\item 代入一些合理的数据：$V_0=20\,\mathrm{eV}$（通常外层电子的结合能），$a=10^{-10}\,\mathrm m$（通常原子半径的大小），$\mathcal E_{\rm ext}=7\times10^6\,\mathrm{V/m}$（实验室强场），电子的电量 $e$ 和质量 $m$。计算 $\tau$ 并将它与宇宙的年龄做比较。
+\end{enumerate}
+\end{problem}
+\begin{problem}{习题 9.19}{}
+由于量子隧穿效应，在室温下一罐（装满的）啤酒自发倾倒需要多长时间？提示：将其视为质量为 $m$、半径为 $R$、高度为 $h$ 的均匀圆柱体。罐倾斜时，设 $x$ 为其中心高出其平衡位置（$h/2$）的高度。势能为 $mgx$，当 $x$ 达到临界值 $x_0=\sqrt{R^2+(h/2)^2}-h/2$ 时，啤酒罐将倾倒。计算 $E=0$ 时的隧穿几率（式（9.23））。使用式（9.29）和热能 $\frac12mv^2=\frac12k_BT$ 估算其速度。代入合理的数据，并以年为单位给出最终答案。
+\end{problem}
+\begin{problem}{习题 9.20}{}
+\small
+对于 $E<V_{\max}$ 的经典禁戒过程，式（9.23）给出隧穿通过一势垒的（近似）穿透几率。在本题中，我们探讨其互补现象：当 $E>V_{\max}$ 时，势垒的反射（同样是一个经典禁戒的过程）。假设 $V(x)$ 是一个偶数解析函数，它随 $x\to\pm\infty$ 时而趋于零（见图9.15）。问题：类比于式（9.23）的式子是什么？
+\begin{enumerate}
+\item 用显而易见的方法尝试：假设 $|x|\ge a$ 时势为零，在散射区使用WKB近似（式（9.13））：
+\[\psi(x)\approx\begin{cases}A\mathrm e^{\mathrm i kx}+B\mathrm e^{-\mathrm i kx},&x<-a,\\[3pt]
+\dfrac1{\sqrt{p(x)}}[C_+\mathrm e^{\mathrm i\phi(x)}+C_-\mathrm e^{-\mathrm i\phi(x)}],&-a<x<a,\\[3pt]
+C\mathrm e^{\mathrm i kx},&x>a.\end{cases}\]
+在 $\pm a$ 处加上边界条件，求反射几率 $R=|B|^2/|A|^2$。
+遗憾的是，结果（$R=0$）没有给出任何信息。的确，$R$ 是按指数减小的（就像 $E<V_{\max}$ 时的穿透系数一样），但在做近似时，我们却不分好坏地把需要保留的项也都取了近似。这个近似值太过激进。正确的公式是
+\[R=\mathrm e^{-2\lambda},\qquad\lambda=\frac2\hbar\int_0^{y_0}p(\mathrm i y)\,\dd y,\]
+$y_0$ 由 $p(\mathrm i y)=0$ 确定。注意，$\lambda$（如式（9.23）中的 $\gamma$）的值和 $1/\hbar$ 类似；事实上，它是 $\lambda$ 以 $\hbar$ 为幂展开的第一项：$\lambda=c_1/\hbar+c_2+c_3\hbar+c_4\hbar^2+\cdots$。正如所预期的那样，在经典极限下（$\hbar\to0$），$\lambda$ 和 $\gamma$ 变为无穷大，所以 $R$ 和 $T$ 为零。推导式（9.67）并不容易，但让我们看一些例子：
+\item 对于某些正常数 $V_0$ 和 $a$，假设 $V(x)=V_0\operatorname{sech}^2(x/a)$。画出 $V(x)$ 图像，在 $0\le y\le y_0$ 区间画出 $p(\mathrm i y)$ 图像，并证明 $\lambda=(\pi a/\hbar)(\sqrt{2mE}-\sqrt{2mV_0})$。对于给定的 $V_0$，画出 $R$ 与 $E$ 的函数关系图。
+\item 假设 $V(x)=V_0/[1+(x/a)^2]^2$，画出 $V(x)$ 图像，将 $\lambda$ 用椭圆积分表示，画出 $R$ 与 $E$ 的函数关系图。
+\end{enumerate}
+\begin{center}\input{figures/chapter9/fig_9_20.tex}\end{center}
+\end{problem}
+\begin{problem}{习题 9.21}{}
+利用伽莫夫公式（9.29）预测图9.6中曲线的斜率，并与在该图上的测量结果比较。
+\begin{center}\input{figures/chapter9/fig_9_21.tex}\end{center}
+\end{problem}

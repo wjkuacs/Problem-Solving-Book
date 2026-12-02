@@ -1,0 +1,5 @@
+\begin{tikzpicture}[>=Latex,scale=.8]
+\coordinate(A)at(0,0);\coordinate(B)at(5,0);\coordinate(C)at(1.3,3.4);\coordinate(D)at(2.1,1.6);
+\draw(A)--node[below]{$R$}(B);\draw(A)--node[left]{$r_1$}(C)--node[left]{$r_{12}$}(D);\draw(B)--node[left]{$r_1'$}(C);\draw(A)--node[above]{$r_2$}(D);\draw(B)--node[right]{$r_2'$}(D);
+\foreach \p/\l in {A/+e,B/+e,C/-e,D/-e}{\fill(\p)circle(2pt)node[above]{$\l$};}
+\end{tikzpicture}

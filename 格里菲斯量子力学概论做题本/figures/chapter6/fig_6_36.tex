@@ -1,0 +1,36 @@
+% Qualitative trajectories, preserving the source's velocity reversal geometry.
+\begin{tikzpicture}[>=Latex,font=\scriptsize,x=.8cm,y=.8cm]
+% Ball trajectory: same parabola, reversed tangent vectors.
+\foreach \sx/\sy/\reverse in {0/3.5/0,4.4/3.5/1}{
+ \begin{scope}[shift={(\sx,\sy)}]
+ \draw[->](-.25,0)--(3,0)node[right]{$x$};\draw[->](0,-.4)--(0,1.9)node[above]{$y$};
+ \draw[thick,domain=0:2.4,samples=50]plot(\x,{1.3*\x-.38*\x*\x});
+ \draw[fill=white](0,0)circle(2pt);\draw[fill=white](2.4,.9312)circle(2pt);
+ \ifnum\reverse=0
+  \draw[->,thick](.02,.03)--(.55,.715)node[above left]{$\vec v_0$};
+  \draw[->,thick](2.4,.9312)--(2.93,.654)node[right]{$\vec v_1$};
+ \else
+  \draw[->,thick](0,0)--(-.5,-.65)node[left]{$-\vec v_0$};
+  \draw[->,thick](2.4,.9312)--(1.87,1.209)node[above]{$-\vec v_1$};
+ \fi
+ \end{scope}}
+\node at(3.6,2.55){图 6.10\quad 抛球轨迹与速度反向};
+% Charged particle: constant B out of plane. Original orbit bends CCW;
+% reversing v in the same field produces a different orbit (opposite curvature center).
+\begin{scope}[shift={(0,0)}]
+ \draw[->](-.6,0)--(3,0)node[right]{$x$};\draw[->](0,-1.4)--(0,1.9)node[above]{$y$};
+ \draw[thick](-.4,.65)..controls(.7,-.05)and(1.3,.3)..(1.95,.95);
+ \draw[dashed,fill=white](-.4,.65)circle(2pt);\draw[fill=white](1.95,.95)circle(2pt);
+ \draw[->,thick](0,.39)--(.5,.19)node[below]{$\vec v_0$};
+ \draw[->,thick](1.95,.95)--(2.6,1.6)node[above]{$\vec v_1$};
+\end{scope}
+\begin{scope}[shift={(4.4,0)}]
+ \draw[->](-.6,0)--(3,0)node[right]{$x$};\draw[->](0,-1.4)--(0,1.9)node[above]{$y$};
+ \draw[dashed](-.4,.65)..controls(.7,-.05)and(1.3,.3)..(1.95,.95);
+ \draw[dashed,fill=white](-.4,.65)circle(2pt);\draw[dashed,fill=white](1.95,.95)circle(2pt);
+ \draw[->,thick](1.95,.95)--(1.45,.45)node[above left]{$-\vec v_1$};
+ \draw[thick](1.95,.95)..controls(1.05,.05)and(.75,-.65)..(1.5,-1.45);
+ \draw[fill=white](1.15,-.85)circle(2pt);\draw[->,thick](1.15,-.85)--(1.55,-1.5);
+\end{scope}
+\node at(3.6,-2){图 6.11\quad 外磁场中速度反向后的轨迹};
+\end{tikzpicture}

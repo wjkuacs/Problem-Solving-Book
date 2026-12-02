@@ -1,0 +1,5 @@
+\begin{tikzpicture}[>=Latex,scale=.8]
+\draw[->](-3,0)--(3.2,0)node[right]{$x$};\draw[->](0,-.3)--(0,2.5)node[above]{$V(x)$};
+\draw[thick]plot[domain=-2.8:2.8,samples=70](\x,{2*exp(-.5*(\x-.3)^2)});
+\draw(-2.8,1)--(2.9,1)node[right]{$E$};\draw[dashed](-.877,0)--(-.877,1);\draw[dashed](1.477,0)--(1.477,1);\node[below]at(-.877,0){$x_1$};\node[below]at(1.477,0){$x_2$};
+\end{tikzpicture}

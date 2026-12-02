@@ -1,0 +1,9 @@
+% Exact state connections shown in the source, for n=3.
+\begin{tikzpicture}[x=1.55cm,y=1.25cm,>=Latex,font=\small]
+\foreach \x/\y/\s in {0/0/{300},1.7/1/{311},1.7/0/{310},1.7/-1/{31{-1}},3.4/2/{322},3.4/1/{321},3.4/0/{320},3.4/-1/{32{-1}},3.4/-2/{32{-2}}}{
+ \draw (\x-.38,\y)--(\x+.38,\y);\node[above,inner sep=2pt]at(\x,\y){$\s$};}
+\draw[->](.46,.12)--(1.23,.88)node[midway,above left]{$\hat M_+$};
+\draw[->](2.16,1.12)--(2.93,1.88)node[midway,above left]{$\hat M_+$};
+\draw[->](3.86,2.12)--(4.65,2.88)node[midway,above left]{$\hat M_+$};\node[above right]at(4.65,2.88){$\varnothing$};
+\foreach \x/\y in {1.7/1,1.7/0,3.4/2,3.4/1,3.4/0,3.4/-1}{\draw[->](\x,\y-.08)--(\x,\y-.62)node[midway,right]{$\hat L_-$};}
+\end{tikzpicture}

@@ -1,0 +1,14 @@
+\begin{tikzpicture}[scale=.8,font=\small]
+\draw (0,0)--(2,0)--(1,1.7)--cycle;
+\foreach \x/\y/\lab/\dir in {0/0/1/1,2/0/2/-1,1/1.7/3/1}{
+\draw[->,thick] (\x,\y-.38*\dir)--(\x,\y+.38*\dir);
+\draw[fill=white] (\x,\y)circle(.10);
+\node[right] at (\x+.08,\y){\lab};}
+\begin{scope}[xshift=4cm]
+\draw (0,0)rectangle(2,1.7);
+\foreach \x/\y/\lab/\dir in {0/0/1/-1,2/0/2/1,2/1.7/3/-1,0/1.7/4/1}{
+\draw[->,thick] (\x,\y-.38*\dir)--(\x,\y+.38*\dir);
+\draw[fill=white] (\x,\y)circle(.10);
+\node[right] at (\x+.08,\y){\lab};}
+\end{scope}
+\end{tikzpicture}

@@ -1,0 +1,6 @@
+% 原书图 2.3：抛物线初态；横坐标以 a、纵坐标以 Aa^2/4 为尺度，几何关系精确。
+\begin{tikzpicture}[x=4.5cm,y=2cm,>=Latex]
+\draw[->](-.1,0)--(1.3,0)node[right]{$x$};\draw[->](0,-.1)--(0,1.3)node[above]{$\Psi(x,0)$};
+\draw[thick,domain=0:1,samples=60]plot(\x,{4*\x*(1-\x)});
+\node[below]at(1,0){$a$};\node[left]at(0,1){$Aa^2/4$};\node[below left]at(0,0){$0$};
+\end{tikzpicture}

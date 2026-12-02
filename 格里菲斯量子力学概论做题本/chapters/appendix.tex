@@ -1,0 +1,306 @@
+\bookappendix{线性代数}
+
+% 原书 PDF 416--417（印刷页 404--405）。
+\begin{problem}{习题 A.1}{}
+考虑具有复数分量的三维矢量 $a_x\vec{i}+a_y\vec{j}+a_z\vec{k}$。
+\begin{enumerate}
+\item $a_z=0$ 的所有矢量的子集是否构成一个矢量空间？如果是，其维数是多少？如果不是，原因是什么？
+\item 那么 $z$ 分量为 $1$ 的所有矢量的子集呢？提示：两个这样的矢量之和会在子集中吗？零矢量呢？
+\item 分量都相等的矢量子集呢？
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 A.2}{$\ast$}
+考虑 $x$ 中所有小于 $N$ 阶（复系数）多项式的集合。
+\begin{enumerate}
+\item （多项式作为“矢量”）该集合是否构成矢量空间？如果是，请给出一组合适的基矢，并给出空间的维数。如果不是，它缺少哪些定义属性？
+\item 如果我们要求多项式是偶函数呢？
+\item 如果我们要求首项系数（例如，乘以 $x^{N-1}$ 的数）为 $1$ 呢？
+\item 如果我们要求多项式在 $x=1$ 时的值为 $0$ 呢？
+\item 如果我们要求多项式在 $x=0$ 时的值为 $1$ 呢？
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 A.3}{}
+证明：对于给定基矢来说，矢量的分量是唯一的。
+\end{problem}
+
+% 原书 PDF 418（印刷页 406）。
+\begin{problem}{习题 A.4}{}
+假设你从一组非正交的基矢 $\ket{e_1},\ket{e_2},\ldots,\ket{e_n}$ 开始。格拉姆--施密特程序（Gram--Schmidt procedure）是一个产生标准正交归一基 $\ket{e'_1},\ket{e'_2},\ldots,\ket{e'_n}$ 的系统方法。具体如下：
+\begin{enumerate}[label=(\roman*)]
+\item 先把第 $1$ 个基矢归一化（除以它的模）：
+\[\ket{e'_1}=\frac{\ket{e_1}}{\|e_1\|}.\]
+\item 求出第 $2$ 个矢量在第 $1$ 个矢量上的投影，并减去它：
+\[\ket{e_2}-\langle e'_1|e_2\rangle\ket{e'_1}.\]
+这个矢量和 $\ket{e'_1}$ 正交，归一化后可得 $\ket{e'_2}$。
+\item $\ket{e_3}$ 减去其在 $\ket{e'_1}$ 和 $\ket{e'_2}$ 上的投影：
+\[\ket{e_3}-\langle e'_1|e_3\rangle\ket{e'_1}-\langle e'_2|e_3\rangle\ket{e'_2}.\]
+其和 $\ket{e'_1}$、$\ket{e'_2}$ 正交，归一化后可得 $\ket{e'_3}$。如此下去。
+\end{enumerate}
+利用格拉姆--施密特程序对下面三维空间基矢正交归一化：
+\[\begin{aligned}
+\ket{e_1}&=(1+\mathrm{i})\vec{i}+\vec{j}+\mathrm{i}\vec{k},\\
+\ket{e_2}&=\mathrm{i}\vec{i}+3\vec{j}+\vec{k},\\
+\ket{e_3}&=0\vec{i}+2\vec{j}+0\vec{k}.
+\end{aligned}\]
+\end{problem}
+
+\begin{problem}{习题 A.5}{}
+证明施瓦茨不等式（原书式（A.27））：
+\[|\langle\alpha|\beta\rangle|^2\leq\langle\alpha|\alpha\rangle\langle\beta|\beta\rangle.\]
+提示：令 $\ket{\gamma}=\ket{\beta}-(\langle\alpha|\beta\rangle/\langle\alpha|\alpha\rangle)\ket{\alpha}$，并且利用 $\langle\gamma|\gamma\rangle\geq0$。
+\end{problem}
+
+\begin{problem}{习题 A.6}{}
+求矢量
+\[\ket{\alpha}=(1+\mathrm{i})\vec{i}+\vec{j}+\mathrm{i}\vec{k},\qquad
+\ket{\beta}=(4-\mathrm{i})\vec{i}+0\vec{j}+(2-2\mathrm{i})\vec{k}\]
+之间的夹角，按原书式（A.28）的定义：
+\[\cos\theta=\sqrt{\frac{\langle\alpha|\beta\rangle\langle\beta|\alpha\rangle}{\langle\alpha|\alpha\rangle\langle\beta|\beta\rangle}}.\]
+\end{problem}
+
+\begin{problem}{习题 A.7}{}
+证明三角不等式（triangle inequality）：
+\[\bigl\|\ket{\alpha}+\ket{\beta}\bigr\|\leq\|\alpha\|+\|\beta\|.\]
+\end{problem}
+
+% 原书 PDF 422（印刷页 410）。
+\begin{problem}{习题 A.8}{$\ast$}
+给定以下两个矩阵：
+\[A=\begin{pmatrix}-1&1&\mathrm{i}\\2&0&3\\2\mathrm{i}&-2\mathrm{i}&2\end{pmatrix},\qquad
+B=\begin{pmatrix}2&0&-\mathrm{i}\\0&1&0\\\mathrm{i}&3&2\end{pmatrix}.\]
+计算：
+\begin{enumerate}
+\item $A+B$；
+\item $AB$；
+\item $[A,B]$；
+\item $\widetilde A$（转置）；
+\item $A^*$；
+\item $A^\dagger$；
+\item $\det(B)$；
+\item $B^{-1}$。
+\end{enumerate}
+验证 $BB^{-1}=I$。$A$ 存在逆矩阵吗？
+\end{problem}
+
+\begin{problem}{习题 A.9}{}
+利用习题 A.8 中的方矩阵和下面的列矩阵：
+\[a=\begin{pmatrix}\mathrm{i}\\2\mathrm{i}\\2\end{pmatrix},\qquad
+b=\begin{pmatrix}2\\1-\mathrm{i}\\0\end{pmatrix},\]
+求：
+\begin{enumerate}
+\item $Aa$；
+\item $a^\dagger b$；
+\item $\widetilde a Bb$；
+\item $ab^\dagger$。
+\end{enumerate}
+\end{problem}
+
+% 原书 PDF 423（印刷页 411）。
+\begin{problem}{习题 A.10}{}
+构造具体问题中的矩阵，证明任意矩阵 $T$ 可写成：
+\begin{enumerate}
+\item 对称矩阵 $S$ 和反对称矩阵 $A$ 的和。
+\item 实矩阵 $R$ 和虚矩阵 $M$ 的和。
+\item 厄米矩阵 $H$ 和反厄米矩阵 $K$ 的和。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 A.11}{}
+证明原书式（A.52）、（A.53）和（A.58）：
+\[\widetilde{(ST)}=\widetilde T\widetilde S,\qquad
+(ST)^\dagger=T^\dagger S^\dagger,\qquad
+(ST)^{-1}=T^{-1}S^{-1}.\]
+验证两个幺正矩阵的积仍是幺正矩阵。在什么条件下两个厄米矩阵的积是厄米矩阵？两个幺正矩阵的和一定是幺正矩阵吗？两个厄米矩阵的和是厄米矩阵吗？
+\end{problem}
+
+\begin{problem}{习题 A.12}{}
+证明幺正矩阵的行和列构成正交归一集。
+\end{problem}
+
+\begin{problem}{习题 A.13}{}
+注意到 $\det(\widetilde T)=\det(T)$，证明厄米矩阵的行列式是实数，幺正矩阵的行列式的模为 $1$（因此得名），正交矩阵的行列式等于 $+1$ 或 $-1$。
+\end{problem}
+
+% 原书 PDF 424（印刷页 412）。
+\begin{problem}{习题 A.14}{}
+用三维矢量空间中的标准基矢 $\vec{i},\vec{j},\vec{k}$：
+\begin{enumerate}
+\item 构造表示绕 $z$ 轴旋转角度 $\theta$（逆时针，向下看轴指向原点）的矩阵。
+\item 构造表示绕穿过点 $(1,1,1)$ 的轴旋转 $120^\circ$ 的矩阵（沿轴向下看，逆时针方向）。
+\item 构造表示通过 $xy$ 平面反射的矩阵。
+\item 验证所有这些矩阵是否正交，并计算它们的行列式的值。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 A.15}{}
+利用基矢 $\vec{i},\vec{j},\vec{k}$，构造绕 $x$ 轴旋转 $\theta$ 的矩阵 $T_x$，绕 $y$ 轴旋转 $\theta$ 的矩阵 $T_y$。假设我们把基矢变换成
+\[\vec{i}'=\vec{j},\qquad\vec{j}'=-\vec{i},\qquad\vec{k}'=\vec{k},\]
+构造代表基矢变换的矩阵 $S$，并验证 $ST_xS^{-1}$ 和 $ST_yS^{-1}$ 是你所期望得到的吗？
+\end{problem}
+
+\begin{problem}{习题 A.16}{}
+证明矩阵乘法相似变换不变（也就是说如果 $A^eB^e=C^e$，那么 $A^fB^f=C^f$）。一般来讲，对对称性、实数或厄米性相似变换并不保持；然而，如果 $S$ 是幺正矩阵，且 $H^e$ 是厄米的，则 $H^f$ 也是厄米的。证明：当且仅当 $S$ 是幺正的时，$S$ 将把一组正交归一基变换为另一组正交归一基。
+\end{problem}
+
+% 原书 PDF 425（印刷页 413）。
+\begin{problem}{习题 A.17}{$\ast$}
+证明 $\operatorname{Tr}(T_1T_2)=\operatorname{Tr}(T_2T_1)$，进而有
+\[\operatorname{Tr}(T_1T_2T_3)=\operatorname{Tr}(T_2T_3T_1).\]
+但在多数情况下，$\operatorname{Tr}(T_1T_2T_3)=\operatorname{Tr}(T_2T_1T_3)$ 对吗？证明它，或者反驳它。提示：最好的反证方法是找到一个反例——越简单越好！
+\end{problem}
+
+% 原书 PDF 426（印刷页 414）。
+\begin{problem}{例题 A.1}{}
+求下面矩阵的本征值和本征矢：
+\[M=\begin{pmatrix}2&0&-2\\-2\mathrm{i}&\mathrm{i}&2\mathrm{i}\\1&0&-1\end{pmatrix}.\]
+\end{problem}
+
+% 原书 PDF 427--428（印刷页 415--416）。
+\begin{problem}{例题 A.2}{}
+在例题 A.1 中，用于对角化矩阵的相似变换满足
+\[S^{-1}=\begin{pmatrix}1&2&0\\0&1-\mathrm{i}&1\\1&1&0\end{pmatrix}.\]
+\textbf{整理提示：}原书此例是紧接例题 A.1 的对角化演示。求 $S$，并验证 $S$ 将例题 A.1 中的三个本征矢依次变为标准基矢，且 $SMS^{-1}$ 为对角矩阵。
+\end{problem}
+
+% 原书 PDF 430（印刷页 418）。
+\begin{problem}{习题 A.18}{}
+表示 $xy$ 平面转动的 $2\times2$ 矩阵为
+\[T=\begin{pmatrix}\cos\theta&-\sin\theta\\\sin\theta&\cos\theta\end{pmatrix}.\]
+证明（除了某些特殊角度，它们是什么？）这个矩阵没有实本征值。（这反映了这样一个几何事实，对比三维转动不同，平面中这样一个转动下没有矢量不变或向自身。）然而，这个矩阵有复本征值和本征矢。求出它们。构造一个矩阵 $S$ 使 $T$ 对角化，做一个相似变换 $STS^{-1}$，证明它可以使 $T$ 对角化。
+\end{problem}
+
+\begin{problem}{习题 A.19}{}
+求解下面矩阵的本征值和本征矢：
+\[M=\begin{pmatrix}1&1\\0&1\end{pmatrix}.\]
+这个矩阵能对角化吗？
+\end{problem}
+
+\begin{problem}{习题 A.20}{}
+证明特征方程（原书式（A.73））
+\[C_n\lambda^n+C_{n-1}\lambda^{n-1}+\cdots+C_1\lambda+C_0=0\]
+的第一个、第二个和最后一个系数分别是
+\[C_n=(-1)^n,\qquad C_{n-1}=(-1)^{n-1}\operatorname{Tr}(T),\qquad C_0=\det(T).\]
+对于矩阵元为 $T_{ij}$ 的 $3\times3$ 矩阵，$C_1$ 是多少？
+\end{problem}
+
+\begin{problem}{习题 A.21}{}
+很明显，对角矩阵的迹是其本征值之和，其行列式是它们的乘积（参见原书式（A.79））。因此（根据原书式（A.65）和（A.68）），对于任何可对角化矩阵都成立。证明：对任意矩阵有
+\[\det(T)=\lambda_1\lambda_2\cdots\lambda_n,\qquad
+\operatorname{Tr}(T)=\lambda_1+\lambda_2+\cdots+\lambda_n.\]
+（$\lambda$ 是特征方程的 $n$ 个解。在重根的情况下，与 $\lambda$ 线性独立的本征矢可能比解少，但我们仍然计算每个 $\lambda$ 出现的次数。）提示：将特征方程写成如下形式：
+\[(\lambda_1-\lambda)(\lambda_2-\lambda)\cdots(\lambda_n-\lambda)=0,\]
+并用习题 A.20 的结果。
+\end{problem}
+
+\begin{problem}{习题 A.22}{}
+考虑矩阵
+\[M=\begin{pmatrix}1&1\\1&\mathrm{i}\end{pmatrix}.\]
+\begin{enumerate}
+\item 它是正规矩阵吗？
+\item 它可以对角化吗？
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 A.23}{}
+证明：若在一个基矢中两矩阵对易，那么它们在任何基矢中都对易：
+\[[T_1^e,T_2^e]=0\ \Longrightarrow\ [T_1^f,T_2^f]=0.\]
+提示：用原书式（A.64），$T^f=ST^eS^{-1}$。
+\end{problem}
+
+% 原书 PDF 431（印刷页 419）。
+\begin{problem}{习题 A.24}{}
+证明根据原书式（A.88）和（A.90）计算出的 $\widetilde a$ 是 $V$ 的本征矢。
+\par 原书所用定义为
+\[\widetilde a^{(1)}=d_{11}a^{(1)}+d_{21}a^{(2)},\qquad
+\widetilde a^{(2)}=d_{12}a^{(1)}+d_{22}a^{(2)},\]
+其中 $a^{(1)}$ 和 $a^{(2)}$ 是 $T$ 对应同一本征值 $\lambda_0$ 的本征矢，$T$ 与 $V$ 对易，并且
+\[Va^{(1)}=c_{11}a^{(1)}+c_{21}a^{(2)},\qquad
+Va^{(2)}=c_{12}a^{(1)}+c_{22}a^{(2)}.\]
+系数满足
+\[\begin{pmatrix}c_{11}&c_{12}\\c_{21}&c_{22}\end{pmatrix}
+\begin{pmatrix}d_{1i}\\d_{2i}\end{pmatrix}
+=\nu_i\begin{pmatrix}d_{1i}\\d_{2i}\end{pmatrix}.\]
+\end{problem}
+
+\begin{problem}{习题 A.25}{$\ast$}
+考虑下面矩阵：
+\[A=\begin{pmatrix}1&4&1\\4&-2&4\\1&4&1\end{pmatrix},\qquad
+B=\begin{pmatrix}1&-2&-1\\-2&2&-2\\-1&-2&1\end{pmatrix}.\]
+\begin{enumerate}
+\item 验证它们是可对角化的，并且相互对易。
+\item 求 $A$ 的本征值和本征矢，并验证其谱是非简并的。
+\item 证明 $A$ 的本征矢也是 $B$ 的本征矢。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 A.26}{}
+考虑下面矩阵：
+\[A=\begin{pmatrix}2&2&-1\\2&-1&2\\-1&2&2\end{pmatrix},\qquad
+B=\begin{pmatrix}2&-1&2\\-1&5&-1\\2&-1&2\end{pmatrix}.\]
+\begin{enumerate}
+\item 验证它们是可对角化的，并且相互对易。
+\item 求 $A$ 的本征值和本征矢，并验证其谱是简并的。
+\item 你在（b）中得到的本征矢也是 $B$ 的本征矢吗？如果不是，找出两个矩阵的共同本征矢。
+\end{enumerate}
+\end{problem}
+
+% 原书 PDF 432（印刷页 420）。
+\begin{problem}{习题 A.27}{}
+对于所有 $\ket{\alpha}$ 和 $\ket{\beta}$，厄米线性变换必须满足
+\[\langle\alpha|\widehat T\beta\rangle=\langle\widehat T\alpha|\beta\rangle.\]
+证明：对所有的矢量 $\ket{\gamma}$，$\langle\gamma|\widehat T\gamma\rangle=\langle\widehat T\gamma|\gamma\rangle$ 也是 $\widehat T$ 为厄米变换的充分条件（这点令人意外）。
+提示：先令 $\ket{\gamma}=\ket{\alpha}+\ket{\beta}$，再令 $\ket{\gamma}=\ket{\alpha}+\mathrm{i}\ket{\beta}$。
+\end{problem}
+
+\begin{problem}{习题 A.28}{$\ast$}
+令
+\[T=\begin{pmatrix}1&1-\mathrm{i}\\1+\mathrm{i}&0\end{pmatrix}.\]
+\begin{enumerate}
+\item 验证 $T$ 是厄米的。
+\item 求它的本征值（注意它们是实的）。
+\item 求归一化的本征矢（注意它们是正交的）。
+\item 构造幺正矩阵 $S$，验证它能将 $T$ 对角化。
+\item 验证 $T$ 的 $\det(T)$ 和 $\operatorname{Tr}(T)$ 与其对角形式的结果是一样的。
+\end{enumerate}
+\end{problem}
+
+% 原书 PDF 433（印刷页 421）。
+\begin{problem}{习题 A.29}{$\ast\ast$}
+考虑下面厄米矩阵：
+\[T=\begin{pmatrix}2&\mathrm{i}&1\\-\mathrm{i}&2&\mathrm{i}\\1&-\mathrm{i}&2\end{pmatrix}.\]
+\begin{enumerate}
+\item 计算 $\det(T)$ 和 $\operatorname{Tr}(T)$。
+\item 求 $T$ 的本征值；根据原书式（A.93），验证其和与积与（a）一致。写出 $T$ 的对角形式。
+\item 求 $T$ 的本征矢。在简并区内，构造两个线性无关的本征矢（这一步对于厄米矩阵总是可行的，但对于任意矩阵的就不成立——对比习题 A.19）。将它们正交化，并验证两者是否与第 $3$ 个本征矢正交。归一化所有 $3$ 个本征矢。
+\item 构造幺正矩阵 $S$ 对角化 $T$，证明 $S$ 的相似变换使 $T$ 变换成适当的对角形式。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 A.30}{}
+幺正变换（unitary transformation）是 $\widehat U^\dagger\widehat U=1$ 的变换。证明：
+\begin{enumerate}
+\item 对所有的矢量 $\ket{\alpha}$ 和 $\ket{\beta}$，幺正变换保持内积不变，即 $\langle\widehat U\alpha|\widehat U\beta\rangle=\langle\alpha|\beta\rangle$。
+\item 幺正变换本征值的模为 $1$。
+\item 不同本征值幺正变换的本征矢彼此正交。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 A.31}{$\ast\ast\ast$}
+矩阵的函数通常由它们的泰勒级数展开式定义。例如，
+\[\mathrm{e}^M=I+M+\frac{1}{2!}M^2+\frac{1}{3!}M^3+\cdots.\]
+\begin{enumerate}
+\item 如果
+\[\text{（i）}\quad M=\begin{pmatrix}0&1&3\\0&0&4\\0&0&0\end{pmatrix},\qquad
+\text{（ii）}\quad M=\begin{pmatrix}0&\theta\\-\theta&0\end{pmatrix},\]
+求 $\exp(M)$。
+\item 证明：如果 $M$ 是可对角化的，那么
+\[\det(\mathrm{e}^M)=\mathrm{e}^{\operatorname{Tr}(M)}.\]
+注释：即使 $M$ 不是可对角化的，这也成立，但在一般情况下的证明难度要大些。
+\item 证明：如果矩阵 $M$ 和 $N$ 对易，则有
+\[\mathrm{e}^{M+N}=\mathrm{e}^M\mathrm{e}^N.\]
+证明一般情况下（用你想象到的最简单的反例）上式对非对易矩阵不成立。关于更一般的“贝克--坎贝尔--豪斯多夫”公式，请参见习题 3.29。
+\item 如果 $H$ 是厄米的，证明 $\mathrm{e}^{\mathrm{i}H}$ 是幺正的。
+\end{enumerate}
+\end{problem}

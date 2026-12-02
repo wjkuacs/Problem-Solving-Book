@@ -1,0 +1,9 @@
+\begin{tikzpicture}[>=Latex,scale=.65,font=\small]
+\draw[->] (-3,0)--(3.5,0) node[right] {$z$};
+\draw[->,thick] (-3,0)--(-1.5,0) node[below] {$\vec k'$};
+\foreach \x in {-.5,-.15,.2,.55} \foreach \y in {-.55,-.2,.15,.5} \fill[gray] (\x,\y) circle(.10);
+\draw[thick,->] (-1.5,0) .. controls (.1,0) and (.8,.15) .. (1.7,2.4) node[left] {$\vec k$};
+\draw[dashed] (0,0)--(1.9,2.7);
+\draw (1.35,0) arc(0:55:1.35) node[midway,right] {$\theta$};
+\node[below] at (.3,-.85) {图 10.14};
+\end{tikzpicture}

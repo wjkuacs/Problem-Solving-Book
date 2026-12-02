@@ -1,0 +1,17 @@
+\begin{tikzpicture}[>=Latex,scale=.7,font=\small]
+\foreach \shift in {0,4.8}{
+\begin{scope}[xshift=\shift cm]
+\draw[->] (-1.8,0)--(1.8,0) node[right] {$z$};
+\draw[->,thick] (-1.8,0)--(-1.1,0);
+\draw[thick,->] (-1.1,0).. controls (-.2,0) and (.2,.25)..(.85,1.65);
+\draw[dashed] (-.85,-1.65)--(.85,1.65);
+\draw (.8,0) arc(0:63:.8) node[midway,right] {$\theta$};
+\draw (1.1,0) arc(0:-117:1.1) node[midway,right] {$\pi-\theta$};
+\ifdim\shift pt=0pt
+\draw[thick,->] (1.6,0).. controls (.2,0) and (-.2,-.25)..(-.85,-1.65);
+\else
+\draw[thick,->] (-1.1,0).. controls (0,0) and (-.3,-.25)..(-.85,-1.65);
+\fi
+\end{scope}}
+\node at (2.4,-2) {图 10.15};
+\end{tikzpicture}

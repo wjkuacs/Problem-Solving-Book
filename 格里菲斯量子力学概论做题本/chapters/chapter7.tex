@@ -1,0 +1,496 @@
+\bookchapter{7}{定态微扰理论}
+% 原书 PDF 255–256；仅收录解答之前的题干。
+\begin{problem}{例题 7.1}{}
+无限深方势阱中未微扰的波函数是
+\[\psi_n^0(x)=\sqrt{\frac2a}\sin\frac{n\pi x}{a}.\]
+假定对系统进行微扰是简单地将“阱底”抬高一个常数量 $V_0$（见图7.2）。计算能量的一阶修正。
+\begin{center}\input{figures/chapter7/fig_ex_7_1.tex}\end{center}
+\end{problem}
+\begin{problem}{习题 7.1}{$\ast$}
+假设在一无限深方势阱的中心加入一个 $\delta$ 函数峰：
+\[H'=\alpha\delta(x-a/2),\]
+其中 $\alpha$ 为常数。
+\begin{enumerate}
+\item 给出允许能级的一阶修正。解释对于偶数 $n$，为何能量没有受到扰动。
+\item 给出基态波函数一阶修正 $\psi_1^1$ 展开式（式（7.13））中的前三个非零项。
+\end{enumerate}
+\end{problem}
+\begin{problem}{习题 7.2}{}
+对于谐振子 $V(x)=\frac12kx^2$，能量允许值为
+\[E_n=\left(n+\frac12\right)\hbar\omega\quad(n=0,1,2,\ldots),\]
+其中 $\omega=\sqrt{k/m}$ 是经典频率。假设弹性常数稍微增大一点：$k\to(1+\epsilon)k$（也许这是弹簧冷却了，使它变得不那么有弹性了）。
+\begin{enumerate}
+\item 求能量的精确值（这种情况很平庸）。将你的结果展开为 $\epsilon$ 的幂级数，直到第二阶。
+\item 利用式（7.9），计算能量的一阶修正。这里 $H'$ 指的是什么？将你的结果和（a）中结果进行对比。提示：实际上，在求解本问题时，没有必要也不允许进行积分计算。
+\end{enumerate}
+\end{problem}
+\begin{problem}{习题 7.3}{}
+无限深方势阱中放入两个自旋为零的全同玻色子（式（2.22）），两者之间通过下面的势场有微弱的相互作用（$V_0$ 为有能量量纲的一个常数，$a$ 为势阱宽度）：
+\[V(x_1,x_2)=-aV_0\delta(x_1-x_2).\]
+\begin{enumerate}
+\item 首先，忽略粒子间的相互作用，求其基态和第一激发态的波函数和对应的能量。
+\item 利用一阶微扰理论，估算粒子间相互作用对基态、第一激发态能量的影响。
+\end{enumerate}
+\end{problem}
+\begin{problem}{习题 7.4}{$\ast\ast$}
+将微扰理论应用于一般的二能级系统。未微扰的哈密顿量为
+\[H^0=\begin{pmatrix}E_a^0&0\\0&E_b^0\end{pmatrix},\qquad
+H'=\lambda\begin{pmatrix}V_{aa}&V_{ab}\\V_{ba}&V_{bb}\end{pmatrix}.\]
+这里 $V_{ba}=V_{ab}^*$，$V_{aa}$ 和 $V_{bb}$ 为实数，以保证 $H$ 是厄米矩阵。如第7.1.1节所述，$\lambda$ 是一常量，稍后可调整为1。
+\begin{enumerate}
+\item 求出这个二能级系统的精确能量。
+\item 将（a）的结果展开到二阶修正 $\lambda$（然后设 $\lambda$ 为1），验证展开项中与第7.1.2节和第7.1.3节中微扰理论的结果一致。假设 $E_b>E_a$。
+\item 设 $V_{aa}=V_{bb}=0$，证明（b）中的级数仅在 $\left|V_{ab}/(E_b^0-E_a^0)\right|<\frac12$ 的条件下收敛。
+\end{enumerate}
+评注：一般来说，只有当微扰矩阵元比能级之间间隔小得多时，微扰理论才成立。否则，前几项（这全部是我们曾经计算过的）将会对我们所感兴趣的物理量给出很差的近似；或者更糟糕，级数可能根本无法收敛。在这种情况下，前几项就没有意义。
+\end{problem}
+\begin{problem}{习题 7.5}{$\ast$}
+\begin{enumerate}
+\item 求出习题7.1中势的能量二阶修正 $E_n^2$。评注：你可以直接对级数求和。
+\item 对习题7.2中的作用势，计算基态能量的二阶修正 $E_0^2$。检验所得结果和精确解一致。
+\end{enumerate}
+\end{problem}
+\begin{problem}{习题 7.6}{$\ast\ast$}
+考虑一维谐振子势场中的带电粒子。若加上一个微弱的电场 $\mathcal E$，从而使势能产生了 $H'=-q\mathcal E x$ 的偏移。
+\begin{enumerate}
+\item 证明能量一阶修正为零，并求出能量的二阶修正。提示：参考习题3.39。
+\item 只需将变量变成 $x'=x-q\mathcal E/(m\omega^2)$，本题就可以直接求解薛定谔方程，给出能量精确值，并证明它们和微扰理论所得结果是一致的。
+\end{enumerate}
+\end{problem}
+\begin{problem}{习题 7.7}{$\ast\ast$}
+考虑位于图7.3所示的势场中的粒子。
+\begin{enumerate}
+\item 求出基态波函数的一阶修正。总和中有三个非零项就足够了。
+\item 利用习题2.61中的方法，数值上求出基态波函数和基态能量，使用 $V_0=4\hbar^2/(ma^2)$ 和 $N=100$。将得到的数值结果和一阶微扰理论的结果做比较（参见例题7.1）。
+\item 绘图示意：（i）未微扰基态波函数，（ii）数值解基态波函数，以及（iii）基态波函数的一阶近似值。注意：确保所求数值结果是归一化的，
+\[1=\int|\psi(x)|^2\,\dd x\approx\sum_{i=1}^{N}|\psi_i|^2\Delta x.\]
+\end{enumerate}
+\begin{center}\input{figures/chapter7/fig_7_7.tex}\end{center}
+\end{problem}
+
+\begin{problem}{例题 7.2}{}
+考虑位于二维谐振子势场中质量为 $m$ 的粒子，
+\[H^0=\frac{p^2}{2m}+\frac12m\omega^2(x^2+y^2),\qquad H'=\epsilon m\omega^2xy.\]
+未微扰时的第一激发态（能量 $E^0=2\hbar\omega$）是二重简并的。其二重简并态的一种基矢是
+\[\begin{aligned}
+\psi_a^0&=\psi_0(x)\psi_1(y)=\sqrt{\frac2\pi}\frac{m\omega}{\hbar}y\,\mathrm e^{-m\omega(x^2+y^2)/(2\hbar)},\\
+\psi_b^0&=\psi_1(x)\psi_0(y)=\sqrt{\frac2\pi}\frac{m\omega}{\hbar}x\,\mathrm e^{-m\omega(x^2+y^2)/(2\hbar)}.
+\end{aligned}\]
+这里 $\psi_0$ 和 $\psi_1$ 是相应的一维谐振子状态（式（2.86））。为找出“好”的线性组合，求哈密顿量 $H=H^0+H'$ 精确的本征态，然后再取 $\epsilon\to0$ 时的极限。提示：这个问题可以通过旋转坐标方法求解：
+\[x'=\frac{x+y}{\sqrt2},\qquad y'=\frac{x-y}{\sqrt2}.\]
+\end{problem}
+\begin{problem}{例题 7.3}{}
+回到例题7.2，说明对角化矩阵 $W$ 得到的“好”状态与我们通过精确求解得到的状态一样。其中 $W_{ij}=\langle\psi_i^0|H'|\psi_j^0\rangle$（$i,j=a,b$）。
+\end{problem}
+\begin{problem}{例题 7.4}{}
+找到一个满足上述定理要求的算符 $A$，来构造例题7.2和7.3中的“好”态。
+\par 提供所引定理的条件：若厄米算符 $A$ 与 $H^0$ 和 $H'$ 都对易，且在简并子空间有不同的本征值，则 $H^0$ 和 $A$ 的共同本征态可取作“好”态。
+\end{problem}
+\begin{problem}{习题 7.8}{}
+设两个“好”的未微扰态为
+\[\psi_\pm^0=\alpha_\pm\psi_a^0+\beta_\pm\psi_b^0,\]
+其中 $\alpha_\pm$ 和 $\beta_\pm$（满足归一化）由式（7.27）（或者式（7.29））确定。证明：
+\begin{enumerate}
+\item $\psi_\pm^0$ 是正交的，即 $\langle\psi_+^0|\psi_-^0\rangle=0$。
+\item $\langle\psi_+^0|H'|\psi_-^0\rangle=0$。
+\item $\langle\psi_\pm^0|H'|\psi_\pm^0\rangle=E_\pm^1$，其中 $E_\pm^1$ 由式（7.33）确定。
+\end{enumerate}
+\end{problem}
+\begin{problem}{习题 7.9}{}
+质量为 $m$ 的粒子在长为 $L$ 的闭合区域内自由运动（例如，小球沿长度为 $L$ 的圆环线做无摩擦运动，参见习题2.46）。
+\begin{enumerate}
+\item 证明定态可以表示为
+\[\psi_n(x)=\frac1{\sqrt L}\mathrm e^{2\pi\mathrm i nx/L},\quad -L/2<x<L/2,\]
+其中 $n=0,\pm1,\pm2,\ldots$；能量的允许值为
+\[E_n=\frac2m\left(\frac{n\pi\hbar}{L}\right)^2.\]
+注意，除基态（$n=0$）外，所有能级都是二重简并的。
+\item 假设引入微扰 $H'=-V_0\mathrm e^{-x^2/a^2}$，其中 $a\ll L$。（这个微扰势可以看作是在 $x=0$ 处加上了一个小凹槽，如同将线圈弯了一下，形成了一个小“陷阱”。）利用式（7.33），求出 $E_n$ 的一阶修正。提示：为了计算积分，需利用 $a\ll L$ 将上下限从 $\pm L/2$ 扩展到 $\pm\infty$；毕竟，$H'$ 在 $-a<x<a$ 范围之外基本为零。
+\item 本题中，$\psi_n$ 和 $\psi_{-n}$ 的“好”的线性组合是什么？（提示：利用式（7.27）证明，基于这些态和利用式（7.9），你可以求出一阶修正。）
+\item 找到一个满足定理要求的厄米算符 $A$，并证明 $H^0$ 和 $A$ 的共同本征态就是我们在（c）中使用过的。
+\end{enumerate}
+\end{problem}
+\begin{problem}{习题 7.10}{}
+证明在例题7.3（式（7.34））中计算得到的一阶能量修正值与精确解按 $\epsilon$ 的一阶展开一致（式（7.21））。
+\end{problem}
+\begin{problem}{习题 7.11}{}
+假设在无限深立方势阱（习题4.2）内的一点 $(a/4,a/2,3a/4)$ 加上一个狄拉克函数形状“凸起”的微扰：
+\[H'=a^3V_0\delta(x-a/4)\delta(y-a/2)\delta(z-3a/4).\]
+求出基态和第一激发态（三重简并）能量的一阶修正。
+\end{problem}
+\begin{problem}{习题 7.12}{}
+一个量子系统有三个相互线性独立的状态。假设其哈密顿量的矩阵形式为
+\[H=V_0\begin{pmatrix}1-\epsilon&0&0\\0&1&\epsilon\\0&\epsilon&2\end{pmatrix},\]
+其中 $V_0$ 为常数，$\epsilon$ 为一小量（$\epsilon\ll1$）。
+\begin{enumerate}
+\item 求未微扰（$\epsilon=0$）时，哈密顿量的本征态和本征值。
+\item 严格求解 $H$ 的本征值，将结果展开为 $\epsilon$ 的幂级数至二次项。
+\item 利用一阶和二阶非简并微扰理论，求解 $H^0$ 的非简并本征态所产生状态的近似本征值，并同（b）中精确结果做比较。
+\item 利用简并微扰理论，求出两个初始简并态的本征值的一阶修正，并同精确结果比较。
+\end{enumerate}
+\end{problem}
+\begin{problem}{习题 7.13}{}
+在本节中，我断言 $n$ 重能量简并的一阶修正是 $W$ 矩阵的本征值且我证明了这个论述是 $n=2$ 情形的“自然”推广。通过重复第7.2.1节中的步骤证明。从式
+\[\psi^0=\sum_{j=1}^n\alpha_j\psi_j^0\]
+开始（式（7.17）的推广），最后证明，类似式（7.27）可解释为矩阵 $W$ 的本征方程。
+\end{problem}
+\begin{problem}{习题 7.14}{}
+\begin{enumerate}
+\item 用精细结构常数和电子的静止能量 $mc^2$ 表示出玻尔能量。
+\item 从第一性原理出发计算精细结构常数（即，不借助于 $\epsilon_0$、$e$、$\hbar$、$c$ 等值）。
+\end{enumerate}
+评注：精细结构常数无疑是所有物理学中最基本的纯（无量纲）数。它涉及电磁学（电子电荷）、相对论（光速）和量子力学（普朗克常量）的基本常数。如果你能解决（b）这一部分，你将是历史上最十拿九稳的诺贝尔奖获得者。但我不建议现在花很多时间在这上面；许多聪明人都尝试过，但（到目前为止）都失败了。
+\end{problem}
+
+\begin{problem}{习题 7.15}{$\ast$}
+利用位力定理（习题4.48）证明式（7.56）：
+\[\left\langle\frac1r\right\rangle=\frac1{n^2a},\]
+其中 $a$ 为玻尔半径。
+\end{problem}
+\begin{problem}{习题 7.16}{}
+在习题4.52中，计算 $\psi_{321}$ 态中 $r^s$ 的期望值。验证在 $s=0$（平庸情况）、$s=-1$（式（7.56））、$s=-2$（式（7.57））和 $s=-3$（式（7.66））情况下结论的正确性。讨论 $s=-7$ 时的情况。
+\end{problem}
+\begin{problem}{习题 7.17}{$\ast\ast$}
+计算一维谐振子能级的相对论（最低级的）修正。提示：应用习题2.12中的方法。
+\end{problem}
+\begin{problem}{习题 7.18}{$\ast\ast\ast$}
+证明氢原子处于 $l=0$ 的态，$p^2$ 为厄米算符，$p^4$ 是厄米的。提示：这里的状态 $\psi$ 和 $\theta$、$\phi$ 无关，所以
+\[p^2=-\frac{\hbar^2}{r^2}\frac{\dd}{\dd r}\left(r^2\frac{\dd}{\dd r}\right)\]
+（式（4.13）），利用分部积分法证明
+\[\langle f|p^2g\rangle=-4\pi\hbar^2\left(r^2f\frac{\dd g}{\dd r}-r^2g\frac{\dd f}{\dd r}\right)\Big|_0^\infty+\langle p^2f|g\rangle.\]
+验证对于 $\psi_{n00}$，边界项为零；$\psi_{n00}$ 在原点附近有如下形式：
+\[\psi_{n00}\sim\frac1{\sqrt{\pi(na)^3}}\exp(-r/na).\]
+$p^4$ 的情况更微妙，$1/r$ 的拉普拉斯函数取 $\delta$ 函数（例如参见D.J.格里菲斯，《电动力学导论》，第4版，式（1.102））。证明
+\[\nabla^4(\mathrm e^{-kr})=\left(-\frac{4k^3}{r}+k^4\right)\mathrm e^{-kr}+8\pi k\delta^3(\vec r),\]
+并确认 $p^4$ 是厄米的。
+\end{problem}
+\begin{problem}{习题 7.19}{}
+计算下面的对易子：（a）$[\vec L\cdot\vec S,\vec L]$，（b）$[\vec L\cdot\vec S,\vec S]$，（c）$[\vec L\cdot\vec S,\vec J]$，（d）$[\vec L\cdot\vec S,L^2]$，（e）$[\vec L\cdot\vec S,S^2]$，（f）$[\vec L\cdot\vec S,J^2]$。
+提示：$\vec L$ 和 $\vec S$ 满足角动量的基本对易关系（式（4.99）和式（4.134）），但它们是相互对易的。
+\end{problem}
+\begin{problem}{习题 7.20}{$\ast$}
+从相对论修正（式（7.58））和自旋轨道耦合（式（7.67））推导出精细结构公式（式（7.68））。提示：注意到 $j=l\pm\frac12$（除 $l=0$，只需要取正号）；分别处理取正号和负号两种情况，你将会发现不管是哪种情况，最终结果都相同。
+\end{problem}
+\begin{problem}{习题 7.21}{$\ast$}
+氢原子可见光区域光谱最重要的谱线就是红色的巴耳末线，它源自于从 $n=3$ 到 $n=2$ 能级的跃迁。首先，根据玻尔理论计算出该谱线的波长和频率。精细结构的存在将使这条线分裂为几条相距很近的线。问题：这些分裂出来的线的数量和分布情况是什么样的？
+提示：首先确定 $n=2$ 能级能够分裂为几条，并找出每条子线的 $E_{\rm fs}^1$，单位为eV。其次，对 $n=3$ 重复以上步骤。画出能级图并表示出所有可能的从 $n=3$ 到 $n=2$ 的跃迁。（以光子形式）释放出的能量为 $(E_3-E_2)+\Delta E$，第一项是所有可能的跃迁都有的部分，（由精细结构导致的）$\Delta E$ 部分对于不同的跃迁方式大小是不同的。找出每个跃迁的 $\Delta E$（单位为eV），最后转化为光子频率，并确定出相邻谱线的间距（单位为Hz）——它不是每条谱线和无扰动时的谱线的频率间隔（它显然也是观察不到的），而是每条谱线和它相邻的谱线的频率间隔。你最终的答案形式应该是：“红色巴耳末线分裂为（???）条。按照频率逐渐增加的顺序，跃迁分别为（1）从 $j=(???)$ 到 $j=(???)$，（2）从 $j=(???)$ 到 $j=(???)$，……。线（1）和线（2）的频率差值为（???）Hz，线（2）和线（3）的频率差值为（???）Hz，……”
+\end{problem}
+\begin{problem}{习题 7.22}{}
+精确的氢原子精细结构公式为（由狄拉克方程导出，没有借助微扰理论）：
+\[E_{nj}=mc^2\left\{\left[1+\left(\frac{\alpha}{n-(j+1/2)+\sqrt{(j+1/2)^2-\alpha^2}}\right)^2\right]^{-1/2}-1\right\}.\]
+展开至 $\alpha^4$ 项（注意到有 $\alpha\ll1$），并证明你重新得到式（7.69）。
+\end{problem}
+\begin{problem}{习题 7.23}{}
+利用式（7.60）估算氢原子的内磁场大小，并定量说明它是一个“强”还是一个“弱”的塞曼场。
+\end{problem}
+\begin{problem}{习题 7.24}{$\ast$}
+考虑（共8个）$n=2$ 的态 $|2ljm_j\rangle$。求出位于弱场塞曼分裂下的各个态的能量，并画出类似于图7.10的图像来表示能量随 $B_{\rm ext}$ 增大的变化。清晰地画出每条线，给出其相应的斜率。
+\end{problem}
+\begin{problem}{习题 7.25}{}
+使用维格纳–埃卡特定理（式（6.59）～式（6.61））证明任意两个矢量算符 $\vec V$ 和 $\vec W$ 的矩阵元在以角动量本征态的基矢下是成比例的：
+\[\langle nl'm'|\vec V|nlm\rangle=\alpha\langle nl'm'|\vec W|nlm\rangle.\]
+评注：用 $j$ 代替 $l$（无论状态是轨道、自旋还是总角动量的本征态，定理都成立），取 $\vec V=\vec L+2\vec S$ 和 $\vec W=\vec J$，这证明了式（7.77）。
+\end{problem}
+\begin{problem}{习题 7.26}{}
+从式（7.84）出发，利用式（7.58）、式（7.63）、式（7.66）和式（7.85）导出式（7.86）。
+\end{problem}
+\begin{problem}{习题 7.27}{$\ast\ast$}
+考虑（共8个）$n=2$ 的状态 $|2lm_lm_s\rangle$。求出位于强场塞曼分裂下的各个状态的能量值。将结果表示成三项求和的形式：玻尔能级、精细结构（$\alpha^2$ 的倍数）和塞曼效应部分（正比于 $\mu_BB_{\rm ext}$）。如果完全忽略了精细结构，有多少不同的能级，它们的简并度是多少？
+\end{problem}
+\begin{problem}{习题 7.28}{}
+如果 $l=0$，则 $j=s$，$m_j=m_s$，对于强场和弱场“好”态一样的，都是 $|nm_s\rangle$。由式（7.74）确定 $E_Z^1$ 和精细结构能量（式（7.69）），并且写出 $l=0$ 时塞曼效应的一般结果，不管磁场强度如何。证明：当把强场公式（式（7.86））方括号中的不确定项取为1时，同样会得到这个结果。
+\end{problem}
+\begin{problem}{习题 7.29}{}
+计算出 $H_Z'$ 和 $H_{\rm fs}'$ 的矩阵元；对于 $n=2$ 时，构造出本节中给出的 $W$ 矩阵。
+\end{problem}
+\begin{problem}{习题 7.30}{$\ast\ast\ast$}
+对弱场、中间场、强场情况下，分析氢原子 $n=3$ 时的塞曼效应。构建类似于表7.2的能级表，并作为外场函数画图（类似于图7.11），并验证中间场情况的两个极限情况。提示：在这里维格纳–埃卡特定理很有用。在第6章中，我们是用轨道角动量 $l$ 表示这个定理，但它也适用于总角动量 $j$ 的状态。特别地，对任意矢量算符 $\vec V$，
+\[\langle j'm_j'|V^z|jm_j\rangle=C_{m_j0m_j'}^{j1j'}\langle j'\Vert V\Vert j\rangle\]
+都成立（并且 $\vec L+2\vec S$ 是个矢量算符）。
+\end{problem}
+\begin{problem}{习题 7.31}{}
+令 $\vec a$、$\vec b$ 为两个常矢量。证明
+\[\int(\vec a\cdot\hat{\vec r})(\vec b\cdot\hat{\vec r})\sin\theta\,\dd\theta\,\dd\phi=\frac{4\pi}{3}(\vec a\cdot\vec b)\]
+（积分区域为通常的：$0<\theta<\pi$，$0<\phi<2\pi$）。对 $l=0$ 的状态，利用该结果证明
+\[\left\langle\frac{3(\vec S_p\cdot\hat{\vec r})(\vec S_e\cdot\hat{\vec r})-\vec S_p\cdot\vec S_e}{r^3}\right\rangle=0.\]
+提示：$\hat{\vec r}=\sin\theta\cos\phi\vec i+\sin\theta\sin\phi\vec j+\cos\theta\vec k$。先进行角积分。
+\end{problem}
+\begin{problem}{习题 7.32}{}
+通过适当修正氢原子的公式，确定以下粒子基态的超精细分裂：（a）$\mu$ 氢（muonic hydrogen：电子被 $\mu$ 子代替形成的原子——与电子具有相同电荷和 $g$ 因子，但质量为电子的207倍），（b）电子偶素（positronium：质子被正电子代替形成原子——与电子具有相同的质量和 $g$ 因子，但电荷相反），（c）$\mu$ 子素（muonium：质子被反 $\mu$ 子代替形成的原子——与 $\mu$ 子具有相同质量和 $g$ 系数，但电荷相反）。
+提示：在计算这些奇异原子的“玻尔半径”时，不要忘记约化质量（见习题5.1）。
+\end{problem}
+
+\begin{problem}{习题 7.33}{}
+估算原子核的有限尺寸大小对氢原子基态能量的修正。将质子视为半径为 $b$ 的均匀带电球壳；因此，电子在壳内的势能是恒定的：$-e^2/(4\pi\epsilon_0b)$；这虽然不是太现实，但却是最简单的模型，而且够给出正确的数量级。将结果展开为小参数 $b/a$ 的幂级数，其中 $a$ 是玻尔半径，只保留第一项，所以最终答案是
+\[\frac{\Delta E}{E}=A(b/a)^n.\]
+确定常数 $A$ 和幂 $n$ 的值。最后，将 $b\approx10^{-15}\,\mathrm m$（大约为质子的半径）代入计算出实际数字，它与精细结构和超精细结构相比如何？
+\end{problem}
+\begin{problem}{习题 7.34}{}
+在本题中，你将发展另外一种简并微扰理论方法。考虑未微扰哈密顿量 $H^0$ 具有两个简并态 $\psi_a^0$ 和 $\psi_b^0$（能量 $E_0$），微扰为 $H'$。定义投影到简并子空间的算符
+\[P_D=|\psi_a^0\rangle\langle\psi_a^0|+|\psi_b^0\rangle\langle\psi_b^0|.\]
+哈密顿量可以写成
+\[H=H^0+H'=\widetilde H^0+\widetilde H',\qquad
+\widetilde H^0=H^0+P_DH'P_D,\quad \widetilde H'=H'-P_DH'P_D.\]
+我们的想法是 $\widetilde H^0$ 为“未微扰”哈密顿量，$\widetilde H'$ 为微扰；很快你可能就会发现，$\widetilde H^0$ 是非简并的，所以可以利用一般的非简并微扰理论。
+\begin{enumerate}
+\item 首先需要求出 $\widetilde H^0$ 的本征态。
+\begin{enumerate}[label=(\roman*)]
+\item 证明 $H^0$ 的任何一个本征态 $\psi_n^0$（除 $\psi_a^0$ 和 $\psi_b^0$ 以外）也是 $\widetilde H^0$ 的本征态，且本征值相同。
+\item 证明“好”态 $\psi_\pm^0=\alpha\psi_a^0+\beta\psi_b^0$ 是 $\widetilde H^0$ 的本征态（$\alpha$ 和 $\beta$ 可由本式（7.30）确定）；能量为 $E^0+E_\pm^1$。
+\end{enumerate}
+\item 假设 $E_+^1$ 和 $E_-^1$ 不同，现在存在一个非简并的未微扰的哈密顿量 $\widetilde H^0$，你可以将 $\widetilde H'$ 作为微扰利用非简并微扰理论。对在（ii）中的态 $\psi_\pm^0$，求出能量二阶修正的表达式。
+\end{enumerate}
+注释：这种方法的优点是，它还可以处理未微扰能量不完全相等，但非常接近的情况：$E_a^0\approx E_b^0$。在这种情况下，我们还必须使用简并微扰理论；一个重要的例子是在近自由电子近似中能带结构的计算。
+\end{problem}
+\begin{problem}{习题 7.35}{}
+下面是在习题7.34中发展的技巧的应用。考虑哈密顿量
+\[H^0=\begin{pmatrix}\epsilon&0&0\\0&\epsilon&0\\0&0&\epsilon\end{pmatrix},\qquad
+H'=\begin{pmatrix}0&a&b\\a^*&0&c\\b^*&c^*&0\end{pmatrix}.\]
+\begin{enumerate}
+\item 求出投影算符 $P_D$（它是 $3\times3$ 的矩阵）投影到由
+\[|\psi_a^0\rangle=\begin{pmatrix}1\\0\\0\end{pmatrix}\quad\mbox{和}\quad|\psi_b^0\rangle=\begin{pmatrix}0\\1\\0\end{pmatrix}\]
+张开的子空间。然后构造矩阵 $\widetilde H^0$ 和 $\widetilde H'$。
+\item 求解 $\widetilde H^0$ 的本征态并验证：（i）它的能谱是非简并的；（ii）$H^0$ 非简并的本征态 $|\psi_c^0\rangle=(0,0,1)^{\mathrm T}$ 也是 $\widetilde H^0$ 的一个本征态，且具有相同的本征值。
+\item 什么是“好”态，它们能量的一阶微扰是多少？
+\end{enumerate}
+\end{problem}
+\begin{problem}{习题 7.36}{}
+考虑各向同性三维谐振子（习题4.46）。微扰为 $H'=\lambda x^2yz$，讨论下面情况的（一阶）微扰效应（$\lambda$ 为常数）：
+\begin{enumerate}\item 基态。\item 第一激发态（三重简并）。提示：利用习题2.12和3.39的结果。\end{enumerate}
+\end{problem}
+\begin{problem}{习题 7.37}{$\ast\ast\ast$}
+\small
+范德瓦耳斯相互作用。考虑两相距为 $R$ 的原子，因为它们都是电中性的，你可能认为它们之间没有力的作用，但如果它们是可极化的，则它们之间存在一个弱的相互作用。为模拟这个系统，将每个原子都看作由一个电子（质量为 $m$，电荷为 $-e$）通过一个弹簧（弹性常数为 $k$）连接到原子核（电荷为 $+e$），如图7.13所示。假设核很重，而且基本不运动。无微扰系统的哈密顿量为
+\[H^0=\frac{p_1^2}{2m}+\frac12kx_1^2+\frac{p_2^2}{2m}+\frac12kx_2^2,\]
+原子间的库仑相互作用为
+\[H'=\frac1{4\pi\epsilon_0}\left(\frac{e^2}{R}+\frac{e^2}{R-x_1+x_2}-\frac{e^2}{R-x_1}-\frac{e^2}{R+x_2}\right).\]
+\begin{enumerate}
+\item 解释式（7.104）。假设 $|x_1|$ 和 $|x_2|$ 都远小于 $R$，证明 $H'\approx-e^2x_1x_2/(2\pi\epsilon_0R^3)$。
+\item 证明系统总哈密顿量（$H^0$ 加上式（7.105））可分解为两个谐振子的哈密顿量：
+\[H=\left[\frac{p_+^2}{2m}+\frac12\left(k-\frac{e^2}{2\pi\epsilon_0R^3}\right)x_+^2\right]+\left[\frac{p_-^2}{2m}+\frac12\left(k+\frac{e^2}{2\pi\epsilon_0R^3}\right)x_-^2\right],\]
+其中变量变换为 $x_\pm=(x_1\pm x_2)/\sqrt2$，这意味着 $p_\pm=(p_1\pm p_2)/\sqrt2$。
+\item 显然，该哈密顿量基态能量为
+\[E=\tfrac12\hbar(\omega_++\omega_-),\qquad \omega_\pm=\sqrt{\frac{k\mp e^2/(2\pi\epsilon_0R^3)}m}.\]
+若没有库仑相互作用，$E_0=\hbar\omega_0$，其中 $\omega_0=\sqrt{k/m}$。假设 $k\gg e^2/(2\pi\epsilon_0R^3)$，证明
+\[\Delta V=E-E_0\approx-\frac{\hbar}{8m^2\omega_0^3}\left(\frac{e^2}{2\pi\epsilon_0}\right)^2\frac1{R^6}.\]
+结论：原子之间存在一个相互吸引势，它的大小和原子间距的6次方成反比。这就是两中性原子间范德瓦耳斯相互作用。
+\item 现在利用二阶微扰理论做同样的计算。提示：未微扰状态的形式是 $\psi_{n_1}(x_1)\psi_{n_2}(x_2)$，其中 $\psi_n(x)$ 是质量为 $m$、弹性常数为 $k$ 的单粒子谐振子的波函数；$\Delta V$ 是对于式（7.105）中微扰对基态总能量的二阶修正（注意到一阶能量修正为零）。
+\end{enumerate}
+\begin{center}\input{figures/chapter7/fig_7_37.tex}\end{center}
+\end{problem}
+\begin{problem}{习题 7.38}{$\ast\ast$}
+对一个特定的量子系统，设哈密顿量 $H$ 是某个参数 $\lambda$ 的函数；令 $E_n(\lambda)$ 和 $\psi_n(\lambda)$ 为 $H(\lambda)$ 的本征值和本征函数。费曼–赫尔曼定理指出：
+\[\frac{\partial E_n}{\partial\lambda}=\left\langle\psi_n\left|\frac{\partial H}{\partial\lambda}\right|\psi_n\right\rangle\]
+（假定 $E_n$ 非简并，或（如果简并的话）$\psi_n$ 为简并本征波函数“好”的线性组合）。
+\begin{enumerate}
+\item 证明费曼–赫尔曼定理。
+\item 将该定理应用于一维谐振子，（i）令 $\lambda=\omega$（这将得出关于 $V$ 期望值的公式）；（ii）令 $\lambda=\hbar$（这将得到 $\langle T\rangle$）；（iii）令 $\lambda=m$（这将得到 $\langle T\rangle$ 和 $\langle V\rangle$ 的一个关系式）。将你的答案与习题2.12及位力定理的结果做比较（习题3.37）。
+\end{enumerate}
+\end{problem}
+\begin{problem}{习题 7.39}{}
+考虑一个三能级系统，其未微扰哈密顿量为
+\[H^0=\begin{pmatrix}\epsilon_a&0&0\\0&\epsilon_a&0\\0&0&\epsilon_c\end{pmatrix}\quad(\epsilon_a>\epsilon_c),\qquad
+H'=\begin{pmatrix}0&0&V\\0&0&V\\V^*&V^*&0\end{pmatrix}.\]
+由于 $2\times2$ 的 $W$ 矩阵在态矢量 $(1,0,0)$ 和 $(0,1,0)$ 上是对角的（实际上全为零），你可以假定它们是“好”态，但其实不是。为证明这一点：
+\begin{enumerate}
+\item 求微扰哈密顿量 $H=H^0+H'$ 的精确本征值。
+\item 将（a）中的结果以 $|V|$ 为小量展开到二阶。
+\item 通过非简并微扰理论求三个态的能量（到二阶），你能得到什么结果？如果上面关于“好”态的假设是正确的，这将是可行的。
+\end{enumerate}
+寓意：理论上，如果 $W$ 矩阵的任一本征值都相等，那么 $W$ 矩阵对角化的状态不唯一，$W$ 矩阵对角化并不能确定“好”态。当这种情况发生时（这并不少见），你需要采用二阶简并微扰理论（见习题7.40）。
+\end{problem}
+\begin{problem}{习题 7.40}{}
+如果式（7.33）中平方根消失，即 $E_+^1=E_-^1$，则在一阶近似下简并无法消除。在这种情况下，$W$ 矩阵对角化对 $\alpha$ 和 $\beta$ 没有限制，而且你依然不知道“好”态是什么。如果你需要去确定“好”态——例如，需要计算高阶修正——你需要利用二阶简并微扰理论。
+\begin{enumerate}
+\item 证明对在7.2.1节中学习过的二重简并，在简并微扰理论中波函数的一阶修正是
+\[\psi^1=\sum_{m\ne a,b}\frac{\alpha V_{ma}+\beta V_{mb}}{E^0-E_m^0}\psi_m^0.\]
+\item 考虑 $\lambda^2$ 项（对应非简并情况中的式（7.8）），证明 $\alpha$ 和 $\beta$ 可以通过求 $W^2$（上标表示二阶符号而不是 $W$ 的平方）矩阵的本征矢来确定，其中
+\[[W^2]_{ij}=\sum_{m\ne a,b}\frac{\langle\psi_i^0|H'|\psi_m^0\rangle\langle\psi_m^0|H'|\psi_j^0\rangle}{E^0-E_m^0},\]
+这个矩阵的本征值对应于二阶能量 $E^2$。
+\item 证明在（b）中发展的二阶简并微扰理论可以对习题7.39中的三态哈密顿量给出正确的能量二阶修正。
+\end{enumerate}
+\end{problem}
+\begin{problem}{习题 7.41}{$\ast\ast$}
+质量为 $m$ 的自由粒子限制在周长为 $L$ 的圆环上，满足 $\psi(x+L)=\psi(x)$；未微扰哈密顿量为
+\[H^0=-\frac{\hbar^2}{2m}\frac{\dd^2}{\dd x^2},\qquad H'=V_0\cos\left(2\pi\frac xL\right).\]
+\begin{enumerate}
+\item 证明未微扰态可写成 $\psi_n^0(x)=L^{-1/2}\mathrm e^{\mathrm i2\pi nx/L}$。除了 $n=0$ 外，对于 $n=0,\pm1,\pm2,\ldots$ 所有的状态都是两重简并的。
+\item 求微扰矩阵元的一般表达式 $H'_{mn}=\langle\psi_m^0|H'|\psi_n^0\rangle$。
+\item 考虑一对简并态 $n=\pm1$，构建 $W$ 矩阵并计算一阶能量修正 $E^1$。注意到在一阶微扰下简并没有消除。因此，对角化 $W$ 矩阵并不能给出什么是“好”态。
+\item 对 $n=\pm1$ 的态，构建 $W^2$ 矩阵（习题7.40），并证明在二阶近似下简并消除。对 $n=\pm1$ 态的“好”的线性组合是什么？
+\item 对于这些态，精确到二阶修正的能量是多少？
+\end{enumerate}
+\end{problem}
+\begin{problem}{习题 7.42}{$\ast\ast$}
+费曼–赫尔曼定理（习题7.38）可以用来确定氢原子 $1/r$ 和 $1/r^2$ 的期望值。径向波函数（式（4.53））的有效哈密顿量为
+\[H=-\frac{\hbar^2}{2m}\frac{\dd^2}{\dd r^2}+\frac{\hbar^2}{2m}\frac{l(l+1)}{r^2}-\frac{e^2}{4\pi\epsilon_0}\frac1r,\]
+能量本征值（表示 $l$ 的函数）为（式（4.70））
+\[E_n=-\frac{me^4}{32\pi^2\epsilon_0^2\hbar^2(N+l)^2}.\]
+\begin{enumerate}
+\item 令费曼–赫尔曼定理中的 $\lambda=e$ 可以得到 $\langle1/r\rangle$，对比式（7.56）验证你的结果。
+\item 令费曼–赫尔曼定理中的 $\lambda=l$ 可以得到 $\langle1/r^2\rangle$，对比式（7.57）验证你的结果。
+\end{enumerate}
+\end{problem}
+\begin{problem}{习题 7.43}{}
+证明克拉默斯关系（Kramers relation）：
+\[\frac{s+1}{n^2}\langle r^s\rangle-(2s+1)a\langle r^{s-1}\rangle+\frac s4\big[(2l+1)^2-s^2\big]a^2\langle r^{s-2}\rangle=0.\]
+对氢原子 $\psi_{nlm}$ 态的电子，它将 $r$ 的期望值与三个不同的幂（$s,s-1,s-2$）联系起来。
+提示：将径向方程（式（4.53））重新写成如下形式：
+\[u''=\left[\frac{l(l+1)}{r^2}-\frac2{ar}+\frac1{n^2a^2}\right]u,\]
+并用它和 $\langle r^s\rangle$、$\langle r^{s-1}\rangle$ 和 $\langle r^{s-2}\rangle$ 表示出 $\int(ur^su'')\,\dd r$。然后利用分部积分将二次导数降阶：证明 $\int(ur^su')\,\dd r=-(s/2)\langle r^{s-1}\rangle$ 和 $\int(u'r^su')\,\dd r=-[2/(s+1)]\int(u''r^{s+1}u')\,\dd r$。从这里你可以接着往下做。
+\end{problem}
+\begin{problem}{习题 7.44}{}
+\begin{enumerate}
+\item 分别将 $s=0,s=1,s=2,s=3$ 代入克拉默斯关系（式（7.113）），得到 $\langle r^{-1}\rangle$、$\langle r\rangle$、$\langle r^2\rangle$ 和 $\langle r^3\rangle$ 的公式。请注意你可以无限次重复这个过程，得到任意的正幂次项。
+\item 然而，当你向另外一个方向重复这个过程时，将遇到麻烦。把 $s=-1$ 代入，证明你得到的只有 $\langle r^{-2}\rangle$ 和 $\langle r^{-3}\rangle$ 的关系式。
+\item 但若你通过其他方法能够得到 $\langle r^{-2}\rangle$，你仍然可以利用克拉默斯关系得到其他负幂次项。利用式（7.57）（在习题7.42中导出）确定 $\langle r^{-3}\rangle$ 的大小，把你的结果和式（7.66）校验一下。
+\end{enumerate}
+\end{problem}
+\begin{problem}{习题 7.45}{$\ast\ast$}
+原子置于恒定外电场 $\mathcal E_{\rm ext}$ 中，其电子能级将发生分裂——该现象被称为斯塔克效应（Stark effect）（它是塞曼效应电学对应）。本题研究氢原子 $n=1$ 和 $n=2$ 能级的斯塔克效应。令电场沿 $z$ 轴方向，电子的势能为
+\[H_S'=e\mathcal E_{\rm ext}z=e\mathcal E_{\rm ext}r\cos\theta.\]
+将其看成是加在玻尔哈密顿量（式（7.43））上的微扰。（因为自旋和该问题无关，所以将其忽略，且不考虑精细结构的影响。）
+\begin{enumerate}
+\item 证明在一阶修正下，基态能量和微扰无关。
+\item 第一激发态是四重简并的：$\psi_{200},\psi_{211},\psi_{210},\psi_{21,-1}$。利用简并微扰理论确定能量的一阶修正。$E_2$ 将分裂为几条能级？
+\item 问题（b）的“好”波函数是什么？求出在这些“好”态中电偶极矩 $\vec p_e=-e\vec r$ 的期望值。注意到得到的结果和电场大小无关——显然，处在第一激发态的氢原子可以具有恒定的电偶极矩。
+\end{enumerate}
+提示：本习题中涉及有很多积分需要计算，但几乎所有的积分都为零。所以在你计算每一个积分前，需要仔细分析：如果 $\phi$ 积分为零，则无须计算 $r$ 和 $\theta$ 的积分！若使用第6.4.3节和第6.7.2节的选择定则，则可以完全避免这些积分。
+\end{problem}
+\begin{problem}{习题 7.46}{$\ast\ast\ast$}
+考虑氢原子 $n=3$ 时的斯塔克效应（习题7.45）。开始时有九个简并态 $\psi_{3lm}$（和以前一样，忽略自旋），然后在沿 $z$ 轴方向加一电场。
+\begin{enumerate}\item 构造 $9\times9$ 的矩阵来表示微扰哈密顿量。\item 确定其本征值和简并度。\end{enumerate}
+\end{problem}
+\begin{problem}{习题 7.47}{}
+计算基态（$n=1$）氘原子（deuterium）的超精细跃迁所释放出的光子波长，单位为cm。氘原子是“重的”氢原子，它的核中多一个中子；质子和中子结合在一起形成了氘核（deuteron），它的自旋为1，磁矩为
+\[\vec\mu_d=\frac{g_de}{2m_d}\vec S_d,\]
+它的 $g$ 因子为1.71。
+\end{problem}
+\begin{problem}{习题 7.48}{$\ast\ast\ast$}
+晶体中某个原子相邻离子产生的电场将对它的能级形成微扰。作为粗略模型，假设一氢原子被三对点电荷包围，如图7.14所示。（自旋和本题无关，故将其忽略。）
+\begin{enumerate}
+\item 设 $r\ll d_1$、$r\ll d_2$、$r\ll d_3$，证明
+\[H'=V_0+3(\beta_1x^2+\beta_2y^2+\beta_3z^2)-(\beta_1+\beta_2+\beta_3)r^2,\]
+其中 $\beta_i=-\dfrac e{4\pi\epsilon_0}\dfrac{q_i}{d_i^3}$，$V_0=2(\beta_1d_1^2+\beta_2d_2^2+\beta_3d_3^2)$。
+\item 求出其基态能量的一阶修正。
+\item 分别计算下列情况下第一激发态（$n=2$）的能量一阶修正。求出该四重简并体系将分裂为几个能级：（i）立方对称情况，$\beta_1=\beta_2=\beta_3$；（ii）四方对称情况，$\beta_1=\beta_2\ne\beta_3$；（iii）一般的正交对称情况（三个都不相同）。注意：你可能从习题4.71中得到“好”态。
+\end{enumerate}
+\begin{center}\input{figures/chapter7/fig_7_48.tex}\end{center}
+\end{problem}
+\begin{problem}{习题 7.49}{}
+将氢原子置于 $\vec B_0=B_0\vec k$ 的均匀磁场中（哈密顿量可以写成式（4.230）），用费曼–赫尔曼定理（习题7.38）证明
+\[\frac{\partial E_n}{\partial B_0}=-\langle\psi_n|\mu_z|\psi_n\rangle,\]
+其中电子的磁偶极矩（轨道加上自旋）为 $\vec\mu=\gamma_0\vec L_{\rm mech}+\gamma\vec S$。在式（4.231）中给出了机械角动量的定义。
+注释：从式（7.114）可以得出，在体积 $V$ 中和在 $0\,\mathrm K$（当它们都处于基态时）下 $N$ 个原子的磁化率为
+\[\chi=\mu_0\frac{\partial M}{\partial B_0}=-\frac NV\mu_0\frac{\partial^2E_0}{\partial B_0^2},\]
+其中 $E_0$ 是基态能量。尽管我们推导了氢原子的方程（7.114），但该表达式同样适用于多电子原子，即使包括电子–电子相互作用。
+\end{problem}
+\begin{problem}{习题 7.50}{}
+处于均匀磁场 $\vec B_0=B_0\vec k$ 中的原子，方程（4.230）给出
+\[H=H_{\mbox{\songti 原子}}-B_0(\gamma_0L_z+\gamma S_z)+\frac{e^2}{8m}B_0^2\sum_{i=1}^{Z}(x_i^2+y_i^2),\]
+其中，$L_z$ 和 $S_z$ 是所有电子总的轨道和自旋角动量。
+\begin{enumerate}
+\item 将含有 $B_0$ 的项作为微扰，计算氦原子基态能级的移动，精确到 $B_0$ 的二阶修正。假定氦原子基态由下式给出：
+\[\psi_0=\psi_{100}(\vec r_1)\psi_{100}(\vec r_2)\frac{|\uparrow\downarrow\rangle-|\downarrow\uparrow\rangle}{\sqrt2},\]
+其中，$\psi_{100}$ 指的是类氢氦原子基态（$Z=2$）。
+\item 用习题7.49中的结论，计算氦原子的磁化率。假设密度为 $0.166\,\mathrm{kg/m^3}$，求磁化率的具体数值。注意：实验值为 $-1.0\times10^{-9}$（负号表明氦是抗磁的）。通过增加轨道半径来考虑屏蔽效应（见第8.2节），数值结果可以和实验更加接近。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 7.51}{$\ast\ast\ast$}
+有时候我们不需要将 $\psi_n^1$ 用未微扰时的波函数（式（7.11））展开，而是能够直接求解方程（7.10）。下面有两个非常好的例子：
+\begin{enumerate}
+\item 氢原子基态斯塔克效应。
+\begin{enumerate}[label=(\roman*)]
+\item 求处于恒定外电场 $\mathcal E_{\rm ext}$ 中氢原子基态能量的一阶修正（斯塔克效应习题7.45）。提示：尝试如下形式的解：
+\[(A+Br+Cr^2)\mathrm e^{-r/a}\cos\theta;\]
+你的问题是找出常数 $A$、$B$ 和 $C$ 来解方程（7.10）。
+\item 利用式（7.14）确定基态能量的二阶修正（在习题7.45（a）中已经知道它的一阶修正为零）。
+\end{enumerate}
+\item 如果原子电偶极矩为 $\vec p$，氢原子中电子将受到如下大小量的扰动：
+\[H'=-\frac{ep\cos\theta}{4\pi\epsilon_0r^2}.\]
+\begin{enumerate}[label=(\roman*)]
+\item 求解方程（7.10），给出基态波函数一阶修正。
+\item 证明氢原子总的电偶极矩在一阶近似下（令人吃惊的）为零。
+\item 利用式（7.14）确定基态能量的二阶修正。一阶修正是多少呢？
+\end{enumerate}
+\end{enumerate}
+\end{problem}
+\begin{problem}{习题 7.52}{}
+质量为 $m$、带电荷为 $q$ 的无自旋粒子在二维谐振子势的作用下在 $xy$ 平面内运动：
+\[V(x,y)=\frac12m\omega^2(x^2+y^2).\]
+\begin{enumerate}
+\item 构建基态波函数 $\psi_0(x,y)$，写出其能量。同样地，求（简并）第一激发态的波函数和能量。
+\item 假设在 $z$ 方向加一个微弱的外磁场 $B_0$，因此（对于一阶的 $B_0$）哈密顿量会有一个额外的项
+\[H'=-\vec\mu\cdot\vec B=-\frac q{2m}(\vec L\cdot\vec B)=\frac{qB_0}{2m}(xp_y-yp_x).\]
+将此作为微扰，求基态和第一激发态能量的一阶修正。
+\end{enumerate}
+\end{problem}
+\begin{problem}{习题 7.53}{数值实验}
+\small
+设在无限深方势阱（式（2.22））中引入一个 $\delta$ 函数势垒微扰，
+\[H'(x)=\lambda\delta(x-x_0),\]
+其中 $\lambda$ 是一正常数，且 $0<x_0<a$（简化起见，令 $x_0=pa$，其中 $0<p<1$）。
+\begin{enumerate}
+\item 设 $\lambda$ 很小，求第 $n$ 个能量允许值（式（2.30））的一阶修正。（在这种情况下，“小”的含义是什么？）
+\item 求能量允许值的二阶修正。（将结果表示为求和形式。）
+\item 分别考虑 $0\le x<x_0$ 和 $x_0<x<a$ 区间，并在 $x_0$ 处施加边界条件，精确求解薛定谔方程。导出能量的超越方程：
+\[u_n\sin(u_n)+\Lambda\sin(pu_n)\sin[(1-p)u_n]=0\qquad(E>0).\]
+这里 $\Lambda=2ma\lambda/\hbar^2$，$u_n=k_na$，$k_n=\sqrt{2mE_n}/\hbar$。在适当条件的限制下，验证式（7.116）给出（a）中部分的结果。
+\item 如果 $\lambda$ 为负，所有这些都成立；但在这种情况下，可能会出现一个负能量的额外解。推导负能态的超越方程：
+\[\nu\sinh(\nu)+\Lambda\sinh(p\nu)\sinh[(1-p)\nu]=0\qquad(E<0),\]
+其中 $\nu=\kappa a$，$\kappa=\sqrt{-2mE}/\hbar$。对于 $p=1/2$ 的对称情况，证明在适当区域你可以得到 $\delta$ 函数势阱的能量（式（2.132））。
+\item 事实上，如果 $|\Lambda|>1/[p(1-p)]$，存在一个负能量解。首先，对 $p=1/2$ 时的情况（图像法）证明。（低于这个临界值，负能量解不存在。）下一步，对于 $\Lambda=-4.1,-5,-10$，用计算机画出以 $p$ 为函数的解 $\nu$。验证该解仅存在于 $p$ 的预测范围内。
+\item 对于 $p=1/2$，画出 $\Lambda=0,-2,-3,-3.5,-4.5,-5,-10$ 情况下的基态波函数，演示随着 $\delta$ 势阱函数的深度变化，波函数（见图2.2）是怎样由正弦形状演化为指数形状的（见图2.13）。
+\end{enumerate}
+\end{problem}
+\begin{problem}{习题 7.54}{$\ast\ast\ast$}
+\small
+系统受到 $H'$ 微扰，在某系统中第 $n$ 个能量本征态下，假如你想计算可观测量 $\Omega$ 的期望值：$\langle\Omega\rangle=\langle\psi_n|\hat\Omega|\psi_n\rangle$。$\psi_n$ 用本征态来做微扰展开（式（7.5）），
+\[\langle\Omega\rangle=\langle\psi_n^0|\hat\Omega|\psi_n^0\rangle+\lambda[\langle\psi_n^1|\hat\Omega|\psi_n^0\rangle+\langle\psi_n^0|\hat\Omega|\psi_n^1\rangle]+\lambda^2(\cdots)+\cdots.\]
+因此 $\langle\Omega\rangle$ 的一阶修正为
+\[\langle\Omega\rangle^1=2\operatorname{Re}[\langle\psi_n^0|\hat\Omega|\psi_n^1\rangle],\]
+或者，用式（7.13），
+\[\langle\Omega\rangle^1=2\operatorname{Re}\sum_{m\ne n}\frac{\langle\psi_n^0|\hat\Omega|\psi_m^0\rangle\langle\psi_m^0|H'|\psi_n^0\rangle}{E_n^0-E_m^0}.\]
+（假定未微扰的能量是非简并的，或者我们选取了“好”的基态。）
+\begin{enumerate}
+\item 如果 $\Omega=H'$（微扰本身），在这种情况下，式（7.118）告诉我们什么？（小心地）解释为什么这与式（7.15）相符合。
+\item 考虑带电量 $q$ 的粒子（可能是氢原子中的一个电子，或者一个与弹簧相连接的木髓球），置于沿 $x$ 方向的弱电场 $\mathcal E_{\rm ext}$ 中，因此 $H'=-q\mathcal E_{\rm ext}x$。电场将在“原子”中诱导一个偶极矩 $p_e=qx$。$p_e$ 的期望值正比于施加电场，比例因子被称为极化率 $\alpha$。证明
+\[\alpha=-2q^2\sum_{m\ne n}\frac{|\langle\psi_n^0|x|\psi_m^0\rangle|^2}{E_n^0-E_m^0}.\]
+求一维谐振子基态极化率，并与经典结果做对比。
+\item 处于一维谐振子势场中质量为 $m$ 的粒子，假设有一个很小的非谐微扰 $H'=\frac16\kappa x^3$。求在第 $n$ 个能量本征态下的（一阶）修正 $\langle x\rangle$。
+\end{enumerate}
+评注：随着温度升高，高能量状态被占据，粒子（平均）运动距离远离平衡位置；这就是固体随着温度升高而膨胀的原因。
+\end{problem}
+\begin{problem}{习题 7.55}{}
+克兰德尔之谜。定态薛定谔方程通常遵循三个基本法则：（1）能量非简并；（2）基态无节点，第一激发态有一个节点，第二激发态有两个节点等；（3）如果势场是 $x$ 的偶函数，基态是偶函数，第一激发态是奇函数，第二激发态是偶函数等。我们已经看到“环上的一个珠子”（习题2.46）违反了第一条规则。现在我们假设在原点处引入了一个“刻痕”：
+\[H'=-\alpha\delta(x).\]
+（如果你不喜欢 $\delta$ 函数，你就把它变成高斯函数，如习题7.9。）这消除了简并，但是奇偶波函数的次序是什么，节点数的次序是什么？提示：你不需要做任何计算。这里你可以认为 $\alpha$ 足够小，但如果你愿意，你可以精确求解薛定谔方程。
+\end{problem}
+\begin{problem}{习题 7.56}{$\ast\ast$}
+在本题中，将电子–电子的排斥项作为氦原子哈密顿量（式（5.38））中的微扰，
+\[H'=\frac1{4\pi\epsilon_0}\frac{e^2}{|\vec r_1-\vec r_2|}.\]
+（这是不精确的，因为微扰对比于电子与核之间的库仑作用而言并不是一个小量……但这是一个开始。）
+\begin{enumerate}
+\item 求基态的一阶修正 $\psi_0(\vec r_1,\vec r_2)=\psi_{100}(\vec r_1)\psi_{100}(\vec r_2)$。（如果你做了习题5.15，你已经完成了此计算，不过在那时我们并没有称它为微扰理论。）
+\item 现在处理第一激发态，一个电子处于类氢原子的基态 $\psi_{100}$，另一个处于态 $\psi_{200}$。事实上，存在两个这样的状态，它依赖于电子自旋是单态（仲氦）还是三重态（正氦）：
+\[\psi_\pm(\vec r_1,\vec r_2)=\frac1{\sqrt2}[\psi_{100}(\vec r_1)\psi_{200}(\vec r_2)\pm\psi_{200}(\vec r_1)\psi_{100}(\vec r_2)].\]
+证明 $E_\pm^1=\frac12(K\pm J)$，其中
+\[\begin{aligned}
+K&=2\int\psi_{100}(\vec r_1)\psi_{200}(\vec r_2)H'\psi_{100}(\vec r_1)\psi_{200}(\vec r_2)\,\dd^3\vec r_1\,\dd^3\vec r_2,\\
+J&=2\int\psi_{100}(\vec r_1)\psi_{200}(\vec r_2)H'\psi_{200}(\vec r_1)\psi_{100}(\vec r_2)\,\dd^3\vec r_1\,\dd^3\vec r_2.
+\end{aligned}\]
+估计这两个积分，输入具体的数值，将结果与图5.2进行对比（测量值为 $-59.2\,\mathrm{eV}$ 和 $-58.4\,\mathrm{eV}$）。
+\end{enumerate}
+\end{problem}
+\begin{problem}{习题 7.57}{}
+通过定义 $H^0$ 和 $H'$，使得布洛赫函数（式（6.12））的哈密顿量可以用微扰理论来分析，
+\[H^0u_{n0}=E_{n0}u_{n0},\qquad(H^0+H')u_{nq}=E_{nq}u_{nq}.\]
+在本题中，不要假设任何形式的 $V(x)$。
+\begin{enumerate}
+\item 确定算符 $H^0$ 和 $H'$（用 $\hat p$ 项表示）。
+\item 将 $E_{nq}$ 精确到 $q$ 的二阶。即求 $A_n,B_n,C_n$ 的表达式（用 $E_{n0}$ 和 $\hat p$ 在未微扰态 $u_{n0}$ 中的矩阵元表示）
+\[E_{nq}\approx A_n+B_nq+C_nq^2.\]
+\item 证明所有的常数 $B_n$ 都为零。提示：求解时参见习题2.1（b）。记住 $u_{n0}(x)$ 是周期性的。
+\end{enumerate}
+评注：习惯上写 $C_n=\hbar^2/(2m_n^*)$，其中 $m_n^*$ 是粒子在第 $n$ 个带中的有效质量，正如刚才所证明的那样，$E_{nq}\approx\mbox{常数}+\hbar^2q^2/(2m_n^*)$，当 $k\to q$ 时，它像自由粒子一样（式（2.92））。
+\end{problem}

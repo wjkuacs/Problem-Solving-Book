@@ -1,0 +1,331 @@
+\bookchapter{6}{对称性和守恒律}
+
+\begin{problem}{例题 6.1}{}
+求出对算符 $\hat x$ 平移一段距离为 $a$ 的算符 $\hat x'$。即，式（6.6）定义的 $\hat x'$ 对任意函数 $f(x)$ 的作用是什么？其中 $\hat Q'=\hat T^\dagger\hat Q\hat T$，$\hat T(a)f(x)=f(x-a)$。
+\end{problem}
+
+\begin{problem}{例题 6.2}{}
+用 $\hat{\vec L}$ 表示角动量，求角动量算符的宇称变换 $\hat{\vec L}'=\hat\Pi^\dagger\hat{\vec L}\hat\Pi$。
+\end{problem}
+
+\begin{problem}{例题 6.3}{}
+考虑在中心势场中能量为 $E_n$ 的本征态 $\psi_{n\ell m}$。利用中心势场中哈密顿量与 $\hat{\vec L}$ 的任一分量对易，也与 $\hat L_+$ 和 $\hat L_-$ 分别对易的事实，证明 $\psi_{n\ell,m\pm1}$ 一定是与 $\psi_{n\ell m}$ 具有相同能量的本征态。
+\end{problem}
+
+\begin{problem}{例题 6.4}{}
+\begin{enumerate}
+\item 对氢原子 $n=2$ 的所有四个简并态，求 $\avg{r^2}$。
+\item 求电子处在叠加态 $\ket\psi=\frac1{\sqrt2}(\ket{200}-i\ket{211})$ 下 $r^2$ 的期望值。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{例题 6.5}{}
+在 $n=2$、$\ell=1$ 和 $n'=3$、$\ell'=2$ 的两个状态之间，求出 $\hat{\vec r}$ 的所有矩阵元：
+\[\bra{32m'}r_i\ket{21m},\]
+其中 $m=-1,0,1$；$m'=-2,-1,0,1,2$；$r_i=x,y,z$。
+\end{problem}
+
+\begin{problem}{例题 6.6}{}
+质量为 $m$ 的粒子在势场 $V(x)$ 中做一维运动：$\hat H=\hat p^2/(2m)+V(x)$。在海森伯绘景中，求出无穷小时间平移 $\delta$ 的位置算符。
+\end{problem}
+
+\begin{problem}{例题 6.7}{}
+质量为 $m$ 的粒子在谐振子势中做一维运动：$\hat H=\hat p^2/(2m)+\frac12m\omega^2x^2$。在海森伯绘景中，求在时间 $t$ 时刻的位置算符。
+\end{problem}
+
+\begin{problem}{习题 6.1}{$\ast$}
+在三维空间中考虑宇称算符。
+\begin{enumerate}
+\item 证明 $\hat\Pi\psi(\vec r)=\psi'(\vec r)=\psi(-\vec r)$ 等同于镜面反射加旋转操作。
+\item 证明在极坐标下，宇称算符对 $\psi$ 的作用为
+\[\hat\Pi\psi(r,\theta,\phi)=\psi(r,\pi-\theta,\phi+\pi).\]
+\item 证明对于类氢原子轨道
+\[\hat\Pi\psi_{n\ell m}(r,\theta,\phi)=(-1)^\ell\psi_{n\ell m}(r,\theta,\phi).\]
+其中，$\psi_{n\ell m}$ 是宇称算符的本征态，本征值为 $(-1)^\ell$。注释：这个结论适用于所有中心势场 $V(\vec r)=V(r)$ 的定态。对于中心势场，本征态可写成 $R_{n\ell}(r)Y_\ell^m(\theta,\phi)$ 的分离形式，其中径向函数 $R_{n\ell}$ 仅依赖于势函数 $V(r)$ 具体形式——它和状态的宇称无关。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 6.2}{$\ast$}
+对于厄米算符 $\hat Q$，证明 $\hat U=\exp[i\hat Q]$ 是幺正算符。提示：你要首先证明其伴算符是由 $\hat U^\dagger=\exp[-i\hat Q]$ 给出的；然后证明 $\hat U^\dagger\hat U=1$、$\hat U\hat U^\dagger=1$。习题 3.5 可能对此会有帮助。
+\end{problem}
+
+\begin{problem}{习题 6.3}{}
+证明：算符 $\hat p'$ 可以通过对 $\hat p$ 做平移操作得到，即 $\hat p'=\hat T^\dagger\hat p\hat T=\hat p$。
+\end{problem}
+
+\begin{problem}{习题 6.4}{}
+证明式（6.8）：$\hat Q'(\hat x,\hat p)=\hat T^\dagger\hat Q(\hat x,\hat p)\hat T=\hat Q(\hat x+a,\hat p)$。对某些常数 $a_{mn}$，假定算符 $\hat Q(\hat x,\hat p)$ 可以写为幂级数形式
+\[\hat Q(\hat x,\hat p)=\sum_{m=0}^\infty\sum_{n=0}^\infty a_{mn}\hat x^m\hat p^n.\]
+\end{problem}
+
+\begin{problem}{习题 6.5}{}
+证明式（6.12）来自于式（6.11）。提示：首先写出 $\psi(x)=\mathrm e^{iqx}u(x)$，这对于某些 $u(x)$ 来说确实成立，然后证明 $u(x)$ 必然是 $x$ 的周期函数。
+\end{problem}
+
+\begin{problem}{习题 6.6}{$\ast\ast$\quad 数值实验}
+考虑质量为 $m$ 的粒子在周期为 $a$ 的势场 $V(x)$ 中运动。由布洛赫定理可知，波函数可写成式（6.12）的形式。注意：通常用量子数 $n$ 和 $q$ 标记态 $\psi_{nq}(x)=\mathrm e^{iqx}u_{nq}(x)$，其中 $E_{nq}$ 是给定 $q$ 值的第 $n$ 个能级的能量。
+\begin{enumerate}
+\item 证明 $u$ 满足方程
+\[-\frac{\hbar^2}{2m}\frac{\dd^2u_{nq}}{\dd x^2}-\frac{i\hbar^2q}{m}\frac{\dd u_{nq}}{\dd x}+V(x)u_{nq}=\left(E_{nq}-\frac{\hbar^2q^2}{2m}\right)u_{nq}.\]
+\item 利用习题 2.61 中的方法求解微分方程 $u_{nq}$。对一阶微分需要采用双侧差分的方法，这样可以将厄米矩阵对角化：$\dd\psi/\dd x\approx(\psi_{j+1}-\psi_{j-1})/(2\Delta x)$。对 0 到 $a$ 之间的势，令
+\[V(x)=\begin{cases}-V_0,&a/4<x<3a/4,\\0,&\mbox{\songti 其他地方，}\end{cases}\]
+其中 $V_0=20\hbar^2/(2ma^2)$。（考虑函数 $u_{nq}$ 具有周期性这一事实，你需要稍微修改该方法。）对于晶格动量为 $qa=-\pi,-\pi/2,0,\pi/2,\pi$ 的情况，求出两个最低的能量值。注释：$q$ 和 $q+2\pi/a$ 描述同样的波函数（式（6.12）），因此没有必要考虑处于 $-\pi$ 到 $\pi$ 区间之外 $qa$ 的值。在固体物理学中，该范围内的 $q$ 值构成第一布里渊区。
+\item 给出能量 $E_{1q}$ 和 $E_{2q}$ 的曲线，其中 $q$ 值介于 $-\pi/a$ 和 $\pi/a$ 之间。如果你已经完成了（b）部分中的计算代码，那么应该能够在此范围内画出大量 $q$ 值。如果没有，只需画出（b）中计算的值。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 6.7}{}
+考虑质量分别为 $m_1$ 和 $m_2$ 的两个粒子（处于一维坐标系中），它们之间的相互作用势 $V(|x_1-x_2|)$ 仅和粒子之间距离有关，因此哈密顿算符为
+\[\hat H=-\frac{\hbar^2}{2m_1}\frac{\partial^2}{\partial x_1^2}-\frac{\hbar^2}{2m_2}\frac{\partial^2}{\partial x_2^2}+V(|x_1-x_2|).\]
+作用在两粒子波函数的平移算符为 $\hat T(a)\psi(x_1,x_2)=\psi(x_1-a,x_2-a)$。
+\begin{enumerate}
+\item 证明平移算符可以写成 $\hat T(a)=\mathrm e^{-ia\hat P/\hbar}$，其中 $\hat P=\hat p_1+\hat p_2$ 是系统总动量。
+\item 证明该系统的总动量守恒。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 6.8}{$\ast$}
+\begin{enumerate}
+\item 证明宇称算符 $\hat\Pi$ 是厄米的。
+\item 证明宇称算符的本征值是 $\pm1$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 6.9}{$\ast$}
+\begin{enumerate}
+\item “真”标量算符在宇称操作下是不变的：$\hat\Pi^\dagger\hat f\hat\Pi=\hat f$；然而，赝标量改变符号。证明：对于“真”标量有 $[\hat\Pi,\hat f]=0$，且对于赝标量 $\{\hat\Pi,\hat f\}=0$。注释：两个算符的反对易关系定义为 $\{\hat A,\hat B\}=\hat A\hat B+\hat B\hat A$。
+\item 类似地，“真”矢量在宇称操作下改变符号：$\hat\Pi^\dagger\hat{\vec V}\hat\Pi=-\hat{\vec V}$，而赝矢量则不改变符号。证明：对于“真”矢量有 $\{\hat\Pi,\hat{\vec V}\}=0$，且对于赝矢量有 $[\hat\Pi,\hat{\vec V}]=0$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 6.10}{}
+证明位置和动量算符具有奇宇称。也就是证明式（6.18）和式（6.19），并将其扩展到三维情况下的式（6.21）和式（6.22）。
+\end{problem}
+
+\begin{problem}{习题 6.11}{$\ast$}
+考虑 $\hat{\vec L}$ 处于两个确定宇称状态之间的矩阵元 $\bra{n'\ell'm'}\hat{\vec L}\ket{n\ell m}$。在什么情况下矩阵元一定为零？注意：同样的选择定则可以用于赝矢量算符或者任意“真”标量算符。
+\end{problem}
+
+\begin{problem}{习题 6.12}{}
+像轨道角动量 $\hat{\vec L}$ 一样，自旋角动量具有偶宇称：$\hat\Pi^\dagger\hat{\vec S}\hat\Pi=\hat{\vec S}$ 或 $[\hat\Pi,\hat{\vec S}]=0$。宇称算符作用在标准基下的旋量上（式（4.139）），宇称算符变成一个 $2\times2$ 的矩阵。证明：根据式（6.27），该矩阵一定是单位矩阵乘上一个常数。这样一来，旋量的宇称就无意义。由于具有相同本征值的两个自旋态都是宇称的本征态，我们可以随意将宇称选择为 $+1$，因此宇称算符对波函数的自旋部分没有影响。
+\end{problem}
+
+\begin{problem}{习题 6.13}{$\ast$}
+考虑氢原子中的电子。
+\begin{enumerate}
+\item 如果电子处于基态，不做计算证明一定存在 $\avg{\vec p_e}=0$。
+\item 证明：如果电子处于 $n=2$ 状态，那么 $\avg{\vec p_e}$ 不必为零。给出 $n=2$ 能级波函数的例子，使得在该状态下 $\avg{\vec p_e}$ 不为零并计算出 $\avg{\vec p_e}$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 6.14}{$\ast\ast$}
+本题中，你将建立式（6.30）和式（6.31）之间的联系。
+\begin{enumerate}
+\item 对角化矩阵 $M=\begin{pmatrix}1&-\varphi/N\\\varphi/N&1\end{pmatrix}$，得到矩阵 $M'=S^{-1}MS$，其中 $S^{-1}$ 为幺正矩阵，它的列为 $M$（归一化）的本征矢。
+\item 用二项式展开证明 $\lim_{N\to\infty}(M')^N$ 是一个以 $\mathrm e^{-i\varphi}$ 和 $\mathrm e^{i\varphi}$ 为对角元素的对角矩阵。
+\item 变换到初始的基矢，证明 $\lim_{N\to\infty}M^N=S^{-1}[\lim_{N\to\infty}(M')^N]S$ 与式（6.31）中的矩阵一致。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 6.15}{$\ast$}
+证明：式（6.34）是如何保证标量算符在旋转操作下保持不变的：$\hat f'=\hat R^\dagger\hat f\hat R=\hat f$。
+\end{problem}
+
+\begin{problem}{习题 6.16}{$\ast$}
+从式（6.33）出发，求出矢量算符 $\hat{\vec V}$ 绕 $y$ 轴旋转一个无限小角度 $\delta$ 的变换。即求矩阵 $D$：$\hat{\vec V}'=D\hat{\vec V}$。
+\end{problem}
+
+\begin{problem}{习题 6.17}{}
+考虑以 $\hat{\vec n}$ 为转轴的一个无限小旋转操作，作用在角动量本征态 $\psi_{n\ell m}$ 上。证明
+\[\hat R_{\vec n}(\delta)\psi_{n\ell m}=\sum_{m'}D_{m'm}\psi_{n\ell m'},\]
+并求复数 $D_{m'm}$（它们依赖于 $\delta$、$\hat{\vec n}$ 和 $\ell$ 以及 $m$ 和 $m'$）。这个结果很合理：旋转操作并不改变角动量的大小（由 $\ell$ 决定），但改变其在 $z$ 轴方向的投影（由 $m$ 决定）。
+\end{problem}
+
+\begin{problem}{习题 6.18}{}
+考虑一维自由粒子：$\hat H=\hat p^2/(2m)$。该哈密顿量同时具有平移和反演对称性。
+\begin{enumerate}
+\item 证明平移对称性和反演对称性不对易。
+\item 根据平移对称性，$\hat H$ 的本征态可以作为动量的共同本征态，即 $f_p(x)$（式（3.32））。证明：如果宇称算符使得 $f_p(x)$ 变为 $f_{-p}(x)$，则这两个状态能量一定相同。
+\item 或者，根据反演对称性，$\hat H$ 的本征态可以作为宇称的共同本征态，即
+\[\frac1{\sqrt{\pi\hbar}}\cos\left(\frac{px}\hbar\right)\quad\mbox{\songti 和}\quad\frac1{\sqrt{\pi\hbar}}\sin\left(\frac{px}\hbar\right).\]
+证明：平移算符将这两个状态混合在一起，因此它们必然是简并的。
+\end{enumerate}
+注释：宇称和平移不变性对于解释自由粒子能谱的简并性都是需要的。如果没有宇称，$f_p(x)$ 和 $f_{-p}(x)$ 具有相同的能量就不成立（我并不是说完全基于我们现在对称性的讨论……很明显，可以把它们代入定态薛定谔方程证明它是正确的）。
+\end{problem}
+
+\begin{problem}{习题 6.19}{}
+对于任意矢量算符 $\hat{\vec V}$，可以定义升降算符 $\hat V_\pm=\hat V_x\pm i\hat V_y$。
+\begin{enumerate}
+\item 利用式（6.33），证明
+\[[\hat L_z,\hat V_\pm]=\pm\hbar\hat V_\pm,\qquad [\hat L^2,\hat V_\pm]=2\hbar^2\hat V_\pm\pm2\hbar\hat V_\pm\hat L_z\mp2\hbar\hat V_z\hat L_\pm.\]
+\item 证明：如果 $\psi$ 为 $\hat L^2$ 和 $\hat L_z$ 的本征态，对应的本征值分别为 $\ell(\ell+1)\hbar^2$ 和 $\ell\hbar$，则 $\hat V_+\psi$ 要么为零要么也是 $\hat L^2$ 和 $\hat L_z$ 的本征态，对应的本征值分别为 $(\ell+1)(\ell+2)\hbar^2$ 和 $(\ell+1)\hbar$。这意味着算符 $\hat V_+$ 作用在具有最大值 $m_\ell=\ell$ 的状态时，该状态的量子数 $\ell$ 和 $m$ 要么同时提升 1，要么被破坏。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 6.20}{}
+证明对易关系 $[\hat L_-,\hat f]=0$ 与 $[\hat L_+,\hat f]=0$ 会导致形式（6.46）的同样的选择定则。
+\end{problem}
+
+\begin{problem}{习题 6.21}{$\ast$}
+电子处于氢原子状态 $\psi=\frac1{\sqrt2}(\psi_{211}+\psi_{21,-1})$，先用一个约化矩阵元来表示，然后再求 $\avg r$。
+\end{problem}
+
+\begin{problem}{习题 6.22}{$\ast$}
+\begin{enumerate}
+\item 证明：式（6.50）至式（6.54）的对易关系是根据矢量算符的定义式（式（6.33））得出的。如果你做了习题 6.19，你已经得到了其中的一个。
+\item 推导式（6.57）。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 6.23}{}
+式（4.183）定义了 CG 系数，按照下式将两个角动量分别为 $j_1$ 和 $j_2$ 的态组合一个总角动量为 $J$ 的态：
+\[\ket{JM}=\sum_{m_1m_2}C_{m_1m_2M}^{j_1j_2J}\ket{j_1j_2m_1m_2}.\]
+\begin{enumerate}
+\item 从式（6.64），证明 CG 系数满足 $C_{m_1m_2M}^{j_1j_2J}=\braket{j_1j_2m_1m_2}{JM}$。
+\item 将 $\hat J_\pm=\hat J_\pm^{(1)}+\hat J_\pm^{(2)}$ 应用到式（6.64）中，推导 CG 系数的递归关系：
+\[A_J^MC_{m_1m_2,M+1}^{j_1j_2J}=B_{j_1}^{m_1}C_{m_1-1,m_2,M}^{j_1j_2J}+B_{j_2}^{m_2}C_{m_1,m_2-1,M}^{j_1j_2J},\]
+\[B_J^MC_{m_1m_2,M-1}^{j_1j_2J}=A_{j_1}^{m_1}C_{m_1+1,m_2,M}^{j_1j_2J}+A_{j_2}^{m_2}C_{m_1,m_2+1,M}^{j_1j_2J}.\]
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 6.24}{$\ast\ast\ast$}
+\begin{enumerate}
+\item 将式（6.52）至式（6.54）中的六个对易关系放在状态 $\bra{n'\ell'm'}$ 和 $\ket{n\ell m}$ 中间，从而得到 $\hat{\vec V}$ 的矩阵元之间的关系。例如，式（6.52）可以取上标导给出
+\[B_{\ell'}^{m'}\bra{n'\ell',m'-1}\hat V_+\ket{n\ell m}=A_\ell^m\bra{n'\ell'm'}\hat V_+\ket{n\ell,m+1}.\]
+\item 利用习题 6.23 中的结论，证明（a）部分的六个表达式满足式（6.59）至式（6.61）。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 6.25}{$\ast$}
+用单个约化矩阵元表示电子的偶极矩 $\vec p_e$ 在氢原子状态 $\psi=\frac1{\sqrt2}(\psi_{211}+\psi_{200})$ 上的期望值，并估算该值。注意：这是一个矢量的期望值，因此你需要计算三个分量。不要忘记使用拉波特规则！
+\end{problem}
+
+\begin{problem}{习题 6.26}{$\ast$}
+求例题 6.7 中系统的 $\hat p_H(t)$，并讨论它与经典运动方程的对应关系。
+\end{problem}
+
+\begin{problem}{习题 6.27}{$\ast\ast$}
+考虑质量为 $m$ 的自由粒子。证明：位置和动量算符在海森伯绘景下为
+\[\hat x_H(t)=\hat x_H(0)+\frac1m\hat p_H(0)t,\qquad \hat p_H(t)=\hat p_H(0).\]
+讨论这些方程和经典运动方程之间的关系。提示：你首先需要估算对易关系 $[\hat x,\hat H^n]$；它可以让你估算出对易关系 $[\hat x,\hat U]$。
+\end{problem}
+
+\begin{problem}{习题 6.28}{}
+证明式（6.75）和式（6.76）是无穷小的含时薛定谔方程的解。提示：对 $\psi(x,t)$ 做泰勒展开。
+\end{problem}
+
+\begin{problem}{习题 6.29}{}
+对式（6.72）求微分得到海森伯运动方程
+\[i\hbar\frac\dd{\dd t}\hat Q_H(t)=[\hat Q_H(t),\hat H]\]
+（$\hat Q$ 和 $\hat H$ 都和时间无关）。插入 $\hat Q=\hat x$ 和 $\hat Q=\hat p$，在海森伯绘景下，求出质量为 $m$ 的单粒子在势场 $V(x)$ 中运动的 $\hat x_H$ 和 $\hat p_H$ 的微分方程。
+\end{problem}
+
+\begin{problem}{习题 6.30}{$\ast\ast\ast$}
+考虑粒子做一维运动时的哈密顿量不含时，粒子处在能量为 $E_n$ 的定态 $\psi_n(x)$。
+\begin{enumerate}
+\item 证明含时薛定谔方程的解可以写成
+\[\Psi(x,t)=\hat U(t)\Psi(x,0)=\int K(x,x',t)\Psi(x',0)\,\dd x',\]
+其中，$K(x,x',t)$ 是熟知的传播子，即
+\[K(x,x',t)=\sum_n\psi_n^*(x')\mathrm e^{-iE_nt/\hbar}\psi_n(x).\]
+$|K(x,x',t)|^2$ 是量子粒子在 $t$ 时间内从 $x'$ 位置传播到 $x$ 位置的几率。
+\item 对质量为 $m$ 的粒子处在频率为 $\omega$ 的简谐势场中的情况，求 $K$ 值。利用这个恒等式
+\[\frac1{\sqrt{1-z^2}}\exp\left[-\frac{\xi^2+\eta^2-2\xi\eta z}{1-z^2}\right]=\mathrm e^{-\xi^2-\eta^2}\sum_{n=0}^\infty\frac{z^n}{2^nn!}H_n(\xi)H_n(\eta).\]
+\item 如果（a）部分粒子的初态为 $\Psi(x,0)=(2a/\pi)^{1/4}\mathrm e^{-a(x-x_0)^2}$，求 $\Psi(x,t)$。将结果与习题 2.49 做比较。注释：习题 2.49 是 $a=m\omega/(2\hbar)$ 的一个特例。
+\item 求质量为 $m$ 的自由粒子的 $K$ 值。在这种情况下，定态不再是离散的，而是连续的，我们需要对式（6.79）做如下替换：$\sum_n\to\int_{-\infty}^\infty\dd p$。
+\item 求自由粒子以初态 $\Psi(x,0)=(2a/\pi)^{1/4}\mathrm e^{-ax^2}$ 出发的波函数 $\Psi(x,t)$。将结果与习题 2.21 做比较。
+\end{enumerate}
+（c）至（e）中的积分都可以利用在习题 2.21 中推导的恒等式 $\int_{-\infty}^{\infty}\mathrm e^{-ax^2+bx}\dd x=\sqrt{\pi/a}\,\mathrm e^{b^2/(4a)}$ 完成。
+\end{problem}
+
+\begin{problem}{习题 6.31}{}
+在推导式（6.3）时，我们假定函数具有泰勒级数形式。如果通过谱分解
+\[\hat T(a)=\int\mathrm e^{-iap/\hbar}\ket p\bra p\,\dd p\]
+的形式来定义算符指数而不是幂级数形式，那么结果更具有普适性。这里我给出狄拉克记号下的算符，作用在位置空间函数（参见第 3.6.2 节的讨论）意味着
+\[\hat T(a)\psi(x)=\int_{-\infty}^\infty\mathrm e^{-iap/\hbar}f_p(x)\Phi(p)\,\dd p,\]
+其中 $\Phi(p)$ 是对应 $\psi(x)$ 的动量空间波函数，$f_p(x)$ 在式（3.32）中已给出定义。证明式（6.81）给出的算符 $\hat T(a)$ 作用到函数 $\psi(x)=\sqrt\lambda\,\mathrm e^{-\lambda|x|}$（其一阶导数在 $x=0$ 处未定义）上可以得到正确的结果。
+\end{problem}
+
+\begin{problem}{习题 6.32}{$\ast\ast$}
+自旋态的转动可由与式（6.32）相同的表达式给出，其中用自旋角动量代替轨道角动量：
+\[\hat R_{\vec n}(\varphi)=\exp\left[-i\frac\varphi\hbar\hat{\vec n}\cdot\vec S\right].\]
+本题将考虑自旋为 $1/2$ 的自旋态的转动。
+\begin{enumerate}
+\item 证明 $(\vec a\cdot\vec\sigma)(\vec b\cdot\vec\sigma)=\vec a\cdot\vec b+i(\vec a\times\vec b)\cdot\vec\sigma$，其中 $\sigma_i$ 是泡利自旋矩阵，$\vec a$ 和 $\vec b$ 为普通的矢量。利用习题 4.29 的结果。
+\item 利用（a）部分的结果证明
+\[\exp\left[-i\frac\varphi\hbar\hat{\vec n}\cdot\vec S\right]=\cos(\varphi/2)-i\sin(\varphi/2)\hat{\vec n}\cdot\vec\sigma.\]
+回顾一下 $\vec S=(\hbar/2)\vec\sigma$。
+\item 证明：在沿着 $z$ 轴自旋向上和自旋向下的标准基下，（b）部分的结果为如下矩阵：
+\[R_{\vec n}=\cos(\varphi/2)\begin{pmatrix}1&0\\0&1\end{pmatrix}-i\sin(\varphi/2)\begin{pmatrix}\cos\theta&\sin\theta\mathrm e^{-i\phi}\\\sin\theta\mathrm e^{i\phi}&-\cos\theta\end{pmatrix},\]
+其中 $\theta$ 和 $\phi$ 是描述转轴的单位矢量 $\hat{\vec n}$ 的极坐标。
+\item 证明（c）部分的矩阵 $R_{\vec n}$ 是幺正的。
+\item 直接计算矩阵 $\vec S'=R^\dagger\vec S R$，其中 $R$ 表示绕 $z$ 轴转角度 $\varphi$，并验证其是否回到预期的结果。提示：用 $S_x$ 和 $S_y$ 重写 $S'_x$。
+\item 构建一个绕 $x$ 轴转角度为 $\pi$ 的矩阵，证明它可以把自旋向上变为自旋向下。
+\item 求出描述绕 $z$ 轴转 $2\pi$ 的矩阵。为什么这个结果令人吃惊？
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 6.33}{数值实验}
+考虑一边长为 $L$ 的二维无限深势阱中质量为 $m$ 的粒子。原点作为势阱的中心，定态可以写为
+\[\psi_{n_xn_y}(x,y)=\frac2L\sin\left[\frac{n_x\pi}L\left(x-\frac L2\right)\right]\sin\left[\frac{n_y\pi}L\left(y-\frac L2\right)\right],\]
+能量为 $E_{n_xn_y}=\frac{\pi^2\hbar^2}{2mL^2}(n_x^2+n_y^2)$，式中 $n_x$ 和 $n_y$ 为正整数。
+\begin{enumerate}
+\item $a\ne b$ 的两个态 $\psi_{ab}$ 和 $\psi_{ba}$ 明显简并。证明围绕势阱中心逆时针旋转 $90^\circ$ 可以使一个状态转变为另外一个，$\hat R\psi_{ab}\propto\psi_{ba}$，并确定比例常数。提示：把 $\psi_{ab}$ 写成极坐标形式。
+\item 假定用两个基矢 $\psi_+$ 和 $\psi_-$ 作为简并态来替代 $\psi_{ab}$ 和 $\psi_{ba}$：$\psi_\pm=(\psi_{ab}\pm\psi_{ba})/\sqrt2$。证明：如果 $a$ 和 $b$ 都是偶数或者都是奇数，$\psi_+$ 和 $\psi_-$ 是转动算符的本征态。
+\item 对于 $a=5$ 和 $b=7$，绘制状态 $\psi_+$ 的等高线图，并目视验证它是正方形的每个对称操作的本征态（旋转 $\pi/2$ 的整数倍、沿对角线上的反射或沿两边中线的反射）。事实上，$\psi_+$ 和 $\psi_-$ 并没有随正方形的任何对称性操作联系起来，这意味着必须有额外的对称性来解释这两个态的简并。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 6.34}{}
+相比简单的旋转不变性，库仑势有更高的对称性。这种额外的对称性表现为存在额外的守恒量，即拉普拉斯-龙格-楞次矢量
+\[\hat{\vec M}=\frac{\hat{\vec p}\times\hat{\vec L}-\hat{\vec L}\times\hat{\vec p}}{2m}+V(r)\hat{\vec r},\]
+其中 $V(r)$ 是势能，$V(r)=-e^2/(4\pi\epsilon_0r)$。氢原子守恒量的对易式的完整集合是
+\[\begin{gathered}{}[\hat H,\hat M_j]=0,\qquad[\hat H,\hat L_j]=0,\qquad[\hat L_i,\hat L_j]=i\hbar\epsilon_{ijk}\hat L_k,\\
+[\hat L_i,\hat M_j]=i\hbar\epsilon_{ijk}\hat M_k,\qquad[\hat M_i,\hat M_j]=\frac\hbar i\epsilon_{ijk}\hat L_k\frac2m\hat H.\end{gathered}\]
+这些量的物理含义为：（i）$\vec M$ 是守恒量；（ii）$\vec L$ 是守恒量；（iii）$\vec L$ 是矢量；（iv）$\vec M$ 是矢量；（v）没有明确的解释。矢量 $\hat{\vec L}$ 和 $\hat{\vec M}$ 和 $\hat H$ 还有两个附加关系：
+\[\hat M^2=\left(\frac{e^2}{4\pi\epsilon_0}\right)^2+\frac2m\hat H(\hat L^2+\hbar^2),\qquad\hat{\vec M}\cdot\hat{\vec L}=0.\]
+\begin{enumerate}
+\item 从习题 6.19 中的结果和 $\hat{\vec M}$ 是守恒量的事实，对于某些常数 $c_{n\ell}$，我们得到 $\hat M_+\psi_{n\ell\ell}=c_{n\ell}\psi_{n,\ell+1,\ell+1}$。将式（vii）作用到态 $\psi_{n\ell\ell}$ 上，证明
+\[\hat M_z\psi_{n\ell\ell}=-\frac1{\sqrt2}\frac{c_{n\ell}}{\sqrt{\ell+1}}\psi_{n,\ell+1,\ell}.\]
+\item 利用式（vi）证明
+\[\hat M_-\hat M_+\psi_{n\ell\ell}=\left(\frac{e^2}{4\pi\epsilon_0}\right)^2\left[1-\left(\frac{\ell+1}n\right)^2\right]\psi_{n\ell\ell}-\hat M_z^2\psi_{n\ell\ell}.\]
+\item 从（a）和（b）部分的结果求出常数 $c_{n\ell}$。你会发现除非 $\ell=n-1$，否则 $c_{n\ell}$ 不会等于零。提示：考虑 $\int|M_+\psi_{n\ell\ell}|^2\dd^3r$ 并结合 $M_\pm$ 互共轭这一事实。图 6.9 示意出 $\hat{\vec L}$ 和 $\hat{\vec M}$ 的生成元是如何关联氢原子简并态的。
+\end{enumerate}
+\begin{center}\input{figures/chapter6/fig_6_34.tex}\end{center}
+\end{problem}
+
+\begin{problem}{习题 6.35}{$\ast\ast\ast$}
+伽利略变换是将参考系 $S$ 变换到相对 $S$ 以速度 $-v$ 运动的参考系 $S'$ 的操作（两个参考系在 $t=0$ 时刻原点重合）。在 $t$ 时刻伽利略变换的幺正算符为
+\[\hat\Gamma(v,t)=\exp\left[-\frac{iv}\hbar(t\hat p-m\hat x)\right].\]
+\begin{enumerate}
+\item 求无穷小速度 $\delta$ 变换下 $\hat x'=\hat\Gamma^\dagger\hat x\hat\Gamma$ 和 $\hat p'=\hat\Gamma^\dagger\hat p\hat\Gamma$，你所得到结果的物理意义是什么？
+\item 证明
+\[\hat\Gamma(v,t)=\exp\left[\frac i\hbar\left(mvx-\frac12mv^2t\right)\right]\hat T(vt)=\hat T(vt)\exp\left[\frac i\hbar\left(mvx+\frac12mv^2t\right)\right],\]
+其中 $\hat T$ 是空间平移算符（式（6.3））。你将会用到贝克-坎贝尔-豪斯多夫公式（习题 3.29）。
+\item 证明：如果 $\Psi$ 是哈密顿算符为 $\hat H=\hat p^2/(2m)+V(x)$ 的含时薛定谔方程的解，那么，伽利略变换下的波函数 $\Psi'=\hat\Gamma(v,t)\Psi$ 也是运动势 $V(x)$ 的含时薛定谔方程的解：$\hat H'=\hat p^2/(2m)+V(x-vt)$。注意：仅当 $[\hat A,\dd\hat A/\dd t]=0$ 时，$(\dd/\dd t)\mathrm e^{\hat A}=\mathrm e^{\hat A}(\dd\hat A/\dd t)$。
+\item 证明习题 2.50（a）的结果就是本题结论的一个例子。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 6.36}{}
+在位置 $\vec r_0$ 处以速度 $\vec v_0$ 向空中抛出一个球，经过 $t$ 时间后到达 $\vec r_1$ 处，且速度为 $\vec v_1$（见图 6.10）。假如我们可以在球到达 $\vec r_1$ 处的瞬时反转球的速度，忽略空气阻力，球将沿着原来路径折返，再经过时间 $t$ 后重返位置 $\vec r_0$ 处，速度为 $-\vec v_0$。此为时间反演不变性的一个例子——使粒子在其轨迹上的任一点上的运动方向反向，它将在所有位置上以大小相等但方向相反的速度沿原来的路径返回。为什么它被称作时间反演？毕竟，反转的是速度，而不是时间。如果我们给你看球从 $\vec r_1$ 运行到 $\vec r_0$ 的电影，你就无法判断你是在观看反转后向前打球的电影还是反转前向后打球的电影。在时间反演不变的系统中，倒放电影代表着另外一种可能的运动。
+带电粒子在外磁场中运动是系统没有时间反演对称性的一个常见例子。在这种情况下，当你反转粒子的速度时，洛伦兹力将会改变符号，粒子不再沿着以前的路径返回，如图 6.11 所示。
+\begin{center}\input{figures/chapter6/fig_6_36.tex}\end{center}
+时间反演算符 $\hat\Theta$ 是一个让粒子动量反转（$\vec p\to-\vec p$）且位置保持不变的算符。对于无自旋粒子，时间反演算符是简单地把位置空间波函数复共轭：$\hat\Theta\Psi(x,t)=\Psi^*(x,t)$。
+\begin{enumerate}
+\item 证明：在时间反演操作下，算符 $\hat x$ 和 $\hat p$ 的变换是 $\hat x'=\hat\Theta^{-1}\hat x\hat\Theta=\hat x$，$\hat p'=\hat\Theta^{-1}\hat p\hat\Theta=-\hat p$。提示：通过计算算符 $\hat x$ 和 $\hat p$ 作用在任意试探函数 $f(x)$ 上来实现这一点。
+\item 可以从上面的讨论中写出时间反演不变性的数学形式。选取一个系统，让其演化一段时间 $t$，然后让其动量反转并再次演化一段时间 $t$。如果系统具有时间反演不变性，尽管动量发生反转（见图 6.10），系统也将返回出发的地方：用算符来描述是 $\hat U(t)\hat\Theta\hat U(t)=\hat\Theta$。如果它对任意时间间隔都成立，那么它必须对无穷小的时间间隔 $\delta$ 也成立。证明时间反演不变性要求 $[\hat\Theta,\hat H]=0$。
+\item 证明：对于时间反演不变的哈密顿量，如果 $\psi_n(x)$ 是能量为 $E_n$ 的定态，则 $\psi_n^*(x)$ 也是一个具有相同能量 $E_n$ 的定态。如果能量是非简并的，这意味着可以选择定态为实数。
+\item 动量本征函数 $f_p(x)$ 时间反演后会得到什么（式（3.32））？波函数为氢原子波函数 $\psi_{n\ell m}(r,\theta,\phi)$ 会怎样？对每个状态与没有变换的状态的关系进行评论；就（c）所确定的，验证变换状态和未变换状态具有相同能量。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 6.37}{}
+作为粒子角动量的自旋，它在时间反演作用下一定发生反转（习题 6.36）。实际上时间反演对旋量的作用（第 4.4.1 节）是
+\[\hat\Theta\begin{pmatrix}a\\b\end{pmatrix}=\begin{pmatrix}-b^*\\a^*\end{pmatrix},\]
+因此，除了复共轭外，自旋向上和自旋向下分量是互换的。
+\begin{enumerate}
+\item 证明：对于自旋为 $1/2$ 的粒子有 $\hat\Theta^2=-1$。
+\item 考虑能量为 $E_n$ 的具有时间反演不变哈密顿量（式（6.83））的本征态 $\ket{\psi_n}$。我们知道，$\ket{\psi_n'}=\hat\Theta\ket{\psi_n}$ 也是 $\hat H$ 的一个本征态，而且能量为 $E_n$。有两种可能：要么 $\ket{\psi_n}$ 和 $\ket{\psi_n'}$ 是相同的态（这意味着 $\ket{\psi_n'}=c\ket{\psi_n}$，其中 $c$ 为某个复常数），或者它们是不同的态。证明对于自旋为 $1/2$ 的粒子，第一种情况会导致矛盾，也就是说能级必须至少是二重简并的。
+\end{enumerate}
+评注：你所证明的是克拉默斯简并性的一个特例：对于自旋为 $1/2$ 奇数倍的粒子（或任何半整数自旋），时间反演不变哈密顿量的每个能级至少是二重简并的。如同你所证明的那样，这是因为半整数自旋态和它的时间反演状态一定是不同的。
+\end{problem}
