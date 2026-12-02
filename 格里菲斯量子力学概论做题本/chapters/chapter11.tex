@@ -1,5 +1,35 @@
 \bookchapter{11}{量子动力学}
 
+\booksection{正文例题}
+
+\begin{problem}{例题 11.1}{}
+假设一电荷 $q$ 固定在弹簧上，约束沿 $x$ 轴振动。开始时处于谐振子状态 $\ket n$，然后通过自发发射衰变为状态 $\ket{n'}$。求允许的跃迁、发射光子的频率、第 $n$ 个定态的寿命及平均辐射功率；与相同能量的经典谐振子的平均辐射功率比较。经典加速电荷的辐射功率由拉莫尔公式 $P=q^2a^2/(6\pi\epsilon_0c^3)$ 给出。
+\end{problem}
+
+\begin{problem}{例题 11.2}{}
+质量为 $m$ 的粒子以波矢 $\vec k'$ 入射，经势 $V(\vec r)$ 散射（如图11.11），利用费米黄金规则求其微分散射截面。
+\begin{center}\input{figures/chapter11/fig_ex_11_2.tex}\end{center}
+\end{problem}
+
+\begin{problem}{例题 11.3}{}
+设粒子处在宽度为 $a$ 的无限深方势阱的基态：
+\[\psi^i(x)=\sqrt{\frac2a}\sin\!\left(\frac{\pi x}{a}\right),\qquad0<x<a.\]
+若逐渐将右壁移到 $2a$，用绝热定理说明最终状态及能量变化；再与右壁突然移动到 $2a$ 的情况比较。
+\begin{center}\input{figures/chapter11/fig_ex_11_3.tex}\end{center}
+\end{problem}
+
+\begin{problem}{例题 11.4}{}
+静止在原点、质量为 $m$、电荷为 $-e$ 的电子处于磁场中。磁场大小 $B_0$ 恒定，方向以恒定角速度 $\omega$ 扫过张角为 $\alpha$ 的圆锥：
+\[\vec B(t)=B_0[\sin\alpha\cos(\omega t)\vec i+\sin\alpha\sin(\omega t)\vec j+\cos\alpha\vec k].\]
+哈密顿算符为
+\[\hat H(t)=\frac{e}{m}\vec B\cdot\vec S
+=\frac{\hbar\omega_1}{2}\begin{pmatrix}\cos\alpha&e^{-i\omega t}\sin\alpha\\e^{i\omega t}\sin\alpha&-\cos\alpha\end{pmatrix},\qquad\omega_1=\frac{eB_0}{m}.\]
+设开始时电子沿 $\vec B(0)$ 方向自旋向上，$\chi(0)=(\cos(\alpha/2),\sin(\alpha/2))^{\mathsf T}$。求含时演化及沿瞬时磁场方向自旋向下的跃迁几率，讨论绝热极限。
+\begin{center}\input{figures/chapter11/fig_ex_11_4.tex}\end{center}
+\end{problem}
+
+\booksection{课后习题}
+
 \begin{problem}{习题 11.1}{}
 为什么求解依赖于时间 $t$ 的含时薛定谔方程（式（11.1））不是件小事？毕竟，这是一个一阶微分方程。
 \begin{enumerate}
@@ -103,10 +133,6 @@
 \end{enumerate}
 \end{problem}
 
-\begin{problem}{例题 11.1}{}
-假设一电荷 $q$ 固定在弹簧上，约束沿 $x$ 轴振动。开始时处于谐振子状态 $\ket n$，然后通过自发发射衰变为状态 $\ket{n'}$。求允许的跃迁、发射光子的频率、第 $n$ 个定态的寿命及平均辐射功率；与相同能量的经典谐振子的平均辐射功率比较。经典加速电荷的辐射功率由拉莫尔公式 $P=q^2a^2/(6\pi\epsilon_0c^3)$ 给出。
-\end{problem}
-
 \begin{problem}{习题 11.12}{}
 激发态的半衰期 $t_{1/2}$ 是指在较大样品中有半数原子发生跃迁所需的时间。求 $t_{1/2}$ 与 $\tau$（状态的“寿命”）之间的关系。
 \end{problem}
@@ -144,11 +170,6 @@
 \end{enumerate}
 \end{problem}
 
-\begin{problem}{例题 11.2}{}
-质量为 $m$ 的粒子以波矢 $\vec k'$ 入射，经势 $V(\vec r)$ 散射（如图11.11），利用费米黄金规则求其微分散射截面。
-\begin{center}\input{figures/chapter11/fig_ex_11_2.tex}\end{center}
-\end{problem}
-
 \begin{problem}{习题 11.17}{$\ast\ast$}
 在光电效应中，若光子能量 $\hbar\omega$ 大于电子结合能，光可使原子电离。考虑氢原子基态的光电效应，电子以动量 $\hbar\vec k$ 逸出。取电子初态为氢原子基态 $\psi_0(\vec r)$（式（4.80）），终态为 $\psi_f=l^{-3/2}e^{i\vec k\cdot\vec r}$，如例题11.2。
 \begin{enumerate}
@@ -160,23 +181,6 @@
 分子是能量吸收速率，分母是入射光强。将（a）的结果对全部角度积分，求 $R_{i\to\mathrm{all}}$ 并计算光电截面。
 \item 求紫外光波长为 $220\,\mathring{\mathrm A}$ 时的截面具体数值。注意这是入射光波长，而非散射电子波长。以 $\mathrm{Mb}$ 表示答案，$1\,\mathrm{Mb}=10^{-22}\,\mathrm{m^2}$。
 \end{enumerate}
-\end{problem}
-
-\begin{problem}{例题 11.3}{}
-设粒子处在宽度为 $a$ 的无限深方势阱的基态：
-\[\psi^i(x)=\sqrt{\frac2a}\sin\!\left(\frac{\pi x}{a}\right),\qquad0<x<a.\]
-若逐渐将右壁移到 $2a$，用绝热定理说明最终状态及能量变化；再与右壁突然移动到 $2a$ 的情况比较。
-\begin{center}\input{figures/chapter11/fig_ex_11_3.tex}\end{center}
-\end{problem}
-
-\begin{problem}{例题 11.4}{}
-静止在原点、质量为 $m$、电荷为 $-e$ 的电子处于磁场中。磁场大小 $B_0$ 恒定，方向以恒定角速度 $\omega$ 扫过张角为 $\alpha$ 的圆锥：
-\[\vec B(t)=B_0[\sin\alpha\cos(\omega t)\vec i+\sin\alpha\sin(\omega t)\vec j+\cos\alpha\vec k].\]
-哈密顿算符为
-\[\hat H(t)=\frac{e}{m}\vec B\cdot\vec S
-=\frac{\hbar\omega_1}{2}\begin{pmatrix}\cos\alpha&e^{-i\omega t}\sin\alpha\\e^{i\omega t}\sin\alpha&-\cos\alpha\end{pmatrix},\qquad\omega_1=\frac{eB_0}{m}.\]
-设开始时电子沿 $\vec B(0)$ 方向自旋向上，$\chi(0)=(\cos(\alpha/2),\sin(\alpha/2))^{\mathsf T}$。求含时演化及沿瞬时磁场方向自旋向下的跃迁几率，讨论绝热极限。
-\begin{center}\input{figures/chapter11/fig_ex_11_4.tex}\end{center}
 \end{problem}
 
 \begin{problem}{习题 11.18}{$\ast$}

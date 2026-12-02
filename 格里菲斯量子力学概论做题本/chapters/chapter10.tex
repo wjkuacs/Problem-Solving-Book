@@ -1,5 +1,7 @@
 \bookchapter{10}{散射}
 
+\booksection{正文例题}
+
 \begin{problem}{例题 10.1}{}
 \textbf{硬球散射（Hard-sphere scattering）。}设靶是半径为 $R$ 的刚球，入射粒子是一个滚球，它被弹性散射（见图 10.2）。
 
@@ -17,6 +19,44 @@ D(\theta)=\frac{b}{\sin\theta}\left|\frac{\dd b}{\dd\theta}\right|
 \textbf{整理提示：}原例题为计算演示，此处仅保留待计算的任务。
 \end{problem}
 
+\begin{problem}{例题 10.3}{}
+\textbf{量子硬球散射。}假定
+\[
+V(r)=\begin{cases}\infty,&r\le a,\\0,&r>a.\end{cases}
+\]
+\textbf{整理提示：}原例题以解答形式展开。求各分波振幅 $a_\ell$、总散射截面的精确级数表达式，并讨论低能极限 $ka\ll1$。可使用外部区域波函数
+\[
+\psi(r,\theta)=A\sum_{\ell=0}^{\infty}\mathrm i^\ell(2\ell+1)
+[j_\ell(kr)+\mathrm ika_\ell h_\ell^{(1)}(kr)]P_\ell(\cos\theta).
+\]
+\end{problem}
+
+\begin{problem}{例题 10.4}{}
+\textbf{低能软球散射（Low-energy soft-sphere scattering）。}设
+\[
+V(r)=\begin{cases}V_0,&r\le a,\\0,&r>a.\end{cases}
+\]
+\textbf{整理提示：}原例题为计算演示。用低能玻恩近似求散射振幅、微分截面和总截面。
+\end{problem}
+
+\begin{problem}{例题 10.5}{}
+\textbf{汤川散射（Yukawa scattering）。}汤川势（原子核内部结合的一个粗略模型）具有以下形式：
+\[
+V(r)=\beta\frac{\mathrm e^{-\mu r}}r,
+\]
+其中 $\beta$ 和 $\mu$ 是常数。
+
+\textbf{整理提示：}原例题为推导演示。用玻恩近似求散射振幅 $f(\theta)$。
+\end{problem}
+
+\begin{problem}{例题 10.6}{}
+\textbf{卢瑟福散射（Rutherford scattering）。}若令 $\beta=q_1q_2/(4\pi\epsilon_0)$ 和 $\mu=0$，那么汤川势就变成描述两个点电荷之间相互作用的库仑势。
+
+\textbf{整理提示：}利用例题 10.5 的玻恩近似结果，求散射振幅及微分截面，并与经典卢瑟福散射公式比较。
+\end{problem}
+
+\booksection{课后习题}
+
 \begin{problem}{习题 10.1}{$\ast\ast\ast$}
 \textbf{卢瑟福散射（Rutherford scattering）。}电荷量为 $q_1$、动能为 $E$ 的入射粒子被另一电荷量为 $q_2$ 的静止的重粒子散射。
 \begin{enumerate}
@@ -30,18 +70,6 @@ D(\theta)=\frac{b}{\sin\theta}\left|\frac{\dd b}{\dd\theta}\right|
 针对一维和二维散射，构造与式（10.12）相对应的表达式。
 \[
 \psi(r,\theta)\approx A\left[\mathrm e^{\mathrm ikz}+f(\theta)\frac{\mathrm e^{\mathrm ikr}}r\right]\qquad(\mbox{\songti 对于大的 }r).
-\]
-\end{problem}
-
-\begin{problem}{例题 10.3}{}
-\textbf{量子硬球散射。}假定
-\[
-V(r)=\begin{cases}\infty,&r\le a,\\0,&r>a.\end{cases}
-\]
-\textbf{整理提示：}原例题以解答形式展开。求各分波振幅 $a_\ell$、总散射截面的精确级数表达式，并讨论低能极限 $ka\ll1$。可使用外部区域波函数
-\[
-\psi(r,\theta)=A\sum_{\ell=0}^{\infty}\mathrm i^\ell(2\ell+1)
-[j_\ell(kr)+\mathrm ika_\ell h_\ell^{(1)}(kr)]P_\ell(\cos\theta).
 \]
 \end{problem}
 
@@ -98,30 +126,6 @@ G(r)=-\frac{\mathrm e^{\mathrm ikr}}{4\pi r},\qquad(\nabla^2+k^2)G(\vec r)=\delt
 \psi(\vec r)=\psi_0(\vec r)-\frac{m}{2\pi\hbar^2}\int
 \frac{\mathrm e^{\mathrm ik|\vec r-\vec r_0|}}{|\vec r-\vec r_0|}V(\vec r_0)\psi(\vec r_0)\,\dd^3r_0.
 \]
-\end{problem}
-
-\begin{problem}{例题 10.4}{}
-\textbf{低能软球散射（Low-energy soft-sphere scattering）。}设
-\[
-V(r)=\begin{cases}V_0,&r\le a,\\0,&r>a.\end{cases}
-\]
-\textbf{整理提示：}原例题为计算演示。用低能玻恩近似求散射振幅、微分截面和总截面。
-\end{problem}
-
-\begin{problem}{例题 10.5}{}
-\textbf{汤川散射（Yukawa scattering）。}汤川势（原子核内部结合的一个粗略模型）具有以下形式：
-\[
-V(r)=\beta\frac{\mathrm e^{-\mu r}}r,
-\]
-其中 $\beta$ 和 $\mu$ 是常数。
-
-\textbf{整理提示：}原例题为推导演示。用玻恩近似求散射振幅 $f(\theta)$。
-\end{problem}
-
-\begin{problem}{例题 10.6}{}
-\textbf{卢瑟福散射（Rutherford scattering）。}若令 $\beta=q_1q_2/(4\pi\epsilon_0)$ 和 $\mu=0$，那么汤川势就变成描述两个点电荷之间相互作用的库仑势。
-
-\textbf{整理提示：}利用例题 10.5 的玻恩近似结果，求散射振幅及微分截面，并与经典卢瑟福散射公式比较。
 \end{problem}
 
 \begin{problem}{习题 10.10}{$\ast$}

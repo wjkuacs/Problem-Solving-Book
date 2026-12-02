@@ -1,16 +1,38 @@
 \bookchapter{9}{WKB近似}
+
+\booksection{正文例题}
+
 \begin{problem}{例题 9.1}{}
 具有两个垂直壁的势阱。设有一底部凹凸不平的无限深方势阱（见图9.2）：
 \[V(x)=\begin{cases}\mbox{某些特定的函数},&0<x<a,\\\infty,&\mbox{其他地方}.\end{cases}\]
 在势阱内部假定 $E>V(x)$，利用WKB近似与两端边界条件确定能量量子化条件。
 \begin{center}\input{figures/chapter9/fig_ex_9_1.tex}\end{center}
 \end{problem}
+
+\begin{problem}{例题 9.2}{}
+伽莫夫的 $\alpha$ 衰变理论。$\alpha$ 粒子带电 $2e$，受到剩余原子核（电荷 $Ze$）的库仑排斥，但首先必须克服一个已知势垒。用深度 $V_0$ 的有限深方势阱表示核束缚力，延伸到 $r_1$（即原子核半径），然后与库仑排斥势接合，如图9.5，并将逃逸机制确定为量子隧穿。对发射能量为 $E$ 的 $\alpha$ 粒子，确定外侧转折点 $r_2$，并估算其WKB隧穿因子及核衰变寿命。
+\begin{center}\input{figures/chapter9/fig_ex_9_2.tex}\end{center}
+\end{problem}
+
+\begin{problem}{例题 9.3}{}
+单垂直壁势阱。想象由一垂直阱壁（$x=0$）和一倾斜阱壁（见图9.11）构成的势阱，在这种情况下 $\psi(0)=0$。利用WKB连接公式求其量子化条件，并考虑“半谐振子” $V(x)=\frac12m\omega^2x^2$（$x>0$；$x=0$处为硬壁）的能量允许值。
+\begin{center}\input{figures/chapter9/fig_ex_9_3.tex}\end{center}
+\end{problem}
+
+\begin{problem}{例题 9.4}{}
+无垂直壁势阱。对于两端均为倾斜壁的势阱，分别将向上和向下倾斜的转折点两侧的WKB波函数连接起来。对图9.12所示势阱，推导其能量量子化条件。
+\begin{center}\input{figures/chapter9/fig_ex_9_4.tex}\end{center}
+\end{problem}
+
+\booksection{课后习题}
+
 \begin{problem}{习题 9.1}{$\ast$}
 无限深方势阱中有一高度为 $V_0$ 且延伸至势阱一半的“搁板”，使用WKB近似确定能量允许值 $E_n$（见图7.3）：
 \[V(x)=\begin{cases}V_0,&0<x<a/2,\\0,&a/2<x<a,\\\infty,&\mbox{其他地方}.\end{cases}\]
 结果用 $V_0$ 和 $E_n^0=(n\pi\hbar)^2/(2ma^2)$（无搁板的无限深方势阱的第 $n$ 个允许能级）表示。假设 $E_1^0>V_0$，但是不能假设 $E_n\gg V_0$。将你的结果与第7.1.2节中使用一阶微扰理论得到的结果做比较。注意，当 $V_0$ 非常小（微扰理论区域）或 $n$ 非常大（WKB半经典区域）时，它们是一致的。
 \begin{center}\input{figures/chapter9/fig_9_1.tex}\end{center}
 \end{problem}
+
 \begin{problem}{习题 9.2}{$\ast\ast$}
 另一种推导WKB公式（式（9.10））的方法是基于 $\hbar$ 做幂级数展开。受自由粒子波函数 $\psi=A\exp(\pm\mathrm i px/\hbar)$ 的启发，写出
 \[\psi(x)=\mathrm e^{\mathrm i f(x)/\hbar},\]
@@ -23,31 +45,23 @@
 \end{enumerate}
 注意：负数的对数定义为 $\ln(-z)=\ln z+\mathrm i n\pi$，其中 $n$ 为奇数。如果这个公式对你来说是新的话，尝试在两边同时求幂，你立刻就明白它的出处了。
 \end{problem}
-\begin{problem}{例题 9.2}{}
-伽莫夫的 $\alpha$ 衰变理论。$\alpha$ 粒子带电 $2e$，受到剩余原子核（电荷 $Ze$）的库仑排斥，但首先必须克服一个已知势垒。用深度 $V_0$ 的有限深方势阱表示核束缚力，延伸到 $r_1$（即原子核半径），然后与库仑排斥势接合，如图9.5，并将逃逸机制确定为量子隧穿。对发射能量为 $E$ 的 $\alpha$ 粒子，确定外侧转折点 $r_2$，并估算其WKB隧穿因子及核衰变寿命。
-\begin{center}\input{figures/chapter9/fig_ex_9_2.tex}\end{center}
-\end{problem}
+
 \begin{problem}{习题 9.3}{$\ast$}
 使用式（9.23）近似计算能量为 $E$ 的粒子通过高度为 $V_0>E$ 且宽度为 $2a$ 的有限方势垒时的透射几率。将得到的答案与精确结果（习题2.33）进行比较，由WKB方法得到的结果在 $T\ll1$ 时，应简化到该结果。
 \end{problem}
+
 \begin{problem}{习题 9.4}{$\ast\ast$}
 利用式（9.26）和式（9.29），计算 $\mathrm U^{238}$ 和 $\mathrm{Po}^{212}$ 的寿命。提示：核物质的密度相对恒定（即所有核的密度相同），所以经验上 $r_1^3$ 与 $A$（质子数加中子数）成比例。根据经验，$r_1\approx(1.25\,\mathrm{fm})A^{1/3}$。
 发射 $\alpha$ 粒子的能量可以用爱因斯坦公式 $E=mc^2$ 推导出来：
 \[E=m_pc^2-m_dc^2-m_\alpha c^2,\]
 其中 $m_p$、$m_d$、$m_\alpha$ 分别是母核、子核和 $\alpha$ 粒子（$\mathrm{He}^4$ 核）的质量。为了弄清楚子核是什么，注意 $\alpha$ 粒子包含两个质子和两个中子，所以 $Z$ 减少2而 $A$ 减少4。查找相关的核质量。对于 $v$ 的估算，使用公式 $E=\frac12m_\alpha v^2$；这忽略了原子核内部的势能（负值），当然低估了 $v$ 值，但这是在目前这个阶段里我们所能做的最好的。顺便提及，实验中两者的寿命分别为 $6\times10^9$ 年和 $0.5\,\mu\mathrm s$。
 \end{problem}
+
 \begin{problem}{习题 9.5}{}
 齐纳隧穿。在半导体中，电场（如果足够大）可以在能带之间产生跃迁，这种现象称为齐纳隧穿。如图9.7所示，一均匀电场 $\vec E=-E_0\vec i$，其中 $H'=-eE_0x$，使能带和位置有关。然后电子就有可能从价带（下）隧穿到导带（上）；这种现象是齐纳二极管的基础。将带隙看作电子通过的势垒大小，根据 $E_g$ 和 $E_0$（以及 $m,\hbar,e$）求出隧穿几率。
 \begin{center}\input{figures/chapter9/fig_9_5.tex}\end{center}
 \end{problem}
-\begin{problem}{例题 9.3}{}
-单垂直壁势阱。想象由一垂直阱壁（$x=0$）和一倾斜阱壁（见图9.11）构成的势阱，在这种情况下 $\psi(0)=0$。利用WKB连接公式求其量子化条件，并考虑“半谐振子” $V(x)=\frac12m\omega^2x^2$（$x>0$；$x=0$处为硬壁）的能量允许值。
-\begin{center}\input{figures/chapter9/fig_ex_9_3.tex}\end{center}
-\end{problem}
-\begin{problem}{例题 9.4}{}
-无垂直壁势阱。对于两端均为倾斜壁的势阱，分别将向上和向下倾斜的转折点两侧的WKB波函数连接起来。对图9.12所示势阱，推导其能量量子化条件。
-\begin{center}\input{figures/chapter9/fig_ex_9_4.tex}\end{center}
-\end{problem}
+
 \begin{problem}{习题 9.6}{$\ast\ast$}
 重新审视“弹跳球”。考虑球（质量为 $m$）在地板上弹性弹跳这一经典问题的量子力学模拟。
 \begin{enumerate}
@@ -57,6 +71,7 @@
 \item 在该引力场中，电子基态能量是多少？单位为eV。这个电子平均离地有多高？提示：使用位力定理求 $\langle x\rangle$。
 \end{enumerate}
 \end{problem}
+
 \begin{problem}{习题 9.7}{}
 使用WKB近似分析反弹球（习题9.6）。
 \begin{enumerate}
@@ -65,9 +80,11 @@
 \item 量子数 $n$ 必须有多大才能使球的平均高度达到离地1m？
 \end{enumerate}
 \end{problem}
+
 \begin{problem}{习题 9.8}{$\ast$}
 利用WKB近似求解谐振子的能量允许值。
 \end{problem}
+
 \begin{problem}{习题 9.9}{$\ast$}
 质量为 $m$ 的粒子处于谐振子的第 $n$ 能级上（角频率 $\omega$）。
 \begin{enumerate}
@@ -78,9 +95,11 @@
 \item 只要 $z\ge5$，$\operatorname{Ai}(z)$ 的渐近形式的精度为1\%。对于（b）中的 $d$ 值，求满足 $\alpha d\ge5$ 时的最小值 $n$。（对于任何大于该值的 $n$，存在一个重叠区域，其中线性势的精度可以达到1\%，而且大 $z$ 艾里函数的形式也准确到1\%。）
 \end{enumerate}
 \end{problem}
+
 \begin{problem}{习题 9.10}{$\ast\ast$}
 推导倾斜向下的转折点处连接公式，并证明式（9.51）。
 \end{problem}
+
 \begin{problem}{习题 9.11}{$\ast\ast$}
 \small
 使用适当的连接公式分析倾斜壁势垒的散射问题（见图9.13）。提示：先把WKB波函数写成以下形式：
@@ -92,20 +111,25 @@
 不要假设 $C=0$。计算隧穿几率 $T=|F|^2/|A|^2$，并证明在较宽、高势垒的情况下，结果简化为式（9.23）。
 \begin{center}\input{figures/chapter9/fig_9_11.tex}\end{center}
 \end{problem}
+
 \begin{problem}{习题 9.12}{$\ast$；数值实验}
 对于“半谐振子”（例题9.3），绘图将能级 $n=3$ 的归一化WKB波函数与精确解波函数做比较。你必须通过尝试才能确定修补区域的宽度。注意：你可以直接求 $p(x)$ 的积分，但也可以进行数值积分。你需要对 $|\psi_{\rm WKB}|^2$ 做数值积分才能归一化波函数。
 \end{problem}
+
 \begin{problem}{习题 9.13}{$\ast\ast$}
 利用WKB近似求一般幂律势的能量允许值。设 $V(x)=\alpha|x|^\nu$，其中 $\nu$ 是正数。对 $\nu=2$ 验证你的结果。
 \end{problem}
+
 \begin{problem}{习题 9.14}{$\ast\ast$}
 对习题2.52中的势，利用WKB近似求其束缚态能量，并与精确结果比较：$-[(9/8)-(1/\sqrt2)]\hbar^2\alpha^2/m$。
 \end{problem}
+
 \begin{problem}{习题 9.15}{}
 对于球对称势，我们可以将WKB近似应用于径向部分求解（式（4.37））。在 $l=0$ 的情况下，将式（9.48）表示为以下形式是合理的：
 \[\int_0^{r_0}p(r)\,\dd r=(n-1/4)\pi\hbar,\]
 其中 $r_0$ 是转折点（实际上，我们将 $r=0$ 视为一无限高阱垒壁）。利用该公式估计如下对数势中粒子能量允许值：$V(r)=V_0\ln(r/a)$（$V_0$ 和 $a$ 为常数）。仅对 $l=0$ 的情况进行讨论。证明：能级间隔与质量无关。
 \end{problem}
+
 \begin{problem}{习题 9.16}{$\ast\ast$}
 利用式（9.52）中的WKB近似形式，
 \[\int_{r_1}^{r_2}p(r)\,\dd r=(n'-1/2)\pi\hbar,\]
@@ -142,6 +166,7 @@
 \end{enumerate}
 \begin{center}\input{figures/chapter9/fig_9_17.tex}\end{center}
 \end{problem}
+
 \begin{problem}{习题 9.18}{}
 斯塔克效应中的隧穿：把一个原子置于外电场中，原则上原子内的电子可隧穿，从而使原子电离。问题：在通常的斯塔克效应实验中，这种情况可能发生吗？这种可能性发生的几率可以利用一个粗略的一维模型来估算。设想粒子处在一非常深的有限势阱中（见第2.6节）。
 \begin{enumerate}
@@ -151,9 +176,11 @@
 \item 代入一些合理的数据：$V_0=20\,\mathrm{eV}$（通常外层电子的结合能），$a=10^{-10}\,\mathrm m$（通常原子半径的大小），$\mathcal E_{\rm ext}=7\times10^6\,\mathrm{V/m}$（实验室强场），电子的电量 $e$ 和质量 $m$。计算 $\tau$ 并将它与宇宙的年龄做比较。
 \end{enumerate}
 \end{problem}
+
 \begin{problem}{习题 9.19}{}
 由于量子隧穿效应，在室温下一罐（装满的）啤酒自发倾倒需要多长时间？提示：将其视为质量为 $m$、半径为 $R$、高度为 $h$ 的均匀圆柱体。罐倾斜时，设 $x$ 为其中心高出其平衡位置（$h/2$）的高度。势能为 $mgx$，当 $x$ 达到临界值 $x_0=\sqrt{R^2+(h/2)^2}-h/2$ 时，啤酒罐将倾倒。计算 $E=0$ 时的隧穿几率（式（9.23））。使用式（9.29）和热能 $\frac12mv^2=\frac12k_BT$ 估算其速度。代入合理的数据，并以年为单位给出最终答案。
 \end{problem}
+
 \begin{problem}{习题 9.20}{}
 \small
 对于 $E<V_{\max}$ 的经典禁戒过程，式（9.23）给出隧穿通过一势垒的（近似）穿透几率。在本题中，我们探讨其互补现象：当 $E>V_{\max}$ 时，势垒的反射（同样是一个经典禁戒的过程）。假设 $V(x)$ 是一个偶数解析函数，它随 $x\to\pm\infty$ 时而趋于零（见图9.15）。问题：类比于式（9.23）的式子是什么？
@@ -171,6 +198,7 @@ $y_0$ 由 $p(\mathrm i y)=0$ 确定。注意，$\lambda$（如式（9.23）中�
 \end{enumerate}
 \begin{center}\input{figures/chapter9/fig_9_20.tex}\end{center}
 \end{problem}
+
 \begin{problem}{习题 9.21}{}
 利用伽莫夫公式（9.29）预测图9.6中曲线的斜率，并与在该图上的测量结果比较。
 \begin{center}\input{figures/chapter9/fig_9_21.tex}\end{center}

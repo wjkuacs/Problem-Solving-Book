@@ -1,6 +1,20 @@
 \bookappendix{线性代数}
 
-% 原书 PDF 416--417（印刷页 404--405）。
+\booksection{正文例题}
+
+\begin{problem}{例题 A.1}{}
+求下面矩阵的本征值和本征矢：
+\[M=\begin{pmatrix}2&0&-2\\-2\mathrm{i}&\mathrm{i}&2\mathrm{i}\\1&0&-1\end{pmatrix}.\]
+\end{problem}
+
+\begin{problem}{例题 A.2}{}
+在例题 A.1 中，用于对角化矩阵的相似变换满足
+\[S^{-1}=\begin{pmatrix}1&2&0\\0&1-\mathrm{i}&1\\1&1&0\end{pmatrix}.\]
+\textbf{整理提示：}原书此例是紧接例题 A.1 的对角化演示。求 $S$，并验证 $S$ 将例题 A.1 中的三个本征矢依次变为标准基矢，且 $SMS^{-1}$ 为对角矩阵。
+\end{problem}
+
+\booksection{课后习题}
+
 \begin{problem}{习题 A.1}{}
 考虑具有复数分量的三维矢量 $a_x\vec{i}+a_y\vec{j}+a_z\vec{k}$。
 \begin{enumerate}
@@ -25,7 +39,6 @@
 证明：对于给定基矢来说，矢量的分量是唯一的。
 \end{problem}
 
-% 原书 PDF 418（印刷页 406）。
 \begin{problem}{习题 A.4}{}
 假设你从一组非正交的基矢 $\ket{e_1},\ket{e_2},\ldots,\ket{e_n}$ 开始。格拉姆--施密特程序（Gram--Schmidt procedure）是一个产生标准正交归一基 $\ket{e'_1},\ket{e'_2},\ldots,\ket{e'_n}$ 的系统方法。具体如下：
 \begin{enumerate}[label=(\roman*)]
@@ -65,7 +78,6 @@
 \[\bigl\|\ket{\alpha}+\ket{\beta}\bigr\|\leq\|\alpha\|+\|\beta\|.\]
 \end{problem}
 
-% 原书 PDF 422（印刷页 410）。
 \begin{problem}{习题 A.8}{$\ast$}
 给定以下两个矩阵：
 \[A=\begin{pmatrix}-1&1&\mathrm{i}\\2&0&3\\2\mathrm{i}&-2\mathrm{i}&2\end{pmatrix},\qquad
@@ -97,7 +109,6 @@ b=\begin{pmatrix}2\\1-\mathrm{i}\\0\end{pmatrix},\]
 \end{enumerate}
 \end{problem}
 
-% 原书 PDF 423（印刷页 411）。
 \begin{problem}{习题 A.10}{}
 构造具体问题中的矩阵，证明任意矩阵 $T$ 可写成：
 \begin{enumerate}
@@ -123,7 +134,6 @@ b=\begin{pmatrix}2\\1-\mathrm{i}\\0\end{pmatrix},\]
 注意到 $\det(\widetilde T)=\det(T)$，证明厄米矩阵的行列式是实数，幺正矩阵的行列式的模为 $1$（因此得名），正交矩阵的行列式等于 $+1$ 或 $-1$。
 \end{problem}
 
-% 原书 PDF 424（印刷页 412）。
 \begin{problem}{习题 A.14}{}
 用三维矢量空间中的标准基矢 $\vec{i},\vec{j},\vec{k}$：
 \begin{enumerate}
@@ -144,27 +154,12 @@ b=\begin{pmatrix}2\\1-\mathrm{i}\\0\end{pmatrix},\]
 证明矩阵乘法相似变换不变（也就是说如果 $A^eB^e=C^e$，那么 $A^fB^f=C^f$）。一般来讲，对对称性、实数或厄米性相似变换并不保持；然而，如果 $S$ 是幺正矩阵，且 $H^e$ 是厄米的，则 $H^f$ 也是厄米的。证明：当且仅当 $S$ 是幺正的时，$S$ 将把一组正交归一基变换为另一组正交归一基。
 \end{problem}
 
-% 原书 PDF 425（印刷页 413）。
 \begin{problem}{习题 A.17}{$\ast$}
 证明 $\operatorname{Tr}(T_1T_2)=\operatorname{Tr}(T_2T_1)$，进而有
 \[\operatorname{Tr}(T_1T_2T_3)=\operatorname{Tr}(T_2T_3T_1).\]
 但在多数情况下，$\operatorname{Tr}(T_1T_2T_3)=\operatorname{Tr}(T_2T_1T_3)$ 对吗？证明它，或者反驳它。提示：最好的反证方法是找到一个反例——越简单越好！
 \end{problem}
 
-% 原书 PDF 426（印刷页 414）。
-\begin{problem}{例题 A.1}{}
-求下面矩阵的本征值和本征矢：
-\[M=\begin{pmatrix}2&0&-2\\-2\mathrm{i}&\mathrm{i}&2\mathrm{i}\\1&0&-1\end{pmatrix}.\]
-\end{problem}
-
-% 原书 PDF 427--428（印刷页 415--416）。
-\begin{problem}{例题 A.2}{}
-在例题 A.1 中，用于对角化矩阵的相似变换满足
-\[S^{-1}=\begin{pmatrix}1&2&0\\0&1-\mathrm{i}&1\\1&1&0\end{pmatrix}.\]
-\textbf{整理提示：}原书此例是紧接例题 A.1 的对角化演示。求 $S$，并验证 $S$ 将例题 A.1 中的三个本征矢依次变为标准基矢，且 $SMS^{-1}$ 为对角矩阵。
-\end{problem}
-
-% 原书 PDF 430（印刷页 418）。
 \begin{problem}{习题 A.18}{}
 表示 $xy$ 平面转动的 $2\times2$ 矩阵为
 \[T=\begin{pmatrix}\cos\theta&-\sin\theta\\\sin\theta&\cos\theta\end{pmatrix}.\]
@@ -209,7 +204,6 @@ b=\begin{pmatrix}2\\1-\mathrm{i}\\0\end{pmatrix},\]
 提示：用原书式（A.64），$T^f=ST^eS^{-1}$。
 \end{problem}
 
-% 原书 PDF 431（印刷页 419）。
 \begin{problem}{习题 A.24}{}
 证明根据原书式（A.88）和（A.90）计算出的 $\widetilde a$ 是 $V$ 的本征矢。
 \par 原书所用定义为
@@ -246,7 +240,6 @@ B=\begin{pmatrix}2&-1&2\\-1&5&-1\\2&-1&2\end{pmatrix}.\]
 \end{enumerate}
 \end{problem}
 
-% 原书 PDF 432（印刷页 420）。
 \begin{problem}{习题 A.27}{}
 对于所有 $\ket{\alpha}$ 和 $\ket{\beta}$，厄米线性变换必须满足
 \[\langle\alpha|\widehat T\beta\rangle=\langle\widehat T\alpha|\beta\rangle.\]
@@ -266,7 +259,6 @@ B=\begin{pmatrix}2&-1&2\\-1&5&-1\\2&-1&2\end{pmatrix}.\]
 \end{enumerate}
 \end{problem}
 
-% 原书 PDF 433（印刷页 421）。
 \begin{problem}{习题 A.29}{$\ast\ast$}
 考虑下面厄米矩阵：
 \[T=\begin{pmatrix}2&\mathrm{i}&1\\-\mathrm{i}&2&\mathrm{i}\\1&-\mathrm{i}&2\end{pmatrix}.\]

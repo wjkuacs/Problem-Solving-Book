@@ -30,33 +30,14 @@
 \raggedbottom
 
 \begin{document}
-
-% 封面
-\thispagestyle{empty}
-\pdfbookmark[0]{封面}{cover}
-\begin{center}
-  \vspace*{0.22\textheight}
-  {\fontsize{26}{34}\selectfont\heiti 物理学难题集萃《光学》}\\[0.9cm]
-  {\fontsize{22}{28}\selectfont\heiti 做题本}\\[1.8cm]
-  {\Large 习题整理与作答空间}\\[0.9cm]
-  {\normalsize 第一至五章 \quad 共 137 题 \quad 每页一题}
-  \vfill
-  {\normalsize 姓名：\underline{\hspace{3.2cm}} \qquad 日期：\underline{\hspace{3.2cm}}}
-  \vspace*{1.5cm}
-\end{center}
-\clearpage
-
-% 目录
-\pagenumbering{roman}
-\pagestyle{plain}
-\pdfbookmark[0]{目录}{toc}
-\tableofcontents
-\clearpage
-
-\pagenumbering{arabic}
-\setcounter{page}{1}
-\pagestyle{fancy}
-
+\begin{titlepage}\centering
+\vspace*{.23\textheight}
+{\Huge\bfseries 《物理学难题集萃·光学》\\[.6em]做题本\par}
+\vspace{1.5cm}{\Large 习题整理与作答空间\par}
+\vspace{.8cm}{\large 第 1--5 章\quad 共 137 题（每页一题）\par}
+\vfill{\large 姓名：\underline{\hspace{4cm}}\quad 日期：\underline{\hspace{3cm}}\par}
+\end{titlepage}
+\frontmatter\setcounter{tocdepth}{1}\tableofcontents\clearpage\mainmatter
 \chapter{几何光学}
 \input{chapters/chapter1_几何光学.tex}
 

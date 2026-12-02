@@ -1,0 +1,40 @@
+\usepackage[a4paper,top=2.1cm,bottom=1.9cm,left=2cm,right=2cm,headheight=15pt]{geometry}
+\usepackage{amsmath,amssymb,amsfonts,mathtools,esint,bm}
+\usepackage{siunitx,enumitem,graphicx,adjustbox,booktabs,array,tabularx}
+\usepackage{fancyhdr,tcolorbox}
+\tcbuselibrary{skins,breakable}
+\usepackage{tikz,pgfplots,circuitikz}
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{arrows.meta,calc,patterns,decorations.pathmorphing,decorations.markings,decorations.pathreplacing,positioning,angles,quotes,shapes.geometric,shapes.misc,intersections,3d,bending}
+\tikzset{>=Latex,axis/.style={->,thin},vec/.style={->,thick},wall/.style={pattern=north east lines,pattern color=gray!60},ground/.style={pattern=north east lines,pattern color=gray!60},spring/.style={decorate,decoration={coil,aspect=.4,segment length=2.5mm,amplitude=1.5mm}},dot_node/.style={circle,fill=black,inner sep=1.2pt}}
+\everymath{\displaystyle}
+\setlength{\parindent}{0pt}\setlength{\parskip}{.45em}
+\setlength{\abovedisplayskip}{7pt}\setlength{\belowdisplayskip}{7pt}
+\setlist{nosep,leftmargin=*}
+\emergencystretch=2em
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small\leftmark}\fancyhead[R]{\small\rightmark}
+\fancyfoot[C]{\small\thepage}
+\usepackage[unicode=true,colorlinks=true,linkcolor=black,urlcolor=blue,bookmarksopen=true,bookmarksnumbered=false,pdftitle={漆安慎、杜婵英《力学》第三版做题本},pdfauthor={漆安慎、杜婵英}]{hyperref}
+\usepackage{bookmark}
+\pdfstringdefDisableCommands{\def\quad{ }}
+\newcounter{probidx}
+\newif\ifchapterfirst
+\newcommand{\bookchapter}[2]{\clearpage\def\chapterlabel{第#1章\quad #2}\ifnum#1=13\def\chapterlabel{数学准备\quad 微积分与矢量}\fi\chapterfirsttrue}
+\newsavebox{\problembox}
+\newenvironment{problem}[2]{%
+ \clearpage\stepcounter{probidx}%
+ \ifchapterfirst\global\chapterfirstfalse\phantomsection\addcontentsline{toc}{chapter}{\chapterlabel}\fi
+ \markboth{\chapterlabel}{#1}%
+ \pdfbookmark[1]{#1}{prob:\theprobidx}%
+ \begin{tcolorbox}[enhanced,colback=gray!8,colframe=gray!55!black,boxrule=.6pt,leftrule=3pt,arc=1.5pt,left=8pt,right=8pt,top=5pt,bottom=5pt,before skip=0pt,after skip=10pt]
+ \textbf{\large #1}\hfill{\small #2}
+ \end{tcolorbox}
+ \begin{lrbox}{\problembox}\begin{minipage}{\linewidth}\everymath{\displaystyle}
+}{%
+ \end{minipage}\end{lrbox}%
+ \noindent\begin{adjustbox}{max totalsize={\linewidth}{.82\textheight}}\usebox{\problembox}\end{adjustbox}\par
+ \vfill\begin{flushright}\color{gray!45}\rule{.25\textwidth}{.3pt}\end{flushright}\clearpage
+}
+\newcommand{\questionfigure}[1]{\par\begingroup\centering\begin{adjustbox}{max totalsize={.88\linewidth}{5.0cm}}\input{#1}\end{adjustbox}\par\endgroup}
+\newcommand{\booksection}[1]{\clearpage\ifchapterfirst\global\chapterfirstfalse\phantomsection\addcontentsline{toc}{chapter}{\chapterlabel}\fi\phantomsection\addcontentsline{toc}{section}{#1}}

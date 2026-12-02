@@ -21,19 +21,14 @@
 \newsavebox{\figbox}
 \newcommand{\fig}[1]{\par\smallskip{\centering\sbox{\figbox}{\input{tikzfigs/fig_#1.tex}}\ifdim\dimexpr\ht\figbox+\dp\figbox\relax>38mm\resizebox{!}{38mm}{\usebox{\figbox}}\else\usebox{\figbox}\fi\par{\footnotesize 习题 #1 图}\par}\smallskip}
 \begin{document}
-\begin{titlepage}
-\centering\vspace*{.24\textheight}
-{\Huge\bfseries 徐克遵近代物理学\par}
-\vspace{.5cm}{\Huge\bfseries 做题本\par}
+\begin{titlepage}\centering
+\vspace*{.23\textheight}
+{\Huge\bfseries 徐克遵《近代物理学》\\[.6em]做题本\par}
 \vspace{1.5cm}{\Large 习题整理与作答空间\par}
-\vspace{.6cm}{\large 第一至九章\quad 共 170 题\par}
-\vspace{.5cm}{\small 根据所提供习题截图整理\par}
-\vfill
-{\large 姓名：\underline{\hspace{4cm}}\quad 日期：\underline{\hspace{3cm}}\par}
+\vspace{.8cm}{\large 第 1--9 章\quad 共 170 题\par}
+\vfill{\large 姓名：\underline{\hspace{4cm}}\quad 日期：\underline{\hspace{3cm}}\par}
 \end{titlepage}
-\frontmatter
-\tableofcontents\clearpage
-\mainmatter
+\frontmatter\setcounter{tocdepth}{1}\tableofcontents\clearpage\mainmatter
 \input{chapters/chapter1.tex}
 \input{chapters/chapter2.tex}
 \input{chapters/chapter3.tex}

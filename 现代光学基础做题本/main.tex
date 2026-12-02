@@ -34,26 +34,17 @@
 }
 \newcommand{\tikzfig}[2]{\begin{center}\input{tikzfigs/#1.tex}\par\smallskip{\small 习题 #2 图}\end{center}}
 \begin{document}
-\begin{titlepage}
-  \centering
-  \vspace*{.24\textheight}
-  {\Huge\bfseries 钟锡华《现代光学基础》\\[0.6em]做题本\par}
-  \vspace{1.8cm}
-  {\Large 习题整理与作答空间\par}
-  \vspace{0.8cm}
-  {\large 第一至九章\quad 共 187 题\quad 每页一题\par}
-  \vfill
-  {\large 姓名：\underline{\hspace{4cm}}\quad 日期：\underline{\hspace{3cm}}\par}
+\begin{titlepage}\centering
+\vspace*{.23\textheight}
+{\Huge\bfseries 钟锡华《现代光学基础》\\[.6em]做题本\par}
+\vspace{1.5cm}{\Large 习题整理与作答空间\par}
+\vspace{.8cm}{\large 第 1--9 章\quad 共 187 题（每页一题）\par}
+\vfill{\large 姓名：\underline{\hspace{4cm}}\quad 日期：\underline{\hspace{3cm}}\par}
 \end{titlepage}
-
-\frontmatter
-\pdfbookmark[0]{目录}{toc}
-\tableofcontents
-\clearpage
-
-\mainmatter
+\frontmatter\setcounter{tocdepth}{1}\tableofcontents\clearpage\mainmatter
 \everymath{\displaystyle}
-\global\afterchaptertrue\input{chapters/chapter1.tex}
+\global\afterchaptertrue
+\input{chapters/chapter1.tex}
 \global\afterchaptertrue\input{chapters/chapter2.tex}
 \global\afterchaptertrue\input{chapters/chapter3.tex}
 \global\afterchaptertrue\input{chapters/chapter4.tex}

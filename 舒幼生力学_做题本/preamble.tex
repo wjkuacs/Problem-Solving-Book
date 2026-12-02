@@ -1,0 +1,27 @@
+\usepackage{amsmath,amssymb,mathtools,bm,esint}
+\usepackage[a4paper,left=2cm,right=2cm,top=1.8cm,bottom=1.8cm]{geometry}
+\usepackage{graphicx,booktabs,array,tabularx,siunitx,enumitem}
+\usepackage{tikz,pgfplots,circuitikz}
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{arrows.meta,angles,quotes,calc,patterns,decorations.markings,decorations.pathmorphing,decorations.pathreplacing,positioning,intersections,3d,shapes.geometric}
+\usepackage{tcolorbox,fancyhdr}
+\usepackage[unicode=true,hidelinks,bookmarksnumbered=true,bookmarksopen=true,bookmarksopenlevel=1]{hyperref}
+\everymath{\displaystyle}
+\setlength{\headheight}{15pt}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small 舒幼生《力学》做题本}
+\fancyhead[R]{\small\leftmark}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{.4pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{3pt}
+\setlength{\abovedisplayskip}{5pt}\setlength{\belowdisplayskip}{5pt}
+\setlist{nosep,leftmargin=2em}
+\emergencystretch=3em\raggedbottom
+\newcounter{problemindex}
+\newenvironment{problem}[2]{%
+ \stepcounter{problemindex}%
+ \pdfbookmark[2]{#1}{problem:\theproblemindex}%
+ \begin{tcolorbox}[colback=gray!6,colframe=gray!65,boxrule=.5pt,arc=1pt,left=7pt,right=7pt,top=4pt,bottom=4pt,before skip=0pt,after skip=8pt]
+ \textbf{\large #1}\hfill{\small #2}
+ \end{tcolorbox}\noindent
+}{\par\vfill\clearpage}
