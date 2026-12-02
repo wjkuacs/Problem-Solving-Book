@@ -1,0 +1,15 @@
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  % Outer shell R2 and inner sphere R1, lower half shaded with dielectric \varepsilon
+  \fill[gray!18] (-1.5,0) arc (180:360:1.5) -- (0.6,0) arc (360:180:0.6) -- cycle;
+  \draw[thick] (0,0) circle (1.5);
+  \draw[thick] (0,0) circle (0.6);
+  \draw[thick] (-1.5,0) -- (-0.6,0);
+  \draw[thick] (0.6,0) -- (1.5,0);
+
+  % Radii arrows
+  \draw[->] (0,0) -- (-0.42,0.42) node[midway, below left, font=\small] {$R_1$};
+  \draw[->] (0,0) -- (1.06,1.06) node[midway, above left, font=\small] {$R_2$};
+
+  % Dielectric label
+  \node[font=\small] at (0,-1.05) {$\varepsilon$};
+\end{tikzpicture}

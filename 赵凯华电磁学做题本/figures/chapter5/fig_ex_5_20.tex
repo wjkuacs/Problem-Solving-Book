@@ -1,0 +1,19 @@
+\begin{tikzpicture}[>=Stealth, scale=0.9]
+  % Fig 5-85a: AC source U with R and unknown Z (inductor with core loss)
+  \draw[thick] (0,0) circle (0.25) node[font=\small] {$\sim$};
+  \draw[thick] (0,0.25) -- (0,1.2) -- (1.3,1.2) -- (1.3,0.9);
+  \draw[thick] (0,-0.25) -- (0,-1.2) -- (1.3,-1.2) -- (1.3,-0.9);
+  % Resistor R
+  \draw[thick] (1.17,0.35) rectangle (1.43,0.9);
+  \node[left=4pt, font=\small] at (1.17,0.62) {$R$};
+  \draw[thick] (1.3,0.35) -- (1.3,-0.2);
+  \fill (1.3,0.08) circle (1.5pt);
+  % Inductor Z with iron core
+  \draw[inductor_coil, thick] (1.3,-0.2) -- (1.3,-0.9);
+  \draw[thick] (1.5,-0.22) -- (1.5,-0.88);
+  \node[left=4pt, font=\small] at (1.17,-0.55) {$\widetilde{Z}$};
+  % Voltage markers
+  \node[right, font=\small] at (0.25,0) {$U$};
+  \draw[<->, thin] (1.85,1.2) -- (1.85,0.08) node[midway, right, font=\small] {$U_1$};
+  \draw[<->, thin] (1.85,0.08) -- (1.85,-1.2) node[midway, right, font=\small] {$U_2$};
+\end{tikzpicture}

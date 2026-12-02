@@ -1,0 +1,24 @@
+\begin{tikzpicture}[>=Stealth, scale=0.9]
+  % Magnetic circuit of U-shaped electromagnet (Fig 4-64b)
+  % Left pole + yoke + right pole with air gap l3 in center
+  \draw[thick] (-1.6,-1.2) rectangle (1.6,-0.7);
+  \draw[thick] (-1.6,-0.7) rectangle (-1.1,0.9);
+  \draw[thick] (1.1,-0.7) rectangle (1.6,0.9);
+  % Horizontal pole pieces with air gap l3
+  \draw[thick] (-1.1,0.15) rectangle (-0.18,0.65);
+  \draw[thick] (0.18,0.15) rectangle (1.1,0.65);
+  % Coils on poles
+  \draw[pattern=crosshatch, pattern color=gray!65] (-0.95,0.65) rectangle (-0.35,1.0);
+  \draw[pattern=crosshatch, pattern color=gray!65] (-0.95,-0.2) rectangle (-0.35,0.15);
+  \draw[pattern=crosshatch, pattern color=gray!65] (0.35,0.65) rectangle (0.95,1.0);
+  \draw[pattern=crosshatch, pattern color=gray!65] (0.35,-0.2) rectangle (0.95,0.15);
+  \node[above, font=\scriptsize] at (-0.65,1.0) {线圈};
+  \node[above, font=\scriptsize] at (0.65,1.0) {线圈};
+  % Labels
+  \node[font=\scriptsize] at (-1.35,0.4) {磁极};
+  \node[font=\scriptsize] at (1.35,0.4) {磁极};
+  \node[font=\scriptsize] at (0,-0.95) {轭铁 $l_2, S_2$};
+  \draw[<->, thin] (-0.18,-0.1) -- (0.18,-0.1) node[midway, below, font=\scriptsize] {$l_3$};
+  \node[font=\scriptsize] at (-0.65,0.4) {$l_1/2$};
+  \node[font=\scriptsize] at (0.65,0.4) {$l_1/2$};
+\end{tikzpicture}

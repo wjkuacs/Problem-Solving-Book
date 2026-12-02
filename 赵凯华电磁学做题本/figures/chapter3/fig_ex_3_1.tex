@@ -1,0 +1,17 @@
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  % Magnetic field into page (crosses)
+  \foreach \x in {0.2,0.7,1.2,1.7,2.2,2.7} {
+    \foreach \y in {-0.7,-0.25,0.25,0.7} {
+      \node[font=\tiny] at (\x,\y) {$\times$};
+    }
+  }
+  % U-shaped frame ABCD with sliding rod CD
+  \draw[thick] (2.6,0.5) -- (0,0.5) -- (0,-0.5) -- (2.6,-0.5);
+  \draw[very thick] (2.0,0.65) -- (2.0,-0.65);
+  \draw[->, thick] (2.0,0.15) -- (2.55,0.15) node[above, font=\small] {$v$};
+  \node[above left, font=\small] at (0,0.5) {A};
+  \node[below left, font=\small] at (0,-0.5) {B};
+  \node[above, font=\small] at (2.0,0.65) {D};
+  \node[below, font=\small] at (2.0,-0.65) {C};
+  \node[font=\small, fill=white, inner sep=1pt] at (1.0,0.0) {$\bm{B}$};
+\end{tikzpicture}

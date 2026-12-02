@@ -1,0 +1,19 @@
+\begin{tikzpicture}[>=Stealth, scale=0.9]
+  % Fig 5-67a: Single-stage RC phase-shift circuit
+  \draw[thick] (0,0) circle (0.28) node[font=\small] {$\sim$};
+  \draw[thick] (0,0.28) -- (0,0.85) -- (0.8,0.85);
+  \draw[thick] (0.8,0.72) rectangle (1.5,0.98) node[midway, above=5pt, font=\small] {$R$};
+  \draw[thick] (1.5,0.85) -- (2.5,0.85);
+  \draw[thick] (0,-0.28) -- (0,-0.85) -- (2.5,-0.85);
+  % Capacitor C
+  \draw[thick] (1.95,0.85) -- (1.95,0.1);
+  \draw[thick] (1.95,-0.1) -- (1.95,-0.85);
+  \draw[thick] (1.7,0.1) -- (2.2,0.1);
+  \draw[thick] (1.7,-0.1) -- (2.2,-0.1);
+  \node[left=5pt, font=\small] at (1.95,0) {$C$};
+  % Output terminals
+  \draw[fill=white, thick] (2.5,0.85) circle (1.5pt);
+  \draw[fill=white, thick] (2.5,-0.85) circle (1.5pt);
+  \node[right, font=\small] at (2.55,0) {输出};
+  \node[right, font=\small] at (0.28,0) {输入};
+\end{tikzpicture}

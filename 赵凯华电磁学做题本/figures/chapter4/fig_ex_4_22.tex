@@ -1,0 +1,15 @@
+\begin{tikzpicture}[>=Stealth, scale=0.85]
+  % Coaxial cable (R1 inner, R2 outer, current I)
+  \draw[thick] (0,1.4) ellipse (0.7cm and 0.25cm);
+  \draw[thick] (0,1.4) ellipse (0.28cm and 0.1cm);
+  \draw[thick] (0,-1.4) ellipse (0.7cm and 0.25cm);
+  \draw[thick] (0,-1.4) ellipse (0.28cm and 0.1cm);
+  \draw[thick] (-0.7,-1.4) -- (-0.7,1.4);
+  \draw[thick] (0.7,-1.4) -- (0.7,1.4);
+  \draw[thick] (-0.28,-1.4) -- (-0.28,1.4);
+  \draw[thick] (0.28,-1.4) -- (0.28,1.4);
+  \draw[->, thick] (0,0.2) -- (0,0.8) node[midway, right, font=\small] {$I$};
+  \draw[->, thick] (-0.7,0.8) -- (-0.7,0.2) node[midway, left, font=\small] {$I$};
+  \node[above, font=\small] at (-0.15,1.65) {$R_1$};
+  \node[above, font=\small] at (0.45,1.65) {$R_2$};
+\end{tikzpicture}

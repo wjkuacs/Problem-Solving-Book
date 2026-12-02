@@ -1,0 +1,33 @@
+\begin{tikzpicture}[>=Stealth, scale=0.9]
+  % Panel a: K frame (magnet stationary, coil moves right with V)
+  \begin{scope}[xshift=0cm]
+    \draw[->, thick] (-1.2,0) -- (2.0,0) node[right, font=\small] {$x$};
+    \draw[->, thick] (-0.3,0) -- (-0.3,1.5) node[above, font=\small] {$y$};
+    \draw[->, thick] (-0.3,0) -- (-1.1,-0.8) node[below left, font=\small] {$z$};
+    \node[above left, font=\small] at (-0.3,0) {$O$};
+    % Magnet S-N
+    \draw[thick, fill=white] (-0.8,-0.08) rectangle (-0.45,0.08);
+    \draw[thick, fill=black] (-0.45,-0.08) rectangle (-0.1,0.08);
+    \node[above=2pt, font=\scriptsize] at (-0.65,0.08) {S};
+    \node[above=2pt, font=\scriptsize] at (-0.25,0.08) {N};
+    % Circular coil
+    \draw[thick] (0.9,0) ellipse (0.35cm and 0.95cm);
+    \draw[->, thick] (0.9,0.95) -- (1.45,0.95) node[right, font=\small] {$\bm{V}$};
+    \node[below, font=\small] at (0.4,-0.95) {a \quad K 系};
+  \end{scope}
+
+  % Panel b: K' frame (coil stationary, magnet moves left with -V)
+  \begin{scope}[xshift=4.8cm]
+    \draw[->, thick] (-1.2,0) -- (2.0,0) node[right, font=\small] {$x'$};
+    \draw[->, thick] (0.5,0) -- (0.5,1.5) node[above, font=\small] {$y'$};
+    \draw[->, thick] (0.5,0) -- (-0.3,-0.8) node[below left, font=\small] {$z'$};
+    \node[above left, font=\small] at (0.5,0) {$O'$};
+    % Magnet S-N moving left
+    \draw[thick, fill=white] (-0.75,-0.08) rectangle (-0.4,0.08);
+    \draw[thick, fill=black] (-0.4,-0.08) rectangle (-0.05,0.08);
+    \draw[->, thick] (-0.75,0) -- (-1.35,0) node[above, font=\small] {$-\bm{V}$};
+    % Circular coil
+    \draw[thick] (0.5,0) ellipse (0.35cm and 0.95cm);
+    \node[below, font=\small] at (0.4,-0.95) {b \quad K$'$ 系};
+  \end{scope}
+\end{tikzpicture}

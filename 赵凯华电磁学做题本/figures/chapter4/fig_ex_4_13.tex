@@ -1,0 +1,22 @@
+\begin{tikzpicture}[>=Stealth, scale=0.9]
+  % Toroidal magnetic core with air gap l2 at top, N turns at bottom
+  \draw[thick] (82:1.3) arc (82:-262:1.3);
+  \draw[thick] (78:0.9) arc (78:-258:0.9);
+  % Gap ends
+  \draw[thick] (82:1.3) -- (78:0.9);
+  \draw[thick] (98:1.3) -- (102:0.9);
+  % Air gap dimension l2
+  \draw[thin] (82:1.3) -- (82:1.65);
+  \draw[thin] (98:1.3) -- (98:1.65);
+  \draw[<->] (82:1.5) -- (98:1.5) node[midway, above, font=\small] {$l_2$};
+  % Windings at bottom
+  \foreach \ang in {250, 256, ..., 290} {
+    \draw[thick] (\ang:0.86) -- (\ang+3:1.34);
+  }
+  \draw[->, thick] (266:1.34) -- ++(0,-0.45);
+  \draw[<-, thick] (274:1.34) -- ++(0,-0.45);
+  \node[below=10pt, font=\small] at (0,-1.35) {$I_0$};
+  \node[above, font=\scriptsize] at (0,-0.88) {$N$ 匝};
+  \node[left, font=\small] at (-0.5,-0.9) {$l_1$};
+  \node[right, font=\small] at (1.3,0) {$S$};
+\end{tikzpicture}

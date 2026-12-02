@@ -1,92 +1,40 @@
-\documentclass[12pt,a4paper,openany]{book}
-\usepackage{ctex}
-\usepackage{amsmath,amssymb,amsthm,bm}
-\usepackage{geometry}
-\geometry{left=2.2cm,right=2.2cm,top=2cm,bottom=2cm}
-\usepackage{graphicx}
-
-% TikZ, PGFPlots, and CircuiTikZ
-\usepackage{tikz}
-\usetikzlibrary{
-  arrows.meta,
-  calc,
-  patterns,
-  decorations.markings,
-  decorations.pathmorphing,
-  decorations.pathreplacing,
-  angles,
-  quotes,
-  positioning,
-  shapes.geometric,
-  intersections
-}
-\usepackage{pgfplots}
-\pgfplotsset{compat=1.18}
-\usepackage[european,cuteinductors]{circuitikz}
-
-% Page headers and footers
-\usepackage{fancyhdr}
-\setlength{\headheight}{15pt}
-\pagestyle{fancy}
-\fancyhf{}
-\fancyhead[LE,RO]{\small\slshape 电磁学 做题本}
-\fancyhead[RE,LO]{\small\slshape \leftmark}
-\fancyfoot[C]{\thepage}
-\renewcommand{\headrulewidth}{0.4pt}
-
-% Spacing
-\setlength{\parindent}{0pt}
-\setlength{\parskip}{2pt}
-\setlength{\abovedisplayskip}{4pt}
-\setlength{\belowdisplayskip}{4pt}
-\allowdisplaybreaks
-\raggedbottom
-\everymath{\displaystyle}
-
-% Hyperref and PDF bookmarks
-\usepackage[
-  bookmarks=true,
-  bookmarksnumbered=true,
-  bookmarksopen=true,
-  bookmarksopenlevel=1,
-  hidelinks,
-  pdftitle={电磁学做题本（赵凯华）},
-  pdfauthor={赵凯华 陈熙谋 编著}
-]{hyperref}
-\usepackage{bookmark}
-
-% Problem macro: prints bold problem number and adds level-1 PDF bookmark
-\newcommand{\problem}[1]{%
-  \phantomsection%
-  \pdfbookmark[1]{习题 #1}{prob-#1}%
-  \textbf{#1.}\ %
-}
+\documentclass[11pt, a4paper, oneside, openany]{ctexbook}
+\input{preamble.tex}
 
 \begin{document}
-\frontmatter
-\thispagestyle{empty}
+
+% ==================== 封面 ====================
 \begin{titlepage}
+\thispagestyle{empty}
 \centering
 \vspace*{\fill}
-{\Huge\bfseries 赵凯华《电磁学》}\\[0.8cm]
-{\Huge\bfseries 做题本}\\[1.4cm]
-{\Large 习题整理与作答空间}\\[0.8cm]
-{\normalsize 第一至六章 \quad 共 302 题 \quad 每页两题}
+{\Huge\bfseries 赵凯华《电磁学》做题本}\\[0.8cm]
+{\Large 新概念物理教程 · 电磁学（正文例题 + 课后习题）}\\[1.4cm]
+\rule{0.6\textwidth}{0.6pt}\\[0.6cm]
+{\large 第一至六章 \quad 例题与习题完整整理 \quad 每页两题}\\[0.6cm]
+\rule{0.6\textwidth}{0.6pt}\\[1.2cm]
+\begin{tabular}{rl}
+  原著： & 赵凯华、陈熙谋 编著（高等教育出版社）\\[4pt]
+  排版： & 每页两题 $\cdot$ 行内公式 \texttt{\textbackslash displaystyle} $\cdot$ 纯 TikZ 重绘题图\\
+\end{tabular}
 \vspace*{\fill}
 
-{\normalsize 姓名：\underline{\hspace{3.8cm}} \quad 日期：\underline{\hspace{2.8cm}}}
+{\normalsize 姓名：\underline{\hspace{4.2cm}} \qquad 日期：\underline{\hspace{3.2cm}}}
 \vspace*{1.2cm}
 \end{titlepage}
 
+% ==================== 目录 ====================
+\frontmatter
 \tableofcontents
 \clearpage
 
+% ==================== 正文 ====================
 \mainmatter
-\input{chapter1.tex}
-\input{chapter2.tex}
-\input{chapter3.tex}
-\input{chapter4.tex}
-\input{chapter5.tex}
-\input{chapter6.tex}
+\include{chapters/chapter1}
+\include{chapters/chapter2}
+\include{chapters/chapter3}
+\include{chapters/chapter4}
+\include{chapters/chapter5}
+\include{chapters/chapter6}
 
 \end{document}

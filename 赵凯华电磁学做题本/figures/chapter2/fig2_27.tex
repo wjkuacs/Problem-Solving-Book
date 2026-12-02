@@ -1,0 +1,29 @@
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  % Axes: z up, x down-left, y right
+  \coordinate (O) at (0,0);
+  \draw[->, thick] (O) -- (0,2.5) node[above, font=\small] {$z$};
+  \draw[->, thick] (O) -- (-1.1,-0.9) node[below left, font=\small] {$x$};
+  \draw[->, thick] (O) -- (2.3,0) node[right, font=\small] {$y$};
+  \node[below=2pt, font=\small] at (0,0) {$O$};
+
+  % Coil rotated 30 deg from y-axis
+  \coordinate (A) at (1.1,-0.6);
+  \coordinate (B) at (1.1,1.2);
+  \coordinate (C) at (0,1.8);
+  \draw[thick] (O) -- (C) -- (B) -- (A) -- cycle;
+  \node[left, font=\small] at (C) {$O'$};
+
+  % Current arrow
+  \draw[->, thick] (1.1,0.4) -- (1.1,0.15) node[right=2pt, font=\small] {$0.10\,\mathrm{A}$};
+
+  % Dimensions
+  \node[left, font=\small, rotate=90] at (-0.18,1.15) {$10\,\mathrm{cm}$};
+  \node[above right, font=\small] at (0.55,1.5) {$5.0\,\mathrm{cm}$};
+
+  % Angle 30 deg
+  \draw (0.55,0) arc (0:-28:0.55);
+  \node[below right, font=\small] at (0.52,-0.02) {$30^\circ$};
+
+  % Magnetic field B along +y
+  \draw[->, thick] (0.7,0.75) -- (1.7,0.75) node[above, font=\small] {$\bm{B}$};
+\end{tikzpicture}

@@ -1,0 +1,29 @@
+\begin{tikzpicture}[>=Stealth, scale=0.9]
+  % Cube of side b with -e at 8 vertices and +2e at center
+  \coordinate (A) at (0,0);
+  \coordinate (B) at (1.6,0);
+  \coordinate (C) at (1.6,1.6);
+  \coordinate (D) at (0,1.6);
+  \coordinate (E) at (0.6,0.55);
+  \coordinate (F) at (2.2,0.55);
+  \coordinate (G) at (2.2,2.15);
+  \coordinate (H) at (0.6,2.15);
+
+  \draw[thick] (A) -- (B) -- (C) -- (D) -- cycle;
+  \draw[thick] (D) -- (H) -- (G) -- (C);
+  \draw[thick] (B) -- (F) -- (G);
+  \draw[dashed] (A) -- (E) -- (F);
+  \draw[dashed] (E) -- (H);
+
+  \foreach \p in {A,B,C,D,E,F,G,H} \fill (\p) circle (2pt);
+  \node[below left, font=\scriptsize] at (A) {$-e$};
+  \node[below right, font=\scriptsize] at (B) {$-e$};
+  \node[above right, font=\scriptsize] at (C) {$-e$};
+  \node[above left, font=\scriptsize] at (D) {$-e$};
+  \node[above left, font=\scriptsize] at (H) {$-e$};
+  \node[above right, font=\scriptsize] at (G) {$-e$};
+  \node[right, font=\scriptsize] at (F) {$-e$};
+
+  % Center +2e
+  \fill (1.1,1.075) circle (3pt) node[above=3pt, font=\small] {$+2e$};
+\end{tikzpicture}

@@ -1,0 +1,26 @@
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  % Velocity selector: Gun K, aperture A, plates + and -, aperture S
+  % Gun K
+  \draw[thick] (-2.2,0.18) -- (-1.8,0.18) -- (-1.8,-0.18) -- (-2.2,-0.18);
+  \node[below=4pt, font=\small] at (-2.0,-0.18) {K};
+
+  % Aperture A
+  \draw[thick] (-1.0,0.75) -- (-1.0,0.12);
+  \draw[thick] (-1.0,-0.12) -- (-1.0,-0.75);
+  \node[below left, font=\small] at (-1.0,-0.25) {A};
+
+  % Parallel plates
+  \draw[thick] (-0.4,0.55) -- (1.8,0.55);
+  \draw[thick] (-0.4,-0.55) -- (1.8,-0.55);
+  \node[above, font=\small] at (0.7,0.55) {$+$};
+  \node[below, font=\small] at (0.7,-0.55) {$-$};
+  \draw[<->, thin] (-0.2,-0.55) -- (-0.2,0.55) node[midway, fill=white, font=\small] {$d$};
+
+  % Aperture S
+  \draw[thick] (2.4,0.75) -- (2.4,0.12);
+  \draw[thick] (2.4,-0.12) -- (2.4,-0.75);
+  \node[below right, font=\small] at (2.4,-0.25) {S};
+
+  % Electron beam
+  \draw[->, thick] (-2.1,0) -- (3.0,0) node[above, font=\small] {$\bm{v}$};
+\end{tikzpicture}

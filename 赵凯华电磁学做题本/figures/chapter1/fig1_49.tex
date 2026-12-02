@@ -1,0 +1,28 @@
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  % Three plates C, A, B
+  \draw[thick] (0,0) rectangle (0.2,2.6);
+  \draw[thick] (1.1,0) rectangle (1.3,2.6);
+  \draw[thick] (2.6,0) rectangle (2.8,2.6);
+
+  \node[below, font=\small] at (0.1,-0.05) {C};
+  \node[below, font=\small] at (1.2,-0.05) {A};
+  \node[below, font=\small] at (2.7,-0.05) {B};
+
+  % Grounding symbols for C and B
+  \draw[thick] (0,0.3) -- (-0.35,0.3) -- (-0.35,0.05);
+  \draw[thick] (-0.5,0.05) -- (-0.2,0.05);
+  \draw[thick] (-0.44,-0.03) -- (-0.26,-0.03);
+  \draw[thick] (-0.38,-0.11) -- (-0.32,-0.11);
+
+  \draw[thick] (2.8,0.3) -- (3.15,0.3) -- (3.15,0.05);
+  \draw[thick] (3.0,0.05) -- (3.3,0.05);
+  \draw[thick] (3.06,-0.03) -- (3.24,-0.03);
+  \draw[thick] (3.12,-0.11) -- (3.18,-0.11);
+
+  % Dimensions 2.0 mm and 4.0 mm
+  \draw[thin] (0.2,2.65) -- (0.2,3.0);
+  \draw[thin] (1.1,2.65) -- (1.1,3.0);
+  \draw[thin] (2.6,2.65) -- (2.6,3.0);
+  \draw[<->] (0.2,2.85) -- (1.1,2.85) node[midway, above, font=\small] {$2.0\,\mathrm{mm}$};
+  \draw[<->] (1.3,2.85) -- (2.6,2.85) node[midway, above, font=\small] {$4.0\,\mathrm{mm}$};
+\end{tikzpicture}

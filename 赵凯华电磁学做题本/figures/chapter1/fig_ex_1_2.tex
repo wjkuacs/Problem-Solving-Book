@@ -1,0 +1,26 @@
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  % Dipole -q at (-0.9,0) and +q at (0.9,0)
+  \draw[dashed] (-2.0,0) -- (3.2,0);
+  \draw[dashed] (0,-0.6) -- (0,2.6);
+  \fill[black] (0,0) circle (1.6pt) node[below left, font=\small] {$O$};
+
+  % Charges
+  \draw[thick, fill=white] (-0.9,0) circle (3pt);
+  \node[above=4pt, font=\small] at (-0.9,0) {$-q$};
+  \draw[thick, fill=white] (0.9,0) circle (3pt);
+  \node[above=4pt, font=\small] at (0.9,0) {$+q$};
+
+  % Distance l
+  \draw[thin] (-0.9,-0.15) -- (-0.9,-0.55);
+  \draw[thin] (0.9,-0.15) -- (0.9,-0.55);
+  \draw[<->] (-0.9,-0.4) -- (0.9,-0.4) node[midway, fill=white, font=\small] {$l$};
+
+  % Point P on extension and P' on perpendicular bisector
+  \fill[black] (2.6,0) circle (2pt) node[below, font=\small] {$P$};
+  \draw[<->] (0,-0.9) -- (2.6,-0.9) node[midway, fill=white, font=\small] {$r$};
+  \draw[thin] (0,-0.65) -- (0,-1.05);
+  \draw[thin] (2.6,-0.1) -- (2.6,-1.05);
+
+  \fill[black] (0,2.2) circle (2pt) node[right, font=\small] {$P'$};
+  \node[left, font=\small] at (0,1.2) {$r$};
+\end{tikzpicture}

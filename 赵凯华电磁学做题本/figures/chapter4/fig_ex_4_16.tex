@@ -1,0 +1,29 @@
+\begin{tikzpicture}[>=Stealth, scale=0.85]
+  % NaCl cubic lattice (3x3x3 grid, alternating black Na+ and white Cl-)
+  \foreach \x in {0,1,2} {
+    \foreach \y in {0,1,2} {
+      \draw[thin] (\x,0) -- (\x,2);
+      \draw[thin] (0,\y) -- (2,\y);
+      \draw[thin] (\x,\y) -- (\x+0.7,\y+0.55);
+    }
+  }
+  \foreach \x in {0,1,2} {
+    \foreach \y in {0,1,2} {
+      \draw[thin] (\x+0.7,0.55) -- (\x+0.7,2.55);
+      \draw[thin] (0.7,\y+0.55) -- (2.7,\y+0.55);
+    }
+  }
+  % Front layer alternating ions
+  \foreach \x in {0,1,2} {
+    \foreach \y in {0,1,2} {
+      \pgfmathtruncatemacro{\s}{mod(\x+\y,2)}
+      \ifnum\s=0
+        \draw[fill=white, thick] (\x,\y) circle (3pt);
+      \else
+        \fill (\x,\y) circle (2.8pt);
+      \fi
+    }
+  }
+  \draw[<->, thin] (-0.35,0) -- (-0.35,1) node[midway, left, font=\small] {$a$};
+  \draw[<->, thin] (-0.35,1) -- (-0.35,2) node[midway, left, font=\small] {$a$};
+\end{tikzpicture}

@@ -1,0 +1,43 @@
+\begin{tikzpicture}[>=Stealth, scale=0.85]
+  % Fig 5-106: 3-phase Y-connected lamps (3 on a, 2 on b, 0 on c)
+  \coordinate (O) at (0,0);
+  \fill (O) circle (2pt) node[above right, font=\small] {$O$};
+  % Neutral line
+  \draw[thick] (-2.2,0) -- (O);
+
+  % Phase a (up)
+  \draw[thick] (O) -- (0,0.8);
+  \draw[thick] (-1.0,0.8) -- (1.0,0.8);
+  \draw[thick] (-1.0,1.4) -- (1.0,1.4) -- (1.0,1.8) -- (-2.2,1.8);
+  \node[above, font=\small] at (0.3,1.8) {$a$};
+  \foreach \x in {-0.8,-0.4,0,0.4,0.8} {
+    \draw[thick] (\x,1.4) -- (\x,1.25);
+    \draw[thick] (\x,1.1) circle (0.14);
+    \draw[thin] (\x-0.09,1.01) -- (\x+0.09,1.19);
+    \draw[thin] (\x-0.09,1.19) -- (\x+0.09,1.01);
+    \draw[thick] (\x,0.96) -- (\x,0.8);
+  }
+
+  % Phase b (down-left)
+  \draw[thick] (O) -- (-0.9,-0.65);
+  \draw[thick] (-1.8,-0.65) -- (-0.9,-0.65);
+  \draw[thick] (-1.8,-1.3) -- (-0.9,-1.3);
+  \draw[thick] (-2.2,-1.3) -- (-1.8,-1.3);
+  \node[left, font=\small] at (-1.8,-1.0) {$b$};
+  \foreach \x in {-1.6,-1.35,-1.1} {
+    \draw[thick] (\x,-0.65) -- (\x,-0.82);
+    \draw[thick] (\x,-0.95) circle (0.12);
+    \draw[thick] (\x,-1.08) -- (\x,-1.3);
+  }
+
+  % Phase c (down-right)
+  \draw[thick] (O) -- (0.9,-0.65);
+  \draw[thick] (0.9,-0.65) -- (1.8,-0.65);
+  \draw[thick] (0.9,-1.3) -- (1.8,-1.3) -- (1.8,-1.6) -- (-2.2,-1.6);
+  \node[right, font=\small] at (1.8,-1.0) {$c$};
+  \foreach \x in {1.1,1.35,1.6} {
+    \draw[thick] (\x,-0.65) -- (\x,-0.82);
+    \draw[thick] (\x,-0.95) circle (0.12);
+    \draw[thick, dashed] (\x,-1.08) -- (\x,-1.3);
+  }
+\end{tikzpicture}

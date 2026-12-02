@@ -1,0 +1,24 @@
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  % Long solenoid (1) of length l, N1 turns, with short coil (2) of N2 turns wound around middle
+  \draw[thick] (-2.0,0.22) rectangle (2.0,-0.22);
+  % Long solenoid windings
+  \foreach \x in {-1.8,-1.55,...,1.85} {
+    \draw[thin] (\x,-0.26) -- (\x+0.12,0.26);
+  }
+  % Short coil windings in middle
+  \foreach \x in {-0.45,-0.33,...,0.45} {
+    \draw[thick] (\x,-0.32) -- (\x+0.08,0.32);
+  }
+  % Leads for coil 1
+  \draw[thick] (-1.8,0.22) -- (-1.8,0.75) circle (1.5pt);
+  \draw[thick] (1.85,0.22) -- (1.85,0.75) circle (1.5pt);
+  \draw[<->, thin] (-1.8,0.6) -- (1.85,0.6) node[midway, fill=white, font=\small] {$l$};
+  \node[above=4pt, font=\small] at (0,0.65) {1};
+  \node[above left, font=\small] at (-1.2,0.24) {$N_1$};
+
+  % Leads for coil 2
+  \draw[thick] (-0.45,-0.3) -- (-0.45,-0.75) circle (1.5pt);
+  \draw[thick] (0.45,-0.3) -- (0.45,-0.75) circle (1.5pt);
+  \node[below, font=\small] at (0,-0.75) {2};
+  \node[below right, font=\small] at (0.35,-0.28) {$N_2$};
+\end{tikzpicture}

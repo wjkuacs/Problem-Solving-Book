@@ -1,0 +1,24 @@
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  % Planar magnetron: cathode K at x=0, anode A at x=-d
+  \fill[pattern=north east lines] (0,0) rectangle (3.4,-0.3);
+  \fill[pattern=north east lines] (0,1.2) rectangle (3.4,1.5);
+  \draw[thick] (0,0) -- (3.4,0);
+  \draw[thick] (0,1.2) -- (3.4,1.2);
+  \node[fill=white, font=\small, inner sep=1.5pt] at (1.7,-0.15) {阴极 K};
+  \node[fill=white, font=\small, inner sep=1.5pt] at (1.7,1.35) {阳极 A};
+
+  % Axes
+  \draw[->, thick] (0,0) -- (3.7,0) node[right, font=\small] {$z$};
+  \draw[->, thick] (0,0) -- (0,-0.65) node[below, font=\small] {$x$};
+  \node[left, font=\small] at (0,0) {$O$};
+  \node[left, font=\small] at (0,1.2) {$-d$};
+
+  % E downward (from A to K, i.e. +x) and B into page (x)
+  \draw[->, thick] (3.1,1.1) -- (3.1,0.15) node[midway, right, font=\small] {$\bm{E}$};
+  \foreach \x in {0.6,1.2,1.8,2.4} {
+    \foreach \y in {0.4,0.8} {
+      \node[font=\tiny] at (\x,\y) {$\times$};
+    }
+  }
+  \node[font=\small] at (2.1,0.6) {$\bm{B}$};
+\end{tikzpicture}

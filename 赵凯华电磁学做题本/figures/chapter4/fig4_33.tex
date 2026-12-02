@@ -1,0 +1,16 @@
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  % Toroidal iron core with dense windings
+  \draw[thick] (0,0) circle (1.45);
+  \draw[thick] (0,0) circle (0.85);
+  \foreach \ang in {0, 12, ..., 348} {
+    \draw[thin] (\ang:0.85) -- (\ang+6:1.45);
+  }
+  % Leads with current I
+  \draw[->, thick] (0.08,1.45) -- (0.08,2.0);
+  \draw[<-, thick] (-0.08,1.45) -- (-0.08,2.0);
+  \node[above, font=\small] at (0,2.0) {$I$};
+
+  % Mean radius R
+  \draw[dashed] (0,0) circle (1.15);
+  \draw[->] (0,0) -- (1.15,0) node[midway, above, font=\small] {$R$};
+\end{tikzpicture}

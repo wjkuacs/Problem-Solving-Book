@@ -1,0 +1,27 @@
+\begin{tikzpicture}[>=Stealth, scale=0.9]
+  % Slide-wire Wheatstone bridge (Fig 5-29)
+  \coordinate (A) at (-2.0,0);
+  \coordinate (B) at (2.0,0);
+  \coordinate (T) at (0,1.4);
+  \coordinate (C) at (-0.4,0);
+  \draw[thick] (A) -- (T) -- (B);
+  % Resistors R and Rx on top arms
+  \draw[thick, fill=white] (-1.25,0.65) rectangle (-0.75,0.95);
+  \node[above left, font=\small] at (-1.1,0.85) {$R$};
+  \draw[thick, fill=white] (0.75,0.65) rectangle (1.25,0.95);
+  \node[above right, font=\small] at (1.1,0.85) {$R_x$};
+  % Slide wire AB
+  \draw[very thick] (A) -- (B);
+  \node[left, font=\small] at (A) {A};
+  \node[right, font=\small] at (B) {B};
+  \fill (C) circle (1.8pt) node[below, font=\small] {C};
+  % Galvanometer T-C
+  \draw[thick] (T) -- (0,0.95);
+  \draw[thick] (0,0.45) -- (C);
+  \draw[thick] (0,0.7) circle (0.25) node[font=\small] {G};
+  % Battery at bottom
+  \draw[thick] (A) -- (-2.0,-0.8) -- (-0.2,-0.8);
+  \draw[thick] (0.2,-0.8) -- (2.0,-0.8) -- (B);
+  \draw[thick] (-0.2,-1.0) -- (-0.2,-0.6);
+  \draw[thick] (0.2,-0.9) -- (0.2,-0.7);
+\end{tikzpicture}

@@ -1,0 +1,61 @@
+\begin{tikzpicture}[>=Stealth, scale=0.9]
+  % Fig 5-77: Two-loop AC circuit with mutual inductance M12, M23, M31
+  \coordinate (L1) at (0,0);
+  \coordinate (M1) at (2.4,0);
+  \coordinate (R1) at (4.8,0);
+  \coordinate (T1) at (0,1.4);
+  \coordinate (T2) at (2.4,1.4);
+  \coordinate (T3) at (4.8,1.4);
+
+  % Left source E1
+  \draw[thick] (0,0.45) circle (0.24) node[font=\small] {$\sim$};
+  \draw[thick] (0,0) -- (0,0.21);
+  \draw[thick] (0,0.69) -- (0,1.4);
+  \node[left=4pt, font=\small] at (0,0.45) {$\widetilde{\mathcal{E}}_1$};
+  \node[above right, font=\scriptsize] at (0,0.75) {$+$};
+  \node[below right, font=\scriptsize] at (0,0.15) {$-$};
+
+  % Right source E2
+  \draw[thick] (4.8,0.45) circle (0.24) node[font=\small] {$\sim$};
+  \draw[thick] (4.8,0) -- (4.8,0.21);
+  \draw[thick] (4.8,0.69) -- (4.8,1.4);
+  \node[right=4pt, font=\small] at (4.8,0.45) {$\widetilde{\mathcal{E}}_2$};
+  \node[above left, font=\scriptsize] at (4.8,0.75) {$+$};
+  \node[below left, font=\scriptsize] at (4.8,0.15) {$-$};
+
+  % Bottom wire
+  \draw[thick] (L1) -- (R1);
+
+  % Top left: Z1 and L1
+  \draw[thick] (T1) -- (0.4,1.4);
+  \draw[thick] (0.4,1.28) rectangle (0.95,1.52) node[midway, above=4pt, font=\small] {$\widetilde{Z}_1$};
+  \draw[thick] (0.95,1.4) -- (1.2,1.4);
+  \draw[inductor_coil, thick] (1.2,1.4) -- (2.0,1.4);
+  \node[above=5pt, font=\small] at (1.6,1.4) {$L_1$};
+  \fill (1.95,1.58) circle (1.2pt);
+  \draw[thick] (2.0,1.4) -- (T2);
+
+  % Top right: L2 and Z2
+  \draw[thick] (T2) -- (2.8,1.4);
+  \draw[inductor_coil, thick] (2.8,1.4) -- (3.6,1.4);
+  \node[above=5pt, font=\small] at (3.2,1.4) {$L_2$};
+  \fill (2.85,1.58) circle (1.2pt);
+  \draw[thick] (3.6,1.4) -- (3.85,1.4);
+  \draw[thick] (3.85,1.28) rectangle (4.4,1.52) node[midway, above=4pt, font=\small] {$\widetilde{Z}_2$};
+  \draw[thick] (4.4,1.4) -- (T3);
+
+  % Middle vertical: L3 and Z3
+  \draw[thick] (T2) -- (2.4,1.15);
+  \draw[inductor_coil, thick] (2.4,1.15) -- (2.4,0.55);
+  \node[right=4pt, font=\small] at (2.4,0.85) {$L_3$};
+  \fill (2.58,1.08) circle (1.2pt);
+  \draw[thick] (2.4,0.55) -- (2.4,0.42);
+  \draw[thick] (2.28,0.42) rectangle (2.52,0.1);
+  \node[left=4pt, font=\small] at (2.28,0.26) {$\widetilde{Z}_3$};
+  \draw[thick] (2.4,0.1) -- (M1);
+
+  % Mutual inductance labels
+  \node[above=12pt, font=\scriptsize] at (2.4,1.4) {$M_{12}$};
+  \node[left=3pt, font=\scriptsize] at (2.2,1.0) {$M_{31}$};
+  \node[right=3pt, font=\scriptsize] at (2.6,1.0) {$M_{23}$};
+\end{tikzpicture}

@@ -1,0 +1,19 @@
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  % Vertical deflection plates of oscilloscope
+  \draw[thick] (0,0.5) -- (2.6,0.5);
+  \draw[thick] (0,0.4) -- (2.6,0.4);
+  \draw[thick] (0,-0.4) -- (2.6,-0.4);
+  \draw[thick] (0,-0.5) -- (2.6,-0.5);
+  \foreach \x in {0.2,0.5,...,2.4} {
+    \node[font=\tiny] at (\x,0.65) {$-$};
+    \node[font=\tiny] at (\x,-0.65) {$+$};
+  }
+  % Axes
+  \draw[->, thin] (-0.6,0) -- (3.2,0) node[right, font=\small] {$x$};
+  \draw[->, thin] (0,-0.9) -- (0,1.1) node[above, font=\small] {$y$};
+  % Electron beam
+  \draw[->, thick] (-0.6,0) -- (0,0) node[midway, above, font=\small] {$\bm{v}_0$};
+  \draw[thick] (0,0) parabola (2.6,-0.38);
+  % Electric field E
+  \draw[->, thick] (1.3,-0.35) -- (1.3,0.35) node[midway, right, font=\small] {$\bm{E}$};
+\end{tikzpicture}

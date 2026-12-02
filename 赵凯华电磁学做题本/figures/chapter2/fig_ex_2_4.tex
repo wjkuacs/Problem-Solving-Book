@@ -1,0 +1,13 @@
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  % Helmholtz coils: two coaxial circular coils of radius R separated by a
+  \draw[thick] (-0.65,0) ellipse (0.55cm and 1.4cm);
+  \draw[thick] (0.65,0) ellipse (0.55cm and 1.4cm);
+  % Current direction arrows on top
+  \draw[->, thick] (-0.85,1.5) arc (120:60:0.45);
+  \draw[->, thick] (0.45,1.5) arc (120:60:0.45);
+  % Axis and radii
+  \draw[thin] (-1.4,0) -- (1.6,0);
+  \draw[->] (-0.65,0) -- (-0.65,-1.4) node[midway, right, font=\small] {$R$};
+  \draw[->] (0.65,0) -- (0.65,-1.4) node[midway, right, font=\small] {$R$};
+  \draw[<->, thin] (-0.65,0.22) -- (0.65,0.22) node[midway, above, font=\small] {$a$};
+\end{tikzpicture}

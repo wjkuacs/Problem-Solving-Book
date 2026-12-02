@@ -1,0 +1,37 @@
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  % Unbalanced Wheatstone bridge (Fig 5-32 / 5-34)
+  \coordinate (A) at (-2.0,0);
+  \coordinate (B) at (0,1.5);
+  \coordinate (C) at (2.0,0);
+  \coordinate (D) at (0,-1.5);
+  \coordinate (F) at (-2.0,-2.3);
+  \coordinate (E) at (2.0,-2.3);
+
+  \draw[thick] (A) -- node[above left, font=\small] {$R_1$} (B)
+                   -- node[above right, font=\small] {$R_3$} (C)
+                   -- node[below right, font=\small] {$R_4$} (D)
+                   -- node[below left, font=\small] {$R_2$} (A);
+  % Galvanometer branch B-D
+  \draw[thick] (B) -- (0,0.35);
+  \draw[thick] (0,-0.35) -- (D);
+  \draw[thick] (0,0) circle (0.35) node[font=\small] {$\mathrm{G}$};
+  \node[left=10pt, font=\small] at (0,0) {$R_{\mathrm{G}}$};
+  \draw[->, thick] (0,0.95) -- (0,0.65) node[midway, left, font=\small] {$I_{\mathrm{G}}$};
+
+  % Battery branch A-F-E-C
+  \draw[thick] (A) -- (F) -- (-0.25,-2.3);
+  \draw[thick] (0.25,-2.3) -- (E) -- (C);
+  \draw[thick] (-0.25,-2.55) -- (-0.25,-2.05);
+  \draw[thick] (-0.08,-2.43) -- (-0.08,-2.17);
+  \draw[thick] (0.08,-2.55) -- (0.08,-2.05);
+  \draw[thick] (0.25,-2.43) -- (0.25,-2.17);
+  \node[below=6pt, font=\small] at (0,-2.3) {$\mathcal{E}$};
+
+  % Labels
+  \node[left, font=\small] at (A) {A};
+  \node[above, font=\small] at (B) {B};
+  \node[right, font=\small] at (C) {C};
+  \node[below=1pt, font=\small] at (D) {D};
+  \node[left, font=\small] at (F) {F};
+  \node[right, font=\small] at (E) {E};
+\end{tikzpicture}

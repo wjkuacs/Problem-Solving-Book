@@ -1,0 +1,36 @@
+\begin{tikzpicture}[>=Stealth, scale=0.95]
+  % Deflection plates
+  \draw[thick] (0,0.65) -- (2.2,0.65);
+  \draw[thick] (0,0.55) -- (2.2,0.55);
+  \foreach \x in {0.15,0.4,...,2.05} {
+    \node[font=\tiny] at (\x,0.82) {$+$};
+    \node[font=\tiny] at (\x,-0.82) {$-$};
+  }
+  \draw[thick] (0,-0.55) -- (2.2,-0.55);
+  \draw[thick] (0,-0.65) -- (2.2,-0.65);
+  \node[above=5pt, font=\small] at (1.1,0.75) {偏转电极};
+
+  % Axis
+  \draw[dashed] (-0.8,0) -- (6.2,0);
+  \node[below left, font=\small] at (6.2,0) {$O$};
+
+  % Electron trajectory: parabolic inside [0, 2.2], straight line after
+  \draw[thick, ->] (-0.8,0) -- (0,0);
+  \node[above, font=\small] at (-0.4,0.05) {电子 $v_0$};
+  \filldraw[fill=white, thick] (-0.65,0) circle (2pt);
+  \draw[thick] (0,0) parabola (2.2,0.55);
+  \draw[thick, ->] (2.2,0.55) -- (6.2,1.95) node[above left, font=\small] {$P$};
+
+  % Fluorescent screen
+  \draw[thick] (6.2,-1.2) -- (6.2,2.2);
+  \node[right=4pt, font=\small, align=center] at (6.2,-0.65) {荧\\光\\屏};
+
+  % Dimensions y, y', l, D
+  \draw[<->] (2.35,0) -- (2.35,0.55) node[midway, right, font=\small] {$y$};
+  \draw[<->] (6.5,0) -- (6.5,1.95) node[midway, right, font=\small] {$y'$};
+  \draw[thin] (0,-1.0) -- (0,-1.35);
+  \draw[thin] (2.2,-1.0) -- (2.2,-1.35);
+  \draw[thin] (6.2,-1.2) -- (6.2,-1.35);
+  \draw[<->] (0,-1.2) -- (2.2,-1.2) node[midway, fill=white, font=\small] {$l$};
+  \draw[<->] (2.2,-1.2) -- (6.2,-1.2) node[midway, fill=white, font=\small] {$D$};
+\end{tikzpicture}
