@@ -1,0 +1,18 @@
+\begin{tikzpicture}[scale=0.95]
+  % Axes
+  \draw[axis] (-2.2, 0) -- (2.2, 0) node[below] {\small $x$};
+  \draw[axis] (0, -2.0) -- (0, 1.6) node[left] {\small $y$};
+  \node[below left] at (0,0) {\small $O$};
+
+  % Incoming particle 0.8c along +x
+  \draw[vec] (-1.8, 0) -- (-0.8, 0);
+  \node[below] at (-1.75, 0) {\small $0.8c$};
+
+  % Outgoing particle 0.6c along -y
+  \draw[vec] (0, 0) -- (0, -1.7) node[right] {\small $0.6c$};
+
+  % Other outgoing particle at angle theta
+  \draw[dashed, vec] (0, 0) -- (38:1.6);
+  \draw (0.5, 0) arc (0:38:0.5);
+  \node at (19:0.72) {\small $\theta$};
+\end{tikzpicture}

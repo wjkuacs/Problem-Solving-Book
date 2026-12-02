@@ -1,0 +1,13 @@
+\begin{tikzpicture}[scale=1.0]
+  % Outer disk
+  \filldraw[thick, fill=gray!25] (0,0) circle (1.8);
+  % Three circular holes of radius R/3 at distance R/2
+  \filldraw[thick, fill=white] (90:0.9) circle (0.6);
+  \filldraw[thick, fill=white] (210:0.9) circle (0.6);
+  \filldraw[thick, fill=white] (330:0.9) circle (0.6);
+  % Center dot
+  \fill (0,0) circle (1.5pt);
+  % Radius arrow R
+  \draw[->] (0,0) -- (40:1.8);
+  \node[above left] at (40:1.05) {\small $R$};
+\end{tikzpicture}

@@ -1,0 +1,36 @@
+\begin{tikzpicture}[scale=0.9]
+  % Ceiling
+  \fill[ground] (-1.2, 2.2) rectangle (1.6, 2.45);
+  \draw[thick] (-1.2, 2.2) -- (1.6, 2.2);
+
+  % Pulley A
+  \draw[thick] (0, 2.2) -- (0, 1.3);
+  \draw[thick, fill=white] (0, 1.3) circle (0.5);
+  \fill (0, 1.3) circle (1.5pt);
+  \node[right=1pt] at (0.05, 1.35) {\small $A$};
+
+  % Rope over A
+  \draw[thick] (-0.5, 1.3) -- (-0.5, -0.5);
+  \draw[thick] (0.5, 1.3) -- (0.5, 0.2);
+
+  % Mass m1
+  \draw[thick, fill=gray!12] (-0.8, -0.5) rectangle (-0.2, -1.0);
+  \node at (-0.5, -0.75) {\small $m_1$};
+
+  % Pulley B
+  \draw[thick, fill=white] (0.5, 0.2) circle (0.4);
+  \fill (0.5, 0.2) circle (1.5pt);
+  \node[right=1pt] at (0.55, 0.25) {\small $B$};
+
+  % Rope over B
+  \draw[thick] (0.1, 0.2) -- (0.1, -1.2);
+  \draw[thick] (0.9, 0.2) -- (0.9, -0.8);
+
+  % Mass m2
+  \draw[thick, fill=gray!12] (-0.2, -1.2) rectangle (0.4, -1.7);
+  \node at (0.1, -1.45) {\small $m_2$};
+
+  % Mass m3
+  \draw[thick, fill=gray!12] (0.6, -0.8) rectangle (1.2, -1.3);
+  \node at (0.9, -1.05) {\small $m_3$};
+\end{tikzpicture}

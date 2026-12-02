@@ -1,0 +1,22 @@
+\begin{tikzpicture}[scale=0.95]
+  % Ground
+  \fill[ground] (-1.8, -0.25) rectangle (2.2, 0);
+  \draw[thick] (-1.8, 0) -- (2.2, 0);
+
+  % Spool outer circle (a=1.2) and inner circle (b=0.65)
+  \draw[thick, fill=white] (0, 1.2) circle (1.2);
+  \draw[thick, fill=white] (0, 1.2) circle (0.65);
+  \fill (0, 1.2) circle (1.4pt);
+
+  % Radius arrows a and b
+  \draw[->] (0, 1.2) -- ($(0,1.2)+(145:1.2)$) node[midway, below left=-2pt] {\small $a$};
+  \draw[->] (0, 1.2) -- ($(0,1.2)+(-45:0.65)$) node[midway, right=-1pt] {\small $b$};
+
+  % Pulling string at angle theta=25 deg from bottom of inner circle
+  % Tangent point at angle -65 deg from center
+  \coordinate (T) at ($(0,1.2)+(-65:0.65)$);
+  \draw[dashedaux] (T) -- ($(T)+(1.5,0)$);
+  \draw[vec] (T) -- ($(T)+(25:1.9)$) node[right] {\small $F$};
+  \draw (T) ++(0.55,0) arc (0:25:0.55);
+  \node at ($(T)+(0.72, 0.16)$) {\small $\theta$};
+\end{tikzpicture}

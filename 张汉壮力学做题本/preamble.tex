@@ -1,0 +1,123 @@
+\usepackage[a4paper, top=2.2cm, bottom=2.0cm, left=2.0cm, right=2.0cm]{geometry}
+\usepackage{amsmath, amssymb, amsfonts, mathtools, esint, bm}
+\usepackage{siunitx}
+\usepackage{enumitem}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{booktabs, array, tabularx}
+\usepackage{fancyhdr}
+\usepackage{tcolorbox}
+\tcbuselibrary{skins, breakable}
+
+% Force all inline math to use \displaystyle
+\everymath{\displaystyle}
+
+% TikZ, PGFPlots & CircuiTikZ
+\usepackage{tikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage[american]{circuitikz}
+\usetikzlibrary{
+  arrows.meta,
+  calc,
+  patterns,
+  decorations.pathmorphing,
+  decorations.markings,
+  decorations.pathreplacing,
+  positioning,
+  angles,
+  quotes,
+  shapes.geometric,
+  shapes.misc,
+  intersections,
+  3d
+}
+
+% Common TikZ styles for mechanics diagrams (compatible with legacy & new figures)
+\tikzset{
+  >=Stealth,
+  axis/.style={thin, ->, >=Stealth},
+  vec/.style={thick, ->, >=Stealth},
+  dashedaux/.style={thin, dashed},
+  dashed_line/.style={dashed, gray!80},
+  spring/.style={decorate, decoration={coil, amplitude=3.5pt, segment length=5pt, aspect=0.5}},
+  ground/.style={pattern=north east lines, pattern color=black!60},
+  wall/.style={pattern=north east lines, pattern color=gray!60},
+  dot_node/.style={circle, fill=black, inner sep=1.3pt}
+}
+
+% Figure helper: auto-constrain width and height
+\newsavebox{\figbox}
+\newlength{\maxfigheight}
+\newcommand{\drawfig}[2]{%
+  \begingroup
+  \setlength{\maxfigheight}{55mm}%
+  \sbox{\figbox}{\input{#2}}%
+  \ifdim\wd\figbox>#1\textwidth
+    \sbox{\figbox}{\resizebox{#1\textwidth}{!}{\usebox{\figbox}}}%
+  \fi
+  \ifdim\dimexpr\ht\figbox+\dp\figbox\relax>\maxfigheight
+    \resizebox{!}{\maxfigheight}{\usebox{\figbox}}%
+  \else
+    \usebox{\figbox}%
+  \fi
+  \endgroup
+}
+
+% Header & Footer
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{gray!70!black}\leftmark}
+\fancyhead[R]{\small\color{gray!70!black}张汉壮《力学》（第二版）做题本}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Paragraph spacing and chapter style
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\ctexset{chapter={beforeskip=8pt, afterskip=16pt}}
+
+% Problem environment: one problem per page
+\newcounter{probidx}
+\newenvironment{problem}[2]{%
+  \clearpage
+  \stepcounter{probidx}%
+  \pdfbookmark[2]{#1}{prob:\theprobidx}%
+  \noindent
+  \begin{tcolorbox}[
+    enhanced,
+    colback=gray!8,
+    colframe=gray!55!black,
+    boxrule=0.6pt,
+    leftrule=3pt,
+    arc=1.5pt,
+    left=8pt, right=8pt, top=5pt, bottom=5pt,
+    before skip=0pt, after skip=10pt
+  ]
+    \textbf{\large #1} \hfill {\small\color{gray!75!black}#2}
+  \end{tcolorbox}
+  \par\noindent
+}{%
+  \vfill
+  \begin{flushright}
+    \color{gray!45}\rule{0.25\textwidth}{0.3pt}
+  \end{flushright}
+  \clearpage
+}
+
+% PDF Bookmarks & Hyperlinks
+\usepackage[
+  bookmarks=true,
+  bookmarksnumbered=true,
+  bookmarksopen=true,
+  bookmarksopenlevel=1,
+  bookmarksdepth=3,
+  unicode=true,
+  colorlinks=true,
+  linkcolor=black,
+  urlcolor=blue,
+  pdftitle={张汉壮《力学》（第二版）做题本},
+  pdfauthor={张汉壮、王文全}
+]{hyperref}
+\usepackage{bookmark}

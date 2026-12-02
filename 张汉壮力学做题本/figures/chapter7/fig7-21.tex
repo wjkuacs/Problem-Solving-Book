@@ -1,0 +1,26 @@
+\begin{tikzpicture}[scale=0.95]
+  % Ceiling
+  \fill[ground] (-0.8, 2.0) rectangle (0.8, 2.25);
+  \draw[thick] (-0.8, 2.0) -- (0.8, 2.0);
+  \draw[thick] (0, 2.0) -- (0, 1.3);
+
+  % Fixed pulley m1, R1
+  \draw[thick, fill=white] (0, 1.3) circle (0.45);
+  \fill (0, 1.3) circle (1.4pt);
+  \draw[->] (0, 1.3) -- ($(0,1.3)+(35:0.45)$);
+  \node[right] at (0.42, 1.55) {\small $R_1$};
+  \node[below] at (0, 1.25) {\small $m_1$};
+
+  % Left rope & mass m
+  \draw[thick] (-0.45, 1.3) -- (-0.45, -0.4);
+  \draw[thick, fill=gray!12] (-0.75, -0.4) rectangle (-0.15, -1.0);
+  \node at (-0.45, -0.7) {\small $m$};
+
+  % Right rope & unwinding disk m2, R2
+  \draw[thick] (0.45, 1.3) -- (0.45, -1.0);
+  \draw[thick, fill=white] (1.0, -1.0) circle (0.55);
+  \fill (1.0, -1.0) circle (1.4pt);
+  \draw[->] (1.0, -1.0) -- ($(1.0,-1.0)+(35:0.55)$);
+  \node[above] at (1.28, -0.85) {\small $R_2$};
+  \node[below] at (1.0, -1.1) {\small $m_2$};
+\end{tikzpicture}

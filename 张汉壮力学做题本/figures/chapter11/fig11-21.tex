@@ -1,0 +1,16 @@
+\begin{tikzpicture}[scale=0.95]
+  % Horizontal x-axis
+  \draw[axis] (-1.6, 0) -- (2.8, 0) node[below] {\small $x$};
+
+  % Stylized space shuttle along x-axis
+  \draw[thick, fill=gray!10] (-1.2, 0.18) -- (-1.45, 0.45) -- (-1.05, 0.45) -- (-0.65, 0.18) -- (0.2, 0.15) .. controls (0.6, 0.12) and (0.75, 0.04) .. (0.75, 0) .. controls (0.75, -0.04) and (0.6, -0.12) .. (0.2, -0.15) -- (-0.9, -0.15) -- (-1.2, 0.18);
+  \draw[thick] (-0.4, -0.15) -- (-0.9, -0.35) -- (0.0, -0.15);
+
+  % Star S and light ray
+  \coordinate (O) at (0.35, 0);
+  \coordinate (S) at (2.1, 1.5);
+  \fill (S) circle (1.5pt) node[right] {\small $S$};
+  \draw[thin] (O) -- (S);
+  \draw (O) ++(0.45, 0) arc (0:40.5:0.45);
+  \node at ($(O)+(0.65, 0.22)$) {\small $\theta$};
+\end{tikzpicture}

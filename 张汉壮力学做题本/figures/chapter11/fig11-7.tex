@@ -1,0 +1,19 @@
+\begin{tikzpicture}[scale=0.95]
+  % Velocity arrow above rocket
+  \draw[vec] (-0.3, 0.95) -- (0.7, 0.95) node[midway, above] {\small $v$};
+
+  % Rocket body
+  \draw[thick] (-1.5, 0.25) -- (1.0, 0.25) -- (1.8, 0) -- (1.0, -0.25) -- (-1.5, -0.25) -- cycle;
+  % Fins
+  \draw[thick] (-1.5, 0.25) -- (-1.8, 0.55) -- (-0.9, 0.25);
+  \draw[thick] (-1.5, -0.25) -- (-1.8, -0.55) -- (-0.9, -0.25);
+  % Center line and labels B', A'
+  \draw[thin] (-1.5, 0) -- (1.8, 0);
+  \node[left] at (-1.55, 0) {\small $B'$};
+  \node[right] at (1.85, 0) {\small $A'$};
+
+  % Ground line and tick A
+  \draw[thin] (-2.2, -0.85) -- (2.3, -0.85);
+  \draw[thin] (1.8, -0.85) -- (1.8, -0.6);
+  \node[below] at (1.8, -0.85) {\small $A$};
+\end{tikzpicture}

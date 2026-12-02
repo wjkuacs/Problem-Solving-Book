@@ -1,0 +1,26 @@
+\begin{tikzpicture}[scale=0.95]
+  % Glass slab
+  \draw[thick, fill=gray!8] (-0.25, -0.9) rectangle (0.25, 0.9);
+  % Glass hatch marks
+  \draw[thin] (-0.1, 0.65) -- (0.1, 0.45);
+  \draw[thin] (-0.1, 0.50) -- (0.1, 0.30);
+  \draw[thin] (-0.1, 0.10) -- (0.1, -0.10);
+  \draw[thin] (-0.1, -0.05) -- (0.1, -0.25);
+  \draw[thin] (-0.1, -0.45) -- (0.1, -0.65);
+  \draw[thin] (-0.1, -0.60) -- (0.1, -0.80);
+
+  % Velocity arrow v
+  \draw[vec] (0.55, 0.55) -- (1.55, 0.55) node[midway, above] {\small $v$};
+
+  % Light path A -> B
+  \draw[dashedaux] (-1.8, 0.35) -- (1.8, 0.35);
+  \node at (-1.8, 0.35) {$\times$};
+  \node[above] at (-1.8, 0.42) {\small $A$};
+  \node at (1.8, 0.35) {$\times$};
+  \node[above] at (1.8, 0.42) {\small $B$};
+
+  % Dimension L
+  \draw[thin] (-1.8, 0.35) -- (-1.8, -1.25);
+  \draw[thin] (1.8, 0.35) -- (1.8, -1.25);
+  \draw[<->] (-1.8, -1.1) -- (1.8, -1.1) node[midway, above] {\small $L$};
+\end{tikzpicture}

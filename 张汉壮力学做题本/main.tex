@@ -1,104 +1,36 @@
-\documentclass[UTF8,a4paper,11pt,oneside,openany,fontset=fandol]{ctexbook}
-
-\usepackage{amsmath,amssymb,amsfonts}
-\usepackage{graphicx}
-\usepackage[left=22mm,right=22mm,top=20mm,bottom=20mm,headheight=16pt]{geometry}
-\usepackage{float}
-\usepackage{enumitem}
-\usepackage{fancyhdr}
-\usepackage{setspace}
-\usepackage{tikz}
-\usetikzlibrary{arrows.meta,calc,patterns,decorations.markings,decorations.pathmorphing,angles,quotes}
-\tikzset{
-  >=Stealth,
-  axis/.style={thin,->},
-  vec/.style={thick,->},
-  dashedaux/.style={thin,dashed},
-  spring/.style={decorate,decoration={coil,amplitude=3.5pt,segment length=5pt,aspect=0.5}},
-  ground/.style={pattern=north east lines,pattern color=black!60}
-}
-\newsavebox{\figbox}
-\newlength{\maxfigheight}
-\newcommand{\drawfig}[2]{%
-  \begingroup
-  \setlength{\maxfigheight}{45mm}%
-  \sbox{\figbox}{\input{tikzfigs/#2.tex}}%
-  \ifdim\wd\figbox>#1\textwidth
-    \sbox{\figbox}{\resizebox{#1\textwidth}{!}{\usebox{\figbox}}}%
-  \fi
-  \ifdim\dimexpr\ht\figbox+\dp\figbox\relax>\maxfigheight
-    \resizebox{!}{\maxfigheight}{\usebox{\figbox}}%
-  \else
-    \usebox{\figbox}%
-  \fi
-  \endgroup
-}
-\usepackage[unicode,hidelinks]{hyperref}
-
-% Page style
-\pagestyle{fancy}
-\fancyhf{}
-\fancyhead[L]{\small 张汉壮力学做题本}
-\fancyhead[R]{\small\nouppercase{\leftmark}}
-\fancyfoot[C]{\thepage}
-\renewcommand{\chaptermark}[1]{\markboth{第\thechapter 章\quad #1}{}}
-\renewcommand{\headrulewidth}{0.4pt}
-
-% Paragraph spacing and chapter style
-\setlength{\parindent}{0pt}
-\setlength{\parskip}{6pt}
-\ctexset{chapter={beforeskip=8pt,afterskip=16pt}}
-
-% Problem bookmark macro
-\newcommand{\prob}[1]{%
-  \par\phantomsection\pdfbookmark[1]{题 #1}{problem-#1}%
-  \noindent\textbf{#1.}%
-}
+\documentclass[11pt, a4paper, oneside, openany]{ctexbook}
+\input{preamble}
 
 \begin{document}
 
 \begin{titlepage}
   \centering
   \vspace*{.24\textheight}
-  {\Huge\bfseries 张汉壮《力学》\\[0.6em]做题本\par}
+  {\Huge\bfseries 张汉壮《力学》（第二版）\\[0.6em]做题本\par}
   \vspace{1.8cm}
   {\Large 习题整理与作答空间\par}
   \vspace{0.8cm}
-  {\large 第一至十一章\quad 共 307 题\quad 每页两题\par}
+  {\large 第一至十一章\quad 共 316 题\quad 每页一题\par}
   \vfill
   {\large 姓名：\underline{\hspace{4cm}}\quad 日期：\underline{\hspace{3cm}}\par}
 \end{titlepage}
 
 \frontmatter
+\setcounter{tocdepth}{1}
+\phantomsection\pdfbookmark[0]{目录}{toc}
 \tableofcontents
 \clearpage
 
 \mainmatter
-\everymath{\displaystyle}
-
-% Part 1
-\input{chapters/chapter1_质点运动学}
-
-\input{chapters/chapter2_惯性系下质点动力学}
-
-\input{chapters/chapter3_非惯性系下质点动力学}
-
-\input{chapters/chapter4_动量定理与动量守恒定律}
-
-\input{chapters/chapter5_功能原理与机械能守恒定律}
-
-\input{chapters/chapter6_角动量定理与角动量守恒定律}
-
-
-% Part 3
-\input{chapters/chapter7_刚体}
-
-\input{chapters/chapter8_流体}
-
-\input{chapters/chapter9_振动}
-
-\input{chapters/chapter10_波动}
-
-\input{chapters/chapter11_狭义相对论}
-
+\include{chapters/chapter1}
+\include{chapters/chapter2}
+\include{chapters/chapter3}
+\include{chapters/chapter4}
+\include{chapters/chapter5}
+\include{chapters/chapter6}
+\include{chapters/chapter7}
+\include{chapters/chapter8}
+\include{chapters/chapter9}
+\include{chapters/chapter10}
+\include{chapters/chapter11}
 \end{document}
