@@ -1,0 +1,18 @@
+\begin{tikzpicture}[scale=0.95]
+  % Vertical axis
+  \draw[axis] (0, -0.3) -- (0, 2.0);
+  \draw[->] (-0.25, 1.75) arc (160:380:0.25 and 0.08) node[right] {\small $\Omega$};
+  % Dashed horizontal circle
+  \draw[dashedaux] (0, 0.65) ellipse (1.5 and 0.42);
+  % Pivot O and tilted rod
+  \fill (0, 0.65) circle (1.4pt) node[below] {\small $O$};
+  \draw[thick] (0, 0.65) -- (1.45, 0.25);
+  \draw (0, 1.05) arc (90:74.5:0.4);
+  \node at (0.14, 1.15) {\small $\alpha$};
+  % Tilted disk at end
+  \draw[thick, fill=white, rotate around={16:(1.45,0.25)}] (1.45, 0.25) ellipse (0.18 and 0.65);
+  \draw[->] (1.45, 0.25) -- (1.55, -0.35) node[midway, left] {\small $R$};
+  % Ground line
+  \draw[thick] (-1.6, -0.4) -- (2.1, -0.4);
+  \node[below] at (1.8, -0.4) {\small $A$};
+\end{tikzpicture}

@@ -1,0 +1,15 @@
+\begin{tikzpicture}[scale=0.95]
+  \fill[ground] (-0.8, 1.8) rectangle (0.8, 2.05);
+  \draw[thick] (-0.8, 1.8) -- (0.8, 1.8);
+  \draw[thick] (0, 1.8) -- (0, 1.15);
+  \draw[thick, fill=white] (0, 1.15) circle (0.48);
+  \fill (0, 1.15) circle (1.3pt);
+  \draw[->] (0, 1.15) -- ($(0,1.15)+(45:0.48)$) node[midway, above left=-2pt] {\small $R$};
+  \node[below] at (0, 1.05) {\small $m_0$};
+  \draw[thick] (-0.48, 1.15) -- (-0.48, -0.2);
+  \draw[thick] (0.48, 1.15) -- (0.48, -0.6);
+  \draw[thick, fill=gray!12] (-0.75, -0.2) rectangle (-0.21, -0.7);
+  \node at (-0.48, -0.45) {\small $m_1$};
+  \draw[thick, fill=gray!12] (0.21, -0.6) rectangle (0.75, -1.1);
+  \node at (0.48, -0.85) {\small $m_2$};
+\end{tikzpicture}

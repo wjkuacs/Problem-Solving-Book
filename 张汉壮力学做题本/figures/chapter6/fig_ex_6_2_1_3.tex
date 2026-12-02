@@ -1,0 +1,16 @@
+\begin{tikzpicture}[scale=0.95]
+  \draw[axis] (0, -0.2) -- (0, 2.2) node[left] {\small $z$};
+  \draw[axis] (-1.6, 1.45) -- (1.8, 1.45) node[below] {\small $x$};
+  \draw[->] (-0.25, 1.9) arc (160:380:0.25 and 0.08) node[right] {\small $\omega$};
+  % Rod with m1, m2
+  \draw[thick] (-1.2, 1.45) -- (1.2, 1.45);
+  \draw[thick, fill=white] (-1.2, 1.45) circle (0.12) node[below=3pt] {\small $m_2$};
+  \draw[thick, fill=white] (1.2, 1.45) circle (0.12) node[below=3pt] {\small $m_1$};
+  \node[above] at (-0.6, 1.45) {\small $l$};
+  \node[above] at (0.6, 1.45) {\small $l$};
+  % Origin O and r1, r2
+  \fill (0, 0) circle (1.4pt) node[right] {\small $O$};
+  \draw[thin] (0, 0) -- (-1.2, 1.45) node[midway, left] {\small $r_2$};
+  \draw[thin] (0, 0) -- (1.2, 1.45) node[midway, right] {\small $r_1$};
+  \node[left] at (0, 0.75) {\small $R$};
+\end{tikzpicture}

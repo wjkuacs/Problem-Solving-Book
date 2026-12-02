@@ -1,0 +1,20 @@
+\begin{tikzpicture}[scale=0.95]
+  % Guide slot
+  \draw[thick] (-0.16, 0.8) -- (-0.16, 2.0);
+  \draw[thick] (0.16, 0.8) -- (0.16, 2.0);
+  % Vertical rod
+  \draw[thick, fill=gray!15] (-0.08, 0.55) rectangle (0.08, 2.15);
+  % Cam M (ellipse/oval)
+  \draw[thick] (-0.2, -0.5) ellipse (0.85 and 1.05);
+  \fill (-0.2, -0.5) circle (1.4pt) node[left] {\small $O$};
+  \fill (0, 0.55) circle (1.4pt) node[above left] {\small $A$};
+  % Line OA and normal
+  \draw[thin] (-0.2, -0.5) -- (0, 0.55) node[midway, left] {\small $r$};
+  \draw[dashedaux] (0, 0.55) -- (0, -0.5);
+  \draw (0, 0.05) arc (-90:-101:0.5);
+  \node at (-0.15, -0.05) {\small $\alpha$};
+  % Rotation omega
+  \draw[->] (-0.4, -0.75) arc (-140:40:0.35);
+  \node[right] at (-0.02, -0.85) {\small $\omega$};
+  \node at (-0.65, -0.95) {\small $M$};
+\end{tikzpicture}

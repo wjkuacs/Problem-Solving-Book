@@ -1,0 +1,14 @@
+\begin{tikzpicture}[scale=0.95]
+  \draw[axis] (0, -1.7) -- (0, 1.8) node[left] {\small $z$};
+  \draw[->] (-0.25, 1.55) arc (160:380:0.25 and 0.08) node[right] {\small $\omega$};
+  % Orbits
+  \draw[dashedaux] (0, 1.0) ellipse (0.95 and 0.25);
+  \draw[dashedaux] (0, -1.0) ellipse (0.95 and 0.25);
+  % Rod through O
+  \draw[thick] (-0.95, -1.0) -- (0.95, 1.0);
+  \fill (0, 0) circle (1.4pt) node[right] {\small $O$};
+  \draw[thick, fill=white] (0.95, 1.0) circle (0.12) node[right=2pt] {\small $m$};
+  \draw[thick, fill=white] (-0.95, -1.0) circle (0.12) node[left=2pt] {\small $m$};
+  \node[right] at (0.5, 0.45) {\small $r_1$};
+  \node[left] at (-0.5, -0.45) {\small $r_2$};
+\end{tikzpicture}

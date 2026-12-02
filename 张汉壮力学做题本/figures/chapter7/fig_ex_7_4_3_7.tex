@@ -1,0 +1,11 @@
+\begin{tikzpicture}[scale=0.95]
+  \fill[ground] (-1.8, -0.22) rectangle (1.2, 0);
+  \fill[wall] (1.0, -0.22) rectangle (1.22, 1.5);
+  \draw[thick] (-1.8, 0) -- (1.0, 0) -- (1.0, 1.5);
+  \draw[thick, fill=white] (-0.4, 0.55) circle (0.55);
+  \fill (-0.4, 0.55) circle (1.3pt);
+  \draw[->] (-0.4, 0.55) -- ($(-0.4,0.55)+(-140:0.55)$) node[midway, left] {\small $R$};
+  \node[below] at (-0.4, 0.42) {\small $m$};
+  \draw[vec] (-0.4, 0.55) -- (0.45, 0.55) node[above] {\small $v_0$};
+  \draw[->] (-0.7, 0.95) arc (130:40:0.45) node[midway, above] {\small $\omega_0$};
+\end{tikzpicture}

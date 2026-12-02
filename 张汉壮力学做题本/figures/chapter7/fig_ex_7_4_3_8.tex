@@ -1,0 +1,14 @@
+\begin{tikzpicture}[scale=0.95]
+  \fill[gray!18] (0,0) -- (3.2,0) -- (3.2,1.6) -- cycle;
+  \draw[thick] (-0.6,0) -- (3.2,0);
+  \draw[thick] (0,0) -- (3.2,1.6);
+  \draw (0.7,0) arc (0:26.5:0.7);
+  \node at (0.88, 0.18) {\small $\theta$};
+  % Sphere at bottom of incline
+  \coordinate (C) at (0.2, 0.52);
+  \draw[thick, fill=white] (C) circle (0.42);
+  \fill (C) circle (1.3pt);
+  \draw[->] (C) -- ($(C)+(60:0.42)$) node[midway, right=-1pt] {\small $r$};
+  \node[left] at (C) {\small $m$};
+  \draw[->] ($(C)+(65:0.55)$) arc (65:15:0.55) node[above] {\small $\omega_0$};
+\end{tikzpicture}

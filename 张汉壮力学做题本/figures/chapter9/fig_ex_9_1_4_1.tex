@@ -1,0 +1,12 @@
+\begin{tikzpicture}
+  \begin{axis}[
+    width=4.6cm, height=4.6cm,
+    xmin=-3, xmax=3, ymin=-3, ymax=3,
+    xtick={-3,-2,-1,0,1,2,3},
+    ytick={-3,-2,-1,0,1,2,3},
+    tick label style={font=\scriptsize},
+    axis line style={thick}
+  ]
+    \addplot[thick, domain=0:360, samples=200] ({3*cos(x)}, {3*cos(2*x + 60)});
+  \end{axis}
+\end{tikzpicture}

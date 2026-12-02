@@ -1,0 +1,15 @@
+\begin{tikzpicture}[scale=0.95]
+  \draw[dashedaux] (-1.8, 1.1) -- (2.2, 1.1);
+  \draw[dashedaux] (-1.8, 0) -- (2.4, 0);
+  \fill (-1.5, 1.1) circle (2pt) node[above] {\small $m$};
+  \draw[vec] (-1.5, 1.1) -- (-0.4, 1.1) node[midway, above] {\small $\vec{v}_0$};
+  \draw[<->] (-1.5, 0) -- (-1.5, 1.1) node[midway, left] {\small $b$};
+  % Planet
+  \draw[thick, fill=gray!10] (1.2, 0) circle (0.6);
+  \fill (1.2, 0) circle (1.3pt) node[below left] {\small $O$};
+  \node[below right] at (1.2, 0) {\small $m_0$};
+  \draw[->] (1.2, 0) -- ($(1.2,0)+(135:0.6)$) node[midway, left] {\small $R_0$};
+  % Grazing trajectory
+  \draw[thick] (-1.5, 1.1) .. controls (0.3, 1.1) and (1.1, 0.8) .. (1.8, 0.2);
+  \draw[vec] (1.45, 0.54) -- (1.85, 0.15) node[above right] {\small $\vec{v}$};
+\end{tikzpicture}

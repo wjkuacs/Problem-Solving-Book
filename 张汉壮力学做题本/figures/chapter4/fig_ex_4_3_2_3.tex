@@ -1,0 +1,16 @@
+\begin{tikzpicture}[scale=0.95]
+  % Wall
+  \fill[wall] (-0.25, -1.3) rectangle (0, 1.3);
+  \draw[thick] (0, -1.3) -- (0, 1.3);
+  % Water jet
+  \draw[line width=3.5pt] (2.4, 0) -- (0, 0);
+  \draw[vec] (2.2, 0.16) -- (1.3, 0.16) node[midway, above] {\small $v_0$};
+  % Splashing cone
+  \draw[thick] (0, 0) -- (1.1, 1.15);
+  \draw[thick] (0, 0) -- (1.1, -1.15);
+  \draw[dashedaux] (1.1, 0) ellipse (0.28 and 1.15);
+  \draw (0.5, 0) arc (0:46:0.5);
+  \node at (0.68, 0.22) {\small $\theta$};
+  \draw (0.5, 0) arc (0:-46:0.5);
+  \node at (0.68, -0.22) {\small $\theta$};
+\end{tikzpicture}

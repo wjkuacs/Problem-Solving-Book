@@ -1,0 +1,11 @@
+\begin{tikzpicture}[scale=0.95]
+  % Earth
+  \draw[thick, fill=gray!12] (0, 0) circle (0.7);
+  \fill (0, 0) circle (1.3pt) node[below] {\small $O$};
+  \draw[->] (0, 0) -- (-0.65, 0.26) node[midway, below] {\small $R$};
+  % Elliptical trajectory
+  \draw[thick] (-0.65, 0.26) .. controls (-0.8, 1.6) and (-0.3, 2.2) .. (0, 2.2) .. controls (0.6, 2.2) and (0.9, 1.1) .. (0.65, -0.26);
+  \draw[vec] (-0.65, 0.26) -- (-0.65, 1.0) node[left] {\small $\vec{v}_0$};
+  \draw (-0.65, 0.72) arc (90:158:0.46);
+  \node at (-0.82, 0.62) {\small $\alpha$};
+\end{tikzpicture}

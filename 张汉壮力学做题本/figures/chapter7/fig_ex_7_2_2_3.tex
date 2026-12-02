@@ -1,0 +1,17 @@
+\begin{tikzpicture}[scale=0.95]
+  % Left sphere m1 (r=0.4)
+  \shade[ball color=gray!60] (-1.6, 0) circle (0.4);
+  \draw[thick] (-1.6, 0) circle (0.4);
+  \node[below] at (-1.6, -0.45) {\small $m_1$};
+  \draw[dashedaux] (-1.6, -0.75) -- (-1.6, 0.75);
+  \node[left] at (-1.6, 0.55) {\small $O$};
+  % Rod m2 (l=1.8)
+  \draw[line width=2.2pt] (-1.2, 0) -- (0.6, 0);
+  \node[above] at (-0.3, 0.05) {\small $l$};
+  \node[below] at (-0.3, -0.05) {\small $m_2$};
+  % Right sphere m3 (R=0.75)
+  \shade[ball color=gray!60] (1.35, 0) circle (0.75);
+  \draw[thick] (1.35, 0) circle (0.75);
+  \draw[->] (1.35, 0) -- ($(1.35,0)+(45:0.75)$) node[midway, above left=-2pt] {\small $R$};
+  \node[below] at (1.35, -0.8) {\small $m_3$};
+\end{tikzpicture}

@@ -1,0 +1,17 @@
+\begin{tikzpicture}[scale=0.95]
+  % Vertical axis
+  \draw[thick] (0, -0.5) -- (0, 1.0);
+  \draw[->] (-0.25, 0.75) arc (160:380:0.25 and 0.1) node[right] {\small $\omega$};
+  % Horizontal tube L
+  \draw[thick] (0, -0.35) rectangle (3.4, 0.35);
+  % Small cylinder l at left end
+  \fill[gray!35] (0, -0.35) rectangle (0.8, 0.35);
+  \draw[thick] (0.8, -0.35) -- (0.8, 0.35);
+  \draw[<->] (0, 0.5) -- (0.8, 0.5) node[midway, above] {\small $l$};
+  % Liquid dashed lines
+  \foreach \x in {1.0, 1.5, 2.0, 2.5, 3.0} {
+    \draw[thin, dashed] (\x, 0.15) -- (\x+0.3, 0.15);
+    \draw[thin, dashed] (\x+0.1, -0.15) -- (\x+0.35, -0.15);
+  }
+  \draw[<->] (0, -0.55) -- (3.4, -0.55) node[midway, below] {\small $L$};
+\end{tikzpicture}

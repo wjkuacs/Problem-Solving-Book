@@ -1,0 +1,11 @@
+\begin{tikzpicture}[scale=0.95]
+  \fill[ground] (-0.6, 2.0) rectangle (0.6, 2.22);
+  \draw[thick] (-0.6, 2.0) -- (0.6, 2.0);
+  \draw[spring] (0, 2.0) -- (0, 0.65) node[midway, right=4pt] {\small $k$};
+  \draw[thick, fill=gray!12] (-0.32, 0.15) rectangle (0.32, 0.65);
+  \node at (0, 0.4) {\small $m_0$};
+  % Bullet m
+  \draw[thick, fill=gray!25] (-0.06, -0.55) -- (-0.06, -0.25) -- (0, -0.15) -- (0.06, -0.25) -- (0.06, -0.55) -- cycle;
+  \node[right] at (0.08, -0.4) {\small $m$};
+  \draw[vec] (-0.22, -0.55) -- (-0.22, -0.1) node[left] {\small $v_0$};
+\end{tikzpicture}

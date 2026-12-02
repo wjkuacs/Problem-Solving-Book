@@ -1,0 +1,17 @@
+\begin{tikzpicture}[scale=0.95]
+  % Wedge
+  \draw[thick] (0,0) -- (3.8,0) -- (0, 2.4) -- cycle;
+  \node[below left] at (0,0) {\small $O$};
+  \draw (3.1,0) arc (180:147.7:0.7);
+  \node at (2.88, 0.22) {\small $\theta$};
+  % Blocks m1, m2 and spring along incline (angle -32.3 deg)
+  \begin{scope}[shift={(0.75, 1.926)}, rotate=-32.3]
+    \draw[thick, fill=gray!15] (0, 0) rectangle (0.55, 0.4);
+    \node at (0.275, 0.2) {\small $m_1$};
+    \draw[vec] (0.1, 0.55) -- (0.65, 0.55) node[midway, above] {\small $v_1$};
+    \draw[spring] (0.55, 0.2) -- (1.65, 0.2);
+    \draw[thick, fill=gray!15] (1.65, 0) rectangle (2.2, 0.4);
+    \node at (1.925, 0.2) {\small $m_2$};
+    \draw[vec] (1.75, 0.55) -- (2.3, 0.55) node[midway, above] {\small $v_2$};
+  \end{scope}
+\end{tikzpicture}

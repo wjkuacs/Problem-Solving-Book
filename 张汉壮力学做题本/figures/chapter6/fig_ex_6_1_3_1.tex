@@ -1,0 +1,15 @@
+\begin{tikzpicture}[scale=0.95]
+  % Vertical axis
+  \draw[thick] (0, -1.8) -- (0, 1.4);
+  % Horizontal orbit ellipse
+  \draw[thick] (0, 0.7) ellipse (1.2 and 0.35);
+  \fill (0, 0.7) circle (1.4pt) node[left] {\small $O$};
+  \fill (1.2, 0.7) circle (2pt);
+  \draw[vec] (0, 0.7) -- (1.2, 0.7) node[midway, below] {\small $\vec{r}$};
+  \draw[vec] (0, 0.7) -- (0, 1.35) node[right] {\small $\vec{L}$};
+  \draw[vec] (1.2, 0.7) -- (1.0, 0.95) node[right] {\small $m\vec{v}$};
+  % Point O' below
+  \fill (0, -1.3) circle (1.4pt) node[below left] {\small $O'$};
+  \draw[vec] (0, -1.3) -- (1.2, 0.7) node[midway, right] {\small $\vec{r}'$};
+  \draw[vec] (0, -1.3) -- (-0.65, -0.85) node[above left] {\small $\vec{L}'$};
+\end{tikzpicture}

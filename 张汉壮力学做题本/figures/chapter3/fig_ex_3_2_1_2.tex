@@ -1,0 +1,14 @@
+\begin{tikzpicture}[scale=0.95]
+  % Horizontal ground
+  \draw[thick] (-0.4, 0) -- (3.8, 0);
+  % Wedge m0
+  \draw[thick, fill=gray!10] (0, 0) -- (3.0, 0) -- (3.0, 1.8) -- cycle;
+  \node at (2.4, 0.55) {\small $m_0$};
+  \draw (0.75, 0) arc (0:31:0.75);
+  \node at (0.98, 0.22) {\small $\theta$};
+  % Block m on incline
+  \begin{scope}[shift={(1.55, 0.93)}, rotate=31]
+    \draw[thick, fill=gray!22] (-0.35, 0) rectangle (0.35, 0.35);
+    \node at (0, 0.175) {\small $m$};
+  \end{scope}
+\end{tikzpicture}

@@ -1,0 +1,16 @@
+\begin{tikzpicture}[scale=0.95]
+  % Inclined plane alpha=22 deg
+  \fill[gray!18] (0,0) -- (3.8,0) -- (3.8,1.53) -- cycle;
+  \draw[thick] (0,0) -- (4.0,0);
+  \draw[thick] (0,0) -- (3.9,1.57);
+  \node[below left] at (0,0) {\small $O$};
+  % Angle alpha
+  \draw (0.95,0) arc (0:22:0.95);
+  \node at (1.15, 0.2) {\small $\alpha$};
+  % Launch velocity v0 at angle beta above incline (22+32=54 deg)
+  \draw[vec] (0,0) -- (54:1.5) node[above left] {\small $\vec{v}_0$};
+  \draw (0.65, 0.26) arc (22:54:0.7);
+  \node at (38:0.92) {\small $\beta$};
+  % Parabolic trajectory landing on incline
+  \draw[thick] (0,0) .. controls (1.1,1.65) and (2.2,1.95) .. (3.25,1.31);
+\end{tikzpicture}

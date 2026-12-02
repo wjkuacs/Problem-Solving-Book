@@ -1,0 +1,14 @@
+\begin{tikzpicture}[scale=0.95]
+  % Ground & right wall
+  \fill[ground] (-2.2, -0.22) rectangle (2.2, 0);
+  \draw[thick] (-2.2, 0) -- (2.0, 0) -- (2.0, 1.1);
+  \fill[wall] (2.0, 0) rectangle (2.22, 1.1);
+  % Bullet m1
+  \draw[thick, fill=gray!25] (-1.8, 0.25) -- (-1.55, 0.25) -- (-1.45, 0.31) -- (-1.55, 0.37) -- (-1.8, 0.37) -- cycle;
+  \node[left] at (-1.8, 0.31) {\small $m_1$};
+  \draw[vec] (-1.3, 0.31) -- (-0.65, 0.31) node[midway, above] {\small $v_0$};
+  % Block m2 & spring
+  \draw[thick, fill=gray!12] (0, 0) rectangle (0.7, 0.65);
+  \node at (0.35, 0.325) {\small $m_2$};
+  \draw[spring] (0.7, 0.325) -- (2.0, 0.325);
+\end{tikzpicture}

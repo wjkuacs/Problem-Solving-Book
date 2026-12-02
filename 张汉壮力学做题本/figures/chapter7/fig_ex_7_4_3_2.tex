@@ -1,0 +1,17 @@
+\begin{tikzpicture}[scale=0.95]
+  % Bearings A, B and vertical shaft
+  \draw[thick] (-0.15, 1.65) -- (-0.06, 1.65) -- (-0.06, 1.45) -- (-0.15, 1.45);
+  \draw[thick] (0.15, 1.65) -- (0.06, 1.65) -- (0.06, 1.45) -- (0.15, 1.45);
+  \node[left] at (-0.15, 1.55) {\small $A$};
+  \draw[thick] (-0.15, -1.45) -- (-0.06, -1.45) -- (-0.06, -1.65) -- (-0.15, -1.65);
+  \draw[thick] (0.15, -1.45) -- (0.06, -1.45) -- (0.06, -1.65) -- (0.15, -1.65);
+  \node[left] at (-0.15, -1.55) {\small $B$};
+  \draw[thick] (0, -1.65) -- (0, 1.65);
+  \draw[->] (-0.25, 1.25) arc (160:380:0.25 and 0.08);
+  % Tilted rod (3/4 remaining, 1/4 detached)
+  \draw[thick] (-1.0, -0.75) -- (0.65, 0.4875);
+  \draw[dashedaux] (0.75, 0.5625) -- (1.0, 0.75);
+  \fill (0, 0) circle (1.3pt) node[below right] {\small $O$};
+  \draw (0, 0.45) arc (90:36.87:0.45);
+  \node at (0.2, 0.55) {\small $\theta$};
+\end{tikzpicture}

@@ -1,0 +1,14 @@
+\begin{tikzpicture}[scale=0.95]
+  \fill[gray!18] (0,0) -- (3.6,0) -- (0, 2.2) -- cycle;
+  \draw[thick] (0,0) -- (3.8,0);
+  \draw[thick] (0,0) -- (0, 2.2) -- (3.6, 0);
+  \draw[<->] (-0.2, 0) -- (-0.2, 2.2) node[midway, left] {\small $h$};
+  \draw (2.95, 0) arc (180:148.6:0.65);
+  \node at (2.75, 0.2) {\small $\theta$};
+  % Cylinder on incline
+  \coordinate (C) at (1.1, 1.9);
+  \draw[thick, fill=white] (C) circle (0.42);
+  \fill (C) circle (1.3pt);
+  \draw[->] (C) -- ($(C)+(50:0.42)$) node[midway, left] {\small $R$};
+  \node[below left] at (C) {\small $m$};
+\end{tikzpicture}
