@@ -1,0 +1,5 @@
+\begin{tikzpicture}[>=stealth,scale=.9,decoration={coil,aspect=.5,segment length=3pt,amplitude=2pt}]
+\coordinate(A)at(0,0);\coordinate(B)at(2,0);\coordinate(C)at(4,0);\draw[decorate](A)--node[below,yshift=-4pt]{$k,l$}(B);\draw[decorate](B)--node[below,yshift=-4pt]{$k,l$}(C);
+\foreach \P/\m in {A/m,B/M,C/m}{\fill(\P)circle(3pt)node[above]{$\m$};}
+\draw[->](-.5,-.8)--(4.7,-.8)node[right]{$x$};
+\end{tikzpicture}

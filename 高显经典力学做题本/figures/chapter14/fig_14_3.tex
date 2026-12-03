@@ -1,0 +1,11 @@
+\begin{tikzpicture}[scale=.9,>=stealth,font=\small]
+\draw[->](-.15,0)--(3.8,0) node[right]{$q$};
+\draw[->](0,-.15)--(0,2.7) node[above]{$p$};
+\coordinate (O) at (.3,.35);\coordinate (X) at (2.75,1.05);
+\coordinate (Y) at (.85,1.8);\coordinate (Z) at (3.3,2.5);
+\fill[gray!18](O)--(X)--(Z)--(Y)--cycle;
+\draw (X)--(Z)--(Y);
+\draw[->,thick](O)--(X) node[pos=.9,below]{$\vec X$};
+\draw[->,thick](O)--(Y) node[midway,left]{$\vec Y$};
+\node at (1.8,1.4) {$A$};
+\end{tikzpicture}

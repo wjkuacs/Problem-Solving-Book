@@ -1,0 +1,10 @@
+% Statement-only potential; solution phase portraits deliberately excluded.
+\begin{tikzpicture}[x=2cm,y=.65cm,>=stealth,font=\small]
+\draw[->] (-1.2,0)--(1.25,0) node[right] {$q$};
+\draw[->] (0,0)--(0,4.7) node[above] {$V$};
+\draw[dashed] (-1,0)--(-1,4.5) (1,0)--(1,4.5);
+\draw[thick,domain=-.71:.71,samples=100] plot (\x,{tan(90*\x)^2});
+\draw[densely dotted] (-1.04,3.25)--(1.04,3.25) node[right] {$E$};
+\node[below] at (-1,0) {$-q_0$};\node[below left] at (0,0) {$0$};\node[below] at (1,0) {$q_0$};
+\node at (0,-1.1) {图17.6（势能部分）};
+\end{tikzpicture}

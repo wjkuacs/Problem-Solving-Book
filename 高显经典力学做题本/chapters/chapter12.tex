@@ -1,0 +1,77 @@
+\chapter{刚体}
+\section{正文例题}
+
+% 原书PDF第224页
+\begin{problem}{例题 12-1}{ex-12-1}
+如图所示，考虑长 $l$、质量 $m$ 的匀质细杆，忽略杆的粗细。取 $z$ 轴沿杆方向，原点在杆中心。求杆相对于中心点的惯量张量。
+\begin{center}\input{figures/chapter12/fig_rod.tex}\end{center}
+\end{problem}
+
+% 原书PDF第224页
+\begin{problem}{例题 12-2}{ex-12-2}
+如图所示，考虑半径 $R$、质量 $m$ 的匀质圆盘，忽略盘的厚度。取 $z$ 轴垂直于盘面，原点为盘心。求圆盘相对于盘心的惯量张量。
+\begin{center}\input{figures/chapter12/fig_disk.tex}\end{center}
+\end{problem}
+
+% 原书PDF第225页
+\begin{problem}{例题 12-3}{ex-12-3}
+考虑半径 $R$、质量 $m$ 的匀质球体，以球心为原点。求球体相对于球心的惯量张量。
+\end{problem}
+
+% 原书PDF第225页
+\begin{problem}{例题 12-4}{ex-12-4}
+如图所示，一个质量 $m$、边长 $l$ 的匀质立方体，以某顶点 $O$ 为原点，沿三条棱建立本体系。求相对于 $O$ 点的惯量张量，并确定惯量主轴和主轴转动惯量。
+\begin{center}\input{figures/chapter12/fig_cube.tex}\end{center}
+\end{problem}
+\section{课后习题}
+
+% 原书PDF第236页
+\begin{problem}{习题 12-1}{hw-12-1}
+方阵的矩阵对数由 $\ln(1+M)=M-\frac12M^2+\frac13M^3-\cdots$ 定义。
+（1）给定同阶方阵 $X$ 和 $Y$，证明矩阵指数 $e^Xe^Y=e^Z$ 中 $Z$ 由 Baker--Campbell--Hausdorff 公式给出：
+\[Z=\ln(e^Xe^Y)=X+Y+\frac12[X,Y]+\frac1{12}[X,[X,Y]]-\frac1{12}[Y,[X,Y]]+\cdots.\]
+（2）利用三维转动生成元之间的关系 $[J_i,J_j]=\epsilon_{ij}{}^kJ_k$，求
+\[e^{-\psi J_3}e^{-\theta J_1}e^{-\varphi J_3}=e^{\varphi_1J_1+\varphi_2J_2+\varphi_3J_3}\]
+中的 $\varphi_1$、$\varphi_2$、$\varphi_3$，用 $\varphi$、$\theta$、$\psi$ 的级数表示，保留至二阶。
+\end{problem}
+
+% 原书PDF第236页
+\begin{problem}{习题 12-2}{hw-12-2}
+求质量 $m$、表面由 $x^2/a^2+y^2/b^2+z^2/c^2=1$ 给出的匀质椭球体相对于质心的惯量张量。
+\end{problem}
+
+% 原书PDF第236页
+\begin{problem}{习题 12-3}{hw-12-3}
+惯量张量的对角元称为转动惯量。证明刚体的三个转动惯量中任意一个不会大于另外两个之和。
+\end{problem}
+
+% 原书PDF第236页
+\begin{problem}{习题 12-4}{hw-12-4}
+考虑例题 12-4 中质量 $m$、边长 $l$ 的匀质立方体。
+（1）在基矢垂直于立方体表面的本体系中，求它相对于质心的惯量张量；（2）证明以质心为原点的任意正交本体系都是其惯量主轴，并由此说明当绕质心做定点转动时，匀质立方体与匀质球体不可分辨。
+\end{problem}
+
+% 原书PDF第236页
+\begin{problem}{习题 12-5}{hw-12-5}
+求例题 11-5 中圆盘相对于质心的角动量在本体系中的分量形式。设圆盘质量为 $m$，其半径、自转角速度和盘心轨迹半径分别为 $R$、$\omega$ 和 $L$；角度与转动基矢沿用例题 11-5 的定义。
+\end{problem}
+
+% 原书PDF第237页
+\begin{problem}{习题 12-6}{hw-12-6}
+如图所示，一个宽 $l$、高 $h$、质量 $m$ 的均质薄门板，以恒定角速度 $\omega$ 绕门轴旋转。以门轴下端 $O$ 为原点，$\vec e_3$ 沿竖直门轴，$\vec e_1$ 沿门板底边，$\vec e_2$ 垂直于门板。
+（1）求门板相对于 $O$ 点的角动量在本体系 $\{\vec e_i\}$ 中的分量；（2）求为了维持门的旋转，需要施加的相对于 $O$ 点的扭矩。
+\begin{center}\input{figures/chapter12/fig_door.tex}\end{center}
+\end{problem}
+
+% 原书PDF第237页
+\begin{problem}{习题 12-7}{hw-12-7}
+若自由刚体定点转动的角速度沿某个主轴方向，则称为匀速转动。
+（1）证明任一自由刚体的欧拉方程都存在匀速转动的解，即沿此主轴的角速度为常数，另外两个方向的角速度为零；（2）设初始时角速度沿 $\vec e_1$ 方向，受到小扰动后 $\omega^i\to\omega^i+\delta\omega^i$。将欧拉方程展开至扰动的一阶，求 $\delta\omega^i$ 满足的微分方程，并写成小振动方程的形式；（3）设主轴转动惯量 $I_1<I_2<I_3$，利用（2）证明沿最小和最大转动惯量主轴的匀速转动稳定，而沿中间主轴的匀速转动不稳定。
+\end{problem}
+
+% 原书PDF第237页
+\begin{problem}{习题 12-8}{hw-12-8}
+对称陀螺相对质心的主轴转动惯量为 $I_1=I_2=\lambda I_3$，其中 $\lambda$ 为常数。若陀螺绕质心自由转动，初始章动角为 $\theta_0$，证明进动角速度 $\dot\psi$ 与自转角速度 $\dot\varphi$ 满足
+\[\dot\psi=(\lambda-1)\dot\varphi\cos\theta_0.\]
+这里的欧拉角名称沿用原题。
+\end{problem}

@@ -1,0 +1,7 @@
+\begin{tikzpicture}[>=stealth,scale=.75]
+\fill[gray!25](0,0)--(-3.1,0)--plot[domain=170:0,samples=80]({-(\x*pi/180-sin(\x))},{-(1-cos(\x))})--cycle;
+\fill[gray!25](0,0)--(3.1,0)--plot[domain=170:0,samples=80]({\x*pi/180-sin(\x)},{-(1-cos(\x))})--cycle;
+\draw[thick,domain=-170:170,samples=100]plot({\x*pi/180-sin(\x)},{-(1-cos(\x))});
+\coordinate(A)at(.571,-1);\coordinate(P)at(2.571,-3);\draw[thick](A)--(P);\fill(P)circle(3pt)node[right]{$m$};\fill(A)circle(1.5pt)node[above]{$A$};
+\draw[->](0,0)--(3.5,0)node[right]{$x$};\draw[->](0,0)--(0,-3.5)node[below]{$y$};\node[above left]at(0,0){$O$};
+\end{tikzpicture}

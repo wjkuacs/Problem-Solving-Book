@@ -1,0 +1,330 @@
+{
+  "mode": "region",
+  "regions": 24,
+  "markdown": "## 联合 (14') 和 (14'') 我们得到了最终结果\n\n$$\n\\varphi (t) = \\int_ {- \\infty} ^ {\\infty} \\frac {e ^ {i t x}}{1 + x ^ {2}} d x = \\pi e ^ {- | t |}. \\tag{15}\n$$\n\n以后我们将多次利用留数来计算各种不同的积分. 我们最后证明一个在这些计算中有用的引理.\n\n引理（若尔当）①．设函数 \\(f\\) 在 \\(\\{\\operatorname{Im} z \\geqslant 0\\}\\) 中除去孤立奇点外处处全纯，并且在半圆 \\(\\gamma_R = \\{|z| = R, \\operatorname{Im} z \\geqslant 0\\}\\) 上当 \\(R \\to \\infty\\) 时 \\(M(R) = \\max |f(z)|\\) 趋向于零（或者有子序列 \\(R_n \\to \\infty\\) 使得 \\(\\gamma_{R_n}\\) 不包含 \\(f\\) 的奇点）. 于是对任意 \\(\\lambda > 0\\)，\n\n$$\n\\int_ {\\gamma_ {R}} f (z) e ^ {i \\lambda z} d z \\tag{16}\n$$\n\n当 \\(R \\to \\infty\\) 时趋向于零 (或者按照相应的序列 \\(R_{n} \\to \\infty\\)).\n\n(引理的意义在于，\\(M(R)\\) 趋向于零会如此慢，以致于 \\(f\\) 沿 \\(\\gamma_{R}\\) 不一定会趋向零，而乘以指数因子 \\(e^{i\\lambda z}\\) 则加快了趋向于零的速度.)\n\n证明. 以 \\(\\gamma_{R}^{\\prime} = \\{z = Re^{i\\varphi}: 0 \\leqslant \\varphi \\leqslant \\pi/2\\}\\) 表示 \\(\\gamma_{R}\\) 的右边半个. 由于当 \\(\\varphi \\in [0, \\pi/2]\\) 时正弦曲线的凸性, 我们有 \\(\\sin \\varphi \\geqslant \\frac{2}{\\pi} \\varphi\\), 从而表明在 \\(\\gamma_{R}^{\\prime}\\) 上有估值 \\(|e^{i\\lambda z}| = e^{-\\lambda R \\sin \\varphi} \\leqslant e^{-2\\lambda R \\varphi/\\pi}\\). 因此\n\n$$\n\\left| \\int_ {\\gamma_ {R} ^ {\\prime}} f (z) e ^ {i \\lambda z} d z \\right| \\leqslant M (R) \\int_ {0} ^ {\\pi / 2} e ^ {- 2 \\lambda R \\varphi / \\pi} R d \\varphi = M (R) \\frac {\\pi}{2 \\lambda} (1 - e ^ {- \\lambda R}),\n$$\n\n从而沿 \\(\\gamma_{R}^{\\prime}\\) 的积分当 \\(R \\to \\infty\\) 时趋向于零. 对于 \\(\\gamma_{R}^{\\prime\\prime} = \\gamma_{R} \\setminus \\gamma_{R}^{\\prime}\\) 的估值可类似进行. \\(\\square\\)\n\n从这个证明中可看出，在此引再中全纯条件并不是本质的。\n\n## 习题\n\n## 1. 称形如\n\n$$\nF (z) = \\frac {1}{2 \\pi i} \\int_ {\\gamma} \\frac {f (\\zeta) d \\zeta}{\\zeta - z},\n$$\n\n其中 \\(\\gamma\\) 是光滑 (或可求长) 的曲线, \\(f\\) 是在 \\(\\gamma\\) 上连续 (或可积) 的函数, 为柯西型积分. 证明 \\(F\\) 为在 \\(\\overline{\\mathbb{C}} \\setminus \\gamma\\) 上的全纯函数, 并在无穷远点等于零.\n\n2. 设 \\(\\gamma\\) 为光滑的闭若尔当曲线，\\(D\\) 为那样的区域使 \\(\\partial D = \\gamma\\) 及 \\(f \\in C^{1}(\\gamma)\\)。证明，当穿越 \\(\\gamma\\) 时柯西型积分所产生的跳跃等于 \\(f\\) 在穿越点的值。更准确地说，如果 \\(\\zeta_{0} \\in \\gamma\\)，且 \\(z \\to \\zeta_{0}\\) 分别保持在 \\(D\\) 的内部或外部，则 \\(F(z)\\) 具有极限值 \\(F^{+}(\\zeta_{0})\\) 和 \\(F^{-}(\\zeta_{0})\\)，并有\n\n$$\nF ^ {+} (\\zeta_ {0}) - F ^ {-} (\\zeta_ {0}) = f (\\zeta_ {0})\n$$\n\n(索霍茨基公式)[提示：将 \\(F(z)\\) 表示为\n\n$$\nF (z) = \\frac {1}{2 \\pi i} \\int_ {\\gamma} \\frac {f (\\zeta) - f (\\zeta_ {0})}{\\zeta - z} d \\zeta + \\frac {f (\\zeta_ {0})}{2 \\pi i} \\int_ {\\gamma} \\frac {d \\zeta}{\\zeta - z}. ]\n$$\n\n①该引理出现在1894年的法国数学家若尔当(C.Jordan,1838—1922)的分析教科书中。",
+  "region_results": [
+    {
+      "bbox": [
+        114,
+        48,
+        149,
+        60
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1389,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        406,
+        46,
+        637,
+        62
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1656,
+      "chars": 11
+    },
+    {
+      "bbox": [
+        98,
+        90,
+        515,
+        109
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 2625,
+      "chars": 30
+    },
+    {
+      "bbox": [
+        365,
+        110,
+        675,
+        146
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 5530,
+      "chars": 103
+    },
+    {
+      "bbox": [
+        899,
+        120,
+        940,
+        137
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 7125,
+      "chars": 4
+    },
+    {
+      "bbox": [
+        99,
+        148,
+        942,
+        189
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 7765,
+      "chars": 43
+    },
+    {
+      "bbox": [
+        100,
+        193,
+        944,
+        257
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 11766,
+      "chars": 274
+    },
+    {
+      "bbox": [
+        445,
+        258,
+        597,
+        295
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 12203,
+      "chars": 51
+    },
+    {
+      "bbox": [
+        900,
+        265,
+        940,
+        283
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 5812,
+      "chars": 4
+    },
+    {
+      "bbox": [
+        103,
+        296,
+        666,
+        313
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 2171,
+      "chars": 58
+    },
+    {
+      "bbox": [
+        100,
+        324,
+        941,
+        367
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 3780,
+      "chars": 102
+    },
+    {
+      "bbox": [
+        100,
+        377,
+        944,
+        440
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 9734,
+      "chars": 338
+    },
+    {
+      "bbox": [
+        184,
+        442,
+        858,
+        482
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 15078,
+      "chars": 217
+    },
+    {
+      "bbox": [
+        99,
+        484,
+        943,
+        527
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 14031,
+      "chars": 154
+    },
+    {
+      "bbox": [
+        145,
+        537,
+        734,
+        556
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 9671,
+      "chars": 26
+    },
+    {
+      "bbox": [
+        104,
+        586,
+        181,
+        609
+      ],
+      "label": "paragraph_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 7359,
+      "chars": 5
+    },
+    {
+      "bbox": [
+        141,
+        629,
+        234,
+        645
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 4547,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        415,
+        640,
+        629,
+        674
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 2046,
+      "chars": 83
+    },
+    {
+      "bbox": [
+        100,
+        676,
+        944,
+        714
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 2625,
+      "chars": 146
+    },
+    {
+      "bbox": [
+        100,
+        716,
+        947,
+        776
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 3984,
+      "chars": 275
+    },
+    {
+      "bbox": [
+        405,
+        784,
+        641,
+        802
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 5125,
+      "chars": 64
+    },
+    {
+      "bbox": [
+        104,
+        812,
+        444,
+        828
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 9405,
+      "chars": 26
+    },
+    {
+      "bbox": [
+        300,
+        831,
+        748,
+        867
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 12311,
+      "chars": 178
+    },
+    {
+      "bbox": [
+        125,
+        875,
+        879,
+        893
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 6610,
+      "chars": 49
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2555,
+    "completion_tokens": 1241,
+    "total_tokens": 3796
+  },
+  "layout_ms": 4796,
+  "concurrency": 2,
+  "source_sha256": "ad7cddc0e4163dd6a2661e672b742730c4942a71f9c875677ad90bf628f9ec38",
+  "pdf_page": 117,
+  "volume": 1,
+  "elapsed_seconds": 87.4
+}

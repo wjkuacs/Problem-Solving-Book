@@ -1,0 +1,24 @@
+% Exact stereographic incidence; compact orthographic projection.
+\begin{tikzpicture}[scale=1.6,>=Latex,font=\small,x={(-.707cm,-.408cm)},y={(.707cm,-.408cm)},z={(0cm,.816cm)}]
+\coordinate (O) at (0,0,0);\coordinate(N) at (0,0,1);
+\coordinate(P) at (-.9,1.786057,0);\coordinate(Q) at (-.36,.714423,.6);
+\draw[gray] (-1.45,-1.45,0)--(1.65,-1.45,0)--(1.65,1.65,0)--(-1.45,1.65,0)--cycle;
+\draw[->] (0,0,-1.15)--(0,0,1.5) node[above]{$\zeta$};
+\draw[->] (O)--(1.9,0,0) node[below left]{$x,\xi$};
+\draw[->] (O)--(0,1.9,0) node[below right]{$y,\eta$};
+\draw[dashed] plot[domain=180:360,samples=61] ({cos(\x)},{sin(\x)},0);
+\draw[thick] plot[domain=0:180,samples=61] ({cos(\x)},{sin(\x)},0);
+
+% The projected unit-sphere outline is a circle in the image plane.
+\draw[thick,x={(1cm,0cm)},y={(0cm,1cm)}] (0,0) circle(1);
+\draw[thick] (N)--(P);\draw[dashed] (O)--(Q);
+\draw[thin] (O)--(-.45,.893,0);
+\draw[->] plot[domain=0:116.74,samples=30] ({.3*cos(\x)},{.3*sin(\x)},0);
+\node at(.08,.38,-.10){$t$};
+\draw[->] plot[domain=0:36.87,samples=25] ({-.45*.5*cos(\x)},{.893*.5*cos(\x)},{.5*sin(\x)});
+\node at(-.25,.53,.20){$u$};
+\fill (O) circle(.7pt) node[below left]{$0$};
+\fill (N) circle(.7pt) node[above left]{$N$};
+\fill (P) circle(.8pt) node[below right]{$z(x,y)$};
+\fill (Q) circle(.8pt) node[right=3pt]{$Z(\xi,\eta,\zeta)$};
+\end{tikzpicture}

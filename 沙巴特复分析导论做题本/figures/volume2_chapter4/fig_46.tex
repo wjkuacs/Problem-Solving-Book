@@ -1,0 +1,16 @@
+% Modulus-space diagram: unit cube minus |z1|,|z2|<=1/2, |z3|>=1/2.
+\begin{tikzpicture}[scale=2,font=\small,>=Latex,x={(.85cm,.38cm)},y={(-.85cm,.38cm)},z={(0cm,.95cm)}]
+\coordinate(O)at(0,0,0);
+\fill[gray!12](0,0,.5)--(.5,0,.5)--(.5,.5,.5)--(0,.5,.5)--cycle;
+\fill[gray!23](.5,0,.5)--(.5,.5,.5)--(.5,.5,1)--(.5,0,1)--cycle;
+\fill[gray!32](0,.5,.5)--(.5,.5,.5)--(.5,.5,1)--(0,.5,1)--cycle;
+\draw[thick](0,0,0)--(1,0,0)--(1,1,0)--(0,1,0)--cycle;
+\draw[thick](1,0,0)--(1,0,1)--(1,1,1)--(0,1,1)--(0,1,0);
+\draw[thick](0,0,0)--(0,0,.5)--(.5,0,.5)--(.5,0,1)--(1,0,1);
+\draw[thick](0,0,.5)--(0,.5,.5)--(0,.5,1)--(0,1,1);
+\draw[thick](.5,0,.5)--(.5,.5,.5)--(0,.5,.5);
+\draw[thick](.5,0,1)--(.5,.5,1)--(0,.5,1);\draw[thick](.5,.5,.5)--(.5,.5,1);
+\draw[dashed](0,0,0)--(0,0,1)--(.5,0,1);\draw[dashed](0,0,1)--(0,.5,1);
+\draw[->](O)--(1.45,0,0)node[right]{$|z_1|$};\draw[->](O)--(0,1.45,0)node[left]{$|z_2|$};\draw[->](O)--(0,0,1.45)node[above]{$|z_3|$};
+\node[below]at(1,0,0){$1$};\node[below]at(0,1,0){$1$};\node[right]at(0,0,.5){$\frac12$};
+\end{tikzpicture}

@@ -1,0 +1,11 @@
+% The question refers only to the original ideal triangle T_0.
+% All three geodesics meet the unit circle orthogonally.
+\begin{tikzpicture}[scale=1.8,font=\small]
+\coordinate(A)at({-sqrt(3)/2},-.5);\coordinate(B)at({sqrt(3)/2},-.5);\coordinate(C)at(0,1);
+\fill[gray!18] (A) arc[start angle=-60,end angle=0,radius={sqrt(3)}] arc[start angle=180,end angle=240,radius={sqrt(3)}] arc[start angle=60,end angle=120,radius={sqrt(3)}]--cycle;
+\draw[thick](0,0)circle(1);
+\draw[thick](A)arc[start angle=-60,end angle=0,radius={sqrt(3)}];
+\draw[thick](C)arc[start angle=180,end angle=240,radius={sqrt(3)}];
+\draw[thick](B)arc[start angle=60,end angle=120,radius={sqrt(3)}];
+\node[below left]at(A){$A$};\node[below right]at(B){$B$};\node[above]at(C){$C$};\node at(0,.13){$T_0$};\node at(.85,.65){$U$};
+\end{tikzpicture}

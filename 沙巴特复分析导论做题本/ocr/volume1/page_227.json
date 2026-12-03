@@ -1,0 +1,343 @@
+{
+  "mode": "region",
+  "regions": 25,
+  "markdown": "积分 (1) 的渐近展开的主要项由公式\n\n$$\n\\int_ {\\gamma} \\varphi (z) e ^ {i \\lambda f (z)} d z \\approx \\varphi (z _ {0}) e ^ {i \\theta} \\cdot e ^ {\\lambda f (z _ {0})} \\sqrt {\\frac {2 \\pi}{\\lambda | f ^ {\\prime \\prime} (z _ {0}) |}} \\tag{6}\n$$\n\n给出，其中 \\(e^{i\\theta}\\) 是具鞍点的最速降方向.\n\n## 例. \\(n\\) 阶的贝塞尔函数由积分\n\n$$\nJ _ {z} (\\lambda) = \\frac {1}{2 \\pi i} \\int_ {| z | = 1} e ^ {\\frac {\\lambda}{2} (z - \\frac {1}{z})} \\frac {d z}{z ^ {n + 1}} \\tag{7}\n$$\n\n定义. 在这里, \\(f(z) = \\frac{1}{2}\\left(z - \\frac{1}{z}\\right)\\) 而临界点为 \\(\\pm i\\); Re \\(f\\) 的水平线在这些点相同 (等于 0), 因此应该两者都算. 线 Re \\(f = 0\\) 的临界水平线由圆 \\(\\{|z| = 1\\}\\) 和虚轴构成, 而最速降方向在点 \\(z = i\\) 为 \\(\\theta = -\\frac{\\pi}{4}\\), 在点 \\(-i\\) 为 \\(\\theta = \\frac{\\pi}{4}\\) (图 86). 根据公式 (6) 我们得到\n\n图86\n\n$$\n\\begin{array}{l} J _ {n} (\\lambda) \\approx \\frac {1}{2 \\pi i} \\left(\\frac {e ^ {- \\frac {i \\pi}{4}}}{e ^ {\\frac {n \\pi i}{2}}} e ^ {\\lambda i} \\sqrt {\\frac {2 \\pi}{\\lambda}} - \\frac {e ^ {\\frac {i \\pi}{4}}}{e ^ {- \\frac {n \\pi i}{2}}} e ^ {- \\lambda i} \\sqrt {\\frac {2 \\pi}{\\lambda}}\\right) \\\\ = \\sqrt {\\frac {2}{\\pi \\lambda}} \\cos \\left(\\lambda - n \\frac {\\pi}{2} - \\frac {\\pi}{4}\\right) \\end{array} \\tag{8}\n$$\n\n(在 \\(n = 0\\) 时可与第51小节的公式(11)相比较).\n\n## 习题\n\n1. (阿达马的三圆盘定理). 证明, 如果 \\(f\\) 在 \\(\\{r_1 \\leqslant |z| \\leqslant r_2\\}\\) 全纯, 且 \\(M_f(r) = \\max_{|z|=r} |f(z)|\\), 则 \\(\\ln M_f(r)\\) 是 \\(\\rho = \\ln r\\) 的凸函数, 即对于任意 \\(r \\in (r_1, r_2)\\) 成立\n\n$$\n\\ln M _ {f} (r) \\leqslant \\frac {\\rho - \\rho_ {1}}{\\rho_ {2} - \\rho_ {1}} \\ln M _ {f} (r _ {2}) + \\frac {\\rho_ {2} - \\rho}{\\rho_ {2} - \\rho_ {1}} \\ln M _ {f} (r _ {1}),\n$$\n\n其中 \\(\\rho_{i}=\\ln r_{i}, i=1,2\\). [提示：选取 \\(\\alpha\\) 使得 \\(r_{1}^{\\alpha}M_{f}(r_{1})=r_{2}^{\\alpha}M_{f}(r_{2})\\)，并对具单值模的多值函数 \\(z^{\\alpha}f(z)\\) 应用最大模原理.]\n\n2. 设 \\(f\\) 为整函数，\\(\\alpha \\in (0,1)\\) 固定的数。证明，\\(\\lim_{r \\to \\infty} \\frac{M_f(\\alpha r)}{M_f(r)}\\) 当 \\(f\\) 为超越函数时等于 0，而当 \\(f\\) 为 \\(n\\) 次多项式时等于 \\(\\alpha^n\\)。\n\n3. 设 \\(\\tau\\) 和 \\(\\tau'\\) 为不同时在通过点 \\(z = 0\\) 的一条直线上的两个点。证明级数 \\(\\frac{1}{z^2} + \\sum_{t \\in T \\setminus \\{0\\}} \\left\\{ \\frac{1}{(z - t)^2} - \\frac{1}{t^2} \\right\\}\\) 在第 45 小节的意义下在整个平面上收敛于亚纯函数，其中 \\(T = \\{t = m\\tau + n\\tau': m, n\\) 为整数\\}（它是椭圆函数，称为魏尔斯特拉斯 \\(\\gamma\\)-函数）。\n\n4. 证明无穷乘积 \\(\\prod_{n=1}^{\\infty}(1+z^{2n})\\) 在 \\(|z|<1\\) 时收敛于 \\((1-z)^{-1}\\).\n\n5. 找出在圆盘 \\(\\{|z|<1\\}\\) 全纯并以点 \\(1-\\frac{1}{n}, n=1,2,\\cdots\\) 且只以它们为零点的全纯函数.\n\n6. 设 \\(\\lambda \\neq 0\\) 为复数，且 \\(p(z) \\neq 0\\) 为多项式。证明整函数 \\(e^{\\lambda z} - p(z)\\) 有无穷多个零点。[提示：设若相反，\\(e^{\\lambda z} - p(z) \\equiv e^{az + b}Q(z)\\)，其中 \\(Q\\) 为多项式；那么当 \\(a = \\lambda\\) 此恒等式不可能成立。]\n\n7. 证明方程 \\(\\sin z = z\\) 具有无穷多个根.\n\n## 8. 利用 48 小节的阿达马定理解第四章的习题 21.",
+  "region_results": [
+    {
+      "bbox": [
+        114,
+        50,
+        150,
+        62
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 7766,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        421,
+        49,
+        623,
+        65
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 8000,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        100,
+        93,
+        478,
+        110
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 9108,
+      "chars": 19
+    },
+    {
+      "bbox": [
+        290,
+        115,
+        755,
+        156
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 10172,
+      "chars": 194
+    },
+    {
+      "bbox": [
+        912,
+        127,
+        941,
+        144
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 6360,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        100,
+        160,
+        497,
+        177
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 5515,
+      "chars": 33
+    },
+    {
+      "bbox": [
+        147,
+        189,
+        462,
+        207
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 7844,
+      "chars": 22
+    },
+    {
+      "bbox": [
+        360,
+        206,
+        684,
+        242
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 8390,
+      "chars": 129
+    },
+    {
+      "bbox": [
+        912,
+        214,
+        942,
+        231
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 9859,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        332,
+        250,
+        946,
+        356
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 11109,
+      "chars": 272
+    },
+    {
+      "bbox": [
+        179,
+        425,
+        232,
+        441
+      ],
+      "label": "figure_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 7984,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        396,
+        355,
+        875,
+        438
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 8015,
+      "chars": 404
+    },
+    {
+      "bbox": [
+        914,
+        414,
+        943,
+        431
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 6594,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        334,
+        442,
+        828,
+        461
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 8139,
+      "chars": 33
+    },
+    {
+      "bbox": [
+        106,
+        493,
+        183,
+        517
+      ],
+      "label": "paragraph_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 3827,
+      "chars": 5
+    },
+    {
+      "bbox": [
+        105,
+        535,
+        943,
+        574
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 5155,
+      "chars": 182
+    },
+    {
+      "bbox": [
+        292,
+        584,
+        755,
+        616
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 3530,
+      "chars": 172
+    },
+    {
+      "bbox": [
+        104,
+        625,
+        947,
+        663
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 7188,
+      "chars": 153
+    },
+    {
+      "bbox": [
+        105,
+        664,
+        947,
+        704
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 6891,
+      "chars": 155
+    },
+    {
+      "bbox": [
+        106,
+        705,
+        947,
+        765
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 7859,
+      "chars": 266
+    },
+    {
+      "bbox": [
+        144,
+        767,
+        712,
+        785
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 7327,
+      "chars": 77
+    },
+    {
+      "bbox": [
+        145,
+        786,
+        923,
+        804
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 15546,
+      "chars": 75
+    },
+    {
+      "bbox": [
+        106,
+        806,
+        948,
+        845
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 16297,
+      "chars": 191
+    },
+    {
+      "bbox": [
+        145,
+        848,
+        496,
+        863
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 9780,
+      "chars": 31
+    },
+    {
+      "bbox": [
+        145,
+        867,
+        587,
+        884
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 8718,
+      "chars": 31
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2633,
+    "completion_tokens": 1401,
+    "total_tokens": 4034
+  },
+  "layout_ms": 3920,
+  "concurrency": 2,
+  "source_sha256": "ad7cddc0e4163dd6a2661e672b742730c4942a71f9c875677ad90bf628f9ec38",
+  "pdf_page": 227,
+  "volume": 1,
+  "elapsed_seconds": 107.8
+}

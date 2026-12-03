@@ -1,0 +1,8 @@
+\begin{tikzpicture}[>=stealth,scale=.85,decoration={coil,aspect=.5,segment length=3pt,amplitude=2pt}]
+\foreach \x in {0,1.5,3}{\draw[thick](\x,-1)--(\x,1.1);}
+\draw[very thick](-1.5,-.25)--(-1.5,.25) (4.5,-.25)--(4.5,.25);
+\coordinate(A)at(0,.65);\coordinate(B)at(1.5,-.25);\coordinate(C)at(3,.4);
+\draw[decorate](-1.5,0)--(A);\draw[decorate](A)--(B);\draw[decorate](B)--(C);\draw[decorate](C)--(4.5,0);
+\foreach \P in {A,B,C}{\fill(\P)circle(3pt)node[above left]{$m$};}
+\foreach \x in {-1.5,0,1.5,3}{\draw[<->](\x,-1.3)--node[below]{$l$}(\x+1.5,-1.3);}
+\end{tikzpicture}

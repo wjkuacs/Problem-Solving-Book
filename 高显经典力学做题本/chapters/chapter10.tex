@@ -1,0 +1,99 @@
+\chapter{小振动}
+\section{正文例题}
+% Source PDF pages: [175, 176, 177]
+\begin{problem}{例题 10-1}{ex-10-1}
+如图所示，两个全同的单摆由无质量弹簧连接，摆杆长为 $l$、摆球质量为 $m$，单摆顶端相距 $d$，弹簧自然长度也为 $d$，劲度系数为 $k$。忽略摆杆质量及摩擦，系统在竖直平面内运动。求系统在稳定平衡位形附近小振动的特征频率、简正模式和通解，并解释简正模式的物理意义。
+\begin{center}\input{figures/chapter10/fig_ex_10_1.tex}\end{center}
+\end{problem}
+
+% Source PDF pages: [177, 178]
+\begin{problem}{例题 10-2}{ex-10-2}
+考虑由无质量摆杆 $l_1,l_2$ 和摆球 $m_1,m_2$ 构成的平面双摆。取最低点平衡位形附近的两个摆角扰动为广义坐标。求特征频率、简正模式和小振动的通解，并讨论 $m_1=m_2=m$、$l_1=l_2=l$ 的特殊情况。
+\end{problem}
+
+% Source PDF pages: [181, 182]
+\begin{problem}{例题 10-3}{ex-10-3}
+考虑例题 10-1 中由弹簧连接的两个全同单摆。每个摆球质量为 $m$、摆杆长为 $l$，弹簧劲度系数为 $k$，自然长度等于两个悬点间距 $d$。取两个摆角扰动为 $\varphi_1,\varphi_2$。求归一化特征矢量、模态矩阵及简正坐标，并解释简正坐标的物理意义。
+\end{problem}
+
+% Source PDF pages: [182, 183]
+\begin{problem}{例题 10-4}{ex-10-4}
+如图所示，三个粒子由弹簧连接，中间粒子质量为 $M$，两端粒子质量为 $m$。弹簧劲度系数为 $k$，自由长度为 $l$。考虑系统沿连线方向在稳定平衡位形附近的小振动。求特征频率、归一化特征矢量和简正坐标，并说明各简正模式的物理意义。
+\begin{center}\input{figures/chapter10/fig_ex_10_4.tex}\end{center}
+\end{problem}
+
+% Source PDF pages: [191]
+\begin{problem}{例题 10-5}{ex-10-5}
+考虑变频谐振子
+\[\ddot q+\omega_0^2\bigl(1+h\cos(\gamma t)\bigr)q=0,\qquad0<h\ll1,\]
+其中 $\omega_0,h,\gamma$ 为常数。用逐阶近似的微扰方法，保留到 $h$ 的线性阶，定性分析参数共振发生的条件。
+\end{problem}
+
+\section{课后习题}
+% Source PDF pages: [193]
+\begin{problem}{习题 10-1}{hw-10-1}
+已知 $n$ 个函数 $\{u_1(t),\ldots,u_n(t)\}$ 线性无关的充分条件是其朗斯基行列式非零，定义为
+\[\mathcal W(u_1,\ldots,u_n)=\det\begin{pmatrix}u_1&u_2&\cdots&u_n\\u_1'&u_2'&\cdots&u_n'\\\vdots&\vdots&\ddots&\vdots\\u_1^{(n-1)}&u_2^{(n-1)}&\cdots&u_n^{(n-1)}\end{pmatrix},\]
+其中 $u^{(i)}$ 代表对 $t$ 的 $i$ 阶导数。（1）证明 $e^{-i\omega t}$ 和其复共轭 $e^{+i\omega t}$ 是线性无关的，即 $\mathcal W(e^{-i\omega t},e^{+i\omega t})\ne0$；（2）证明任意复函数 $u(t)$ 及其复共轭的朗斯基行列式 $\mathcal W(u,u^*)$ 只有虚部，并讨论其非零的条件。
+\end{problem}
+
+% Source PDF pages: [193]
+\begin{problem}{习题 10-2}{hw-10-2}
+某单自由度系统广义坐标为 $q$，拉格朗日量为 $L=\frac12G(t)\dot q^2-\frac12W(t)q^2$，其中 $G(t),W(t)$ 都是时间的函数。（1）若 $q_1(t),q_2(t)$ 为系统运动方程任意两个线性无关的特解，证明其朗斯基行列式 $\mathcal W(t)=\mathcal W(q_1,q_2)$ 满足 $\dot{\mathcal W}+f(t)\mathcal W=0$ 形式的微分方程，并给出 $f(t)$ 的表达式；（2）根据（1）分析当 $G(t),W(t)$ 满足什么条件时，$\mathcal W$ 为常数。
+\end{problem}
+
+% Source PDF pages: [193]
+\begin{problem}{习题 10-3}{hw-10-3}
+设实方阵 $Q$ 是时间的函数，且 $Q(t)\equiv Au(t)+A^*u^*(t)$，其中 $u(t)$ 是任一复函数，$A$ 为常复方阵。已知矩阵对易子定义为 $[A,B]\equiv AB-BA$。证明
+\[[Q,\dot Q]=\mathcal W(u,u^*)[A,A^*],\]
+其中 $\mathcal W(u,u^*)$ 是 $u,u^*$ 的朗斯基行列式。
+\end{problem}
+
+% Source PDF pages: [193, 169]
+\begin{problem}{习题 10-4}{hw-10-4}
+求习题 9-5 中系统做小振动的特征频率与简正模式，并分析简正模式的物理意义。系统由顶端固定的两个无质量细杆依次连接两粒子组成，杆长为 $l_1,l_2$，粒子质量为 $m_1,m_2$，正电荷为 $e_1,e_2$；系统在竖直平面内受重力及水平匀强电场作用。
+\end{problem}
+
+% Source PDF pages: [193, 169]
+\begin{problem}{习题 10-5}{hw-10-5}
+求习题 9-6 中系统做小振动的特征频率与简正模式，并分析简正模式的物理意义。该系统为质量 $m$ 的粒子在二维平面势场
+\[V(r,\phi)=-\frac{\mu^2}{2}r^2+\frac{\lambda^2}{4}r^4-a^2\cos\phi,\qquad a,\mu,\lambda>0\]
+中的运动。
+\end{problem}
+
+% Source PDF pages: [193, 169]
+\begin{problem}{习题 10-6}{hw-10-6}
+求习题 9-7 中系统做小振动的特征频率与简正模式，并分析简正模式的物理意义。该系统为竖直平面内固定的光滑半圆环（半径 $R$）上质点 $m_1$ 与另一质点 $m_2$ 通过无质量、不可弯曲的弹簧连接；弹簧与圆环共面，劲度系数为 $k$、自然长度为 $l$。
+\end{problem}
+
+% Source PDF pages: [193]
+\begin{problem}{习题 10-7}{hw-10-7}
+如图所示，半径为 $R$、质量为 $M$ 的匀质圆环，其上某点固定悬挂于某处，圆环可在其盘面的竖直平面内摆动，设绕固定点的转动惯量为 $I$。一质量为 $m$ 的粒子在圆环上运动。忽略所有摩擦。（1）求系统相对平衡位形扰动的二次拉格朗日量；（2）求系统做小振动的特征频率与简正模式，并分析简正模式的物理意义；（3）求小振动的通解。
+\begin{center}\input{figures/chapter10/fig_hw_10_7.tex}\end{center}
+\end{problem}
+
+% Source PDF pages: [193, 194]
+\begin{problem}{习题 10-8}{hw-10-8}
+如图所示，一质量为 $M$ 的滑块可沿某水平硬杆滑动，滑块上悬挂一摆长为 $l$、质量为 $m$ 的单摆。系统在竖直平面内运动，忽略摩擦和摆杆的质量。（1）求体系相对平衡位形的扰动的二次拉格朗日量；（2）求系统做小振动的特征频率与简正模式，并分析简正模式的物理意义；（3）求小振动的通解。
+\begin{center}\input{figures/chapter10/fig_hw_10_8.tex}\end{center}
+\end{problem}
+
+% Source PDF pages: [194]
+\begin{problem}{习题 10-9}{hw-10-9}
+如图所示，三个质量同为 $m$ 的小球由弹簧连接，小球穿在平行硬杆上。弹簧两端固定，连线与硬杆垂直。硬杆之间、硬杆到两端的距离都为 $l$。设弹簧自由长度也为 $l$，劲度系数为 $k$。不考虑重力和摩擦。（1）求体系相对平衡位形的扰动的二次拉格朗日量；（2）求系统做小振动的特征频率与简正模式，并分析简正模式的物理意义；（3）求小振动的通解。
+\begin{center}\input{figures/chapter10/fig_hw_10_9.tex}\end{center}
+\end{problem}
+
+% Source PDF pages: [194]
+\begin{problem}{习题 10-10}{hw-10-10}
+考虑摆杆长为 $l$、摆球质量为 $m$ 的单摆，摆球带正电荷 $e$。系统处于重力场中，且受水平方向均匀电场作用。（1）若电场强度 $E_0$ 固定不变，求系统在平衡位置附近小振动的运动方程和振动频率；（2）若电场强度在外界控制下随时间变化，$E=E_0(1+a\sin(\omega t))$，$|a|\ll1$ 为常数，分析此时系统的运动。
+\end{problem}
+
+% Source PDF pages: [194]
+\begin{problem}{习题 10-11}{hw-10-11}
+如图所示，质量为 $m$ 的小球用无质量软绳悬挂于 $O$ 点，绳长为 $4l$，两侧固定光滑屏障，边缘形状为摆线，参数方程为
+\[x=l(\theta-\sin\theta),\qquad y=l(1-\cos\theta),\]
+其中 $\theta=0$ 对应 $O$ 点。在任意瞬时，摆绳与屏障边缘相切（例如图中 $A$ 点）。（1）选择合适的广义坐标，写出系统的拉格朗日量；（2）求系统的振动频率，并证明其与摆动幅度无关。
+\begin{center}\input{figures/chapter10/fig_hw_10_11.tex}\end{center}
+\end{problem}
+

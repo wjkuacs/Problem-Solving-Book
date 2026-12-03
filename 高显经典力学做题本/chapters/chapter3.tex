@@ -1,0 +1,79 @@
+\chapter{相对论时空观}
+
+\section{正文例题}
+
+\begin{problem}{例题 3-1}{ex-3-1}
+求下列度规的逆，并验证 $g^{ik}g_{kj}=\delta^i{}_j$：
+\[ \text{（1）}\quad g_{ij}=\begin{pmatrix}1&0\\0&1\end{pmatrix};\qquad
+\text{（2）}\quad g_{ij}=\begin{pmatrix}R^2&0\\0&R^2\sin^2\theta\end{pmatrix}. \]
+第二种度规对应半径为 $R$ 的二维球面。
+
+\end{problem}
+
+\begin{problem}{例题 3-2}{ex-3-2}
+考虑二维闵氏时空，度规为
+\[g_{\mu\nu}=\begin{pmatrix}-1&0\\0&1\end{pmatrix}.\]
+给定逆变矢量 $A^\mu=\begin{pmatrix}a\\b\end{pmatrix}$ 和 $B^\mu=\begin{pmatrix}c\\d\end{pmatrix}$，求相应协变分量 $A_\mu$、$B_\mu$ 和两矢量内积。
+
+\end{problem}
+
+\section{课后习题}
+
+\begin{problem}{习题 3-1}{hw-3-1}
+考虑二维欧氏空间，取一般坐标 $\{u,v\}$，与直角坐标关系为 $x=x(u,v)$、$y=y(u,v)$。求二维欧氏空间度规在 $\{u,v\}$ 坐标下的形式。
+
+\end{problem}
+
+\begin{problem}{习题 3-2}{hw-3-2}
+考虑三维欧氏空间，已知球坐标与直角坐标的关系为 $x=r\sin\theta\cos\phi$、$y=r\sin\theta\sin\phi$、$z=r\cos\theta$。求三维欧氏空间度规在球坐标下的形式。
+
+\end{problem}
+
+\begin{problem}{习题 3-3}{hw-3-3}
+如图3.3所示，二维环面参数方程为
+\[\begin{aligned}
+x&=(R+r\cos\theta)\cos\phi,\\
+y&=(R+r\cos\theta)\sin\phi,\\
+z&=r\sin\theta,
+\end{aligned}\]
+其中 $R$ 和 $r$ 是常数，$\{\theta,\phi\}$ 为环面的坐标，取值为 $0$ 到 $2\pi$。求二维环面的度规。
+
+\begin{center}\input{figures/chapter3/fig_3_3.tex}\par{\small 图3.3}\end{center}
+
+\end{problem}
+
+\begin{problem}{习题 3-4}{hw-3-4}
+某二维空间度规为 $g_{ab}$，考虑协变矢量 $V_a$、逆变矢量 $A^a$ 和二阶张量 $T_{ab}$。默认爱因斯坦求和约定，判断下列表达式中哪些有意义、哪些无意义；对于有意义的表达式，写出其求和的具体展开式（例如 $V_aA^a=V_1A^1+V_2A^2$）：
+\[\begin{gathered}
+\text{（1）}\ V_aT_{ab};\quad
+\text{（2）}\ g^{ab}V_a;\quad
+\text{（3）}\ g^{aa};\\
+\text{（4）}\ A^aT_{ab};\quad
+\text{（5）}\ g^{ab}V_aT_{ab};\quad
+\text{（6）}\ g^{ab}V_bA^cT_{ac}.
+\end{gathered}\]
+
+\end{problem}
+
+\begin{problem}{习题 3-5}{hw-3-5}
+已知闵氏时空中的洛伦兹变换为线性坐标变换 $x^\mu\to\widetilde x^\mu=\Lambda^\mu{}_\nu x^\nu$，其中 $\Lambda^\mu{}_\nu$ 为常矩阵。（1）验证若在洛伦兹变换下度规形式不变，则 $\Lambda^\mu{}_\nu$ 满足 $\eta_{\mu\nu}\Lambda^\mu{}_\rho\Lambda^\nu{}_\sigma=\eta_{\rho\sigma}$；（2）考虑二维情形，度规为
+\[ \eta_{\mu\nu}=\begin{pmatrix}-1&0\\0&1\end{pmatrix},\]
+验证 $\Lambda^\mu{}_\nu=\begin{pmatrix}\cosh\beta&\sinh\beta\\\sinh\beta&\cosh\beta\end{pmatrix}$（$\beta$ 为常数）满足（1）的条件。
+
+\end{problem}
+
+\begin{problem}{习题 3-6}{hw-3-6}
+考虑四维时空，已知闵氏度规 $\eta_{\mu\nu}$ 及其逆 $\eta^{\mu\nu}$ 满足 $\eta^{\mu\rho}\eta_{\rho\nu}=\delta^\mu{}_\nu$，这里 $\delta^\mu{}_\nu$ 为单位矩阵。
+\par（1）求 $\delta_\mu{}^\nu$ 的矩阵形式；（2）求 $\eta^\mu{}_\nu$ 的矩阵形式；（3）默认爱因斯坦求和约定，求 $\eta^\mu{}_\mu$ 和 $\eta_{\mu\nu}\eta^{\mu\nu}$；（4）给定某矢量 $A_\mu$，求
+\[\frac{\partial A^\mu}{\partial A^\nu},\qquad
+\frac{\partial A^\mu}{\partial A_\nu},\qquad
+\frac{\partial A_\mu}{\partial A^\nu},\qquad
+\frac{\partial A_\mu}{\partial A_\nu},\]
+用度规或单位矩阵表示出来（约定 $\nu$ 为行指标、$\mu$ 为列指标）；（5）定义 $A^2\equiv A_\mu A^\mu$，求 $\frac{\partial A^2}{\partial A_\mu}$；（6）求变分 $\delta A$，用 $\delta A_\mu$ 表示。
+
+\end{problem}
+
+\begin{problem}{习题 3-7}{hw-3-7}
+考虑某二维空间，度规为 $g_{ab}=\begin{pmatrix}g&0\\0&h\end{pmatrix}$，给定某矢量 $V_a=\begin{pmatrix}u\\v\end{pmatrix}$ 和某二阶张量 $T_{ab}=\begin{pmatrix}a&b\\c&d\end{pmatrix}$。（1）求逆度规 $g^{ab}$；（2）求 $V^a$、$T^{ab}$、$T^a{}_b$ 和 $T_a{}^b$ 的矩阵形式；（3）利用上面的结果，写出 $T_{ab}V^aV^b$、$T^{ab}V_aV_b$、$T^a{}_bV_aV^b$ 和 $T_a{}^bV^aV_b$ 的具体矩阵表达式，并证明它们都相等。
+
+\end{problem}

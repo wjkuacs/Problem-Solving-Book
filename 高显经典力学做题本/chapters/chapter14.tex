@@ -1,0 +1,221 @@
+\chapter{泊松括号}
+\section{正文例题}
+% source: PDF p.272; original 14.1
+\begin{problem}{例题 14-1}{ex-14-1}
+\textbf{泊松括号的计算。}单自由度系统的相空间坐标记为 $\{q,p\}$。利用泊松括号的性质和基本泊松括号，计算
+\[
+[q^2,p^2],\qquad [q^2p,p^2q],\qquad [q^2+p^2,qp].
+\]
+\end{problem}
+
+% source: PDF p.275; original 14.2
+\begin{problem}{例题 14-2}{ex-14-2}
+\textbf{共形对称性与泊松括号。}考虑单自由度系统，其哈密顿量和另外两个运动常数为
+\[
+H=\frac{p^2}{2m}+\frac{\lambda}{q^2},\qquad
+D=-2tH+qp,\qquad
+K=-t^2H-tD+\frac12mq^2.
+\]
+计算 $H,D,K$ 之间的泊松括号，说明它们构成的代数与 $2\times2$ 无迹矩阵在矩阵对易子下构成的 $\mathfrak{sl}(2,\mathbb R)$ 代数的关系。
+\end{problem}
+
+% source: PDF p.275; original 14.3
+\begin{problem}{例题 14-3}{ex-14-3}
+\textbf{运动常数与泊松定理。}考虑两自由度系统，哈密顿量为
+\[
+H(q^1,q^2,p_1,p_2)=q^1q^2+p_1p_2.
+\]
+验证 $f=p_1^2+(q^2)^2$ 和 $g=p_2^2+(q^1)^2$ 是运动常数，求 $h=[f,g]$，并利用泊松定理研究由 $f,g,h$ 能否生成新的独立运动常数。讨论 $H,f,g,h$ 的独立性。
+\end{problem}
+
+% source: PDF p.281; original 14.4
+\begin{problem}{例题 14-4}{ex-14-4}
+\textbf{利用时间演化算符求解自由落体粒子的运动。}重力场中自由落体粒子的哈密顿量为
+\[
+H=\frac{p^2}{2m}+mgh,
+\]
+其中 $m$ 为粒子质量，$g$ 为重力加速度，$h(t)$ 为竖直高度，$p$ 为 $h$ 的共轭动量。已知 $h(t_0)=h_0$、$p(t_0)=p_0$。定义 $\widehat H_{\mathrm{cl}}f=[f,H]$，利用时间演化算符 $\exp[(t-t_0)\widehat H_{\mathrm{cl}}]$ 求粒子的运动。
+\end{problem}
+
+\section{课后习题}
+% source: PDF p.284; original 14.1
+\begin{problem}{习题 14-1}{hw-14-1}
+由辛矩阵的定义及性质，求下列各式（采用爱因斯坦求和约定）：
+\[
+\begin{gathered}
+\text{(1)}\ \omega^{\alpha\rho}\omega_{\rho\beta};\qquad
+\text{(2)}\ \omega_{\alpha\rho}\omega^{\rho\beta};\\
+\text{(3)}\ \delta_{\rho\sigma}\omega^{\alpha\rho}\omega^{\beta\sigma};\qquad
+\text{(4)}\ \delta^{\rho\sigma}\omega_{\alpha\rho}\omega_{\beta\sigma};\\
+\text{(5)}\ \delta_{\alpha\rho}\delta_{\beta\sigma}\omega^{\rho\sigma};\qquad
+\text{(6)}\ \delta^{\alpha\rho}\delta^{\beta\sigma}\omega_{\rho\sigma}.
+\end{gathered}
+\]
+这里 $\omega^{\alpha\beta}$ 的矩阵为 $\begin{pmatrix}0&I_s\\-I_s&0\end{pmatrix}$，$\omega_{\alpha\beta}$ 为其逆矩阵。
+\end{problem}
+
+% source: PDF p.284; original 14.2
+\begin{problem}{习题 14-2}{hw-14-2}
+如图14.3，在二维平面上，两矢量分别为 $X_\alpha=\{x_1,x_2\}$ 和 $Y_\alpha=\{y_1,y_2\}$。验证其所围成的平行四边形面积为
+\[
+A=x_1y_2-x_2y_1\equiv\omega^{\alpha\beta}X_\alpha Y_\beta,
+\]
+其中 $\omega^{\alpha\beta}$ 为 $2\times2$ 的辛矩阵。
+\begin{center}\input{figures/chapter14/fig_14_3.tex}\\{\small 图14.3}\end{center}
+\end{problem}
+
+% source: PDF p.284; original 14.3
+\begin{problem}{习题 14-3}{hw-14-3}
+已知 $f,g,h$ 为相空间中的函数，$a,b$ 为常数。由泊松括号的定义，证明其性质：
+\begin{enumerate}
+\item $[f,g]=-[g,f]$；
+\item $[af+bg,h]=a[f,h]+b[g,h]$，对于右边亦然；
+\item $[fg,h]=[f,h]g+f[g,h]$，对于右边亦然；
+\item 如果 $f,g$ 依赖于某独立于相空间坐标的参数 $\lambda$，则
+\[
+\frac{\partial[f,g]}{\partial\lambda}
+=\left[\frac{\partial f}{\partial\lambda},g\right]
++\left[f,\frac{\partial g}{\partial\lambda}\right].
+\]
+\end{enumerate}
+\end{problem}
+
+% source: PDF p.285; original 14.4
+\begin{problem}{习题 14-4}{hw-14-4}
+若 $f_i$（$i=1,2,\ldots,n$）为相空间中的函数，$F=F(f_i)$ 和 $G=G(f_i)$ 为复合函数。证明复合函数的泊松括号满足
+\[
+\begin{aligned}
+[F,G]&=\sum_{i=1}^n\frac{\partial F}{\partial f_i}[f_i,G]
+=\sum_{j=1}^n\frac{\partial G}{\partial f_j}[F,f_j]\\
+&=\sum_{i=1}^n\sum_{j=1}^n
+\frac{\partial F}{\partial f_i}\frac{\partial G}{\partial f_j}[f_i,f_j].
+\end{aligned}
+\]
+\end{problem}
+
+% source: PDF p.285; original 14.5
+\begin{problem}{习题 14-5}{hw-14-5}
+对相空间上任意函数 $F$，定义算符 $\widehat F$，使得作用于任意相空间函数 $f$，都有 $\widehat Ff\equiv[f,F]$。证明泊松括号的雅可比恒等式可以写成等价形式
+\[
+\widehat F\widehat G-\widehat G\widehat F=\widehat{[F,G]},
+\]
+其中 $F,G$ 为任意相空间函数，$[F,G]$ 为两者的泊松括号。（提示：将其作用于任意相空间函数 $f$。）\par
+{\small 本题按原书抄录，原式的符号请结合算符定义核对。}
+\end{problem}
+
+% source: PDF p.285; original 14.6
+\begin{problem}{习题 14-6}{hw-14-6}
+考虑任意同阶方阵 $A,B,C,\ldots$。
+\begin{enumerate}
+\item 证明矩阵对易子满足莱布尼茨规则，即 $[A,BC]=[A,B]C+B[A,C]$；
+\item 证明矩阵对易子满足雅可比恒等式，即
+\[
+[A,[B,C]]+[B,[C,A]]+[C,[A,B]]=0.
+\]
+\end{enumerate}
+\end{problem}
+
+% source: PDF p.285; original 14.7
+\begin{problem}{习题 14-7}{hw-14-7}
+利用泊松括号的性质和基本泊松括号：
+\begin{enumerate}
+\item 对于单自由度系统，计算 $\left[q^2+p^2,\frac{1}{q^2}+\frac{1}{p^2}\right]$；
+\item 对于双自由度系统，相空间坐标为 $\{q^1,q^2,p_1,p_2\}$，计算
+\[
+\left[q^1p_1^2+q^2p_2^2,q^1p_2+q^2p_1\right].
+\]
+\end{enumerate}
+\end{problem}
+
+% source: PDF p.285; original 14.8
+\begin{problem}{习题 14-8}{hw-14-8}
+某两自由度系统的哈密顿量为
+\[
+H(q^1,q^2,p_1,p_2)=q^1p_1-q^2p_2-a(q^1)^2+b(q^2)^2,
+\]
+其中 $a,b$ 是常数。
+\begin{enumerate}
+\item 利用泊松括号的性质和基本泊松括号，证明 $f_1=(p_1-aq^1)/q^2$、$f_2=q^1q^2$ 和 $f_3=q^1e^{-t}$ 是运动常数；
+\item 利用泊松定理，验证是否存在另外的独立运动常数；
+\item 若找到第四个独立运动常数 $f_4$，将哈密顿正则方程的通解用这四个运动常数表示出来。
+\end{enumerate}
+\end{problem}
+
+% source: PDF p.285; original 14.9
+\begin{problem}{习题 14-9}{hw-14-9}
+已知三维欧氏空间中角动量在直角坐标下的分量形式为
+\[
+J_1=x^2p_3-x^3p_2,\quad J_2=x^3p_1-x^1p_3,\quad J_3=x^1p_2-x^2p_1.
+\]
+利用泊松括号的性质和基本泊松括号具体验证：（1）$[J_1,J_2]=J_3$、$[J_2,J_3]=J_1$ 和 $[J_3,J_1]=J_2$；（2）$[J_i,J^2]=0$，其中 $J^2=J_1^2+J_2^2+J_3^2$。
+\end{problem}
+
+% source: PDF p.285; original 14.10
+\begin{problem}{习题 14-10}{hw-14-10}
+开普勒问题的哈密顿量为
+\[
+H=\frac{\vec p^{\,2}}{2m}-\frac{\alpha}{r},\qquad r=|\vec x|,
+\]
+角动量 $\vec J=\vec x\times\vec p$，LRL 矢量为
+\[
+\vec A=\vec p\times\vec J-\frac{\alpha m}{r}\vec x.
+\]
+证明：（1）$[A_i,H]=0$；（2）$[A_i,A_j]=-2mH\epsilon_{ijk}J_k$。
+\end{problem}
+
+% source: PDF p.285; original 14.11
+\begin{problem}{习题 14-11}{hw-14-11}
+已知一维谐振子的哈密顿量为 $H=p^2/(2m)+m\omega^2q^2/2$，假设初始条件 $q(0)=q_0$ 和 $p(0)=p_0$ 已知。利用时间演化算符
+\[
+f(t)=e^{t\widehat H_{\mathrm{cl}}}f(0),\qquad \widehat H_{\mathrm{cl}}f=[f,H],
+\]
+和三角函数的泰勒展开，求 $q(t)$ 和 $p(t)$ 的具体形式。
+\end{problem}
+
+% source: PDF p.285; original 14.12
+\begin{problem}{习题 14-12}{hw-14-12}
+已知质量为 $m$、带电荷 $e$ 的粒子在均匀磁场中的哈密顿量为
+\[
+H=\frac{1}{2m}\left(\vec p-\frac ec\vec A\right)^2,
+\]
+其中 $\vec p=\{p_x,p_y,p_z\}$ 为粒子的动量，$\vec A$ 为矢势，$c$ 为光速。
+\begin{enumerate}
+\item 证明矢势 $\vec A=\tfrac12\vec B\times\vec x$ 对应 $z$ 轴方向的均匀磁场 $\vec B=B\vec e_z$；
+\item 求粒子哈密顿量的具体形式；
+\item 利用时间演化算符 $f(t)=e^{t\widehat H_{\mathrm{cl}}}f(0)$，其中 $\widehat H_{\mathrm{cl}}f=[f,H]$，和三角函数的泰勒展开，求粒子空间坐标 $x(t),y(t),z(t)$ 的具体形式。
+\end{enumerate}
+\end{problem}
+
+% source: PDF p.285; original 14.13
+\begin{problem}{习题 14-13}{hw-14-13}
+力学量的演化方程可改写成
+\[
+\left[\frac{d}{dt}-\widehat H_{\mathrm{cl}}\right]f(t)=0,\qquad
+\widehat H_{\mathrm{cl}}f=[f,H].
+\]
+定义 $\widehat U_{\mathrm{cl}}(t,t_0)=\Theta(t-t_0)e^{(t-t_0)\widehat H_{\mathrm{cl}}}$，其中 $\Theta(t-t_0)$ 为 Heaviside 阶跃函数。证明
+\[
+\left[\frac{d}{dt}-\widehat H_{\mathrm{cl}}\right]\widehat U_{\mathrm{cl}}(t,t_0)=\delta(t-t_0),
+\]
+即 $\widehat U_{\mathrm{cl}}$ 是 $f$ 的方程的格林函数。
+\end{problem}
+
+% source: PDF p.285; original 14.14
+\begin{problem}{习题 14-14}{hw-14-14}
+考虑一维自由粒子，拉格朗日量为 $L=m\dot q^2/2$。引入新坐标 $\widetilde q$ 满足 $q=a\widetilde q^{\,2}/2$，其中 $a$ 是常数。
+\begin{enumerate}
+\item 求 $\dot q$ 与 $\dot{\widetilde q}$ 的关系；
+\item 求 $\widetilde q$ 的共轭动量 $\widetilde p$，用 $q,p$ 表示出来；
+\item 证明新坐标和新动量满足 $[\widetilde q,\widetilde p]=1$，即同样满足基本泊松括号。
+\end{enumerate}
+\end{problem}
+
+% source: PDF p.285; original 14.15
+\begin{problem}{习题 14-15}{hw-14-15}
+对于显含时间的力学量 $f(t)\equiv f(t,\xi(t))$，若定义
+\[
+\widehat H_{\mathrm{cl}}\,\bullet=[\bullet,H]+\frac{\partial\bullet}{\partial t},
+\]
+证明时间演化算符表达式 $f(t)=e^{(t-t_0)\widehat H_{\mathrm{cl}}}f(t_0)$ 的形式仍然成立。
+\end{problem}
+

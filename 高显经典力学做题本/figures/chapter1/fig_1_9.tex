@@ -1,0 +1,7 @@
+\begin{tikzpicture}[scale=.9,>=stealth,font=\small]
+\draw[thick] (0,0) circle(1.65);\coordinate(A) at (120:1.65);\coordinate(B) at (38:1.65);
+\draw[thick] (A).. controls (-.5,.45) and (.7,.45)..(B);
+\draw[dashed] (0,0)--(A);\draw[->] (0,0)--(1.9,0);
+\draw (0,0)--(.55,.69) node[midway,left]{$r$};\draw[->] (.55,0) arc(0:51:.55) node[midway,right]{$\phi$};
+\node[below left] at (0,0){$O$};\node[above left] at (A){$A$};\node[above right] at (B){$B$};\node[below] at (0,-1.65){$R$};
+\end{tikzpicture}

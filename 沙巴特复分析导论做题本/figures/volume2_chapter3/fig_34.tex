@@ -1,0 +1,43 @@
+% Hartogs diagram in (x_1,y_1,|z_2|); arg z_2 is suppressed.
+% Only the domain cuts I, II and S are retained; no continuation paths/points.
+% Geometry is an exact linear projection of the stated quarter-disc/radial cuts.
+\begin{tikzpicture}[x={(-1.3cm,-.52cm)},y={(1.3cm,-.52cm)},z={(0cm,1.55cm)},
+  line cap=round,line join=round,font=\small]
+  % The outer cylinder: |z_1|=1, 0<=|z_2|<=2.
+  \draw[densely dashed,gray] plot[domain=135:315,samples=65,variable=\t]
+    ({cos(\t)},{sin(\t)},0);
+  \draw[gray!80] plot[domain=315:495,samples=65,variable=\t]
+    ({cos(\t)},{sin(\t)},0);
+  \draw[gray!80] ({cos(135)},{sin(135)},0)--({cos(135)},{sin(135)},2);
+  \draw[gray!80] ({cos(315)},{sin(315)},0)--({cos(315)},{sin(315)},2);
+  \draw[densely dashed,gray] (0,0,0)--(0,0,2);
+  % Removed radial wall I: y_1=0, x_1>=0, 0<=|z_2|<=1.
+  \path[fill=white] (0,0,0)--(1,0,0)--(1,0,1)--(0,0,1)--cycle;
+  \path[pattern=vertical lines,pattern color=gray!70]
+    (0,0,0)--(1,0,0)--(1,0,1)--(0,0,1)--cycle;
+  \draw[thick] (0,0,0)--(1,0,0)--(1,0,1)--(0,0,1);
+  % Removed radial wall II: x_1=0, y_1>=0, 1<=|z_2|<2.
+  \path[fill=white] (0,0,1)--(0,1,1)--(0,1,2)--(0,0,2)--cycle;
+  \path[pattern=vertical lines,pattern color=gray!70]
+    (0,0,1)--(0,1,1)--(0,1,2)--(0,0,2)--cycle;
+  \draw[thick] (0,0,1)--(0,1,1)--(0,1,2)--(0,0,2);
+  % Removed quarter-disc S: x_1,y_1>=0, |z_1|<1, |z_2|=1.
+  \path[fill=white] (0,0,1)--(1,0,1)
+    --plot[domain=0:90,samples=40,variable=\t] ({cos(\t)},{sin(\t)},1)--cycle;
+  \path[pattern=north east lines,pattern color=gray!70] (0,0,1)--(1,0,1)
+    --plot[domain=0:90,samples=40,variable=\t] ({cos(\t)},{sin(\t)},1)--cycle;
+  \draw[thick] (0,0,1)--(1,0,1)
+    --plot[domain=0:90,samples=40,variable=\t] ({cos(\t)},{sin(\t)},1)--cycle;
+  \draw[gray!80] plot[domain=0:360,samples=100,variable=\t]
+    ({cos(\t)},{sin(\t)},2);
+  % Coordinate axes and the two true heights.
+  \draw[->] (1,0,0)--(1.3,0,0) node[below left] {$x_1$};
+  \draw[->] (0,0,0)--(0,1.3,0) node[below right] {$y_1$};
+  \draw[->] (0,0,2)--(0,0,2.48) node[above] {$|z_2|$};
+  \node[below left,inner sep=1pt] at (1,0,0) {$1$};
+  \node[left,fill=white,inner sep=1pt] at (0,0,1) {$1$};
+  \node[right,fill=white,inner sep=1pt] at (0,0,2) {$2$};
+  \node[fill=white,inner sep=1.5pt] at (.61,0,.41) {$\mathrm I$};
+  \node[fill=white,inner sep=1.5pt] at (0,.63,1.55) {$\mathrm {II}$};
+  \node[fill=white,inner sep=1.5pt] at (.43,.43,1) {$S$};
+\end{tikzpicture}

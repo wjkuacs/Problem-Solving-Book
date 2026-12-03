@@ -1,0 +1,213 @@
+\chapter{辅助变量}
+
+\section{正文例题}
+
+% 原书 PDF 第 117 页；用拉格朗日乘子法求解单摆
+
+\begin{problem}{例题 6-1}{ex-6-1}
+
+\textbf{用拉格朗日乘子法求解单摆}\par
+
+如图所示，质量为 $m$ 的单摆在竖直平面内摆动，无质量摆杆长为 $l$。取直角坐标 $x,y$，$y$ 轴竖直向上，杆的约束为 $x^2+y^2-l^2=0$。用拉格朗日乘子法写出扩展作用量，求 $x,y$ 及乘子的运动方程。
+
+\begin{center}\input{figures/chapter6/fig_pendulum.tex}\end{center}
+
+\end{problem}
+
+% 原书 PDF 第 118 页；用拉格朗日乘子法求解二维球面上自由粒子
+
+\begin{problem}{例题 6-2}{ex-6-2}
+
+\textbf{用拉格朗日乘子法求解二维球面上自由粒子}\par
+
+质量为 $m$ 的自由粒子约束在半径为 $R$ 的光滑球面上运动。取三维直角坐标，约束为 $x^2+y^2+z^2-R^2=0$。用拉格朗日乘子法写出作用量并求运动方程，分析速度、运动轨迹与自由度。
+
+\end{problem}
+
+% 原书 PDF 第 119 页；拉格朗日乘子法求解一维无滑滚动的圆盘
+
+\begin{problem}{例题 6-3}{ex-6-3}
+
+\textbf{拉格朗日乘子法求解一维无滑滚动的圆盘}\par
+
+如图所示，质量均匀分布、质量为 $m$、半径为 $R$ 的圆盘在倾角为 $\alpha$ 的固定斜面上无滑动滚动。取滚动距离 $x$ 与圆盘转角 $\varphi$ 为广义坐标。已知绕垂直盘面的中心轴的转动惯量为 $\frac12mR^2$，用拉格朗日乘子法求运动方程。
+
+\begin{center}\input{figures/chapter6/fig_rolling_disk.tex}\end{center}
+
+\end{problem}
+
+% 原书 PDF 第 120 页；拉格朗日乘子法求解水平面上纯滚动的轮子
+
+\begin{problem}{例题 6-4}{ex-6-4}
+
+\textbf{拉格朗日乘子法求解水平面上纯滚动的轮子}\par
+
+如图所示，质量为 $m$、半径为 $R$ 的圆盘保持竖直，在水平面上无滑动滚动。取圆心平面坐标 $x,y$、盘面方向角 $\theta$ 与滚动角 $\varphi$；绕平行盘面的中心轴的转动惯量为 $\frac14mR^2$，绕垂直盘面的中心轴的转动惯量为 $\frac12mR^2$。约束为 $\dot x-R\dot\varphi\cos\theta=0$、$\dot y-R\dot\varphi\sin\theta=0$。用拉格朗日乘子法求运动方程并分析运动。
+
+\begin{center}\input{figures/chapter6/fig_wheel.tex}\end{center}
+
+\end{problem}
+
+% 原书 PDF 第 121 页；包围最大面积的定长封闭曲线为圆周
+
+\begin{problem}{例题 6-5}{ex-6-5}
+
+\textbf{包围最大面积的定长封闭曲线为圆周}\par
+
+平面上的封闭曲线参数化为 $x=x(s)$、$y=y(s)$，长度固定为 $C$，所围面积为 $A=\frac12\oint(x\,\mathrm dy-y\,\mathrm dx)$。用拉格朗日乘子法求面积取极值时的曲线形状，证明其为圆周。
+
+\end{problem}
+
+% 原书 PDF 第 122 页；最大熵概率分布
+
+\begin{problem}{例题 6-6}{ex-6-6}
+
+\textbf{最大熵概率分布}\par
+
+设系统处于能量 $E$ 的概率密度为 $\rho(E)$，熵泛函写作 $S[\rho]=\int\mathrm dE\,\rho\ln\rho$。约束为 $\int\mathrm dE\,\rho E=\overline E$（常数）与 $\int\mathrm dE\,\rho=1$。用拉格朗日乘子法求使上述泛函取极值的概率分布。
+
+\end{problem}
+
+% 原书 PDF 第 123 页；辅助变量与有效拉格朗日量
+
+\begin{problem}{例题 6-7}{ex-6-7}
+
+\textbf{辅助变量与有效拉格朗日量}\par
+
+考虑 $L(q,\dot q;\chi)=\frac12m\dot q^2-\frac12kq^2+a\dot q\chi+b\chi^2$，其中 $m,k,a,b$ 为常数，$q$ 为动力学变量，$\chi$ 为辅助变量。求二者的运动方程；在 $b\ne0$ 时消去 $\chi$，得到 $q$ 的有效运动方程与有效拉格朗日量，并说明辅助变量的影响。
+
+\end{problem}
+
+% 原书 PDF 第 124 页；宇宙的膨胀与时间重参数化对称性
+
+\begin{problem}{例题 6-8}{ex-6-8}
+
+\textbf{宇宙的膨胀与时间重参数化对称性}\par
+
+空间均匀、各向同性宇宙的时空度规为 $\mathrm ds^2=-n^2(t)\mathrm dt^2+a^2(t)\mathrm d\vec x^{\,2}$，尺度因子为 $a(t)$，时移函数为 $n(t)$。其作用量为 \[S[n,a,\phi]=\int\mathrm dt\left(-\frac{3a\dot a^2}{n}+\frac{a^3\dot\phi^2}{2n}-na^3V(\phi)\right).\] 求 $n,a,\phi$ 的运动方程与能量函数，分析时间重参数化对称性及运动方程的独立性。
+
+\end{problem}
+
+% 原书 PDF 第 126 页；一维谐振子拉格朗日量的等价形式
+
+\begin{problem}{例题 6-9}{ex-6-9}
+
+\textbf{一维谐振子拉格朗日量的等价形式}\par
+
+一维谐振子的拉格朗日量为 $L=\frac12m\dot q^2-\frac12kq^2$。引入辅助变量 $\chi$ 与拉格朗日乘子 $\lambda$，将广义速度线性化，写出等价拉格朗日量；再将 $\lambda$ 消去，得到只含动力学变量 $q$ 与辅助变量 $\chi$ 的等价形式。
+
+\end{problem}
+
+% 原书 PDF 第 126 页；高阶导数拉格朗日量的降阶
+
+\begin{problem}{例题 6-10}{ex-6-10}
+
+\textbf{高阶导数拉格朗日量的降阶}\par
+
+考虑 $L=\frac12\ddot q^{\,2}-V(q)$。引入拉格朗日乘子与新的变量，将其改写为仅含变量及一阶时间导数的等价拉格朗日量；进一步将其写为两个动力学变量的形式，并分析自由度与动能项的符号。
+
+\end{problem}
+
+\section{课后习题}
+
+% 原书 PDF 第 127 页；
+
+\begin{problem}{习题 6-1}{hw-6-1}
+
+
+
+质量为 $m$ 的粒子置于长、宽、高分别为 $a,b,c$ 的方盒子中，量子力学给出其能量为 $E=\frac{h^2}{8m}\left(\frac1{a^2}+\frac1{b^2}+\frac1{c^2}\right)$，$h$ 为普朗克常数。若盒子体积固定为 $V$，证明当 $a=b=c$ 时能量取极值。
+
+\end{problem}
+
+% 原书 PDF 第 127 页；
+
+\begin{problem}{习题 6-2}{hw-6-2}
+
+
+
+考虑习题 1-5 中不可伸长、质量均匀的柔软细绳：长为 $l$、质量为 $m$，两端悬挂在相同高度，水平距离为 $a<l$。绳长固定，是等周约束问题。（1）用拉格朗日乘子法求形状所满足的欧拉--拉格朗日方程；（2）求解形状，证明其为悬链线。
+
+\end{problem}
+
+% 原书 PDF 第 127 页；
+
+\begin{problem}{习题 6-3}{hw-6-3}
+
+
+
+质量为 $m$ 的粒子连接于无质量弹簧一端，另一端悬于固定点，系统在竖直平面内运动。弹簧松弛长度为 $l$、劲度系数为 $k$，取弹簧长度 $r$ 与竖直方向夹角 $\theta$ 为广义坐标。（1）写出作用量 $S[r,\theta]$，求运动常数；（2）在 $k\to\infty$ 且总能量保持不变的极限下，证明 $r$ 约束为常值，即该自由度被冻结；（3）说明系统在此极限下等价于杆长固定为 $l$ 的单摆，此时 $k$ 在原作用量中起到完整约束的拉格朗日乘子的作用。
+
+\end{problem}
+
+% 原书 PDF 第 127 页；
+
+\begin{problem}{习题 6-4}{hw-6-4}
+
+
+
+对 $S[q;\chi]=\int\mathrm dt\,L(t,q,\dot q;\chi)$，其中辅助变量 $\chi$ 的方程为 $\frac{\partial L}{\partial\chi}=0$，设可解得 $\chi=\chi(t,q,\dot q)$。证明有效作用量 \[S_{\mathrm{eff}}[q]=\int\mathrm dt\,L(t,q,\dot q;\chi(t,q,\dot q))\] 给出的运动方程，等价于将辅助变量的解代入原先 $q$ 的运动方程 \[\left.\frac{\partial L}{\partial q}\right|_{\chi=\chi(t,q,\dot q)}-\frac{\mathrm d}{\mathrm dt}\left(\left.\frac{\partial L}{\partial\dot q}\right|_{\chi=\chi(t,q,\dot q)}\right)=0.\]
+
+\end{problem}
+
+% 原书 PDF 第 127 页；
+
+\begin{problem}{习题 6-5}{hw-6-5}
+
+
+
+对于作用量 \[S[n,a,\phi]=\int\mathrm dt\left(-\frac{3a\dot a^2}{n}+\frac{a^3\dot\phi^2}{2n}-na^3V(\phi)\right),\] 证明在时间重参数化 $t\to\widetilde t$ 下，若 $n(t)\mathrm dt=\widetilde n(\widetilde t)\mathrm d\widetilde t$，同时 $\widetilde a(\widetilde t)=a(t)$、$\widetilde\phi(\widetilde t)=\phi(t)$，则作用量形式不变。
+
+\end{problem}
+
+% 原书 PDF 第 127 页；
+
+\begin{problem}{习题 6-6}{hw-6-6}
+
+
+
+质量为 $m$ 的粒子在水平面上运动，受约束 $\dot x-\alpha y=0$，$\alpha$ 为常数。（1）利用拉格朗日乘子法写出运动方程；（2）求运动方程的通解。
+
+\end{problem}
+
+% 原书 PDF 第 127 页；
+
+\begin{problem}{习题 6-7}{hw-6-7}
+
+
+
+考虑习题 2-7 中的冰刀运动：冰刀在水平冰面上运动，质心速度方向始终平行冰刀方向。质量为 $m$，绕质心的转动惯量为 $I$；取质心坐标 $x,y$ 与冰刀对 $x$ 轴的方向角 $\theta$。（1）利用拉格朗日乘子法求运动方程；（2）求通解。
+
+\end{problem}
+
+% 原书 PDF 第 127 页；
+
+\begin{problem}{习题 6-8}{hw-6-8}
+
+
+
+在拉格朗日乘子法中，运动方程 $\frac{\mathrm d}{\mathrm dt}\frac{\partial L}{\partial\dot q^a}-\frac{\partial L}{\partial q^a}=\lambda A_a$ 的右边可视为约束导致的广义力。如图所示，小球从半径为 $R$ 的固定光滑圆环上滑落，初速度为零。取平面极坐标 $r,\varphi$，圆环约束为 $r-R=0$。（1）用拉格朗日乘子法求运动方程；（2）求圆环对小球的约束力；（3）小球下落至何处时约束力消失？
+
+\begin{center}\input{figures/chapter6/fig_falling_ball.tex}\end{center}
+
+\end{problem}
+
+% 原书 PDF 第 128 页；
+
+\begin{problem}{习题 6-9}{hw-6-9}
+
+
+
+考虑习题 2-2 中的系统：长为 $l$ 的无质量、不可伸长软绳穿过光滑水平面上的小孔，将水平面上运动的 $m_2$ 与仅竖直悬垂运动的 $m_1$ 连接。在水平面上取极坐标，将软绳视为约束。（1）用拉格朗日乘子法求系统运动方程；（2）求绳的拉力。
+
+\end{problem}
+
+% 原书 PDF 第 128 页；
+
+\begin{problem}{习题 6-10}{hw-6-10}
+
+
+
+考虑习题 4-4 中长为 $l$、质量为 $m$ 的均匀硬杆：一端在光滑水平地面上，另一端靠光滑竖直墙，始终在竖直平面内运动，相对质心的转动惯量为 $I=\frac1{12}ml^2$。取直角坐标，将墙壁与地面视为约束。（1）用拉格朗日乘子法求运动方程；（2）求下滑过程中墙壁和地面对杆的支持力。
+
+\end{problem}

@@ -1,0 +1,389 @@
+\volumechapter{2}{3}{解析延拓}
+
+\booksection{正文例题}
+
+%% PDF pages: [165]
+
+\begin{problem}{3-例1}{正文例题}
+
+对于球面 $S=\{z\in\mathbb C^n:|z|=1\}$，取定义函数 $\varphi(z)=\sum_{\nu=1}^n z_\nu\bar z_\nu-1$。写出它在 $z_n\ne0$ 的点上的柯西—黎曼切向方程。
+
+\end{problem}
+
+%% PDF pages: [165]
+
+\begin{problem}{3-例2}{正文例题}
+
+对于抛物球面 $S=\{z\in\mathbb C^n:y_n=|z\prime|^2\}$，其中 $z\prime=(z_1,\ldots,z_{n-1})$，写出柯西—黎曼切向方程。特别在 $n=2$ 时，令 $z_1=z,z_2=t+i\tau$，将方程表示为对 $z,\bar z,t$ 的微分方程。
+
+\end{problem}
+
+%% PDF pages: [173, 174]
+
+\begin{problem}{3-例3}{正文例题}
+
+设 $D\subset\mathbb C^2$ 为图34所示的单连通区域：它由圆柱 $\{|z_1|<1,|z_2|<2\}$ 去掉\[I=\{0\le x_1<1,y_1=0,|z_2|\le1\},\quad II=\{0\le y_1<1,x_1=0,1\le|z_2|<2\}\]和扇形 $S=\{|z_1|<1,x_1\ge0,y_1\ge0,|z_2|=1\}$ 而得，其中 $z_1=x_1+iy_1$。说明 $D$ 中全纯函数通过 $S$ 的解析延拓会产生什么现象，并说明为什么 $D$ 在 $\mathbb C^2$ 中的单叶全纯扩张仍只能是它自身。
+
+\begin{center}\input{figures/volume2_chapter3/fig_34.tex}\par{\small 图 34}\end{center}
+
+\end{problem}
+
+%% PDF pages: [178]
+
+\begin{problem}{3-例4}{正文例题}
+
+证明，任意平面区域 $D\subset\mathbb C$ 都为全纯凸区域，并说明平面情形下全纯凸区域的特征。
+
+\end{problem}
+
+%% PDF pages: [178]
+
+\begin{problem}{3-例5}{正文例题}
+
+设 $D\subset\mathbb C^n$，$W_\nu\in\mathcal O(D)$（$\nu=1,\ldots,N$），且\[\Pi=\{z\in D:|W_\nu(z)|<1,\ \nu=1,\ldots,N\}\Subset D.\]证明 $\Pi$ 相对于函数族 $\mathcal O(D)$ 是全纯凸的。
+
+\end{problem}
+
+\booksection{正文习题}
+
+%% PDF pages: [154]
+
+\begin{problem}{3-练1}{正文习题}
+
+设 $n>1$，马丁内利—博赫纳形式定义为\[\omega_{\mathrm{MB}}(\zeta-z)=\frac{(n-1)!}{(2\pi i)^n}\sum_{\nu=1}^n(-1)^{\nu-1}\frac{\bar\zeta_\nu-\bar z_\nu}{|\zeta-z|^{2n}}\,d\bar\zeta[\nu]\wedge d\zeta.\]其中 $d\zeta=d\zeta_1\wedge\cdots\wedge d\zeta_n$，$d\bar\zeta[\nu]$ 表示省略第 $\nu$ 个因子的外积。证明，若\[g(z,\zeta)=-\frac1{n-1}|\zeta-z|^{-2(n-1)},\]\[\omega_{\mathrm{MB}}(\zeta-z)=\frac{(n-1)!}{(2\pi i)^n}\sum_{\nu=1}^n(-1)^{\nu-1}\frac{\partial g}{\partial\zeta_\nu}\,d\bar\zeta[\nu]\wedge d\zeta,\]且 $g$ 对于 $z\ne\zeta$ 调和地依赖于 $z$。
+
+\end{problem}
+
+%% PDF pages: [155]
+
+\begin{problem}{3-练2}{正文习题}
+
+对任意在 $\partial D$ 上连续的函数 $f$，证明其马丁内利—博赫纳积分\[F(z)=\int_{\partial D}f(\zeta)\omega_{\mathrm{MB}}(\zeta-z)\]在 $\partial D$ 外是 $z$ 的调和函数。这里 $D\subset\mathbb C^n$ 为具有分段光滑边界的有界区域，且\[\omega_{\mathrm{MB}}(\zeta-z)=\frac{(n-1)!}{(2\pi i)^n}\sum_{\nu=1}^n(-1)^{\nu-1}\frac{\bar\zeta_\nu-\bar z_\nu}{|\zeta-z|^{2n}}\,d\bar\zeta[\nu]\wedge d\zeta.\]
+
+\end{problem}
+
+%% PDF pages: [155]
+
+\begin{problem}{3-练3}{正文习题}
+
+设 $D\subset\mathbb C^n$ 为具有分段光滑边界的有界区域。对函数 $f\in C^1(\overline D)$，证明以下柯西—格林公式的推广：\[f(z)=\int_{\partial D}f(\zeta)\omega_{\mathrm{MB}}(\zeta-z)-\frac{(n-1)!}{(2\pi i)^n}\int_D\sum_{\nu=1}^n(\bar\zeta_\nu-\bar z_\nu)\frac{\partial f}{\partial\bar\zeta_\nu}\frac{d\bar\zeta\wedge d\zeta}{|\zeta-z|^{2n}}.\]
+
+\end{problem}
+
+%% PDF pages: [158]
+
+\begin{problem}{3-练4}{正文习题}
+
+设 $D=\{z\in\mathbb C^n:\varphi(z)<0\}$ 为凸的有界区域，$f\in C^1(\overline D)$。令 $\varphi_j=\partial\varphi/\partial\zeta_j$，$\Phi_\nu$ 为一个 $n\times n$ 行列式：第一行为 $(\varphi_1,\ldots,\varphi_n)$，其余各行为该行对 $\bar\zeta_j$ 的偏导，其中省略 $j=\nu$ 的一行。证明勒雷—格林公式\[\begin{split}f(z)={}&\frac{(n-1)!}{(2\pi i)^n}\int_{\partial D}\frac{f(\zeta)\sum_{\nu=1}^n\Phi_\nu\,d\bar\zeta[\nu]\wedge d\zeta}{\langle\nabla_\zeta\varphi,\zeta-z\rangle^n}\\&-\frac{(n-1)!}{(2\pi i)^n}\int_D\sum_{\nu=1}^n(-1)^{\nu-1}\Phi_\nu\frac{\partial f}{\partial\bar\zeta_\nu}\frac{d\bar\zeta\wedge d\zeta}{\langle\nabla_\zeta\varphi,\zeta-z\rangle^n}.\end{split}\]
+
+\end{problem}
+
+%% PDF pages: [169]
+
+\begin{problem}{3-练5}{正文习题}
+
+证明前面提到的强化的刘维尔（Liouville）定理：如果 $n\ge2$ 个变量的函数在球 $\{|z|<R\}$ 外全纯并有界，则其为常数。
+
+\end{problem}
+
+%% PDF pages: [172]
+
+\begin{problem}{3-练6}{正文习题}
+
+证明，在 $\mathbb C^2\setminus\mathbb R^2$ 中全纯的函数 $f$ 可延拓为整函数。
+
+\end{problem}
+
+%% PDF pages: [177]
+
+\begin{problem}{3-练7}{正文习题}
+
+设 $D=\{|z_1|<1,|z_2|<1\}\setminus\{|z_1|\le1/2,|z_2|<1/2\}$ 为 $\mathbb C^2$ 中的区域，$K=\{z_1=0,|z_2|=3/4\}$ 为其子集，求其包络于 $D$ 的全纯凸包。证明它不是 $D$ 中的相对紧集。
+
+\end{problem}
+
+%% PDF pages: [188]
+
+\begin{problem}{3-练8}{正文习题}
+
+设 $\varphi$ 在领域 $U$ 中局部定义了区域 $D$。证明，如果 $U$ 充分小，则在 $\partial D\cap U$ 上为零的任意形式 $\omega\in C^k(U)$ 具有形式 $\omega=\varphi\omega_1$，其中 $\omega_1\in C^{k-1}(U)$ 为某个形式。
+
+\end{problem}
+
+%% PDF pages: [190]
+
+\begin{problem}{3-练9}{正文习题}
+
+证明，任一区域 $D\subset\mathbb C^n$ 在一点为（严格）凸，则它在该点也为（严格）伪凸，但逆命题不真。
+
+\end{problem}
+
+%% PDF pages: [190]
+
+\begin{problem}{3-练10}{正文习题}
+
+证明区域 $D=\{z\in\mathbb C^2:|z_1|^2+|z_2|^4<1\}$ 在 $\partial D$ 除去圆 $\{|z_1|=1,z_2=0\}$ 以外的所有点为严格伪凸，而在此圆上仅为伪凸。
+
+\end{problem}
+
+%% PDF pages: [201]
+
+\begin{problem}{3-练11}{正文习题}
+
+证明，当 $n>1$ 时区域 $D=\{z\in\mathbb C^n:r<|z|<R\}$ 不是在所有边缘点伪凸。
+
+\end{problem}
+
+%% PDF pages: [205]
+
+\begin{problem}{3-练12}{正文习题}
+
+对于在第11目中法图（Fatou）映射下 $\mathbb C^2$ 的像而言，证明上面所说的断言：它是一个伪凸域。
+
+\end{problem}
+
+%% PDF pages: [217]
+
+\begin{problem}{3-练13}{正文习题}
+
+证明，在全纯于环面 $\Gamma=\{z\in\mathbb C^2:|z_1|=|z_2|=1\}$ 的邻域中，除 $|z_1|<1$ 或 $|z_2|<1$ 的部分的函数 $f$ 可全纯延拓到 $\Gamma$。
+
+\end{problem}
+
+\booksection{课后习题}
+
+%% PDF pages: [220]
+
+\begin{problem}{3-1}{课后习题}
+
+所谓区域 $D\subset\mathbb C$ 中的亚纯曲线是指映射 $f:D\to\overline{\mathbb C}^{\,n}$，它的分量是 $D$ 中的亚纯函数。称点 $\zeta_0\in D$ 为 $f$ 的零点是说在其上所有的 $f_\nu(\zeta_0)=0$；$f_\nu$（$\nu=1,\ldots,n$）的零点阶数最低的那个被称做 $f$ 的零点阶数。称点 $\zeta_0\in D$ 为曲线 $f$ 的一个极点是说，在此点至少有一个 $f_\nu(\zeta_0)=\infty$；在此点 $f_\nu$ 的极点阶数中最高的被称做 $f$ 在此极点的阶。证明，对于亚纯曲线的下列类似的辐角原理：
+\[N-P=\frac1{2\pi i}\int_{\partial D}\frac{(f',f)}{(f,f)}\,d\zeta+\frac1{2\pi i}\int_D\frac{\partial}{\partial\bar\zeta}\frac{(f',f)}{(f,f)}\,d\zeta\wedge d\bar\zeta.\]
+在这里假设 $\partial D$ 为光滑曲线，$f$ 全纯地延拓到 $\partial D$ 中 $f\neq0$ 的地方；$N$ 和 $P$ 为 $f$ 在 $D$ 中的零点和极点个数，包括它们的重数；$(z,w)$ 为埃尔米特内积。这时右端的第二项为非正与为零当且仅当曲线 $f$ 位于通过 $0\in\mathbb C^n$ 的直线。
+
+\end{problem}
+
+%% PDF pages: [221]
+
+\begin{problem}{3-2}{课后习题}
+
+证明下面的广义马丁内利--博赫纳积分公式：如果对多重指标 $k=(k_1,\ldots,k_n)$ 引进形式
+\[\omega_k(z)=\frac{(n-k)!k!}{(2\pi i)^n}\sum_{\nu=1}^n\frac{(-1)^{\nu-1}\bar z_\nu^{k_\nu+1}}{\langle z,\bar z^{k+1}\rangle}\,d\bar z^{k+1}[\nu]\wedge dz,\]
+故对任意函数 $f\in\mathcal O(D)$ 在点 $z\in D$ 有
+\[\frac{d^kf(z)}{dz^k}=\int_{\partial D}f(\zeta)\omega_k(\zeta-z)\]
+（Andreotti--Norguet 公式，是对导数的柯西公式的高维类比）。
+
+\end{problem}
+
+%% PDF pages: [221]
+
+\begin{problem}{3-3}{课后习题}
+
+设 $\overline\Pi=\{z\in\mathbb C^n:|p_\mu(z)|\leq1,\ \mu=1,\ldots,n\}$ 为 $\mathbb C^n$ 中的多项式多面体，使得 $\det(\partial p_\mu/\partial z_\nu)$ 在它的骨架 $\Gamma$ 上不等于 $0$。证明，任意函数 $f\in\mathcal O(\Pi)\cap C(\Pi\cup\Gamma)$ 可被多项式一致逼近（因此特别地，可延拓到 $C(\overline\Pi)$ 中的函数）。
+
+\end{problem}
+
+%% PDF pages: [221]
+
+\begin{problem}{3-4}{课后习题}
+
+设 $S\subset\mathbb C^n$ 为光滑的实超曲面，$f:S\to\mathbb C^n$ 为光滑映射。证明其图像 $\{(z,f(z)):z\in S\}$ 为极大复流形当且仅当 $f$ 的坐标为 CR 函数。
+
+\end{problem}
+
+%% PDF pages: [221]
+
+\begin{problem}{3-5}{课后习题}
+
+设 $M=\{z\in\mathbb C^n:\varphi_1(z)=\cdots=\varphi_k(z)=0\}$ 为一生成流形，$\varphi_j$ 为定义函数。证明 $f\in C^1(M)$ 为 $M$ 上的 CR 函数当且仅当 $\bar\partial f\wedge\bar\partial\varphi_1\wedge\cdots\wedge\bar\partial\varphi_k=0$ 在 $M$ 上成立。
+
+\end{problem}
+
+%% PDF pages: [221]
+
+\begin{problem}{3-6}{课后习题}
+
+设 $f$ 为在多圆盘 $U\subset\mathbb C^n$ 上的全纯函数，并且在集合 $U\cup\Gamma$ 上连续，其中 $\Gamma$ 为 $U$ 中骨架。证明 $f$ 可延拓为 $C(\overline U)$ 中的函数。
+
+\end{problem}
+
+%% PDF pages: [221]
+
+\begin{problem}{3-7}{课后习题}
+
+设函数 $f$ 在单位多圆盘 $U\subset\mathbb C^n$ 的边缘 $\partial U$ 上连续并在每个圆盘 $\Delta_{\nu,\alpha}=\{\zeta:\zeta_\mu=e^{i\alpha_\mu},\ \mu\neq\nu,\ |\zeta_\nu|<1\}\subset\partial U$ 中对 $\zeta_\nu$ 全纯，$\nu=1,2,\ldots,n$。证明 $f$ 可延拓为 $\mathcal O(U)\cap C(\overline U)$ 中的函数。
+
+\end{problem}
+
+%% PDF pages: [221]
+
+\begin{problem}{3-8}{课后习题}
+
+设函数 $f$ 在单位多圆盘 $U\subset\mathbb C^n$ 的骨架 $\Gamma$ 上连续。证明 $f$ 可延拓为 $\mathcal O(U)\cap C(\overline U)$ 中的函数当且仅当 $\int_\Gamma f(\zeta)\zeta^k\,d\zeta=0$ 对所有 $k=(k_1,\ldots,k_n)$，其中 $k_\nu$ 为整数，且其中至少有一个 $\geq0$。
+
+\end{problem}
+
+%% PDF pages: [221]
+
+\begin{problem}{3-9}{课后习题}
+
+设函数 $f$ 在区域 $D\subset\mathbb R^{2n}$ 中对每个坐标 $x_1,\ldots,x_{2n}$ 为解析，并且在某个球中对复坐标 $z_\nu=x_\nu+ix_{n+\nu}$，$\nu=1,\ldots,n$ 全纯。证明 $f$ 在 $D$ 中（相对于坐标 $z_\nu$）全纯。
+
+\end{problem}
+
+%% PDF pages: [221]
+
+\begin{problem}{3-10}{课后习题}
+
+证明，广义单位圆盘（参看第10目）为凸域。
+
+\end{problem}
+
+%% PDF pages: [221]
+
+\begin{problem}{3-11}{课后习题}
+
+证明，连通紧集的多项式凸包仍为连通。
+
+\end{problem}
+
+%% PDF pages: [221]
+
+\begin{problem}{3-12}{课后习题}
+
+证明下列集合为多项式凸：\par
+(a) 韦伊多项式多面体；\par
+(b) 任意位于 $\mathbb C^n$ 的实子空间中的紧集；\par
+(c) 在法图例子中映射下的像 $G=f(\mathbb C^2)$（第11目）。
+
+\end{problem}
+
+%% PDF pages: [221]
+
+\begin{problem}{3-13}{课后习题}
+
+证明由多项式（相应地，有理函数）组成的级数的收敛域是多项式（有理）凸的。
+
+\end{problem}
+
+%% PDF pages: [222]
+
+\begin{problem}{3-14}{课后习题}
+
+证明，紧集 $K\subset\mathbb C^n$ 的有理凸包 $\widehat K_R$ 与集合 $\{z\in\mathbb C^n:p(z)\in p(K)\mbox{\songti  对所有多项式 }p\}$ 重合。
+
+\end{problem}
+
+%% PDF pages: [222]
+
+\begin{problem}{3-15}{课后习题}
+
+证明由缺一小段弧的圆 $\{z_1=e^{it},\ \delta\leq t\leq2\pi,\ z_2=0\}$ 和圆柱 $\{z_1=e^{it},\ 0\leq t\leq\delta,\ |z_2|=1\}$ 组成的集合 $M\subset\mathbb C^2$ 的多项式凸包包含了圆盘 $\{|z_1|\leq1,\ z_2=0\}$。
+
+\end{problem}
+
+%% PDF pages: [222]
+
+\begin{problem}{3-16}{课后习题}
+
+证明，区域 $D=\{z\in\mathbb C^2:|z_1|^2+x_2^2\geq\rho^2\}$ 不是全纯域。
+
+\end{problem}
+
+%% PDF pages: [222]
+
+\begin{problem}{3-17}{课后习题}
+
+设 $D$ 为全纯域，$M$ 为 $D$ 中的解析集；证明对任意紧集 $K\subset M$，其相关于 $\mathcal O(D)$ 的凸包属于 $M$。
+
+\end{problem}
+
+%% PDF pages: [222]
+
+\begin{problem}{3-18}{课后习题}
+
+证明，紧集 $K=\{|z_1|\leq1,\ |z_2|\leq|z_1|\}$ 不能表示为全纯域的递降序列的极限。
+
+\end{problem}
+
+%% PDF pages: [222]
+
+\begin{problem}{3-19}{课后习题}
+
+证明，属于 $C^2$ 的完全实流形 $M\subset\mathbb C^n$ 是全纯域的递降序列的极限。
+
+\end{problem}
+
+%% PDF pages: [222]
+
+\begin{problem}{3-20}{课后习题}
+
+证明，对于实函数 $\varphi\in C^2$，所谓莱维行列式
+\[-\det\begin{pmatrix}0&\dfrac{\partial\varphi}{\partial\bar z_k}\\[.6em]\dfrac{\partial\varphi}{\partial z_j}&\dfrac{\partial^2\varphi}{\partial z_j\partial\bar z_k}\end{pmatrix}\]
+等于 $H_z(\varphi,\omega)$ 在 $T_z^c\{\varphi=0\}$ 上限制的特征值的乘积乘以 $|\nabla\varphi|^2$。
+
+\end{problem}
+
+%% PDF pages: [222]
+
+\begin{problem}{3-21}{课后习题}
+
+证明第37目中定理2的下列条件：如果区域 $D$ 在点 $0\in\partial D$ 为严格伪凸，则在该点邻域中存在双全纯坐标变换把它的定义函数转变为形式
+\[\varphi(z)=\operatorname{Re}z_n+|z|^2+o(|z|^2).\]
+
+\end{problem}
+
+%% PDF pages: [222]
+
+\begin{problem}{3-22}{课后习题}
+
+证明，在点 $a\in\partial D$ 为严格伪凸的区域 $D$ 可以从内部由全纯函数 $f$ 的水平曲面切于它，即 $\{f=0\}\cap\partial D=\{a\}$。
+
+\end{problem}
+
+%% PDF pages: [222]
+
+\begin{problem}{3-23}{课后习题}
+
+证明，区域 $D\subset\mathbb C^n$ 伪凸当且仅当对任意全纯圆盘 $S\subset D$，距离 $\delta(S,\partial D)=\delta(\partial S,\partial D)$。
+
+\end{problem}
+
+%% PDF pages: [222]
+
+\begin{problem}{3-24}{课后习题}
+
+设具 $C^2$ 类边缘的区域 $D\subset\mathbb C^n$ 属于球 $B$；证明 $D$ 在其所有切于 $\partial B$ 的边缘点上为严格伪凸。
+
+\end{problem}
+
+%% PDF pages: [222]
+
+\begin{problem}{3-25}{课后习题}
+
+证明，区域 $D=\{z\in\mathbb C^n:|z|<1,\ z_n\neq0\}$ 是个伪凸域，并且它不是由使多重次调和函数为负值的集合。
+
+\end{problem}
+
+%% PDF pages: [222]
+
+\begin{problem}{3-26}{课后习题}
+
+次调和性的定义不加改变地转移到空间 $\mathbb R^m$ 的情形，这时只要把优势函数假定为 $m$ 个实变量的调和函数就可以了。证明在区域 $D\subset\mathbb C^n\ (=\mathbb R^{2n})$ 多重次调和函数构成 $D$ 中次调和函数的子类。
+
+\end{problem}
+
+%% PDF pages: [222]
+
+\begin{problem}{3-27}{课后习题}
+
+证明每个在区域 $D\subset\mathbb C^n$ 中调和并在某个球 $B\subset D$ 中多重次调和的函数，在 $D$ 中为多重调和。
+
+\end{problem}
+
+%% PDF pages: [222]
+
+\begin{problem}{3-28}{课后习题}
+
+证明，紧集 $K\subset\mathbb C^n$ 的多项式凸包等于集合\[\left\{z\in\mathbb C^n:\ u(z)\leq\sup_Ku\mbox{\songti  对所有 }u\right\},\]其中 $u$ 遍历 $\mathbb C^n$ 上的所有多重次调和函数。
+
+\end{problem}

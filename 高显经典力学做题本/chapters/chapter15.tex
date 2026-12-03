@@ -1,0 +1,333 @@
+\chapter{正则变换}
+\section{正文例题}
+% source: PDF p.291; original 15.1
+\begin{problem}{例题 15-1}{ex-15-1}
+\textbf{正则变换。}考虑单自由度系统的变换
+\[
+Q=\ln\left(\frac{\sin p}{q}\right),\qquad P=q\cot p.
+\]
+利用正则变换保持基本泊松括号的条件，验证其为正则变换。
+\end{problem}
+
+% source: PDF p.291; original 15.2
+\begin{problem}{例题 15-2}{ex-15-2}
+\textbf{正则变换。}考虑单自由度系统的变换
+\[
+Q=\frac12(q^2+p^2),\qquad P=-\arctan\frac qp.
+\]
+利用正则变换保持基本泊松括号的条件，验证其为正则变换。
+\end{problem}
+
+% source: PDF p.292; original 15.3
+\begin{problem}{例题 15-3}{ex-15-3}
+\textbf{正则变换求解一维谐振子。}一维谐振子的哈密顿量为
+\[
+H=\frac{p^2}{2m}+\frac m2\omega^2q^2.
+\]
+考虑变换 $q=f(P)\sin Q$、$p=m\omega f(P)\cos Q$。如何选择 $f(P)$，使得该变换是正则变换？求变换后的哈密顿量，并利用新变量下的哈密顿正则方程求解原系统的运动。
+\end{problem}
+
+% source: PDF p.299; original 15.4
+\begin{problem}{例题 15-4}{ex-15-4}
+\textbf{恒等变换。}考虑 $s$ 自由度系统。分别由第2型生成函数 $F_2=q^aP_a$ 和第3型生成函数 $F_3=p_aQ^a$ 求相应的正则变换及变换前后哈密顿量的关系。讨论恒等变换是否存在第1型或第4型生成函数。
+\end{problem}
+
+% source: PDF p.300; original 15.5
+\begin{problem}{例题 15-5}{ex-15-5}
+\textbf{平移变换。}考虑第2型生成函数
+\[
+F_2=q^aP_a+\lambda^aP_a+\mu_aq^a,
+\]
+其中 $\lambda^a$ 和 $\mu_a$ 是 $2s$ 个常数。求生成的正则变换以及变换前后哈密顿量的关系，并说明其物理意义。
+\end{problem}
+
+% source: PDF p.300; original 15.6
+\begin{problem}{例题 15-6}{ex-15-6}
+\textbf{点变换。}考虑第2型生成函数
+\[
+F_2=f^a(t,q)P_a,
+\]
+这里 $f^a(t,q)$ 是广义坐标 $q$ 的任意 $s$ 个独立且可逆的函数。求相应的正则变换和变换后的哈密顿量，说明其与位形空间点变换的关系。
+\end{problem}
+
+% source: PDF p.300; original 15.7
+\begin{problem}{例题 15-7}{ex-15-7}
+\textbf{坐标—动量的互换。}考虑第1型生成函数 $F_1=q^aQ^a$，求其生成的正则变换，并说明该变换对广义坐标和广义动量的作用。比较第4型生成函数 $F_4=\delta^{ab}p_aP_b$ 所生成的变换。
+\end{problem}
+
+% source: PDF p.301; original 15.8
+\begin{problem}{例题 15-8}{ex-15-8}
+\textbf{一维谐振子正则变换的生成函数。}对于一维谐振子，考虑变换
+\[
+q=f(P)\sin Q,\qquad p=m\omega f(P)\cos Q.
+\]
+用第1型生成函数 $F_1(q,Q)$ 的方法确定正则变换的形式，并与例题15-3的结果比较。
+\end{problem}
+
+% source: PDF p.309; original 15.9
+\begin{problem}{例题 15-9}{ex-15-9}
+\textbf{刘维尔定理。}考虑哈密顿量 $H=qp$。研究其相流以及相空间区域随时间的演化：分别考虑由等能线与等 $p$ 线、等能线与等 $q$ 线围成的区域，分析其形状和面积在演化中的变化，并用刘维尔定理加以说明。
+\end{problem}
+
+\section{课后习题}
+% source: PDF p.312; original 15.1
+\begin{problem}{习题 15-1}{hw-15-1}
+一维谐振子的哈密顿量为 $H=p^2/(2m)+m\omega^2q^2/2$，考虑相空间坐标变换
+\[
+q=aQ+bP,\qquad p=cQ+dP,
+\]
+其中 $a,b,c,d$ 都是常数。
+\begin{enumerate}
+\item 求 $Q,P$ 满足的运动方程；
+\item 根据哈密顿正则方程的可积条件，证明 $Q,P$ 的方程一般不是哈密顿正则方程；
+\item 若要求 $Q,P$ 的方程为哈密顿正则方程（即变换是正则变换），求 $a,b,c,d$ 满足的条件。
+\end{enumerate}
+\end{problem}
+
+% source: PDF p.312; original 15.2
+\begin{problem}{习题 15-2}{hw-15-2}
+接习题15-1，一维谐振子的哈密顿量为 $H=p^2/(2m)+m\omega^2q^2/2$，变换为 $q=aQ+bP$、$p=cQ+dP$。
+\begin{enumerate}
+\item 若变换是正则变换，求其第1型生成函数；
+\item 求 $a,b,c,d$ 进一步满足什么条件时，变换后的哈密顿量具有 $K=\lambda QP$ 的形式，并求常数 $\lambda$；
+\item 根据第（2）问的结果求解 $Q,P$，并根据逆变换求 $q,p$ 的解，以验证其正是谐振动。
+\end{enumerate}
+{\small 本题按原书抄录，第（2）问的实数可行性请结合定义核对。}
+\end{problem}
+
+% source: PDF p.312; original 15.3
+\begin{problem}{习题 15-3}{hw-15-3}
+证明
+\[
+\omega^{\rho\sigma}\frac{\partial\xi^\alpha}{\partial\Xi^\rho}\frac{\partial\xi^\beta}{\partial\Xi^\sigma}=\omega^{\alpha\beta}
+\]
+等价于
+\[
+\omega_{\rho\sigma}\frac{\partial\Xi^\rho}{\partial\xi^\alpha}\frac{\partial\Xi^\sigma}{\partial\xi^\beta}=\omega_{\alpha\beta}.
+\]
+提示：证明矩阵 $\Lambda_{\alpha\beta}=\omega_{\rho\sigma}(\partial\Xi^\rho/\partial\xi^\alpha)(\partial\Xi^\sigma/\partial\xi^\beta)$ 是矩阵 $\Pi^{\alpha\beta}=\omega^{\rho\sigma}(\partial\xi^\alpha/\partial\Xi^\rho)(\partial\xi^\beta/\partial\Xi^\sigma)$ 的逆。
+\end{problem}
+
+% source: PDF p.312; original 15.4
+\begin{problem}{习题 15-4}{hw-15-4}
+考虑变换 $q=f(P)\sin Q$ 和 $p=m\omega f(P)\cos Q$。利用隐函数关系，求 $[Q,P]_{\{q,p\}}$，并验证变换是正则变换的条件为
+\[
+f(P)f'(P)=\frac{1}{m\omega}.
+\]
+\end{problem}
+
+% source: PDF p.312; original 15.5
+\begin{problem}{习题 15-5}{hw-15-5}
+利用正则变换保持泊松括号的定义，证明若 $\{q,p\}\to\{Q,P\}$ 是正则变换，$\{Q,P\}\to\{Q',P'\}$ 是正则变换，则 $\{q,p\}\to\{Q',P'\}$ 也是正则变换。
+\end{problem}
+
+% source: PDF p.312; original 15.6
+\begin{problem}{习题 15-6}{hw-15-6}
+若矩阵 $M_1,M_2$ 都是辛矩阵，即满足 $M_i^{\mathsf T}\omega M_i=\omega$，证明其乘积 $M_1M_2$ 也是辛矩阵。
+\end{problem}
+
+% source: PDF p.312; original 15.7
+\begin{problem}{习题 15-7}{hw-15-7}
+定义
+\[
+\{f,g\}_\xi=\omega_{\rho\sigma}\frac{\partial\xi^\rho}{\partial f}\frac{\partial\xi^\sigma}{\partial g},
+\]
+称作 $f,g$ 的拉格朗日括号。证明拉格朗日括号在正则变换下也是不变的。
+\end{problem}
+
+% source: PDF p.313; original 15.8
+\begin{problem}{习题 15-8}{hw-15-8}
+（1）对于单自由度系统，证明变换
+\[
+Q=\arctan\frac{\lambda q}{p},\qquad
+P=\frac{\lambda q^2}{2}\left(1+\frac{p^2}{\lambda^2q^2}\right)
+\]
+是正则变换，其中 $\lambda$ 是任意常数。\par
+（2）对于两自由度系统，证明变换
+\[
+\begin{gathered}
+Q^1=q^1q^2,\qquad Q^2=q^1+q^2,\\
+P_1=\frac{p_1-p_2}{q^2-q^1}+1,\qquad
+P_2=\frac{q^2p_2-q^1p_1}{q^2-q^1}-q^1-q^2
+\end{gathered}
+\]
+是正则变换。\par
+{\small 本题按原书抄录，第（1）问原式的符号请结合泊松括号定义核对。}
+\end{problem}
+
+% source: PDF p.313; original 15.9
+\begin{problem}{习题 15-9}{hw-15-9}
+给定函数 $F_1=F_1(t,q,Q)$，根据隐函数求导，证明按照第1型生成函数的偏导数关系
+\[
+p_a=\frac{\partial F_1}{\partial q^a},\qquad
+P_a=-\frac{\partial F_1}{\partial Q^a}
+\]
+得到的是正则变换，即新坐标满足基本泊松括号
+\[
+[Q^a,Q^b]=0,\qquad [P_a,P_b]=0,\qquad [Q^a,P_b]=\delta^a_b.
+\]
+\end{problem}
+
+% source: PDF p.313; original 15.10
+\begin{problem}{习题 15-10}{hw-15-10}
+对于 $s$ 自由度系统，考虑第2型生成函数 $F_2=q^aP_a+f(t,q)$ 和 $F_2=q^aP_a+g(t,P)$，分别求其正则变换关系，并指出其物理意义。
+\end{problem}
+
+% source: PDF p.313; original 15.11
+\begin{problem}{习题 15-11}{hw-15-11}
+对于单自由度系统的变换（已证其为正则变换）
+\[
+Q=\ln\left(\frac{\sin p}{q}\right),\qquad P=q\cot p,
+\]
+求其第3型生成函数 $F_3(p,Q)$。
+\end{problem}
+
+% source: PDF p.313; original 15.12
+\begin{problem}{习题 15-12}{hw-15-12}
+对于单自由度系统，考虑第1型生成函数 $F_1(t,q,Q)=m(q-Q)^2/(2t)$。
+\begin{enumerate}
+\item 求正则变换的具体形式；
+\item 求自由粒子哈密顿量 $H=p^2/(2m)$ 在此变换后的形式 $K(t,Q,P)$；
+\item 根据第（2）问的结果，求解 $Q,P$；
+\item 根据第（3）问的解及逆变换，求 $q,p$ 的解，并验证其正是匀速直线运动。
+\end{enumerate}
+\end{problem}
+
+% source: PDF p.313; original 15.13
+\begin{problem}{习题 15-13}{hw-15-13}
+考虑两自由度系统，已知 $Q^1,Q^2$ 的变换为 $Q^1=(q^1)^2$ 和 $Q^2=q^1+q^2$。
+\begin{enumerate}
+\item 为了使整个变换是正则变换，求 $P_1,P_2$ 变换的一般形式；
+\item 若系统的哈密顿量为
+\[
+H=\left(\frac{p_1-p_2}{2q^1}\right)^2+p_2+(q^1+q^2)^2,
+\]
+利用第（1）问的结果，选择合适的 $P_1,P_2$ 的变换形式，使变换后的哈密顿量具有 $K=P_1^2+P_2$ 的简单形式；
+\item 利用第（2）问的结果，求解 $Q^1,Q^2,P_1,P_2$ 的演化，并最终给出 $q^1,q^2,p_1,p_2$ 的通解。
+\end{enumerate}
+\end{problem}
+
+% source: PDF p.313; original 15.14
+\begin{problem}{习题 15-14}{hw-15-14}
+对于两自由度系统，考虑变换
+\[
+\begin{gathered}
+Q^1=(q^1)^2,\quad Q^2=q^2\sec p_2,\\
+P_1=\frac{p_1}{2q^1}-\frac{q^2}{q^1}\sec p_2,\quad
+P_2=\sin p_2-2q^1.
+\end{gathered}
+\]
+（1）证明其是正则变换；（2）证明其可由生成函数
+\[
+F=(q^1)^2P_1+2q^1Q^2-Q^2\sin p_2
+\]
+生成。（提示：此生成函数为混合型。）
+\end{problem}
+
+% source: PDF p.313; original 15.15
+\begin{problem}{习题 15-15}{hw-15-15}
+考虑无穷小变换 $q^a\to q^a+\epsilon u^a$ 和 $p_a\to p_a+\epsilon v_a$。利用正则变换保持泊松括号不变的定义，证明这一变换在无穷小参数 $\epsilon$ 的线性阶是正则变换的条件是
+\[
+\frac{\partial u^b}{\partial p_a}=\frac{\partial u^a}{\partial p_b},\qquad
+\frac{\partial v_b}{\partial q^a}=\frac{\partial v_a}{\partial q^b},\qquad
+\frac{\partial u^a}{\partial q^b}=-\frac{\partial v_b}{\partial p_a}.
+\]
+\end{problem}
+
+% source: PDF p.313; original 15.16
+\begin{problem}{习题 15-16}{hw-15-16}
+给定相空间函数 $G(t,q,p)$，证明变换
+\[
+q^a\to q^a+\epsilon\frac{\partial G}{\partial p_a},\qquad
+p_a\to p_a-\epsilon\frac{\partial G}{\partial q^a}
+\]
+在 $\epsilon$ 的线性阶是正则变换。
+\end{problem}
+
+% source: PDF p.313; original 15.17
+\begin{problem}{习题 15-17}{hw-15-17}
+利用无穷小正则变换，可以给出泊松括号的雅可比恒等式的简洁证明。
+\begin{enumerate}
+\item 证明泊松括号的变换满足莱布尼茨规则，即 $\delta[f,g]=[\delta f,g]+[f,\delta g]$；
+\item 若无穷小变换由函数 $h$ 生成，利用 $\delta f=\epsilon[f,h]$ 和第（1）问的结果，证明泊松括号的雅可比恒等式。
+\end{enumerate}
+\end{problem}
+
+% source: PDF p.313; original 15.18
+\begin{problem}{习题 15-18}{hw-15-18}
+沿由相空间函数 $G$ 生成的单参数正则变换，定义 $\widehat Gf=[f,G]$。利用泰勒展开，证明
+\[
+f(\lambda)=e^{\lambda\widehat G}f(0).
+\]
+提示：证明 $df/d\lambda$ 与 $[f,G]$ 的等价性。
+\end{problem}
+
+% source: PDF p.313; original 15.19
+\begin{problem}{习题 15-19}{hw-15-19}
+考虑平面上点粒子的角动量 $J=xp_y-yp_x$。（1）求 $J$ 所生成的无穷小变换 $\delta x,\delta y$；（2）证明角动量 $J$ 所生成的无穷小正则变换即平面上的无穷小转动。
+\end{problem}
+
+% source: PDF p.313; original 15.20
+\begin{problem}{习题 15-20}{hw-15-20}
+考虑单自由度系统，哈密顿量为
+\[
+H=\frac12\left(\frac{1}{q^2}+p^2q^4\right).
+\]
+\begin{enumerate}
+\item 求 $q,p$ 的运动方程；
+\item 猜想并确定合适的正则变换，使变换后的哈密顿量具有一维简谐振子的形式 $K=(Q^2+P^2)/2$；
+\item 求第（2）问中所求的正则变换的第1型生成函数 $F_1(q,Q)$；
+\item 验证变换后 $Q,P$ 的运动方程等价于变换前 $q,p$ 的运动方程，即可以互相导出。
+\end{enumerate}
+\end{problem}
+
+% source: PDF p.313; original 15.21
+\begin{problem}{习题 15-21}{hw-15-21}
+考虑二维相空间上的函数 $G(q,p)=qp$。（1）求其哈密顿矢量场；（2）求其生成的无穷小正则变换；（3）求该正则变换对应的第2型生成函数。
+\end{problem}
+
+% source: PDF p.313; original 15.22
+\begin{problem}{习题 15-22}{hw-15-22}
+考虑自由粒子，对于 $t=0$ 时刻相平面上的矩形区域：（1）求演化至 $t$ 时刻的区域形状，并定性在相图上画出来；（2）证明任意时刻区域面积不变。
+\end{problem}
+
+% source: PDF p.313; original 15.23
+\begin{problem}{习题 15-23}{hw-15-23}
+考虑哈密顿量 $H=qp$，对于 $t=0$ 时刻相平面上的矩形区域：（1）求演化至 $t$ 时刻的区域形状，并定性在相图上画出来；（2）证明任意时刻区域面积不变。
+\end{problem}
+
+% source: PDF p.313; original 15.24
+\begin{problem}{习题 15-24}{hw-15-24}
+证明刘维尔方程
+\[
+\frac{\partial\rho}{\partial t}+[\rho,H]=0
+\]
+可以写成连续性方程 $\partial\rho/\partial t+\nabla\cdot\vec J=0$ 的形式，其中 $\vec J=\rho\vec X_H$ 为概率流密度矢量，$X_H^\alpha=[\xi^\alpha,H]$ 为哈密顿矢量场的分量，$\nabla\cdot\vec J=\partial J^\alpha/\partial\xi^\alpha$ 为相空间散度。
+\end{problem}
+
+% source: PDF p.313; original 15.25
+\begin{problem}{习题 15-25}{hw-15-25}
+在南部力学中，力学量 $f$ 的无穷小变换由两个函数 $g,h$ 生成：$\delta f=\epsilon[f,g,h]$，其中
+\[
+[f,g,h]=\epsilon^{\alpha\beta\gamma}\frac{\partial f}{\partial\chi^\alpha}\frac{\partial g}{\partial\chi^\beta}\frac{\partial h}{\partial\chi^\gamma}
+\]
+为南部括号。仿照习题15-17的推导，证明南部括号的雅可比恒等式
+\[
+\begin{aligned}
+[[f_1,f_2,f_3],f_4,f_5]
+&=[[f_1,f_4,f_5],f_2,f_3]\\
+&\quad+[f_1,[f_2,f_4,f_5],f_3]\\
+&\quad+[f_1,f_2,[f_3,f_4,f_5]].
+\end{aligned}
+\]
+\end{problem}
+
+% source: PDF p.314; original 15.26
+\begin{problem}{习题 15-26}{hw-15-26}
+考虑一组三个变量的变换 $\{q,p,r\}\to\{Q,P,R\}$，雅可比矩阵满足
+\[
+\left|\frac{\partial(Q,P,R)}{\partial(q,p,r)}\right|=1.
+\]
+证明南部括号在这个变换下不变，即 $[f,g,h]_{\{q,p,r\}}=[f,g,h]_{\{Q,P,R\}}$。
+\end{problem}
+

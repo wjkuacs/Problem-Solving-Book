@@ -1,0 +1,24 @@
+\begin{tikzpicture}[scale=.88,>=stealth,line cap=round,font=\small]
+\draw[dashed] (0,0) ellipse (2.25 and .65);
+\draw[->] (0,0)--(2.9,0) node[right]{$\vec{\bar e}_y$};
+\draw[->] (0,0)--(-1.5,-1.05) node[below]{$\vec{\bar e}_x$};
+\draw[->] (0,0)--(0,2.25) node[above]{$\vec{\bar e}_z$};
+\node[below left] at (0,0){$O$};
+\coordinate (C) at (1.65,.75);
+\draw[dashed] (0,0)--(1.65,0) node[midway,below]{$L$};
+\draw[fill=gray!12] (C) ellipse (.36 and .75);
+\draw[dashed] (1.65,0)--(C);
+\fill (C) circle(1.5pt) node[left]{$C$};
+\draw[->] (C)--(2.15,1.62) node[right]{$\vec e_1$};
+\draw[->] (C)--(.92,1.35) node[left]{$\vec e_2$};
+\draw[->] (C)--(2.85,.4) node[right]{$\vec e_3$};
+\draw[dashed] (C)--(1.65,1.78);
+\draw (1.65,1.23) arc[start angle=90,end angle=59,radius=.48];
+\node at (1.82,1.35){$\varphi$};
+\coordinate (A) at (1.926,1.232);
+\fill (A) circle(1.5pt) node[right]{$A$};
+\draw[->] (1.38,1.63) arc[start angle=145,end angle=35,x radius=.4,y radius=.22];
+\node[above] at (1.75,1.81){$\omega$};
+\draw[->] (-.393,-.275) arc[start angle=215,end angle=360,radius=.48];
+\node at (.05,-.64){$\theta$};
+\end{tikzpicture}

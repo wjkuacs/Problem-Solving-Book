@@ -1,0 +1,382 @@
+\volumechapter{2}{1}{多变量全纯函数}
+
+\booksection{正文例题}
+
+%% PDF pages: [12]
+
+\begin{problem}{1-例1}{正文例题}
+
+考察 $\mathbb C^2$ 中的两个实二维平面 $\Pi_1=\{z_1=z_2\}$ 和 $\Pi_2=\{z_1=\bar z_2\}$。判断它们是否为复平面，并说明原因。
+
+\end{problem}
+
+%% PDF pages: [22]
+
+\begin{problem}{1-例2}{正文例题}
+
+设集合 $M\subset\mathbb C^2$ 由两个闭球\[\overline B_1=\{|z-(0,1)|\le1/2\},\quad\overline B_2=\{|z+(0,1)|\le1/2\}\]及联结它们的线段 $L=\{z_1=0,z_2=x_2,|x_2|\le1/2\}$ 组成。在 $M$ 上定义\[f(z)=\begin{cases}z_1,&z\in\overline B_1,\\0,&z\in L,\\-z_1,&z\in\overline B_2.\end{cases}\]说明 $f$ 在 $M$ 上连续且在每一点附近均可局部延拓为全纯函数，但不能延拓为包含整个 $M$ 的连通邻域上的全纯函数。
+
+\end{problem}
+
+%% PDF pages: [30]
+
+\begin{problem}{1-例3}{正文例题}
+
+对于球 $B=\{z\in\mathbb C^n:|z|<1\}$，证明它的希洛夫边界与其拓扑边界相同。
+
+\end{problem}
+
+%% PDF pages: [30]
+
+\begin{problem}{1-例4}{正文例题}
+
+对于多圆盘 $U=\{z\in\mathbb C^n:\|z\|<1\}$，求它的希洛夫边界。说明它与多圆盘的骨架之间的关系。
+
+\end{problem}
+
+%% PDF pages: [30]
+
+\begin{problem}{1-例5}{正文例题}
+
+考虑四维圆柱体\[T=\mathbb R^4+iC_+,\quad C_+=\{y\in\mathbb R^4:y_{11}>0,\ y_{11}y_{22}>\tfrac14(y_{12}^2+y_{21}^2)\}.\]求 $T$ 的希洛夫边界，并说明拓扑边界怎样由复直线纤维化。
+
+\end{problem}
+
+%% PDF pages: [37]
+
+\begin{problem}{1-例6}{正文例题}
+
+求二重幂级数\[\frac1{1-z_1z_2}=\sum_{\mu=0}^{\infty}z_1^\mu z_2^\mu\]在 $\mathbb C^2$ 中的收敛集合，说明该集合的几何性质。
+
+\end{problem}
+
+%% PDF pages: [37]
+
+\begin{problem}{1-例7}{正文例题}
+
+求二重幂级数\[\frac{z_1}{(1-z_1)(1-z_2)}=\sum_{|k|=0}^{\infty}z_1^{k_1+1}z_2^{k_2}\]在 $\mathbb C^2$ 中的收敛集合，并与其内部比较。
+
+\end{problem}
+
+%% PDF pages: [38]
+
+\begin{problem}{1-例8}{正文例题}
+
+设 $M\subset\mathbb C^2$ 是图9(a)所示的莱因哈特区域。判断 $M$ 是否对数凸，画出它的对数像 $\lambda(M)=\{(\ln|z_1|,\ln|z_2|):z\in M,z_1z_2\ne0\}$，并求它的对数凸包。
+
+\begin{center}\input{figures/volume2_chapter1/fig_9.tex}\par{\small 图 9}\end{center}
+
+\end{problem}
+
+%% PDF pages: [51]
+
+\begin{problem}{1-例9}{正文例题}
+
+设 $Z$ 为任意 $n\times n$ 复矩阵，$E$ 为单位矩阵。考察凯莱变换\[W=(Z+iE)^{-1}(Z-iE).\]证明它将广义上半平面 $H=\{Z:\operatorname{Im}Z>0\}$ 双全纯地映到广义单位圆盘 $D=\{W:WW^*<E\}$，并求其逆变换。
+
+\end{problem}
+
+\booksection{正文习题}
+
+%% PDF pages: [13]
+
+\begin{problem}{1-练1}{正文习题}
+
+令 $\|z-w\|=\max_\nu|z_\nu-w_\nu|$。证明 $\rho(z,w)=\|z-w\|$ 满足距离公理：（a）$\rho(z,w)=\rho(w,z)$；（b）$\rho(z,w)\ge0$，且等号成立仅当 $z=w$；（c）$\rho(z,w)\le\rho(z,w\prime)+\rho(w\prime,w)$。
+
+\end{problem}
+
+%% PDF pages: [13]
+
+\begin{problem}{1-练2}{正文习题}
+
+证明，任意复直线 $l\subset\mathbb C^n$ 在射影紧化 $\mathbb C^n\subset\mathbb P^n$ 时补充了一个单点。
+
+\end{problem}
+
+%% PDF pages: [14]
+
+\begin{problem}{1-练3}{正文习题}
+
+证明，由下式定义的射影空间距离满足距离公理：\[\rho^2([\omega],[\omega\prime])=\min_{\theta,\theta\prime}|\omega e^{i\theta}-\omega\prime e^{i\theta\prime}|^2=2(1-|(\omega,\omega\prime)|),\]其中 $|\omega|=|\omega\prime|=1$，$(\cdot,\cdot)$ 为埃尔米特内积。
+
+\end{problem}
+
+%% PDF pages: [14]
+
+\begin{problem}{1-练4}{正文习题}
+
+有时对于两个点 $[\omega],[\omega\prime]\in\mathbb P^n$ 间的距离引入量 $d=\arccos\frac{|(\omega,\omega\prime)|}{|\omega||\omega\prime|}$。证明，$d$ 可以利用公式 $d=2\arcsin\frac{\rho}{2}$ 通过 $\rho$ 表示；在紧化的 $\mathbb C^n$ 中，它等于实直线上相应的直线间的最小夹角。
+
+\end{problem}
+
+%% PDF pages: [24]
+
+\begin{problem}{1-练5}{正文习题}
+
+证明，实函数 $u\in C^2(D)$ 在区域 $D\subset\mathbb C^n$ 中为多重调和的当且仅当它在任意复直线 $\{z=z^0+\omega\zeta\}$ 上的限制，即函数 $h(\zeta)=u(z^0+\omega\zeta)$，是在开集 $\{\zeta\in\mathbb C:z^0+\omega\zeta\in D\}$ 上的调和函数。
+
+\end{problem}
+
+%% PDF pages: [24]
+
+\begin{problem}{1-练6}{正文习题}
+
+如果 $u\in C^2$ 在任意实二维平面 $\{z=z^0+\omega\zeta+\omega\prime\bar\zeta\}$ 上的限制是调和的，则 $u$ 为线性函数。证明之。
+
+\end{problem}
+
+%% PDF pages: [46]
+
+\begin{problem}{1-练7}{正文习题}
+
+如果除了函数 $f$ 在原点邻域中的无限可微性之外，仅要求 $B$ 与某个顶点在原点的圆锥上的复直线的交集上全纯，那么福雷里（Forelli）的定理有什么变化？而只与有限条复直线（通过原点）的相交又会怎样呢？
+
+\end{problem}
+
+%% PDF pages: [50]
+
+\begin{problem}{1-练8}{正文习题}
+
+设 $B_1\subset\mathbb C^n,B_2\subset\mathbb C^m$ 分别为关于复齐性范数 $\|\cdot\|_1,\|\cdot\|_2$ 的单位球，$f:B_1\to B_2$ 为满足 $f(0)=0$ 的全纯映射。证明，如果某个点 $z^0\in B_1\setminus\{0\}$ 满足 $\|f(z^0)\|_2=\|z^0\|_1$，则 $\|f(z)\|_2=\|z\|_1$ 沿着通过 $0$ 和 $z^0$ 的复直线上的所有点成立。
+
+\end{problem}
+
+%% PDF pages: [54]
+
+\begin{problem}{1-练9}{正文习题}
+
+证明，$\mathbb C^2$ 中的酉变换可以写为形式\[ (z_1,z_2)\longmapsto\frac{1}{\sqrt{1+|\lambda|^2}}\bigl(e^{i\theta_1}(z_1+\lambda z_2),\ e^{i\theta_2}(\bar\lambda z_1-z_2)\bigr),\]其中 $\lambda$ 为复数，而 $\theta_1$ 和 $\theta_2$ 为实数。
+
+\end{problem}
+
+%% PDF pages: [56]
+
+\begin{problem}{1-练10}{正文习题}
+
+设 $H=\{Z:\operatorname{Im}Z>0\}$，$\Gamma_0$ 是由变换 $W=AZA^*+BA^*$ 构成的群，其中 $\det A\ne0$ 且 $BA^*$ 为埃尔米特矩阵。证明群 $\Gamma_0$ 可迁地作用于 $H$。
+
+\end{problem}
+
+%% PDF pages: [56]
+
+\begin{problem}{1-练11}{正文习题}
+
+证明区域 $H=\{Z:\operatorname{Im}Z>0\}$ 不包含退化矩阵。
+
+\end{problem}
+
+%% PDF pages: [56]
+
+\begin{problem}{1-练12}{正文习题}
+
+设 $W=(AZ+B)(CZ+D)^{-1}$ 为广义上半平面自同构群 $\Gamma$ 中的映射，且 $C$ 非退化。证明 $C^{-1}D$ 为埃尔米特矩阵。
+
+\end{problem}
+
+%% PDF pages: [57]
+
+\begin{problem}{1-练13}{正文习题}
+
+验证，并非 $\Gamma$ 中任意映射在其坐标表示中都是线性分式。
+
+\end{problem}
+
+%% PDF pages: [57]
+
+\begin{problem}{1-练14}{正文习题}
+
+考虑映射 $W=(AZ+B)(CZ+D)^{-1}$，其中 $A=D=E$、$B=0$、$C=\begin{pmatrix}1&0\\0&0\end{pmatrix}$。证明它属于 $\Gamma$ 但不属于 $\Gamma_0$，也不能形如 $W=B-C(Z+A)^{-1}C^*$ 的映射的集合中。
+
+\end{problem}
+
+%% PDF pages: [58]
+
+\begin{problem}{1-练15}{正文习题}
+
+设 $H=\{z\in\mathbb C:\operatorname{Im}z>0\}$ 为普通上半平面。求自同构群 $\operatorname{Aut}(H)$ 中使点 $i$ 不动的子群，并求该子群中各自同构在 $i$ 处的导数。
+
+\end{problem}
+
+\booksection{课后习题}
+
+%% PDF pages: [64]
+
+\begin{problem}{1-1}{课后习题}
+
+(a) 设 $l_1$ 和 $l_2$ 为 $\mathbb C^2$ 中的两条复直线，它们互不正交。证明圆 $\gamma\subset l_1$ 在 $l_2$ 的正交投影是 $l_2$ 中的一个圆；\par
+(b) 设 $l_1$ 是 $\mathbb C^2$ 中一个实二维平面而 $l_2$ 为复直线。证明，如果把任意圆 $\gamma\subset l_1$ 仍然投影为 $l_2$ 上的圆，则 $l_1$ 或者是复的或者是反复结构的直线。
+
+\end{problem}
+
+%% PDF pages: [64]
+
+\begin{problem}{1-2}{课后习题}
+
+证明 $\mathbb C^2$ 中两条不同的复直线不可能有多于一个的公共点。
+
+\end{problem}
+
+%% PDF pages: [64]
+
+\begin{problem}{1-3}{课后习题}
+
+证明在 $\mathbb P^n$ 中两个任意的（复）超平面必相交。
+
+\end{problem}
+
+%% PDF pages: [64]
+
+\begin{problem}{1-4}{课后习题}
+
+证明赖因哈特变换 $\alpha(z)=(|z_1|,\ldots,|z_n|)$ 将与集合 $\{z_1\cdots z_n=0\}$ 不相交的任何区域 $D\subset\mathbb C^n$ 映成空间 $\mathbb R^n$ 中的区域。
+
+\end{problem}
+
+%% PDF pages: [64]
+
+\begin{problem}{1-5}{课后习题}
+
+证明，完全哈托格斯区域为凸当且仅当其在变换 $\beta(z)=({}'z,|z_n|)$ 下是 $\mathbb R^{2n-1}$ 中的凸域。
+
+\end{problem}
+
+%% PDF pages: [64]
+
+\begin{problem}{1-6}{课后习题}
+
+（L. A. Aizenberg）设对区域 $D$ 有极小闭集 $B\subset\partial D$ 使得对所有 $D$ 中全纯函数有 $\sup_{z\in B}|f(z)|=\sup_{z\in D}|f(z)|$，则称 $B$ 为区域 $D$ 的柏格曼（Bergmann）边界。显然 $B$ 包含在区域 $D$ 的希洛夫边界 $S$ 中。证明对区域
+\[D=\{0<|z_1|<1,\ |z_2|<|z_1|^{-\ln|z_1|}\}\subset\mathbb C^2,\]
+这两个边界不相同：$S=\{|z_1|\leq1,\ |z_2|=|z_1|^{-\ln|z_1|}\}$，而 $B=\{|z_1|=1,\ |z_2|=1\}$。
+
+\end{problem}
+
+%% PDF pages: [64]
+
+\begin{problem}{1-7}{课后习题}
+
+称集合 $M$ 为类 $\mathcal F$ 中函数的唯一性集合是说，如果对任意函数 $f\in\mathcal F$，它在 $M$ 上为零时必恒等于零。证明，下面的集合是对 $\mathcal O(\mathbb C^2)$ 中函数的唯一性集合：\par
+(a) $\mathbb C^2$ 中的实超平面；\par
+(b) 实二维平面 $\{z_1=\bar z_2\}$；\par
+(c) 弧 $\{z_2=\bar z_1,\ y_1=x_1\sin(1/x_1)\}$。
+
+\end{problem}
+
+%% PDF pages: [64]
+
+\begin{problem}{1-8}{课后习题}
+
+给出一个点序列的例子，它收敛于多圆盘 $U^n$ 的中心并且是 $\mathcal O(U^n)$ 中函数的唯一性集合。
+
+\end{problem}
+
+%% PDF pages: [64]
+
+\begin{problem}{1-9}{课后习题}
+
+证明，多圆盘 $U^n$ 的骨架的任意非空开子集为类 $\mathcal O(U^n)\cap C(\overline{U^n})$ 中函数的唯一性集合。
+
+\end{problem}
+
+%% PDF pages: [64]
+
+\begin{problem}{1-10}{课后习题}
+
+证明，如果在每个固定的 $(z_1^0,\ldots,z_{\nu-1}^0,z_{\nu+1}^0,\ldots,z_n^0)$，$\nu=1,\ldots,n$ 时，函数 $f(z_1,\ldots,z_n)$：\par
+(a) 是关于 $z_\nu$ 的多项式，则它是个多项式；\par
+(b) 是 $z_\nu$ 的有理函数，则它是个有理函数。
+
+\end{problem}
+
+%% PDF pages: [64]
+
+\begin{problem}{1-11}{课后习题}
+
+举出函数 $f(z_1,z_2)$ 的例子，它对 $z_1$ 在 $\{|z_1|<1\}$ 中全纯，其中 $z_2$，$|z_2|<1$ 为任意；另外它对 $z_2$ 在 $\{|z_2|<1\}$ 中连续，其中 $z_1$，$|z_1|<1$ 为任意，而它不是对 $z=(z_1,z_2)$ 在双圆盘 $\{|z_1|<1,\ |z_2|<1\}$ 中的连续函数。
+
+\end{problem}
+
+%% PDF pages: [64]
+
+\begin{problem}{1-12}{课后习题}
+
+设 $U^n$ 为多圆盘，$\Gamma$ 为其骨架；证明，如果对函数 $f\in\mathcal O(U^n)\cap C(\overline{U^n})$，在 $\Gamma$ 上 $|f|=\mbox{\songti 常数}$，则 $f$ 是有理函数。
+
+\end{problem}
+
+%% PDF pages: [64, 65]
+
+\begin{problem}{1-13}{课后习题}
+
+构造幂级数，使它的收敛区域是：\par
+(a) 球 $\{z\in\mathbb C^2:|z_1|^2+|z_2|^2<1\}$；\par
+(b) 区域 $\{z\in\mathbb C^2:|z_1|+|z_2|<1\}$。
+
+\end{problem}
+
+%% PDF pages: [65]
+
+\begin{problem}{1-14}{课后习题}
+
+证明，任何凸的赖因哈特区域是对数凸的。
+
+\end{problem}
+
+%% PDF pages: [65]
+
+\begin{problem}{1-15}{课后习题}
+
+证明，在施瓦茨引理条件（第9目定理6）中不等式（9）可以用下述方式更加精细化：$\|f(z)\|_2\leq\|z\|_1^m$，其中 $m\geq1$ 是将 $f_\nu$ 展成齐次多项式的级数时那些最低非零多项式的最小次数。
+
+\end{problem}
+
+%% PDF pages: [65]
+
+\begin{problem}{1-16}{课后习题}
+
+设 $f$ 为单位球 $B\subset\mathbb C^n$ 到 $\mathbb C^m$ 内的全纯映射，满足 $f(0)=0$。证明，这时对任意数 $p\geq1$ 成立下面对施瓦茨不等式的推广：
+\[\sum_\nu|f_\nu(z)|^p\leq|z|^p\sup_B\sum_\nu|f_\nu|^p,\qquad z\in B.\]
+
+\end{problem}
+
+%% PDF pages: [65]
+
+\begin{problem}{1-17}{课后习题}
+
+给出出现在本书前一版中一个命题的反例，这个命题是：如果在施瓦茨引理中 $\|\cdot\|_1$ 和 $\|\cdot\|_2$ 为具严格凸球的范数，则等式 $\|f(z)\|_2=\|z\|_1$ 在复子空间 $L\subset B_1$ 成立。
+
+\end{problem}
+
+%% PDF pages: [65]
+
+\begin{problem}{1-18}{课后习题}
+
+证明，球 $B^n=\{z\in\mathbb C^n:|z|<1\}$ 双全纯等价于区域 $D=\{y_n>|{}'z|^2\}$。我们发现庞加莱首先考虑了曲面 $\{z\in\mathbb C^2:y_2=|z_1|^2\}$。
+
+\end{problem}
+
+%% PDF pages: [65]
+
+\begin{problem}{1-19}{课后习题}
+
+（V. V. Rabotin）我们以 $\mathcal O(\mathbb C^n,\mathbb C^m)$ 表示所有全纯映射 $f:\mathbb C^n\to\mathbb C^m$ 的集合，其拓扑为使它在紧集上具一致收敛性（如果在任意紧集 $K\Subset\mathbb C^n$ 上 $f^\mu\to f$ 是一致的，则称点序列 $f^\mu\in\mathcal O(\mathbb C^n,\mathbb C^m)$ 收敛于 $f$）。设 $Q$ 为拟满映射 $f\in\mathcal O(\mathbb C^n,\mathbb C^n)$ 的集合，即那样的映射使 $f(\mathbb C^n)$ 稠于 $\mathbb C^n$，而 $F$ 为其补集（特别，法图型的映射，即一个同胚使得 $f(\mathbb C^n)$ 不稠于 $\mathbb C^n$，属于 $F$）。证明：\par
+(a) 集合 $F$ 稠于 $\mathcal O(\mathbb C^n,\mathbb C^n)$，特别点 $f\in\mathcal O(\mathbb C^n,\mathbb C^n)$ 的任意邻域中存在法图型的映射；\par
+(b) $F$ 和 $Q$ 为道路连通。
+
+\end{problem}
+
+%% PDF pages: [65]
+
+\begin{problem}{1-20}{课后习题}
+
+举出全纯曲线 $f:\mathbb C\to\mathbb C^n$ 的例子，使得它对所有可能的趋向无穷的序列 $\zeta^\mu\in\mathbb C$ 的极限值集合等于 $\mathbb C^n$。
+
+\end{problem}
+
+%% PDF pages: [65]
+
+\begin{problem}{1-21}{课后习题}
+
+证明具有上面问题20性质的全纯映射 $f:\mathbb C\to\mathbb C^n$ 的集合在空间 $\mathcal O(\mathbb C,\mathbb C^n)$ 中处处稠密。
+
+\end{problem}

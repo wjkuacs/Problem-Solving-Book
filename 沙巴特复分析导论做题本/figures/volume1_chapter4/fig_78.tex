@@ -1,0 +1,7 @@
+% Only the given slit domain, omitting the mapped image used in the solution.
+\begin{tikzpicture}[scale=1.5,font=\small,>=Latex]
+\draw[->,thin](-1.5,0)--(1.6,0)node[right]{$\operatorname{Re}z$};\draw[->,thin](0,-1.4)--(0,1.5)node[above]{$\operatorname{Im}z$};
+\draw[line width=2pt](-1,0)--(1,0);\draw[line width=2pt](0,-1)--(0,1);
+\foreach\p/\l/\pos in{(-1,0)/-1/below,(1,0)/1/below,(0,-1)/-i/right,(0,1)/i/right}{\node[\pos=3pt]at\p{$\l$};}
+\node at(.95,.7){$D$};
+\end{tikzpicture}

@@ -1,0 +1,113 @@
+\chapter{转动理论}
+\section{正文例题}
+
+% 原书PDF第198页
+\begin{problem}{例题 11-1}{ex-11-1}
+考虑二维欧氏平面上的正常转动。坐标作实线性变换
+\[\begin{pmatrix}\widetilde x^1\\\widetilde x^2\end{pmatrix}
+=R\begin{pmatrix}x^1\\x^2\end{pmatrix},\qquad R=\begin{pmatrix}a&b\\c&d\end{pmatrix} .\]
+由转动前后两点距离不变的要求，求 $R$ 的一般形式，并说明主动转动与被动转动的关系。
+\end{problem}
+
+% 原书PDF第199页
+\begin{problem}{例题 11-2}{ex-11-2}
+考虑二维欧氏平面上的转动矩阵
+\[R(\varphi)=\begin{pmatrix}\cos\varphi&-\sin\varphi\\\sin\varphi&\cos\varphi\end{pmatrix} .\]
+将其在恒等变换附近展开，求无穷小转动的生成元，并讨论有限转动与生成元的矩阵指数之间的关系。
+\end{problem}
+
+% 原书PDF第200页
+\begin{problem}{例题 11-3}{ex-11-3}
+考虑二维闵氏时空，坐标为 $(ct,x)$，度规矩阵为 $\eta=\operatorname{diag}(-1,1)$。验证
+\[\Lambda(\beta)=\begin{pmatrix}\cosh\beta&\sinh\beta\\\sinh\beta&\cosh\beta\end{pmatrix}\]
+是洛伦兹变换，并结合 $\tanh\beta=v/c$ 说明参数 $\beta$ 的意义。
+\end{problem}
+
+% 原书PDF第211页
+\begin{problem}{例题 11-4}{ex-11-4}
+二维平面的一组正交基矢相对于固定基逆时针转动 $\varphi(t)$ 角，其基矢变换矩阵为
+\[R=\begin{pmatrix}\cos\varphi&\sin\varphi\\-\sin\varphi&\cos\varphi\end{pmatrix} .\]
+利用角速度矩阵的定义 $\Omega=-\dot R R^{\mathrm T}$，求此转动的角速度矩阵，并说明它与通常角速度的关系。
+\end{problem}
+
+% 原书PDF第215页
+\begin{problem}{例题 11-5}{ex-11-5}
+如图所示，半径为 $R$ 的圆盘在水平面上做纯滚动，盘心轨迹为半径 $L$ 的圆周，盘面始终与水平面垂直，自转角速度大小为常数 $\omega$。取固定于地面的基矢 $\{\vec{\bar e}_x,\vec{\bar e}_y,\vec{\bar e}_z\}$ 和随圆盘转动的基矢 $\{\vec e_1,\vec e_2,\vec e_3\}$，其中 $\vec e_3$ 沿盘面法线，$\vec e_1$ 与竖直方向夹角为 $\varphi$，$\vec e_3$ 与 $x$ 轴夹角为 $\theta$。基矢关系为
+\[\begin{aligned}
+\vec e_1&=-\sin\varphi\sin\theta\,\vec{\bar e}_x+\sin\varphi\cos\theta\,\vec{\bar e}_y+\cos\varphi\,\vec{\bar e}_z,\\
+\vec e_2&=\cos\varphi\sin\theta\,\vec{\bar e}_x-\cos\varphi\cos\theta\,\vec{\bar e}_y+\sin\varphi\,\vec{\bar e}_z,\\
+\vec e_3&=\cos\theta\,\vec{\bar e}_x+\sin\theta\,\vec{\bar e}_y,
+\end{aligned}\]
+且 $\varphi=\omega t+\varphi_0$、$\theta=\omega Rt/L+\theta_0$。求圆盘的转动矩阵、角速度矩阵及角速度矢量在转动基中的分量。
+\begin{center}\input{figures/chapter11/fig_roll.tex}\end{center}
+\end{problem}
+\section{课后习题}
+
+% 原书PDF第217页
+\begin{problem}{习题 11-1}{hw-11-1}
+已知在二维欧氏平面上到某点距离固定的点对应圆周，在二维闵氏空间中到某点距离固定的点对应什么曲线？在 $\{t,x\}$ 平面上定性画出来。
+\end{problem}
+
+% 原书PDF第217页
+\begin{problem}{习题 11-2}{hw-11-2}
+考虑二维闵氏时空，度规矩阵为 $\eta=\operatorname{diag}(-1,1)$。
+（1）考虑无穷小坐标变换矩阵 $1+\Phi$，其中 $1$ 为单位矩阵，$\Phi$ 为无穷小矩阵。利用洛伦兹条件 $\Lambda^{\mathrm T}\eta\Lambda=\eta$，证明该变换在一阶无穷小为洛伦兹变换的条件是 $\Phi^{\mathrm T}=-\eta^{-1}\Phi\eta$。
+（2）证明 $\Phi$ 的一般形式为 $\Phi=\beta J$，其中 $\beta$ 为无穷小参数，$J=\begin{pmatrix}0&1\\1&0\end{pmatrix}$。
+（3）求矩阵指数 $\Lambda=e^{\beta J}$ 的具体形式，并验证其满足洛伦兹条件。
+\end{problem}
+
+% 原书PDF第217页
+\begin{problem}{习题 11-3}{hw-11-3}
+利用三维转动的生成元\[J_1=\begin{pmatrix}0&0&0\\0&0&-1\\0&1&0\end{pmatrix},\quad J_2=\begin{pmatrix}0&0&1\\0&0&0\\-1&0&0\end{pmatrix},\quad J_3=\begin{pmatrix}0&-1&0\\1&0&0\\0&0&0\end{pmatrix}.\]证明
+\[\begin{aligned}
+e^{\theta J_1}&=\begin{pmatrix}1&0&0\\0&\cos\theta&-\sin\theta\\0&\sin\theta&\cos\theta\end{pmatrix},\\
+e^{\theta J_2}&=\begin{pmatrix}\cos\theta&0&\sin\theta\\0&1&0\\-\sin\theta&0&\cos\theta\end{pmatrix},\\
+e^{\theta J_3}&=\begin{pmatrix}\cos\theta&-\sin\theta&0\\\sin\theta&\cos\theta&0\\0&0&1\end{pmatrix}.
+\end{aligned}\]
+\end{problem}
+
+% 原书PDF第217页
+\begin{problem}{习题 11-4}{hw-11-4}
+验证泡利矩阵\[\sigma_1=\begin{pmatrix}0&1\\1&0\end{pmatrix},\quad\sigma_2=\begin{pmatrix}0&-i\\i&0\end{pmatrix},\quad\sigma_3=\begin{pmatrix}1&0\\0&-1\end{pmatrix}.\]满足：（1）$\det\sigma_i=-1$；（2）对易关系 $[\sigma_i,\sigma_j]=2i\epsilon_{ij}{}^k\sigma_k$；（3）反对易关系 $\{\sigma_i,\sigma_j\}=\sigma_i\sigma_j+\sigma_j\sigma_i=2\delta_{ij}1$；（4）对合关系 $\sigma_1^2=\sigma_2^2=\sigma_3^2=-i\sigma_1\sigma_2\sigma_3=1$。
+\end{problem}
+
+% 原书PDF第217页
+\begin{problem}{习题 11-5}{hw-11-5}
+考虑复矢量空间，两个矢量的内积定义为 $\vec u^{\,\dagger}\vec v$，这里 $\vec u$、$\vec v$ 为列矩阵，$\dagger$ 表示厄密共轭。线性变换记作复方阵 $U$，在此变换下 $\vec{\widetilde u}=U\vec u$、$\vec{\widetilde v}=U\vec v$。无穷小变换记作 $U=1+iH$，其中 $H$ 为无穷小矩阵。若要求变换前后内积不变：
+（1）证明 $U$ 为幺正矩阵，即 $U^\dagger=U^{-1}$；（2）证明 $H$ 为厄密矩阵，即 $H^\dagger=H$；（3）在二维时，$U$ 有几个自由实参数？（4）在二维时，求 $U$ 的一般形式。
+\end{problem}
+
+% 原书PDF第217页
+\begin{problem}{习题 11-6}{hw-11-6}
+已知 $\{\sigma_i\}$ 为泡利矩阵，$J_i$ 为习题 11-3 给出的三维转动生成元。令
+\[P(\vec x)=\sum_{i=1}^3x^i\sigma_i=\begin{pmatrix}x^3&x^1-ix^2\\x^1+ix^2&-x^3\end{pmatrix}.\]
+（1）求 $2\times2$ 幺正矩阵 $U_i(\theta)=e^{i\theta\sigma_i/2}$ 的具体形式；（2）证明它与三维转动的对应关系
+\[U_i(\theta)P(\vec x)U_i^\dagger(\theta)=P(R_i(\theta)\vec x).\]
+其中原题写 $R_i(\theta)=e^{i\theta J_i}$。
+\end{problem}
+
+% 原书PDF第217页
+\begin{problem}{习题 11-7}{hw-11-7}
+三维空间的转动为先绕 $x$ 轴转 $\varphi$ 角，再绕新的 $y$ 轴转 $\theta$ 角，最后绕新的 $z$ 轴转 $\psi$ 角。
+（1）求对应的转动矩阵 $R$；（2）已知角速度矩阵定义为 $\Omega=-\dot R R^{\mathrm T}$，求对应的角速度矢量分量 $\omega^i$，用 $\dot\varphi$、$\dot\theta$、$\dot\psi$ 表示。
+\end{problem}
+
+% 原书PDF第217页
+\begin{problem}{习题 11-8}{hw-11-8}
+转动基中矢量分量的协变时间导数定义为 $D_tA^i=\dot A^i+\Omega^i{}_jA^j$。验证当作用在标量 $f$（例如 $f=A^iB_i$）时，协变时间导数等同于普通时间导数，即 $D_tf=\dot f$。
+\end{problem}
+
+% 原书PDF第217页
+\begin{problem}{习题 11-9}{hw-11-9}
+协变时间导数对多个指标的张量也适用，只需对每个指标都作用以角速度矩阵。例如对二阶张量，
+\[D_tT_{ij}=\dot T_{ij}+\Omega^k{}_iT_{kj}+\Omega^k{}_jT_{ik}.\]
+据此证明，若 $T_{ij}=-T_{ji}$，则 $D_tT_{ij}=\dot T_{ij}+[\Omega,T]_{ij}$，其中 $[\Omega,T]$ 为矩阵对易子。
+
+\end{problem}
+
+% 原书PDF第217页
+\begin{problem}{习题 11-10}{hw-11-10}
+考虑例题 11-5 中的滚动圆盘（采用该题的几何、角度与基矢约定）。
+（1）求角速度 $\vec\omega$ 在固定于地面基矢中的分量形式；（2）求圆盘边缘某点（例如图中满足 $\overrightarrow{CA}=R\vec e_1$ 的 $A$ 点）的速度和加速度，分别写出其在随圆盘转动基矢和固定于地面基矢中的分量形式。
+\begin{center}\input{figures/chapter11/fig_roll.tex}\end{center}
+\end{problem}

@@ -1,0 +1,25 @@
+\begin{tikzpicture}[scale=.92,font=\small,>=Latex]
+\begin{scope}[shift={(0,2.8)}]
+\fill[gray!18] (0,0)..controls(-.9,1)and(-1.7,.7)..(-1.5,0)..controls(-1.3,-.8)and(-.7,-.5)..(0,0)..controls(.9,1)and(1.7,.7)..(1.5,0)..controls(1.3,-.8)and(.7,-.5)..cycle;
+\draw (0,0)..controls(-.9,1)and(-1.7,.7)..(-1.5,0)..controls(-1.3,-.8)and(-.7,-.5)..(0,0)..controls(.9,1)and(1.7,.7)..(1.5,0)..controls(1.3,-.8)and(.7,-.5)..cycle;
+\node at(0,-.95){(a)};
+\end{scope}
+\begin{scope}[shift={(0,0)}]
+\fill[gray!18] (0,0) circle(.94);\fill[white] (.49,0) circle(.45);
+\draw (0,0)circle(.94);\draw(.49,0)circle(.45);\draw[fill=white](.94,0)circle(1.3pt);
+\node at(0,-1.25){(b)};
+\end{scope}
+\begin{scope}[shift={(3.4,2.7)}]
+\fill[gray!18](0,0)circle(1.08);\fill[white](0,-.35)circle(.32);\draw(0,0)circle(1.08);\draw(0,-.35)circle(.32);
+\draw(0,1.08)--(0,.32);\draw[fill=white](-.46,.52)circle(1.2pt);\draw[fill=white](.46,.52)circle(1.2pt);
+\node at(0,-1.4){(c)};
+\end{scope}
+\begin{scope}[shift={(2.4,-1.3)},scale=2]
+\fill[gray!18](0,0)rectangle(1,1);\draw(0,0)rectangle(1,1);
+\foreach\n in{1,...,7}{\draw[line width=.5pt]({1/(2^\n)},1/3)--({1/(2^\n)},2/3);}
+\draw[->](0,0)--(1.2,0)node[right]{$x$};\draw[->](0,0)--(0,1.2)node[above]{$y$};
+\node[below left]at(0,0){$0$};\node[below]at(1,0){$1$};\node[left]at(0,1){$1$};
+\node[fill=white,inner sep=.5pt,left]at(0,1/3){$\frac13$};\node[fill=white,inner sep=.5pt,left]at(0,2/3){$\frac23$};
+\node at(.5,-.28){(d)};
+\end{scope}
+\end{tikzpicture}

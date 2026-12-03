@@ -1,0 +1,31 @@
+\usepackage[a4paper,left=22mm,right=22mm,top=20mm,bottom=21mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,mathtools,esint,bm,enumitem,graphicx,booktabs,array,tabularx}
+\usepackage{siunitx,fancyhdr,tcolorbox,tikz,pgfplots,circuitikz}
+\tcbuselibrary{skins,breakable}
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{arrows.meta,calc,patterns,decorations.pathmorphing,decorations.markings,decorations.pathreplacing,positioning,angles,quotes,shapes.geometric,intersections,3d}
+\usepackage[unicode,hidelinks,bookmarksopen=true,bookmarksopenlevel=1,pdftitle={高显经典力学做题本}]{hyperref}
+\usepackage{bookmark}
+\pdfstringdefDisableCommands{\def\quad{ }}
+\everymath{\displaystyle}
+\setlength{\parindent}{2em}
+\setlength{\emergencystretch}{3em}
+\linespread{1.08}
+\setlist[enumerate]{label=(\arabic*),leftmargin=2.3em,itemsep=.2em,topsep=.3em,parsep=0pt}
+\setlist[itemize]{nosep,leftmargin=2em}
+\widowpenalty=10000
+\clubpenalty=10000
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small 高显经典力学做题本}
+\fancyhead[R]{\small\nouppercase{\leftmark}}
+\fancyfoot[C]{\thepage}
+\ctexset{chapter={beforeskip=0pt,afterskip=12pt,format=\Large\bfseries},section={beforeskip=8pt,afterskip=8pt,format=\large\bfseries}}
+\newcounter{probidx}
+\newenvironment{problem}[2]{%
+ \par\stepcounter{probidx}\pdfbookmark[2]{#1}{#2}%
+ \begin{tcolorbox}[enhanced,colback=gray!7,colframe=gray!65,boxrule=.5pt,leftrule=2.5pt,arc=1pt,left=7pt,right=7pt,top=4pt,bottom=4pt,before skip=0pt,after skip=9pt]
+ \textbf{\large #1}\end{tcolorbox}\par\noindent
+}{\par\vfill\clearpage}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\avg}[1]{\left\langle #1\right\rangle}
+\tikzset{>=Latex,axis/.style={->,thin},vec/.style={->,thick},wall/.style={pattern=north east lines,pattern color=gray!60},spring/.style={decorate,decoration={coil,aspect=.4,segment length=2.5mm,amplitude=1.5mm}}}
