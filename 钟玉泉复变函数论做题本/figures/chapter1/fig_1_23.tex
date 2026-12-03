@@ -1,0 +1,35 @@
+\begin{tikzpicture}[scale=0.85]
+  % Left circle
+  \begin{scope}[shift={(-2.6,0)}]
+    \draw (0,0) circle (1.5);
+    \coordinate (P1) at (115:1.5);
+    \coordinate (P2) at (225:1.5);
+    \coordinate (P3) at (310:1.5);
+    \coordinate (P4) at (30:1.5);
+    \draw[->] (P2) -- (P1);
+    \draw[->] (P4) -- (P1);
+    \draw[->] (P2) -- (P3);
+    \draw[->] (P4) -- (P3);
+    \node[above left] at (P1) {$P_1(z_1)$};
+    \node[below left] at (P2) {$P_2(z_2)$};
+    \node[below right] at (P3) {$P_3(z_3)$};
+    \node[right] at (P4) {$P_4(z_4)$};
+  \end{scope}
+  % Right circle
+  \begin{scope}[shift={(2.6,0)}]
+    \draw (0,0) circle (1.5);
+    \coordinate (Q1) at (120:1.5);
+    \coordinate (Q2) at (200:1.5);
+    \coordinate (Q4) at (305:1.5);
+    \coordinate (Q3) at (40:1.5);
+    \draw[->] (Q2) -- (Q1);
+    \draw[->] (Q4) -- (Q1);
+    \draw[->] (Q2) -- (Q3);
+    \draw[->] (Q4) -- (Q3);
+    \draw (Q2) -- (Q4);
+    \node[above left] at (Q1) {$P_1(z_1)$};
+    \node[left] at (Q2) {$P_2(z_2)$};
+    \node[above right] at (Q3) {$P_3(z_3)$};
+    \node[below right] at (Q4) {$P_4(z_4)$};
+  \end{scope}
+\end{tikzpicture}

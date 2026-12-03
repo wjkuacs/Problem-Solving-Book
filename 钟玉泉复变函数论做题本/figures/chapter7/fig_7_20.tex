@@ -1,0 +1,18 @@
+\begin{tikzpicture}[scale=0.8]
+  % 图 7.20: |z+i|<2, Im z>0 (upper part of disk centered at -i with radius 2)
+  \fill[gray!25] (-2.2,0) rectangle (2.2,1.6);
+  \begin{scope}
+    \clip (-2.2,0) rectangle (2.2,1.6);
+    \fill[white] (0,-1.0) circle (2.0);
+  \end{scope}
+  \draw[thick] (-1.732,0) arc (150:30:2.0);
+  \draw[thick] (-2.2,0) -- (2.2,0);
+  \draw[axis] (-2.2,0) -- (2.3,0) node[below] {$x$};
+  \draw[axis] (0,-1.4) -- (0,1.7) node[left] {$y$};
+  \node[below left] at (0,0) {$O$};
+  \node[below] at (-1.732,0) {$-\sqrt{3}$};
+  \node[below] at (1.732,0) {$\sqrt{3}$};
+  \node[above left] at (0,1.0) {$\mathrm{i}$};
+  \fill (0,-1.0) circle (1.2pt) node[left] {$-\mathrm{i}$};
+  \node[draw,circle,inner sep=1.2pt] at (1.3,1.2) {$z$};
+\end{tikzpicture}

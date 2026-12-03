@@ -1,0 +1,443 @@
+\bookchapter{2}{解析函数}
+\booksection{正文例题}
+
+\begin{problem}{例 2.1}{第二章 \quad §1 解析函数的概念与柯西-黎曼方程}
+试证函数 $f(z) = \bar{z}$ 在 $z$ 平面上处处不可微。
+\end{problem}
+
+\begin{problem}{例 2.2}{第二章 \quad §1 解析函数的概念与柯西-黎曼方程}
+试证函数 $f(z) = z^n$（$n$ 为正整数）在 $z$ 平面上处处可微，且 $\frac{\dd}{\dd z} z^n = n z^{n-1}$。
+\end{problem}
+
+\begin{problem}{例 2.3}{第二章 \quad §1 解析函数的概念与柯西-黎曼方程}
+设多项式 $P(z) = a_0 z^n + a_1 z^{n-1} + \cdots + a_n$ $(a_0 \neq 0)$，证明 $P(z)$ 在 $z$ 平面上解析，且
+\[
+P'(z) = n a_0 z^{n-1} + (n - 1) a_1 z^{n-2} + \cdots + 2 a_{n-2} z + a_{n-1}.
+\]
+\end{problem}
+
+\begin{problem}{例 2.4}{第二章 \quad §1 解析函数的概念与柯西-黎曼方程}
+设有理分式函数
+\[
+\frac{P(z)}{Q(z)} = \frac{a_0 z^n + a_1 z^{n-1} + \cdots + a_n}{b_0 z^m + b_1 z^{m-1} + \cdots + b_m} \quad (a_0 \neq 0,\; b_0 \neq 0),
+\]
+说明其解析区域及奇点。
+\end{problem}
+
+\begin{problem}{例 2.5}{第二章 \quad §1 解析函数的概念与柯西-黎曼方程}
+设函数 $f(z) = (3z^2 - 4z + 5)^{11}$，求 $f'(z)$。
+\end{problem}
+
+\begin{problem}{例 2.6}{第二章 \quad §1 解析函数的概念与柯西-黎曼方程}
+试证函数 $f(z) = \sqrt{|xy|}$ 在 $z = 0$ 满足柯西-黎曼方程与偏导数存在条件，但在 $z = 0$ 不可微。
+\end{problem}
+
+\begin{problem}{例 2.7}{第二章 \quad §1 解析函数的概念与柯西-黎曼方程}
+讨论函数 $f(z) = |z|^2$ 的解析性。
+\end{problem}
+
+\begin{problem}{例 2.8}{第二章 \quad §1 解析函数的概念与柯西-黎曼方程}
+讨论函数 $f(z) = x^2 - \mathrm{i}y$ 的可微性和解析性。
+\end{problem}
+
+\begin{problem}{例 2.9}{第二章 \quad §1 解析函数的概念与柯西-黎曼方程}
+设 $f(z) = x^2 + axy + by^2 + \mathrm{i}(cx^2 + dxy + y^2)$，问常数 $a$、$b$、$c$、$d$ 取何值时，$f(z)$ 在复平面内处处解析？
+\end{problem}
+
+\begin{problem}{例 2.10}{第二章 \quad §1 解析函数的概念与柯西-黎曼方程}
+试证函数 $f(z) = e^x(\cos y + \mathrm{i}\sin y)$ 在 $z$ 平面上解析，且 $f'(z) = f(z)$。
+\end{problem}
+
+\begin{problem}{例 2.11}{第二章 \quad §1 解析函数的概念与柯西-黎曼方程}
+设 $f(z) = u(x,y) + \mathrm{i}v(x,y)$ 在区域 $D$ 内解析，并且 $v = u^2$，求 $f(z)$。
+\end{problem}
+
+\begin{problem}{例 2.12}{第二章 \quad §1 解析函数的概念与柯西-黎曼方程}
+若函数 $f(z) = u(x,y) + \mathrm{i}v(x,y)$ 在区域 $D$ 内解析，且 $f'(z) \neq 0$ $(z \in D)$，试证
+\[
+u(x,y) = c_1, \qquad v(x,y) = c_2
+\]
+（$c_1$、$c_2$ 为常数）是 $D$ 内两组正交曲线族。
+\end{problem}
+
+\begin{problem}{例 2.13}{第二章 \quad §2 初等解析函数}
+试证对任意的复数 $z$，若 $e^{z+\omega} = e^z$，则必有
+\[
+\omega = 2k\pi\mathrm{i} \quad (k \text{ 为整数}).
+\]
+\end{problem}
+
+\begin{problem}{例 2.14}{第二章 \quad §2 初等解析函数}
+求 $\sin(1 + 2\mathrm{i})$ 的值。
+\end{problem}
+
+\begin{problem}{例 2.15}{第二章 \quad §2 初等解析函数}
+试证对任意的复数 $z$，若 $\sin(z + \omega) = \sin z$，则必有 $\omega = 2k\pi$（$k$ 为整数）。
+\end{problem}
+
+\begin{problem}{例 2.16}{第二章 \quad §2 初等解析函数}
+试证对任意的复数 $z$，若 $\tan(z + \omega) = \tan z$，则必有
+\[
+\omega = k\pi \quad (k \text{ 为整数}).
+\]
+\end{problem}
+
+\begin{problem}{例 2.17}{第二章 \quad §3 初等多值函数}
+对图 2.2 中的三条具有相同起点和终点的简单曲线，求 $\Delta_{L_1}\Arg z$、$\Delta_{L_2}\Arg z$ 及 $\Delta_{L_3}\Arg z$。
+\begin{center}
+\input{figures/chapter2/fig_2_2.tex}
+\par\smallskip{\small 图 2.2}
+\end{center}
+\end{problem}
+
+\begin{problem}{例 2.18}{第二章 \quad §3 初等多值函数}
+设 $w = \sqrt[3]{z}$ 确定在从原点 $z = 0$ 起沿负实轴割破了的 $z$ 平面上，并且 $w(\mathrm{i}) = -\mathrm{i}$，试求 $w(-\mathrm{i})$ 之值。
+\end{problem}
+
+\begin{problem}{例 2.19}{第二章 \quad §3 初等多值函数}
+设 $a > 0$，求 $\operatorname{Ln} a$ 与 $\operatorname{Ln}(-a)$，并特别写出 $\ln(-a)$、$\ln(-1)$ 及 $\operatorname{Ln}(-1)$。
+\end{problem}
+
+\begin{problem}{例 2.20}{第二章 \quad §3 初等多值函数}
+求 $\ln\mathrm{i}$ 及 $\operatorname{Ln}\mathrm{i}$。
+\end{problem}
+
+\begin{problem}{例 2.21}{第二章 \quad §3 初等多值函数}
+求 $\operatorname{Ln}(3 + 4\mathrm{i})$。
+\end{problem}
+
+\begin{problem}{例 2.22}{第二章 \quad §3 初等多值函数}
+求 $\mathrm{i}^{\mathrm{i}}$ 及其主值。
+\end{problem}
+
+\begin{problem}{例 2.23}{第二章 \quad §3 初等多值函数}
+求 $2^{1+\mathrm{i}}$ 及其主值。
+\end{problem}
+
+\begin{problem}{例 2.24}{第二章 \quad §3 初等多值函数}
+考察下列函数有哪些支点：
+\begin{enumerate}
+  \item $f(z) = \sqrt[3]{z(1 - z)}$；
+  \item $f(z) = \sqrt{z(1 - z)}$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{例 2.25}{第二章 \quad §3 初等多值函数}
+试证 $f(z) = \sqrt[3]{z(1 - z)}$ 在将 $z$ 平面适当割开后能分出三个单值解析分支，并求出在点 $z = 2$ 取负值的那个分支在 $z = \mathrm{i}$ 的值。
+\end{problem}
+
+\begin{problem}{例 2.26}{第二章 \quad §3 初等多值函数}
+试证 $\operatorname{Ln}(1 - z^2)$ 在割去“从 $-1$ 到 $\mathrm{i}$ 的直线段”“从 $\mathrm{i}$ 到 $1$ 的直线段”与射线“$x = 0$ 且 $y \geqslant 1$”的 $z$ 平面内能分出单值解析分支，并求 $z = 0$ 时等于零的那一支在 $z = 2$ 的值。
+\end{problem}
+
+\begin{problem}{例 2.27}{第二章 \quad §3 初等多值函数}
+求 $\operatorname{Arcsin} 2$。
+\end{problem}
+
+\begin{problem}{例 2.28}{第二章 \quad §3 初等多值函数}
+求 $\operatorname{Arctan}(2\mathrm{i})$。
+\end{problem}
+
+\booksection{课后习题}
+
+\begin{problem}{习题 2.(一) 1}{第二章 \quad 习题（一）}
+设连续曲线 $C: z = z(t)$，$t \in [\alpha, \beta]$，有
+\[
+z'(t_0) \neq 0 \quad (t_0 \in [\alpha, \beta]),
+\]
+试证曲线 $C$ 在点 $z(t_0)$ 有切线。
+\end{problem}
+
+\begin{problem}{习题 2.(一) 2}{第二章 \quad 习题（一）}
+试证洛必达法则：设 $f(z)$ 和 $g(z)$ 在点 $z_0$ 解析，且
+\[
+f(z_0) = g(z_0) = 0, \qquad g'(z_0) \neq 0,
+\]
+则
+\[
+\lim_{z \to z_0} \frac{f(z)}{g(z)} = \frac{f'(z_0)}{g'(z_0)}.
+\]
+\end{problem}
+
+\begin{problem}{习题 2.(一) 3}{第二章 \quad 习题（一）}
+设
+\[
+f(z) = \begin{cases}
+\frac{x^3 - y^3 + \mathrm{i}(x^3 + y^3)}{x^2 + y^2}, & z = x + \mathrm{i}y \neq 0,\\
+0, & z = 0,
+\end{cases}
+\]
+试证 $f(z)$ 在原点满足 C.-R. 方程，但却不可微。
+\end{problem}
+
+\begin{problem}{习题 2.(一) 4}{第二章 \quad 习题（一）}
+试证下列函数在 $z$ 平面上任何点都不解析：
+\begin{enumerate}
+  \item $|z|$；
+  \item $x + y$；
+  \item $\operatorname{Re} z$；
+  \item $\frac{1}{\bar{z}}$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 2.(一) 5}{第二章 \quad 习题（一）}
+试判断下列函数的可微性和解析性：
+\begin{enumerate}
+  \item $f(z) = xy^2 + \mathrm{i}x^2 y$；
+  \item $f(z) = x^2 + \mathrm{i}y^2$；
+  \item $f(z) = 2x^3 + 3\mathrm{i}y^3$；
+  \item $f(z) = x^3 - 3xy^2 + \mathrm{i}(3x^2 y - y^3)$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 2.(一) 6}{第二章 \quad 习题（一）}
+证明：如果函数 $f(z) = u + \mathrm{i}v$ 在区域 $D$ 内解析，并满足下列条件之一，那么 $f(z)$ 是常数。
+\begin{enumerate}
+  \item $f(z)$ 恒取实值；
+  \item 在 $D$ 内 $f'(z) = 0$；
+  \item $\overline{f(z)}$ 在 $D$ 内解析；
+  \item $|f(z)|$ 在 $D$ 内是一个常数；
+  \item $\operatorname{Re} f(z)$ 或 $\operatorname{Im} f(z)$ 在 $D$ 内为常数；
+  \item $au + bv = c$，其中 $a$、$b$ 与 $c$ 是不全为零的实常数。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 2.(一) 7}{第二章 \quad 习题（一）}
+如果 $f(z)$ 在区域 $D$ 内解析，试证 $\overline{f(\bar{z})}$ 在区域 $\bar{D}$ 内也解析。（注：原文印作“$\overline{\mathrm{i}f(z)}$ 在区域 $D$ 内也解析”，按原书保留思考或按题面验证。）
+\end{problem}
+
+\begin{problem}{习题 2.(一) 8}{第二章 \quad 习题（一）}
+试证下列函数在 $z$ 平面上解析，并分别求出其导函数：
+\begin{enumerate}
+  \item $f(z) = x^3 + 3x^2 y\mathrm{i} - 3xy^2 - y^3\mathrm{i}$；
+  \item $f(z) = e^x(x\cos y - y\sin y) + \mathrm{i}e^x(y\cos y + x\sin y)$；
+  \item $f(z) = \sin x \cdot \cosh y + \mathrm{i}\cos x \cdot \sinh y$；
+  \item $f(z) = \cos x \cdot \cosh y - \mathrm{i}\sin x \cdot \sinh y$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 2.(一) 9}{第二章 \quad 习题（一）}
+证明下面的定理：
+\begin{enumerate}
+  \item 复合函数的求导法则：若函数 $f(z)$ 在区域 $D$ 内解析，函数 $g(w)$ 在区域 $E$ 内解析，且 $f(D) \subset E$，则函数 $\varphi(z) = g[f(z)]$ 在区域 $D$ 内解析，且
+  \[
+  \varphi'(z) = g'[f(z)] f'(z);
+  \]
+  \item 反函数的求导法则：若函数 $w = f(z)$ 在区域 $D$ 内是单叶解析的，其反函数 $z = g(w)$ 在区域 $E = f(D)$ 内连续，则 $g(w)$ 在 $E$ 内解析，且
+  \[
+  g'(w) = \frac{1}{f'[g(w)]}.
+  \]
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 2.(一) 10}{第二章 \quad 习题（一）}
+设 $z = x + \mathrm{i}y$，试求：
+\begin{enumerate}
+  \item $|e^{\mathrm{i}-2z}|$；
+  \item $|e^{z^2}|$；
+  \item $\operatorname{Re}(e^{\frac{1}{z}})$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 2.(一) 11}{第二章 \quad 习题（一）}
+求下列值及其主值：
+\begin{enumerate}
+  \item $\operatorname{Ln}(3 - \sqrt{3}\mathrm{i})$；
+  \item $(2\mathrm{i})^{\mathrm{i}}$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 2.(一) 12}{第二章 \quad 习题（一）}
+试证对任意的复数 $z$ 及整数 $m$，
+\[
+(e^z)^m = e^{mz}.
+\]
+\end{problem}
+
+\begin{problem}{习题 2.(一) 13}{第二章 \quad 习题（一）}
+研究下列各式的正确性，其中 $a$、$\alpha$、$\beta$ 为复常数：
+\begin{enumerate}
+  \item $(z_1 \cdot z_2)^\alpha = z_1^\alpha \cdot z_2^\alpha$；
+  \item $a^\alpha \cdot a^\beta = a^{\alpha+\beta}$；
+  \item $(a^\alpha)^\beta = a^{\alpha\beta}$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 2.(一) 14}{第二章 \quad 习题（一）}
+试验证：
+\begin{enumerate}
+  \item $\lim_{z \to 0} \frac{\sin z}{z} = 1$；
+  \item $\lim_{z \to 0} \frac{e^z - 1}{z} = 1$；
+  \item $\lim_{z \to 0} \frac{z - z\cos z}{z - \sin z} = 3$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 2.(一) 15}{第二章 \quad 习题（一）}
+设 $a$、$b$ 为复常数，$b \neq 0$，试证
+\[
+\cos a + \cos(a + b) + \cdots + \cos(a + nb) = \frac{\sin\frac{n+1}{2}b}{\sin\frac{b}{2}}\cos\left(a + \frac{nb}{2}\right),
+\]
+及
+\[
+\sin a + \sin(a + b) + \cdots + \sin(a + nb) = \frac{\sin\frac{n+1}{2}b}{\sin\frac{b}{2}}\sin\left(a + \frac{nb}{2}\right).
+\]
+\textbf{注} 分别证明上述两式。由于 $a$ 和 $b$ 是复数，不能从前式 $+\,\mathrm{i}\times$ 后式着手化简后，再比较“实、虚”部。
+\end{problem}
+
+\begin{problem}{习题 2.(一) 16}{第二章 \quad 习题（一）}
+试证：
+\begin{enumerate}
+  \item $\sin(\mathrm{i}z) = \mathrm{i}\sinh z$；
+  \item $\cos(\mathrm{i}z) = \cosh z$；
+  \item $\sinh(\mathrm{i}z) = \mathrm{i}\sin z$；
+  \item $\cosh(\mathrm{i}z) = \cos z$；
+  \item $\tan(\mathrm{i}z) = \mathrm{i}\tanh z$；
+  \item $\tanh(\mathrm{i}z) = \mathrm{i}\tan z$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 2.(一) 17}{第二章 \quad 习题（一）}
+试证：
+\begin{enumerate}
+  \item $\cosh^2 z - \sinh^2 z = 1$；
+  \item $\operatorname{sech}^2 z + \tanh^2 z = 1$；
+  \item $\cosh(z_1 + z_2) = \cosh z_1 \cdot \cosh z_2 + \sinh z_1 \cdot \sinh z_2$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 2.(一) 18}{第二章 \quad 习题（一）}
+若 $z = x + \mathrm{i}y$，试证：
+\begin{enumerate}
+  \item $\sin z = \sin x \cdot \cosh y + \mathrm{i}\cos x \cdot \sinh y$；
+  \item $\cos z = \cos x \cdot \cosh y - \mathrm{i}\sin x \cdot \sinh y$；
+  \item $|\sin z|^2 = \sin^2 x + \sinh^2 y$；
+  \item $|\cos z|^2 = \cos^2 x + \sinh^2 y$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 2.(一) 19}{第二章 \quad 习题（一）}
+证明：当 $y \to \infty$ 时，$|\sin(x + \mathrm{i}y)|$ 和 $|\cos(x + \mathrm{i}y)|$ 趋于无穷大。
+\end{problem}
+
+\begin{problem}{习题 2.(一) 20}{第二章 \quad 习题（一）}
+试解方程：
+\begin{enumerate}
+  \item $e^z = 1 + \sqrt{3}\mathrm{i}$；
+  \item $\ln z = \frac{\pi\mathrm{i}}{2}$；
+  \item $1 + e^z = 0$；
+  \item $\cos z + \sin z = 0$；
+  \item[*] $\tan z = 1 + 2\mathrm{i}$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 2.(一) 21}{第二章 \quad 习题（一）}
+设 $z = r e^{\mathrm{i}\theta}$，试证
+\[
+\operatorname{Re}[\ln(z - 1)] = \frac{1}{2}\ln(1 + r^2 - 2r\cos\theta).
+\]
+\end{problem}
+
+\begin{problem}{习题 2.(一) 22}{第二章 \quad 习题（一）}
+设 $w = \sqrt[3]{z}$ 确定在从原点 $z = 0$ 起沿正实轴割破了的 $z$ 平面上，并且 $w(\mathrm{i}) = -\mathrm{i}$，试求 $w(-\mathrm{i})$ 之值。
+\end{problem}
+
+\begin{problem}{习题 2.(一) 23}{第二章 \quad 习题（一）}
+设 $w = \sqrt[3]{z}$ 确定在从原点 $z = 0$ 起沿负实轴割破了的 $z$ 平面上，并且 $w(-2) = -\sqrt[3]{2}$（这是边界上岸点对应的函数值），试求 $w(\mathrm{i})$ 之值。
+\end{problem}
+
+\begin{problem}{习题 2.(一) 24}{第二章 \quad 习题（一）}
+试求 $(1 + \mathrm{i})^{\mathrm{i}}$ 及 $3^{\mathrm{i}}$ 之值。
+\end{problem}
+
+\begin{problem}{习题 2.(一) 25}{第二章 \quad 习题（一）}
+已知 $f(z) = \sqrt{z^4 + 1}$ 在 $x$ 轴上 $A$ 点 $(OA = R > 1)$ 的初值为 $+\sqrt{R^4 + 1}$，令 $z$ 由 $A$ 起沿正向在以原点为中心的圆周上走 $\frac{1}{4}$ 圆周而至 $y$ 轴的 $B$ 点，问 $f(z)$ 在 $B$ 点的终值为何？（提示：作代换 $w = z^4$。）\\
+\textbf{注} 作了提示中的代换后，即可将原具有四个有限支点的繁难情形简化为具有单有限支点的情形。
+\end{problem}
+
+\begin{problem}{习题 2.(一) 26}{第二章 \quad 习题（一）}
+试证在将 $z$ 平面适当割开后，函数
+\[
+f(z) = \sqrt[3]{(1 - z)z^2}
+\]
+能分出三个单值解析分支，并求出在点 $z = 2$ 取负值的那个分支在 $z = \mathrm{i}$ 的值。
+\end{problem}
+
+\begin{problem}{习题 2.(二) 1}{第二章 \quad 习题（二）}
+若函数 $f\left(\frac{1}{z}\right)$ 在 $z = 0$ 解析，则我们说 $f(z)$ 在 $z = \infty$ 解析。下列函数中，哪些在无穷远点解析？
+\begin{enumerate}
+  \item $e^z$；
+  \item $\operatorname{Ln}\left(\frac{z + 1}{z - 1}\right)$；
+  \item $\frac{a_0 + a_1 z + \cdots + a_m z^m}{b_0 + b_1 z + \cdots + b_n z^n}$，$a_i$、$b_j$ $(0 \leqslant i \leqslant m,\; 0 \leqslant j \leqslant n)$ 是复常数且 $a_m$、$b_n$ 不等于 $0$；
+  \item $\frac{\sqrt{z}}{1 + \sqrt{z}}$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 2.(二) 2}{第二章 \quad 习题（二）}
+设 $f(z) = \frac{z}{1 - z}$，试证
+\[
+\operatorname{Re}\left[1 + z\frac{f''(z)}{f'(z)}\right] > 0 \quad (|z| < 1).
+\]
+\textbf{注} 这里 $f(z) = \frac{z}{1 - z}$ 是单位圆 $|z| < 1$ 内的单叶解析凸像函数。
+\end{problem}
+
+\begin{problem}{习题 2.(二) 3}{第二章 \quad 习题（二）}
+若函数 $f(z)$ 在上半 $z$ 平面内解析，试证函数 $\overline{f(\bar{z})}$ 在下半 $z$ 平面内解析。
+\end{problem}
+
+\begin{problem}{习题 2.(二) 4}{第二章 \quad 习题（二）}
+设 $f(z) = u + \mathrm{i}v \in C^1(D)$，证明
+\[
+\begin{vmatrix}
+\dfrac{\partial u}{\partial x} & \dfrac{\partial u}{\partial y} \\[6pt]
+\dfrac{\partial v}{\partial x} & \dfrac{\partial v}{\partial y}
+\end{vmatrix}
+= \left|\frac{\partial f}{\partial z}\right|^2 - \left|\frac{\partial f}{\partial \bar{z}}\right|^2.
+\]
+特别地，当 $f(z)$ 为 $D$ 上的解析函数时，有
+\[
+\begin{vmatrix}
+\dfrac{\partial u}{\partial x} & \dfrac{\partial u}{\partial y} \\[6pt]
+\dfrac{\partial v}{\partial x} & \dfrac{\partial v}{\partial y}
+\end{vmatrix}
+= |f'|^2.
+\]
+\end{problem}
+
+\begin{problem}{习题 2.(二) 5}{第二章 \quad 习题（二）}
+考虑棣莫弗公式 $(\cos\theta + \mathrm{i}\sin\theta)^n = \cos n\theta + \mathrm{i}\sin n\theta$，当 $n$ 为任意复数时，作何限制可使公式依然成立？
+\end{problem}
+
+\begin{problem}{习题 2.(二) 6}{第二章 \quad 习题（二）}
+求方程
+\[
+\binom{n}{1}x + \binom{n}{3}x^3 + \cdots = 0
+\]
+的所有根（$n$ 为正整数。当 $n$ 为偶数时，最后一项为 $nx^{n-1}$；当 $n$ 为奇数时，最后一项为 $x^n$），其中
+\[
+\binom{n}{i} = \frac{n!}{i!(n - i)!}.
+\]
+\end{problem}
+
+\begin{problem}{习题 2.(二) 7}{第二章 \quad 习题（二）}
+证明函数 $f(z) = z^2 + 2z + 3$ 在单位圆 $|z| < 1$ 内是单叶的。\\
+\textbf{提示} 对圆内的任二相异点 $z_1$、$z_2$，证明
+\[
+\left|\frac{f(z_1) - f(z_2)}{z_1 - z_2}\right| > 0.
+\]
+\end{problem}
+
+\begin{problem}{习题 2.(二) 8}{第二章 \quad 习题（二）}
+试证多值函数 $f(z) = \sqrt[4]{(1 - z)^3(1 + z)}$ 在割去线段 $[-1, 1]$ 的 $z$ 平面上可以分出四个单值解析分支。求函数在割线上岸取正值的那个分支在点 $z = \pm\mathrm{i}$ 的值。
+\end{problem}
+
+\begin{problem}{习题 2.(二) 9}{第二章 \quad 习题（二）}
+已知 $f(z) = \sqrt{(1 - z)(1 + z^2)}$ 在 $z = 0$ 的值为 $1$。令 $z$ 描绘路线 $OPA$（如图 2.16），点 $A$ 为 $2$，试求 $f(z)$ 在点 $A$ 的值。
+\begin{center}
+\input{figures/chapter2/fig_2_16.tex}
+\par\smallskip{\small 图 2.16}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 2.(二) 10}{第二章 \quad 习题（二）}
+试证 $f(z) = \sqrt{z(1 - z)}$ 在割去线段 $0 \leqslant \operatorname{Re} z \leqslant 1$ 的 $z$ 平面上能分出两个单值解析分支，并求出在支割线 $0 \leqslant \operatorname{Re} z \leqslant 1$ 上岸取正值时的那一支在 $z = -1$ 的值，以及它的二阶导数在 $z = -1$ 的值。
+\end{problem}

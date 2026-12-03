@@ -1,0 +1,12 @@
+\begin{tikzpicture}[scale=0.9]
+  \draw[axis] (-0.5,0) -- (2.8,0) node[below] {$x$};
+  \draw[axis] (0,-0.4) -- (0,2.2) node[left] {$y$};
+  \node[below left] at (0,0) {$O$};
+  \coordinate (A) at (1.6,0);
+  \coordinate (B) at (1.6,1.6);
+  \fill (A) circle (1.3pt) node[below] {$1$};
+  \fill (B) circle (1.3pt) node[above right] {$1+\mathrm{i}$};
+  \draw[thick,->] (0,0) -- (B);
+  \draw[thick,->] (0,0) -- (A);
+  \draw[thick,->] (A) -- (B);
+\end{tikzpicture}

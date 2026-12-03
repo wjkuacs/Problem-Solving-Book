@@ -1,0 +1,25 @@
+\begin{tikzpicture}[scale=0.85]
+  \draw[axis] (-2.2,0) -- (2.3,0) node[below] {$x$};
+  \draw[axis] (0,-2.0) -- (0,2.1) node[left] {$y$};
+  \node[below left] at (0,0) {$O$};
+  \fill (-0.9,0) circle (1.3pt) node[below] {$-1$};
+  \def\r{0.4}
+  \def\R{1.6}
+  \def\d{0.08}
+  % Outer arc
+  \draw[thick,postaction={decorate},decoration={markings,mark=at position 0.35 with {\arrow{>}}}]
+    ({\R*cos(3)},{\d}) arc (3:357:\R);
+  % Inner arc
+  \draw[thick,postaction={decorate},decoration={markings,mark=at position 0.5 with {\arrow{<}}}]
+    ({\r*cos(12)},{\d}) arc (12:348:\r);
+  % Upper and lower banks
+  \draw[thick,postaction={decorate},decoration={markings,mark=at position 0.55 with {\arrow{>}}}]
+    ({\r*cos(12)},{\d}) -- ({\R*cos(3)},{\d});
+  \draw[thick,postaction={decorate},decoration={markings,mark=at position 0.45 with {\arrow{<}}}]
+    ({\r*cos(12)},{-\d}) -- ({\R*cos(3)},{-\d});
+  \node[above left] at (135:\R) {$C_R$};
+  \node[above left] at (130:\r) {$C_r$};
+  \node[above] at (1.0,0.08) {$l'$};
+  \node[below] at (1.0,-0.08) {$l''$};
+  \node at (1.5,-1.6) {\small $r < 1 < R$};
+\end{tikzpicture}

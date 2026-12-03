@@ -1,0 +1,30 @@
+\begin{tikzpicture}[scale=0.85]
+  % z-plane: circle r = cos(theta)
+  \begin{scope}[shift={(-3.0,0)}]
+    \draw[axis] (-0.8,0) -- (2.2,0) node[below] {$x$};
+    \draw[axis] (0,-1.2) -- (0,1.4) node[left] {$y$};
+    \node[below left] at (0,0) {$O$};
+    \node[draw,circle,inner sep=1.5pt] at (1.5,1.1) {$z$};
+    \draw[thick] (0.75,0) circle (0.75);
+    \draw (0,0) -- (30:1.3) node[midway,above] {$r$};
+    \draw (0.4,0) arc (0:30:0.4);
+    \node[right] at (15:0.42) {\small $\theta$};
+    \node[below right] at (1.5,0) {$1$};
+  \end{scope}
+  \draw[->] (-0.4,0.2) -- (0.7,0.2) node[midway,above] {$w=z^2$};
+  % w-plane: cardioid rho = (1 + cos phi)/2
+  \begin{scope}[shift={(2.6,0)}]
+    \draw[axis] (-0.8,0) -- (2.2,0) node[below] {$u$};
+    \draw[axis] (0,-1.3) -- (0,1.5) node[left] {$v$};
+    \node[below left] at (0,0) {$O$};
+    \node[draw,circle,inner sep=1.5pt] at (1.6,1.1) {$w$};
+    \draw[thick,domain=0:360,samples=120,smooth]
+      plot (\x:{0.75*(1+cos(\x))});
+    \draw (0,0) -- (45:1.28) node[midway,above left] {$\rho$};
+    \draw (0.35,0) arc (0:45:0.35);
+    \node[right] at (22:0.36) {\small $\varphi$};
+    \node[below right] at (1.5,0) {$1$};
+    \node[left] at (0,0.75) {$\frac{1}{2}$};
+    \node[left] at (0,-0.75) {$-\frac{1}{2}$};
+  \end{scope}
+\end{tikzpicture}

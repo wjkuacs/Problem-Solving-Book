@@ -1,0 +1,352 @@
+\bookchapter{5}{解析函数的洛朗（Laurent）展式与孤立奇点}
+\booksection{正文例题}
+
+\begin{problem}{例 5.1}{第五章 \quad §1 解析函数的洛朗展式}
+函数
+\[
+f(z) = \frac{1}{(z - 1)(z - 2)}
+\]
+在 $z$ 平面上只有两个奇点：$z = 1$ 及 $z = 2$。因此 $z$ 平面被分成如下三个不相交的 $f(z)$ 的解析区域：
+\begin{enumerate}
+  \item 圆 $|z| < 1$；
+  \item 圆环 $1 < |z| < 2$；
+  \item 圆环 $2 < |z| < +\infty$。
+\end{enumerate}
+试分别在此三个区域内求 $f(z)$ 的展式。
+\end{problem}
+
+\begin{problem}{例 5.2}{第五章 \quad §1 解析函数的洛朗展式}
+求函数 $f(z) = \frac{1}{(z - 1)(z - 3)^2}$ 分别在：
+\begin{enumerate}
+  \item $0 < |z - 1| < 2$；
+  \item $2 < |z - 1| < +\infty$
+\end{enumerate}
+内的洛朗展式。
+\end{problem}
+
+\begin{problem}{例 5.3}{第五章 \quad §1 解析函数的洛朗展式}
+求 $\frac{\sin z}{z}$ 在其去心邻域 $0 < |z| < +\infty$ 内的洛朗展式。
+\end{problem}
+
+\begin{problem}{例 5.4}{第五章 \quad §1 解析函数的洛朗展式}
+求 $e^z + e^{\frac{1}{z}}$ 在其去心邻域 $0 < |z| < +\infty$ 内的洛朗展式。
+\end{problem}
+
+\begin{problem}{例 5.5}{第五章 \quad §1 解析函数的洛朗展式}
+将 $\sin\frac{z}{z - 1}$ 在去心邻域 $0 < |z - 1| < +\infty$ 内展成洛朗级数。
+\end{problem}
+
+\begin{problem}{例 5.6}{第五章 \quad §1 解析函数的洛朗展式}
+试证
+\[
+\cosh\left(z + \frac{1}{z}\right) = c_0 + \sum_{n=1}^{\infty} c_n\left(z^n + z^{-n}\right),
+\]
+其中
+\[
+c_n = \frac{1}{2\pi} \int_0^{2\pi} \cos n\varphi\,\cosh(2\cos\varphi)\,\dd\varphi.
+\]
+\end{problem}
+
+\begin{problem}{例 5.7}{第五章 \quad §2 解析函数的孤立奇点}
+说明 $z = 0$ 为 $\frac{e^z - 1}{z}$ 的可去奇点。
+\end{problem}
+
+\begin{problem}{例 5.8}{第五章 \quad §2 解析函数的孤立奇点}
+确定函数
+\[
+f(z) = \frac{5z + 1}{(z - 1)(2z + 1)^2}
+\]
+的有限奇点及其阶。
+\end{problem}
+
+\begin{problem}{例 5.9}{第五章 \quad §2 解析函数的孤立奇点}
+函数 $\frac{1}{\sin z}$ 有哪些奇点？如果它是极点，指出其阶。
+\end{problem}
+
+\begin{problem}{例 5.10}{第五章 \quad §2 解析函数的孤立奇点}
+说明 $z = 0$ 为 $e^{\frac{1}{z}}$ 的本质奇点。
+\end{problem}
+
+\begin{problem}{例 5.11}{第五章 \quad §2 解析函数的孤立奇点}
+对函数 $f(z) = \sin\frac{1}{z}$ 及其本质奇点 $z = 0$，验证魏尔斯特拉斯定理（对任意给定的复数 $A$ 或 $\infty$，构造趋向 $0$ 的点列 $\{z_n\}$ 使 $\lim_{n \to \infty} f(z_n) = A$）。
+\end{problem}
+
+\begin{problem}{例 5.12}{第五章 \quad §2 解析函数的孤立奇点}
+对函数 $f(z) = e^{\frac{1}{z}}$ 及其本质奇点 $z = 0$，验证魏尔斯特拉斯定理（并说明除 $A = 0$ 外，对任意复数 $A$ 存在点列 $z_n \to 0$ 使 $f(z_n) = A$）。
+\end{problem}
+
+\begin{problem}{例 5.13}{第五章 \quad §3 解析函数在无穷远点的性质}
+考察函数 $f(z) = \frac{1}{(z - 1)(z - 2)}$ 在 $z = \infty$ 处的奇点类型及零点阶数。
+\end{problem}
+
+\begin{problem}{例 5.14}{第五章 \quad §3 解析函数在无穷远点的性质}
+函数 $f(z) = \frac{(z^2 - 1)(z - 2)^3}{(\sin\pi z)^3}$ 在扩充复平面内有些什么类型的奇点？若是极点，指出其阶。
+\end{problem}
+
+\begin{problem}{例 5.15}{第五章 \quad §3 解析函数在无穷远点的性质}
+将多值解析函数 $\operatorname{Ln}\frac{z - a}{z - b}$ 的各分支在无穷远点的某去心邻域内展成洛朗级数。
+\end{problem}
+
+\begin{problem}{例 5.16}{第五章 \quad §3 解析函数在无穷远点的性质}
+在点 $z = \infty$ 的去心邻域内将函数
+\[
+f(z) = e^{\frac{z}{z + 2}}
+\]
+展成洛朗级数，并说明 $z = \infty$ 的奇点类型。
+\end{problem}
+
+\begin{problem}{例 5.17}{第五章 \quad §3 解析函数在无穷远点的性质}
+求出函数 $\frac{\tan(z - 1)}{z - 1}$ 的奇点（包括无穷远点），并确定其类别。
+\end{problem}
+
+\begin{problem}{例 5.18}{第五章 \quad §3 解析函数在无穷远点的性质}
+问函数 $\sec\frac{1}{z - 1}$ 在 $z = 1$ 的去心邻域内能否展成洛朗级数？
+\end{problem}
+
+\begin{problem}{例 5.19}{第五章 \quad §3 解析函数在无穷远点的性质}
+若函数 $f(z)$ 在 $0 < |z - a| < R$ 内解析，且不恒为零；又若 $f(z)$ 有一列异于 $a$ 但却以 $a$ 为聚点的零点。试证 $a$ 必为 $f(z)$ 的本质奇点。
+\end{problem}
+
+\begin{problem}{例 5.20}{第五章 \quad §4 整函数与亚纯函数的概念}
+说明 $\frac{1}{e^z - 1}$ 是一个超越亚纯函数。
+\end{problem}
+
+\begin{problem}{例 5.21}{第五章 \quad §4 整函数与亚纯函数的概念}
+试证 $f(z)$ 是单叶整函数的充要条件为
+\[
+f(z) = az + b \quad (a \neq 0).
+\]
+\end{problem}
+
+\begin{problem}{例 5.22}{第五章 \quad §5 平面向量场——解析函数的应用（二）}
+考察复势为 $f(z) = \frac{N}{2\pi}\ln z$ 的流动（$N$ 为非零实数）。
+\end{problem}
+
+\begin{problem}{例 5.23}{第五章 \quad §5 平面向量场——解析函数的应用（二）}
+考察复势 $f(z) = \frac{1}{z}$ 的流动情况。
+\end{problem}
+
+\begin{problem}{例 5.24}{第五章 \quad §5 平面向量场——解析函数的应用（二）}
+已知一电场的电力线方程为
+\[
+\arctan\frac{y}{x + b} - \arctan\frac{y}{x - b} = k_1,
+\]
+试求其等位线方程和复电位。
+\end{problem}
+
+\begin{problem}{例 5.25}{第五章 \quad §5 平面向量场——解析函数的应用（二）}
+求由 $f(z) = z^{\frac{1}{2}}$ 所表现的电场。
+\end{problem}
+
+\booksection{课后习题}
+
+\begin{problem}{习题 5.(一) 1}{第五章 \quad 习题（一）}
+将下列各函数在指定圆环内展为洛朗级数：
+\begin{enumerate}
+  \item $\frac{\ln(2 - z)}{z(z - 1)}$，$0 < |z - 1| < 1$；
+  \item $\frac{1}{z^2\left(z^2 - \frac{5}{2}z + 1\right)}$，$0 < |z| < \frac{1}{2}$；
+  \item $\sin\frac{1}{z - 2}$，$0 < |z - 2| < +\infty$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 5.(一) 2}{第五章 \quad 习题（一）}
+将下列各函数在指定点的去心邻域内展成洛朗级数，并指出其收敛范围：
+\begin{enumerate}
+  \item $\frac{1}{(z^2 + 1)^2}$，$z = \mathrm{i}$；
+  \item $z^2 e^{\frac{1}{z}}$，$z = 0$ 及 $z = \infty$；
+  \item $e^{\frac{1}{1 - z}}$，$z = 1$ 及 $z = \infty$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 5.(一) 3}{第五章 \quad 习题（一）}
+设 $\lambda$ 为复数，试证
+\[
+e^{\frac{1}{2}\lambda\left(z + \frac{1}{z}\right)} = a_0 + \sum_{n=1}^{\infty} a_n\left(z^n + z^{-n}\right) \quad (0 < |z| < +\infty),
+\]
+\[
+e^{\frac{1}{2}\lambda\left(z - \frac{1}{z}\right)} = b_0 + \sum_{n=1}^{\infty} b_n\left[z^n + (-1)^n z^{-n}\right] \quad (0 < |z| < +\infty),
+\]
+其中
+\[
+a_n = \frac{1}{\pi}\int_0^\pi e^{\lambda\cos\theta}\cos n\theta\,\dd\theta \quad (n = 0, 1, 2, \cdots),
+\]
+\[
+b_n = \frac{1}{\pi}\int_0^\pi \cos(n\theta - \lambda\sin\theta)\,\dd\theta \quad (n = 0, 1, 2, \cdots).
+\]
+\end{problem}
+
+\begin{problem}{习题 5.(一) 4}{第五章 \quad 习题（一）}
+求出下列函数的奇点，并确定它们的类别（对于极点，要指出它们的阶），对无穷远点也要加以讨论：
+\begin{enumerate}
+  \item $\frac{z - 1}{z(z^2 + 4)^2}$；
+  \item $\frac{1}{\sin z + \cos z}$；
+  \item $\frac{1 - e^z}{1 + e^z}$；
+  \item $\frac{1}{(z^2 + \mathrm{i})^3}$；
+  \item $\tan^2 z$；
+  \item $\cos\frac{1}{z + \mathrm{i}}$；
+  \item $\frac{1 - \cos z}{z^2}$；
+  \item $\frac{1}{e^z - 1}$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 5.(一) 5}{第五章 \quad 习题（一）}
+下列函数在指定点的去心邻域内能否展为洛朗级数？
+\begin{enumerate}
+  \item $\cos\frac{1}{z}$，$z = 0$；
+  \item $\cos\frac{1}{z}$，$z = \infty$；
+  \item $\frac{1}{\sin\frac{1}{z}}$，$z = 0$；
+  \item $\cot z$，$z = \infty$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 5.(一) 6}{第五章 \quad 习题（一）}
+函数 $f(z)$、$g(z)$ 分别以 $z = a$ 为 $m$ 阶极点及 $n$ 阶极点。试问：$z = a$ 为 $f(z) + g(z)$、$f(z) g(z)$ 及 $f(z)/g(z)$ 的什么点？
+\end{problem}
+
+\begin{problem}{习题 5.(一) 7}{第五章 \quad 习题（一）}
+设函数 $f(z)$ 不恒为零且以 $z = a$ 为解析点或极点，而函数 $\varphi(z)$ 以 $z = a$ 为本质奇点，试证 $z = a$ 是 $\varphi(z) \pm f(z)$、$\varphi(z) f(z)$ 及 $\varphi(z)/f(z)$ 的本质奇点。
+\end{problem}
+
+\begin{problem}{习题 5.(一) 8}{第五章 \quad 习题（一）}
+试证在扩充 $z$ 平面上解析的函数 $f(z)$ 必为常数（刘维尔定理）。
+\end{problem}
+
+\begin{problem}{习题 5.(一) 9}{第五章 \quad 习题（一）}
+刘维尔定理的几何意义是“非常数整函数的值不能全含于一圆之内”，试证非常数整函数的值不能全含于一圆之外。
+\end{problem}
+
+\begin{problem}{习题 5.(一) 10}{第五章 \quad 习题（一）}
+设幂级数 $f(z) = \sum_{n=0}^{\infty} a_n z^n$ 所表示的和函数 $f(z)$ 在其收敛圆周上只有惟一的一阶极点 $z_0$。试证 $\frac{a_n}{a_{n+1}} \to z_0$，因而 $\left|\frac{a_n}{a_{n+1}}\right| \to |z_0|$（$|z_0| = r$ 是收敛半径）。
+\end{problem}
+
+\begin{problem}{习题 5.(二) 1}{第五章 \quad 习题（二）}
+下列多值函数在指定点的去心邻域内能否有分支可展成洛朗级数？
+\begin{enumerate}
+  \item $\sqrt{z}$，$z = 0$；
+  \item $\sqrt{z(z - 2)}$，$z = 1$；
+  \item $\sqrt{\frac{z}{(z - 1)(z - 2)}}$，$z = \infty$；
+  \item $\operatorname{Ln}\frac{1}{z - 1}$，$z = \infty$；
+  \item $\operatorname{Ln}\frac{(z - 1)(z - 3)}{(z - 2)(z - 4)}$，$z = \infty$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 5.(二) 2}{第五章 \quad 习题（二）}
+试问用洛朗级数
+\[
+\left(\cdots + \frac{1}{z^n} + \cdots + \frac{1}{z}\right) + \left(\frac{1}{2} + \frac{z}{2^2} + \frac{z^2}{2^3} + \cdots + \frac{z^n}{2^{n+1}} + \cdots\right)
+\]
+所表示的函数 $f(z)$，是否以点 $z = 0$ 为本质奇点？为什么？
+\end{problem}
+
+\begin{problem}{习题 5.(二) 3}{第五章 \quad 习题（二）}
+设函数 $f(z)$ 在点 $a$ 解析，试证函数
+\[
+g(z) = \begin{cases}
+\dfrac{f(z) - f(a)}{z - a}, & z \neq a,\\
+f'(a), & z = a
+\end{cases}
+\]
+在点 $a$ 也解析。
+\end{problem}
+
+\begin{problem}{习题 5.(二) 4}{第五章 \quad 习题（二）}
+任意给定一点列 $\{a_n\}$，$0 < |a_1| \leqslant |a_2| \leqslant |a_3| \leqslant \cdots \leqslant |a_n| \leqslant \cdots \to +\infty$，和任意的有限值 $\{b_n\}$，证明存在整函数 $f(z)$，满足 $f(a_n) = b_n$ $(n = 1, 2, 3, \cdots)$。
+\end{problem}
+
+\begin{problem}{习题 5.(二) 5}{第五章 \quad 习题（二）}
+试证：若 $a$ 为 $f(z)$ 的单值性孤立奇点，则 $a$ 为 $f(z)$ 的 $m$ 阶极点的充要条件是
+\[
+\lim_{z \to a} (z - a)^m f(z) = \alpha \quad (\neq 0, \infty),
+\]
+其中 $m$ 是正整数。
+\end{problem}
+
+\begin{problem}{习题 5.(二) 6}{第五章 \quad 习题（二）}
+若 $a$ 为 $f(z)$ 的单值性孤立奇点，$(z - a)^k f(z)$（$k$ 为正整数）在点 $a$ 的去心邻域内有界。试证 $a$ 是 $f(z)$ 的不高于 $k$ 阶的极点或可去奇点。
+\end{problem}
+
+\begin{problem}{习题 5.(二) 7}{第五章 \quad 习题（二）}
+考察函数
+\[
+f(z) = \sin\left(\frac{1}{\sin\frac{1}{z}}\right)
+\]
+的奇点类型。
+\end{problem}
+
+\begin{problem}{习题 5.(二) 8}{第五章 \quad 习题（二）}
+试证在扩充 $z$ 平面上只有一个一阶极点的解析函数 $f(z)$ 必有如下形式：
+\[
+f(z) = \frac{az + b}{cz + d}, \qquad ad - bc \neq 0.
+\]
+\end{problem}
+
+\begin{problem}{习题 5.(二) 9}{第五章 \quad 习题（二）}
+（含点 $\infty$ 的区域的柯西积分定理）设 $C$ 是一条周线，区域 $D$ 是 $C$ 的外部（含点 $\infty$），$f(z)$ 在 $D$ 内解析且连续到 $C$；又设 $\lim_{z \to \infty} f(z) = c_0 \neq \infty$，则
+\[
+\frac{1}{2\pi\mathrm{i}} \int_{C^-} f(z)\,\dd z = -c_{-1},
+\]
+这里 $c_0$ 及 $c_{-1}$ 是 $f(z)$ 在无穷远点去心邻域内的洛朗展式的系数。试证之。\\
+\textbf{提示} 设 $R$ 充分大，使 $C$ 及其内部全含于圆周 $\Gamma: |z| = R$ 的内部（图 5.7）。其次，证明
+\[
+\frac{1}{2\pi\mathrm{i}} \int_{\Gamma^-} f(z)\,\dd z = -c_{-1}.
+\]
+再应用复周线的柯西积分定理，就会得证。\\
+\textbf{注} 第 9 题中的区域 $D$ 和边界 $C$ 可代以更一般的形式：设 $D$ 是扩充 $z$ 平面上包含点 $\infty$ 的区域，其边界 $C$ 由有限条互不包含且互不相交的周线 $C_1, C_2, \cdots, C_m$ 组成，即 $C = C_1 + C_2 + \cdots + C_m$。
+\begin{center}
+\input{figures/chapter5/fig_5_7.tex}
+\par\smallskip{\small 图 5.7}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 5.(二) 10}{第五章 \quad 习题（二）}
+若 $f(z)$ 在任何一个包含单位圆周 $z = e^{\mathrm{i}\theta}$ $(0 \leqslant \theta \leqslant 2\pi)$ 的以 $z = 0$ 为圆心的圆环域上解析，将 $f(z) = f(e^{\mathrm{i}\theta})$ 视为 $\theta$ 的函数时，证明：$f(z)$ 的洛朗级数是 $f(e^{\mathrm{i}\theta})$ 作为 $\theta$ 的函数的傅里叶级数。
+\end{problem}
+
+\begin{problem}{习题 5.(二) 11}{第五章 \quad 习题（二）}
+计算积分
+\[
+I = \frac{1}{2\pi\mathrm{i}} \int_{|z|=99} \frac{\dd z}{(z - 2)(z - 4)(z - 6)\cdots(z - 98)(z - 100)}.
+\]
+\end{problem}
+
+\begin{problem}{习题 5.(二) 12}{第五章 \quad 习题（二）}
+设解析函数 $f(z)$ 在扩充 $z$ 平面上只有孤立奇点，则奇点的个数必为有限个。试证之。
+\end{problem}
+
+\begin{problem}{习题 5.(二) 13}{第五章 \quad 习题（二）}
+求在扩充 $z$ 平面上只有 $n$ 个一阶极点的解析函数的一般形式。
+\end{problem}
+
+\begin{problem}{习题 5.(二) 14}{第五章 \quad 习题（二）}
+设：
+\begin{enumerate}
+  \item $C$ 是一条周线，$f(z)$ 在 $C$ 的内部是亚纯的，且连续到 $C$；
+  \item $f(z)$ 沿 $C$ 不为零。
+\end{enumerate}
+试证函数 $f(z)$ 在 $C$ 的内部至多只有有限个零点和极点。
+\end{problem}
+
+\begin{problem}{习题 5.(二) 15}{第五章 \quad 习题（二）}
+在施瓦茨引理的假设条件下，如果原点是 $f(z)$ 的 $\lambda$ 阶零点，求证
+\[
+\left|\frac{f^{(\lambda)}(0)}{\lambda!}\right| \leqslant 1.
+\]
+要想这里的等号成立，必需 $f(z) = e^{\mathrm{i}\alpha} z^\lambda$（$\alpha$ 为实数，$|z| < 1$）。
+\end{problem}
+
+\begin{problem}{习题 5.(二) 16}{第五章 \quad 习题（二）}
+若 $f(z)$ 在圆 $|z| < R$ 内解析，$f(0) = 0$，$|f(z)| \leqslant M < +\infty$，试证：
+\begin{enumerate}
+  \item $|f(z)| \leqslant \frac{M}{R}|z|$ $(|z| < R)$，且有 $|f'(0)| \leqslant \frac{M}{R}$；
+  \item 若在圆内有一点 $z$ $(0 < |z| < R)$ 使 $|f(z)| = \frac{M}{R}|z|$，就有 $f(z) = \frac{M}{R} e^{\mathrm{i}\alpha} z$（$\alpha$ 为实数，$|z| < R$）。
+\end{enumerate}
+\textbf{注} （1）当 $R = 1$，$M = 1$ 时，本题就是前面证明过的施瓦茨引理，故本题为其更一般的形式。（2）如果 $z = 0$ 是 $f(z)$ 的 $\lambda$ 阶零点，则 $|f(z)| \leqslant \frac{M}{R^\lambda}|z|^\lambda$ $(|z| < R)$，且有 $\left|\frac{f^{(\lambda)}(0)}{\lambda!}\right| \leqslant \frac{M}{R^\lambda}$；若有一处取等号，则 $f(z) = \frac{M}{R^\lambda} e^{\mathrm{i}\alpha} z^\lambda$（$\alpha$ 为实数，$|z| < R$）。
+\end{problem}
+
+\begin{problem}{习题 5.(二) 17}{第五章 \quad 习题（二）}
+试证米塔-列夫勒（Mittag-Leffler）定理：设 $\{a_n\}$ 为满足 $0 < |a_1| \leqslant |a_2| \leqslant |a_3| \leqslant \cdots \leqslant |a_n| \leqslant \cdots$，$|a_n| \to +\infty$ $(n \to +\infty)$ 的点列。任意给定一个函数列
+\[
+H\left(\frac{1}{z - a_n}\right) = \frac{A_1^{(n)}}{z - a_n} + \cdots + \frac{A_{k_n}^{(n)}}{(z - a_n)^{k_n}} \quad (n = 1, 2, 3, \cdots),
+\]
+则总存在函数 $f(z)$，它在 $|z| < +\infty$ 上是亚纯函数，而在 $z = a_n$ 的主要部分是 $H\left(\frac{1}{z - a_n}\right)$。
+\end{problem}

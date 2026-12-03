@@ -1,0 +1,449 @@
+\bookchapter{3}{复变函数的积分}
+\booksection{正文例题}
+
+\begin{problem}{例 3.1}{第三章 \quad §1 复积分的概念及其简单性质}
+令 $C$ 表示连接点 $a$ 及 $b$ 的任一曲线，试证：
+\begin{enumerate}
+  \item $\int_C \dd z = b - a$；
+  \item $\int_C z\,\dd z = \frac{1}{2}(b^2 - a^2)$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{例 3.2（一个重要的常用的积分）}{第三章 \quad §1 复积分的概念及其简单性质}
+试证
+\[
+\int_C \frac{\dd z}{(z - a)^n} = \begin{cases} 2\pi\mathrm{i}, & n = 1,\\ 0, & n \neq 1 \text{ 且为整数}, \end{cases}
+\]
+这里 $C$ 表示以 $a$ 为圆心，$\rho$ 为半径的正向圆周。（注意：积分值与 $a$、$\rho$ 均无关，$a$ 可为 $0$。）
+\end{problem}
+
+\begin{problem}{例 3.3}{第三章 \quad §1 复积分的概念及其简单性质}
+试证 $\left|\int_C \frac{\dd z}{z^2}\right| \leqslant 2$，积分路径 $C$ 是连接 $\mathrm{i}$ 和 $2 + \mathrm{i}$ 的直线段。
+\end{problem}
+
+\begin{problem}{例 3.4}{第三章 \quad §1 复积分的概念及其简单性质}
+试证
+\[
+\left|\int_{|z|=r} \frac{\dd z}{(z - a)(z + a)}\right| < \frac{2\pi r}{|r^2 - |a|^2|} \quad (r > 0,\; |a| \neq r).
+\]
+\end{problem}
+
+\begin{problem}{例 3.5}{第三章 \quad §1 复积分的概念及其简单性质}
+计算积分
+\[
+\int_C \operatorname{Re} z\,\dd z,
+\]
+其中积分路径 $C$（图 3.2）为：
+\begin{enumerate}
+  \item 连接由点 $O$ 到点 $1 + \mathrm{i}$ 的直线段；
+  \item 连接由点 $O$ 到点 $1$ 的直线段，以及连接由点 $1$ 到点 $1 + \mathrm{i}$ 的直线段所组成的折线。
+\end{enumerate}
+\begin{center}
+\input{figures/chapter3/fig_3_2.tex}
+\par\smallskip{\small 图 3.2}
+\end{center}
+\end{problem}
+
+\begin{problem}{例 3.6}{第三章 \quad §2 柯西积分定理}
+在单连通区域 $D: -\pi < \arg z < \pi$ 内，验证 $\int_1^z \frac{\dd\zeta}{\zeta} = \ln z$ $(z \in D)$。
+\end{problem}
+
+\begin{problem}{例 3.7}{第三章 \quad §2 柯西积分定理}
+求 $\int_0^{\pi\mathrm{i}} z\cos z^2\,\dd z$ 的值。
+\end{problem}
+
+\begin{problem}{例 3.8}{第三章 \quad §2 柯西积分定理}
+求 $\int_0^{\mathrm{i}} z\cos z\,\dd z$ 的值。
+\end{problem}
+
+\begin{problem}{例 3.9}{第三章 \quad §2 柯西积分定理}
+试沿区域 $\operatorname{Im} z \geqslant 0$、$\operatorname{Re} z \geqslant 0$ 内的圆弧 $|z| = 1$，求
+\[
+\int_1^{\mathrm{i}} \frac{\ln(z + 1)}{z + 1}\,\dd z
+\]
+的值。
+\end{problem}
+
+\begin{problem}{例 3.10}{第三章 \quad §2 柯西积分定理}
+计算下列积分：
+\begin{enumerate}
+  \item $\int_{|z|=r} \ln(1 + z)\,\dd z$ $(0 < r < 1)$；
+  \item $\int_C \frac{\dd z}{z}$，其中 $C$ 为右半圆周：$|z| = 3$，$\operatorname{Re} z \geqslant 0$，起点为 $-3\mathrm{i}$，终点为 $3\mathrm{i}$；
+  \item $\int_{|z-1|=1} \sqrt{z}\,\dd z$，其中 $\sqrt{z}$ 取 $\sqrt{1} = -1$ 那一支。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{例 3.11}{第三章 \quad §2 柯西积分定理}
+设 $a$ 为周线 $C$ 内部一点，试证
+\[
+\int_C \frac{\dd z}{(z - a)^n} = \begin{cases} 2\pi\mathrm{i}, & n = 1,\\ 0, & n \neq 1 \text{ 且为整数}. \end{cases}
+\]
+\end{problem}
+
+\begin{problem}{例 3.12}{第三章 \quad §2 柯西积分定理}
+计算积分 $\int_\Gamma \frac{2z - 1}{z^2 - z}\,\dd z$，$\Gamma$ 为包含圆周 $|z| = 1$ 在内的任何正向简单闭曲线。
+\end{problem}
+
+\begin{problem}{例 3.13（多连通区域内的不定积分或变上限积分）}{第三章 \quad §2 柯西积分定理}
+试证
+\[
+\int_1^z \frac{\dd\zeta}{\zeta} = \operatorname{Ln} z \quad (z \in G: z \neq 0, \infty),
+\]
+其中积分路径是不过原点，且连接点 $z_0 = 1$ 和点 $z$ 的任意逐段光滑曲线。
+\end{problem}
+
+\begin{problem}{例 3.14}{第三章 \quad §3 柯西积分公式及其推论}
+设 $C$ 为圆周 $|\zeta| = 2$，用柯西积分公式计算
+\[
+\int_C \frac{\zeta}{(9 - \zeta^2)(\zeta + \mathrm{i})}\,\dd\zeta.
+\]
+\end{problem}
+
+\begin{problem}{例 3.15}{第三章 \quad §3 柯西积分公式及其推论}
+计算积分 $\int_{|z-\mathrm{i}|=\frac{1}{2}} \frac{1}{z(z^2 + 1)}\,\dd z$。
+\end{problem}
+
+\begin{problem}{例 3.16}{第三章 \quad §3 柯西积分公式及其推论}
+设函数 $f(z)$ 在闭圆 $|z| \leqslant R$ 上解析。如果存在 $a > 0$，使当 $|z| = R$ 时，$|f(z)| > a$，且 $|f(0)| < a$，试证在圆 $|z| < R$ 内 $f(z)$ 至少有一个零点。
+\end{problem}
+
+\begin{problem}{例 3.17}{第三章 \quad §3 柯西积分公式及其推论}
+计算积分
+\[
+\int_C \frac{\cos z}{(z - \mathrm{i})^3}\,\dd z,
+\]
+其中 $C$ 是绕 $\mathrm{i}$ 一周的正向周线。
+\end{problem}
+
+\begin{problem}{例 3.18}{第三章 \quad §3 柯西积分公式及其推论}
+计算积分 $\int_C \frac{e^z}{(z^2 + 1)^2}\,\dd z$，其中 $C$ 为正向圆周：$|z| = r > 1$。
+\end{problem}
+
+\begin{problem}{例 3.19}{第三章 \quad §3 柯西积分公式及其推论}
+如果函数 $f(z)$ 为一整函数，且有使 $\operatorname{Re} f(z) < M$ 的实数 $M$ 存在，试证 $f(z)$ 为常数。
+\end{problem}
+
+\begin{problem}{例 3.20}{第三章 \quad §3 柯西积分公式及其推论}
+设 $f(z)$ 是整函数，$n$ 为正整数。试证，当
+\[
+\lim_{z \to \infty} \frac{f(z)}{z^n} = 0
+\]
+时，$f(z)$ 至多是 $n - 1$ 次多项式。
+\end{problem}
+
+\begin{problem}{例 3.21}{第三章 \quad §4 解析函数与调和函数的关系}
+验证 $u(x,y) = x^3 - 3xy^2$ 是 $z$ 平面上的调和函数，并求以 $u(x,y)$ 为实部的解析函数 $f(z)$，使满足 $f(0) = \mathrm{i}$。
+\end{problem}
+
+\begin{problem}{例 3.22}{第三章 \quad §4 解析函数与调和函数的关系}
+验证 $v(x,y) = \arctan\frac{y}{x}$ $(x > 0)$ 在右半 $z$ 平面内是调和函数，并求以此为虚部的解析函数 $f(z)$。
+\end{problem}
+
+\begin{problem}{例 3.23}{第三章 \quad §5 平面向量场——解析函数的应用（一）}
+考察复势为 $f(z) = az$ 的流动情况。
+\end{problem}
+
+\begin{problem}{例 3.24}{第三章 \quad §5 平面向量场——解析函数的应用（一）}
+设复势为 $f(z) = z^2$，试确定其流线、势线和速度。
+\end{problem}
+
+\booksection{课后习题}
+
+\begin{problem}{习题 3.(一) 1}{第三章 \quad 习题（一）}
+计算积分 $\int_C (x - y + \mathrm{i}x^2)\,\dd z$，积分路径 $C$ 是连接由 $0$ 到 $1 + \mathrm{i}$ 的直线段。
+\end{problem}
+
+\begin{problem}{习题 3.(一) 2}{第三章 \quad 习题（一）}
+计算积分 $\int_{-1}^{1} |z|\,\dd z$，积分路径是：
+\begin{enumerate}
+  \item 直线段；
+  \item 上半单位圆周；
+  \item 下半单位圆周。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 3.(一) 3}{第三章 \quad 习题（一）}
+利用积分估值，证明：
+\begin{enumerate}
+  \item $\left|\int_C (x^2 + \mathrm{i}y^2)\,\dd z\right| \leqslant 2$，其中 $C$ 是连接 $-\mathrm{i}$ 到 $\mathrm{i}$ 的直线段；
+  \item $\left|\int_C (x^2 + \mathrm{i}y^2)\,\dd z\right| \leqslant \pi$，其中 $C$ 是连接 $-\mathrm{i}$ 到 $\mathrm{i}$ 的右半圆周。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 3.(一) 4}{第三章 \quad 习题（一）}
+不用计算，验证下列积分之值为零，其中 $C$ 均为单位圆周 $|z| = 1$：
+\begin{enumerate}
+  \item $\int_C \frac{\dd z}{\cos z}$；
+  \item $\int_C \frac{\dd z}{z^2 + 2z + 2}$；
+  \item $\int_C \frac{e^z\,\dd z}{z^2 + 5z + 6}$；
+  \item $\int_C z\cos z^2\,\dd z$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 3.(一) 5}{第三章 \quad 习题（一）}
+计算：
+\begin{enumerate}
+  \item $\int_{-2}^{-2+\mathrm{i}} (z + 2)^2\,\dd z$；
+  \item $\int_0^{\pi+2\mathrm{i}} \cos\frac{z}{2}\,\dd z$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 3.(一) 6}{第三章 \quad 习题（一）}
+求积分
+\[
+\int_0^{2\pi a} (2z^2 + 8z + 1)\,\dd z
+\]
+之值，其中积分路径是连接 $0$ 到 $2\pi a$ 的摆线：
+\[
+x = a(\theta - \sin\theta), \qquad y = a(1 - \cos\theta).
+\]
+\end{problem}
+
+\begin{problem}{习题 3.(一) 7}{第三章 \quad 习题（一）}
+（分部积分法）设函数 $f(z)$、$g(z)$ 在单连通区域 $D$ 内解析，$\alpha$、$\beta$ 是 $D$ 内两点，试证
+\[
+\int_\alpha^\beta f(z) g'(z)\,\dd z = f(z) g(z)\Big|_\alpha^\beta - \int_\alpha^\beta g(z) f'(z)\,\dd z.
+\]
+\end{problem}
+
+\begin{problem}{习题 3.(一) 8}{第三章 \quad 习题（一）}
+由积分 $\int_C \frac{\dd z}{z + 2}$ 之值证明
+\[
+\int_0^\pi \frac{1 + 2\cos\theta}{5 + 4\cos\theta}\,\dd\theta = 0,
+\]
+其中 $C$ 取单位圆周 $|z| = 1$。
+\end{problem}
+
+\begin{problem}{习题 3.(一) 9}{第三章 \quad 习题（一）}
+计算（$C: |z| = 2$）：
+\begin{enumerate}
+  \item $\int_C \frac{2z^2 - z + 1}{z - 1}\,\dd z$；
+  \item $\int_C \frac{2z^2 - z + 1}{(z - 1)^2}\,\dd z$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 3.(一) 10}{第三章 \quad 习题（一）}
+计算积分
+\[
+\int_{C_j} \frac{\sin\frac{\pi}{4}z}{z^2 - 1}\,\dd z \quad (j = 1, 2, 3),
+\]
+其中：
+\begin{enumerate}
+  \item $C_1: |z + 1| = \frac{1}{2}$；
+  \item $C_2: |z - 1| = \frac{1}{2}$；
+  \item $C_3: |z| = 2$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 3.(一) 11}{第三章 \quad 习题（一）}
+求积分
+\[
+\int_C \frac{e^z}{z}\,\dd z \quad (C: |z| = 1),
+\]
+从而证明
+\[
+\int_0^\pi e^{\cos\theta}\cos(\sin\theta)\,\dd\theta = \pi.
+\]
+\end{problem}
+
+\begin{problem}{习题 3.(一) 12}{第三章 \quad 习题（一）}
+设 $C$ 表示圆周 $x^2 + y^2 = 3$，$f(z) = \int_C \frac{3\zeta^2 + 7\zeta + 1}{\zeta - z}\,\dd\zeta$，求 $f'(1 + \mathrm{i})$。\\
+\textbf{提示} 令 $\varphi(\zeta) = 3\zeta^2 + 7\zeta + 1$。
+\end{problem}
+
+\begin{problem}{习题 3.(一) 13}{第三章 \quad 习题（一）}
+设 $C: z = z(t)$ $(\alpha \leqslant t \leqslant \beta)$ 为区域 $D$ 内的光滑曲线，$f(z)$ 于区域 $D$ 内单叶解析且 $f'(z) \neq 0$，$w = f(z)$ 将 $C$ 映成曲线 $\Gamma$，求证 $\Gamma$ 亦为光滑曲线。\\
+\textbf{提示} 光滑曲线 $C$ 的特点是：$C$ 是若尔当曲线且 $z'(t) \neq 0$ 在 $\alpha \leqslant t \leqslant \beta$ 上连续。现要证 $\Gamma: w = f[z(t)]$ 亦具有类似的性质。
+\end{problem}
+
+\begin{problem}{习题 3.(一) 14}{第三章 \quad 习题（一）}
+同前题的假设，证明积分换元公式
+\[
+\int_\Gamma \Phi(w)\,\dd w = \int_C \Phi[f(z)] f'(z)\,\dd z,
+\]
+其中 $\Phi(w)$ 沿 $\Gamma$ 连续。
+\end{problem}
+
+\begin{problem}{习题 3.(一) 15}{第三章 \quad 习题（一）}
+试证下述定理（无界区域的柯西积分公式）：设 $C$ 为一简单闭曲线，$D$ 为 $C$ 之外部区域，$f(z)$ 在 $D$ 内解析，在 $D \cup C$ 上连续，又 $\lim_{z \to \infty} f(z) = A$ $(A \neq \infty)$，则
+\[
+\frac{1}{2\pi\mathrm{i}} \int_{C^-} \frac{f(\zeta)}{\zeta - z}\,\dd\zeta = \begin{cases} -A, & z \in C \text{ 的内部},\\ f(z) - A, & \text{其他}. \end{cases}
+\]
+这里 $C^-$ 的方向为顺时针方向，对区域 $D$ 来说是正方向。
+\end{problem}
+
+\begin{problem}{习题 3.(一) 16}{第三章 \quad 习题（一）}
+分别由下列条件求解析函数 $f(z) = u + \mathrm{i}v$：
+\begin{enumerate}
+  \item $u = x^2 + xy - y^2$，$f(\mathrm{i}) = -1 + \mathrm{i}$；
+  \item $u = e^x(x\cos y - y\sin y)$，$f(0) = 0$；
+  \item $v = \frac{y}{x^2 + y^2}$，$f(2) = 0$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 3.(一) 17}{第三章 \quad 习题（一）}
+设函数 $f(z)$ 在区域 $D$ 内解析，试证：
+\begin{enumerate}
+  \item $\left(\frac{\partial^2}{\partial x^2} + \frac{\partial^2}{\partial y^2}\right) f(z) = 4\frac{\partial^2 f(z)}{\partial z\,\partial\bar{z}}$；
+  \item $\left(\frac{\partial^2}{\partial x^2} + \frac{\partial^2}{\partial y^2}\right) |f(z)|^2 = 4|f'(z)|^2$。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 3.(一) 18}{第三章 \quad 习题（一）}
+设函数 $f(z)$ 在区域 $D$ 内解析，且 $f'(z) \neq 0$，试证 $\ln|f'(z)|$ 为区域 $D$ 内的调和函数。
+\end{problem}
+
+\begin{problem}{习题 3.(一) 19}{第三章 \quad 习题（一）}
+证明：若 $f(z)$ 在由简单闭曲线 $C$ 所围成的闭区域 $\overline{G}$ 上解析，点 $z_1, z_2, \cdots, z_n$ 是 $C$ 内部任意 $n$ 个不同的点，且
+\[
+g_n(z) = (z - z_1)(z - z_2)\cdots(z - z_n),
+\]
+则
+\[
+p(z) = \frac{1}{2\pi\mathrm{i}} \int_C \frac{f(\zeta)[g_n(\zeta) - g_n(z)]}{g_n(\zeta)(\zeta - z)}\,\dd\zeta
+\]
+是与 $f(z)$ 在点 $z_1, z_2, \cdots, z_n$ 相等的 $n - 1$ 次多项式。
+\end{problem}
+
+\begin{problem}{习题 3.(一) 20}{第三章 \quad 习题（一）}
+某流动的复势为 $f(z) = \frac{1}{z^2 - 1}$，试分别求出沿圆周：
+\begin{enumerate}
+  \item $C_1: |z - 1| = \frac{1}{2}$；
+  \item $C_2: |z + 1| = \frac{1}{2}$；
+  \item $C_3: |z| = 3$
+\end{enumerate}
+的流量及环量。
+\end{problem}
+
+\begin{problem}{习题 3.(二) 1}{第三章 \quad 习题（二）}
+设函数 $f(z)$ 在 $0 < |z| < 1$ 内解析，且沿任何圆周 $C: |z| = r$ $(0 < r < 1)$ 的积分值为零。问 $f(z)$ 是否必须在 $z = 0$ 处解析？试举例说明之。
+\end{problem}
+
+\begin{problem}{习题 3.(二) 2}{第三章 \quad 习题（二）}
+设 $D$ 为从复平面上去掉 $O$ 点及负实轴后所剩下的区域，$\Gamma$ 是 $D$ 内以 $z = 1$ 为起点、$\alpha$ 为终点的曲线，试证
+\[
+\int_\Gamma \frac{\dd z}{z} = \ln\alpha.
+\]
+\end{problem}
+
+\begin{problem}{习题 3.(二) 3}{第三章 \quad 习题（二）}
+试证
+\[
+\left|\int_C \frac{z + 1}{z - 1}\,\dd z\right| \leqslant 8\pi,
+\]
+其中 $C$ 为圆周 $|z - 1| = 2$。
+\end{problem}
+
+\begin{problem}{习题 3.(二) 4}{第三章 \quad 习题（二）}
+$\int_0^z \frac{\dd z}{z^2 - 1}$（积分路径不经过 $\pm 1$）表示怎样一个多值函数？
+\end{problem}
+
+\begin{problem}{习题 3.(二) 5}{第三章 \quad 习题（二）}
+设 $f(z)$ 在 $|z| < 1$ 内解析，在 $|z| \leqslant 1$ 上连续且 $f(0) = 1$，求积分
+\[
+\frac{1}{2\pi\mathrm{i}} \int_{|z|=1} \left[2 \pm \left(z + \frac{1}{z}\right)\right] \frac{f(z)}{z}\,\dd z,
+\]
+并由此证明
+\[
+\frac{2}{\pi} \int_0^{2\pi} f(e^{\mathrm{i}\theta})\cos^2\frac{\theta}{2}\,\dd\theta = 2 + f'(0), \qquad
+\frac{2}{\pi} \int_0^{2\pi} f(e^{\mathrm{i}\theta})\sin^2\frac{\theta}{2}\,\dd\theta = 2 - f'(0).
+\]
+\end{problem}
+
+\begin{problem}{习题 3.(二) 6}{第三章 \quad 习题（二）}
+试证
+\[
+\left(\frac{z^n}{n!}\right)^2 = \frac{1}{2\pi\mathrm{i}} \int_C \frac{z^n e^{z\zeta}}{n!\,\zeta^n} \cdot \frac{\dd\zeta}{\zeta},
+\]
+其中 $C$ 为含有原点 $\zeta = 0$ 的围线，$n$ 为正整数。
+\end{problem}
+
+\begin{problem}{习题 3.(二) 7}{第三章 \quad 习题（二）}
+设：
+\begin{enumerate}
+  \item $f(z)$ 在 $|z| \leqslant 1$ 上连续；
+  \item 对任意的 $r$ $(0 < r < 1)$，$\int_{|z|=r} f(z)\,\dd z = 0$。
+\end{enumerate}
+试证 $\int_{|z|=1} f(z)\,\dd z = 0$。
+\end{problem}
+
+\begin{problem}{习题 3.(二) 8}{第三章 \quad 习题（二）}
+设：
+\begin{enumerate}
+  \item 函数 $f(z)$ 当 $|z - z_0| > r_0 > 0$ 时是连续的；
+  \item $M(r)$ 表示 $|f(z)|$ 在 $K_r: |z - z_0| = r > r_0$ 上的最大值；
+  \item $\lim_{r \to +\infty} r M(r) = 0$。
+\end{enumerate}
+试证
+\[
+\lim_{r \to +\infty} \int_{K_r} f(z)\,\dd z = 0.
+\]
+\textbf{提示} 应用积分估值定理。
+\end{problem}
+
+\begin{problem}{习题 3.(二) 9}{第三章 \quad 习题（二）}
+证明：
+\begin{enumerate}
+  \item 若函数 $f(z)$ 在点 $z = a$ 的邻域内连续，则
+  \[
+  \lim_{r \to 0} \int_{|z-a|=r} \frac{f(z)}{z - a}\,\dd z = 2\pi\mathrm{i} f(a);
+  \]
+  \item 若函数 $f(z)$ 在原点 $z = 0$ 的邻域内连续，则
+  \[
+  \lim_{r \to 0} \int_0^{2\pi} f(r e^{\mathrm{i}\theta})\,\dd\theta = 2\pi f(0).
+  \]
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 3.(二) 10}{第三章 \quad 习题（二）}
+设 $f(z)$ 在有界闭区域 $\overline{D}$ 上解析，$\gamma$ 是 $\overline{D}$ 的边界，$z$ 与 $z_0$ 是 $D$ 内两点，求证
+\[
+\frac{f(z) - f(z_0)}{z - z_0} - f'(z_0) = \frac{1}{2\pi\mathrm{i}} \int_\gamma \frac{z - z_0}{(\zeta - z)(\zeta - z_0)^2} f(\zeta)\,\dd\zeta.
+\]
+\end{problem}
+
+\begin{problem}{习题 3.(二) 11}{第三章 \quad 习题（二）}
+若函数 $f(z)$ 在区域 $D$ 内解析，$C$ 为 $D$ 内以 $a$、$b$ 为端点的直线段。试证存在数 $\lambda$ $(|\lambda| \leqslant 1)$ 与 $\zeta \in C$，使得
+\[
+f(b) - f(a) = \lambda(b - a) f'(\zeta).
+\]
+\end{problem}
+
+\begin{problem}{习题 3.(二) 12}{第三章 \quad 习题（二）}
+如果在 $|z| < 1$ 内函数 $f(z)$ 解析，且
+\[
+|f(z)| \leqslant \frac{1}{1 - |z|},
+\]
+试证
+\[
+|f^{(n)}(0)| \leqslant (n + 1)!\left(1 + \frac{1}{n}\right)^n < e(n + 1)! \quad (n = 1, 2, \cdots).
+\]
+\textbf{提示} 可取积分路径为圆周 $C: |z| = \frac{n}{n + 1}$，然后应用柯西高阶导数公式。
+\end{problem}
+
+\begin{problem}{习题 3.(二) 13}{第三章 \quad 习题（二）}
+试用莫雷拉定理证明：在区域 $G$ 内，不可能存在同时满足下列条件的函数 $f(z)$：
+\begin{enumerate}
+  \item $f(z)$ 在 $G$ 内连续；
+  \item 除了在 $G$ 内某一线段 $l$ 上的点处不解析外，$f(z)$ 在 $G$ 内解析。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 3.(二) 14}{第三章 \quad 习题（二）}
+设 $f(z)$ 为非常数的整函数，又设 $R$、$M$ 为任意正数，试证满足 $|z| > R$ 且 $|f(z)| > M$ 的 $z$ 必存在。\\
+\textbf{提示} 用反证法，并应用刘维尔定理。
+\end{problem}
+
+\begin{problem}{习题 3.(二) 15}{第三章 \quad 习题（二）}
+已知 $u + v = (x - y)(x^2 + 4xy + y^2) - 2(x + y)$，试确定解析函数 $f(z) = u + \mathrm{i}v$。
+\end{problem}
+
+\begin{problem}{习题 3.(二) 16}{第三章 \quad 习题（二）}
+设：
+\begin{enumerate}
+  \item 区域 $D$ 是有界区域，其边界是周线或复周线 $C$；
+  \item 函数 $f_1(z)$ 及 $f_2(z)$ 在 $D$ 内解析，在闭域 $\overline{D} = D + C$ 上连续；
+  \item 沿 $C$，$f_1(z) = f_2(z)$。
+\end{enumerate}
+试证在整个闭域 $\overline{D}$ 上，$f_1(z) \equiv f_2(z)$。
+\end{problem}

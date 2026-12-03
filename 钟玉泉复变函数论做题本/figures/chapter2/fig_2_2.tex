@@ -1,0 +1,49 @@
+\begin{tikzpicture}[scale=0.72]
+  % L1
+  \begin{scope}[shift={(-4.6,0)}]
+    \draw[axis] (-1.2,0) -- (1.8,0) node[below] {$x$};
+    \draw[axis] (0,-1.4) -- (0,1.6) node[left] {$y$};
+    \node[below left] at (0,0) {$O$};
+    \coordinate (A) at (0.8,0.8);
+    \coordinate (B) at (0.8,-0.8);
+    \fill (A) circle (1.4pt) node[above right] {$1+\mathrm{i}$};
+    \fill (B) circle (1.4pt) node[below] {$1-\mathrm{i}$};
+    \draw (0,0) -- (A);
+    \draw (0,0) -- (B);
+    \draw[thick,postaction={decorate},decoration={markings,mark=at position 0.5 with {\arrow{>}}}]
+      (A) .. controls (1.5,0.2) and (1.5,-0.2) .. (B);
+    \node[right] at (1.35,0.25) {$L_1$};
+  \end{scope}
+  % L2
+  \begin{scope}[shift={(0,0)}]
+    \draw[axis] (-1.5,0) -- (1.8,0) node[below] {$x$};
+    \draw[axis] (0,-1.4) -- (0,1.6) node[left] {$y$};
+    \node[below left] at (0,0) {$O$};
+    \coordinate (A) at (0.8,0.8);
+    \coordinate (B) at (0.8,-0.8);
+    \fill (A) circle (1.4pt) node[above right] {$1+\mathrm{i}$};
+    \fill (B) circle (1.4pt) node[below] {$1-\mathrm{i}$};
+    \draw (0,0) -- (A);
+    \draw (0,0) -- (B);
+    \draw[thick,postaction={decorate},decoration={markings,mark=at position 0.35 with {\arrow{>}}}]
+      (A) .. controls (-1.1,1.3) and (-1.1,-1.3) .. (B);
+    \node[above left] at (-0.65,0.55) {$L_2$};
+  \end{scope}
+  % L3
+  \begin{scope}[shift={(4.6,0)}]
+    \draw[axis] (-1.2,0) -- (1.8,0) node[below] {$x$};
+    \draw[axis] (0,-1.4) -- (0,1.6) node[left] {$y$};
+    \node[below left] at (0,0) {$O$};
+    \coordinate (A) at (0.8,0.8);
+    \coordinate (B) at (0.8,-0.8);
+    \fill (A) circle (1.4pt) node[above right] {$1+\mathrm{i}$};
+    \fill (B) circle (1.4pt) node[below] {$1-\mathrm{i}$};
+    \draw (0,0) -- (A);
+    \draw (0,0) -- (B);
+    \draw[thick,postaction={decorate},decoration={markings,mark=at position 0.72 with {\arrow{>}}}]
+      (A) .. controls (-0.8,1.5) and (-1.0,-1.2) .. (0.3,-0.6)
+      .. controls (1.1,-0.2) and (0.2,1.1) .. (-0.3,0.4)
+      .. controls (-0.7,-0.2) and (0.2,-1.1) .. (B);
+    \node[below right] at (0.4,-0.8) {$L_3$};
+  \end{scope}
+\end{tikzpicture}

@@ -1,0 +1,19 @@
+\begin{tikzpicture}[scale=0.75]
+  % 图 7.21: |z+i|>sqrt(2), |z-i|<sqrt(2)
+  \fill[gray!25] (-2.2,-1.4) rectangle (2.2,2.6);
+  \fill[white] (0,1.0) circle (1.414);
+  \fill[gray!25] (0,-1.0) circle (1.414);
+  \draw[thick] (0,1.0) circle (1.414);
+  \begin{scope}
+    \clip (-2.2,-0.2) rectangle (2.2,2.6);
+    \draw[thick] (0,-1.0) circle (1.414);
+  \end{scope}
+  \draw[axis] (-2.2,0) -- (2.3,0) node[below] {$x$};
+  \draw[axis] (0,-1.4) -- (0,2.7) node[left] {$y$};
+  \node[below left] at (0,0) {$O$};
+  \node[below] at (-1.0,0) {$-1$};
+  \node[below] at (1.0,0) {$1$};
+  \fill (0,1.0) circle (1.2pt) node[left] {$\mathrm{i}$};
+  \fill (0,-1.0) circle (1.2pt) node[left] {$-\mathrm{i}$};
+  \node[draw,circle,inner sep=1.2pt] at (1.7,2.1) {$z$};
+\end{tikzpicture}

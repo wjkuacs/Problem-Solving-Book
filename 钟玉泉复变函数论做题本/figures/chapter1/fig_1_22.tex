@@ -1,0 +1,18 @@
+\begin{tikzpicture}[scale=0.55]
+  \draw[axis] (-3.2,0) -- (5.0,0) node[below] {$x$};
+  \draw[axis] (0,-1.8) -- (0,5.8) node[left] {$y$};
+  \node[below left] at (0,0) {$O$};
+  \coordinate (z1) at (0,-1);
+  \coordinate (z2) at (4,1);
+  \coordinate (z3) at (2,5);
+  \coordinate (z4) at (-2,3);
+  \coordinate (z0) at (1,2);
+  \draw[thick] (z1) -- (z2) -- (z3) -- (z4) -- cycle;
+  \draw (z1) -- (z3);
+  \draw (z2) -- (z4);
+  \node[below right] at (z1) {$z_1$};
+  \node[right] at (z2) {$z_2$};
+  \node[above] at (z3) {$z_3$};
+  \node[left] at (z4) {$z_4$};
+  \node[below right] at (z0) {$z_0$};
+\end{tikzpicture}

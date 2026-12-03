@@ -1,0 +1,18 @@
+\begin{tikzpicture}[scale=0.9]
+  \draw[axis] (-0.8,0) -- (3.5,0) node[below] {$x$};
+  \draw[axis] (0,-1.6) -- (0,1.6) node[left] {$y$};
+  \node[below left] at (0,0) {$O$};
+  \fill (0,1.1) circle (1.3pt) node[left] {$\mathrm{i}$};
+  \fill (0,-1.1) circle (1.3pt) node[left] {$-\mathrm{i}$};
+  \fill (1.2,0) circle (1.3pt) node[below] {$1$};
+  \fill (2.6,0) circle (1.3pt) node[below] {$A=2$};
+  % Curve OPA
+  \draw[thick,postaction={decorate},decoration={markings,mark=at position 0.45 with {\arrow{>}}}]
+    (0,0) .. controls (0.8,0.7) and (1.8,0.7) .. (2.6,0);
+  \coordinate (z) at (0.55,0.38);
+  \fill (z) circle (1.4pt) node[above left] {$z$};
+  \node[above] at (1.35,0.52) {$P$};
+  \draw[dashed,->] (0,1.1) -- (z);
+  \draw[dashed,->] (0,-1.1) -- (z);
+  \draw[dashed,->] (1.2,0) -- (z);
+\end{tikzpicture}

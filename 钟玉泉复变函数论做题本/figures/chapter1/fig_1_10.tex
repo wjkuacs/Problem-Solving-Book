@@ -1,0 +1,22 @@
+\begin{tikzpicture}[scale=0.75]
+  % (a)
+  \begin{scope}[shift={(-3.0,0)}]
+    \draw[axis] (-1.8,0) -- (2.0,0) node[below] {$x$};
+    \draw[axis] (0,-1.8) -- (0,2.0) node[left] {$y$};
+    \node[below left] at (0,0) {$O$};
+    \draw[thick] (0,0) circle (1.3);
+    \draw[->] (0,0) -- (40:1.3) node[midway,above] {$R$} node[above right] {$z$};
+    \node at (0,-2.3) {\small (a)};
+  \end{scope}
+  % (b)
+  \begin{scope}[shift={(3.0,0)}]
+    \draw[axis] (-1.2,0) -- (2.6,0) node[below] {$x$};
+    \draw[axis] (0,-1.2) -- (0,2.4) node[left] {$y$};
+    \node[below left] at (0,0) {$O$};
+    \coordinate (z0) at (0.7,0.7);
+    \draw[thick] (z0) circle (1.2);
+    \draw[->] (z0) -- ($(z0)+(45:1.2)$) node[midway,above left] {$R$} node[above right] {$z$};
+    \node[below] at (z0) {$z_0$};
+    \node at (0.7,-2.3) {\small (b)};
+  \end{scope}
+\end{tikzpicture}

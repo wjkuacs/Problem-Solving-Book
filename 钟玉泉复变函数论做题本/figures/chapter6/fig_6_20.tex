@@ -1,0 +1,21 @@
+\begin{tikzpicture}[scale=0.85]
+  \draw[axis] (-0.4,0) -- (2.6,0) node[below] {$x$};
+  \draw[axis] (0,-0.4) -- (0,2.6) node[left] {$y$};
+  \node[below left] at (0,0) {$O$};
+  \def\r{0.6}
+  \def\R{2.0}
+  \draw[thick,postaction={decorate},decoration={markings,mark=at position 0.5 with {\arrow{>}}}]
+    (\r,0) -- (\R,0);
+  \draw[thick,postaction={decorate},decoration={markings,mark=at position 0.5 with {\arrow{>}}}]
+    (\R,0) arc (0:90:\R);
+  \draw[thick,postaction={decorate},decoration={markings,mark=at position 0.5 with {\arrow{>}}}]
+    (0,\R) -- (0,\r);
+  \draw[thick,postaction={decorate},decoration={markings,mark=at position 0.5 with {\arrow{>}}}]
+    (0,\r) arc (90:0:\r);
+  \node[below] at (\r,0) {$r$};
+  \node[below] at (\R,0) {$R$};
+  \node[left] at (0,\r) {$r\mathrm{i}$};
+  \node[left] at (0,\R) {$R\mathrm{i}$};
+  \node[above right] at (45:\R) {$C_R$};
+  \node[above right] at (45:\r) {$C_r$};
+\end{tikzpicture}

@@ -1,0 +1,85 @@
+\bookchapter{9}{调和函数}
+\booksection{正文例题}
+
+\begin{problem}{例 9.1}{第九章 \quad §2 泊松积分公式与狄利克雷问题}
+积出上半平面泊松积分公式
+\[
+u(z) = \frac{1}{\pi}\int_{-\infty}^{+\infty} u(t)\cdot\frac{y\,\dd t}{(t - x)^2 + y^2}
+\]
+中的积分，设 $u(t)$ 在实轴的一段 $(\alpha, \beta)$ 上等于 $1$，而在实轴的其余部分上等于 $0$，求在上半平面内调和的函数 $u(z)$。
+\end{problem}
+
+\begin{problem}{例 9.2}{第九章 \quad §2 泊松积分公式与狄利克雷问题}
+设有一个很长的圆柱面是用很薄的导体做成的。这柱面被过它的轴的平面分为两半，一半的电位保持为 $V_0$，另一半接地。现在要求出柱体内任一点的电位。
+\end{problem}
+
+\booksection{课后习题}
+
+\begin{problem}{习题 9.(一) 1}{第九章 \quad 习题（一）}
+设：
+\begin{enumerate}
+  \item $u(x,y)$ 为区域 $D$ 内的调和函数；
+  \item 圆 $|z - a| < R$ 全含于 $D$。
+\end{enumerate}
+求证当 $z = a + r e^{\mathrm{i}\theta}$，$r < R$ 时，
+\[
+u(r, \theta) = \operatorname{Re} f(a + r e^{\mathrm{i}\theta}) = \frac{a_0}{2} + \sum_{n=1}^{\infty} r^n(a_n\cos n\theta + b_n\sin n\theta),
+\]
+且展式是惟一的。
+\end{problem}
+
+\begin{problem}{习题 9.(一) 2}{第九章 \quad 习题（一）}
+如果 $u(z)$ 在 $z$ 平面内是有界的调和函数，试证 $u(z)$ 恒等于常数。
+\end{problem}
+
+\begin{problem}{习题 9.(一) 3}{第九章 \quad 习题（一）}
+设 $f(z)$ 为一整函数且不恒等于常数，$u(x,y) = \operatorname{Re} f(z)$，则对于任一实数 $a$，必有平面上的点 $(x_0, y_0)$，使 $u(x_0, y_0) = a$。
+\end{problem}
+
+\begin{problem}{习题 9.(一) 4}{第九章 \quad 习题（一）}
+设：
+\begin{enumerate}
+  \item $u(x,y)$ 是区域 $D$ 内的调和函数；
+  \item 圆 $K$ 全含于 $D$，$u(x,y)$ 在 $K$ 内恒等于一常数 $a$。
+\end{enumerate}
+求证 $u(x,y)$ 在 $D$ 内恒等于 $a$。
+\end{problem}
+
+\begin{problem}{习题 9.(一) 5}{第九章 \quad 习题（一）}
+设：
+\begin{enumerate}
+  \item $u(x,y)$ 为区域 $D$ 内的调和函数；
+  \item $(x_0, y_0) \in D$，$u(x_0, y_0) = a$；
+  \item $U$ 是 $(x_0, y_0)$ 的一个邻域，$U \subseteq D$。
+\end{enumerate}
+求证 $U$ 内有无穷多个点，$u(x,y)$ 在其上的值都是 $a$。
+\end{problem}
+
+\begin{problem}{习题 9.(一) 6}{第九章 \quad 习题（一）}
+试求在单位圆 $K$ 内调和，在闭圆 $\overline{K}$ 上（除去其上两点 $\alpha$、$\beta$ 外）连续的函数，这个函数在圆弧 $\widehat{\alpha\beta}$ 上取值 $1$，在单位圆周的其余部分上取值 $0$。
+\end{problem}
+
+\begin{problem}{习题 9.(二) 1}{第九章 \quad 习题（二）}
+试用调和函数的平均值定理证明
+\[
+\int_0^\pi \ln(1 - 2r\cos\theta + r^2)\,\dd\theta = 0,
+\]
+其中 $-1 < r < 1$。\\
+\textbf{提示} 当 $0 \leqslant r < 1$ 时，令 $z = r e^{\mathrm{i}\theta}$，考虑 $\operatorname{Ln}(1 - z)$ 在 $|z| < 1$ 内的一个单值解析分支 $\ln(1 - z)$。于是 $u(z) = \operatorname{Re}[\ln(1 - z)]$ 在 $|z| < 1$ 内调和，且有 $u(0) = \operatorname{Re}(\ln 1) = 0$。再利用第二章习题（一）第 21 题的结果；当 $-1 \leqslant r < 0$ 时，可考虑 $\operatorname{Ln}(1 + z)$ 在 $|z| < 1$ 内的一个单值解析分支 $\ln(1 + z)$，再作类似于上段的讨论，即可得到证明。
+\end{problem}
+
+\begin{problem}{习题 9.(二) 2}{第九章 \quad 习题（二）}
+如果两个二元实函数 $u_1(x,y)$ 与 $u_2(x,y)$ 在区域 $D$ 内调和，在闭域 $\overline{D}$ 上连续，且在 $D$ 的所有边界点处有
+\[
+u_1(x,y) = u_2(x,y),
+\]
+试证在 $D$ 内恒有
+\[
+u_1(x,y) = u_2(x,y).
+\]
+\textbf{提示} 考虑 $u(x,y) = u_1(x,y) - u_2(x,y)$。
+\end{problem}
+
+\begin{problem}{习题 9.(二) 3}{第九章 \quad 习题（二）}
+设二元实函数 $u(x,y)$ 是在 $0 < |z| < \rho$ $(< +\infty)$ 内的有界调和函数。试证适当定义 $u(0,0)$ 后，$u(x,y)$ 是在 $|z| < \rho$ 内的调和函数。
+\end{problem}

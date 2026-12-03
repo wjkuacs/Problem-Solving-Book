@@ -1,0 +1,22 @@
+\begin{tikzpicture}[scale=0.9]
+  \draw[axis] (-1.8,0) -- (2.3,0) node[below] {$x$};
+  \draw[axis] (0,-2.0) -- (0,2.1) node[left] {$y$};
+  \node[below left] at (0,0) {$O$};
+  % D1: |z-1|<R (R=0.92)
+  \draw[thick] (1.0,0) circle (0.92);
+  \fill (1.0,0) circle (1.3pt) node[below] {$(1,0)$};
+  \node[above] at (1.0,0.05) {$1$};
+  \node[above right] at (1.45,0.2) {$D_1$};
+  % D2: |z-w|<R, w=(-0.5, 0.866)
+  \draw[thick] (-0.5,0.866) circle (0.92);
+  \fill (-0.5,0.866) circle (1.3pt);
+  \node[above] at (-0.5,0.92) {$\omega$};
+  \node[below] at (-0.55,0.75) {\small $\left(-\frac{1}{2},\frac{\sqrt{3}}{2}\right)$};
+  \node[above left] at (-1.0,1.0) {$D_2$};
+  % D3: |z-w^2|<R, w^2=(-0.5, -0.866)
+  \draw[thick] (-0.5,-0.866) circle (0.92);
+  \fill (-0.5,-0.866) circle (1.3pt);
+  \node[above] at (-0.5,-0.82) {$\omega^2$};
+  \node[below] at (-0.55,-0.96) {\small $\left(-\frac{1}{2},-\frac{\sqrt{3}}{2}\right)$};
+  \node[below left] at (-1.0,-0.8) {$D_3$};
+\end{tikzpicture}
