@@ -147,6 +147,7 @@
    ```
 3. **编译与视觉验收**：
    - 0 个错误，`Output written on main.pdf` 正常生成；
+   - 运行统一验收脚本 `python scripts/verify_book.py <PROJECT_NAME>`（方式 B 加 `--mode B`），确保退出码为 `0`；
    - 用 `fitz`（PyMuPDF）核对 PDF 总页数（封面 + 目录 + 总题数）、抽检页面渲染图，确认无空白异常页、无公式溢出、无 TikZ 越界/遮挡；
    - 清理 `.aux`、`.log`、`.out`、`.toc` 等中间构建产物，**保留 `main.pdf`**。
 
@@ -169,4 +170,5 @@
 - [ ] 仅绘制并插入了题干明确引用的 TikZ 题图，`\input{figures/...}` 路径全部存在且无未引用冗余图
 - [ ] 若采用方式 B，`Xiaomi-OCR-0` 的全部产出均存放在 `<PROJECT_NAME>/ocr/` 内，且扫描识别的文字内容全部以 `.md`（Markdown）形式保存
 - [ ] `xelatex` 两遍编译 0 错误，`main.pdf` 已生成且抽检排版/TikZ 视觉无异常
+- [ ] 已通过 `python scripts/verify_book.py <PROJECT_NAME>`（方式 B 加 `--mode B`）自动验收（0 项错误）
 - [ ] 项目 `README.md` 与根目录 `README.md` 索引均已同步更新，临时文件未误提交（`_work/` 已被 `.gitignore` 忽略）
