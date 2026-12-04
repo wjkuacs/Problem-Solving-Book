@@ -1,0 +1,10 @@
+\begin{tikzpicture}[scale=0.9, >=Stealth]
+  \draw[thick] (0, 0) circle (1.25);
+  \fill (0, 1.25) circle (1.5pt) node[above] {$A$};
+  \fill (0, -1.25) circle (1.5pt) node[below] {$B$};
+  % small ring at angle -25 deg from bottom
+  \coordinate (M) at (1.08, -0.62);
+  \draw[thick, spring] (0, 1.25) -- (M) node[midway, right] {$k$};
+  \draw[thick, fill=white] (M) circle (0.1);
+  \draw[vec] (M) -- (1.08, -1.35) node[right] {$mg$};
+\end{tikzpicture}

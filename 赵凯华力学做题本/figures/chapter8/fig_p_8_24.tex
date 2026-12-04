@@ -1,0 +1,15 @@
+\begin{tikzpicture}[scale=0.9, >=Stealth]
+  \draw[thick] (-1.2, 0.1) arc (120:60:2.4);
+  \draw[ground] (-1.2, 0.1) arc (120:60:2.4) -- (1.2, -0.05) arc (60:120:2.4) -- cycle;
+  % dish
+  \draw[thick] (-0.45, 0.4) -- (-0.45, 0.65);
+  \draw[thick] (-0.65, 0.85) .. controls (-0.55, 0.65) and (-0.35, 0.65) .. (-0.25, 0.85);
+  \node[above left] at (-0.45, 0.85) {\scriptsize $\nu'$};
+  % satellite
+  \draw[thick] (1.2, 1.8) circle (0.12);
+  \node[above left] at (1.15, 1.85) {\scriptsize $\nu$};
+  \draw[vec] (1.2, 1.8) -- (2.0, 1.8) node[below] {\scriptsize $v$};
+  \draw[thin] (-0.45, 0.72) -- (1.85, 2.25);
+  \draw (1.55, 1.8) arc (0:34:0.35);
+  \node at (1.72, 1.92) {\scriptsize $\theta$};
+\end{tikzpicture}

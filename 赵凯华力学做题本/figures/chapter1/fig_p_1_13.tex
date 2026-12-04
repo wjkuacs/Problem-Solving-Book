@@ -1,0 +1,19 @@
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick] (-0.3, 0) -- (3.8, 0);
+  \draw[ground] (-0.3, -0.15) rectangle (3.8, 0);
+  \coordinate (O) at (0, 0);
+  \coordinate (B) at (0.55, 0.32);
+  \coordinate (A) at (2.25, 1.30);
+  \coordinate (Top) at (2.25, 2.55);
+  \draw[thick] (O) -- (3.5, 2.02);
+  % drop and bounce
+  \draw[->, thick] (Top) -- (A);
+  \draw[->, thick] (A) .. controls (1.5, 1.72) and (0.95, 1.08) .. (B);
+  \fill (Top) circle (2.5pt);
+  \draw[<->, thin] (2.4, 1.30) -- (2.4, 2.55) node[midway, right] {$h$};
+  \draw (0.55, 0) arc (0:30:0.55);
+  \node at (0.75, 0.18) {\scriptsize $\theta$};
+  \node[below left] at (O) {$O$};
+  \node[below right] at (A) {$A$};
+  \node[above left] at (B) {$B$};
+\end{tikzpicture}

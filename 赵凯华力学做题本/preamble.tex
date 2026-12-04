@@ -1,0 +1,114 @@
+\usepackage[a4paper, top=1.9cm, bottom=1.8cm, left=2.0cm, right=2.0cm]{geometry}
+\usepackage{amsmath, amssymb, amsfonts, mathtools, esint, bm}
+\usepackage{siunitx}
+\usepackage{enumitem}
+\usepackage{graphicx}
+\usepackage{booktabs, array, tabularx}
+\usepackage{fancyhdr}
+\usepackage{tcolorbox}
+\tcbuselibrary{skins, breakable}
+
+% Force all inline math to use \displaystyle
+\everymath{\displaystyle}
+\allowdisplaybreaks
+\raggedbottom
+
+% TikZ, PGFPlots & CircuiTikZ
+\usepackage{tikz}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage[european, cuteinductors]{circuitikz}
+\usetikzlibrary{
+  arrows.meta,
+  calc,
+  patterns,
+  decorations.pathmorphing,
+  decorations.markings,
+  decorations.pathreplacing,
+  positioning,
+  angles,
+  quotes,
+  shapes.geometric,
+  shapes.misc,
+  intersections,
+  3d
+}
+
+% Common TikZ styles
+\tikzset{
+  >=Stealth,
+  axis/.style={->, >=Stealth, thin},
+  vec/.style={->, >=Stealth, thick},
+  force/.style={->, >=Stealth, thick, red!75!black},
+  vel/.style={->, >=Stealth, thick, blue!75!black},
+  ground/.style={pattern=north east lines, pattern color=gray!60},
+  wall/.style={pattern=north east lines, pattern color=gray!60},
+  spring/.style={decorate, decoration={coil, aspect=0.4, segment length=2.5mm, amplitude=1.5mm}},
+  dot_node/.style={circle, fill=black, inner sep=1.3pt},
+  dashed_line/.style={dashed, gray!80}
+}
+
+% Header & Footer
+\setlength{\headheight}{15pt}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\color{gray!70!black}\leftmark}
+\fancyhead[R]{\small\color{gray!70!black}赵凯华《新概念物理教程·力学》做题本}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Spacing
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\setlength{\abovedisplayskip}{5pt}
+\setlength{\belowdisplayskip}{5pt}
+
+% Hyperref & Bookmarks
+\usepackage[
+  bookmarks=true,
+  bookmarksnumbered=true,
+  bookmarksopen=true,
+  bookmarksopenlevel=2,
+  hidelinks,
+  pdftitle={赵凯华《新概念物理教程·力学》做题本},
+  pdfauthor={赵凯华 罗蔚茵 编著}
+]{hyperref}
+\usepackage{bookmark}
+
+% Problem environment: two problems per page with generous workspace
+\newcounter{probidx}
+\newcounter{pageprob}
+\newenvironment{problem}[2]{%
+  \stepcounter{probidx}%
+  \stepcounter{pageprob}%
+  \pdfbookmark[2]{#1}{prob:\theprobidx}%
+  \par\noindent
+  \begin{tcolorbox}[
+    enhanced,
+    colback=gray!8,
+    colframe=gray!55!black,
+    boxrule=0.6pt,
+    leftrule=3pt,
+    arc=1.5pt,
+    left=8pt, right=8pt, top=4pt, bottom=4pt,
+    before skip=0pt, after skip=8pt
+  ]
+    \textbf{\large #1} \hfill {\small\color{gray!75!black}#2}
+  \end{tcolorbox}
+  \par\noindent\ignorespaces
+}{%
+  \par\vfill
+  \ifnum\value{pageprob}>1
+    \setcounter{pageprob}{0}%
+    \clearpage
+  \fi
+}
+
+% Helper to start a new section cleanly (resets 2-per-page counter)
+\newcommand{\probsection}[1]{%
+  \clearpage
+  \setcounter{pageprob}{0}%
+  \section*{#1}%
+  \addcontentsline{toc}{section}{#1}%
+}

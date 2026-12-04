@@ -1,0 +1,14 @@
+\begin{tikzpicture}[scale=0.88, >=Stealth]
+  % shaft & wheel
+  \draw[thick] (0, 0) -- (0, 2.4);
+  \draw[thick, fill=white] (-0.12, 0.8) rectangle (0.12, 1.5);
+  \draw[thick] (-0.6, 1.8) ellipse (0.6 and 0.16);
+  \draw[thick, fill=gray!15] (0, 1.8) ellipse (0.6 and 0.16);
+  % pulley & falling mass
+  \draw[thick] (0.12, 1.15) -- (1.8, 1.15);
+  \draw[thick] (1.8, 1.0) circle (0.15);
+  \draw[thick] (1.95, 1.0) -- (1.95, 0.45);
+  \draw[thick, fill=white] (1.78, 0.15) rectangle (2.12, 0.45);
+  \node at (1.95, 0.3) {\scriptsize $m$};
+  \node[above] at (0.85, 1.15) {\scriptsize $R$};
+\end{tikzpicture}

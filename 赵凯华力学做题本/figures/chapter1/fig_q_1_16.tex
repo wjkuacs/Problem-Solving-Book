@@ -1,0 +1,24 @@
+\begin{tikzpicture}[scale=0.88, >=Stealth]
+  % bank & water
+  \draw[thick] (-1.2, 0.25) -- (3.8, 0.25);
+  \draw[thick] (3.8, 0) -- (3.8, 1.55) -- (5.2, 1.55);
+  \draw[ground] (3.8, 0) rectangle (5.2, 0.25);
+  \foreach \x in {-1.0, -0.4, ..., 3.4} {
+    \draw[thin, gray] (\x, 0.1) -- (\x+0.3, 0.1);
+  }
+  % boat
+  \draw[thick, fill=white] (0.0, 0.2) -- (1.6, 0.2) -- (1.85, 0.42) -- (-0.25, 0.42) -- cycle;
+  % person on bank
+  \draw[thick] (4.35, 1.95) circle (0.12);
+  \draw[thick] (4.35, 1.83) -- (4.35, 1.55);
+  \draw[thick] (4.35, 1.75) -- (4.1, 1.72);
+  % rope
+  \draw[thick] (1.7, 0.42) -- (4.1, 1.72);
+  \draw[->] (2.25, 0.72) -- (2.75, 0.99) node[above left] {$v_0$};
+  \draw[->] (1.2, 0.32) -- (1.75, 0.32) node[right] {\scriptsize $v=?$};
+  % angle theta and height h
+  \draw[dashed] (1.7, 0.42) -- (3.8, 0.42);
+  \draw (2.2, 0.42) arc (0:28:0.5);
+  \node at (2.42, 0.56) {\scriptsize $\theta$};
+  \draw[<->] (4.05, 0.25) -- (4.05, 1.55) node[midway, right] {\scriptsize $h$};
+\end{tikzpicture}

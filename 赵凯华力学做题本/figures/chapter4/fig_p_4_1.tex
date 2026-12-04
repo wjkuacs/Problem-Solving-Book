@@ -1,0 +1,15 @@
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \coordinate (A) at (0, 2.0);
+  \coordinate (B) at (0, 0);
+  \coordinate (C) at (1.5, 0);
+  \coordinate (M) at (1.5, 2.0);
+  \draw[thin] (A) -- (M) node[midway, above] {$d_1$};
+  \draw[thin] (B) -- (M) node[midway, above left] {$d_2$};
+  \draw[thin] (C) -- (M) node[midway, right] {$d_3$};
+  \draw[thin] (B) -- (C);
+  \fill (A) circle (1.5pt) node[left] {$A$};
+  \fill (B) circle (1.5pt) node[left] {$B$};
+  \fill (C) circle (1.5pt) node[right] {$C$};
+  \shade[ball color=black!75] (M) circle (0.12) node[right=3pt] {$m$};
+  \draw[vec] (M) -- (1.5, 1.3) node[right] {$v$};
+\end{tikzpicture}

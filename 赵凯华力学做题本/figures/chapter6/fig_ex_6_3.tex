@@ -1,0 +1,12 @@
+\begin{tikzpicture}[scale=0.9, >=Stealth]
+  \draw[thick] (-0.2, 0) -- (3.8, 0);
+  \draw[ground] (-0.2, -0.15) rectangle (3.8, 0);
+  \draw[thick] (0, 0) -- (0, 1.1);
+  \draw[ground] (-0.18, 0) rectangle (0, 1.1);
+  \draw[thick, spring] (0, 0.4) -- (1.5, 0.4) node[midway, above=5pt] {$k$};
+  \draw[thick, fill=white] (1.5, 0) rectangle (2.15, 0.75);
+  \node at (1.82, 0.37) {$M$};
+  \draw[thick, fill=gray!20] (3.2, 0.32) -- (2.9, 0.32) .. controls (2.75, 0.37) .. (2.9, 0.42) -- (3.2, 0.42) -- cycle;
+  \node[right] at (3.25, 0.37) {$m$};
+  \draw[->] (2.75, 0.37) -- (2.25, 0.37) node[midway, above] {$v_1$};
+\end{tikzpicture}

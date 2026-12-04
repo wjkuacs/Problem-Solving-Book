@@ -1,0 +1,14 @@
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \coordinate (A) at (0, 0);
+  \coordinate (B) at (3.2, 0);
+  \coordinate (C) at (3.2, 2.2);
+  \coordinate (D) at (1.92, 1.32);
+  \draw[thick] (A) -- (B) -- (C) -- cycle;
+  \draw[thin] (B) -- (D);
+  % right angle at D
+  \draw ($(D)!0.2cm!(B)$) -- ($($(D)!0.2cm!(B)$)!0.2cm!90:(B)$) -- ($(D)!0.2cm!(C)$);
+  \node[below left] at (A) {$A$};
+  \node[below right] at (B) {$B$};
+  \node[above right] at (C) {$C$};
+  \node[above left] at (D) {$D$};
+\end{tikzpicture}

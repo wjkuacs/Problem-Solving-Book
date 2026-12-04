@@ -1,0 +1,13 @@
+\begin{tikzpicture}[scale=0.88, >=Stealth]
+  \draw[thick] (-0.5, 2.8) -- (0.5, 2.8);
+  \draw[ground] (-0.5, 2.8) rectangle (0.5, 2.98);
+  \draw[thick, spring] (0, 2.8) -- (0, 1.7);
+  \node[right] at (0.2, 2.25) {$k$};
+  \draw[thick] (0, 1.7) -- (-0.55, 0.45) -- (0.55, 0.45) -- (0, 1.7);
+  \node[left] at (-0.6, 0.45) {$M$};
+  \shade[ball color=gray!60] (0, 1.1) circle (0.14);
+  \node[left] at (-0.22, 1.1) {$m$};
+  \draw[dashed] (0.18, 1.1) -- (0.9, 1.1);
+  \draw[dashed] (0.55, 0.45) -- (0.9, 0.45);
+  \draw[<->, thin] (0.75, 0.45) -- (0.75, 1.1) node[midway, right] {$h$};
+\end{tikzpicture}

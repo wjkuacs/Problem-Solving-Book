@@ -1,0 +1,14 @@
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick] (-0.6, 0) -- (0.6, 0);
+  \draw[ground] (-0.6, -0.15) rectangle (0.6, 0);
+  \coordinate (O) at (0, 0);
+  \coordinate (M) at (0.85, 1.9);
+  \draw[dashed] (O) -- (0, 2.3);
+  \draw[thick] (O) -- (M) node[midway, left] {$l$};
+  \shade[ball color=gray!60] (M) circle (0.16);
+  \node[right] at (1.0, 1.9) {$m$};
+  % spiral spring at O
+  \draw[thin] (0, 0) plot[domain=0:3.5*pi, samples=60, variable=\t] ({0.025*\t*cos(\t r)}, {0.025*\t*sin(\t r)});
+  \draw (0, 0.85) arc (90:66:0.85);
+  \node at (0.18, 0.98) {\scriptsize $\theta$};
+\end{tikzpicture}

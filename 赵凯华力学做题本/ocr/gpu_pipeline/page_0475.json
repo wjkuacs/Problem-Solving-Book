@@ -1,0 +1,285 @@
+{
+  "mode": "region",
+  "regions": 20,
+  "markdown": "$$\n\\tilde {v} = \\frac {\\mathrm{d} \\tilde {s}}{\\mathrm{d} t} = \\mathrm{i} \\omega \\tilde {s},\n$$\n\n$$\n\\widetilde {a} = \\frac {\\mathrm{d} ^ {2} \\widetilde {s}}{\\mathrm{d} t ^ {2}} = (\\mathrm{i} \\omega) ^ {2} \\widetilde {s} = - \\omega^ {2} \\widetilde {s},\n$$\n\n亦即，对 \\(t\\) 求导数相当于乘上一个因子 \\(\\mathrm{i}\\omega\\) ，运算起来十分方便。\n\n我们有时候需要计算两个同频简谐量乘积在一个周期里的平均值，如平均功率，这也可以用复数来运算。设两个同频简谐量为\n\n$$\n\\left\\{ \\begin{array}{l} a _ {1} (t) = A _ {1} \\cos (\\omega t + \\Phi_ {1}), \\\\ a _ {2} (t) = A _ {2} \\cos (\\omega t + \\Phi_ {2}), \\end{array} \\right.\n$$\n\n它们的乘积在一个周期内的平均值等于\n\n$$\n\\begin{array}{l} \\overline {{a _ {1} a _ {2}}} = \\frac {1}{T} \\int_ {0} ^ {T} a _ {1} (t) a _ {2} (t) \\mathrm{d} t \\\\ = \\frac {\\omega A _ {1} A _ {2}}{2 \\pi} \\int_ {0} ^ {2 \\pi / \\omega} \\cos (\\omega t + \\Phi_ {1}) \\cos (\\omega t + \\Phi_ {2}) \\mathrm{d} t \\\\ = \\frac {\\omega A _ {1} A _ {2}}{4 \\pi} \\int_ {0} ^ {2 \\pi / \\omega} [ \\cos (\\Phi_ {1} - \\Phi_ {2}) + \\cos (2 \\omega t + \\Phi_ {1} + \\Phi_ {2}) ] \\mathrm{d} t \\\\ = \\frac {A _ {1} A _ {2}}{2} \\cos (\\Phi_ {1} - \\Phi_ {2}). \\end{array}\n$$\n\n## 如果用相应的复数\n\n$$\n\\left\\{ \\begin{array}{l} \\widetilde {a} _ {1} (t) = A _ {1} \\mathrm{e} ^ {\\mathrm{i} (\\omega t + \\Phi_ {1})} \\\\ \\widetilde {a} _ {2} (t) = A _ {2} \\mathrm{e} ^ {\\mathrm{i} (\\omega t + \\Phi_ {2})} \\end{array} \\right.\n$$\n\n来计算的话，下列公式给出同样的结果：\n\n$$\n\\begin{array}{l} \\frac {1}{2} \\mathrm{Re} (\\widetilde {a} _ {1} \\widetilde {a} _ {2} ^ {*}) = \\frac {A _ {1} A _ {2}}{2} \\mathrm{Re} [ e ^ {i (\\omega t + \\Phi_ {1})} e ^ {- i (\\omega t + \\Phi_ {2})} ] \\\\ = \\frac {A _ {1} A _ {2}}{2} \\mathrm{Re} [ e ^ {i (\\Phi_ {1} - \\Phi_ {2})} ] = \\frac {A _ {1} A _ {2}}{2} \\cos (\\Phi_ {1} - \\Phi_ {2}). \\end{array}\n$$\n\n所以今后我们将用下式来计算两简谐量乘积的平均值：\n\n$$\n\\overline {{{a _ {1} a _ {2}}}} = \\frac {1}{2} \\operatorname{Re} (\\widetilde {a} _ {1} \\widetilde {a} _ {2}). \\tag{C.21}\n$$\n\n## 习题\n\nC-1. 计算下列复数的模和辐角。\n\n(1) \\((1 + 2\\mathrm{i}) + (2 + 3\\mathrm{i})\\);\n\n(2) \\((3 + \\mathrm{i}) - [1 + (1 + \\sqrt{3})\\mathrm{i}]\\);",
+  "region_results": [
+    {
+      "bbox": [
+        151,
+        52,
+        186,
+        66
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 453,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        409,
+        50,
+        590,
+        68
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 282,
+      "chars": 10
+    },
+    {
+      "bbox": [
+        350,
+        97,
+        509,
+        133
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 750,
+      "chars": 92
+    },
+    {
+      "bbox": [
+        349,
+        138,
+        642,
+        177
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1155,
+      "chars": 155
+    },
+    {
+      "bbox": [
+        136,
+        184,
+        739,
+        203
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 578,
+      "chars": 55
+    },
+    {
+      "bbox": [
+        136,
+        208,
+        857,
+        252
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 733,
+      "chars": 55
+    },
+    {
+      "bbox": [
+        335,
+        257,
+        635,
+        304
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1171,
+      "chars": 153
+    },
+    {
+      "bbox": [
+        136,
+        308,
+        523,
+        327
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 328,
+      "chars": 17
+    },
+    {
+      "bbox": [
+        219,
+        333,
+        778,
+        506
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 3641,
+      "chars": 495
+    },
+    {
+      "bbox": [
+        135,
+        514,
+        321,
+        533
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 280,
+      "chars": 11
+    },
+    {
+      "bbox": [
+        370,
+        534,
+        592,
+        589
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1547,
+      "chars": 219
+    },
+    {
+      "bbox": [
+        132,
+        594,
+        518,
+        614
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 390,
+      "chars": 18
+    },
+    {
+      "bbox": [
+        275,
+        621,
+        700,
+        704
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 2547,
+      "chars": 355
+    },
+    {
+      "bbox": [
+        130,
+        710,
+        660,
+        731
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 437,
+      "chars": 24
+    },
+    {
+      "bbox": [
+        380,
+        732,
+        593,
+        765
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 905,
+      "chars": 113
+    },
+    {
+      "bbox": [
+        772,
+        739,
+        845,
+        759
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 296,
+      "chars": 6
+    },
+    {
+      "bbox": [
+        448,
+        797,
+        533,
+        816
+      ],
+      "label": "paragraph_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 266,
+      "chars": 5
+    },
+    {
+      "bbox": [
+        167,
+        843,
+        456,
+        861
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 406,
+      "chars": 17
+    },
+    {
+      "bbox": [
+        187,
+        866,
+        409,
+        884
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 562,
+      "chars": 46
+    },
+    {
+      "bbox": [
+        187,
+        892,
+        464,
+        911
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 577,
+      "chars": 58
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2253,
+    "completion_tokens": 984,
+    "total_tokens": 3237
+  },
+  "layout_ms": 3750,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "407578037aa67e27623ba1d362d68689965f02ee4f26bcd448a7b508c12500b6",
+  "schema": 1,
+  "cache_key": "550093d56e3f57bc964a2455b7e2c61b023816b4d28edb1924d18a5225a25339",
+  "pdf_page": 475,
+  "source": "D:\\Work\\Problem-Solving-Book\\赵凯华力学做题本\\新概念物理教程-力学-新概念物理教程-赵凯华-罗蔚茵-新概念物理教程-2-2004-新概念物理教程--annas-archive.pdf",
+  "render_seconds": 0.25,
+  "ocr_seconds": 21.296
+}

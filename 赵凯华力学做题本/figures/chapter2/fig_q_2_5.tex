@@ -1,0 +1,20 @@
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[very thick] (-0.2, 1.8) -- (3.0, 1.8);
+  \draw[very thick] (2.2, 1.8) -- (2.2, 0.0);
+  % Ball A -> B
+  \draw[thick] (0.2, 1.92) circle (0.12) node[left=4pt] {$A$};
+  \draw[->] (0.35, 1.92) -- (2.05, 1.92);
+  \node[above left] at (2.1, 1.9) {$B$};
+  % Straw
+  \draw[thick] (2.15, 2.15) rectangle (2.25, 2.75);
+  \node[right] at (2.3, 2.45) {\small 吹管};
+  \foreach \dx in {-0.08, 0, 0.08} {
+    \draw[->] (2.2+\dx, 2.05) -- (2.2+\dx, 1.82);
+  }
+  \foreach \a in {-100, -90, -80} {
+    \draw[->] (2.2, 1.75) -- ++(\a:0.35);
+  }
+  % Goal C
+  \draw[thick] (2.05, 0.2) -- (2.05, 0.05) -- (2.35, 0.05) -- (2.35, 0.2);
+  \node[right] at (2.4, 0.12) {$C$};
+\end{tikzpicture}

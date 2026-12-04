@@ -1,0 +1,15 @@
+\begin{tikzpicture}[scale=0.9, >=Stealth]
+  \draw[thick] (-0.2, 0) -- (4.4, 0);
+  \draw[ground] (-0.2, -0.15) rectangle (4.4, 0);
+  \draw[thick] (0, 0) -- (0, 1.1);
+  \draw[ground] (-0.18, 0) rectangle (0, 1.1);
+  \draw[thick, fill=white] (0, 0) rectangle (0.55, 0.65);
+  \node at (0.27, 0.32) {\scriptsize $m_A$};
+  \draw[thick, spring] (0.55, 0.35) -- (2.15, 0.35) node[midway, above=5pt] {$k$};
+  \draw[thick, fill=gray!15] (2.15, 0) rectangle (2.7, 0.65);
+  \node at (2.42, 0.32) {\scriptsize $m_B$};
+  \draw[dashed] (3.3, 0) -- (3.3, 0.75);
+  \node[below] at (3.3, -0.15) {\scriptsize $O$};
+  \draw[<->, thin] (2.42, -0.25) -- (3.3, -0.25) node[midway, below] {\scriptsize $x_0$};
+  \draw[->] (3.3, 0) -- (4.2, 0) node[below] {$x$};
+\end{tikzpicture}

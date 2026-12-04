@@ -1,0 +1,24 @@
+\begin{tikzpicture}[scale=1.0, >=Stealth]
+  \draw[axis] (-0.4, 0) -- (4.8, 0) node[below] {$x$};
+  \draw[axis] (0, -0.4) -- (0, 3.6) node[right] {$y$};
+  \node[below left] at (0, 0) {$O$};
+  % smooth wire curve
+  \draw[very thick] (0.3, -0.2) .. controls (1.1, 1.4) and (1.8, 2.4) .. (2.2, 2.4)
+    .. controls (2.6, 2.4) and (3.3, 0.9) .. (4.5, 1.4);
+  % tangent at P
+  \coordinate (P) at (1.62, 2.08);
+  \fill (P) circle (2.2pt);
+  \draw[dashed] (0.5, 1.0) -- (2.5, 2.95);
+  \draw[dashed] (1.05, 2.08) -- (2.35, 2.08);
+  \draw[->] (P) -- (2.15, 2.6) node[above left] {$\mathrm{d}s$};
+  \draw[dashed] (2.15, 2.08) -- (2.15, 2.6) node[midway, right] {$\mathrm{d}y$};
+  % g and -g sin theta
+  \draw[vec] (P) -- (1.62, 1.0) node[right] {$g$};
+  \draw[vec] (P) -- (1.05, 1.52) node[midway, above left] {$-g\sin\theta$};
+  \draw[dashed] (1.05, 1.52) -- (1.62, 1.0);
+  % angle theta
+  \draw (1.92, 2.08) arc (0:44:0.3);
+  \node at (2.02, 2.23) {\footnotesize $\theta$};
+  \draw (1.62, 1.5) arc (-90:-134:0.58);
+  \node at (1.42, 1.42) {\footnotesize $\theta$};
+\end{tikzpicture}

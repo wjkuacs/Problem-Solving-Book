@@ -1,0 +1,13 @@
+\begin{tikzpicture}[scale=0.88, >=Stealth]
+  \draw[step=0.4cm, gray!35, very thin] (0, 0) grid (4.0, 2.4);
+  \draw[axis] (0, 0) -- (4.3, 0) node[right] {\scriptsize $t/\si{s}$};
+  \draw[axis] (0, 0) -- (0, 2.6) node[left] {\scriptsize $F/\si{N}$};
+  \node[below left] at (0, 0) {\scriptsize $0$};
+  \foreach \x/\lbl in {1.0/1.0, 2.0/2.0, 3.0/3.0} {
+    \node[below, font=\scriptsize] at (\x, 0) {\lbl};
+  }
+  \foreach \y/\lbl in {0.4/0.4, 0.9/0.8, 1.4/1.2, 1.9/1.6} {
+    \node[left, font=\scriptsize] at (0, \y) {\lbl};
+  }
+  \draw[thick, smooth, domain=0:3.8, samples=100] plot (\x, {1.05 + 0.85*sin(deg(5.6*\x + 0.5))});
+\end{tikzpicture}

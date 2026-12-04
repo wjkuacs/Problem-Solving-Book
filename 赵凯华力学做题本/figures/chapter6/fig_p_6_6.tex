@@ -1,0 +1,12 @@
+\begin{tikzpicture}[scale=0.9, >=Stealth]
+  \draw[thick] (-0.2, 0) -- (4.2, 0);
+  \draw[ground] (-0.2, -0.15) rectangle (4.2, 0);
+  \draw[thick] (0, 0) -- (0, 1.0);
+  \draw[ground] (-0.18, 0) rectangle (0, 1.0);
+  \draw[thick] (4.0, 0) -- (4.0, 1.0);
+  \draw[ground] (4.0, 0) rectangle (4.18, 1.0);
+  \draw[thick, spring] (0, 0.45) -- (1.7, 0.45) node[midway, above=5pt] {$k_1$};
+  \draw[thick, spring] (2.3, 0.45) -- (4.0, 0.45) node[midway, above=5pt] {$k_2$};
+  \shade[ball color=black!75] (2.0, 0.45) circle (0.3);
+  \node[above] at (2.0, 0.78) {$m$};
+\end{tikzpicture}

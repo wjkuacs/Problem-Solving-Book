@@ -1,0 +1,17 @@
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \coordinate (O) at (0, 2.5);
+  \fill (O) circle (1.5pt);
+  \draw[thin] (O) -- (-50:2.3);
+  \draw[thin] (O) -- (-22:2.3);
+  \draw[thin] (O) -- (0:0) -- ++(-90:2.3);
+  \draw[thin] (O) -- ++(-118:2.3);
+  \draw[thin] (O) -- ++(-140:2.3);
+  % Recompute coordinates properly around (0,2.5):
+  \draw[dashed] ($(O)+(-140:2.3)$) arc (-140:-40:2.3);
+  \draw[->] ($(O)+(-115:2.55)$) arc (-115:-65:2.55);
+  \fill ($(O)+(-140:2.3)$) circle (3pt) node[left=2pt] {$A$};
+  \filldraw[fill=white, thick] ($(O)+(-118:2.3)$) circle (3pt);
+  \filldraw[fill=white, thick] ($(O)+(-90:2.3)$) circle (3pt);
+  \filldraw[fill=white, thick] ($(O)+(-62:2.3)$) circle (3pt);
+  \filldraw[fill=white, thick] ($(O)+(-40:2.3)$) circle (3pt) node[right=2pt] {$B$};
+\end{tikzpicture}

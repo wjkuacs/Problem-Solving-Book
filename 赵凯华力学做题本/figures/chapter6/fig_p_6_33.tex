@@ -1,0 +1,7 @@
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[axis] (-0.3, 0) -- (3.0, 0) node[below] {$x$};
+  \draw[thick] (2.3, -0.75) -- (2.3, 0.85);
+  \draw[ground] (2.3, -0.75) rectangle (2.48, 0.85);
+  \draw[thick, smooth, domain=0:2.3, samples=60] plot (\x, {0.65*sin(deg(2.73*\x))});
+  \draw[->] (1.2, 0.78) -- (1.9, 0.78) node[midway, above] {\scriptsize $v$};
+\end{tikzpicture}

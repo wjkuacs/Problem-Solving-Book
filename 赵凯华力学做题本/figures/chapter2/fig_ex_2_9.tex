@@ -1,0 +1,15 @@
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick] (-0.5, 0) -- (4.2, 0);
+  \draw[ground] (-0.5, -0.15) rectangle (4.2, 0);
+  % cart wheels
+  \draw[thick] (0.8, 0.22) circle (0.22);
+  \draw[thick] (2.4, 0.22) circle (0.22);
+  % cart bed
+  \draw[thick, fill=white] (0.3, 0.44) rectangle (2.9, 0.68);
+  \node[font=\scriptsize] at (1.6, 0.56) {$m_1$};
+  % crate
+  \draw[thick, fill=gray!15] (1.1, 0.68) rectangle (2.1, 1.38);
+  \node at (1.6, 1.03) {$m_2$};
+  % pulling force F
+  \draw[vec] (2.9, 0.56) -- (3.85, 0.56) node[above] {$F$};
+\end{tikzpicture}

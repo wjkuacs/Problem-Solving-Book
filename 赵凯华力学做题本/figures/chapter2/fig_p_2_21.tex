@@ -1,0 +1,23 @@
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick] (0, 0) -- (0, 2.3);
+  \draw[ground] (-0.18, 0) rectangle (0, 2.3);
+  \draw[thick] (0, 0) -- (3.6, 0) -- (0, 2.078);
+  \draw (3.0, 0) arc (180:150:0.6);
+  \node at (2.82, 0.18) {\scriptsize $\theta$};
+  % pulley at top
+  \draw[thick] (0, 2.078) -- (0.35, 2.28);
+  \draw[thick, fill=white] (0.35, 2.28) circle (0.22);
+  \fill (0.35, 2.28) circle (1.5pt);
+  % blocks m2 (lower) and m1 (upper) on 30 deg slope
+  \begin{scope}[shift={(1.5, 1.21)}, rotate=-30]
+    \draw[thick, fill=white] (-0.5, 0) rectangle (0.5, 0.35);
+    \node at (0, 0.175) {\scriptsize $m_2$};
+    \draw[thick, fill=gray!15] (-0.42, 0.35) rectangle (0.42, 0.68);
+    \node at (0, 0.515) {\scriptsize $m_1$};
+    \node[right] at (0.55, 0.12) {\scriptsize $\mu$};
+    \node[right] at (0.47, 0.52) {\scriptsize $\mu$};
+    % strings
+    \draw[thick] (-0.5, 0.175) -- (-1.35, 0.175);
+    \draw[thick] (-0.42, 0.515) -- (-1.35, 0.515);
+  \end{scope}
+\end{tikzpicture}

@@ -1,0 +1,15 @@
+\begin{tikzpicture}[scale=0.9, >=Stealth]
+  \draw[thick] (-0.3, 0) -- (4.2, 0);
+  \draw[ground] (-0.3, -0.15) rectangle (4.2, 0);
+  % car body
+  \draw[thick] (0.3, 0.25) -- (3.7, 0.25) -- (3.6, 0.68) -- (2.9, 0.75) -- (2.5, 1.15) -- (1.1, 1.15) -- (0.6, 0.72) -- (0.3, 0.65) -- cycle;
+  \draw[thick, fill=white] (1.0, 0.25) circle (0.25);
+  \draw[thick, fill=white] (3.0, 0.25) circle (0.25);
+  \fill (1.8, 0.58) circle (2pt) node[left] {\scriptsize $C$};
+  \draw[dashed] (1.0, 0.25) -- (1.0, -0.4);
+  \draw[dashed] (1.8, 0.58) -- (1.8, -0.2);
+  \draw[dashed] (3.0, 0.25) -- (3.0, -0.4);
+  \draw[<->, thin] (1.0, -0.18) -- (1.8, -0.18) node[midway, above] {\scriptsize $l$};
+  \draw[<->, thin] (1.0, -0.38) -- (3.0, -0.38) node[midway, below] {\scriptsize $L$};
+  \draw[<->, thin] (3.95, 0) -- (3.95, 0.58) node[midway, right] {\scriptsize $h$};
+\end{tikzpicture}

@@ -1,0 +1,20 @@
+\begin{tikzpicture}[scale=0.92, >=Stealth]
+  \draw[thick] (-0.4, 0) -- (4.2, 0);
+  \draw[ground] (-0.4, -0.15) rectangle (4.2, 0);
+  % m1 with cutout
+  \draw[thick, fill=white] (0.6, 0) -- (3.2, 0) -- (3.2, 1.3) -- (2.7, 1.3) -- (2.7, 0.15) -- (2.0, 0.15) -- (2.0, 1.3) -- (0.6, 1.3) -- cycle;
+  \node at (1.3, 0.65) {$m_1$};
+  % pulley at (2.0, 1.3)
+  \draw[thick, fill=white] (2.0, 1.38) circle (0.14);
+  \fill (2.0, 1.38) circle (1.2pt);
+  % m2 on top
+  \draw[thick, fill=gray!15] (0.9, 1.3) rectangle (1.6, 1.75);
+  \node at (1.25, 1.52) {\scriptsize $m_2$};
+  \draw[thick] (1.6, 1.52) -- (2.0, 1.52);
+  % m3 hanging
+  \draw[thick] (2.14, 1.38) -- (2.35, 0.9);
+  \draw[thick, fill=gray!15] (2.15, 0.35) rectangle (2.55, 0.9);
+  \node at (2.35, 0.62) {\scriptsize $m_3$};
+  % force F
+  \draw[vec] (0, 0.65) -- (0.6, 0.65) node[midway, above] {$F$};
+\end{tikzpicture}

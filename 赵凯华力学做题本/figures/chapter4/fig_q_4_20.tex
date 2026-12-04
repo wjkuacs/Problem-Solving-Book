@@ -1,0 +1,14 @@
+\begin{tikzpicture}[scale=0.9, >=Stealth]
+  \draw[thick] (-0.5, 2.5) -- (0.5, 2.5);
+  \draw[ground] (-0.5, 2.5) rectangle (0.5, 2.68);
+  \coordinate (O) at (0, 2.5);
+  \draw[dashed] (O) -- (0, 0.5);
+  \draw[thick] (O) -- (0.4, 0.9) node[midway, left] {$L$};
+  \draw[thick] (0.4, 0.9) -- (1.4, 0.9) node[midway, above] {$l$};
+  \draw[thick, fill=gray!15] (1.4, 0.9) ellipse (0.28 and 0.85);
+  \draw[->, thin] (1.4, 0.65) arc (-90:90:0.12 and 0.25);
+  \node[left] at (1.35, 0.65) {\scriptsize $\omega$};
+  \draw (0, 1.8) arc (-90:-65:0.7);
+  \node at (0.15, 1.65) {\scriptsize $\beta$};
+  \node[left] at (0, 2.35) {$O$};
+\end{tikzpicture}

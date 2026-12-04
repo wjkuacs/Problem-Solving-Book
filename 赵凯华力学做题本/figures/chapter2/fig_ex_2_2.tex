@@ -1,0 +1,23 @@
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick] (-0.3, 0) -- (4.8, 0);
+  \draw[ground] (-0.3, -0.15) rectangle (4.8, 0);
+  % wheels
+  \draw[thick] (0.9, 0.16) circle (0.16);
+  \fill (0.9, 0.16) circle (1.5pt);
+  \draw[thick] (3.8, 0.16) circle (0.16);
+  \fill (3.8, 0.16) circle (1.5pt);
+  % cart
+  \draw[thick, fill=white] (0.3, 0.32) rectangle (4.4, 0.48);
+  % person walking left
+  \draw[thick] (1.6, 1.35) circle (0.13);
+  \draw[thick] (1.6, 1.22) -- (1.6, 0.8);
+  \draw[thick] (1.6, 1.12) -- (1.35, 0.95);
+  \draw[thick] (1.6, 1.12) -- (1.82, 0.95);
+  \draw[thick] (1.6, 0.8) -- (1.42, 0.48);
+  \draw[thick] (1.6, 0.8) -- (1.78, 0.48);
+  \draw[vec] (1.3, 1.35) -- (0.7, 1.35) node[above] {$\vec{v}_1$};
+  \node[right] at (1.8, 1.35) {$m_1$};
+  % cart velocity
+  \draw[vec] (4.0, 0.56) -- (4.65, 0.56) node[above] {$\vec{v}_2$};
+  \node[above] at (3.6, 0.48) {$m_2$};
+\end{tikzpicture}

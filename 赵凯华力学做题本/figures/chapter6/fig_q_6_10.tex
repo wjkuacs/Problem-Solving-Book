@@ -1,0 +1,6 @@
+\begin{tikzpicture}[scale=0.9, >=Stealth]
+  \draw[axis] (-0.2, 0) -- (4.2, 0) node[below] {$x$};
+  \draw[thick, smooth, domain=0:3.8, samples=80] plot (\x, {-0.6*sin(deg(1.8*\x))});
+  \fill (1.42, 0) circle (1.8pt) node[above left] {\scriptsize $A$};
+  \fill (1.74, 0) circle (1.8pt) node[below right] {\scriptsize $B$};
+\end{tikzpicture}

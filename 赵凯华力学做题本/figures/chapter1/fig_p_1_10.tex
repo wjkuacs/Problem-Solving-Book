@@ -1,0 +1,19 @@
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick] (-0.3, 0) -- (5.5, 0);
+  \draw[ground] (-0.3, -0.15) rectangle (5.5, 0);
+  \coordinate (A) at (0.2, 0);
+  \coordinate (B) at (1.7, 0);
+  % Trajectory from A (30 deg): peak at x=2.6, y=1.38
+  \draw[thick] (A) parabola bend (2.6, 1.38) (5.0, 0);
+  % Trajectory from B (60 deg): peak at x=2.6, y=1.38
+  \draw[thick] (B) parabola bend (2.6, 1.38) (3.5, 0);
+  % Velocity vectors
+  \draw[vec] (A) -- ++(30:0.95) node[above left] {$\vec{v}_{A0}$};
+  \draw[vec] (B) -- ++(60:0.95) node[midway, left=1pt] {\scriptsize $\vec{v}_{B0}$};
+  \draw (0.75, 0) arc (0:30:0.55);
+  \node at (1.0, 0.2) {\scriptsize $30^\circ$};
+  \draw (2.15, 0) arc (0:60:0.45);
+  \node at (2.42, 0.24) {\scriptsize $60^\circ$};
+  \node[below] at (A) {$A$};
+  \node[below] at (B) {$B$};
+\end{tikzpicture}

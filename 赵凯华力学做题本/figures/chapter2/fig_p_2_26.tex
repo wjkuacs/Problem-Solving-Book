@@ -1,0 +1,24 @@
+\begin{tikzpicture}[scale=0.85, >=Stealth]
+  % elevator box
+  \draw[thick] (-0.4, 0) -- (3.8, 0);
+  \draw[ground] (-0.4, -0.15) rectangle (3.8, 0);
+  \draw[very thick] (0.3, 0.35) rectangle (2.6, 2.65);
+  \draw[thick] (1.45, 2.65) -- (1.45, 3.15);
+  \draw[->] (1.45, 2.95) -- (1.45, 3.25);
+  % table inside
+  \draw[thick] (0.3, 1.85) -- (1.65, 1.85) -- (1.65, 0.35);
+  \draw[thick] (1.65, 1.85) circle (0.1);
+  \draw[thick, fill=white] (0.8, 1.85) rectangle (1.3, 2.18);
+  \node at (1.05, 2.01) {\scriptsize $A$};
+  \draw[thick] (1.3, 2.01) -- (1.65, 2.01);
+  \draw[thick] (1.75, 1.85) -- (1.75, 1.45);
+  \draw[thick, fill=white] (1.58, 1.05) rectangle (1.92, 1.45);
+  \node at (1.75, 1.25) {\scriptsize $B$};
+  % y axis
+  \draw[axis] (0.55, 1.85) -- (0.55, 2.45) node[right] {\scriptsize $y$};
+  % observer outside
+  \draw[thick] (3.25, 1.75) circle (0.14);
+  \draw[thick] (3.25, 1.61) -- (3.25, 0.85);
+  \draw[thick] (3.25, 0.85) -- (3.1, 0.0) (3.25, 0.85) -- (3.4, 0.0);
+  \draw[axis] (2.95, 0.4) -- (3.55, 0.4) node[above] {\scriptsize $x$};
+\end{tikzpicture}

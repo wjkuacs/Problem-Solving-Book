@@ -1,0 +1,13 @@
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  % wooden board m1
+  \draw[thick, fill=gray!15] (-0.25, 0) rectangle (0.25, 1.6);
+  \node[below] at (0, 0) {\scriptsize $m_1$};
+  % tongs / clamp m2
+  \draw[thick] (-0.25, 0.35) -- (-0.42, 0.65) -- (-0.25, 1.15) -- (0.25, 1.55) -- (0.32, 1.55);
+  \draw[thick] (0.25, 0.35) -- (0.42, 0.65) -- (0.25, 1.15) -- (-0.25, 1.55) -- (-0.32, 1.55);
+  \draw[thick, spring] (-0.32, 0.65) -- (0.32, 0.65);
+  % handle & force F
+  \draw[thick] (-0.32, 1.55) -- (0, 1.95) -- (0.32, 1.55);
+  \draw[vec] (0, 1.95) -- (0, 2.65) node[right] {$F$};
+  \node[right] at (0.45, 0.8) {\scriptsize $m_2$};
+\end{tikzpicture}

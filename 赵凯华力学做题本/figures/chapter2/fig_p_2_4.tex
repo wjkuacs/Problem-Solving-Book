@@ -1,0 +1,20 @@
+\begin{tikzpicture}[scale=0.9, >=Stealth]
+  \draw[thick] (-0.3, 0) -- (6.2, 0);
+  \draw[ground] (-0.3, -0.15) rectangle (6.2, 0);
+  % before
+  \draw[thick, fill=gray!20] (0.2, 0.5) -- (0.5, 0.5) .. controls (0.65, 0.55) .. (0.5, 0.6) -- (0.2, 0.6) -- cycle;
+  \node[left] at (0.2, 0.55) {\scriptsize $m$};
+  \draw[->] (0.6, 0.55) -- (1.1, 0.55) node[midway, above] {\scriptsize $v_0$};
+  \draw[thick, fill=white] (1.2, 0) rectangle (1.75, 1.1);
+  \node at (1.47, 0.55) {\scriptsize $m_1$};
+  \draw[thick, fill=white] (1.75, 0) rectangle (2.3, 1.1);
+  \node at (2.02, 0.55) {\scriptsize $m_2$};
+  % after
+  \draw[thick, fill=white] (3.3, 0) rectangle (3.85, 1.1);
+  \node at (3.57, 0.55) {\scriptsize $m_1$};
+  \draw[->] (3.57, 1.2) -- (3.57, 1.2) (3.4, 1.2) -- (3.85, 1.2) node[midway, above] {\scriptsize $v_1$};
+  \draw[thick, fill=white] (4.3, 0) rectangle (4.85, 1.1);
+  \node at (4.57, 0.55) {\scriptsize $m_2$};
+  \draw[->] (4.4, 1.2) -- (4.85, 1.2) node[midway, above] {\scriptsize $v_2$};
+  \draw[thick, fill=gray!20] (5.2, 0.5) -- (5.5, 0.5) .. controls (5.65, 0.55) .. (5.5, 0.6) -- (5.2, 0.6) -- cycle;
+\end{tikzpicture}

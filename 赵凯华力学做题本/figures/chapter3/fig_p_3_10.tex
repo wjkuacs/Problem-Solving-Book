@@ -1,0 +1,11 @@
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick] (-0.6, 0) -- (0.6, 0);
+  \draw[ground] (-0.6, -0.15) rectangle (0.6, 0);
+  \draw[thick, fill=white] (-0.35, 0) rectangle (0.35, 0.35);
+  \node at (0, 0.17) {\scriptsize $m_2$};
+  \draw[thick, spring] (0, 0.35) -- (0, 1.45);
+  \node[right] at (0.2, 0.9) {\scriptsize $k$};
+  \draw[thick, fill=white] (-0.35, 1.45) rectangle (0.35, 1.8);
+  \node at (0, 1.62) {\scriptsize $m_1$};
+  \draw[vec] (0, 2.4) -- (0, 1.8) node[midway, right] {$F$};
+\end{tikzpicture}

@@ -1,0 +1,14 @@
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick] (-0.3, 0) -- (3.8, 0);
+  \draw[ground] (-0.3, -0.15) rectangle (3.8, 0);
+  \draw[thick] (0.2, 0) rectangle (0.4, 2.2);
+  \draw[thick] (3.1, 0) rectangle (3.3, 2.2);
+  \node[above] at (0.3, 2.2) {$A$};
+  \node[above] at (3.2, 2.2) {$B$};
+  % catenary-like rope
+  \draw[thick] (0.4, 2.05) .. controls (1.1, 1.0) and (2.4, 1.0) .. (3.1, 2.05);
+  \node[below] at (1.75, 1.25) {$C$};
+  % angle theta
+  \draw (0.4, 1.4) arc (-90:-55:0.65);
+  \node at (0.58, 1.32) {\scriptsize $\theta$};
+\end{tikzpicture}

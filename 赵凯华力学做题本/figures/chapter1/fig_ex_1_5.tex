@@ -1,0 +1,16 @@
+\begin{tikzpicture}[scale=1.0, >=Stealth]
+  \draw[thin] (-1.2, -0.5) -- (3.8, 1.4);
+  \draw[thin] (2.2, 2.2) -- (2.65, -0.2);
+  % Ship A
+  \coordinate (A) at (0.0, -0.04);
+  \draw[thick, rotate around={21:(A)}, fill=white] ($(A)+(-0.22,-0.08)$) rectangle ($(A)+(0.22,0.08)$);
+  \draw[vec] (A) -- (0.9, 0.3) node[above left] {$\vec{v}_A$};
+  \node[below] at (0.15, -0.2) {$A$};
+  % Ship B
+  \coordinate (B) at (2.4, 0.87);
+  \draw[thick, rotate around={-79:(B)}, fill=white] ($(B)+(-0.22,-0.08)$) rectangle ($(B)+(0.22,0.08)$);
+  \draw[vec] (B) -- (2.22, 1.85) node[right] {$\vec{v}_B$};
+  \node[right] at (2.65, 0.85) {$B$};
+  % R
+  \node[below] at (1.35, 0.42) {$R$};
+\end{tikzpicture}

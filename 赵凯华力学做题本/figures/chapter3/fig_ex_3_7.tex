@@ -1,0 +1,20 @@
+\begin{tikzpicture}[scale=0.9, >=Stealth]
+  \draw[thick] (-0.6, 2.7) -- (1.8, 2.7);
+  \draw[ground] (-0.6, 2.7) rectangle (1.8, 2.88);
+  \coordinate (O) at (0, 2.7);
+  \draw[thick] (O) -- (0, 0.7) node[midway, left] {$l$};
+  \draw[thick, fill=gray!25] (-0.32, 0.35) rectangle (0.32, 0.7);
+  \node[below] at (0, 0.35) {\scriptsize $M$};
+  % bullet
+  \draw[thick, fill=gray!20] (-1.3, 0.48) -- (-1.0, 0.48) .. controls (-0.85, 0.53) .. (-1.0, 0.58) -- (-1.3, 0.58) -- cycle;
+  \node[left] at (-1.3, 0.53) {\scriptsize $m$};
+  \draw[->] (-0.85, 0.53) -- (-0.38, 0.53) node[midway, above] {\scriptsize $v_0$};
+  % swung position
+  \coordinate (M2) at (1.35, 1.2);
+  \draw[dashed] (O) -- (M2);
+  \draw[dashed] (1.05, 0.95) rectangle (1.65, 1.35);
+  \draw[dashed] (-0.32, 0.53) -- (1.8, 0.53);
+  \draw[<->, thin] (1.65, 0.53) -- (1.65, 1.02) node[midway, right] {\scriptsize $h$};
+  \draw (0, 1.95) arc (-90:-48:0.75);
+  \node at (0.28, 1.85) {\scriptsize $\theta$};
+\end{tikzpicture}

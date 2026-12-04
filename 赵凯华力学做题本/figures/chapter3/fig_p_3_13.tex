@@ -1,0 +1,14 @@
+\begin{tikzpicture}[scale=0.9, >=Stealth]
+  \draw[thick] (-0.2, 0) -- (4.3, 0);
+  \draw[ground] (-0.2, -0.15) rectangle (4.3, 0);
+  \draw[thick] (0, 0) -- (0, 1.0);
+  \draw[ground] (-0.18, 0) rectangle (0, 1.0);
+  \draw[thick, spring] (0, 0.4) -- (1.35, 0.4) node[midway, above=5pt] {\scriptsize $k_1$};
+  \draw[thick, fill=white] (1.35, 0) rectangle (1.95, 0.7);
+  \node at (1.65, 0.35) {$m$};
+  \draw[thick, spring] (1.95, 0.4) -- (3.1, 0.4) node[midway, above=5pt] {\scriptsize $k_2$};
+  \draw[vec] (3.1, 0.4) -- (4.1, 0.4) node[midway, above] {$f$};
+  \draw[dashed] (3.1, 0.4) -- (3.1, -0.35);
+  \draw[dashed] (4.1, 0.4) -- (4.1, -0.35);
+  \draw[<->, thin] (3.1, -0.3) -- (4.1, -0.3) node[midway, below] {$l$};
+\end{tikzpicture}

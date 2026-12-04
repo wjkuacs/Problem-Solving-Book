@@ -1,0 +1,13 @@
+\begin{tikzpicture}[scale=0.95, >=Stealth]
+  \draw[thick] (-0.6, 2.6) -- (0.6, 2.6);
+  \draw[ground] (-0.6, 2.6) rectangle (0.6, 2.78);
+  \coordinate (O) at (0, 2.6);
+  \coordinate (M) at (1.05, 0.78);
+  \draw[dashed] (O) -- (0, 0.3);
+  \draw[thick] (O) -- (M) node[midway, right] {$l$};
+  \shade[ball color=gray!60] (M) circle (0.16);
+  \node[above right] at (1.15, 0.78) {$m$};
+  \draw[vec] (M) -- (1.05, 0.05) node[right] {$mg$};
+  \draw (0, 1.95) arc (-90:-60:0.65);
+  \node at (0.2, 1.8) {\scriptsize $\theta$};
+\end{tikzpicture}

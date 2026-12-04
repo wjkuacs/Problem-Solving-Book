@@ -1,0 +1,612 @@
+\chapter{角动量守恒 刚体力学}
+
+\probsection{正文例题}
+
+\begin{problem}{例题 4.1}{正文例题}
+如图所示，一质量为 $m$ 的质点系在绳子的一端，绳的另一端穿过水平光滑桌面中央的小洞 $O$，起初下面用手拉住不动，质点在桌面上绕 $O$ 作匀速圆周运动。然后，慢慢地向下拉绳子，使它在桌面上那一段缩短。质点绕 $O$ 的角速度 $\omega$ 如何随半径 $r$ 变化？
+
+\begin{center}
+  \input{figures/chapter4/fig_ex_4_1.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{例题 4.2}{正文例题}
+如图所示，两个同样重的小孩，各抓着跨过滑轮绳子的两端。一个孩子用力向上爬，另一个则抓住绳子不动。若滑轮的质量和轴上的摩擦都可忽略，哪一个小孩先到达滑轮？又：两个小孩重量不等时情况如何？
+
+\begin{center}
+  \input{figures/chapter4/fig_ex_4_2.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{例题 4.3}{正文例题}
+如图所示，刚体由固联在一无质量刚性杆两端的质点 $1$ 和 $2$ 组成（质量 $m_1 = m_2 = m$），杆长 $2l$，在其中点 $O$ 处与刚性轴 $ZOZ'$ 成 $\alpha$ 角斜向固联。此刚体以角速度 $\omega$ 绕轴旋转，求角动量的大小和方向。
+
+\begin{center}
+  \input{figures/chapter4/fig_ex_4_3.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{例题 4.4}{正文例题}
+根据一个多世纪来在世界各地对地震波的分析研究，发现地球内部是分层的。最突出的一点是在 $\SI{2900}{km}$ 的深度上，地震 P 波（纵波）的速度陡然下降，而 S 波（横波）不见了。这表明，在此深度上有个物理性质陡变的界面。通常把此面以上的部分叫“地幔（mantle）”，以下的部分叫“地核（core）”。现在地球内部结构简化为地幔和地核两部分，它们分别具有均匀密度 $\rho_{\mathrm{m}}$ 和 $\rho_{\mathrm{c}}$。试利用总质量 $M_\oplus = \SI{6.0e24}{kg}$ 和转动惯量 $I_\oplus = 0.33 M_\oplus R_\oplus^2$ 的数据求 $\rho_{\mathrm{m}}$ 和 $\rho_{\mathrm{c}}$。
+\end{problem}
+
+\begin{problem}{例题 4.5}{正文例题}
+求均匀立方体绕通过面心的中心轴的转动惯量 $I_C$。
+\end{problem}
+
+\begin{problem}{例题 4.6}{正文例题}
+如图所示的装置叫做阿特伍德（Atwood）机，用一细绳跨过定滑轮，而在绳的两端各悬质量为 $m_1$ 和 $m_2$ 的物体，其中 $m_1 > m_2$，求它们的加速度及绳两端的张力 $T_1$ 和 $T_2$。设绳不可伸长，质量可忽略，它与滑轮之间无相对滑动；滑轮的半径为 $R$，质量为 $m$，且分布均匀。
+
+\begin{center}
+  \input{figures/chapter4/fig_ex_4_6.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{例题 4.7}{正文例题}
+如图所示为测量刚体转动惯量的装置。待测的物体装在转动架上，细线的一端绕在半径为 $R$ 的轮轴上，另一端通过定滑轮悬挂质量为 $m$ 的物体，细线与转轴垂直。从实验测得 $m$ 自静止下落高度 $h$ 的时间为 $t$，求待测刚体对转轴的转动惯量。忽略各轴承的摩擦，忽略滑轮和细线的质量，细线不可伸长，预先测定转动架对转轴的转动惯量为 $I_0$。
+
+\begin{center}
+  \input{figures/chapter4/fig_ex_4_7.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{例题 4.8}{正文例题}
+如图所示，以水平力 $f$ 打击悬挂在 $P$ 点的刚体，打击点为 $O$。若打击点选择合适，则打击过程中轴对刚体的切向力 $F_t$ 为 $0$，该点称为打击中心。求打击中心到轴的距离 $r_O$。
+
+\begin{center}
+  \input{figures/chapter4/fig_ex_4_8.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{例题 4.9}{正文例题}
+如图所示，一质量为 $m$ 的子弹以水平速度 $v_0$ 射入一静止悬于顶端长棒的下端，穿出后速度损失 $3/4$，求子弹穿出后棒的角速度 $\omega$。已知棒长为 $l$，质量为 $M$。
+
+\begin{center}
+  \input{figures/chapter4/fig_ex_4_9.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{例题 4.10}{正文例题}
+如图所示，两个均匀圆柱各自绕自身的轴转动，两轴互相平行。圆柱半径和质量分别为 $R_1$、$R_2$、$M_1$、$M_2$。开始时两柱分别以角速度 $\omega_1$、$\omega_2$ 同向旋转。然后缓缓移动它们，使互相接触。求两柱在相互间摩擦力的作用下所达到的最终角速度 $\omega_1'$、$\omega_2'$。
+
+\begin{center}
+  \input{figures/chapter4/fig_ex_4_10.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{例题 4.11}{正文例题}
+装置如图所示，绳的上端缠绕在圆柱上，下端系以重物 $mg$。重物自然下垂，由静止开始降落，并带动圆柱转动。求重物降落了高度 $h$ 时的速率 $v$。已知圆柱的质量和半径分别为 $M$ 和 $R$，并设绳的质量可忽略，且不可伸长。
+
+\begin{center}
+  \input{figures/chapter4/fig_ex_4_11.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{例题 4.12}{正文例题}
+如图所示，将单摆和一等长的匀质直杆悬挂在同一点，杆的质量 $m$ 也与单摆的摆锤相等。开始时直杆自然下垂，将单摆摆锤拉到高度 $h_0$，令它自静止状态下摆，于铅垂位置和直杆作弹性碰撞。求碰撞后直杆下端达到的高度 $h$。
+
+\begin{center}
+  \input{figures/chapter4/fig_ex_4_12.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{例题 4.13}{正文例题}
+悬挂于圆周上一点的圆环，叫做圆环摆。圆环摆的一个奇特的性质，是把它截去任意一段圆弧，其周期不变。试证明之。
+\end{problem}
+
+\begin{problem}{例题 4.14}{正文例题}
+一质量为 $m$、半径为 $R$ 的均匀圆柱体，沿倾角为 $\theta$ 的粗糙斜面自静止无滑滚下（如图所示），求静摩擦力、质心加速度，以及保证圆柱体作无滑滚动所需最小摩擦系数。
+
+\begin{center}
+  \input{figures/chapter4/fig_ex_4_14.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{例题 4.15}{正文例题}
+如图所示，将一根质量为 $m$ 的长杆用细绳从两端水平地挂起来，其中一根绳子突然断了，另一根绳内的张力是多少？
+
+\begin{center}
+  \input{figures/chapter4/fig_ex_4_15.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{例题 4.16}{正文例题}
+如图所示，一半径为 $R$ 的乒乓球与水平桌面的摩擦系数为 $\mu$。开始时，用手按球的上左侧，使球的质心以 $v_{C0}$ 的初速度向正 $x$ 方向运动，并具有逆时针方向的初始角速度 $\omega_0$，设 $v_{C0} < \frac{2}{3}R\omega_0$，试分析乒乓球以后的运动。
+
+\begin{center}
+  \input{figures/chapter4/fig_ex_4_16.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{例题 4.17}{正文例题}
+一质量为 $m$、半径为 $r$ 的轮子以角速度 $\omega_0$ 旋转。将它轻轻地放到地面上，设地面的滑动摩擦系数为 $\mu$，求轮子最后的前进速度和角速度。达到此运动状态经过了多少时间？
+\end{problem}
+
+\begin{problem}{例题 4.18}{正文例题}
+如图所示为一个在水平桌面上的线轴。桌面有一定的摩擦力，可使线轴作纯滚动。实验表明，用力向斜上方拉时，随着角度不同，线轴有时朝前滚，有时朝后滚。试对此问题作个分析。
+
+\begin{center}
+  \input{figures/chapter4/fig_ex_4_18.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{例题 4.19}{正文例题}
+一半径为 $r$ 的平底圆盘与水平地面紧密接触。圆盘一面绕自转轴以角速度 $\omega$ 旋转，一面以速度 $v$ 平移（$v \ll r\omega$）。设滑动摩擦系数 $\mu$ 与速度无关，求圆盘所受的阻力。
+\end{problem}
+
+\begin{problem}{例题 4.20}{正文例题}
+计算从同一高度 $h$ 自静止状态沿斜面无滑滚下时，匀质 (a) 圆柱、(b) 薄球壳、(c) 球体的质心获得的速度（如图所示）。设三者的总质量和半径相同。
+
+\begin{center}
+  \input{figures/chapter4/fig_ex_4_20.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{例题 4.21}{正文例题}
+一质量为 $m$、长为 $l$ 的匀质细杆，垂直地放置在光滑的水平地面上。当杆自静止倒下时，求地面对杆端的支撑力（如图所示）。
+
+\begin{center}
+  \input{figures/chapter4/fig_ex_4_21.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{例题 4.22}{正文例题}
+在光滑的桌面上有一质量为 $M$、长 $2l$ 的细杆，一质量为 $m$ 的小球沿桌面以速率 $v_0$ 垂直地撞击在细杆的一端（如图所示）。设碰撞是完全弹性的，求碰后球和杆的运动情况。在什么条件下细杆旋转半圈后会第二次撞在小球上？
+
+\begin{center}
+  \input{figures/chapter4/fig_ex_4_22.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{例题 4.23}{正文例题}
+半径为 $R$ 的圆木以角速度 $\omega_0$ 在水平地面上作纯滚动，在前进的路上撞在一高度为 $h$ 的台阶上（如图所示）。设碰撞是完全非弹性的，即碰撞后圆木不弹回。要圆木能够翻上台阶而又始终不跳离台阶，对台阶的高度有什么要求？
+
+\begin{center}
+  \input{figures/chapter4/fig_ex_4_23.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{例题 4.24}{正文例题}
+一架均匀的梯子，重为 $W$，长为 $2l$，上端靠于光滑的墙上，下端置于粗糙的地面上，梯与地面的摩擦系数为 $\mu$。有一体重 $W_1$ 的人攀登到距梯下端 $l_1$ 的地方（如图所示）。求梯子不滑动的条件。
+
+\begin{center}
+  \input{figures/chapter4/fig_ex_4_24.tex}
+\end{center}
+\end{problem}
+
+\probsection{思考题}
+
+\begin{problem}{思考题 4-1}{第四章 思考题}
+下列系统角动量守恒吗？
+\begin{enumerate}[label=(\arabic*), leftmargin=2em, itemsep=1pt]
+  \item 圆锥摆；
+  \item 一端悬挂在光滑水平轴上自由摆动的米尺；
+  \item 冲击摆；
+  \item 阿特武德机；
+  \item 荡秋千；
+  \item 在空中翻筋斗的京剧演员；
+  \item 在水平面上匀速滚动的车轮；
+  \item 从旋转着的砂轮边缘飞出的碎屑；
+  \item 绕自转轴旋转的炮弹在空中爆炸的瞬间。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{思考题 4-2}{第四章 思考题}
+本章例题 4.10 中两个绕各自转轴旋转的圆柱组成的系统，它们的边缘接触前后系统的总角动量守恒吗？试分析守恒或不守恒的原因。在这里轴上的约束力对角动量会有影响吗？
+\end{problem}
+
+\begin{problem}{思考题 4-3}{第四章 思考题}
+如本题图，在光滑水平面上立一圆柱，在其上缠绕一根细线，线的另一头系一个质点。起初将一段线拉直，横向给质点一个冲击力，使它开始绕柱旋转。在此后的时间里线愈绕愈短，质点的角速度怎样变化？其角动量守恒吗？动能守恒吗？
+
+\begin{center}
+  \input{figures/chapter4/fig_q_4_3.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{思考题 4-4}{第四章 思考题}
+骑自行车时，脚蹬子在什么位置上，人施予它的力矩最大？在什么位置上力矩最小？
+\end{problem}
+
+\begin{problem}{思考题 4-5}{第四章 思考题}
+经验告诉我们，推手推车上坡时，推不动了，扳车轮的上缘可省力。什么道理？
+\end{problem}
+
+\begin{problem}{思考题 4-6}{第四章 思考题}
+为什么走钢丝的杂技演员手中要拿一根长竹竿来保持身体的平衡？
+\end{problem}
+
+\begin{problem}{思考题 4-7}{第四章 思考题}
+通常我们都知道，物体愈高且上面愈重，则愈不稳定。但杂技演员用手指、额头或肩膀顶一个物体时，物体愈高且上面愈重，顶起来却愈容易平衡。试解释之。
+\end{problem}
+
+\begin{problem}{思考题 4-8}{第四章 思考题}
+试用角动量以及功和能的概念说明荡秋千的原理。
+\end{problem}
+
+\begin{problem}{思考题 4-9}{第四章 思考题}
+试分析下列运动是平动还是转动：
+\begin{enumerate}[label=(\arabic*), leftmargin=2em, itemsep=2pt]
+  \item 自行车脚蹬板的运动；
+  \item 月球绕地球运行。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{思考题 4-10}{第四章 思考题}
+若滚动摩擦可以忽略，试分析自行车在加速、减速、匀速行进时，前后轮所受地面摩擦力的方向。此时摩擦力作功吗？
+\end{problem}
+
+\begin{problem}{思考题 4-11}{第四章 思考题}
+汽车发动机的内力矩是不能改变汽车的总角动量的。那么，在起动和制动时，其角动量为什么能改变？
+\end{problem}
+
+\begin{problem}{思考题 4-12}{第四章 思考题}
+为什么汽车起动时车头会稍往上抬，制动时，车头稍往下沉？
+\end{problem}
+
+\begin{problem}{思考题 4-13}{第四章 思考题}
+试说明自行车刹车时前后轮给地面压力的变化。
+\end{problem}
+
+\begin{problem}{思考题 4-14}{第四章 思考题}
+试分析拖拉机牵引农具时，前后轮对地面压力的变化。
+\end{problem}
+
+\begin{problem}{思考题 4-15}{第四章 思考题}
+通过学习物理学，我们有了这样的概念，若忽略空气的阻力，任何物体自由降落时的加速度都是一样的。如本题图所示，将一块长条木板一端抵在地面上，抬起它的另一端，在其上放一小木块。松开手后，在降落的过程中木块会离开木板吗？你可做个实验试一试。
+
+\begin{center}
+  \input{figures/chapter4/fig_q_4_15.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{思考题 4-16}{第四章 思考题}
+工厂里很高的烟囱往往是用砖砌成的。有时为了拆除旧烟囱，可以采用从底部爆破的办法。在烟囱倾倒的过程中，往往中间偏下的部位发生断裂（见本题图）。试说明其理由。
+
+\begin{center}
+  \input{figures/chapter4/fig_q_4_16.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{思考题 4-17}{第四章 思考题}
+用手扶着静止的自行车不让倒下，把它左边的脚蹬放在朝下的位置，如本题图所示。这时用水平力向后推此脚蹬，车子向前还是向后运动？脚蹬朝哪个方向转？解释你判断的依据。（你可实地验证一下你的想法。）
+
+\begin{center}
+  \input{figures/chapter4/fig_q_4_17.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{思考题 4-18}{第四章 思考题}
+四块相同的砖头以本题图中所示的方式叠放在桌上，它们会不会翻倒？这是它们能够探出桌边的最大距离吗？
+
+\begin{center}
+  \input{figures/chapter4/fig_q_4_18.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{思考题 4-19}{第四章 思考题}
+如本题图所示，用两台相同的磅秤共同支撑一长方物件，它们的读数相同。若此时用水平的力拉物件的右上角，两磅秤的读数如何变化？拉中间或右下角呢？
+
+\begin{center}
+  \input{figures/chapter4/fig_q_4_19.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{思考题 4-20}{第四章 思考题}
+用绳子系在绕水平轴快速旋转的轮子转轴的一端，将它悬挂起来，如本题图所示。轮子将怎样运动？绳子会保持铅直吗？
+
+\begin{center}
+  \input{figures/chapter4/fig_q_4_20.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{思考题 4-21}{第四章 思考题}
+汽车在急速转弯时，内、外两侧轮子上的负荷作怎样的变化？
+\end{problem}
+
+\begin{problem}{思考题 4-22}{第四章 思考题}
+拐弯时，骑自行车和蹬三轮车的人有不同的感觉。譬如想朝左拐，骑自行车的人只需把身体的重心偏向左边，而无需有意识地向左转动车把。如果她或他只向左转动车把，而不向左侧身，则车子就会产生朝右倾倒的趋势。若蹬三轮车的人想朝左拐的话，他必须向左转动车把，而是否向左侧身则无所谓。只要弯拐得不太急，一般用不着担心朝右倾倒。试解释之。
+\end{problem}
+
+\probsection{习题}
+
+\begin{problem}{习题 4-1}{第四章 习题}
+如本题图，一质量为 $m$ 的质点自由降落，在某时刻具有速度 $v$。此时它相对于 $A$、$B$、$C$ 三参考点的距离分别为 $d_1$、$d_2$、$d_3$。求：
+\begin{enumerate}[label=(\arabic*), leftmargin=2em, itemsep=2pt]
+  \item 质点对三个点的角动量；
+  \item 作用在质点上的重力对三个点的力矩。
+\end{enumerate}
+
+\begin{center}
+  \input{figures/chapter4/fig_p_4_1.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 4-2}{第四章 习题}
+一质量为 $m$ 的粒子位于 $(x, y)$ 处，速度为 $\vec{v} = v_x\,\vec{i} + v_y\,\vec{j}$，并受到一个沿 $-x$ 方向的力 $f$。求它相对于坐标原点的角动量和作用在其上的力矩。
+\end{problem}
+
+\begin{problem}{习题 4-3}{第四章 习题}
+电子的质量为 $\SI{9.1e-31}{kg}$，在半径为 $\SI{5.3e-11}{m}$ 的圆周上绕氢核作匀速率运动。已知电子的角动量为 $h/2\pi$（$h$ 为普朗克常量，等于 $\SI{6.63e-34}{J\cdot s}$），求其角速度。
+\end{problem}
+
+\begin{problem}{习题 4-4}{第四章 习题}
+如本题图，圆锥摆的中央支柱是一个中空的管子，系摆锤的线穿过它，我们可将它逐渐拉短。设摆长为 $l_1$ 时摆锤的线速度为 $v_1$，将摆长拉到 $l_2$ 时，摆锤的速度 $v_2$ 为多少？圆锥的顶角有什么变化？
+
+\begin{center}
+  \input{figures/chapter4/fig_p_4_4.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 4-5}{第四章 习题}
+如本题图，在一半径为 $R$、质量为 $m$ 的水平转台上有一质量是它一半的玩具汽车。起初小汽车在转台边缘，转台以角速度 $\omega$ 绕中心轴旋转。汽车相对转台沿径向向里开，当它走到 $R/2$ 处时，转台的角速度变为多少？动能改变多少？能量从哪里来？
+
+\begin{center}
+  \input{figures/chapter4/fig_p_4_5.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 4-6}{第四章 习题}
+在上题中若转台起初不动，玩具汽车沿边缘开动，当其相对于转台的速度达到 $v$ 时，转台怎样转动？
+\end{problem}
+
+\begin{problem}{习题 4-7}{第四章 习题}
+两质点的质量分别为 $m_1$、$m_2$（$m_1 > m_2$），拴在一根不可伸长的绳子的两端，以角速度 $\omega$ 在光滑水平桌面上旋转。它们之中哪个对质心的角动量大？角动量之比为多少？
+\end{problem}
+
+\begin{problem}{习题 4-8}{第四章 习题}
+在上题中，若起初按住 $m_2$ 不动，让 $m_1$ 绕着它以角速度 $\omega$ 旋转。然后突然将 $m_2$ 放开，求以后此系统质心的运动，绕质心的角动量和绳中的张力。设绳长为 $l$。
+\end{problem}
+
+\begin{problem}{习题 4-9}{第四章 习题}
+两个滑冰运动员，体重都是 $\SI{60}{kg}$，他们以 $\SI{6.5}{m/s}$ 的速率垂直地冲向一根 $\SI{10}{m}$ 长细杆的两端，并同时抓住它，如本题图所示。若将每个运动员看成一个质点，细杆的质量可以忽略不计。
+\begin{enumerate}[label=(\arabic*), leftmargin=2em, itemsep=2pt]
+  \item 求他们抓住细杆前后相对于其中点的角动量；
+  \item 他们每人都用力往自己一边收细杆，当他们之间距离为 $\SI{5.0}{m}$ 时，各自的速率是多少？
+  \item 求此时细杆中的张力；
+  \item 计算每个运动员在减少他们之间距离的过程中所作的功，并证明这功恰好等于他们动能的变化。
+\end{enumerate}
+
+\begin{center}
+  \input{figures/chapter4/fig_p_4_9.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 4-10}{第四章 习题}
+在光滑的水平桌面上，用一根长为 $l$ 的绳子把一质量为 $m$ 的质点联结到一固定点 $O$。起初，绳子是松弛的，质点以恒定速率 $v_0$ 沿一直线运动。质点与 $O$ 最接近的距离为 $b$，当此质点与 $O$ 的距离达到 $l$ 时，绳子就绷紧了，进入一个以 $O$ 为中心的圆形轨道。
+\begin{enumerate}[label=(\arabic*), leftmargin=2em, itemsep=2pt]
+  \item 求此质点的最终动能与初始动能之比。能量到哪里去了？
+  \item 当质点作匀速圆周运动以后的某个时刻，绳子突然断了，它将如何运动？绳断后质点对 $O$ 的角动量如何变化？
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4-11}{第四章 习题}
+图中 $O$ 为有心力场的力心，排斥力与距离平方成反比：$f = k/r^2$（$k$ 为一常量）。
+\begin{enumerate}[label=(\arabic*), leftmargin=2em, itemsep=2pt]
+  \item 求此力场的势能；
+  \item 一质量为 $m$ 的粒子以速度 $v_0$、瞄准距离 $b$ 从远处入射，求它能达到的最近距离和此时刻的速度。
+\end{enumerate}
+
+\begin{center}
+  \input{figures/chapter4/fig_p_4_11.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 4-12}{第四章 习题}
+在上题中将排斥力换为吸引力，情况如何？
+\end{problem}
+
+\begin{problem}{习题 4-13}{第四章 习题}
+如果由于月球的潮汐作用，地球的自转从现在的每 $24$ 小时一圈变成每 $48$ 小时一圈，试估计地球与月球之间的距离将增为多少？已知地球的质量为 $M_\oplus \approx \SI{6e24}{kg}$，地球半径为 $R_\oplus = \SI{6400}{km}$，月球质量为 $M_{\mbox{\songti 月}} \approx \SI{7e22}{kg}$，地月距离为 $l = \SI{3.8e5}{km}$，将月球视为质点。
+\end{problem}
+
+\begin{problem}{习题 4-14}{第四章 习题}
+一根质量可忽略的细杆，长度为 $l$，两端各联结一个质量为 $m$ 的质点，静止地放在光滑的水平桌面上。另一相同质量的质点以速度 $v_0$ 沿 $45^\circ$ 角与其中一个质点作弹性碰撞，如本题图所示。求碰后杆的角速度。
+
+\begin{center}
+  \input{figures/chapter4/fig_p_4_14.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 4-15}{第四章 习题}
+质量为 $M$ 的匀质正方形薄板，边长为 $L$，可自由地绕一铅垂边旋转。一质量为 $m$、速度为 $v$ 的小球垂直于板面撞在它的对边上。设碰撞是完全弹性的，问碰撞后板和小球将怎样运动？
+\end{problem}
+
+\begin{problem}{习题 4-16}{第四章 习题}
+由三根长 $l$、质量为 $m$ 的均匀细杆组成一个三角架，求它对通过其中一个顶点且与架平面垂直的轴的转动惯量。
+\end{problem}
+
+\begin{problem}{习题 4-17}{第四章 习题}
+六小球各重 $\SI{60}{g}$，用长 $\SI{1}{cm}$ 的六根细杆联成正六边形，若杆的质量可忽略，求下述情况的转动惯量：
+\begin{enumerate}[label=(\arabic*), leftmargin=2em, itemsep=2pt]
+  \item 转轴通过中心与平面垂直；
+  \item 转轴与对角线重合；
+  \item 转轴通过一顶点与平面垂直。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4-18}{第四章 习题}
+如本题图，钟摆可绕 $O$ 轴转动。设细杆长 $l$，质量为 $m$，圆盘半径为 $R$，质量为 $M$。求：
+\begin{enumerate}[label=(\arabic*), leftmargin=2em, itemsep=2pt]
+  \item 对 $O$ 轴的转动惯量；
+  \item 质心 $C$ 的位置和对它的转动惯量。
+\end{enumerate}
+
+\begin{center}
+  \input{figures/chapter4/fig_p_4_18.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 4-19}{第四章 习题}
+如本题图，在质量为 $M$、半径为 $R$ 的匀质圆盘上挖出半径为 $r$ 的两个圆孔，孔心在半径的中点。求剩余部分对大圆盘中心且与盘面垂直的轴线的转动惯量。
+
+\begin{center}
+  \input{figures/chapter4/fig_p_4_19.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 4-20}{第四章 习题}
+一电机在达到 $\SI{20}{r/s}$ 的转速时关闭电源，若令它仅在摩擦力矩的作用下减速，需时 $\SI{240}{s}$ 才停下来。若加上阻滞力矩 $\SI{500}{N\cdot m}$，则在 $\SI{40}{s}$ 内即可停止。试计算该电机的转动惯量。
+\end{problem}
+
+\begin{problem}{习题 4-21}{第四章 习题}
+一磨轮直径 $\SI{0.10}{m}$，质量 $\SI{25}{kg}$，以 $\SI{50}{r/s}$ 的转速转动。用工具以 $\SI{200}{N}$ 的正压力作用在轮边上，使它在 $\SI{10}{s}$ 内停止。求工具与磨轮之间的摩擦系数。
+\end{problem}
+
+\begin{problem}{习题 4-22}{第四章 习题}
+飞轮质量 $\SI{1000}{g}$，直径 $\SI{1.0}{m}$，转速 $\SI{100}{r/min}$。现要求在 $\SI{5.0}{s}$ 内制动，求制动力 $F$。假定闸瓦与飞轮之间的摩擦系数 $\mu = 0.50$，飞轮质量全部分布在外缘上，尺寸如本题图所示。
+
+\begin{center}
+  \input{figures/chapter4/fig_p_4_22.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 4-23}{第四章 习题}
+如本题图，发电机的轮 $A$ 由蒸汽机的轮 $B$ 通过皮带带动。两轮半径 $R_A = \SI{30}{cm}$，$R_B = \SI{75}{cm}$。当蒸汽机开动后，其角加速度 $\alpha_B = 0.8\pi\,\si{rad/s^2}$，设轮与皮带之间没有滑动。
+\begin{enumerate}[label=(\arabic*), leftmargin=2em, itemsep=2pt]
+  \item 经过多少秒后发电机的转速达到 $n_A = \SI{600}{r/min}$？
+  \item 当蒸汽机停止工作后一分钟内发电机转速减到 $\SI{300}{r/min}$，求其角加速度。
+\end{enumerate}
+
+\begin{center}
+  \input{figures/chapter4/fig_p_4_23.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 4-24}{第四章 习题}
+如本题图，电动机通过皮带驱动一厚度均匀的轮子，该轮质量为 $\SI{10}{kg}$，半径为 $\SI{10}{cm}$。设电动机上的驱动轮半径为 $\SI{2}{cm}$，能传送 $\SI{5}{N\cdot m}$ 的转矩而不打滑。
+\begin{enumerate}[label=(\arabic*), leftmargin=2em, itemsep=2pt]
+  \item 把大轮加速到 $\SI{100}{r/min}$ 需要多长时间？
+  \item 若皮带与轮子之间的摩擦系数为 $0.3$，轮子两旁皮带中的张力各多少？（设皮带与轮子的接触面为半个圆周。）
+\end{enumerate}
+
+\begin{center}
+  \input{figures/chapter4/fig_p_4_24.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 4-25}{第四章 习题}
+如本题图，在阶梯状的圆柱形滑轮上朝相反的方向绕上两根轻绳，绳端各挂物体 $m_1$ 和 $m_2$，已知滑轮的转动惯量为 $I_C$，绳不打滑，求两边物体的加速度和绳中张力。
+
+\begin{center}
+  \input{figures/chapter4/fig_p_4_25.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 4-26}{第四章 习题}
+如本题图，一细棒两端装有质量相同的质点 $A$ 和 $B$，可绕水平轴 $O$ 自由摆动，已知参量见图。求小幅摆动的周期和等值摆长。
+
+\begin{center}
+  \input{figures/chapter4/fig_p_4_26.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 4-27}{第四章 习题}
+如本题图，复摆周期原为 $T_1 = \SI{0.500}{s}$，在 $O$ 轴下 $l = \SI{10.0}{cm}$ 处（联线过质心 $C$）加质量 $m = \SI{50.0}{g}$ 后，周期变为 $T_2 = \SI{0.600}{s}$。求复摆对 $O$ 轴原来的转动惯量。
+
+\begin{center}
+  \input{figures/chapter4/fig_p_4_27.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 4-28}{第四章 习题}
+$\SI{1.00}{m}$ 的长杆悬于一端，摆动周期为 $T_0$，在离悬点为 $h$ 的地方加一同等质量后，周期变为 $T$。
+\begin{enumerate}[label=(\arabic*), leftmargin=2em, itemsep=2pt]
+  \item 求 $h = \SI{0.50}{m}$ 和 $\SI{1.00}{m}$ 时的周期比 $T/T_0$；
+  \item 是否存在某一 $h$ 值，使 $T/T_0 = 1$？
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4-29}{第四章 习题}
+半径为 $r$ 的小球沿斜面滚入半径为 $R$ 的竖直环形轨道里。求小球到最高点时至少需要具备多大的速度才不致脱轨。若小球在轨道上只滚不滑，需要在斜面上多高处自由释放，它才能获得此速度？
+\end{problem}
+
+\begin{problem}{习题 4-30}{第四章 习题}
+如本题图所示为麦克斯韦滚摆，已知转盘质量为 $m$，对盘轴的转动惯量为 $I_C$，盘轴直径为 $2r$，求下降时的加速度和每根绳的张力。
+
+\begin{center}
+  \input{figures/chapter4/fig_p_4_30.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 4-31}{第四章 习题}
+一质量为 $m$、半径为 $R$ 的圆筒垂直于行驶方向横躺在载重汽车的粗糙地板上，其间摩擦系数为 $\mu$。若汽车以匀加速度 $a$ 起动，问：
+\begin{enumerate}[label=(\arabic*), leftmargin=2em, itemsep=2pt]
+  \item $a$ 满足什么条件时圆筒作无滑滚动？
+  \item 此时圆筒质心的加速度和角加速度为何？
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4-32}{第四章 习题}
+如本题图，质量为 $m$ 的汽车在水平路面上急刹车，前后轮均停止转动。设两轮的间距为 $L$，与地面间的摩擦系数为 $\mu$，汽车质心离地面的高度为 $h$，与前轮轴的水平距离为 $l$。求前后轮对地面的压力。
+
+\begin{center}
+  \input{figures/chapter4/fig_p_4_32.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 4-33}{第四章 习题}
+足球质量为 $m$，半径为 $R$，在地面上作无滑滚动，球心速度为 $v_0$。球与光滑墙壁作完全弹性碰撞后怎样运动？
+\end{problem}
+
+\begin{problem}{习题 4-34}{第四章 习题}
+若在上题中滚动着撞墙的球是个完全非弹性球，墙面粗糙，碰撞后球会怎样运动？它会向上滚吗？能滚多高？
+\end{problem}
+
+\begin{problem}{习题 4-35}{第四章 习题}
+一半径为 $r$、质量为 $m$ 的匀质小球，在铅直面内半径为 $R$ 的半圆轨道上自静止无滑滚下。求小球到达最低点处质心的速率、角速度，以及它作用于导轨的正压力。
+\end{problem}
+
+\begin{problem}{习题 4-36}{第四章 习题}
+一圆球静止地放在粗糙的水平板上，用力抽出此板，球会怎样运动？
+\end{problem}
+
+\begin{problem}{习题 4-37}{第四章 习题}
+\begin{enumerate}[label=(\arabic*), leftmargin=2em, itemsep=2pt]
+  \item 沿水平方向击台球时，应在球心上方多高处击球才能保证球开始无滑滚动？
+  \item 若台球与桌面间的摩擦系数为 $\mu$，试分析朝着中心击球的后果。
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{习题 4-38}{第四章 习题}
+一滑雪者站在 $30^\circ$ 的雪坡上享受着山中的新鲜空气，突然看到一个巨大的雪球在 $\SI{100}{m}$ 外向他滚来并已具有 $\SI{25}{m/s}$ 的速度。他立即以 $\SI{10}{m/s}$ 的初速下滑。设他下滑的加速度已达到最大的可能性，即 $g\sin 30^\circ = g/2$，他能逃脱吗？
+\end{problem}
+
+\begin{problem}{习题 4-39}{第四章 习题}
+如本题图，一高为 $b$、长为 $a$ 的匀质木箱，放在倾角为 $\theta$ 的斜面上，两者之间的摩擦系数为 $\mu$。逐渐加大 $\theta$，木箱何时倾倒，或下滑？
+
+\begin{center}
+  \input{figures/chapter4/fig_p_4_39.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 4-40}{第四章 习题}
+本题图中墙壁和水平栏杆都是光滑的，细杆斜靠在其间。在什么角度 $\theta$ 下细杆才能平衡？
+
+\begin{center}
+  \input{figures/chapter4/fig_p_4_40.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 4-41}{第四章 习题}
+倾角为 $\alpha$ 的斜面上放置一个质量为 $m_1$、半径为 $R$ 的圆柱体。有一细绳绕在此圆柱体的边缘上，并跨过滑轮与质量为 $m_2$ 的重物相连，如本题图所示。圆柱体与斜面的摩擦系数为 $\mu$，$\alpha$ 角满足什么条件时，$m_1$ 和 $m_2$ 能够平衡？在什么情况下圆柱会下滚？
+
+\begin{center}
+  \input{figures/chapter4/fig_p_4_41.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 4-42}{第四章 习题}
+本题图中示意地表明轮船上悬吊救生艇的装置。救生艇质量为 $\SI{960}{kg}$，其重量为两根吊杆分担。吊杆穿过 $A$ 环，下端为半球形，放在止推轴承 $B$ 内。求吊杆在 $A$、$B$ 处所受的力。
+
+\begin{center}
+  \input{figures/chapter4/fig_p_4_42.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{习题 4-43}{第四章 习题}
+两条质量为 $m$、长度为 $l$ 的细棒，用一无摩擦的铰链连结成人字形，支撑于一光滑的平面上。开始时，两棒与地面的夹角为 $30^\circ$，问细棒滑倒时，铰链碰地的速度多大。
+\end{problem}
+
+\begin{problem}{习题 4-44}{第四章 习题}
+设思考题 4-20 中轮子的质量为 $m$，绕质心的转动惯量为 $I_C$，角速度为 $\omega$，质心到轴端系绳处的距离为 $l$。求轮子进动的角速度 $\Omega$ 和绳子与铅垂线所成的角度 $\theta$。
+\end{problem}

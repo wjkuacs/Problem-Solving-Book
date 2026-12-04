@@ -1,0 +1,8 @@
+\begin{tikzpicture}[scale=0.85, >=Stealth]
+  \draw[axis] (-1.6, 0) -- (1.8, 0) node[below] {$x$};
+  \draw[axis] (0, -0.3) -- (0, 2.8) node[right] {$y$};
+  \node[below left] at (0, 0) {$O$};
+  % parabola y = 0.9 x^2
+  \draw[very thick, domain=-1.55:1.55, samples=50] plot (\x, {0.9*\x*\x});
+  \draw[->, thin] (-0.35, 2.35) arc (160:380:0.35 and 0.12);
+\end{tikzpicture}

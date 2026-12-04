@@ -1,0 +1,10 @@
+\begin{tikzpicture}[scale=0.9, >=Stealth]
+  \foreach \x in {0, 1.1, 2.2, 3.3, 4.4, 5.5} {
+    \draw[thick] (\x, 0) circle (0.06);
+  }
+  \node[below] at (1.1, -0.15) {\scriptsize 栅栏};
+  \draw[<->, thin] (3.3, -0.35) -- (4.4, -0.35) node[midway, fill=white, inner sep=1pt] {\scriptsize $l$};
+  \draw[dashed] (3.3, 0) -- (3.3, -0.45) (4.4, 0) -- (4.4, -0.45);
+  \draw[very thick] (1.0, 0.85) -- (2.1, 0.85) node[midway, above] {\scriptsize $l$};
+  \draw[vec] (1.55, 0.85) -- (3.4, 0.15) node[midway, below left] {$v$};
+\end{tikzpicture}

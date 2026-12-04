@@ -1,0 +1,14 @@
+\begin{tikzpicture}[scale=0.9, >=Stealth]
+  \draw[thick] (-0.3, 0) -- (4.6, 0);
+  \draw[ground] (-0.3, -0.15) rectangle (4.6, 0);
+  % bullet
+  \draw[thick, fill=gray!20] (0.1, 0.28) -- (0.4, 0.28) .. controls (0.55, 0.33) .. (0.4, 0.38) -- (0.1, 0.38) -- cycle;
+  \node[left] at (0.1, 0.33) {\scriptsize $m$};
+  \draw[->] (0.55, 0.33) -- (1.15, 0.33) node[midway, above] {\scriptsize $v_0$};
+  % m1, spring, m2
+  \draw[thick, fill=white] (1.35, 0) rectangle (1.9, 0.65);
+  \node at (1.62, 0.32) {\scriptsize $m_1$};
+  \draw[thick, spring] (1.9, 0.32) -- (3.3, 0.32) node[midway, above=5pt] {\scriptsize $k$};
+  \draw[thick, fill=white] (3.3, 0) rectangle (3.85, 0.65);
+  \node at (3.57, 0.32) {\scriptsize $m_2$};
+\end{tikzpicture}

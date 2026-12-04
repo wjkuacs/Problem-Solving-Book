@@ -1,0 +1,24 @@
+\begin{tikzpicture}[scale=0.88, >=Stealth]
+  % scale base
+  \draw[thick] (-0.8, 0) -- (0.8, 0) -- (0.55, 0.35) -- (-0.55, 0.35) -- cycle;
+  \draw[thick] (0, 0.8) circle (0.55);
+  \draw[thick] (0, 0.8) circle (0.42);
+  \foreach \a in {0, 30, ..., 330} {
+    \draw (\a:0) ++(0, 0.8) ++(\a:0.35) -- ++(\a:0.07);
+  }
+  \fill (0, 0.8) circle (1.5pt);
+  \draw[->, thick] (0, 0.8) -- (0.28, 0.65);
+  % pan
+  \draw[thick] (-0.15, 1.35) -- (-0.15, 1.55) (0.15, 1.35) -- (0.15, 1.55);
+  \draw[thick] (-0.95, 1.55) rectangle (0.95, 1.72);
+  % wooden core
+  \draw[thick, fill=white] (-0.14, 1.72) rectangle (0.14, 3.05);
+  % lower ring
+  \draw[thick, fill=gray!25] (-0.75, 1.72) rectangle (0.75, 2.02);
+  \draw[thick] (-0.14, 1.72) -- (-0.14, 2.02) (0.14, 1.72) -- (0.14, 2.02);
+  \node[right] at (0.8, 1.87) {\scriptsize 磁环};
+  % upper floating ring
+  \draw[thick, fill=gray!25] (-0.75, 2.38) rectangle (0.75, 2.68);
+  \draw[thick] (-0.14, 2.38) -- (-0.14, 2.68) (0.14, 2.38) -- (0.14, 2.68);
+  \node[right] at (0.8, 2.53) {\scriptsize 磁环};
+\end{tikzpicture}

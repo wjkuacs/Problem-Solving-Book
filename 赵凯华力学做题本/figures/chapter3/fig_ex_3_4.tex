@@ -1,0 +1,22 @@
+\begin{tikzpicture}[scale=0.9, >=Stealth]
+  % (a)
+  \begin{scope}[xshift=0cm]
+    \draw[thick] (-0.5, 0) -- (0.5, 0);
+    \draw[ground] (-0.5, -0.15) rectangle (0.5, 0);
+    \draw[very thick] (0, 0) -- (0, 2.5);
+    \fill (0, 2.5) circle (2pt) node[left] {$m$};
+    \draw[<->, thin] (0.25, 0) -- (0.25, 2.5) node[midway, right] {$l$};
+    \node at (0, -0.45) {\small a};
+  \end{scope}
+  % (b)
+  \begin{scope}[xshift=2.4cm]
+    \draw[thick] (-0.5, 0) -- (0.5, 0);
+    \draw[ground] (-0.5, -0.15) rectangle (0.5, 0);
+    \draw[very thick] (0, 0) -- (0, 1.2);
+    \draw[thin, dashed] (0, 1.2) -- (0, 2.5);
+    \draw[vec] (0, 0) -- (0, 0.8) node[left] {$f$};
+    \draw[<->, thin] (0.25, 0) -- (0.25, 1.2) node[midway, right] {$z$};
+    \draw[<->, thin] (0.25, 1.2) -- (0.25, 2.5) node[midway, right] {$l-z$};
+    \node at (0, -0.45) {\small b};
+  \end{scope}
+\end{tikzpicture}

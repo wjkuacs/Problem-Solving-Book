@@ -1,0 +1,13 @@
+\begin{tikzpicture}[scale=0.85, >=Stealth]
+  \fill[gray!20] (0, 1.55) rectangle (1.3, 2.3);
+  \fill[gray!20] (0.55, 0.25) rectangle (0.75, 1.55);
+  \draw[thick] (0, 2.6) -- (0, 1.55) -- (0.55, 1.55) -- (0.55, 0.25);
+  \draw[thick] (1.3, 2.6) -- (1.3, 1.55) -- (0.75, 1.55) -- (0.75, 0.25);
+  \draw[thick, fill=gray!45] (0.55, 0.15) rectangle (0.75, 0.35);
+  \node[left] at (0, 2.1) {\scriptsize $A$};
+  \node[left] at (0.55, 1.0) {\scriptsize $B$};
+  % manometer C
+  \draw[thick] (0.75, 0.7) -- (1.15, 0.7) .. controls (1.3, 0.7) and (1.3, 0.5) .. (1.3, 0.2) arc (180:360:0.2) -- (1.7, 2.4);
+  \draw[thick] (0.75, 0.8) -- (1.15, 0.8) .. controls (1.4, 0.8) and (1.4, 0.5) .. (1.4, 0.2) arc (180:360:0.1) -- (1.6, 2.4);
+  \node[right] at (1.75, 1.5) {\scriptsize $C$};
+\end{tikzpicture}

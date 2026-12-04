@@ -1,0 +1,38 @@
+\begin{tikzpicture}[scale=0.68]
+  % A ball strip
+  \fill[black!85] (-0.6, 1.1) rectangle (10.6, 1.75);
+  \draw (-0.6, 0.85) rectangle (10.6, 1.1);
+  \foreach \x in {-0.5, 0.0, ..., 10.5} {
+    \draw (\x, 1.1) -- (\x, 0.98);
+  }
+  \foreach \x in {0, 1, ..., 10} {
+    \draw (\x, 1.1) -- (\x, 0.90);
+    \node[font=\scriptsize] at (\x, 0.68) {\x};
+  }
+  \node[left, font=\scriptsize] at (-0.65, 1.42) {A球};
+  \node[left, font=\scriptsize] at (-0.65, 0.68) {\si{cm}};
+  % A balls at 0, 1, 2, 3, 4, 5 -> 0, 0.4, 1.6, 3.6, 6.4, 10.0
+  \foreach \pos/\lbl in {0/0, 0.4/1, 1.6/2, 3.6/3, 6.4/4, 10.0/5} {
+    \shade[ball color=white] (\pos, 1.32) circle (0.15);
+    \node[white, font=\tiny] at (\pos, 1.6) {\lbl};
+  }
+  % B ball strip
+  \begin{scope}[yshift=-1.75cm]
+    \fill[black!85] (-0.6, 1.1) rectangle (10.6, 1.75);
+    \draw (-0.6, 0.85) rectangle (10.6, 1.1);
+    \foreach \x in {-0.5, 0.0, ..., 10.5} {
+      \draw (\x, 1.1) -- (\x, 0.98);
+    }
+    \foreach \x in {0, 1, ..., 10} {
+      \draw (\x, 1.1) -- (\x, 0.90);
+      \node[font=\scriptsize] at (\x, 0.68) {\x};
+    }
+    \node[left, font=\scriptsize] at (-0.65, 1.42) {B球};
+    \node[left, font=\scriptsize] at (-0.65, 0.68) {\si{cm}};
+    % B balls: 0 at 0, 1 at 2.0, 2 at 2.5, 3 at 4.0, 4 at 6.5, 5 at 10.0
+    \foreach \pos/\lbl in {0/0, 2.0/1, 2.5/2, 4.0/3, 6.5/4, 10.0/5} {
+      \shade[ball color=white] (\pos, 1.32) circle (0.15);
+      \node[white, font=\tiny] at (\pos, 1.6) {\lbl};
+    }
+  \end{scope}
+\end{tikzpicture}
