@@ -1,5 +1,45 @@
 # 做题本构建工作流（Agent 执行手册）
 
+<!-- BEGIN XIAOMI_OCR_GPU_POLICY -->
+## 0.1 Xiaomi-OCR-0 强制运行入口（每次 Agent 运行必读）
+
+本节是本仓库 OCR 的统一执行规则；与本文其他位置的旧启动方式、OCR 两并发建议冲突时，以本节为准。每次 Agent 进入仓库都必须读取本节。任务涉及方式 B 或任何 Xiaomi-OCR-0 图片/PDF 识别时，必须执行以下流程；有可靠文本层或现成 Markdown 的任务仍直接提取，无需为了使用 GPU 而额外 OCR。
+
+### 固定入口与分工
+
+- **唯一批处理入口**：仓库内 `scripts/xiaomi_ocr/Run-OCR.ps1`。不得运行旧的 `_work/shuyousheng_scan/start_ollama.py`、各书旧 `ocr_pages.py` / `batch_ocr.py`，不得另写绕过入口的直接模型调用。需要适配区域清单、跨页题或其他项目时，应在统一入口内扩展并验证；不能自行退回旧脚本。
+- **CPU**：单个生产线程提前渲染后续 PDF 页面，最多预取两页；版面分析使用 `XIAOMI_OCR_LAYOUT_DEVICE=cpu`。当前实现不预取下一页的版面分析和区域裁剪，不得把它描述为已经实现。
+- **GPU**：Xiaomi-OCR-0 推理使用 RTX 3050 4GB。当前电脑已验证的默认后端是 **Ollama Vulkan**，不是 CUDA；CUDA 曾在预热时报 `device kernel image is invalid`。不得擅自切换 CUDA、升级驱动或替换模型来掩盖问题。
+- **模型**：复用 `longwayxu/xiaomi-ocr-0:bf16`；原有模型缓存和依赖位于 `_work/shuyousheng_scan/`，不得清理。原始项目位于 `D:\Program Files\Xiaomi-OCR-0`。不重复下载、不擅自换量化版本。
+- **并发与内存**：`XIAOMI_OCR_CONCURRENCY=1`、新服务 `OLLAMA_NUM_PARALLEL=1`、上下文 `8192`、每区域默认输出上限 `4096`、模型保留 `30m`。**两页预取不等于两个 OCR 并发请求**；全局只允许一个 Agent/批处理占用推理服务，其他 Agent 等待，不得并行启动多份入口争抢显存。
+- 官方已安装传输函数曾固定使用 `32768` 上下文；统一入口在当前 Python 进程内绑定为 `8192`。只设置 `OLLAMA_CONTEXT_LENGTH` 不足以完成配置，禁止省略统一入口。
+
+### 每次识别前的强制检查
+
+1. 检查统一入口、现有 Python、模型缓存和 MCP 源码存在。路径或依赖缺失时停止 OCR 并报告，不得静默换后端。
+2. 用入口启动或复用回环服务；模型预加载后检查 `/api/ps`：对应模型 `context_length=8192`、`size_vram/size >= 0.95`。这是加载位置检查，不代表 GPU 利用率或已验证识别质量。检查失败必须阻止批处理，禁止静默 CPU 回退。
+3. 首次使用或环境变更后，先对含公式、插图的少量真实页试跑，核对 Markdown 完整性、截断错误、版面分割与设备信息，再扩大批量。每次 OCR 运行保留参数、源文件指纹与失败记录。
+4. 端口已有其他服务时不强停、不覆盖其配置。无法验证 GPU 和上下文时，排查占用或使用空闲端口，例如 `-Port 11435`。GPU 不可用时报告具体错误；只有用户明确要求时才允许 CPU 降级。
+
+### 调用示例（PowerShell，仓库根目录）
+
+```powershell
+& .\scripts\xiaomi_ocr\Run-OCR.ps1 `
+  -Pdf 'D:\Work\临时区\力学-舒幼生.pdf' `
+  -Pages '11-13,20' `
+  -Output 'D:\Work\Problem-Solving-Book\舒幼生力学_做题本\ocr\gpu_pipeline'
+```
+
+`-Pages` 使用从 1 开始的 PDF 文件页码。默认 `-Mode region`；手写、不规则排版等确有需要时显式指定 `-Mode page`。region 失败不得静默伪装为 region 成功；保留 MCP 返回的真实 mode/回退原因并复核。
+
+识别得到的 `.md`、`.json`、渲染 `.png`、错误记录全部放在对应做题本 `<PROJECT_NAME>/ocr/<源文件或批次>/` 中。按源文件 SHA256 和识别参数复用缓存；配置不匹配时改用新子目录，禁止覆盖已经校对的结果。截断、空响应和失败项不得标为成功；重跑只跳过指纹与参数匹配的成功页。
+
+运行入口的日志位于 `scripts/xiaomi_ocr/runtime/`；这是服务日志，不是教材识别产出，不提交。每次会话收尾记录实际后端、GPU 检查结果、成功/失败/缓存数量，不得把历史测试速度当作当前测速。
+
+运行规则写入 AGENTS.md 后约束遵守本文件的 Agent；它不能替代运行时检查，也不能保证不读取本文件的外部工具会自动使用此流程。
+<!-- END XIAOMI_OCR_GPU_POLICY -->
+
+
 本文件是 AI Agent 在本仓库执行"题目提取 → TikZ 重绘题图 → 构建 LaTeX 做题本 → 编译验证 → 更新索引并推送 GitHub"任务的操作手册。所有源码与文档必须使用 UTF-8 编码。
 
 ## 0. 环境、工具与 Skills
@@ -59,12 +99,12 @@
   - **题目定位清单**：先建立并核对清单 `题号 → PDF页码 → 题干区域 → 是否跨页 → 引用图号 → 核验状态`，再执行裁剪与 OCR（章末习题通常连续排布，适合批量提取；正文例题零散，适合逐章定位），防止仅靠关键词裁剪漏掉跨页题或模糊标题。
   - **文字与题图分离**：仅裁剪题干区域（边界处保留少量上下文）送入 OCR；题干引用的插图直接裁出清晰局部图供步骤四重绘对照，避免反复识别图中文字。
 - **PDF / 图片解析与落盘规范**：
-  - **常规印刷体**：优先调用 `ocr_pdf` 或 `ocr_image` 并设置 `mode="region"`（PP-DocLayoutV3 版面切分并并发识别，公式输出为 LaTeX、表格输出为 HTML）。若当前会话未挂载 MCP 工具，但本机已配置 `~/.xiaomi-ocr-venv` 与 `mcp_ocr_server.py`，可通过 Python 调用 `mcp_ocr_server.ocr_image(..., mode="region")`。
+  - **常规印刷体**：必须通过 §0.1 的统一入口使用 region 模式，由官方 MCP 负责版面切分与识别，OCR 推理并发固定为 1；不得直接调用旧脚本绕过设备预检。
   - **手写、古籍、场景文字或不规则排版**：使用 `mode="page"` 整页识别，避免误切分丢失上下文。
   - **全部产出存放于当前做题本目录**：`Xiaomi-OCR-0` 产出的**所有内容**（识别文本、版面切分/区域产物、参数及源文件指纹缓存等）必须统一存放在当前做题本目录 `<PROJECT_NAME>/ocr/` 下（如按页/按章归档），严禁散落至 `_work/` 或其他临时目录。
   - **扫描文字全部以 Markdown 形式存放**：所有经 `Xiaomi-OCR-0` 扫描识别出的文字内容**必须全部以 `.md`（Markdown）文件形式存放**在 `<PROJECT_NAME>/ocr/` 中（保留 LaTeX 公式与表格结构），作为后续切题、清洗和归档的标准文本源；断点缓存索引/指纹等元数据可伴随存放在 `<PROJECT_NAME>/ocr/`，重跑时仅处理新增或失败项；单页异常（如空白页空响应）做 `try/except` 跳过并记录。
 - **有限并发与流式流水线**：
-  - **有限并发**：从 **2 个并发 OCR 请求**开始实测；若本地推理服务能有效批处理再提高并发，若显存吃紧或单页耗时变长则调低。
+  - **有限并发**：严格执行 §0.1：单个 OCR 推理请求，CPU 最多预取两页；不得启动两份批处理竞争显存。
   - **边识别边整理**：后台按章顺序逐项落盘（Python 加 `-u` 无缓冲输出），前台对已落盘完成的章节同步推进脚本切题、格式规范化、TikZ 重绘与 `chapters/chapterN.tex` 生成，严禁空等全书识别完再动手。
 - **脚本批处理与最小化上下文**：
   - 脚本负责切题、格式转换、章节生成与数量统计，**只将边界不明、公式异常等疑难条目及对应清晰局部截图交给模型复核**。
@@ -103,7 +143,7 @@
 - **封面与目录（统一标准，参考 `格里菲斯电动力学导论做题本/main.tex`）**：
   - 封面使用极简居中 `titlepage`：顶部留白 `\vspace*{.23\textheight}`，主标题 `{\Huge\bfseries <作者及书名>\\[.6em]做题本\par}`，副标题（如 `{\Large 例题与习题\par}`），范围与题数（如 `{\large 第 1--N 章\quad 共 M 题（每页一题）\par}`），底部 `\vfill{\large 姓名：\underline{\hspace{4cm}}\quad 日期：\underline{\hspace{3cm}}\par}`；
   - 目录使用 `\frontmatter\setcounter{tocdepth}{1}\tableofcontents\clearpage\mainmatter`；若一本书同时包含例题、课后习题（或随堂练习、思考题等）多种题型，**每一章都应在正文中划分对应的 `\section{正文例题}`、`\section{课后习题}`**（及相应题型 `\section`），确保目录层级清晰列出各章下的题型分布。
-- **行内公式**：`preamble.tex` 中设置 `\everymath{\displaystyle}`，保证分式、积分、求和等清晰易读
+- **行内公式与防重叠行距**：`preamble.tex`（或 `main.tex` 导言区）中设置 `\everymath{\displaystyle}`，保证分式、积分、求和等清晰易读；同时必须设置 `\setlength{\lineskiplimit}{5pt}` 与 `\setlength{\lineskip}{5pt}`（保持常规正文 `\linespread` 约为 `1.08`–`1.15`，不额外拉大独立公式环境 `equation`/`align`/`\[...\]`/`array` 的行距），仅在文本行内因高大 `\displaystyle` 公式导致行间净空不足时自动插入 `5pt` 间距，防止公式与相邻文字行重叠。
 - **一页一题环境**：使用 `tcolorbox` 标题栏 + `\clearpage ... \vfill ... \clearpage` 的 `problem` 环境（含 `\pdfbookmark[2]` 导航书签），留足演算空白
 - **TikZ 与单位宏包**：加载 `tikz`、`pgfplots`（`compat=1.18`）、`circuitikz`、`siunitx`、`esint`、`bm`、`booktabs` 等，并定义常用物理/电路箭头与填充样式
 
@@ -127,7 +167,7 @@
 1. **预检**：用 `fitz` 抽查正文页判断是否存在可靠文本层（有则直接提取，仅扫描区域走 OCR），读取目录与页数，并检查 `<PROJECT_NAME>/ocr/` 已有的 Markdown 产出与缓存指纹。
 2. **定位**：对需 OCR 页用缩略图总览筛查候选页，建立并核对题目定位清单（`题号 → PDF页码 → 题干区域 → 是否跨页 → 引用图号 → 核验状态`）；将题干区域（边界保留少量上下文）与待重绘题图分开裁剪。
 3. **试跑**：先选少量含复杂公式、跨页题与插图的典型页面小批量试跑，验证 OCR、Markdown 落盘格式、切题规则与缓存结构后再扩大至全书。
-4. **流水线**：以有限并发（从 2 个 OCR 请求起测调优）执行 OCR，将 `Xiaomi-OCR-0` 的**全部产出统一保存至 `<PROJECT_NAME>/ocr/`，其中所有扫描识别的文字内容均以 `.md`（Markdown）形式存放**；脚本基于 `<PROJECT_NAME>/ocr/*.md` 自动完成切题（按 `SCOPE` 保留题型、仅剔除解答和答案及栏旁注）、跨页拼接、HTML `<table>` 转 `tabular`、`\vec` 与公式规范化（无 `\tag{...}`、无数学模式中文顿号与裸汉字下标），每完成一章便同步生成 `chapters/chapterN.tex` 与重绘 TikZ 题图（脚本仅输出完成数量、异常题号与文件路径摘要）。
+4. **流水线**：通过 §0.1 统一入口，以单 OCR 请求和 CPU 两页预取执行 OCR，将 `Xiaomi-OCR-0` 的**全部产出统一保存至 `<PROJECT_NAME>/ocr/`，其中所有扫描识别的文字内容均以 `.md`（Markdown）形式存放**；脚本基于 `<PROJECT_NAME>/ocr/*.md` 自动完成切题（按 `SCOPE` 保留题型、仅剔除解答和答案及栏旁注）、跨页拼接、HTML `<table>` 转 `tabular`、`\vec` 与公式规范化（无 `\tag{...}`、无数学模式中文顿号与裸汉字下标），每完成一章便同步生成 `chapters/chapterN.tex` 与重绘 TikZ 题图（脚本仅输出完成数量、异常题号与文件路径摘要）。
 5. **异常复核**：模型只读取脚本标记出的边界不明、公式异常或疑似漏题条目及对应清晰局部截图进行复核修正（如 `3t\vec{i}` 误识为 `3ui`、速率 `v_0` 误识为 `\nu_0` 等）。
 6. **统一验收**：脚本校验题号连续性、跨页完整性、`\input{figures/...}` 图引用及与目录/总题数的一致性，确认无误后进入步骤五执行双遍编译。
 
@@ -166,7 +206,7 @@
 
 - [ ] 题目总数、各章/各题型分布与源数据核对一致（已知缺漏已在项目 `README.md` 说明）
 - [ ] 题干纯净：无解答、无答案、无残留 `![](...)`、无栏旁注或孤立图注；矢量符号统一使用 `\vec{...}`，数学模式无裸露汉字/顿号告警
-- [ ] 一页一题生效，所有行内公式为 `\displaystyle`（`\everymath{\displaystyle}`）
+- [ ] 一页一题（或按需两题一页）生效，所有行内公式为 `\displaystyle`（`\everymath{\displaystyle}`），且已设置 `\lineskiplimit`/`\lineskip`（`\ge 5pt`）防止行内高公式与相邻文本行重叠
 - [ ] 仅绘制并插入了题干明确引用的 TikZ 题图，`\input{figures/...}` 路径全部存在且无未引用冗余图
 - [ ] 若采用方式 B，`Xiaomi-OCR-0` 的全部产出均存放在 `<PROJECT_NAME>/ocr/` 内，且扫描识别的文字内容全部以 `.md`（Markdown）形式保存
 - [ ] `xelatex` 两遍编译 0 错误，`main.pdf` 已生成且抽检排版/TikZ 视觉无异常
