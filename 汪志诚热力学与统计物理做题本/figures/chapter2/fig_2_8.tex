@@ -1,0 +1,15 @@
+\begin{tikzpicture}[scale=1.0]
+  % Dielectric slab between capacitor plates
+  \fill[wall] (-1.1,-0.55) rectangle (1.1,0.55);
+  \fill[white] (-0.75,-0.25) rectangle (0.75,0.25);
+  \node[font=\small] at (0,0) {电介质};
+  % Capacitor plates
+  \draw[thick] (-1.25,0.55) -- (1.25,0.55);
+  \draw[thick] (-1.25,-0.55) -- (1.25,-0.55);
+  % Circuit wires to battery
+  \draw (0,0.55) -- (0,1.25) -- (3.0,1.25) -- (3.0,0.2);
+  \draw (0,-0.55) -- (0,-1.25) -- (3.0,-1.25) -- (3.0,-0.2);
+  % Battery symbol
+  \draw[thick] (2.65,0.2) -- (3.35,0.2);
+  \draw[very thick] (2.82,-0.2) -- (3.18,-0.2);
+\end{tikzpicture}

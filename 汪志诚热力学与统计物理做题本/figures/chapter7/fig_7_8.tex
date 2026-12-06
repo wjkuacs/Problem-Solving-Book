@@ -1,0 +1,14 @@
+\begin{tikzpicture}[scale=0.68]
+  % 5x5 lattice with 2 vacancies at (1,1) and (2,2) (0-indexed from bottom-left)
+  \foreach \x in {0,1,2,3,4} {
+    \foreach \y in {0,1,2,3,4} {
+      \pgfmathtruncatemacro{\isvac}{ ((\x==1 && \y==1) || (\x==2 && \y==2)) ? 1 : 0 }
+      \ifnum\isvac=0
+        \draw[thick] (\x,\y) circle (3.2pt);
+      \fi
+    }
+  }
+  % 2 atoms on top surface layer
+  \draw[thick] (1,5) circle (3.2pt);
+  \draw[thick] (2,5) circle (3.2pt);
+\end{tikzpicture}

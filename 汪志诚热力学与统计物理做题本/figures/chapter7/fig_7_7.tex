@@ -1,0 +1,14 @@
+\begin{tikzpicture}[scale=0.68]
+  % 5x5 normal lattice sites (circles)
+  \foreach \x in {0,1,2,3,4} {
+    \foreach \y in {0,1,2,3,4} {
+      \draw[thick] (\x,\y) circle (3.2pt);
+    }
+  }
+  % 4x4 interstitial sites (crosses)
+  \foreach \x in {0.5,1.5,2.5,3.5} {
+    \foreach \y in {0.5,1.5,2.5,3.5} {
+      \node[font=\small] at (\x,\y) {$\times$};
+    }
+  }
+\end{tikzpicture}

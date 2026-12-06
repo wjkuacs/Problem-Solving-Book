@@ -1,0 +1,207 @@
+\bookchapter{11}{非平衡态统计理论初步}
+
+\booksection{课后习题}
+
+\begin{problem}{习题 11.1}{第 11 章习题（第 352 页）}
+以 $\omega dt$ 表示分子在 $t$ 到 $t + dt$ 时间内与其它分子发生一次碰撞的概率，试证明分子在时间 $t$ 内未受碰撞的概率为
+
+\[
+P (t) = \mathrm{e} ^ {- \omega t}
+\]
+
+〔提示：分子在 $t + dt$ 时间内未受碰撞的概率等于其在时间 $t$ 内未受碰撞的概率乘在 $t$ 到 $t + dt$ 内未受碰撞的概率，即
+
+\[
+P (t + \mathrm{d} t) = P (t) (1 - \omega \mathrm{d} t)
+\]
+
+或
+
+\[
+\frac {\mathrm{d} P}{\mathrm{d} t} \cong - \omega P
+\]
+
+将上式积分，注意 $P(0) = 1$
+\end{problem}
+
+\begin{problem}{习题 11.2}{第 11 章习题（第 353 页）}
+以 $P(t)\mathrm{d}t$ 表示分子在 $t$ 时间内未受碰撞而在 $t$ 到 $t + \mathrm{d}t$ 内被碰的概率. 试证明：
+
+\[
+P (t) \mathrm{d} t = \mathrm{e} ^ {- \omega t} \omega \mathrm{d} t
+\]
+
+及
+
+\[
+\int_ {0} ^ {\infty} P (t) \mathrm{d} t = 1
+\]
+\end{problem}
+
+\begin{problem}{习题 11.3}{第 11 章习题（第 353 页）}
+以 $\tau$ 表示分子在两次碰撞之间所经历的平均时间，称为碰撞自由时间。试证明：
+
+\[
+\tau = \int_ {0} ^ {\infty} P (t) t \mathrm{d} t = \frac {1}{\omega}
+\]
+\end{problem}
+
+\begin{problem}{习题 11.4}{第 11 章习题（第 353 页）}
+设粒子的质量为 m，带有电荷量 e，在平衡状态下遵从麦克斯韦分布。试根据玻耳兹曼方程的弛豫时间近似，证明在弱电场下的电导率可以表示为
+
+\[
+\sigma = \frac{n e^2}{m} \tau_ {0}
+\]
+
+其中 $n$ 是粒子数密度， $\tau_0$ 是弛豫时间的某种平均值.
+\end{problem}
+
+\begin{problem}{习题 11.5}{第 11 章习题（第 353 页）}
+试根据式(11.4.10)证明，单位时间内，一个质量为 $m_{1}$ 的分子被质量为 $m_{2}$ 的分子碰撞的平均次数 $\overline{\theta}_{12}$ 为
+
+\[
+\overline {{{{\Theta}}}} _ {1 2} = \frac {1}{n _ {1}} \iint f _ {1} f _ {2} \mathrm{d} _ {1 2} ^ {2} v _ {r} \cos \theta \mathrm{d} \omega_ {1} \mathrm{d} \omega_ {2} \mathrm{d} \Omega
+\]
+
+已知在平衡态下
+
+\[
+f _ {1} = n _ {1} \left(\frac {m _ {1}}{2 \pi k T}\right) ^ {3 / 2} \mathrm{e} ^ {- \frac {m _ {1} r _ {1} ^ {2}}{2 k T}}, f _ {2} = n _ {2} \left(\frac {m _ {2}}{2 \pi k T}\right) ^ {3 / 2} \mathrm{e} ^ {- \frac {m _ {2} r _ {2} ^ {2}}{2 k T}}
+\]
+
+试证明
+
+\[
+\overline {{{{\Theta}}}} _ {1 2} = \left(1 + \frac {m _ {1}}{m _ {2}}\right) ^ {1 / 2} \pi n _ {2} \mathrm{d} _ {1 2} ^ {2} \overline {{{{v _ {1}}}}}.
+\]
+
+〔提示：引入质心速度 $v_{c}$ 和相对速度 $v_{r}$，将积分化为 $dr_{c}$ 和 $dr_{r}$ 的积分，注意
+
+\[
+\mathrm{d} \omega_ {1} \mathrm{d} \omega_ {2} = \mathrm{d} \vec{v} _ {\mathrm{c}} \mathrm{d} \vec{v},
+\]
+
+及
+
+\[
+\int \cos \theta \mathrm{d} \Omega = \int_ {0} ^ {2 \pi} \mathrm{d} \varphi \int_ {0} ^ {\frac {\pi}{2}} \cos \theta \sin \theta \mathrm{d} \theta = \pi ]
+\]
+\end{problem}
+
+\begin{problem}{习题 11.6}{第 11 章习题（第 353 页）}
+如果气体中只有一种分子，试证明一个分子在单位时间内的平均碰撞数为
+
+\[
+\overline {{{{\Theta}}}} = \sqrt {2} \pi n d ^ {2} \bar {v}
+\]
+
+并计算在 $0^{\circ}\mathrm{C}$ 及 $1\mathrm{atm}$ 下一个氧分子的平均碰撞数，已知氧分子的 $d = 3.62\times 10^{-10}\mathrm{m}$
+\end{problem}
+
+\begin{problem}{习题 11.7}{第 11 章习题（第 353 页）}
+如果气体中有两种分子，试证明一个第一种分子每秒平均碰撞数为
+
+\[
+\begin{array}{r l} \overline {{{{\Theta}}}} _ {1} & = \overline {{{{\Theta}}}} _ {1 1} + \overline {{{{\Theta}}}} _ {1 2} \\ & = 4 n _ {1} d _ {1} ^ {2} \sqrt {\frac {\pi k T}{m _ {1}}} + 2 n _ {2} d _ {1 2} ^ {2} \left(\frac {2 \pi k T}{m _ {1}}\right) ^ {1 / 2} \left(1 + \frac {m _ {1}}{m _ {2}}\right) ^ {1 / 2} \end{array}
+\]
+
+当第一种分子是电子而第二种分子是普通的分子或离子时， $d_{1} \sim 10^{-13}\mathrm{cm}$， $d_{2} \sim 10^{-8}\mathrm{cm}$，故 $\overline{\Theta}_{11} \ll \overline{\Theta}_{12}$，同时 $m_{1} \ll m_{2}$，试证明：
+
+\[
+\overline {{{{\Theta}}}} _ {1} \sim \overline {{{{\Theta}}}} _ {1 2} \sim n _ {2} d _ {2} ^ {2} \sqrt {\frac {\pi k T}{2 m _ {1}}}
+\]
+\end{problem}
+
+\begin{problem}{习题 11.8}{第 11 章习题（第 354 页）}
+气体分子的平均自由程定义为 $\bar{l} = \frac{v}{\Theta}$，试证明：
+
+\[
+\bar {l} = \frac {1}{\sqrt {2} \pi n d ^ {2}}
+\]
+
+并利用习题11.6所给数据计算0℃和1atm下氧分子的平均自由程.
+\end{problem}
+
+\begin{problem}{习题 11.9}{第 11 章习题（第 354 页）}
+被吸附的气体分子在表面上作二维运动. 试写出二维气体的玻氏积分微分方程.
+
+式中 $\mathrm{d}\omega_{1}=\mathrm{d}v_{1x}\mathrm{d}v_{1y}, d$ 是分子的直径]
+\end{problem}
+
+\begin{problem}{习题 11.10}{第 11 章习题（第 354 页）}
+试根据 $H$ 函数的定义
+
+\[
+H = \iint f \ln f \mathrm{d} \tau \mathrm{d} \omega
+\]
+
+证明：在平衡状态下单原子分子理想气体的 $H$ 为
+
+\[
+H = N \left(\ln n + \frac {3}{2} \ln \frac {m}{2 \pi k T} - \frac {3}{2}\right)
+\]
+
+将这结果与单原子理想气体的熵(7.6.2)比较，证明：
+
+\[
+S = - k H + N k \left[ 1 + \ln \left(\frac{m}{h}\right) ^ {3} \right]
+\]
+\end{problem}
+
+\begin{problem}{习题 11.11}{第 11 章习题（第 354 页）}
+试由细致平衡原理导出费米分布.
+
+〔在单位时间内，两个费米子由状态 $i$ 和状态 $j$ 跃迁到状态 $k$ 和状态 $l$ 的数目，与状态 $i$ 和状态 $j$ 被占据的概率 $f_{i}$ 和 $f_{j}$，及状态 $k$ 和状态 $l$ 未被占据的概率 $(1 - f_{k})$ 和 $(1 - f_{l})$ 成正比. 这个数目可表示为
+
+\[
+A _ {i j} ^ {k l} f _ {i} f _ {j} (1 - f _ {k}) (1 - f _ {l})
+\]
+
+同理，在单位时间内，两个费米子由状态 $i$ 和状态 $j$ 跃迁到状态 $i$ 和状态 $j$ 的数目为
+
+\[
+A _ {k l} ^ {i j} f _ {k} f _ {l} (1 - f _ {i}) (1 - f _ {j})
+\]
+
+细致平衡要求
+
+\[
+A _ {k l} ^ {i j} f _ {k} f _ {l} (1 - f _ {i}) (1 - f _ {j}) = A _ {i j} ^ {k l} f _ {i} f _ {j} (1 - f _ {k}) (1 - f _ {l})
+\]
+
+根据跃迁概率的对称性，有
+
+\[
+A _ {k l} ^ {i j} = A _ {i j} ^ {k l}
+\]
+
+所以得
+
+\[
+f _ {k} f _ {l} (1 - f _ {i}) (1 - f _ {j}) = f _ {i} f _ {j} (1 - f _ {k}) (1 - f _ {l})
+\]
+
+由这函数方程可导出费米分布]
+\end{problem}
+
+\begin{problem}{习题 11.12}{第 11 章习题（第 355 页）}
+试由细致平衡原理导出玻色分布.
+
+〔玻色子有密集的频向.与上题相应的函数方程为
+
+\[
+f _ {k} f _ {l} \left(1 + f _ {i}\right) \left(1 + f _ {j}\right) = f _ {k} f _ {l} \left(1 + f _ {k}\right) \left(1 + f _ {l}\right)
+\]
+
+由这函数方程可导出玻色分布）
+\end{problem}
+
+\begin{problem}{习题 11.13}{第 11 章习题（第 355 页）}
+试由式(11.6.10)导出式(11.6.11).
+\end{problem}
+
+\begin{problem}{习题 11.14}{第 11 章习题（第 355 页）}
+试证明式(11.6.11)的解是式(11.6.12).
+
+[提示：先证明 $\frac{\partial^2 v_{0x}}{\partial y^2} = \frac{\partial^2 v_{0x}}{\partial y\partial z} = \frac{\partial^2 v_{0x}}{\partial z^2} = 0]$
+\end{problem}
