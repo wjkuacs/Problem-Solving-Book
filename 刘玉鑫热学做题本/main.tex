@@ -21,6 +21,9 @@
 \newcommand{\fig}[1]{\par\smallskip{\centering\sbox{\figbox}{\input{tikzfigs/fig_#1.tex}}\ifdim\ht\figbox>38mm\resizebox{!}{38mm}{\usebox{\figbox}}\else\usebox{\figbox}\fi\par\smallskip{\footnotesize 习题\figlabel#1\relax\ 图}\par}\smallskip}
 \newcommand{\bookfig}[2]{\par\smallskip{\centering\resizebox{!}{45mm}{\input{tikzfigs/fig_#1.tex}}\par\smallskip{\footnotesize #2}\par}\smallskip}
 \def\figlabel#1_#2\relax{#1.#2}
+\everymath{\displaystyle}
+\setlength{\lineskiplimit}{5pt}
+\setlength{\lineskip}{5pt}
 \begin{document}
 \begin{titlepage}\centering
 \vspace*{.23\textheight}

@@ -20,6 +20,9 @@
 \newcommand{\nucl}[3]{\ensuremath{{}^{#1}_{#2}\mathrm{#3}}}
 \newsavebox{\figbox}
 \newcommand{\fig}[1]{\par\smallskip{\centering\sbox{\figbox}{\input{tikzfigs/fig_#1.tex}}\ifdim\dimexpr\ht\figbox+\dp\figbox\relax>38mm\resizebox{!}{38mm}{\usebox{\figbox}}\else\usebox{\figbox}\fi\par{\footnotesize 习题 #1 图}\par}\smallskip}
+\everymath{\displaystyle}
+\setlength{\lineskiplimit}{5pt}
+\setlength{\lineskip}{5pt}
 \begin{document}
 \begin{titlepage}\centering
 \vspace*{.23\textheight}
