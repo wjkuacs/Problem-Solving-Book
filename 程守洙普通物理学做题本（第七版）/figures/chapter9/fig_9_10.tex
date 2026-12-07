@@ -1,0 +1,16 @@
+\begin{tikzpicture}[scale=0.95]
+  \foreach \x in {-0.2,0.5,1.2,1.9} {
+    \foreach \y in {0,0.6,1.2} {
+      \node at (\x,\y) {\scriptsize $\times$};
+    }
+  }
+  \draw[thick] (0,0.2) -- (2.0,0.2) (0,1.0) -- (2.0,1.0);
+  \draw[thick] (0.6,0.1) -- (0.6,1.1);
+  \node[above] at (0.6,1.1) {$P$};
+  \node[below] at (0.6,0.1) {$Q$};
+  \draw[thick] (1.4,0.1) -- (1.4,1.1);
+  \node[above] at (1.4,1.1) {$M$};
+  \node[below] at (1.4,0.1) {$N$};
+  \draw[vec] (0.6,0.6) -- (0.15,0.6) node[above] {$\vec{v}_1$};
+  \draw[vec] (1.4,0.6) -- (1.0,0.6) node[above] {$\vec{v}_2$};
+\end{tikzpicture}

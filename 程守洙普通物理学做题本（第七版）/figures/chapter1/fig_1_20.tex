@@ -1,0 +1,12 @@
+\begin{tikzpicture}[scale=1.0]
+  \draw[axis] (-1.8,0) -- (2.2,0) node[right] {$x$};
+  \draw[axis] (0,-0.3) -- (0,1.8) node[above] {$y$};
+  \node[below] at (0,-0.05) {$O$};
+  \draw[thick,domain=-1.4:1.4,smooth] plot (\x,{1.0 - 0.5*\x*\x});
+  \node[left] at (-1.4,0.15) {$a$};
+  \node[above right] at (0,1.05) {$b$};
+  \node[right] at (1.4,0.15) {$c$};
+  \draw[<->,thin] (0.2,0) -- (0.2,1.0) node[midway,right] {$h$};
+  \draw[vec] (-0.8,0.75) -- (-0.25,1.08) node[above] {$\vec{v}$};
+  \fill (-0.8,0.75) circle (2pt);
+\end{tikzpicture}

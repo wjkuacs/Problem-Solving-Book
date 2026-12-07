@@ -1,0 +1,17 @@
+\begin{tikzpicture}[scale=1.0]
+  \draw[thick] (-1.5,0.12) -- (-0.12,0.12) -- (-0.12,1.8);
+  \draw[thick] (0.12,1.8) -- (0.12,0.12) -- (2.4,0.12);
+  \draw[thick] (-1.5,-0.12) -- (-0.12,-0.12) -- (-0.12,-1.0);
+  \draw[thick] (0.12,-1.0) -- (0.12,-0.12) -- (2.4,-0.12);
+  \coordinate (A) at (0,1.25);
+  \coordinate (B) at (1.95,0);
+  \coordinate (M) at ($(A)!0.42!(B)$);
+  \draw[thick] (A) -- (B);
+  \draw[thick,fill=white] (A) circle (0.1) node[left=3pt] {$A$};
+  \draw[thick,fill=white] (B) circle (0.1) node[below=3pt] {$B$};
+  \fill (M) circle (2pt) node[below left] {$M$};
+  \draw[<->,thin] ($(A)+(0.15,0.22)$) -- ($(M)+(0.15,0.22)$) node[midway,above right=-2pt] {$a$};
+  \draw[<->,thin] ($(M)+(0.15,0.22)$) -- ($(B)+(0.15,0.22)$) node[midway,above right=-2pt] {$b$};
+  \draw[->,thin] (1.35,0) arc (180:147:0.6);
+  \node[left] at (1.35,0.22) {$\theta$};
+\end{tikzpicture}

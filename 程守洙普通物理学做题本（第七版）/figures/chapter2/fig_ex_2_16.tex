@@ -1,0 +1,12 @@
+\begin{tikzpicture}[scale=1.0]
+  \draw[thick] (0,1.8) arc (90:0:1.8);
+  \draw[dashed,thin] (0,1.8) -- (0,0) -- (1.8,0);
+  \fill (0,0) circle (1.5pt) node[below left] {$O$};
+  \fill (0,1.8) circle (2pt) node[left] {$A$};
+  \fill (1.8,0) circle (2pt) node[below] {$B$};
+  \coordinate (P) at (40:1.8);
+  \draw[thick,rotate around={-50:(P)}] ($(P)+(-0.15,0)$) rectangle ($(P)+(0.15,0.25)$);
+  \draw[vec] (P) -- ++(0,-0.65) node[below] {$\vec{G}$};
+  \node[above left] at (0.6,0.5) {$R$};
+  \draw[->,thin] (0,0) -- (P);
+\end{tikzpicture}

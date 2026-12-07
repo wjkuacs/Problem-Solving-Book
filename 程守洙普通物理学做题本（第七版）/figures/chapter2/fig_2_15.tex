@@ -1,0 +1,15 @@
+\begin{tikzpicture}[scale=1.0]
+  \draw[thick] (-1.2,0) -- (-1.2,1.2) arc (180:0:1.2) -- (1.2,-0.6);
+  \draw[dashed,thin] (-1.2,1.2) -- (1.2,1.2);
+  \fill (0,1.2) circle (1.5pt) node[below left] {$O$};
+  \fill (1.2,-0.5) circle (2pt) node[left] {$A$};
+  \fill (1.2,1.2) circle (2pt) node[right] {$B$};
+  \coordinate (C) at ($(0,1.2)+(55:1.2)$);
+  \fill (C) circle (2pt) node[above] {$m$};
+  \draw[spring] (1.2,-0.5) -- (1.2,1.2);
+  \draw[spring] (1.2,1.2) arc (0:55:1.2);
+  \draw[thin] (0,1.2) -- (C) node[midway,left] {$R$};
+  \draw[->,thin] (0.5,1.2) arc (0:55:0.5);
+  \node[right] at (0.45,1.38) {$\theta$};
+  \draw[vec] (C) -- ++(-0.6,0.4) node[above left] {$\vec{F}$};
+\end{tikzpicture}

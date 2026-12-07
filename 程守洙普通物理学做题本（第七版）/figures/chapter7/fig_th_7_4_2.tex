@@ -1,0 +1,17 @@
+\begin{tikzpicture}[scale=0.9]
+  \begin{scope}
+    \draw[thick] (0,0.8) -- (1.8,0.8) (0,0) -- (1.8,0);
+    \fill (0.4,0.4) circle (2pt) node[left] {$P$};
+    \fill (1.4,0.4) circle (2pt) node[right] {$Q$};
+    \draw[->,thin] (0.4,0.4) -- (1.4,0.4);
+    \node[below] at (0.9,-0.2) {(a)};
+  \end{scope}
+  \begin{scope}[xshift=2.8cm]
+    \draw[thick] (0,0.8) .. controls (0.6,0.6) and (1.2,0.6) .. (1.8,0.8);
+    \draw[thick] (0,0) .. controls (0.6,0.2) and (1.2,0.2) .. (1.8,0);
+    \fill (0.4,0.4) circle (2pt) node[left] {$P$};
+    \fill (1.4,0.4) circle (2pt) node[right] {$Q$};
+    \draw[->,thin] (0.4,0.4) -- (1.4,0.4);
+    \node[below] at (0.9,-0.2) {(b)};
+  \end{scope}
+\end{tikzpicture}

@@ -1,0 +1,33 @@
+\begin{tikzpicture}[>=Latex, scale=1.0]
+  % Left panel: 碰撞前
+  \begin{scope}[xshift=-2.6cm]
+    \draw[->] (-1.5,0) -- (1.5,0) node[below] {$x$};
+    \draw[->] (0,-1.2) -- (0,1.4) node[left] {$y$};
+    % Wavy incident photon
+    \draw[decorate, decoration={snake, amplitude=2.2pt, segment length=6pt}] (-1.4,0) -- (-0.45,0);
+    \draw[->, thick] (-0.45,0) -- (-0.18,0);
+    \node[above] at (-0.85,0.2) {$h/\lambda_0$};
+    % Electron at origin
+    \fill[white] (0,0) circle (0.14);
+    \draw[thick] (0,0) circle (0.14);
+    \node[below] at (0,-1.4) {碰撞前};
+  \end{scope}
+
+  % Right panel: 碰撞后
+  \begin{scope}[xshift=2.6cm]
+    \draw[->] (-1.2,0) -- (1.8,0) node[below] {$x$};
+    \draw[->] (0,-1.2) -- (0,1.4) node[left] {$y$};
+    % Scattered photon along +y
+    \draw[decorate, decoration={snake, amplitude=2.2pt, segment length=7pt}] (0,0.15) -- (0,0.95);
+    \draw[->, thick] (0,0.95) -- (0,1.2);
+    \node[right] at (0.12,0.75) {$h/\lambda$};
+    % Recoil electron at angle theta below +x
+    \draw[->, thick] (0,0) -- (320:1.15);
+    \fill[white] (320:0.78) circle (0.14);
+    \draw[thick] (320:0.78) circle (0.14);
+    \node[left] at (310:0.98) {$p_{\mathrm{e}}$};
+    \draw (0.38,0) arc (0:-40:0.38);
+    \node at (-20:0.56) {$\theta$};
+    \node[below] at (0.2,-1.4) {碰撞后};
+  \end{scope}
+\end{tikzpicture}

@@ -1,0 +1,15 @@
+\begin{tikzpicture}[scale=1.0]
+  \draw[wall] (-0.6,-0.15) rectangle (2.6,0);
+  \draw[thick] (-0.6,0) -- (2.6,0);
+  \draw[thick] (-0.2,1.2) -- (-0.2,0) -- (2.2,0) -- (2.2,1.2) -- (2.0,1.2) arc (0:-140:1.1) -- (-0.2,1.2) -- cycle;
+  \fill (0.9,1.2) circle (1.5pt) node[above] {$O$};
+  \draw[dashed,thin] (0.9,1.2) -- (0.9,0.1);
+  \draw[dashed,thin] (0.9,1.2) -- (2.0,1.2) node[midway,above] {$R$};
+  \node[above right] at (2.0,1.2) {$A$};
+  \coordinate (B) at ($(0.9,1.2)+(-140:1.1)$);
+  \node[above left] at (B) {$B$};
+  \draw[->,thin] (0.9,0.75) arc (-90:-140:0.45);
+  \node[left] at (0.8,0.75) {$\theta$};
+  \fill (1.85,0.95) circle (2.5pt) node[left] {$m'$};
+  \node at (0.9,0.28) {$m$};
+\end{tikzpicture}

@@ -1,0 +1,14 @@
+\begin{tikzpicture}[scale=0.95]
+  \draw[axis] (-0.2,0) -- (4.4,0) node[right] {$x/\si{cm}$};
+  \draw[axis] (0,-1.0) -- (0,1.1) node[above] {$y/\si{cm}$};
+  \node[below left] at (0,0) {$O$};
+  \draw[thick,dashed,domain=0:4.0,samples=80] plot (\x,{0.65*cos(deg(pi*\x/1.0 - pi/2))});
+  \node[left] at (0,0.65) {$0.5$};
+  \node[left] at (0,-0.65) {$-0.5$};
+  \node[below] at (0.5,0) {$10$};
+  \node[below] at (1.5,0) {$30$};
+  \node[below] at (2.5,0) {$50$};
+  \node[below] at (3.5,0) {$70$};
+  \fill (0.5,0.65) circle (1.2pt) node[above] {$M_1$};
+  \fill (2.5,0.65) circle (1.2pt) node[above] {$M_2$};
+\end{tikzpicture}

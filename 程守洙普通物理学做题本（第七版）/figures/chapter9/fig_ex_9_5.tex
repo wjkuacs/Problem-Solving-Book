@@ -1,0 +1,13 @@
+\begin{tikzpicture}[scale=0.95]
+  \draw[thick] (0,0) circle (0.95);
+  \foreach \x in {-0.5,0,0.5} {
+    \foreach \y in {-0.5,0,0.5} {
+      \node at (\x,\y) {\scriptsize $\times$};
+    }
+  }
+  \draw[thick] (-0.65,0.45) -- (0.65,0.45);
+  \node[left] at (-0.65,0.45) {$a$};
+  \node[right] at (0.65,0.45) {$b$};
+  \node[below] at (0,-0.1) {$O$};
+  \draw[->,thin] (0,0) -- (0,-0.95) node[midway,right] {$R$};
+\end{tikzpicture}

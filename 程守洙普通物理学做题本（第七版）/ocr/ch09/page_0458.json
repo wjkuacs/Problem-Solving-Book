@@ -1,0 +1,298 @@
+{
+  "mode": "region",
+  "regions": 21,
+  "markdown": "## 例题9-13\n\n假设在图9-30的电路中电源是一交变电动势，那么在导线内部作用着一个交变电场 \\(E = E_{m}\\cos \\omega t\\) （式中 \\(\\omega\\) 是角频率）.试估算导线中传导电流与位移电流的大小比.\n\n解 按欧姆定律的微分形式[见式(8-14)]，导线中的电流密度为\n\n$$\nj = \\gamma E = \\gamma E _ {\\mathrm{m}} \\cos \\omega t\n$$\n\n\\(\\gamma\\) 是导线的电导率，而导线中的电位移 \\(D\\) 为\n\n$$\nD = \\varepsilon_ {0} E _ {\\mathrm{m}} \\cos \\omega t\n$$\n\n于是位移电流密度为\n\n$$\nj _ {\\mathrm{d}} = \\frac {\\mathrm{d} D}{\\mathrm{d} t} = - \\omega \\varepsilon_ {0} E _ {\\mathrm{m}} \\sin \\omega t\n$$\n\n传导电流密度与位移电流密度都是时间 \\(t\\) 的函数，如果我们仅估算导线中传导电流与位移电流的大小比值，实际上就是同一导线内传导电流密度与位移电流密度的最大值的比值，即\n\n$$\n\\frac {j}{j _ {0}} = \\frac {\\gamma}{\\omega \\varepsilon_ {0}}\n$$\n\n对于铜导线，其电导率 \\(\\gamma = 10^7 / (\\Omega \\cdot m)\\)，因此 \\(j / j_{\\text{d}} \\approx 10^{19} / \\omega\\)，在实际电路中，即使超高频的电流，频率达 \\(10^9\\) Hz，这个比值仍是一个高达 \\(10^{10}\\) 的数，说明在导线中虽然存在位移电流，但是微不足道，占绝对优势的是传导电流。\n\n## 二、麦克斯韦方程组\n\n在19世纪中期确立了电荷、电流和电场、磁场之间的普遍关系后，麦克斯韦建立了统一的电磁场理论。他指出，除静止电荷激发无旋电场外，变化的磁场还将激发涡旋电场；同时，变化的电场和传导电流一样激发涡旋磁场。这就是说，变化的电场和变化的磁场不是彼此孤立的，它们相互联系、相互激发组成一个统一的电磁场。下面我们根据麦克斯韦的这些基本概念，首先介绍由他总结出来的麦克斯韦电磁场方程组（Maxwell equations）的积分形式。\n\n## I. 电场\n\n自由电荷激发的电场和变化磁场激发的电场性质并不相同，但高斯定理普遍适用，也就是说，它不仅适用于静电场也适用于运动电荷的电场。由于变化磁场激发的电场是涡旋场，它的电位移线是闭合的，所以对封闭曲面的通量无贡献。\n\n在一般情况下，对于由自由电荷和变化磁场激发的电场，如用 D 表示总电位移，根据以上的论述，不难得出介质中电场的高斯定理为\n\n$$\n\\iint_ {S} \\boldsymbol {D} \\cdot \\mathrm{d} S = \\sum q = \\int_ {V} \\rho \\mathrm{d} V \\tag{9-31}\n$$\n\n上式告诉我们，在任何电场中，通过任何封闭曲面的电位移通量等于这封闭面内",
+  "region_results": [
+    {
+      "bbox": [
+        405,
+        26,
+        656,
+        43
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 531,
+      "chars": 15
+    },
+    {
+      "bbox": [
+        873,
+        26,
+        909,
+        41
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 250,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        196,
+        86,
+        310,
+        105
+      ],
+      "label": "paragraph_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 265,
+      "chars": 6
+    },
+    {
+      "bbox": [
+        148,
+        112,
+        907,
+        153
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1016,
+      "chars": 107
+    },
+    {
+      "bbox": [
+        185,
+        160,
+        744,
+        178
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 531,
+      "chars": 32
+    },
+    {
+      "bbox": [
+        446,
+        184,
+        607,
+        202
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 514,
+      "chars": 56
+    },
+    {
+      "bbox": [
+        148,
+        209,
+        520,
+        227
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 485,
+      "chars": 35
+    },
+    {
+      "bbox": [
+        462,
+        233,
+        595,
+        250
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 530,
+      "chars": 55
+    },
+    {
+      "bbox": [
+        150,
+        257,
+        333,
+        275
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        430,
+        280,
+        623,
+        313
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 875,
+      "chars": 116
+    },
+    {
+      "bbox": [
+        146,
+        320,
+        905,
+        385
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 890,
+      "chars": 85
+    },
+    {
+      "bbox": [
+        488,
+        391,
+        566,
+        426
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 594,
+      "chars": 64
+    },
+    {
+      "bbox": [
+        146,
+        433,
+        904,
+        502
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1655,
+      "chars": 189
+    },
+    {
+      "bbox": [
+        137,
+        535,
+        354,
+        558
+      ],
+      "label": "paragraph_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        135,
+        575,
+        916,
+        722
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1985,
+      "chars": 209
+    },
+    {
+      "bbox": [
+        183,
+        726,
+        265,
+        745
+      ],
+      "label": "paragraph_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 5
+    },
+    {
+      "bbox": [
+        135,
+        751,
+        914,
+        822
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1171,
+      "chars": 103
+    },
+    {
+      "bbox": [
+        135,
+        827,
+        914,
+        872
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 718,
+      "chars": 60
+    },
+    {
+      "bbox": [
+        397,
+        880,
+        655,
+        921
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 781,
+      "chars": 88
+    },
+    {
+      "bbox": [
+        837,
+        893,
+        910,
+        911
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 280,
+      "chars": 6
+    },
+    {
+      "bbox": [
+        137,
+        932,
+        914,
+        953
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 516,
+      "chars": 35
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2654,
+    "completion_tokens": 725,
+    "total_tokens": 3379
+  },
+  "layout_ms": 3186,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "9d672befb52ffdfa5e6e8ec952350ad60a5f425c222d1fe4d933d51b749c9300",
+  "schema": 1,
+  "cache_key": "7049ecd0aeab349364acce18e91b6d9c683816b9452f2d0250a4150b0ad9dc7e",
+  "pdf_page": 458,
+  "source": "D:\\Work\\Problem-Solving-Book\\程守洙普通物理学做题本（第七版）\\普通物理学-第七版-程守洙-上册.pdf",
+  "render_seconds": 0.734,
+  "ocr_seconds": 18.516
+}

@@ -1,0 +1,16 @@
+\begin{tikzpicture}[scale=1.0]
+  \draw[dashed] (-1.2,0) -- (5.2,0);
+  \coordinate (O) at (0,0);
+  \coordinate (A) at (40:1.1);
+  \coordinate (B) at (3.3,0);
+  \draw[thick] (O) -- (A) node[midway,above left=-1pt] {$r$};
+  \draw[thick] (A) -- (B) node[midway,above] {$l$};
+  \fill (O) circle (1.5pt) node[below left] {$O$};
+  \fill (A) circle (1.5pt) node[above] {$A$};
+  \fill (B) circle (1.5pt);
+  \draw (B) ++(-0.35,-0.25) rectangle ++(0.7,0.5);
+  \node[below] at (3.3,-0.28) {$B$};
+  \draw[thick] (2.6,0.32) -- (4.3,0.32) (2.6,-0.32) -- (4.3,-0.32);
+  \draw[->,thin] (0.55,0) arc (0:40:0.55) node[midway,right] {$\omega t$};
+  \node[above] at (0.3,0.55) {$\omega$};
+\end{tikzpicture}

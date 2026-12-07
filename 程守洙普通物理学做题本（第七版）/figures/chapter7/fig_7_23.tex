@@ -1,0 +1,14 @@
+\begin{tikzpicture}[scale=0.95]
+  \draw[thick] (-0.8,-1.0) rectangle (0.8,1.0);
+  \draw[thick] (0,-1.0) -- (0,1.0);
+  \draw[axis] (-0.3,0) -- (1.5,0) node[right] {$x$};
+  \node[below left] at (0,0) {$O$};
+  \node[above] at (-0.4,1.0) {$\mathrm{n}$ 区};
+  \node[above] at (0.4,1.0) {$\mathrm{p}$ 区};
+  \foreach \y in {-0.6,0.5} {
+    \node at (-0.4,\y) {$+$};
+    \node at (0.4,\y) {$-$};
+  }
+  \draw[<->,thin] (-0.8,-1.25) -- (0,-1.25) node[midway,below] {$x_{\mathrm{n}}$};
+  \draw[<->,thin] (0,-1.25) -- (0.8,-1.25) node[midway,below] {$x_{\mathrm{p}}$};
+\end{tikzpicture}

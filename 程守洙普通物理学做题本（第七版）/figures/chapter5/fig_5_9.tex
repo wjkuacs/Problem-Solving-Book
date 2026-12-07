@@ -1,0 +1,10 @@
+\begin{tikzpicture}[scale=1.0]
+  \draw[thick] (0,0) rectangle (3.0,1.4);
+  \fill[gray!35] (1.45,0) rectangle (1.55,1.4);
+  \draw[thick] (1.45,0) -- (1.45,1.4) (1.55,0) -- (1.55,1.4);
+  \node at (0.72,0.7) {$A$};
+  \node at (2.28,0.7) {$B$};
+  \foreach \x/\y in {0.3/0.3, 0.5/1.1, 1.0/0.4, 1.2/1.0, 0.4/0.8, 0.9/0.9, 1.8/0.3, 2.1/1.1, 2.6/0.5, 2.5/1.0, 2.0/0.6, 2.7/0.2} {
+    \fill (\x,\y) circle (0.7pt);
+  }
+\end{tikzpicture}

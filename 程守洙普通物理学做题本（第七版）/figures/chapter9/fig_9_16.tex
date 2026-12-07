@@ -1,0 +1,16 @@
+\begin{tikzpicture}[scale=0.95]
+  \draw[thick] (0,0.7) circle (0.85);
+  \foreach \x in {-0.4,0,0.4} {
+    \foreach \y in {0.3,0.7,1.1} {
+      \node at (\x,\y) {\scriptsize $\times$};
+    }
+  }
+  \fill (0,0.7) circle (1.5pt) node[above] {$O$};
+  \draw[thick] (-0.35,-0.05) -- (0.35,-0.05) -- (0.7,-0.95) -- (-0.7,-0.95) -- cycle;
+  \node[left] at (-0.35,-0.05) {$A$};
+  \node[right] at (0.35,-0.05) {$D$};
+  \node[left] at (-0.7,-0.95) {$B$};
+  \node[right] at (0.7,-0.95) {$C$};
+  \node[above] at (0,-0.05) {$a$};
+  \node[above] at (0,-0.95) {$2a$};
+\end{tikzpicture}

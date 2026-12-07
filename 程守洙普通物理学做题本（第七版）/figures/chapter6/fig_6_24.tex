@@ -1,0 +1,14 @@
+\begin{tikzpicture}[scale=0.95]
+  \draw[thick] (-1.2,1.6) -- (1.8,1.6);
+  \node[above] at (0.3,1.6) {高温热源 $T_1$};
+  \draw[thick] (-1.2,-0.8) -- (1.8,-0.8);
+  \node[below] at (0.3,-0.8) {低温热源 $T_2$};
+  \draw[thick] (-0.5,0.4) circle (0.32) node {甲};
+  \draw[thick] (1.1,0.4) circle (0.32) node {乙};
+  \draw[->,thin] (-0.5,1.6) -- (-0.5,0.72) node[midway,right] {$Q_1$};
+  \draw[->,thin] (-0.5,0.08) -- (-0.5,-0.8) node[midway,right] {$Q_2$};
+  \draw[->,thin] (1.1,0.72) -- (1.1,1.6) node[midway,right] {$Q_3$};
+  \draw[->,thin] (1.1,-0.8) -- (1.1,0.08) node[midway,right] {$Q_2$};
+  \draw[->,thin] (-0.18,0.4) -- (0.78,0.4) node[midway,above] {$A_2$};
+  \draw[->,thin] (-0.25,0.2) -- (0.25,-0.15) node[right] {$A_1$};
+\end{tikzpicture}

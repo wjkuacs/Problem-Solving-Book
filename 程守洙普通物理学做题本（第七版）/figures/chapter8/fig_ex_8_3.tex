@@ -1,0 +1,8 @@
+\begin{tikzpicture}[scale=0.95]
+  \draw[thick] (0,0.45) -- (2.8,0.45) (0,-0.45) -- (2.8,-0.45);
+  \foreach \x in {0.2,0.5,0.8,1.1,1.4,1.7,2.0,2.3,2.6} {
+    \draw[thick] (\x,0.45) arc (90:-90:0.12 and 0.45);
+  }
+  \draw[dashed,thin] (-0.3,0) -- (3.1,0);
+  \fill (1.8,0) circle (1.5pt) node[below] {$P$};
+\end{tikzpicture}

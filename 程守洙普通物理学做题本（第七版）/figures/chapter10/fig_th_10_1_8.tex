@@ -1,0 +1,14 @@
+\begin{tikzpicture}[scale=0.85]
+  \begin{scope}
+    \draw[axis] (-0.2,0) -- (2.2,0) node[right] {$t$};
+    \draw[axis] (0,-0.7) -- (0,0.8) node[above] {$x$};
+    \draw[thick,domain=0:2.0,samples=60] plot (\x,{0.55*sin(deg(pi*\x))});
+    \node[below] at (1.0,-0.7) {(a)};
+  \end{scope}
+  \begin{scope}[xshift=3.0cm]
+    \draw[axis] (-0.2,0) -- (2.2,0) node[right] {$t$};
+    \draw[axis] (0,-0.7) -- (0,0.8) node[above] {$v$};
+    \draw[thick,domain=0:2.0,samples=60] plot (\x,{0.55*cos(deg(pi*\x))});
+    \node[below] at (1.0,-0.7) {(b)};
+  \end{scope}
+\end{tikzpicture}

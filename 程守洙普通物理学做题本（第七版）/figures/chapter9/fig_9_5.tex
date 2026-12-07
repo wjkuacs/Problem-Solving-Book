@@ -1,0 +1,15 @@
+\begin{tikzpicture}[scale=0.95]
+  \foreach \x in {-0.2,0.5,1.2,1.9} {
+    \foreach \y in {-0.3,0.4,1.1} {
+      \node at (\x,\y) {\scriptsize $\times$};
+    }
+  }
+  \draw[thick] (-0.2,0.1) -- (0.9,0.1) -- (1.9,1.0);
+  \node[below] at (-0.2,0.1) {$P$};
+  \node[below] at (0.9,0.1) {$M$};
+  \node[right] at (1.9,1.0) {$N$};
+  \draw[dashed,thin] (0.9,0.1) -- (1.9,0.1);
+  \node[above right] at (1.2,0.1) {$30^\circ$};
+  \draw[vec] (0.4,0.1) -- (0.4,0.7) node[above] {$\vec{v}$};
+  \node[left] at (0.1,1.1) {$\vec{B}$};
+\end{tikzpicture}

@@ -1,0 +1,13 @@
+\begin{tikzpicture}[scale=0.95]
+  \draw[thick] (0,0) circle (0.9);
+  \draw[thick] (0,-1.1) -- (0,1.1);
+  \foreach \y in {-0.6,-0.2,0.2,0.6} {
+    \draw[->,thin] (-1.2,\y) -- (1.2,\y);
+  }
+  \node[right] at (1.2,0.2) {$\vec{B}$};
+  \node[below left] at (0,-0.2) {$O$};
+  \node[above right] at (0,0.9) {$b$};
+  \node[above right] at (0.64,0.64) {$d$};
+  \node[above right] at (0.9,0) {$c$};
+  \draw[->,thin] (0.2,1.2) arc (60:-240:0.25 and 0.08) node[right] {$\omega$};
+\end{tikzpicture}

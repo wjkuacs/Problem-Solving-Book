@@ -1,0 +1,9 @@
+\begin{tikzpicture}[scale=0.95]
+  \draw[thick] (0,0) ellipse (0.35 and 0.9);
+  \draw[thick] (0,0.9) arc (90:-90:0.9);
+  \draw[->,thin] (0,0) -- (-0.25,0.5) node[right] {$R$};
+  \foreach \y in {-0.6,0,0.6} {
+    \draw[->,thin] (-0.9,\y) -- (1.4,\y);
+  }
+  \node[above] at (1.3,0.6) {$\vec{E}$};
+\end{tikzpicture}

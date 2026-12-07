@@ -1,0 +1,15 @@
+\begin{tikzpicture}[scale=0.95]
+  \draw[thick] (0,0) circle (0.95);
+  \foreach \x in {-0.5,0,0.5} {
+    \foreach \y in {-0.5,0,0.5} {
+      \node at (\x,\y) {\scriptsize $\times$};
+    }
+  }
+  \draw[thick] (0,-0.45) rectangle (0.9,0.45);
+  \fill (0,0) circle (1.5pt) node[left] {$O$};
+  \node[above] at (0,0.45) {$a$};
+  \node[above] at (0.9,0.45) {$b$};
+  \node[below] at (0.9,-0.45) {$c$};
+  \node[below] at (0,-0.45) {$d$};
+  \draw[->,thin] (0,0) -- (-0.67,-0.67) node[midway,above left=-2pt] {$R$};
+\end{tikzpicture}

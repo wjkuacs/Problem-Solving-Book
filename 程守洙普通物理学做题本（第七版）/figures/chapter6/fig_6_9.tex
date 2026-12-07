@@ -1,0 +1,17 @@
+\begin{tikzpicture}[scale=0.95]
+  \draw[axis] (-0.2,0) -- (3.0,0) node[right] {$V$};
+  \draw[axis] (0,-0.2) -- (0,2.2) node[above] {$p$};
+  \node[below left] at (0,0) {$O$};
+  \coordinate (a) at (0.4,1.8);
+  \coordinate (b) at (1.1,0.35);
+  \coordinate (c) at (2.4,0.55);
+  \coordinate (d) at (1.6,1.7);
+  \draw[thick] (a) .. controls (0.6,1.1) and (0.8,0.6) .. (b);
+  \draw[thick] (b) -- (d) -- (c);
+  \draw[thick] (a) .. controls (0.9,1.0) and (1.5,0.7) .. (c);
+  \node[left] at (a) {$a$};
+  \node[below] at (b) {$b$};
+  \node[right] at (c) {$c$};
+  \node[above] at (d) {$d$};
+  \node[above right] at (1.1,0.95) {$e$};
+\end{tikzpicture}

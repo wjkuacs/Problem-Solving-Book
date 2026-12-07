@@ -1,0 +1,14 @@
+\begin{tikzpicture}[>=Latex, scale=1.0]
+  \draw[->] (-0.4,0) -- (3.8,0) node[below] {$r/\mathrm{fm}$};
+  \draw[->] (0,-0.3) -- (0,3.8) node[left] {$\rho/\mathrm{fm}^{-3}$};
+  \node[below left] at (0,0) {$0$};
+  \foreach \y in {1,2,3} {
+    \draw (0,\y) -- (0.1,\y);
+    \node[left] at (0,\y) {$\y$};
+  }
+  \draw (1.2,0) -- (1.2,0.1);
+  \node[below] at (1.2,0) {$0.5$};
+  \draw (2.4,0) -- (2.4,0.1);
+  \node[below] at (2.4,0) {$1.0$};
+  \draw[thick, smooth] plot[domain=0:2.75, samples=60] (\x, {3.35*exp(-1.55*\x)});
+\end{tikzpicture}

@@ -1,0 +1,16 @@
+\begin{tikzpicture}[scale=0.95]
+  \draw[axis] (-0.2,0) -- (3.2,0) node[right] {$V$};
+  \draw[axis] (0,-0.2) -- (0,2.5) node[above] {$p$};
+  \node[below left] at (0,0) {$O$};
+  \coordinate (a) at (2.4,0.35);
+  \coordinate (b) at (0.8,0.85);
+  \coordinate (c) at (0.8,2.1);
+  \coordinate (d) at (2.4,1.1);
+  \draw[thick] (a) .. controls (1.7,0.45) and (1.1,0.65) .. (b) -- (c) .. controls (1.2,1.5) and (1.8,1.25) .. (d) -- (a);
+  \node[right] at (a) {$a$};
+  \node[left] at (b) {$b$};
+  \node[above left] at (c) {$c$};
+  \node[right] at (d) {$d$};
+  \draw[dashed,thin] (0.8,0.85) -- (0.8,0) node[below] {$V_2$};
+  \draw[dashed,thin] (2.4,0.35) -- (2.4,0) node[below] {$V_1$};
+\end{tikzpicture}

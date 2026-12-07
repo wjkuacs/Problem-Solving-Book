@@ -1,0 +1,15 @@
+\begin{tikzpicture}[scale=0.95]
+  \draw[thick] (-1.8,0) -- (-0.9,0) arc (180:0:0.9) -- (1.8,0);
+  \fill (0,0) circle (1.5pt) node[below] {$O$};
+  \draw[->,thin] (0,0) -- (0.64,0.64) node[midway,above left=-2pt] {$R$};
+  \node[below] at (-1.8,0) {$a$};
+  \node[below] at (-0.9,0) {$b$};
+  \node[below] at (0.9,0) {$c$};
+  \node[below] at (1.8,0) {$d$};
+  \foreach \x in {-1.6,-1.2,1.2,1.6} {
+    \node[above] at (\x,0) {\scriptsize $+$};
+  }
+  \foreach \a in {150,120,90,60,30} {
+    \node at (\a:1.08) {\scriptsize $+$};
+  }
+\end{tikzpicture}

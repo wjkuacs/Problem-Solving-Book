@@ -1,0 +1,13 @@
+\begin{tikzpicture}[scale=1.0]
+  \draw[thick] (0,0) circle (0.8);
+  \fill (0,0) circle (1.5pt) node[below left] {$O$};
+  \node[below] at (0,-0.45) {$m$};
+  \coordinate (B) at (45:0.8);
+  \fill (B) circle (1.8pt) node[left] {$B$};
+  \draw[thin] (0,0) -- (B);
+  \draw[thin] (0,0) -- (0.8,0);
+  \draw[->,thin] (0.35,0) arc (0:45:0.35) node[midway,right] {$\theta$};
+  \draw[dashed,thin] (B) -- (0.57,1.8);
+  \fill (0.57,1.8) circle (1.8pt) node[left] {$A$} node[above] {$m_0$};
+  \draw[<->,thin] (0.95,0.57) -- (0.95,1.8) node[midway,right] {$h$};
+\end{tikzpicture}

@@ -1,0 +1,272 @@
+{
+  "mode": "region",
+  "regions": 19,
+  "markdown": "## 例题7-5\n\n带电圆盘的电场 试计算均匀带电圆盘轴线上与盘心 O 相距为 x 的任一给定点 P 处的电场强度。设盘的半径为 R，电荷面密度（即单位面积上的电荷量）为 \\(\\sigma\\)。\n\n解 根据本题的电荷分布具有轴对称的特点，如图7-11所示，可以把圆盘分成一系列同心的细圆环，每个细圆环可看作为电荷元，圆盘轴上各点处的电场强度就是这些半径不同的细圆环产生的电场强度的叠加。半径为r，宽度为dr的细圆环所带的电荷量为\n\n$$\n\\mathrm{d} q = \\sigma 2 \\pi r \\mathrm{d} r\n$$\n\n图7-11 均匀带电圆盘轴线上任一点处的电场强度\n\n利用例题7-6中的结果，可得到此带电细圆环在P点激发的电场强度为\n\n$$\n\\mathrm{d} E = \\frac {x \\mathrm{d} q}{4 \\pi \\varepsilon_ {0} (x ^ {2} + r ^ {2}) ^ {3 / 2}} = \\frac {1}{4 \\pi \\varepsilon_ {0}} \\frac {x}{(x ^ {2} + r ^ {2}) ^ {3 / 2}} \\sigma 2 \\pi r \\mathrm{d} r = \\frac {\\sigma x}{2 \\varepsilon_ {0}} \\frac {r \\mathrm{d} r}{(x ^ {2} + r ^ {2}) ^ {3 / 2}}\n$$\n\n由于各带电细圆环在 \\(P\\) 点激发的电场强度的方向都相同，而带电圆盘的电场强度就是这些带电细圆环所激发的电场强度的矢量和，所以\n\n$$\nE = \\int \\mathrm{d} E = \\frac {\\sigma x}{2 \\varepsilon_ {0}} \\int_ {0} ^ {R} \\frac {r \\mathrm{d} r}{(x ^ {2} + r ^ {2}) ^ {3 / 2}} = \\frac {\\sigma}{2 \\varepsilon_ {0}} \\left(1 - \\frac {x}{\\sqrt {R ^ {2} + x ^ {2}}}\\right) \\tag{7-14}\n$$\n\n电场强度 \\(E\\) 的方向与圆盘相垂直，其指向则视 \\(\\sigma\\) 的正负而定。\\(\\sigma > 0, E\\) 沿 \\(Ox\\) 轴正方向；\\(\\sigma < 0, E\\) 沿 \\(Ox\\) 轴负方向.\n\n由上述结果，我们讨论两个特殊情况。\n\n(1) 若 \\(R \\gg x\\)，即在 \\(P\\) 点看来可认为均匀带电圆盘为无限大，则 \\(P\\) 点的电场强度可由对上式取极限求得\n\n$$\nE = \\frac {\\sigma}{2 \\varepsilon_ {0}} \\tag{7-15}\n$$\n\n只要 \\(P\\) 点与任意带电平面间的距离远小于该点到带电平面边缘各点的距离，即对均匀带电平面中部附近各点来说，这平面都可看作是无限大，其电场强度都可以由式（7-15）近似表示。这表明无限大均匀带电平面所激发的电场与距离 \\(x\\) 无关，在平面两侧各点有大小相等、方向都与平面相垂直的匀强电场或称作均匀电场（uniform electric field）。\n\n(2) 若 \\(x \\gg R\\)，利用二项式定理展开的近似式，略去 \\(R / x\\) 的高次项后可以把式(7-14)括号中后一项处理为",
+  "region_results": [
+    {
+      "bbox": [
+        411,
+        32,
+        625,
+        49
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 514,
+      "chars": 13
+    },
+    {
+      "bbox": [
+        860,
+        32,
+        896,
+        46
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 235,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        185,
+        91,
+        288,
+        111
+      ],
+      "label": "paragraph_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 264,
+      "chars": 5
+    },
+    {
+      "bbox": [
+        139,
+        117,
+        893,
+        159
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 906,
+      "chars": 87
+    },
+    {
+      "bbox": [
+        137,
+        164,
+        894,
+        229
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1203,
+      "chars": 115
+    },
+    {
+      "bbox": [
+        465,
+        232,
+        568,
+        250
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 468,
+      "chars": 46
+    },
+    {
+      "bbox": [
+        291,
+        425,
+        737,
+        443
+      ],
+      "label": "figure_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 389,
+      "chars": 24
+    },
+    {
+      "bbox": [
+        137,
+        474,
+        745,
+        493
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 500,
+      "chars": 32
+    },
+    {
+      "bbox": [
+        256,
+        499,
+        773,
+        534
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 2093,
+      "chars": 293
+    },
+    {
+      "bbox": [
+        136,
+        541,
+        891,
+        583
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 734,
+      "chars": 65
+    },
+    {
+      "bbox": [
+        315,
+        591,
+        708,
+        627
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1563,
+      "chars": 225
+    },
+    {
+      "bbox": [
+        825,
+        599,
+        887,
+        616
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 296,
+      "chars": 6
+    },
+    {
+      "bbox": [
+        135,
+        633,
+        890,
+        674
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1014,
+      "chars": 108
+    },
+    {
+      "bbox": [
+        152,
+        694,
+        495,
+        712
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 343,
+      "chars": 17
+    },
+    {
+      "bbox": [
+        135,
+        716,
+        890,
+        758
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 734,
+      "chars": 68
+    },
+    {
+      "bbox": [
+        483,
+        768,
+        546,
+        797
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 437,
+      "chars": 42
+    },
+    {
+      "bbox": [
+        825,
+        772,
+        887,
+        789
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 266,
+      "chars": 6
+    },
+    {
+      "bbox": [
+        136,
+        806,
+        893,
+        893
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1593,
+      "chars": 179
+    },
+    {
+      "bbox": [
+        136,
+        897,
+        889,
+        939
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 828,
+      "chars": 69
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2268,
+    "completion_tokens": 823,
+    "total_tokens": 3091
+  },
+  "layout_ms": 3641,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "9d672befb52ffdfa5e6e8ec952350ad60a5f425c222d1fe4d933d51b749c9300",
+  "schema": 1,
+  "cache_key": "7049ecd0aeab349364acce18e91b6d9c683816b9452f2d0250a4150b0ad9dc7e",
+  "pdf_page": 284,
+  "source": "D:\\Work\\Problem-Solving-Book\\程守洙普通物理学做题本（第七版）\\普通物理学-第七版-程守洙-上册.pdf",
+  "render_seconds": 0.922,
+  "ocr_seconds": 19.359
+}

@@ -1,0 +1,12 @@
+\begin{tikzpicture}[scale=0.95]
+  \draw[thick] (0,0) circle (0.75);
+  \fill (0,0) circle (1.5pt) node[left] {$O$};
+  \coordinate (A) at (45:0.75);
+  \coordinate (B) at (-45:0.75);
+  \draw[thick] (A) -- (1.6,1.2) -- (1.6,0.1);
+  \draw[thick] (B) -- (1.6,-1.2) -- (1.6,-0.1);
+  \draw[thick] (1.35,0.1) -- (1.85,0.1) (1.48,-0.1) -- (1.72,-0.1);
+  \node[above] at (A) {$A$};
+  \node[below] at (B) {$B$};
+  \draw[dashed,thin] (0,0) -- (A) (0,0) -- (B);
+\end{tikzpicture}

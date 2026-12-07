@@ -1,0 +1,12 @@
+\begin{tikzpicture}[scale=0.95]
+  \draw[axis] (-0.2,0) -- (3.4,0) node[right] {$x/\si{m}$};
+  \draw[axis] (0,-0.8) -- (0,1.0) node[above] {$y/\si{m}$};
+  \node[below left] at (0,0) {$O$};
+  \draw[thick,domain=0:2.8,samples=80] plot (\x,{0.65*sin(deg(pi*\x/0.9))});
+  \draw[dashed,thin] (0,0.65) -- (0.45,0.65);
+  \node[left] at (0,0.65) {$0.04$};
+  \node[below] at (0.9,0) {$0.2$};
+  \node[below] at (1.8,0) {$0.4$};
+  \node[below] at (2.7,0) {$0.6$};
+  \draw[vec] (1.6,0.65) -- (2.2,0.65) node[right] {$u$};
+\end{tikzpicture}

@@ -1,0 +1,9 @@
+\begin{tikzpicture}[scale=0.95]
+  \draw[axis] (0,0) -- (3.4,0) node[right] {$z$};
+  \draw[axis] (0,0) -- (0,1.3) node[above] {$x(E)$};
+  \draw[axis] (0,0) -- (-0.8,-0.7) node[below left] {$y(H)$};
+  \node[above left] at (0,0) {$O$};
+  \draw[thick,domain=0:3.0,samples=80] plot (\x,{0.65*sin(deg(pi*\x/0.75))});
+  \draw[thick,dashed,domain=0:3.0,samples=80] plot (\x,{-0.35*sin(deg(pi*\x/0.75))});
+  \draw[vec] (1.8,0.85) -- (2.4,0.85) node[midway,above] {$u$};
+\end{tikzpicture}

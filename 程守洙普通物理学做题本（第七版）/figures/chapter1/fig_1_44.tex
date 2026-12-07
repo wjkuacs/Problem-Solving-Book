@@ -1,0 +1,14 @@
+\begin{tikzpicture}[scale=1.0]
+  \draw[thick] (0,0) -- (2.6,0) -- (2.6,2.2) -- cycle;
+  \draw[thick] (2.6,2.2) -- (2.75,2.35);
+  \draw[thick] (2.75,2.35) circle (0.13);
+  \draw[thick,rotate around={40.2:(1.3,1.1)}] (0.9,1.1) rectangle (1.7,1.35);
+  \draw[thick,rotate around={40.2:(1.3,1.1)}] (1.1,1.35) rectangle (1.5,1.6);
+  \node[left] at (1.0,1.15) {$m_1$};
+  \node[left] at (0.95,1.45) {$m_2$};
+  \draw[thin] (1.65,1.55) -- ($(2.75,2.35)+(130:0.13)$);
+  \draw[thin] (2.88,2.35) -- (2.88,1.25);
+  \draw[thick] (2.73,0.85) rectangle (3.03,1.25);
+  \node[right] at (3.03,1.05) {$m_3$};
+  \draw[->,thin] (0.65,0) arc (0:40:0.65) node[midway,right] {$\alpha$};
+\end{tikzpicture}

@@ -1,0 +1,14 @@
+\begin{tikzpicture}[scale=0.95]
+  \foreach \x in {-0.2,0.5,1.2,1.9} {
+    \foreach \y in {0,0.6,1.2} {
+      \node at (\x,\y) {\scriptsize $\times$};
+    }
+  }
+  \draw[thick] (1.6,0.2) -- (0.2,0.2) -- (0.2,1.0) -- (1.6,1.0);
+  \draw[thick,fill=white] (0.1,0.45) rectangle (0.3,0.75);
+  \node[left] at (0.1,0.6) {$R$};
+  \draw[thick] (1.3,0.1) -- (1.3,1.1);
+  \node[above] at (1.3,1.1) {$M$};
+  \node[below] at (1.3,0.1) {$N$};
+  \draw[vec] (1.3,0.6) -- (1.8,0.6) node[below] {$\vec{v}$};
+\end{tikzpicture}

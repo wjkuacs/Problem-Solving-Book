@@ -1,0 +1,22 @@
+\begin{tikzpicture}[scale=0.9]
+  \begin{scope}
+    \draw[thick] (0,0) circle (0.65);
+    \draw[thick] (0,0) circle (0.52);
+    \fill (0,0) circle (1.2pt) node[right] {$C$};
+    \node[above] at (0,0.65) {$O$};
+    \node[below] at (0,-0.85) {(a)};
+  \end{scope}
+  \begin{scope}[xshift=2.2cm]
+    \draw[thick] (60:0.65) arc (60:120:0.65) -- (120:0.52) arc (120:60:0.52) -- cycle;
+    \fill (0,0) circle (1.2pt) node[right] {$C$};
+    \node[above] at (0,0.65) {$O'$};
+    \node[below] at (0,-0.85) {(b)};
+  \end{scope}
+  \begin{scope}[xshift=4.4cm]
+    \draw[thick] (60:0.65) arc (60:120:0.65) -- (120:0.52) arc (120:60:0.52) -- cycle;
+    \draw[thin] (0,0.85) -- (60:0.65) (0,0.85) -- (120:0.65);
+    \fill (0,0) circle (1.2pt) node[right] {$C$};
+    \node[above] at (0,0.85) {$O''$};
+    \node[below] at (0,-0.85) {(c)};
+  \end{scope}
+\end{tikzpicture}

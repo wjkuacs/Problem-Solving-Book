@@ -1,0 +1,246 @@
+{
+  "mode": "region",
+  "regions": 17,
+  "markdown": "## 例题7-20\n\n静电除尘器由半径为 \\(r_{a}\\) 的金属圆筒（阳极）和半径为 \\(r_{h}\\) 的同轴圆细线（阴极）组成（图7-42）。当它们加上一高电压时，圆筒内就产生了一强大的电场，圆筒内的空气被电离，电子和负离子朝圆筒加速，正离子则向中心轴线移动。浑浊的空气通过这个圆筒时，灰尘粒子与离子碰撞而带电，于是在电场的作用下奔向电极，并落下沉积在圆筒底部而扫出，达到了清洁空气的目的。已知空气在一般情况下的击穿电场强\n\n度为3.0 MV/m，试提出一个静电除尘器固固和中心线粗细的设计方案。\n\n解 例题7-10中已计算过，中心轴线带电后，在距中心轴线为 \\(r\\) 处的电场强度是\n\n$$\nE = \\frac {\\lambda}{2 \\pi \\varepsilon_ {0} r}\n$$\n\n这里 \\(\\lambda\\) 是中心轴线上的电荷线密度，中心轴线与金属圆筒的电势差为\n\n图7-42 静电除尘器结构\n\n$$\nU = \\int_ {r _ {\\mathrm{b}}} ^ {r _ {\\mathrm{a}}} E \\mathrm{d} r = \\int_ {r _ {\\mathrm{b}}} ^ {r _ {\\mathrm{a}}} \\frac {\\lambda}{2 \\pi \\varepsilon_ {0} r} \\mathrm{d} r = \\frac {\\lambda}{2 \\pi \\varepsilon_ {0}} \\ln \\frac {r _ {\\mathrm{a}}}{r _ {\\mathrm{b}}}\n$$\n\n上面两式相除，消去λ，有\n\n$$\nE = - \\frac {U}{r \\ln \\frac {r _ {\\mathrm{a}}}{r _ {\\mathrm{b}}}} \\tag{1}\n$$\n\n上式表明在金属圆筒与同轴圆细线之间加上 \\(U\\) 的电势差后，圆筒内的电场随 \\(r\\) 的增大而迅速减弱，在中心轴线处电场最强，在靠近外圆筒处电场强度最小。为了保证圆筒中心轴线处一定范围内的电场高于空气的击穿电场强度，中心轴线的电场必须取得更高，现令 \\(E_{\\mathrm{b}} = 6.0 \\mathrm{MV} / \\mathrm{m}\\) 。为此，必须在金属圆筒与同轴圆细线之间加上足够高的电压，一般在数万伏以上，现取 \\(U = 50 \\mathrm{kV}\\) 。若该除尘器的大小已定，如外金属圆筒的半径 \\(r_{\\mathrm{a}} = 0.85 \\mathrm{~m}\\)，那么中心同轴圆柱线的半径 \\(r_{\\mathrm{b}}\\) 应为多少呢？在式（7-42）中令 \\(r = r_{\\mathrm{b}}\\) ，可获得在中心圆细线表面处的电场强度 \\(E_{\\mathrm{b}}\\) 与其半径 \\(r_{\\mathrm{b}}\\) 的关系\n\n$$\nE _ {\\mathrm{b}} = \\frac {U}{r _ {\\mathrm{b}} \\ln \\frac {r _ {\\mathrm{a}}}{r _ {\\mathrm{b}}}} \\tag{2}\n$$\n\n从原理上说，代入设定的 \\(E_{h}\\)、U 和 \\(r_{a}\\) 值，解上述方程可得出 \\(r_{h}\\)。但这是一个超越方程，不易用求解一般代数方程的方法求出，而且超越方程的解可能有一个，也可能有几个，甚至无数个（还可能没有解），因此采用计算机编程的数值解法寻求 \\(r_{h}\\) 的合理值是最佳的一种方法。另一方面，我们对方程(2)的解作一预分析可知，若 \\(r_{h}\\) 比较小，则 \\(\\ln(r_{a}/r_{h})\\) 比较大；反",
+  "region_results": [
+    {
+      "bbox": [
+        424,
+        27,
+        620,
+        44
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 500,
+      "chars": 12
+    },
+    {
+      "bbox": [
+        864,
+        26,
+        899,
+        41
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 235,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        188,
+        89,
+        317,
+        109
+      ],
+      "label": "paragraph_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 6
+    },
+    {
+      "bbox": [
+        140,
+        115,
+        897,
+        228
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 2093,
+      "chars": 204
+    },
+    {
+      "bbox": [
+        140,
+        233,
+        641,
+        274
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 500,
+      "chars": 35
+    },
+    {
+      "bbox": [
+        138,
+        278,
+        642,
+        320
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 578,
+      "chars": 43
+    },
+    {
+      "bbox": [
+        349,
+        333,
+        436,
+        366
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 500,
+      "chars": 49
+    },
+    {
+      "bbox": [
+        140,
+        379,
+        640,
+        421
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 500,
+      "chars": 42
+    },
+    {
+      "bbox": [
+        652,
+        427,
+        878,
+        445
+      ],
+      "label": "figure_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 328,
+      "chars": 13
+    },
+    {
+      "bbox": [
+        226,
+        434,
+        553,
+        473
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1608,
+      "chars": 260
+    },
+    {
+      "bbox": [
+        142,
+        481,
+        363,
+        499
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 343,
+      "chars": 12
+    },
+    {
+      "bbox": [
+        476,
+        510,
+        563,
+        566
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 609,
+      "chars": 69
+    },
+    {
+      "bbox": [
+        860,
+        519,
+        892,
+        536
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 235,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        139,
+        579,
+        898,
+        744
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 3796,
+      "chars": 438
+    },
+    {
+      "bbox": [
+        467,
+        756,
+        570,
+        812
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 764,
+      "chars": 97
+    },
+    {
+      "bbox": [
+        860,
+        765,
+        892,
+        781
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 250,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        140,
+        826,
+        898,
+        917
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 2046,
+      "chars": 226
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2298,
+    "completion_tokens": 870,
+    "total_tokens": 3168
+  },
+  "layout_ms": 3656,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "9d672befb52ffdfa5e6e8ec952350ad60a5f425c222d1fe4d933d51b749c9300",
+  "schema": 1,
+  "cache_key": "7049ecd0aeab349364acce18e91b6d9c683816b9452f2d0250a4150b0ad9dc7e",
+  "pdf_page": 316,
+  "source": "D:\\Work\\Problem-Solving-Book\\程守洙普通物理学做题本（第七版）\\普通物理学-第七版-程守洙-上册.pdf",
+  "render_seconds": 0.953,
+  "ocr_seconds": 20.156
+}

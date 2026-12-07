@@ -1,0 +1,11 @@
+\begin{tikzpicture}[scale=1.0]
+  \draw[wall] (-0.6,-0.15) rectangle (0.6,0);
+  \draw[thick] (-0.6,0) -- (0.6,0);
+  \draw[spring] (0,0) -- (0,1.0);
+  \node[right] at (0.15,0.5) {$k$};
+  \draw[thick] (-0.55,1.0) -- (0.55,1.0) -- (0.55,1.12) -- (-0.55,1.12) -- cycle;
+  \node[right] at (0.55,1.06) {$m_1$};
+  \draw[thick,fill=gray!25] (-0.15,2.0) rectangle (0.15,2.25);
+  \node[right] at (0.15,2.12) {$m_2$};
+  \draw[<->,thin] (-0.45,1.12) -- (-0.45,2.0) node[midway,left] {$h$};
+\end{tikzpicture}
