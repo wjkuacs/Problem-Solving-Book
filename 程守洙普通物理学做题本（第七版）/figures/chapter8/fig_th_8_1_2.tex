@@ -1,0 +1,19 @@
+\begin{tikzpicture}[>=Latex, scale=1.0]
+  % Coaxial cylindrical conductor (思考题 8-1-2 图)
+  \fill[gray!35] (-2.2,-0.75) rectangle (1.6,0.75);
+  \fill[gray!55] (1.6,0) ellipse (0.45 and 0.75);
+  \draw[thick] (-2.2,0.75) -- (1.6,0.75);
+  \draw[thick] (-2.2,-0.75) -- (1.6,-0.75);
+  \draw[thick] (1.6,0.75) arc (90:-90:0.45 and 0.75);
+  \draw[thick] (1.6,0.75) arc (90:270:0.45 and 0.75);
+  \draw[thick] (-2.2,0.75) arc (90:270:0.35 and 0.75);
+  % Inner cylinder extending left
+  \fill[gray!20] (-3.2,-0.32) rectangle (-2.2,0.32);
+  \draw[thick] (-3.2,0.32) -- (-2.2,0.32);
+  \draw[thick] (-3.2,-0.32) -- (-2.2,-0.32);
+  \draw[thick] (-3.2,0.32) arc (90:270:0.15 and 0.32);
+  \draw[thick] (-3.2,0.32) arc (90:-90:0.15 and 0.32);
+  % Inner core on right face
+  \fill[white] (1.6,0) ellipse (0.20 and 0.32);
+  \draw[thick] (1.6,0) ellipse (0.20 and 0.32);
+\end{tikzpicture}
