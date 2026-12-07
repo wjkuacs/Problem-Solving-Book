@@ -1,9 +1,9 @@
 \begin{tikzpicture}[scale=0.95]
   \draw[axis] (-0.2,0) -- (3.2,0) node[right] {$x/\si{cm}$};
   \draw[axis] (0,-1.0) -- (0,1.2) node[above] {$y/\si{cm}$};
-  \node[below left] at (0,0) {$O$};
+  \node[above left=1pt] at (0,0) {\scriptsize $O$};
   \draw[thick,domain=0:2.8,samples=80] plot (\x,{0.85*sin(deg(pi*\x/1.0 - pi/6))});
-  \node[left] at (0,-0.42) {$-5$};
+  \node[left=1pt] at (0,-0.48) {$-5$};
   \fill (0.17,0) circle (1.5pt) node[below right] {$P$};
   \fill (1.17,0) circle (1.5pt) node[below] {$Q$};
   \draw[<->,thin] (0.17,-0.45) -- (1.17,-0.45) node[midway,below] {$20$};

@@ -1,8 +1,8 @@
-\begin{tikzpicture}[scale=0.95]
-  \foreach \r in {0.3,0.45,0.6,0.75,0.9} {
+\begin{tikzpicture}[scale=1.1]
+  \foreach \r in {0.32,0.48,0.64,0.80,0.96} {
     \draw[thin] (0,0) circle (\r);
   }
-  \fill (0,0) circle (1.5pt) node[above] {$O$};
-  \draw[->,thin] (0,0) -- (0.22,-0.22) node[right] {$R_1$};
-  \draw[->,thin] (0,0) -- (0.78,-0.45) node[right] {$R_2$};
+  \fill (0,0) circle (1.5pt) node[above left=1pt] {\scriptsize $O$};
+  \draw[->,thin] (0,0) -- (-0.23,-0.23) node[below left=1pt] {\scriptsize $R_1$};
+  \draw[->,thin] (0,0) -- (0.83,-0.48) node[below right=1pt] {\scriptsize $R_2$};
 \end{tikzpicture}
