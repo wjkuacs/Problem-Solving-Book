@@ -1,0 +1,467 @@
+{
+  "mode": "region",
+  "regions": 34,
+  "markdown": "In this example we begin to see some of the limitations of canonical quantization. For a general potential \\( V(x) \\) the procedure does not return a diagonalized Hamiltonian (although it will work for a constant potential \\( V(x) = V_0 \\)). We will see in Chapter 16 how more general potentials may be dealt with using perturbation theory.\n\n## Example 12.4\n\nLet's attempt to quantize the non-relativistic Lagrangian, without the self-interaction \\((g = 0)\\), but in the presence of an external potential \\(V(x)\\) which enters as \\(V\\Psi^{\\dagger}\\Psi\\). There's nothing for it but to press on with the five point programme.\n\nStep I: The Lagrangian density with the external potential is given by\n\n$$\n\\mathcal {L} = \\mathrm{i} \\Psi^ {\\dagger} (x) \\partial_ {0} \\Psi (x) - \\frac {1}{2 m} \\pmb {\\nabla} \\Psi^ {\\dagger} (x) \\cdot \\pmb {\\nabla} \\Psi (x) - V (x) \\Psi^ {\\dagger} (x) \\Psi (x). \\tag{12.24}\n$$\n\nFeeding this through the Euler–Lagrange equations yields the Schrödinger equation and, for \\(V(x) = 0\\), a dispersion \\(E_{\\mathbf{p}} = \\frac{\\mathbf{p}^2}{2m}\\) (Exercise 12.5). This only has positive energy solutions so we might expect that the negative frequency part of the mode expansion won't be needed here. This will turn out to be the case.\n\nStep II: We calculate the momentum densities thus:\n\n$$\n\\Pi_ {\\Psi} ^ {0} = \\frac {\\partial \\mathcal {L}}{\\partial (\\partial_ {0} \\Psi)} = \\mathrm{i} \\Psi^ {\\dagger}, \\quad \\Pi_ {\\Psi^ {\\dagger}} ^ {0} = \\frac {\\partial \\mathcal {L}}{\\partial (\\partial_ {0} \\Psi^ {\\dagger})} = 0. \\tag{12.25}\n$$\n\nNotice that there's no momentum density conjugate to the field \\(\\Psi^{\\dagger}\\), which is the consequence of our choice in Example 12.3. The momentum allows us to calculate the Hamiltonian density:\n\n$$\n\\begin{array} {r c l} \\mathcal {H} & = & \\Pi_ {\\Psi} ^ {0} \\partial_ {0} \\Psi - \\mathcal {L} \\\\ & = & \\frac {1}{2 m} \\nabla \\Psi^ {\\dagger} (x) \\cdot \\nabla \\bar {\\Psi} (x) + V (x) \\Psi^ {\\dagger} (x) \\Psi (x). \\end{array} \\tag{12.26}\n$$\n\nLo and behold, we have obtained a Schrödinger-like equation for the Hamiltonian density.\n\nStep III: The equal-time commutation relation between the position and momentum operators is\n\n$$\n\\begin{array}{rcl}\n\\left[ \\hat{\\Psi}(t, \\boldsymbol{x}), \\hat{\\Pi}_{\\Psi}^{0}(t, \\boldsymbol{y}) \\right] & = & \\mathrm{i} \\delta^{(3)}(\\boldsymbol{x} - \\boldsymbol{y}), \\\\\n\\left[ \\hat{\\Psi}(t, \\boldsymbol{x}), \\hat{\\Psi}^{\\dagger}(t, \\boldsymbol{y}) \\right] & = & \\delta^{(3)}(\\boldsymbol{x} - \\boldsymbol{y}),\n\\end{array} \\tag{12.27}\n$$\n\nwhere the second equality follows from inserting our expression \\(\\Pi_{\\Psi}^{0} = \\mathrm{i}\\Psi^{\\dagger}\\).\n\nStep IV: A mode expansion with positive and negative frequency parts won't obey the commutation relation above. The mode expansion which does the trick is simply\n\n$$\n\\hat {\\Psi} (x) = \\int \\frac {\\mathrm{d} ^ {3} p}{(2 \\pi) ^ {\\frac {3}{2}}} \\hat {a} _ {p} \\mathrm{e} ^ {- \\mathrm{i} p \\cdot x}, \\tag{12.28}\n$$\n\nwith \\(E_{p} = \\frac{p^{2}}{2m}\\).\n\nStep V: Substituting the mode expansion gives us a Hamiltonian operator\n\n$$\n\\hat {H} = \\int \\mathrm{d} ^ {3} p \\left(\\frac {\\pmb {p} ^ {2}}{2 m} \\hat {a} _ {\\pmb {p}} ^ {\\dagger} \\hat {a} _ {\\pmb {p}}\\right) + \\int \\frac {\\mathrm{d} ^ {3} x \\mathrm{d} ^ {3} p \\mathrm{d} ^ {3} q}{(2 \\pi) ^ {3}} \\left(V (t, \\pmb {x}) \\mathrm{e} ^ {- \\mathrm{i} (E _ {\\pmb {p}} - E _ {\\pmb {q}}) t} \\mathrm{e} ^ {\\mathrm{i} (\\pmb {p} - \\pmb {q}) \\cdot \\pmb {x}} \\hat {a} _ {\\pmb {p}} ^ {\\dagger} \\hat {a} _ {\\pmb {q}}\\right). \\tag{12.29}\n$$\n\nThe time-dependent part will guarantee conservation of energy. It forces the potential to have a time dependence of the form \\( V(t, \\pmb{x}) = \\mathrm{e}^{\\mathrm{i}(E_{\\pmb{p}} - E_{\\pmb{q}})t}V(\\pmb{x}) \\) if the momentum of the particle is going to change. With this constraint we obtain a Hamiltonian\n\n$$\n\\hat {H} = \\int \\mathrm{d} ^ {3} p \\left(\\frac {\\boldsymbol {p} ^ {2}}{2 m} \\hat {a} _ {\\boldsymbol {p}} ^ {\\dagger} \\hat {a} _ {\\boldsymbol {p}}\\right) + \\int \\mathrm{d} ^ {3} p \\mathrm{d} ^ {3} q \\left(\\tilde {V} (\\boldsymbol {p} - \\boldsymbol {q}) \\hat {a} _ {\\boldsymbol {p}} ^ {\\dagger} \\hat {a} _ {\\boldsymbol {q}}\\right), \\tag{12.30}\n$$\n\nwhere \\(\\tilde{V} (\\pmb {p} - \\pmb {q}) = \\int \\mathrm{d}^3 x\\frac{1}{(2\\pi)^3} V(\\pmb {x})\\mathrm{e}^{\\mathrm{i}(\\pmb {p} - \\pmb {q})\\cdot \\pmb{x}}\\) and the potential must impart an energy \\(E_{p} - E_{q}\\). Notice that this is equivalent to the Hamiltonian we argued for in Chapter 4.\n\nWe can look at the non-relativistic complex scalar field in another way by considering a different form for the field. We first note that the non-relativistic form of the Lagrangian is still invariant with respect to global \\( U(1) \\) transformations. Motivated by this, we write\n\n$$\n\\Psi (x) = \\sqrt {\\rho (x)} \\mathrm{e} ^ {\\mathrm{i} \\theta (x)}, \\tag{12.31}\n$$",
+  "region_results": [
+    {
+      "bbox": [
+        47,
+        63,
+        77,
+        76
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 405,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        88,
+        63,
+        357,
+        78
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 34
+    },
+    {
+      "bbox": [
+        45,
+        179,
+        320,
+        303
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1202,
+      "chars": 340
+    },
+    {
+      "bbox": [
+        336,
+        134,
+        452,
+        148
+      ],
+      "label": "paragraph_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 12
+    },
+    {
+      "bbox": [
+        336,
+        153,
+        920,
+        192
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1093,
+      "chars": 265
+    },
+    {
+      "bbox": [
+        352,
+        193,
+        855,
+        207
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 437,
+      "chars": 70
+    },
+    {
+      "bbox": [
+        390,
+        211,
+        819,
+        236
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1421,
+      "chars": 190
+    },
+    {
+      "bbox": [
+        871,
+        216,
+        919,
+        230
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        333,
+        239,
+        923,
+        296
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1437,
+      "chars": 350
+    },
+    {
+      "bbox": [
+        353,
+        295,
+        732,
+        308
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 343,
+      "chars": 50
+    },
+    {
+      "bbox": [
+        474,
+        310,
+        783,
+        331
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1312,
+      "chars": 228
+    },
+    {
+      "bbox": [
+        871,
+        314,
+        919,
+        328
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        334,
+        336,
+        924,
+        377
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 811,
+      "chars": 199
+    },
+    {
+      "bbox": [
+        456,
+        381,
+        801,
+        425
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1563,
+      "chars": 226
+    },
+    {
+      "bbox": [
+        872,
+        405,
+        920,
+        419
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 296,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        334,
+        427,
+        921,
+        454
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 453,
+      "chars": 88
+    },
+    {
+      "bbox": [
+        335,
+        455,
+        922,
+        481
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 406,
+      "chars": 92
+    },
+    {
+      "bbox": [
+        495,
+        484,
+        763,
+        531
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1858,
+      "chars": 326
+    },
+    {
+      "bbox": [
+        871,
+        489,
+        919,
+        503
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 296,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        334,
+        535,
+        855,
+        550
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 610,
+      "chars": 110
+    },
+    {
+      "bbox": [
+        334,
+        550,
+        922,
+        592
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 609,
+      "chars": 161
+    },
+    {
+      "bbox": [
+        533,
+        589,
+        725,
+        622
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1000,
+      "chars": 133
+    },
+    {
+      "bbox": [
+        871,
+        597,
+        919,
+        611
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 265,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        335,
+        625,
+        446,
+        643
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 453,
+      "chars": 34
+    },
+    {
+      "bbox": [
+        354,
+        642,
+        882,
+        656
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 389,
+      "chars": 71
+    },
+    {
+      "bbox": [
+        350,
+        658,
+        903,
+        688
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 2921,
+      "chars": 435
+    },
+    {
+      "bbox": [
+        872,
+        687,
+        918,
+        700
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        335,
+        701,
+        923,
+        742
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1312,
+      "chars": 305
+    },
+    {
+      "bbox": [
+        434,
+        744,
+        822,
+        775
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 2014,
+      "chars": 332
+    },
+    {
+      "bbox": [
+        871,
+        753,
+        919,
+        767
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        336,
+        779,
+        922,
+        811
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1610,
+      "chars": 287
+    },
+    {
+      "bbox": [
+        333,
+        837,
+        924,
+        906
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 967,
+      "chars": 279
+    },
+    {
+      "bbox": [
+        544,
+        914,
+        715,
+        934
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 594,
+      "chars": 69
+    },
+    {
+      "bbox": [
+        861,
+        916,
+        919,
+        934
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 312,
+      "chars": 7
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3415,
+    "completion_tokens": 1722,
+    "total_tokens": 5137
+  },
+  "layout_ms": 4203,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "d7285cde8eb247982930166aed42dedb8b92151c8140fe18bcf67f35276164c2",
+  "schema": 1,
+  "cache_key": "b3b0ce15f1de742cb88cbd67fe1dc826b45612717c21d1c4cbfeff320a7ce8c2",
+  "pdf_page": 133,
+  "source": "D:\\Work\\Problem-Solving-Book\\Quantum Field Theory for the Gifted Amateur做题本\\Quantum Field Theory for the Gifted Amateur (Tom Lancaster, Stephen J. Blundell) (Z-Library).pdf",
+  "render_seconds": 0.094,
+  "ocr_seconds": 32.485
+}

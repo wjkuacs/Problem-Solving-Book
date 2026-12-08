@@ -1,0 +1,467 @@
+{
+  "mode": "region",
+  "regions": 34,
+  "markdown": "and look for solutions to \\(\\partial f / \\partial u_{p} = 0\\) and \\(\\partial f / \\partial v_{p} = 0\\). This yields\n\n(a) \n\n(b) \n\n$$\n\\begin{array}{l l l} \\frac {\\partial E}{\\partial u _ {p}} - \\mu \\frac {\\partial N}{\\partial u _ {p}} + E _ {p} u _ {p} ^ {*} & = & 0, \\\\ \\frac {\\partial E}{\\partial v _ {p}} - \\mu \\frac {\\partial N}{\\partial v _ {p}} + E _ {p} v _ {p} ^ {*} & = & 0. \\end{array} \\tag{44.19}\n$$\n\n(c) \n\nDoing the derivatives we find, 44.5 a little algebra (examined in Exercise 44.5), the matrix equation\n\nFig. 44.3 (a) The function \\( E_{p} \\) (which we will later call the bogolon dispersion). (b) The functions \\( |u_{p}|^{2} \\) and \\( |v_{p}|^{2} \\) which show that well below \\( \\mu \\) the state is predominantly electron-like and well above it is predominantly hole-like. Near to \\( \\mu \\) it has a mixed electron-like and hole-like character. (c) \\( u_{p}^{*}v_{p} = \\Delta / 2E_{p} \\), which has a maximum when there are plenty of electron states and available states to scatter into.\n\n$$\n\\left( \\begin{array}{c c} (\\varepsilon_ {\\boldsymbol {p}} - \\mu) & \\Delta \\\\ \\boldsymbol {\\Delta} ^ {*} & - (\\varepsilon_ {\\boldsymbol {p}} - \\mu) \\end{array} \\right) \\left( \\begin{array}{c} u _ {\\boldsymbol {p}} ^ {*} \\\\ v _ {\\boldsymbol {p}} \\end{array} \\right) = E _ {\\boldsymbol {p}} \\left( \\begin{array}{c} u _ {\\boldsymbol {p}} ^ {*} \\\\ v _ {\\boldsymbol {p}} \\end{array} \\right),\n$$\n\nwhere we've written \\(\\Delta = \\kappa^2\\sum_p u_p^* v_p\\). This matrix has eigenvalues\n\n$$\nE _ {p} = \\pm \\left[ (\\varepsilon_ {p} - \\mu) ^ {2} + | \\Delta | ^ {2} \\right] ^ {\\frac {1}{2}}. \\tag{44.21}\n$$\n\nFinding the eigenvectors is made easier if we define\n\n$$\n\\cos 2 \\theta_ {p} = \\frac {\\varepsilon_ {p} - \\mu}{E _ {p}}, \\quad \\sin 2 \\theta_ {p} = \\frac {\\Delta}{E _ {p}}.\n$$\n\nThen we find eigenvectors\n\n$$\nu _ {p} ^ {*} = \\cos \\theta_ {p}, v _ {p} ^ {*} = \\sin \\theta_ {p}, \\tag{44.22}\n$$\n\nor\n\n$$\n\\begin{array}{rcl} |u_{p}|^{2} & = & \\displaystyle \\frac{1}{2} \\left( 1 + \\frac{\\varepsilon_{p} - \\mu}{E_{p}} \\right), \\\\ |v_{p}|^{2} & = & \\displaystyle \\frac{1}{2} \\left( 1 - \\frac{\\varepsilon_{p} - \\mu}{E_{p}} \\right). \\end{array} \\tag{44.23}\n$$\n\nThe behaviour of \\( |u_{p}|^{2} \\) and \\( |v_{p}|^{2} \\) is shown in Fig. 44.3. We also find that \\( u_{p}^{*}v_{p} = \\cos \\theta_{p}\\sin \\theta_{p} = \\frac{1}{2}\\sin 2\\theta_{p} = \\Delta /2E_{p} \\). We conclude that the BCS ground state is \\( |\\Omega_{\\mathrm{BCS}}\\rangle = \\prod_{p}(\\cos \\theta_{p} + \\sin \\theta_{p}\\hat{c}_{p\\uparrow}^{\\dagger}\\hat{c}_{-p\\downarrow}^{\\dagger})|0\\rangle \\).\n\nWe will see in the next section that \\(\\Delta\\) is the energy gap between the ground state and excited quasiparticle states. We may now eliminate \\(u_{p}\\) and \\(v_{p}\\) to reveal the physics of the BCS state. Using \\(u_{p}^{*}v_{p} = \\Delta /2E_{p}\\) with the definition of the gap \\(\\Delta\\), we find our first result which is that\n\n$$\n\\Delta = \\kappa^2 \\sum_p \\frac{\\Delta}{2E_p}. \\tag{44.24}\n$$\n\nSince the electrons that form the pairs only lie within \\(\\omega_{\\mathrm{D}}\\) of the Fermi energy, we can restrict our sum to \\(|(\\varepsilon_p - \\mu)| < \\omega_{\\mathrm{D}}\\). We then make the replacement \\(\\sum_{p} \\rightarrow g(\\varepsilon_{\\mathrm{F}}) \\int \\mathrm{d}\\varepsilon\\), where \\(g(\\varepsilon_{\\mathrm{F}})\\) is the density of states at the Fermi energy, and writing \\(\\varepsilon \\equiv \\varepsilon_{p} - \\mu\\), eqn 44.24 becomes\n\n$$\n\\Delta = \\underbrace {\\kappa^ {2} g (\\varepsilon_ {\\mathrm{F}})} _ {\\Lambda} \\int_ {- \\omega_ {\\mathrm{D}}} ^ {\\omega_ {\\mathrm{D}}} \\mathrm{d} \\varepsilon \\frac {\\Delta}{2 \\left(\\varepsilon^ {2} + \\Delta^ {2}\\right) ^ {\\frac {1}{2}}}, \\tag{44.25}\n$$\n\nwhere we have defined \\(\\Lambda\\) (the effective coupling constant) using \\(\\Lambda = \\kappa^2 g(\\varepsilon_{\\mathrm{F}})\\). This integral gives\n\n$$\n\\frac {1}{\\Lambda} = \\sinh^ {- 1} \\left(\\frac {\\omega_ {\\mathrm{D}}}{\\Delta}\\right), \\tag{44.26}\n$$",
+  "region_results": [
+    {
+      "bbox": [
+        47,
+        63,
+        77,
+        77
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 483,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        88,
+        63,
+        214,
+        78
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 266,
+      "chars": 15
+    },
+    {
+      "bbox": [
+        335,
+        106,
+        805,
+        121
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 672,
+      "chars": 114
+    },
+    {
+      "bbox": [
+        54,
+        369,
+        74,
+        383
+      ],
+      "label": "figure_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 233,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        54,
+        477,
+        73,
+        491
+      ],
+      "label": "figure_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 235,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        518,
+        126,
+        739,
+        190
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1546,
+      "chars": 265
+    },
+    {
+      "bbox": [
+        871,
+        238,
+        920,
+        254
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        871,
+        167,
+        920,
+        182
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        54,
+        586,
+        73,
+        599
+      ],
+      "label": "figure_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 233,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        335,
+        196,
+        923,
+        225
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 563,
+      "chars": 101
+    },
+    {
+      "bbox": [
+        43,
+        721,
+        320,
+        872
+      ],
+      "label": "figure_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 2031,
+      "chars": 486
+    },
+    {
+      "bbox": [
+        446,
+        230,
+        814,
+        263
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 2000,
+      "chars": 389
+    },
+    {
+      "bbox": [
+        335,
+        268,
+        809,
+        284
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 546,
+      "chars": 86
+    },
+    {
+      "bbox": [
+        871,
+        298,
+        919,
+        313
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        871,
+        345,
+        919,
+        359
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        525,
+        293,
+        734,
+        315
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 812,
+      "chars": 100
+    },
+    {
+      "bbox": [
+        336,
+        321,
+        698,
+        336
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 328,
+      "chars": 52
+    },
+    {
+      "bbox": [
+        512,
+        341,
+        745,
+        364
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 905,
+      "chars": 117
+    },
+    {
+      "bbox": [
+        336,
+        370,
+        523,
+        384
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 266,
+      "chars": 25
+    },
+    {
+      "bbox": [
+        871,
+        393,
+        920,
+        407
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        533,
+        392,
+        723,
+        409
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 639,
+      "chars": 71
+    },
+    {
+      "bbox": [
+        337,
+        418,
+        358,
+        429
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 203,
+      "chars": 2
+    },
+    {
+      "bbox": [
+        871,
+        474,
+        919,
+        489
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        521,
+        433,
+        735,
+        498
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1531,
+      "chars": 237
+    },
+    {
+      "bbox": [
+        334,
+        503,
+        922,
+        553
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 2265,
+      "chars": 394
+    },
+    {
+      "bbox": [
+        336,
+        584,
+        922,
+        651
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1406,
+      "chars": 333
+    },
+    {
+      "bbox": [
+        862,
+        673,
+        919,
+        689
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        557,
+        664,
+        699,
+        704
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 485,
+      "chars": 49
+    },
+    {
+      "bbox": [
+        333,
+        717,
+        924,
+        786
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 2031,
+      "chars": 448
+    },
+    {
+      "bbox": [
+        485,
+        797,
+        775,
+        845
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1343,
+      "chars": 239
+    },
+    {
+      "bbox": [
+        862,
+        807,
+        919,
+        825
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 296,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        333,
+        858,
+        922,
+        893
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 687,
+      "chars": 145
+    },
+    {
+      "bbox": [
+        548,
+        904,
+        710,
+        938
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 656,
+      "chars": 88
+    },
+    {
+      "bbox": [
+        862,
+        913,
+        920,
+        931
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 7
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3364,
+    "completion_tokens": 1492,
+    "total_tokens": 4856
+  },
+  "layout_ms": 3108,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "d7285cde8eb247982930166aed42dedb8b92151c8140fe18bcf67f35276164c2",
+  "schema": 1,
+  "cache_key": "b3b0ce15f1de742cb88cbd67fe1dc826b45612717c21d1c4cbfeff320a7ce8c2",
+  "pdf_page": 423,
+  "source": "D:\\Work\\Problem-Solving-Book\\Quantum Field Theory for the Gifted Amateur做题本\\Quantum Field Theory for the Gifted Amateur (Tom Lancaster, Stephen J. Blundell) (Z-Library).pdf",
+  "render_seconds": 0.063,
+  "ocr_seconds": 28.156
+}

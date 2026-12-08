@@ -1,0 +1,519 @@
+{
+  "mode": "region",
+  "regions": 38,
+  "markdown": "we can write\n\n$$\n\\psi (t _ {2}) = \\hat {U} (t _ {2}, t _ {1}) \\psi (t _ {1}), \\tag{8.2}\n$$\n\nand we will call \\(\\hat{U}(t_2, t_1)\\) time-evolution operator notice the which time-evolution operator has that clote in which times can be inserted: the static time \\(t_1\\) and the stop-time \\(t_2\\).\n\nThe time-evolution operator has five very useful properties:\n\n(1) \\(\\hat{U}(t_1, t_1) = 1\\).\n\nIf the two times are the same, then nothing can happen and \\(\\hat{U}\\) is just the identity operator.\n\n(2) \\(\\hat{U}(t_3,t_2)\\hat{U} (t_2,t_1) = \\hat{U} (t_3,t_1).\\)\n\nThis is the composition law and shows that we can build up a limit translatational multiplying set of small translations that do the same evolution, but in steps [see Fig. 8.1(a)].\n\n(3) \\(\\mathrm{i}\\frac{\\mathrm{d}}{\\mathrm{d}t_2}\\hat{U}(t_2,t_1) = \\hat{H}\\hat{U}(t_2,t_1)\\).\n\nThe proof of this equation is simple. Differentiating eqn 8.2 with respect to \\( t_2 \\) gives\n\n$$\n\\frac {\\mathrm{d} \\psi (t _ {2})}{\\mathrm{d} t _ {2}} = \\frac {\\mathrm{d} \\hat {U} (t _ {2} , t _ {1})}{\\mathrm{d} t _ {2}} \\psi (t _ {1}), \\tag{8.3}\n$$\n\nbut eqn 8.1 gives\n\n$$\n\\mathrm{i} \\frac {\\mathrm{d} \\psi (t _ {2})}{\\mathrm{d} t _ {2}} = \\hat {H} \\psi (t _ {2}) = \\hat {H} \\hat {U} (t _ {2}, t _ {1}) \\psi (t _ {1}), \\tag{8.4}\n$$\n\nand the result follows. This shows that the time-evolution operator itself obeys the Schrödinger equation.\n\n(4) \\(\\hat{U}(t_1, t_2) = \\hat{U}^{-1}(t_2, t_1)\\),\n\nso by taking the inverse of a time-evolution operator, one can turn back time [see Fig. 8.1(b)].\n\n(5) \\(\\hat{U}^{\\dagger}(t_2,t_1)\\hat{U}(t_2,t_1) = 1,\\)\n\ni. e. the time-evolution operator is unitary. The proof is short. When \\( t_2 = t_1 \\), the result is trivial. If we vary \\( t_2 \\) away from \\( t_1 \\), then \\( \\hat{U}^\\dagger(t_2, t_1)\\hat{U}(t_2, t_1) \\) could change, but since\\(^3\\)\n\n$$\n\\begin{array}{r c l} \\frac {\\mathrm{d}}{\\mathrm{d} t _ {2}} \\left[ \\hat {U} ^ {\\dagger} (t _ {2}, t _ {1}) \\hat {U} (t _ {2}, t _ {1}) \\right] & = & \\frac {\\mathrm{d} \\hat {U} ^ {\\dagger}}{\\mathrm{d} t _ {2}} U + U ^ {\\dagger} \\frac {\\mathrm{d} \\hat {U}}{\\mathrm{d} t _ {2}} \\\\ & = & - \\frac {\\hat {U} ^ {\\dagger} \\hat {H} \\hat {U}}{\\mathrm{i}} + \\frac {\\hat {U} ^ {\\dagger} \\hat {H} \\hat {U}}{\\mathrm{i}} = 0, \\end{array} \\tag{8.5}\n$$\n\nit won't. QED. One consequence of this result is that \\(\\hat{U}^{\\dagger}(t_2,t_1) = \\hat{U}^{-1}(t_2,t_1)\\), that is, the adjoint is the inverse.\n\nProperty number 3 allows us to write an explicit expression for \\(\\hat{U}(t_2, t_1)\\), since integrating this equation gives\\(^4\\)\n\n$$\n\\hat{U}(t_2, t_1) = \\mathrm{e}^{-\\mathrm{i}\\hat{H}(t_2 - t_1)}. \\tag{8.7}\n$$\n\n(a) \n\n(b) \n\nFig. 8.1 (a) The composition law: \\(\\hat{U}(t_3,t_2)\\hat{U}(t_2,t_1) = \\hat{U} (t_3,t_1)\\). (b) The inverse of a time-evolution operator is equivalent to reversing the direction of time: \\(\\hat{U} (t_1,t_2) = \\hat{U}^{-1}(t_2,t_1)\\).\n\n\\(^{3}\\)Note that in deriving eqn 8.5 we are using property 3 of the time evolution operator in the form\n\n$$\n\\frac {\\mathrm{d} \\hat {U}}{\\mathrm{d} t} = \\frac {\\hat {H} \\hat {U}}{\\mathrm{i}}, \\quad \\frac {\\mathrm{d} \\hat {U} ^ {\\dagger}}{\\mathrm{d} t} = - \\frac {\\hat {U} ^ {\\dagger} \\hat {H}}{\\mathrm{i}}.\n$$\n\n\\(^{4}\\)This exponential expression for an operator is actually shorthand for an expansion.\n\n$$\ne ^ {\\hat {A}} = 1 + \\hat {A} + \\frac {1}{2 !} \\hat {A} \\hat {A} + \\frac {1}{3 !} \\hat {A} \\hat {A} \\hat {A} + \\dots \\tag{8.6}\n$$\n\nWe will meet many such exponential expressions.",
+  "region_results": [
+    {
+      "bbox": [
+        472,
+        63,
+        921,
+        78
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 656,
+      "chars": 58
+    },
+    {
+      "bbox": [
+        930,
+        64,
+        951,
+        77
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 203,
+      "chars": 2
+    },
+    {
+      "bbox": [
+        74,
+        106,
+        184,
+        121
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 218,
+      "chars": 12
+    },
+    {
+      "bbox": [
+        274,
+        120,
+        460,
+        139
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 639,
+      "chars": 64
+    },
+    {
+      "bbox": [
+        619,
+        121,
+        659,
+        139
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 266,
+      "chars": 5
+    },
+    {
+      "bbox": [
+        72,
+        146,
+        660,
+        198
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 937,
+      "chars": 201
+    },
+    {
+      "bbox": [
+        90,
+        198,
+        584,
+        215
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 327,
+      "chars": 60
+    },
+    {
+      "bbox": [
+        89,
+        224,
+        231,
+        243
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 500,
+      "chars": 30
+    },
+    {
+      "bbox": [
+        118,
+        242,
+        659,
+        277
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 531,
+      "chars": 101
+    },
+    {
+      "bbox": [
+        87,
+        279,
+        358,
+        298
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 750,
+      "chars": 62
+    },
+    {
+      "bbox": [
+        92,
+        298,
+        661,
+        350
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 718,
+      "chars": 180
+    },
+    {
+      "bbox": [
+        88,
+        354,
+        343,
+        382
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 843,
+      "chars": 93
+    },
+    {
+      "bbox": [
+        104,
+        382,
+        662,
+        417
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 531,
+      "chars": 93
+    },
+    {
+      "bbox": [
+        281,
+        427,
+        500,
+        465
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1093,
+      "chars": 143
+    },
+    {
+      "bbox": [
+        620,
+        438,
+        658,
+        455
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 250,
+      "chars": 5
+    },
+    {
+      "bbox": [
+        120,
+        474,
+        266,
+        491
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 296,
+      "chars": 17
+    },
+    {
+      "bbox": [
+        235,
+        501,
+        545,
+        537
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1157,
+      "chars": 149
+    },
+    {
+      "bbox": [
+        620,
+        511,
+        657,
+        527
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 5
+    },
+    {
+      "bbox": [
+        120,
+        546,
+        660,
+        579
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 500,
+      "chars": 106
+    },
+    {
+      "bbox": [
+        89,
+        581,
+        309,
+        601
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 625,
+      "chars": 51
+    },
+    {
+      "bbox": [
+        107,
+        601,
+        662,
+        634
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 561,
+      "chars": 96
+    },
+    {
+      "bbox": [
+        89,
+        637,
+        308,
+        657
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 625,
+      "chars": 55
+    },
+    {
+      "bbox": [
+        117,
+        656,
+        659,
+        708
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1360,
+      "chars": 236
+    },
+    {
+      "bbox": [
+        168,
+        718,
+        611,
+        795
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 2593,
+      "chars": 426
+    },
+    {
+      "bbox": [
+        620,
+        770,
+        658,
+        788
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 296,
+      "chars": 5
+    },
+    {
+      "bbox": [
+        119,
+        806,
+        660,
+        842
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 953,
+      "chars": 146
+    },
+    {
+      "bbox": [
+        72,
+        850,
+        657,
+        886
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 671,
+      "chars": 130
+    },
+    {
+      "bbox": [
+        271,
+        896,
+        462,
+        917
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 735,
+      "chars": 67
+    },
+    {
+      "bbox": [
+        619,
+        900,
+        658,
+        918
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 5
+    },
+    {
+      "bbox": [
+        680,
+        213,
+        703,
+        230
+      ],
+      "label": "figure_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 233,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        680,
+        343,
+        703,
+        359
+      ],
+      "label": "figure_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 235,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        676,
+        458,
+        953,
+        529
+      ],
+      "label": "figure_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1531,
+      "chars": 233
+    },
+    {
+      "bbox": [
+        675,
+        662,
+        952,
+        706
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 593,
+      "chars": 104
+    },
+    {
+      "bbox": [
+        699,
+        710,
+        929,
+        744
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1328,
+      "chars": 201
+    },
+    {
+      "bbox": [
+        676,
+        812,
+        952,
+        855
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 436,
+      "chars": 91
+    },
+    {
+      "bbox": [
+        682,
+        860,
+        909,
+        888
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1047,
+      "chars": 120
+    },
+    {
+      "bbox": [
+        916,
+        868,
+        949,
+        882
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 312,
+      "chars": 5
+    },
+    {
+      "bbox": [
+        677,
+        892,
+        951,
+        920
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 328,
+      "chars": 47
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3769,
+    "completion_tokens": 1426,
+    "total_tokens": 5195
+  },
+  "layout_ms": 3687,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "d7285cde8eb247982930166aed42dedb8b92151c8140fe18bcf67f35276164c2",
+  "schema": 1,
+  "cache_key": "b3b0ce15f1de742cb88cbd67fe1dc826b45612717c21d1c4cbfeff320a7ce8c2",
+  "pdf_page": 92,
+  "source": "D:\\Work\\Problem-Solving-Book\\Quantum Field Theory for the Gifted Amateur做题本\\Quantum Field Theory for the Gifted Amateur (Tom Lancaster, Stephen J. Blundell) (Z-Library).pdf",
+  "render_seconds": 0.047,
+  "ocr_seconds": 29.235
+}

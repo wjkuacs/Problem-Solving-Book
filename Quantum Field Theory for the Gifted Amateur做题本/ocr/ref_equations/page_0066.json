@@ -1,0 +1,285 @@
+{
+  "mode": "region",
+  "regions": 20,
+  "markdown": "Hubbard model is surprisingly complicated to solve and exact results are only available in certain scenarios. The Hubbard model is based on a tight-binding Hamiltonian (to model the kinetic energy) plus a two-body potential energy term (to model electron-electron interactions):\n\n$$\n\\hat {H} = \\sum_ {i j} (- t _ {i j}) \\hat {c} _ {i} ^ {\\dagger} \\hat {c} _ {j} + \\frac {1}{2} \\sum_ {i j k l} \\hat {c} _ {i} ^ {\\dagger} \\hat {c} _ {j} ^ {\\dagger} V _ {i j k l} \\hat {c} _ {k} \\hat {c} _ {l}. \\tag{4.64}\n$$\n\nRecognizing that electrons carry a spin \\(\\sigma\\) which can point up (\\(|\\uparrow\\rangle\\)) or down (\\(|\\downarrow\\rangle\\)) this becomes\n\n$$\n\\hat {H} = \\sum_ {i j \\sigma} (- t _ {i j}) \\hat {c} _ {i \\sigma} ^ {\\dagger} \\hat {c} _ {j \\sigma} + \\frac {1}{2} \\sum_ {i j k l \\sigma \\sigma^ {\\prime}} \\hat {c} _ {i \\sigma} ^ {\\dagger} \\hat {c} _ {j \\sigma^ {\\prime}} ^ {\\dagger} V _ {i j k l} \\hat {c} _ {k \\sigma^ {\\prime}} \\hat {c} _ {l \\sigma}. \\tag{4.65}\n$$\n\nWe assume in this model that no spin-flip processes can occur; thus spins never flip from up-to-down or vice versa on hop. However, the interaction between electrons is based upon the Coulomb interaction between their charges and so electrons with opposite spin will interact with each other just as much as electrons with the same spin. Now for Hubbard's model: the Coulomb interaction is assumed to be significant only between two electrons that are on the same site. These electrons interact via a constant potential energy \\( U = V_{iii} \\). However, the hop exclusion principle ensures that two spins hop into the same site they must have different spins, and this where spin does make a difference. The Hamiltonian for the Hubbard model is then\n\n$$\n\\hat {H} = \\sum_ {i j \\sigma} (- t _ {i j}) \\hat {c} _ {i \\sigma} ^ {\\dagger} \\hat {c} _ {j \\sigma} + U \\sum_ {i} \\hat {n} _ {i \\uparrow} \\hat {n} _ {i \\downarrow}, \\tag{4.66}\n$$\n\nwhich looks simple, but coreligent states tend to be dense and highly correlated. It is often only necessary to consider hopping elements for nearest neighbour\n\n## Example 4.11\n\nConsider the Hubbard model with nearest-neighbour hopping only, and to make things as simple as possible, consider a lattice of only two sites. If, in addition, we only have one, spin-up electron, then that single electron can either be on the first site (a configuration we will denote as \\( |\\uparrow ,0\\rangle \\), meaning 'spin-up electron on site 1, nothing on site \\( 2^{\\prime} \\)) or on the second site (a configuration we will denote as \\( |0,\\uparrow \\rangle \\)). Hence a general state can be written as the superposition \\( |\\psi \\rangle = a|\\uparrow ,0\\rangle +b|0,\\uparrow \\rangle \\), where \\( a \\) and \\( b \\) are complex numbers. In this case, there's no possibility of potential terms (because there is only one electron) and in this basis the Hubbard Hamiltonian can be written\n\n$$\n\\hat {H} = \\left( \\begin{array}{c c} 0 & - t \\\\ - t & 0 \\end{array} \\right). \\tag{4.67}\n$$\n\nSolving gives us a ground state \\( |\\psi \\rangle = \\frac{1}{\\sqrt{2}} (|\\uparrow,0\\rangle + |0,\\uparrow\\rangle) \\) with energy \\( E = -t \\) and an excited state \\( |\\psi \\rangle = \\frac{1}{\\sqrt{6}} (|\\uparrow,0\\rangle - |0,\\uparrow\\rangle) \\) with energy \\( E = t \\).\n\nNow we'll have two electrons in the system. If they have the same spin in the answer), simple and \\( E = \\text{to try it). \\) If there's one down, there will be a general state as \\( |\\psi\\rangle = a|\\uparrow, 0\\rangle + b|\\uparrow, \\downarrow\\rangle + c|\\uparrow, \\downarrow\\rangle + d|\\uparrow, \\downarrow\\rangle \\) and in this basis the Hubbard Hamiltonian is\n\n$$\n\\hat {H} = \\left( \\begin{array}{c c c c} U & - t & - t & 0 \\\\ - t & 0 & 0 & - t \\\\ - t & 0 & 0 & - t \\\\ 0 & - t & - t & U \\end{array} \\right). \\tag{4.68}\n$$",
+  "region_results": [
+    {
+      "bbox": [
+        729,
+        63,
+        921,
+        78
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 531,
+      "chars": 22
+    },
+    {
+      "bbox": [
+        930,
+        65,
+        951,
+        77
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 233,
+      "chars": 2
+    },
+    {
+      "bbox": [
+        73,
+        105,
+        662,
+        174
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 812,
+      "chars": 278
+    },
+    {
+      "bbox": [
+        202,
+        179,
+        532,
+        218
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1641,
+      "chars": 212
+    },
+    {
+      "bbox": [
+        610,
+        185,
+        658,
+        202
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 264,
+      "chars": 6
+    },
+    {
+      "bbox": [
+        73,
+        225,
+        660,
+        258
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 656,
+      "chars": 138
+    },
+    {
+      "bbox": [
+        137,
+        264,
+        551,
+        303
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1953,
+      "chars": 305
+    },
+    {
+      "bbox": [
+        610,
+        270,
+        658,
+        288
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 6
+    },
+    {
+      "bbox": [
+        72,
+        308,
+        663,
+        498
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 2061,
+      "chars": 750
+    },
+    {
+      "bbox": [
+        218,
+        501,
+        515,
+        536
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1235,
+      "chars": 168
+    },
+    {
+      "bbox": [
+        610,
+        504,
+        658,
+        522
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 6
+    },
+    {
+      "bbox": [
+        73,
+        542,
+        661,
+        593
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 531,
+      "chars": 159
+    },
+    {
+      "bbox": [
+        75,
+        632,
+        187,
+        646
+      ],
+      "label": "paragraph_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 250,
+      "chars": 12
+    },
+    {
+      "bbox": [
+        73,
+        650,
+        660,
+        772
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 2625,
+      "chars": 793
+    },
+    {
+      "bbox": [
+        295,
+        769,
+        439,
+        795
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 672,
+      "chars": 80
+    },
+    {
+      "bbox": [
+        618,
+        775,
+        658,
+        789
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 296,
+      "chars": 6
+    },
+    {
+      "bbox": [
+        74,
+        797,
+        660,
+        829
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1437,
+      "chars": 268
+    },
+    {
+      "bbox": [
+        74,
+        830,
+        660,
+        883
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1500,
+      "chars": 362
+    },
+    {
+      "bbox": [
+        255,
+        880,
+        478,
+        936
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1078,
+      "chars": 146
+    },
+    {
+      "bbox": [
+        617,
+        901,
+        658,
+        914
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 6
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2119,
+    "completion_tokens": 1184,
+    "total_tokens": 3303
+  },
+  "layout_ms": 3078,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "d7285cde8eb247982930166aed42dedb8b92151c8140fe18bcf67f35276164c2",
+  "schema": 1,
+  "cache_key": "b3b0ce15f1de742cb88cbd67fe1dc826b45612717c21d1c4cbfeff320a7ce8c2",
+  "pdf_page": 66,
+  "source": "D:\\Work\\Problem-Solving-Book\\Quantum Field Theory for the Gifted Amateur做题本\\Quantum Field Theory for the Gifted Amateur (Tom Lancaster, Stephen J. Blundell) (Z-Library).pdf",
+  "render_seconds": 0.046,
+  "ocr_seconds": 21.812
+}

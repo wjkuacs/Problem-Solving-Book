@@ -1,0 +1,402 @@
+{
+  "mode": "region",
+  "regions": 29,
+  "markdown": "Crossing symmetries are clearly a very useful feature of the formalism because calculating  \\( |M|^{2} \\)  for one process immediately gives us access to  \\( |M|^{2} \\)  for all processes related by crossings. As we have only briefly touched on this topic here, we recommend you consult one of the standard texts before deploying crossings in anger. Peskin and Schroeder and Halzen and Martin both contain several examples.\n\n## Chapter summary\n\n- This chapter has illustrated the simple scattering examples from QED: (1) B) Cherford scattering; (2) tomMt formula; (3) Comp totering.\n\n- Crossing symmetry makes a Feynman amplitude for one process describe another process.\n\n## Exercises\n\n(40.1) Verify that the transferred momentum in the Rutherford calculation is given by \\( \\pmb{q}^2 = 4\\pmb{p}^2 \\sin^2 \\frac{\\theta}{2} \\).\n\n(40.2) Verify the Trace Tricks used in this chapter.\n\n(40.3) (a) Calculate \\(\\mathrm{Tr}(\\gamma^0 p / \\gamma^0 p')\\) using explicit forms of the matrices.\n\n(b) Repeat the calculation using Trace Trick 3.\n\n(40.4) Consider the \\(e^{-}e^{+}\\rightarrow \\mu^{-}\\mu^{+}\\) problem from the previous chapter. Using the tricks considered in this chapter show that\n\n$$\n\\begin{array}{rcl}\\displaystyle \\frac{1}{4}\\sum_{\\text{spins}}|\\mathcal{M}|^{2} & = & \\frac{e^{4}}{4q^{4}}\\mathrm{Tr}\\left[(p / - m_{e})\\gamma^{\\mu}(p/+m_{e})\\gamma^{\\nu}\\right]\\\\ & & \\times \\mathrm{Tr}\\left[(k/+m_{\\mu})\\gamma_{\\mu}(k/-m_{\\mu})\\gamma_{\\nu}\\right](40)\\end{array} \\tag{40.18}\n$$\n\n(b) Taking all particles to be highly relativistic, show that\n\n$$\n\\frac {1}{4} \\sum_ {\\mathrm{spins}} | \\mathcal {M} | ^ {2} = \\frac {8 e ^ {4}}{q ^ {4}} \\left[ (p \\cdot k) (p ^ {\\prime} \\cdot k ^ {\\prime}) + (p \\cdot k ^ {\\prime}) (p ^ {\\prime} \\cdot k) \\right] \\tag{40.19}\n$$\n\n(c) Finally, use the kinematics discussed in Chapter 39 to show \\(\\frac{1}{4}\\sum_{\\mathrm{spins}}|\\mathcal{M}|^2 = e^4 (1 + \\cos^2\\theta)\\). See Peskin and Schroeder, Chapter 5 for help.\n\n(40.5) Show that eqn 40.19, which describes the process \\( e^{-}e^{+}\\rightarrow \\mu^{-}\\mu^{+} \\), may be written in terms of Mandelstam variables as\n\n$$\n\\frac {1}{4} \\sum_ {\\text {spins}} | \\mathcal {M} | ^ {2} = \\frac {8 e ^ {4}}{s ^ {2}} \\left[ \\left(\\frac {t}{2}\\right) ^ {2} + \\left(\\frac {u}{2}\\right) ^ {2} \\right]. \\tag{40.20}\n$$\n\nUse a crossing to determine the analogous equation for the process \\(e^{-}\\mu^{-} \\to e^{-}\\mu^{-}\\).\n\nMøller scattering is the process that \\(\\rightarrow e^{-}e^{-}\\) (a) Two diagrams is attributed to the Feynman amplitude of the process. Identify these and show\n\n$$\n\\begin{array}{r c l} \\mathcal {M} & = & - \\frac {e ^ {2}}{t} \\bar {u} (k) \\gamma^ {\\mu} u (p) \\bar {u} (k ^ {\\prime}) \\gamma_ {\\mu} u (p ^ {\\prime}) \\\\ & & + \\frac {e ^ {2}}{u} \\bar {u} (k ^ {\\prime}) \\gamma^ {\\mu} u (p) \\bar {u} (k) \\gamma_ {\\mu} u (p ^ {\\prime}) \\end{array} \\tag{40.21}\n$$\n\n(b) Show further that, in the ultra-relativistic limit,\n\n$$\n\\begin{array} { r c l } \\frac { 1 } { 4 } \\sum _ { \\text {spins} } | \\mathcal { M } | ^ { 2 } & = & \\frac { e ^ { 4 } } { 4 } \\left\\{ \\frac { 1 } { t ^ { 2 } } \\mathrm{Tr} \\left[ k \\! \\! \\! / \\gamma ^ { \\mu } \\! \\! \\! / p \\! \\! \\! / \\gamma ^ { \\nu } \\right] \\mathrm{Tr} \\left[ k \\! \\! \\! / \\gamma _ { \\mu } \\! \\! \\! / p \\! \\! \\! / \\gamma _ { \\nu } \\right] \\right. \\\\ & & + \\frac { 1 } { u ^ { 2 } } \\mathrm{Tr} \\left[ k \\! \\! \\! / \\gamma ^ { \\mu } \\! \\! \\! / p \\! \\! \\! / \\gamma ^ { \\nu } \\right] \\mathrm{Tr} \\left[ k \\! \\! \\! / \\gamma _ { \\mu } \\! \\! \\! / p \\! \\! \\! / \\gamma _ { \\nu } \\right] \\\\ & & - \\frac { 1 } { t u } \\mathrm{Tr} \\left[ k \\! \\! \\! / \\gamma ^ { \\mu } \\! \\! \\! / p \\! \\! \\! / \\gamma ^ { \\nu } k \\! \\! \\! / \\gamma _ { \\mu } \\! \\! \\! / p \\! \\! \\! / \\gamma _ { \\nu } \\right] \\\\ & & - \\frac { 1 } { t u } \\mathrm{Tr} \\left[ k \\! \\! \\! / \\gamma ^ { \\mu } \\! \\! \\! / p \\! \\! \\! / \\gamma ^ { \\nu } k \\! \\! \\! / \\gamma _ { \\mu } \\! \\! \\! / p \\! \\! \\! / \\gamma _ { \\nu } \\right] \\Bigg \\} . \\end{array}\n$$\n\n(c) Use a crossing symmetry to turn the previous equation into one describing the process \\( e^{-}e^{+}\\rightarrow e^{-}e^{+} \\), which is known as Bhabha scattering.",
+  "region_results": [
+    {
+      "bbox": [
+        839,
+        64,
+        913,
+        77
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 421,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        922,
+        64,
+        951,
+        77
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 250,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        71,
+        103,
+        662,
+        207
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1406,
+      "chars": 423
+    },
+    {
+      "bbox": [
+        75,
+        232,
+        320,
+        255
+      ],
+      "label": "paragraph_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 218,
+      "chars": 15
+    },
+    {
+      "bbox": [
+        93,
+        281,
+        653,
+        332
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 687,
+      "chars": 137
+    },
+    {
+      "bbox": [
+        92,
+        337,
+        654,
+        372
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 422,
+      "chars": 87
+    },
+    {
+      "bbox": [
+        74,
+        463,
+        202,
+        484
+      ],
+      "label": "paragraph_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 233,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        66,
+        500,
+        505,
+        534
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 828,
+      "chars": 139
+    },
+    {
+      "bbox": [
+        66,
+        536,
+        457,
+        553
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 375,
+      "chars": 52
+    },
+    {
+      "bbox": [
+        66,
+        556,
+        507,
+        589
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 639,
+      "chars": 100
+    },
+    {
+      "bbox": [
+        108,
+        589,
+        483,
+        605
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 343,
+      "chars": 47
+    },
+    {
+      "bbox": [
+        513,
+        539,
+        557,
+        554
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 266,
+      "chars": 6
+    },
+    {
+      "bbox": [
+        64,
+        608,
+        508,
+        655
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 717,
+      "chars": 149
+    },
+    {
+      "bbox": [
+        118,
+        660,
+        519,
+        729
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1813,
+      "chars": 282
+    },
+    {
+      "bbox": [
+        500,
+        708,
+        551,
+        726
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 311,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        118,
+        734,
+        507,
+        764
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 375,
+      "chars": 61
+    },
+    {
+      "bbox": [
+        118,
+        766,
+        507,
+        810
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1297,
+      "chars": 200
+    },
+    {
+      "bbox": [
+        451,
+        806,
+        504,
+        822
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        117,
+        822,
+        505,
+        868
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1046,
+      "chars": 187
+    },
+    {
+      "bbox": [
+        65,
+        873,
+        506,
+        918
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 828,
+      "chars": 150
+    },
+    {
+      "bbox": [
+        139,
+        922,
+        432,
+        967
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1235,
+      "chars": 172
+    },
+    {
+      "bbox": [
+        451,
+        934,
+        505,
+        950
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        563,
+        501,
+        951,
+        533
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 546,
+      "chars": 101
+    },
+    {
+      "bbox": [
+        561,
+        539,
+        952,
+        601
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 672,
+      "chars": 160
+    },
+    {
+      "bbox": [
+        610,
+        614,
+        902,
+        681
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1858,
+      "chars": 280
+    },
+    {
+      "bbox": [
+        902,
+        657,
+        949,
+        673
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        564,
+        693,
+        951,
+        710
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 343,
+      "chars": 55
+    },
+    {
+      "bbox": [
+        565,
+        725,
+        958,
+        864
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 6327,
+      "chars": 1017
+    },
+    {
+      "bbox": [
+        561,
+        881,
+        951,
+        929
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 750,
+      "chars": 166
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2834,
+    "completion_tokens": 1579,
+    "total_tokens": 4413
+  },
+  "layout_ms": 3203,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "d7285cde8eb247982930166aed42dedb8b92151c8140fe18bcf67f35276164c2",
+  "schema": 1,
+  "cache_key": "b3b0ce15f1de742cb88cbd67fe1dc826b45612717c21d1c4cbfeff320a7ce8c2",
+  "pdf_page": 378,
+  "source": "D:\\Work\\Problem-Solving-Book\\Quantum Field Theory for the Gifted Amateur做题本\\Quantum Field Theory for the Gifted Amateur (Tom Lancaster, Stephen J. Blundell) (Z-Library).pdf",
+  "render_seconds": 0.062,
+  "ocr_seconds": 28.375
+}

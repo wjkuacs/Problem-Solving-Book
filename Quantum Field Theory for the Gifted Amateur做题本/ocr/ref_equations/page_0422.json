@@ -1,0 +1,454 @@
+{
+  "mode": "region",
+  "regions": 33,
+  "markdown": "Written in terms of our single-fermion operators we have a simplified expression for the coherent state given by\n\n$$\n| \\Psi_ {\\mathrm{BCS}} \\rangle = \\prod_ {p} (u _ {p} + v _ {p} \\hat {c} _ {p \\uparrow} ^ {\\dagger} \\hat {c} _ {- p \\downarrow} ^ {\\dagger}) | 0 \\rangle . \\tag{44.11}\n$$\n\nThe number operator \\(\\hat{N}\\) is given by\n\n$$\n\\hat {N} = \\sum_ {\\boldsymbol {p} \\sigma} \\hat {c} _ {\\boldsymbol {p} \\sigma} ^ {\\dagger} \\hat {c} _ {\\boldsymbol {p} \\sigma} \\stackrel {{=}} {{=}} \\sum_ {\\boldsymbol {p}} \\left(\\hat {N} _ {\\boldsymbol {p} \\uparrow} + \\hat {N} _ {\\boldsymbol {p} \\downarrow}\\right). \\tag{44.12}\n$$\n\nThus the total number of electrons in the superconducting state is found by summing over spin-up and spin-down occupancies and so\n\n$$\n\\langle \\Psi_ {\\mathrm{BCS}} | \\hat {N} | \\Psi_ {\\mathrm{BCS}} \\rangle = \\sum_ {p} \\left(\\langle \\hat {N} _ {p \\uparrow} \\rangle + \\langle \\hat {N} _ {p \\downarrow} \\rangle\\right) = 2 \\sum_ {p} | v _ {p} | ^ {2}. \\tag{44.13}\n$$\n\nWe now have enough ammunition to attack the variational problem of finding the ground state energy.\n\n## 44.3 Ground state energy\n\nWe will now use the BCS ground state as a variational wave function for the modescribing the mean energy describing the product. By minimizing the property with respect to the parameter \\( v \\), we will determine the properties of the ground state of the superconductor. The expectation value of energy is\n\n$$\nE = \\langle \\Psi_ {\\mathrm{BCS}} | \\hat {H} | \\Psi_ {\\mathrm{BCS}} \\rangle , \\tag{44.14}\n$$\n\nwhich, upon substitution, \\( ^{9} \\)  gives us\n\n$$\nE = \\sum_ {p} 2 \\varepsilon_ {p} | v _ {p} | ^ {2} - \\kappa^ {2} \\sum_ {p k} v _ {p} ^ {*} v _ {k} u _ {k} ^ {*} u _ {p}. \\tag{44.15}\n$$\n\nWe will minimize this subject to two constraints. The first fixes the total particle number via\n\n$$\nN = 2 \\sum_{p} |v_{p}|^{2}, \\tag{44.16}\n$$\n\nwhich we impose as a coalsoaint use a Lagrange mntroder $^{10}$ $\\mu$ grange also introduce a Lagrange mthe conr $E_{p}$ t nfor the conalst that $|u_{p}|^{2}+|v_{p}|^{2}=1.$\n\n## Example 44.3\n\nUsing the method of Lagrange multipliers, we write a function \\( f \\) using\n\n$$\nf = E - \\mu N + \\sum_ {p} E _ {p} (| u _ {p} | ^ {2} + | v _ {p} | ^ {2} - 1), \\tag{44.17}\n$$\n\n\\(^{9}\\)The first term is easy since it is the kinetic energy term in the BCS Hamiltonian (eqn 44.2). It can be written\n\n$$\n\\sum_ {p \\sigma} \\varepsilon_ {p} \\hat {N} _ {p \\sigma},\n$$\n\nand so we can use eqn 44.13 to reduce it to\n\n$$\n\\sum_{p} 2\\varepsilon_{p}|v_{p}|^{2}.\n$$\n\nThe second term is evaluated in the exercises.\n\n\\(^{10}\\)As will be obvious to those with expertise in statistical mechanics, the Lagrange multiplier \\(\\mu\\) is the chemical potential. The Lagrange multiplier \\(E_{p}\\) will turn out to give the quasiparticle energy.",
+  "region_results": [
+    {
+      "bbox": [
+        705,
+        63,
+        914,
+        78
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 516,
+      "chars": 27
+    },
+    {
+      "bbox": [
+        922,
+        64,
+        951,
+        77
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 217,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        72,
+        104,
+        661,
+        139
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 500,
+      "chars": 112
+    },
+    {
+      "bbox": [
+        227,
+        150,
+        505,
+        188
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1094,
+      "chars": 157
+    },
+    {
+      "bbox": [
+        600,
+        154,
+        658,
+        172
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 280,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        74,
+        202,
+        373,
+        220
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 375,
+      "chars": 43
+    },
+    {
+      "bbox": [
+        214,
+        230,
+        519,
+        270
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1547,
+      "chars": 269
+    },
+    {
+      "bbox": [
+        600,
+        237,
+        658,
+        255
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        72,
+        282,
+        661,
+        317
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 562,
+      "chars": 129
+    },
+    {
+      "bbox": [
+        119,
+        328,
+        559,
+        367
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1375,
+      "chars": 216
+    },
+    {
+      "bbox": [
+        601,
+        333,
+        658,
+        351
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        73,
+        377,
+        663,
+        413
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 421,
+      "chars": 99
+    },
+    {
+      "bbox": [
+        73,
+        440,
+        437,
+        461
+      ],
+      "label": "paragraph_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 312,
+      "chars": 27
+    },
+    {
+      "bbox": [
+        72,
+        475,
+        662,
+        562
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 922,
+      "chars": 305
+    },
+    {
+      "bbox": [
+        277,
+        574,
+        458,
+        594
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 640,
+      "chars": 80
+    },
+    {
+      "bbox": [
+        600,
+        576,
+        657,
+        594
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 312,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        73,
+        607,
+        368,
+        625
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 391,
+      "chars": 46
+    },
+    {
+      "bbox": [
+        217,
+        636,
+        517,
+        675
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1093,
+      "chars": 125
+    },
+    {
+      "bbox": [
+        600,
+        640,
+        658,
+        658
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        72,
+        687,
+        661,
+        721
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 421,
+      "chars": 95
+    },
+    {
+      "bbox": [
+        301,
+        718,
+        434,
+        755
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 453,
+      "chars": 31
+    },
+    {
+      "bbox": [
+        600,
+        723,
+        657,
+        740
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 296,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        72,
+        763,
+        661,
+        816
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1047,
+      "chars": 173
+    },
+    {
+      "bbox": [
+        75,
+        868,
+        190,
+        881
+      ],
+      "label": "paragraph_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 12
+    },
+    {
+      "bbox": [
+        75,
+        885,
+        570,
+        901
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 421,
+      "chars": 75
+    },
+    {
+      "bbox": [
+        222,
+        906,
+        513,
+        935
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 812,
+      "chars": 82
+    },
+    {
+      "bbox": [
+        609,
+        908,
+        658,
+        924
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        676,
+        565,
+        951,
+        609
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 671,
+      "chars": 119
+    },
+    {
+      "bbox": [
+        772,
+        615,
+        856,
+        645
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 578,
+      "chars": 60
+    },
+    {
+      "bbox": [
+        676,
+        650,
+        951,
+        677
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 405,
+      "chars": 43
+    },
+    {
+      "bbox": [
+        767,
+        675,
+        861,
+        705
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 485,
+      "chars": 41
+    },
+    {
+      "bbox": [
+        676,
+        706,
+        951,
+        734
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 312,
+      "chars": 46
+    },
+    {
+      "bbox": [
+        675,
+        763,
+        952,
+        849
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 891,
+      "chars": 218
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3382,
+    "completion_tokens": 995,
+    "total_tokens": 4377
+  },
+  "layout_ms": 3141,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "d7285cde8eb247982930166aed42dedb8b92151c8140fe18bcf67f35276164c2",
+  "schema": 1,
+  "cache_key": "b3b0ce15f1de742cb88cbd67fe1dc826b45612717c21d1c4cbfeff320a7ce8c2",
+  "pdf_page": 422,
+  "source": "D:\\Work\\Problem-Solving-Book\\Quantum Field Theory for the Gifted Amateur做题本\\Quantum Field Theory for the Gifted Amateur (Tom Lancaster, Stephen J. Blundell) (Z-Library).pdf",
+  "render_seconds": 0.047,
+  "ocr_seconds": 22.031
+}

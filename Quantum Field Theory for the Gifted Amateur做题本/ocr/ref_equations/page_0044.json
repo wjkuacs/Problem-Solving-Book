@@ -1,0 +1,558 @@
+{
+  "mode": "region",
+  "regions": 41,
+  "markdown": "## 2.4 Phonons\n\nConsider a linear chain of $N$ atoms (see Fig. 2), each of mass $m$ and connected by pairs of unstrained length $a$ and which have spring placed $K$. The masses are normally positioned $R_j = a$ and be displaced slightly by an amount $x_j$. The momentum of the $j$ th mass is the Hamiltonian for this system is\n\n$$\n\\hat {H} = \\sum_ {j} \\frac {\\hat {p} _ {j} ^ {2}}{2 m} + \\frac {1}{2} K (\\hat {x} _ {j + 1} - \\hat {x} _ {j}) ^ {2}. \\tag{2.45}\n$$\n\nIn contrast to the model in the previous section, we are now dealing with a coupled problem. Each mass is strongly coupled to its neighbour by the springs and there is no way in which we can consider them as independent. However, we will show that the excitations in this system behave exactly as a set of totally independent oscillators. This works because we can Fourier transform the problem so that even though the masses are coupled in real space, the excitations are uncoupled in reciprocal space. How this is done is covered in the following example.\n\n## Example 2.5\n\nWe begin by Fourier transforming both \\( x_{j} \\) and \\( p_j \\), by writing\n\n$$\nx _ {j} = \\frac {1}{\\sqrt {N}} \\sum_ {k} \\tilde {x} _ {k} \\mathrm{e} ^ {\\mathrm{i} k j a}, \\tag{2.46}\n$$\n\n$$\np_j = \\frac{1}{\\sqrt{N}} \\sum_k \\tilde{p}_k e^{i k j a}, \\tag{2.47}\n$$\n\nand equivalently of course\n\n$$\n\\tilde {x} _ {k} = - \\frac {1}{\\sqrt {N}} \\sum_ {j} x _ {j} \\mathrm{e} ^ {- \\mathrm{i} k j a}, \\tag{2.48}\n$$\n\n$$\n\\tilde{p}_k = \\frac{1}{\\sqrt{N}} \\sum_j p_j e^{-ikja}. \\tag{2.49}\n$$\n\nWe impose periodic boundary conditions\\(^2\\) forcing \\(\\mathrm{e}^{\\mathrm{i}kja} = \\mathrm{e}^{\\mathrm{i}k(j+N)a}\\) The wave vector \\(k\\) therefore takes the values \\(2\\pi m/Na\\), where \\(m\\) is an integer in the range \\(-N/2 < m \\leq N/2\\). Note that\n\n$$\n\\sum_{j} \\mathrm{e}^{\\mathrm{i} k j a} = N \\delta_{k, 0}. \\tag{2.50}\n$$\n\nThe commutation relations are\n\n$$\n\\left[ x _ {j}, p _ {j ^ {\\prime}} \\right] = \\mathrm{i} \\hbar \\delta_ {j j ^ {\\prime}}, \\tag{2.54}\n$$\n\n$$\n\\begin{array}{r c l} {[ \\tilde {x} _ {k}, \\tilde {p} _ {k ^ {\\prime}} ]} & = & {\\frac {1}{N} \\sum_ {j} \\sum_ {j ^ {\\prime}} \\mathrm{e} ^ {- \\mathrm{i} k j a} \\mathrm{e} ^ {- \\mathrm{i} k ^ {\\prime} j ^ {\\prime} a} [ x _ {j}, p _ {j ^ {\\prime}} ]} \\\\ & = & {\\frac {\\mathrm{i} \\hbar}{N} \\sum_ {j} \\mathrm{e} ^ {- \\mathrm{i} (k + k ^ {\\prime}) j a}} \\\\ & = & {\\mathrm{i} \\hbar \\delta_ {k, - k ^ {\\prime}}.} \\end{array} \\tag{2.55}\n$$\n\nWe can now work out terms in the Hamiltonian, so that\n\n$$\n\\begin{array} { r c l } { { \\sum _ { j } p _ { j } ^ { 2 } } } & { { = } } & { { \\displaystyle \\sum _ { j } \\left( \\frac { 1 } { \\sqrt { N } } \\sum _ { k } \\tilde { p } _ { k } \\mathrm { e } ^ { \\mathrm { i } k j a } \\right) \\left( \\frac { 1 } { \\sqrt { N } } \\sum _ { k ^ { \\prime } } \\tilde { p } _ { k ^ { \\prime } } \\mathrm { e } ^ { \\mathrm { i } k ^ { \\prime } j a } \\right) } } \\\\ { { } } & { { = } } & { { \\displaystyle \\frac { 1 } { N } \\sum _ { j } \\sum _ { k } \\sum _ { k ^ { \\prime } } \\tilde { p } _ { k } \\tilde { p } _ { k ^ { \\prime } } \\mathrm { e } ^ { \\mathrm { i } ( k + k ^ { \\prime } ) j a } . } } \\end{array} \\tag{2.56}\n$$\n\nFig. 2.5 A linear chain of atoms.\n\nFor the time being, we will drop the \"hats\" on \\(\\hat{p}_j\\) to save clutter. Using the algebraic note that there is another way of solving this problem, and involves writing operations and \\(p_j\\) in terms of \\(\\hat{c}\\) and an additional operators of partition modes. It is arguably a more elegant route to easily and will generalize more easily to additional cases, but it is a little more abstract we will save it for later in the book.\n\n\\(^{2}\\)Periodic boundary conditions are described in detail in the next chapter.\n\nThe second quantization trick to evaluate sums of the form\n\n$$\n\\frac {1}{N} \\sum_ {j} \\sum_ {k q} \\tilde {p} _ {k} \\tilde {p} _ {q} \\mathrm{e} ^ {\\mathrm{i} (k + q) j a}: \\tag{2.51}\n$$\n\nStep 1: Perform the spatial sum, making use of the identity \\(\\sum_{j} e^{i(k - k')ja} = N\\delta_{kk'}\\). This gives\n\n$$\n\\sum_ {p q} \\tilde {p} _ {k} \\tilde {p} _ {q} \\delta_ {k, - q}. \\tag{2.52}\n$$\n\nStep 2: Use the Krumcker dTo do one of the moment sums. This has the effect of setting \\( q = -k \\), leaving us with a sum over a single index:\n\n$$\n\\sum_ {k} \\tilde {p} _ {k} \\tilde {p} _ {- k}. \\tag{2.53}\n$$",
+  "region_results": [
+    {
+      "bbox": [
+        810,
+        63,
+        920,
+        78
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 422,
+      "chars": 12
+    },
+    {
+      "bbox": [
+        930,
+        65,
+        951,
+        77
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 233,
+      "chars": 2
+    },
+    {
+      "bbox": [
+        74,
+        105,
+        263,
+        126
+      ],
+      "label": "paragraph_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 296,
+      "chars": 14
+    },
+    {
+      "bbox": [
+        72,
+        140,
+        662,
+        226
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1203,
+      "chars": 310
+    },
+    {
+      "bbox": [
+        233,
+        232,
+        501,
+        275
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1078,
+      "chars": 120
+    },
+    {
+      "bbox": [
+        610,
+        244,
+        658,
+        260
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 264,
+      "chars": 6
+    },
+    {
+      "bbox": [
+        72,
+        283,
+        662,
+        420
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1562,
+      "chars": 557
+    },
+    {
+      "bbox": [
+        75,
+        460,
+        180,
+        473
+      ],
+      "label": "paragraph_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 250,
+      "chars": 11
+    },
+    {
+      "bbox": [
+        75,
+        477,
+        507,
+        492
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 453,
+      "chars": 75
+    },
+    {
+      "bbox": [
+        618,
+        500,
+        657,
+        513
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 6
+    },
+    {
+      "bbox": [
+        271,
+        495,
+        460,
+        525
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 781,
+      "chars": 94
+    },
+    {
+      "bbox": [
+        271,
+        528,
+        458,
+        560
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 608,
+      "chars": 60
+    },
+    {
+      "bbox": [
+        618,
+        535,
+        658,
+        549
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 282,
+      "chars": 6
+    },
+    {
+      "bbox": [
+        73,
+        562,
+        262,
+        576
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 250,
+      "chars": 26
+    },
+    {
+      "bbox": [
+        267,
+        577,
+        464,
+        608
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 827,
+      "chars": 98
+    },
+    {
+      "bbox": [
+        618,
+        584,
+        657,
+        597
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 6
+    },
+    {
+      "bbox": [
+        266,
+        612,
+        463,
+        646
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 578,
+      "chars": 58
+    },
+    {
+      "bbox": [
+        618,
+        620,
+        657,
+        634
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 265,
+      "chars": 6
+    },
+    {
+      "bbox": [
+        73,
+        650,
+        660,
+        693
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1281,
+      "chars": 252
+    },
+    {
+      "bbox": [
+        301,
+        690,
+        433,
+        720
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 578,
+      "chars": 61
+    },
+    {
+      "bbox": [
+        618,
+        693,
+        657,
+        707
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 265,
+      "chars": 6
+    },
+    {
+      "bbox": [
+        80,
+        720,
+        302,
+        734
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 29
+    },
+    {
+      "bbox": [
+        197,
+        736,
+        350,
+        754
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 687,
+      "chars": 91
+    },
+    {
+      "bbox": [
+        618,
+        737,
+        657,
+        751
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 266,
+      "chars": 6
+    },
+    {
+      "bbox": [
+        197,
+        754,
+        537,
+        840
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 2515,
+      "chars": 419
+    },
+    {
+      "bbox": [
+        617,
+        827,
+        658,
+        842
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 6
+    },
+    {
+      "bbox": [
+        75,
+        846,
+        471,
+        860
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 358,
+      "chars": 53
+    },
+    {
+      "bbox": [
+        164,
+        861,
+        567,
+        934
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 3594,
+      "chars": 635
+    },
+    {
+      "bbox": [
+        617,
+        908,
+        658,
+        922
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 280,
+      "chars": 6
+    },
+    {
+      "bbox": [
+        678,
+        263,
+        915,
+        278
+      ],
+      "label": "figure_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 360,
+      "chars": 33
+    },
+    {
+      "bbox": [
+        676,
+        448,
+        953,
+        612
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1437,
+      "chars": 440
+    },
+    {
+      "bbox": [
+        676,
+        628,
+        951,
+        658
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 437,
+      "chars": 81
+    },
+    {
+      "bbox": [
+        685,
+        677,
+        930,
+        705
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 312,
+      "chars": 58
+    },
+    {
+      "bbox": [
+        712,
+        709,
+        891,
+        743
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 906,
+      "chars": 111
+    },
+    {
+      "bbox": [
+        912,
+        715,
+        952,
+        729
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 6
+    },
+    {
+      "bbox": [
+        686,
+        748,
+        954,
+        793
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 687,
+      "chars": 116
+    },
+    {
+      "bbox": [
+        768,
+        799,
+        873,
+        829
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 672,
+      "chars": 67
+    },
+    {
+      "bbox": [
+        912,
+        802,
+        952,
+        816
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 250,
+      "chars": 6
+    },
+    {
+      "bbox": [
+        686,
+        835,
+        956,
+        889
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 702,
+      "chars": 143
+    },
+    {
+      "bbox": [
+        781,
+        895,
+        859,
+        925
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 531,
+      "chars": 50
+    },
+    {
+      "bbox": [
+        912,
+        898,
+        952,
+        912
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 6
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 4097,
+    "completion_tokens": 1580,
+    "total_tokens": 5677
+  },
+  "layout_ms": 3047,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "d7285cde8eb247982930166aed42dedb8b92151c8140fe18bcf67f35276164c2",
+  "schema": 1,
+  "cache_key": "b3b0ce15f1de742cb88cbd67fe1dc826b45612717c21d1c4cbfeff320a7ce8c2",
+  "pdf_page": 44,
+  "source": "D:\\Work\\Problem-Solving-Book\\Quantum Field Theory for the Gifted Amateur做题本\\Quantum Field Theory for the Gifted Amateur (Tom Lancaster, Stephen J. Blundell) (Z-Library).pdf",
+  "render_seconds": 0.047,
+  "ocr_seconds": 30.328
+}

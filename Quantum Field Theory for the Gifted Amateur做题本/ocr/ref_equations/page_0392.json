@@ -1,0 +1,402 @@
+{
+  "mode": "region",
+  "regions": 29,
+  "markdown": "## Example 42.2\n\nWe can show how the bogolon operator diagonalizes the Hamiltonian. The Hamiltonian can be written in matrix form as\n\n$$\n\\hat{H}=\\sum_{\\boldsymbol{p}}\\left(\\begin{array}{c c}{\\hat{a}_{\\boldsymbol{p}}^{\\dagger}}&{\\hat{a}_{-\\boldsymbol{p}}}\\\\ \\end{array}\\right)\\left(\\begin{array}{c c}{\\epsilon_{\\boldsymbol{p}}}&{\\frac{1}{2}n g}\\\\ {\\frac{1}{2}n g}&{0}\\\\ \\end{array}\\right)\\left(\\begin{array}{c}{\\hat{a}_{\\boldsymbol{p}}}\\\\ {\\hat{a}_{-\\boldsymbol{p}}^{\\dagger}}\\\\ \\end{array}\\right), \\tag{42.10}\n$$\n\nwhere \\(\\epsilon_{p} = \\frac{p^{2}}{2m} + ng\\). We're going to make the transformation given in eqn 42.7 and fix the constants \\(u_{p}\\) and \\(v_{p}\\) to make the resulting Hamiltonian matrix diagonal, which is to say\n\n$$\n\\hat{H}=\\sum_{p}\\left(\\begin{array}{cc}{{\\hat{\\alpha}_{p}^{\\dagger}}}&{{\\hat{\\alpha}_{-p}}}\\end{array}\\right)\\left(\\begin{array}{cc}{{D_{11}}}&{{0}}\\\\ {{0}}&{{D_{22}}}\\end{array}\\right)\\left(\\begin{array}{c}{{\\hat{\\alpha}_{p}}}\\\\ {{\\hat{\\alpha}_{-p}^{\\dagger}}}\\end{array}\\right). \\tag{42.11}\n$$\n\nAssuming that we're successful in diagonalizing, how do we get the excitation energy, that is the constant in front of \\(\\hat{\\alpha}_{\\pmb{p}}^{\\dagger}\\hat{\\alpha}_{\\pmb{p}}\\)? The trick is to look at the diagonalized form which is\n\n$$\n\\begin{array} { r c l } { { \\hat { H } } } & { { = } } & { { \\displaystyle \\sum _ { p } \\left[ D _ { 1 1 } \\hat { \\alpha } _ { p } ^ { \\dagger } \\hat { \\alpha } _ { p } + D _ { 2 2 } \\hat { \\alpha } _ { - p } \\hat { \\alpha } _ { - p } ^ { \\dagger } \\right] } } \\\\ { { } } & { { = } } & { { \\displaystyle \\sum _ { p } \\left[ D _ { 1 1 } \\hat { \\alpha } _ { p } ^ { \\dagger } \\hat { \\alpha } _ { p } + D _ { 2 2 } ( 1 + \\hat { \\alpha } _ { - p } ^ { \\dagger } \\hat { \\alpha } _ { - p } ) \\right] . } } \\end{array}\n$$\n\nThe sum over \\(-\\pmb{p}\\)'s can be re-indexed to be a sum over positive \\(\\pmb{p}\\)'s and we see that the constant in front of \\(\\hat{\\alpha}_{\\pmb{p}}^{\\dagger} \\hat{\\alpha}_{\\pmb{p}}\\) is \\(D_{11} + D_{22}\\), otherwise known as the trace of the diagonal matrix. The trace is given by\n\n$$\nE _ {p} = \\epsilon_ {p} (u _ {p} ^ {2} + v _ {p} ^ {2}) - 2 n g u _ {p} v _ {p}. \\tag{42.12}\n$$\n\nThe condition for the off-diagonal elements to be zero is that\n\n$$\n\\frac{2u_p v_p}{u_p^2 + v_p^2} = \\frac{ng}{\\epsilon_p}.\n$$\n\nSubstituting the condition allows us to eliminate \\( u_{p} \\) and \\( u_{p} \\) and we obtain the answer given in eq. 42.15.\n\nThe diagonalized Hamiltonian is given by\n\n$$\n\\hat {H} = \\sum_ {\\boldsymbol {p}} E _ {\\boldsymbol {p}} \\hat {\\alpha} _ {\\boldsymbol {p}} ^ {\\dagger} \\hat {\\alpha} _ {\\boldsymbol {p}}, \\quad \\text {where} \\quad E _ {\\boldsymbol {p}} = \\sqrt {\\frac {\\boldsymbol {p} ^ {2}}{2 m} \\left(\\frac {\\boldsymbol {p} ^ {2}}{2 m} + 2 n g\\right)}. \\tag{42.15}\n$$\n\nThe point of diagonalizing the Hamiltonian tells us about the quasi-particle excitations from the motion state. These are the gogolons, which represent the motion of a large number of the original interacting bosons. The operator \\(\\hat{\\alpha}_{p}\\) creates a single boson. These gogolons don't interact with each other so the problem is so vast.\n\nTurning to the bogolon dispersion, shown in Fig. 42.2, we have that for small momenta the dispersion is linear and looks like\n\n$$\nE _ {\\boldsymbol {p}} = \\left(\\frac {n g}{m}\\right) ^ {\\frac {1}{2}} | \\boldsymbol {p} |. \\tag{42.16}\n$$\n\nThis linear dispersion occurs in another important problem: that of phonons. In a vibrating system phonon quasiparticles are collective excitations of a large number of atoms. The small-momentum bogolons\n\n\\(^{5}\\)You are invited to verify this in Exercise 42.1.\n\nFig. 42.2 The dispersion predicted by Bogd'hebov's model. At low momentum the energy is linear in \\(|\\pmb{p}|\\), at large momentum it is quadratic.",
+  "region_results": [
+    {
+      "bbox": [
+        649,
+        63,
+        911,
+        78
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 532,
+      "chars": 33
+    },
+    {
+      "bbox": [
+        921,
+        63,
+        951,
+        77
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 233,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        75,
+        137,
+        189,
+        150
+      ],
+      "label": "paragraph_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 250,
+      "chars": 12
+    },
+    {
+      "bbox": [
+        73,
+        155,
+        661,
+        182
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 500,
+      "chars": 115
+    },
+    {
+      "bbox": [
+        181,
+        186,
+        554,
+        222
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 2108,
+      "chars": 364
+    },
+    {
+      "bbox": [
+        609,
+        195,
+        658,
+        210
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 282,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        71,
+        230,
+        660,
+        275
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1046,
+      "chars": 217
+    },
+    {
+      "bbox": [
+        181,
+        280,
+        554,
+        314
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1703,
+      "chars": 284
+    },
+    {
+      "bbox": [
+        609,
+        288,
+        658,
+        303
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 264,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        72,
+        321,
+        661,
+        362
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1016,
+      "chars": 233
+    },
+    {
+      "bbox": [
+        202,
+        365,
+        532,
+        429
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 3031,
+      "chars": 515
+    },
+    {
+      "bbox": [
+        74,
+        436,
+        660,
+        477
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1421,
+      "chars": 285
+    },
+    {
+      "bbox": [
+        609,
+        403,
+        658,
+        418
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        260,
+        483,
+        477,
+        502
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 812,
+      "chars": 84
+    },
+    {
+      "bbox": [
+        609,
+        486,
+        658,
+        499
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        74,
+        507,
+        503,
+        521
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 358,
+      "chars": 62
+    },
+    {
+      "bbox": [
+        313,
+        526,
+        423,
+        557
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 593,
+      "chars": 59
+    },
+    {
+      "bbox": [
+        72,
+        562,
+        661,
+        592
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 703,
+      "chars": 122
+    },
+    {
+      "bbox": [
+        609,
+        533,
+        658,
+        546
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 264,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        75,
+        622,
+        420,
+        639
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 312,
+      "chars": 40
+    },
+    {
+      "bbox": [
+        112,
+        653,
+        564,
+        698
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1656,
+      "chars": 291
+    },
+    {
+      "bbox": [
+        600,
+        665,
+        657,
+        682
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 266,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        72,
+        708,
+        661,
+        794
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1202,
+      "chars": 347
+    },
+    {
+      "bbox": [
+        74,
+        795,
+        660,
+        829
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 593,
+      "chars": 125
+    },
+    {
+      "bbox": [
+        295,
+        839,
+        438,
+        875
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 687,
+      "chars": 93
+    },
+    {
+      "bbox": [
+        600,
+        849,
+        658,
+        866
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        73,
+        883,
+        663,
+        935
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 718,
+      "chars": 203
+    },
+    {
+      "bbox": [
+        676,
+        562,
+        951,
+        590
+      ],
+      "label": "vision_footnote",
+      "bucket": "text",
+      "ok": true,
+      "ms": 437,
+      "chars": 56
+    },
+    {
+      "bbox": [
+        677,
+        870,
+        952,
+        926
+      ],
+      "label": "figure_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 734,
+      "chars": 147
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2902,
+    "completion_tokens": 1385,
+    "total_tokens": 4287
+  },
+  "layout_ms": 3108,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "d7285cde8eb247982930166aed42dedb8b92151c8140fe18bcf67f35276164c2",
+  "schema": 1,
+  "cache_key": "b3b0ce15f1de742cb88cbd67fe1dc826b45612717c21d1c4cbfeff320a7ce8c2",
+  "pdf_page": 392,
+  "source": "D:\\Work\\Problem-Solving-Book\\Quantum Field Theory for the Gifted Amateur做题本\\Quantum Field Theory for the Gifted Amateur (Tom Lancaster, Stephen J. Blundell) (Z-Library).pdf",
+  "render_seconds": 0.062,
+  "ocr_seconds": 25.797
+}

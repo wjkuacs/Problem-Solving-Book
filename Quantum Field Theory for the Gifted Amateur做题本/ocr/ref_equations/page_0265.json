@@ -1,0 +1,675 @@
+{
+  "mode": "region",
+  "regions": 50,
+  "markdown": "cles \\(\\hat{\\phi}_{\\mathrm{A}}^{\\dagger}\\) and \\(\\hat{\\phi}_{\\mathrm{B}}^{\\dagger}\\) with the property\n\n$$\n\\left[ \\hat {Q} _ {\\mathrm{N}}, \\hat {\\phi} _ {\\mathrm{A}} ^ {\\dagger} \\right] = \\hat {\\phi} _ {\\mathrm{B}} ^ {\\dagger}, \\tag{26.24}\n$$\n\nfor some generator of a symmetry group, such that \\([\\hat{Q}_{\\mathrm{N}},\\hat{H}] = 0\\) . We impose the condition\n\n$$\n\\hat {Q} _ {N} | 0 \\rangle = 0. \\tag{26.25}\n$$\n\n(a) Show that \\(\\mathrm{e}^{\\mathrm{i}\\alpha\\hat{Q}_{N}}|0\\rangle = |0\\rangle\\).\n\n(b) Show also that\n\n$$\nE _ {\\mathrm{A}} = E _ {\\mathrm{B}}.\n$$\n\nwhere \\(\\hat{H}\\hat{\\phi}_{\\mathrm{A}}^{\\dagger}|0\\rangle = E_{\\mathrm{A}}\\hat{\\phi}_{\\mathrm{A}}^{\\dagger}|0\\rangle\\) and \\(\\hat{H}\\hat{\\phi}_{\\mathrm{B}}^{\\dagger}|0\\rangle = E_{\\mathrm{B}}\\hat{\\phi}_{\\mathrm{B}}^{\\dagger}|0\\rangle\\). Note that symmetry breaking occurs in the contrasting case that \\(\\hat{Q}_{\\mathrm{N}}|0\\rangle \\neq 0\\).\n\n(26.2) The Fabri–Picasso theorem demonstrates that if a Lagrangian is invariant under an internal symmetry with charge operator  \\( \\hat{Q}_{N} = \\int d^{3} x \\hat{J}^{0} \\) , then there are two possibilities: either\n\n(i) (as above) we have \\(\\hat{Q}_{\\mathrm{N}}|0\\rangle = 0\\); or\n\n(ii) \\(\\hat{Q}_{\\mathrm{N}}|0\\rangle\\) has an infinite norm.\n\nHere we prove this fact.\n\n(a) By using the translation operator \\(\\mathrm{e}^{\\mathrm{i}\\hat{p}\\cdot a}\\) show that\n\n$$\n\\langle 0 | \\hat {J} _ {\\mathrm{N}} ^ {0} (x) \\hat {Q} _ {\\mathrm{N}} | 0 \\rangle = \\langle 0 | \\hat {J} _ {\\mathrm{N}} ^ {0} (0) \\hat {Q} _ {\\mathrm{N}} | 0 \\rangle . \\tag{26.27}\n$$\n\n(b) By considering the matrix element \\(\\langle 0|\\hat{Q}_{\\mathrm{N}}\\hat{Q}_{\\mathrm{N}}|0\\rangle\\) along with the result of (a), show that either (2) \\(\\hat{Q}_{\\mathrm{N}}|0\\rangle = 0\\) or \\(\\hat{Q}_{\\mathrm{N}}|0\\rangle\\) has an infinite norm.\n\nNote that if \\(\\hat{Q}_{\\mathrm{N}}|0\\rangle\\) has an infinite norm, then it does not exist in the same space as \\(|0\\rangle\\). This is the case in spontaneous symmetry breakdown. In this case, the state \\(\\hat{Q}_{\\mathrm{N}}|0\\rangle\\) is not zero, but another possible vacuum state. See Aitchison and Hey, Chapter 17 for more details.\n\n(26.3) We'll work through a famous proof of Goldstone's theorem. This can be found in many books. Start with a theory with a continuous symmetry with charge \\(\\hat{Q}_{\\mathrm{N}}\\), where \\(\\hat{Q}_{\\mathrm{N}}|0\\rangle \\neq 0\\). Consider a field \\(\\hat{\\phi}(y)\\) which is not invariant under \\(\\hat{Q}_{\\mathrm{N}}\\) such that\n\n$$\n\\left[ \\hat {Q} _ {\\mathrm{N}}, \\hat {\\phi} (y) \\right] = \\hat {\\psi} (y), \\tag{26.28}\n$$\n\nwhere \\(\\hat{\\psi}\\) is some other field. We are going to examine \\(\\langle 0|\\hat{\\psi}(0)|0\\rangle\\), which we assume takes on a nonzero value when symmetry is broken.\n\n(a) Show that\n\n$$\n\\frac {\\partial}{\\partial x ^ {6}} \\langle 0 | \\hat {\\psi} (0) | 0 \\rangle = - \\int d S \\cdot \\langle 0 | [ \\hat {J} _ {N} (x), \\hat {\\phi} (0) ] | 0 \\rangle , \\tag{26.29}\n$$\n\nwhere \\( J_{\\mathrm{N}} \\) is the space-like part of the Noether current. Int: You should assume \\( \\partial_{\\mu}J_{\\mathrm{N}}^{\\mu}=0 \\).\n\nSince the commutator in the previous equation contains local operators potentially separated by\n\na large space-like interval, we conclude that \\(\\langle 0|\\hat{\\psi} (0)|0\\rangle\\) is independent of time.\n\n(b) Insert a resolution of the identity to show\n\n$$\n\\begin{array}{l} \\int \\mathrm{d} ^ {3} x \\sum_ {n} \\left[ \\langle 0 | \\hat {J} _ {\\mathrm{N}} ^ {0} (0) | n \\rangle \\langle n | \\hat {\\phi} (0) | 0 \\rangle \\mathrm{e} ^ {- \\mathrm{i} p _ {n} \\cdot x} \\right. \\\\ - \\quad \\langle 0 | \\hat {\\phi} (0) | n \\rangle \\langle n | \\hat {J} _ {\\mathrm{N}} ^ {0} (0) | 0 \\rangle \\mathrm{e} ^ {\\mathrm{i} p _ {n} \\cdot x} \\Big ] \\neq 0. \\end{array} \\tag {26.3}\n$$\n\n(c) Evaluate the spatial integral to verify\n\n$$\n\\begin{array}{l} \\sum_ {n} (2 \\pi) ^ {3} \\delta^ {(3)} (\\boldsymbol {p} _ {n}) \\left[ \\langle 0 | \\hat {J} _ {\\mathrm{N}} ^ {0} (0) | n \\rangle \\langle n | \\hat {\\psi} (0) | 0 \\rangle \\mathrm{e} ^ {\\mathrm{i} p _ {n} ^ {0} \\cdot x ^ {0}} \\right. \\\\ - \\langle 0 | \\hat {\\psi} (0) | n \\rangle \\langle n | \\hat {J} _ {\\mathrm{N}} ^ {0} (0) | 0 \\rangle \\mathrm{e} ^ {- \\mathrm{i} p _ {n} ^ {0} \\cdot x ^ {0}} \\Big ] \\neq 0. \\end{array} \\tag {26.31}\n$$\n\nFrom (a) we conclude that this expression is independent of \\( x^0 \\).\n\n(d) Argue that for \\( |n\\rangle = |0\\rangle \\), eqn. 26.31 vanishes.\n\n(e) Argue that if \\( |n\\rangle \\) describes a massive particle state then matrix element \\( \\langle n|\\hat{J}_{\\mathrm{N}}^{0}|0\\rangle \\) must vanish.\n\n(f) Argue that if we want \\(\\langle n|\\hat{J}_{\\mathrm{N}}^{0}|0\\rangle \\neq 0\\) then we require \\(p_n^0 \\to 0\\) as \\(\\boldsymbol{p}_n \\to 0\\).\n\n(g) This proves Goldstone's theorem: the states linked to the ground state are the Noine current are m Conv Goldstone and Conv with yourself that this is so. Again, we can choose they for more details.\n\n(26.4) Consider another gauge theory: complex scalar electrodynamics with a symmetry breaking mass term, whose Lagrangian is\n\n$$\n\\mathcal{L} = -\\frac{1}{4} F_{\\mu\\nu} F^{\\mu\\nu} + |D_\\mu \\psi|^2 - V(\\psi), \\tag{26.32}\n$$\n\nwhere \\(V(\\psi) = -m^2 (\\psi^\\dagger \\psi) + \\frac{\\lambda}{2} (\\psi^\\dagger \\psi)^2\\) and \\(D_{\\mu} = \\partial_{\\mu} + \\mathrm{i}qA_{\\mu}\\).\n\n(a) Take the broken symmetry ground state to be \\(\\psi_0 = \\left(\\frac{m^2}{\\lambda}\\right)^{\\frac{1}{2}}\\). Expand about this using \\(\\psi = \\psi_0 + \\frac{1}{\\sqrt{2}} (\\phi_1 + \\mathrm{i}\\phi_2)\\) and show that the potential of the broken symmetry theory is\n\n$$\nU(\\phi_{1},\\phi_{2})=-\\frac{1}{2\\lambda}m^{4}+m^{2}\\phi_{1}^{2}+O(\\phi_{i}^{3}), \\tag{26.33}\n$$\n\nexactly as in the case without electromagnetism.\n\n(b) Consider the kinetic energy term. Show that, on symmetry breaking, this becomes\n\n$$\n\\begin{array}{r l r}{|D_{\\mu}\\psi|^{2}}&{=}&{\\frac{1}{2}(\\partial_{\\mu}\\phi_{1})^{2}+\\frac{1}{2}(\\partial_{\\mu}\\phi_{2})^{2}\\quad(26.34)}\\\\ &{}&{+\\sqrt{2}q\\psi_{0}A_{\\mu}\\partial^{\\mu}\\phi_{2}+q^{2}\\psi_{0}^{2}A_{\\mu}A^{\\mu}+\\ldots}\\end{array}\n$$\n\nInterpret this result in terms of the same photons.\n\nThis example shows that the massive gauge symmetry in the symmetry system may be found by\n\nextending the coherent derivative.",
+  "region_results": [
+    {
+      "bbox": [
+        46,
+        63,
+        77,
+        76
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 437,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        89,
+        63,
+        225,
+        78
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 218,
+      "chars": 15
+    },
+    {
+      "bbox": [
+        87,
+        105,
+        348,
+        125
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 672,
+      "chars": 102
+    },
+    {
+      "bbox": [
+        223,
+        129,
+        346,
+        155
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 858,
+      "chars": 124
+    },
+    {
+      "bbox": [
+        421,
+        134,
+        475,
+        150
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        88,
+        159,
+        477,
+        192
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 625,
+      "chars": 114
+    },
+    {
+      "bbox": [
+        240,
+        197,
+        326,
+        215
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 437,
+      "chars": 35
+    },
+    {
+      "bbox": [
+        421,
+        199,
+        475,
+        215
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 296,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        90,
+        222,
+        316,
+        240
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 625,
+      "chars": 80
+    },
+    {
+      "bbox": [
+        90,
+        240,
+        237,
+        255
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 266,
+      "chars": 18
+    },
+    {
+      "bbox": [
+        245,
+        263,
+        322,
+        278
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 437,
+      "chars": 40
+    },
+    {
+      "bbox": [
+        88,
+        284,
+        477,
+        334
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1858,
+      "chars": 342
+    },
+    {
+      "bbox": [
+        37,
+        338,
+        479,
+        400
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 983,
+      "chars": 216
+    },
+    {
+      "bbox": [
+        89,
+        401,
+        370,
+        418
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 547,
+      "chars": 64
+    },
+    {
+      "bbox": [
+        90,
+        417,
+        332,
+        432
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 485,
+      "chars": 60
+    },
+    {
+      "bbox": [
+        89,
+        433,
+        276,
+        448
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 24
+    },
+    {
+      "bbox": [
+        90,
+        448,
+        478,
+        464
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 577,
+      "chars": 89
+    },
+    {
+      "bbox": [
+        134,
+        470,
+        380,
+        488
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1203,
+      "chars": 171
+    },
+    {
+      "bbox": [
+        422,
+        472,
+        475,
+        487
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 280,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        90,
+        495,
+        499,
+        544
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1328,
+      "chars": 249
+    },
+    {
+      "bbox": [
+        85,
+        543,
+        480,
+        638
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1360,
+      "chars": 337
+    },
+    {
+      "bbox": [
+        42,
+        641,
+        486,
+        721
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1500,
+      "chars": 329
+    },
+    {
+      "bbox": [
+        210,
+        724,
+        357,
+        751
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 639,
+      "chars": 78
+    },
+    {
+      "bbox": [
+        421,
+        730,
+        475,
+        746
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 296,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        88,
+        756,
+        478,
+        805
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 782,
+      "chars": 169
+    },
+    {
+      "bbox": [
+        90,
+        806,
+        200,
+        821
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 233,
+      "chars": 13
+    },
+    {
+      "bbox": [
+        104,
+        826,
+        459,
+        858
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1125,
+      "chars": 163
+    },
+    {
+      "bbox": [
+        422,
+        856,
+        474,
+        870
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        87,
+        870,
+        477,
+        905
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 766,
+      "chars": 140
+    },
+    {
+      "bbox": [
+        87,
+        901,
+        479,
+        934
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 406,
+      "chars": 95
+    },
+    {
+      "bbox": [
+        534,
+        105,
+        922,
+        137
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 577,
+      "chars": 107
+    },
+    {
+      "bbox": [
+        535,
+        137,
+        885,
+        152
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 327,
+      "chars": 47
+    },
+    {
+      "bbox": [
+        566,
+        162,
+        904,
+        225
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 2453,
+      "chars": 401
+    },
+    {
+      "bbox": [
+        535,
+        235,
+        851,
+        253
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 296,
+      "chars": 43
+    },
+    {
+      "bbox": [
+        548,
+        260,
+        912,
+        311
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 2860,
+      "chars": 448
+    },
+    {
+      "bbox": [
+        533,
+        315,
+        922,
+        345
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 437,
+      "chars": 70
+    },
+    {
+      "bbox": [
+        534,
+        346,
+        908,
+        362
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 593,
+      "chars": 68
+    },
+    {
+      "bbox": [
+        534,
+        362,
+        922,
+        392
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 781,
+      "chars": 151
+    },
+    {
+      "bbox": [
+        534,
+        394,
+        922,
+        426
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 985,
+      "chars": 143
+    },
+    {
+      "bbox": [
+        532,
+        425,
+        924,
+        503
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 796,
+      "chars": 201
+    },
+    {
+      "bbox": [
+        483,
+        507,
+        925,
+        554
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 546,
+      "chars": 124
+    },
+    {
+      "bbox": [
+        569,
+        564,
+        833,
+        592
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 766,
+      "chars": 80
+    },
+    {
+      "bbox": [
+        867,
+        571,
+        920,
+        587
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 266,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        532,
+        602,
+        922,
+        635
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 983,
+      "chars": 141
+    },
+    {
+      "bbox": [
+        532,
+        636,
+        924,
+        708
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1312,
+      "chars": 260
+    },
+    {
+      "bbox": [
+        555,
+        717,
+        847,
+        747
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 828,
+      "chars": 84
+    },
+    {
+      "bbox": [
+        867,
+        724,
+        919,
+        740
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        532,
+        754,
+        920,
+        803
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 578,
+      "chars": 133
+    },
+    {
+      "bbox": [
+        538,
+        810,
+        919,
+        860
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1875,
+      "chars": 247
+    },
+    {
+      "bbox": [
+        534,
+        871,
+        925,
+        935
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 656,
+      "chars": 178
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 4896,
+    "completion_tokens": 2315,
+    "total_tokens": 7211
+  },
+  "layout_ms": 3110,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "d7285cde8eb247982930166aed42dedb8b92151c8140fe18bcf67f35276164c2",
+  "schema": 1,
+  "cache_key": "b3b0ce15f1de742cb88cbd67fe1dc826b45612717c21d1c4cbfeff320a7ce8c2",
+  "pdf_page": 265,
+  "source": "D:\\Work\\Problem-Solving-Book\\Quantum Field Theory for the Gifted Amateur做题本\\Quantum Field Theory for the Gifted Amateur (Tom Lancaster, Stephen J. Blundell) (Z-Library).pdf",
+  "render_seconds": 0.046,
+  "ocr_seconds": 41.531
+}

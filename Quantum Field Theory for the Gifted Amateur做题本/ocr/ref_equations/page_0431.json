@@ -1,0 +1,428 @@
+{
+  "mode": "region",
+  "regions": 31,
+  "markdown": "\\(^4\\)Recall from Chapter 14 that a gauge transformation involves changes \\(\\psi \\to \\psi e^{i\\alpha}\\) and \\(A_\\mu \\to A_\\mu - \\frac{1}{q} \\partial_\\mu \\alpha\\) and we sometimes write \\(\\chi = \\alpha/q\\). Note also that the covariant derivative \\(D_\\mu = \\partial_\\mu + i q A_\\mu\\) implies \\(\\hat{\\boldsymbol{P}} = \\hat{\\boldsymbol{p}} - q \\boldsymbol{A}\\). In this chapter we will often deal with electrons, where \\(q = -e\\).\n\n\\(^{5}\\)Since we are discussing two-dimensional space here we will revert to the ordinary notation of vector components where momentum along the x-direction is written \\(p_{x}\\) and so on. We will return to four-vector notation in Section 45.4.\n\n\\(^{6}\\)This shows that the magnetic translation operators form a non-abelian group. See Chapter 46.\n\n7 The proof of eqn 45.8 follows from \\(\\left[-\\frac{\\mathrm{i}a}{\\hbar}\\left(\\hat{p}_x - \\frac{eB}{2}\\hat{y}\\right), -\\frac{\\mathrm{i}a}{\\hbar}\\left(\\hat{p}_y + \\frac{eB}{2}\\hat{x}\\right)\\right] = \\frac{2\\pi\\mathrm{i}\\phi}{4}\\) and by use of the identity\n\n$$\n\\mathrm{e} ^ {\\hat {A}} \\mathrm{e} ^ {\\hat {B}} = \\mathrm{e} ^ {\\hat {B}} \\mathrm{e} ^ {\\hat {A}} \\mathrm{e} ^ {[ \\hat {A}, \\hat {B} ]},\n$$\n\nwhich holds if \\(\\left[\\hat{A},\\hat{B}\\right]\\) commutes with \\(\\hat{A}\\) and \\(\\hat{B}\\). See Exercise 45.1.\n\n## Example 45.1\n\nConsider \\( ^{4} \\)  a uniform field B. In the gauge  \\( A(\\boldsymbol{r}) = \\frac{1}{2}\\boldsymbol{B} \\times \\boldsymbol{r} \\)  we have\n\n$$\n\\hat {U} ^ {- 1} (\\boldsymbol {a}) \\boldsymbol {A} (\\boldsymbol {r}) = \\boldsymbol {A} (\\boldsymbol {r} - \\boldsymbol {a}) = \\boldsymbol {A} (\\boldsymbol {r}) - \\frac {1}{2} \\boldsymbol {B} \\times \\boldsymbol {a}.\n$$\n\nThis is a gauge transformation \\(A_{\\mu} \\to A_{\\mu} - \\frac{1}{q}\\partial_{\\mu}\\alpha(x)\\) with \\(\\frac{1}{q}\\nabla \\alpha (x) = -\\frac{1}{2}\\pmb {B}\\times \\pmb{a}\\) or\n\n$$\n\\frac {\\alpha (\\boldsymbol {r})}{q} = \\chi (\\boldsymbol {r}) = - \\frac {1}{2} (\\boldsymbol {B} \\times \\boldsymbol {a}) \\cdot \\boldsymbol {r}. \\tag{45.4}\n$$\n\nAlong with a shift in \\(\\mathbf{A}_{\\mu}\\), a gauge transformation also involves a shift of the matter field \\(\\psi \\rightarrow \\psi e^{i\\alpha (\\tau)}\\) which here is \\(\\psi \\rightarrow \\psi \\exp \\left[\\frac{i\\epsilon}{2} (\\pmb {r} \\times \\pmb {a}) \\cdot \\pmb {r}\\right]\\).\n\nTo summarize: in the presence of a geometric field, we have a slantly unusual form of translational symmetry in a transformation under a combinatorial of a transformation with a gauge transformation.\n\nWe saw in Chapter 14 that the momentary operator \\(\\hat{p}_{\\mu} = i\\partial_{\\mu}\\) does the transform property under gauge transformations, but the covariant version \\(\\hat{P}_{\\mu} = i\\partial_{\\mu} = i(\\partial_{\\mu} + iqA_{\\mu})\\) does. It therefore comes as little surprise find that an upgraded translation operator that does commute with the gamed Hamiltonian is given by\n\n$$\n\\hat {U} (\\boldsymbol {a}) = \\mathrm{e} ^ {- \\mathrm{i} \\hat {P} \\cdot \\boldsymbol {a}}, \\tag{45.5}\n$$\n\nwhere \\(\\hat{\\pmb{P}} = -\\mathrm{i}\\pmb{\\nabla} - q\\pmb{A}\\).\n\nTo see some consequences of this formalism, we now return to condensed matter physics and consider a two-dimensional square lattice (with lattice constant \\(a\\)) of non-interacting electrons in the presence of a magnetic field. The Hamiltonian is\\(^{5}\\)\n\n$$\n\\hat {H} = \\frac {1}{2 m} (\\hat {p} _ {x} + e A _ {x}) ^ {2} + \\frac {1}{2 m} (\\hat {p} _ {y} + e A _ {y}) ^ {2} + V (x, y), \\tag{45.6}\n$$\n\nwhere \\( V(x,y) = V(x + a,y) = V(x,y + a) \\) is a periodic potential. With respect to the parametric field \\( z \\) we write the translation potential \\( \\frac{B}{2} (-y,x,0) \\). In this case the potential operators that translate through the lattice space in \\( x \\)- and \\( y \\)-functions are, respectively,\n\n$$\n\\begin{array}{r c l} \\hat {U} _ {x} & = & \\exp \\left[ - \\frac {\\mathrm{i} a}{\\hbar} \\left(\\hat {p} _ {x} - \\frac {e B \\hat {y}}{2}\\right) \\right], \\\\ \\hat {U} _ {y} & = & \\exp \\left[ - \\frac {\\mathrm{i} a}{\\hbar} \\left(\\hat {p} _ {y} + \\frac {e B \\hat {x}}{2}\\right) \\right], \\end{array} \\tag{45.7}\n$$\n\nwhere we have restored corners of this Advertise the we open. How to minute with it. However, the ad not and with each other and, in fact\n\n$$\n\\hat {U} _ {x} \\hat {U} _ {y} = \\mathrm{e} ^ {2 \\pi \\mathrm{i} \\phi} \\hat {U} _ {y} \\hat {U} _ {x}, \\tag{45.8}\n$$\n\nwhere \\(\\phi = e\\pi^2 B / h\\) is the dimensionless magnetic flux.\\(^7\\)",
+  "region_results": [
+    {
+      "bbox": [
+        47,
+        63,
+        77,
+        77
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 485,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        89,
+        62,
+        347,
+        78
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 33
+    },
+    {
+      "bbox": [
+        43,
+        153,
+        321,
+        269
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1891,
+      "chars": 427
+    },
+    {
+      "bbox": [
+        44,
+        583,
+        320,
+        683
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 906,
+      "chars": 244
+    },
+    {
+      "bbox": [
+        43,
+        730,
+        319,
+        775
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 531,
+      "chars": 100
+    },
+    {
+      "bbox": [
+        45,
+        805,
+        320,
+        863
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1500,
+      "chars": 254
+    },
+    {
+      "bbox": [
+        108,
+        871,
+        256,
+        889
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1015,
+      "chars": 140
+    },
+    {
+      "bbox": [
+        43,
+        896,
+        320,
+        932
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 764,
+      "chars": 109
+    },
+    {
+      "bbox": [
+        336,
+        137,
+        450,
+        151
+      ],
+      "label": "paragraph_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 12
+    },
+    {
+      "bbox": [
+        878,
+        184,
+        919,
+        199
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 250,
+      "chars": 6
+    },
+    {
+      "bbox": [
+        334,
+        154,
+        811,
+        170
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 843,
+      "chars": 136
+    },
+    {
+      "bbox": [
+        471,
+        177,
+        787,
+        205
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1233,
+      "chars": 217
+    },
+    {
+      "bbox": [
+        333,
+        210,
+        914,
+        230
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1078,
+      "chars": 169
+    },
+    {
+      "bbox": [
+        878,
+        243,
+        920,
+        258
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 266,
+      "chars": 6
+    },
+    {
+      "bbox": [
+        520,
+        236,
+        741,
+        266
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 905,
+      "chars": 145
+    },
+    {
+      "bbox": [
+        332,
+        270,
+        920,
+        300
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1344,
+      "chars": 274
+    },
+    {
+      "bbox": [
+        334,
+        331,
+        923,
+        382
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 718,
+      "chars": 199
+    },
+    {
+      "bbox": [
+        334,
+        382,
+        924,
+        468
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1452,
+      "chars": 379
+    },
+    {
+      "bbox": [
+        564,
+        479,
+        694,
+        501
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 641,
+      "chars": 92
+    },
+    {
+      "bbox": [
+        872,
+        483,
+        919,
+        501
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 296,
+      "chars": 6
+    },
+    {
+      "bbox": [
+        335,
+        514,
+        526,
+        532
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 593,
+      "chars": 61
+    },
+    {
+      "bbox": [
+        334,
+        533,
+        924,
+        602
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 875,
+      "chars": 254
+    },
+    {
+      "bbox": [
+        397,
+        611,
+        813,
+        647
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1093,
+      "chars": 128
+    },
+    {
+      "bbox": [
+        872,
+        620,
+        919,
+        638
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 266,
+      "chars": 6
+    },
+    {
+      "bbox": [
+        334,
+        655,
+        923,
+        742
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1296,
+      "chars": 308
+    },
+    {
+      "bbox": [
+        484,
+        751,
+        771,
+        830
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1860,
+      "chars": 291
+    },
+    {
+      "bbox": [
+        872,
+        800,
+        920,
+        818
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 6
+    },
+    {
+      "bbox": [
+        334,
+        838,
+        923,
+        889
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 608,
+      "chars": 137
+    },
+    {
+      "bbox": [
+        547,
+        888,
+        710,
+        908
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 891,
+      "chars": 103
+    },
+    {
+      "bbox": [
+        872,
+        891,
+        920,
+        908
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 265,
+      "chars": 6
+    },
+    {
+      "bbox": [
+        335,
+        916,
+        790,
+        934
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 500,
+      "chars": 71
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3071,
+    "completion_tokens": 1559,
+    "total_tokens": 4630
+  },
+  "layout_ms": 3092,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "d7285cde8eb247982930166aed42dedb8b92151c8140fe18bcf67f35276164c2",
+  "schema": 1,
+  "cache_key": "b3b0ce15f1de742cb88cbd67fe1dc826b45612717c21d1c4cbfeff320a7ce8c2",
+  "pdf_page": 431,
+  "source": "D:\\Work\\Problem-Solving-Book\\Quantum Field Theory for the Gifted Amateur做题本\\Quantum Field Theory for the Gifted Amateur (Tom Lancaster, Stephen J. Blundell) (Z-Library).pdf",
+  "render_seconds": 0.063,
+  "ocr_seconds": 28.422
+}

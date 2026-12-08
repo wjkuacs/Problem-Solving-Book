@@ -1,0 +1,311 @@
+{
+  "mode": "region",
+  "regions": 22,
+  "markdown": "Now let's turn on the interaction. Since we don't know how to integrate the functional integral for the \\(\\phi^4\\) theory it should come as little surprise that neither can we do the integral over the fast modes for \\(\\phi^4\\) theory. We therefore have to treat \\(\\mathcal{L}_{\\mathrm{I}} = \\frac{\\lambda}{4!}\\phi^{4}\\) as a perturbation and do the integral approximately. Our previous method for working out approximations to the generating functional \\(Z[J]\\) using Feynman diagrams may be adapted to get an approximate answer for the result of removing the fast modes. The only difference in calculating the Feynman diagrams for the renormalization group analysis is that we integrate over internal momenta only over the fast modes, up to the cut-off.\n\nIn order to work out the lowest order corrections to the couplings we consider diagrammatic corrections to the theory in order of how many loops they contain. The lowest order diagrammatic corrections to the theory therefore involve diagrams with a single loop that correct the self-energy (which determines \\(m^{2}\\)) and the phion–phion vertex function (which determines \\(\\lambda\\)). These one-loop diagrams are shown in Fig. 35.2.\n\n## Example 35.3\n\nWe give the results of the important computations here.\n\nThe first diagram in Fig. 35.2 corresponds to an amplitude \\(-\\frac{\\lambda}{2} \\int \\frac{\\mathrm{d}^d p}{(2\\pi)^d} \\frac{1}{p^2 + m^2}\\), which yields a contribution \\(\\delta S^{(2)}\\) to the quadratic part of the action given\\(^9\\) by\n\n$$\n\\delta S ^ {(2)} = \\frac {\\lambda}{2} \\int_ {\\Lambda / b} ^ {\\Lambda} \\frac {\\mathrm{d} ^ {d} p}{(2 \\pi) ^ {d}} \\frac {1}{p ^ {2} + m ^ {2}} \\int \\mathrm{d} ^ {d} x \\frac {\\phi_ {\\mathrm{s}} ^ {2}}{2}. \\tag{35.16}\n$$\n\nDoing I: the integral over fast modes, II: rescaling the momentum and III: rescaling the fields, we obtain a contribution to the quadratic term\n\n$$\n\\delta S ^ {(2)} = b ^ {2} \\left[ \\frac {\\lambda \\Omega_ {d}}{2 (d - 2)} (1 - b ^ {2 - d}) - \\frac {m ^ {2} \\lambda \\Omega_ {d}}{2 (d - 4)} (1 - b ^ {4 - d}) \\right] \\int \\mathrm{d} ^ {d} x \\frac {\\phi_ {\\mathrm{s}} ^ {2}}{2}, \\tag{35.17}\n$$\n\nwhich we give in terms of \\(\\Omega_d\\), which is the volume of a unit sphere in \\(d\\) dimensions. Measured in units of \\(2\\pi\\) this volume is given by \\(\\Omega_d = \\frac{1}{(2\\pi)^d} \\frac{2\\pi^{d/2}}{\\Gamma(d/2)}\\), where \\(\\Gamma(z) = \\int_0^\\infty dt e^{-t} t^{z-1}\\) is the Gamma function. The usual procedure in these calculations is to work in four-dimensional spacetime where the integrals converge and \\(\\Omega_{d=4} = 1/8\\pi\\). To see the effects in other dimensions we set \\(d = 4 - \\epsilon\\), and expand in the small parameter \\(\\epsilon\\). To examine the real-life case of three dimensions we then set \\(\\epsilon = 1\\), well outside the presumed range of applicability of this approach. Amazingly, this procedure describes reality very well!\n\nTurning to the second diagram in Fig. 3b, it turns out that we only need to evaluate the both inside of zero exemain momenta which means both internal propagators carry the same momentum. We then obtain a contribution \\(\\delta S^{(4)}\\) to the quantum term in the action\n\n$$\n\\begin{array} { r c l } { { \\delta S ^ { ( 4 ) } } } & { { = } } & { { \\displaystyle \\frac { 3 \\lambda ^ { 2 } } { 2 } \\int _ { \\Lambda / b } ^ { \\Lambda } \\frac { \\mathrm { d } ^ { d } q } { ( 2 \\pi ) ^ { d } } \\frac { 1 } { ( q ^ { 2 } + m ^ { 2 } ) ^ { 2 } } \\int \\mathrm { d } ^ { d } x \\frac { \\phi _ { \\mathrm { s } } ^ { 4 } } { 4 ! } } } \\\\ { { } } & { { = } } & { { \\displaystyle b ^ { 4 - d } \\frac { 3 \\lambda ^ { 2 } \\Omega _ { d } } { 2 ( d - 4 ) } ( 1 - b ^ { 4 - d } ) \\int \\mathrm { d } ^ { d } x \\, \\frac { \\phi _ { \\mathrm { s } } ^ { 4 } } { 4 ! } . } } \\end{array} \\tag{35.18}\n$$\n\nThe result of this expansion is that we must shift the variables according to\n\n$$\n\\begin{array}{r c l} m ^ {\\prime 2} & = & b ^ {2} \\left[ m ^ {2} + \\frac {\\lambda \\Omega_ {d}}{2 (d - 2)} (1 - b ^ {2 - d}) - \\frac {m ^ {2} \\lambda \\Omega_ {d}}{2 (d - 4)} (1 - b ^ {4 - d}) \\right], \\\\ \\lambda^ {\\prime} & = & b ^ {4 - d} \\left[ \\lambda - \\frac {3 \\lambda^ {2} \\Omega_ {d}}{2 (d - 4)} (1 - b ^ {4 - d}) \\right]. \\end{array} \\tag{35.19}\n$$\n\nFig. 35.2 One-loop Feynman diagrams in \\(\\phi^4\\) theory.\n\n\\(^{9}\\)Although both of our diagrams have symmetry factor 2, there is a subtlety here in working out the prefactors reflecting the fact that there is more than one equivalent diagram for each loop. As discussed in Binney, Dowrick, Fisher and Newman, the correct prefactor for a diagram with p loops is \\(\\frac{2p!}{2^{p}2p}\\).\n\n\\( ^{10} \\) See Altland and Simons, Section 8.4 for a discussion.",
+  "region_results": [
+    {
+      "bbox": [
+        458,
+        63,
+        912,
+        78
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 531,
+      "chars": 57
+    },
+    {
+      "bbox": [
+        921,
+        63,
+        951,
+        77
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 250,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        73,
+        104,
+        662,
+        275
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 2358,
+      "chars": 754
+    },
+    {
+      "bbox": [
+        73,
+        276,
+        662,
+        380
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1328,
+      "chars": 434
+    },
+    {
+      "bbox": [
+        75,
+        438,
+        190,
+        451
+      ],
+      "label": "paragraph_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 12
+    },
+    {
+      "bbox": [
+        74,
+        455,
+        469,
+        470
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 327,
+      "chars": 55
+    },
+    {
+      "bbox": [
+        75,
+        468,
+        657,
+        504
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1250,
+      "chars": 237
+    },
+    {
+      "bbox": [
+        222,
+        505,
+        513,
+        536
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1343,
+      "chars": 205
+    },
+    {
+      "bbox": [
+        609,
+        514,
+        657,
+        528
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        73,
+        539,
+        662,
+        567
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 592,
+      "chars": 143
+    },
+    {
+      "bbox": [
+        115,
+        568,
+        572,
+        599
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1563,
+      "chars": 230
+    },
+    {
+      "bbox": [
+        610,
+        577,
+        658,
+        592
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 296,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        73,
+        601,
+        659,
+        716
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 2889,
+      "chars": 755
+    },
+    {
+      "bbox": [
+        73,
+        716,
+        662,
+        770
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1016,
+      "chars": 270
+    },
+    {
+      "bbox": [
+        190,
+        772,
+        544,
+        835
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 3516,
+      "chars": 588
+    },
+    {
+      "bbox": [
+        609,
+        815,
+        658,
+        829
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 296,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        74,
+        839,
+        608,
+        853
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 360,
+      "chars": 77
+    },
+    {
+      "bbox": [
+        142,
+        855,
+        588,
+        918
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 2233,
+      "chars": 344
+    },
+    {
+      "bbox": [
+        609,
+        896,
+        658,
+        910
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        677,
+        581,
+        950,
+        610
+      ],
+      "label": "figure_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 483,
+      "chars": 57
+    },
+    {
+      "bbox": [
+        674,
+        623,
+        952,
+        737
+      ],
+      "label": "figure_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1312,
+      "chars": 327
+    },
+    {
+      "bbox": [
+        677,
+        754,
+        951,
+        784
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 500,
+      "chars": 65
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2261,
+    "completion_tokens": 1534,
+    "total_tokens": 3795
+  },
+  "layout_ms": 3016,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "d7285cde8eb247982930166aed42dedb8b92151c8140fe18bcf67f35276164c2",
+  "schema": 1,
+  "cache_key": "b3b0ce15f1de742cb88cbd67fe1dc826b45612717c21d1c4cbfeff320a7ce8c2",
+  "pdf_page": 336,
+  "source": "D:\\Work\\Problem-Solving-Book\\Quantum Field Theory for the Gifted Amateur做题本\\Quantum Field Theory for the Gifted Amateur (Tom Lancaster, Stephen J. Blundell) (Z-Library).pdf",
+  "render_seconds": 0.063,
+  "ocr_seconds": 26.453
+}

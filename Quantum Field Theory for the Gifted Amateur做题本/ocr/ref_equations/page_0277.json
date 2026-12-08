@@ -1,0 +1,415 @@
+{
+  "mode": "region",
+  "regions": 30,
+  "markdown": "\\(^{6}\\)Recall that we originally solved the path integral problem \\(I = \\int dx e^{-\\frac{ax^{2}}{2} + bx}\\) by completing the square, writing\n\n\\(-\\frac{ax^2}{2} + bx = -\\frac{a}{2}\\left(x - \\frac{b}{a}\\right)^2 + \\frac{b^2}{2a},\\)\n\nallowing us to conclude that \\(I = \\sqrt{\\frac{2\\pi}{a}} \\mathrm{e}^{\\frac{b^2}{2a}}.\\)\n\n\\(^{7}\\)Recall that to normalize we define \\(\\mathcal{Z}[\\bar{\\eta},\\eta]=Z[\\bar{\\eta},\\eta]/Z[0,0]\\).\n\nWe play the usual trick of completing the square \\( ^{6} \\) and we find\n\n$$\n\\bar {\\psi} K \\psi + \\bar {\\eta} \\psi + \\bar {\\psi} \\eta = (\\bar {\\psi} + \\bar {\\eta} K ^ {- 1}) K (\\psi + K ^ {- 1} \\eta) - \\bar {\\eta} K ^ {- 1} \\eta , \\tag{28.22}\n$$\n\nwhich enables us to conclude that\n\n$$\n\\int \\mathrm{d} \\psi \\mathrm{d} \\bar {\\psi} \\mathrm{e} ^ {\\bar {\\psi} K \\psi + \\bar {\\eta} \\psi + \\bar {\\psi} \\eta} = C \\mathrm{e} ^ {- \\bar {\\eta} K ^ {- 1} \\eta},\n$$\n\nwhere the number \\( C \\) (which will be proportional to a determinant for the vector case) will later be removed by normalization. (Remember that most of our problems only require part of the solution: the part in the exponential is important and the multiplying prefactor far less so).\n\nWe can immediately extend this result to the functional integral we need. Our goal is to find the generating functional for fermions\n\n$$\nZ [ \\bar {\\eta}, \\eta ] = \\int \\mathcal {D} \\psi \\mathcal {D} \\bar {\\psi} \\mathrm{e} ^ {\\mathrm{i} \\int \\mathrm{d} ^ {4} x \\left[ \\mathcal {L} (\\bar {\\psi}, \\psi) + \\bar {\\eta} (x) \\psi (x) + \\eta (x) \\bar {\\psi} (x) \\right]}. \\tag{28.23}\n$$\n\nIf necessary we massage the Lagrangian \\(\\mathcal{L}(\\psi, \\psi)\\) in the form \\(\\psi(x) \\hat{K} \\psi(x)\\), with \\(\\hat{K}\\) a different operator, allowing us to reing off the answgerat the functionize generator functional is given by:\n\n$$\n\\mathcal {Z} [ \\bar {\\eta}, \\eta ] = \\mathrm{e} ^ {- \\mathrm{i} \\bar {\\eta} (x) \\hat {K} ^ {- 1} (x, y) \\eta (y)}. \\tag{28.24}\n$$\n\nAs before, we can then read off the propagator as \\(\\mathrm{i}\\hat{K}^{-1}\\) and the quantization process is complete!\n\n## Chapter summary\n\n- Grassmann numbers anticommute and can be used to describe fermions.\n\n- The fermion coherent state can be written \\( |\\eta \\rangle = |0\\rangle - \\eta |1\\rangle \\). Such states can be used to construct the fermion path integral.\n\n## Exercises\n\n(28.1) From the definitions of the coherent states \\( |\\eta \\rangle \\) and (28.4) Prove that \\( \\langle \\bar{\\zeta} | \\), prove that \\( \\langle \\bar{\\zeta} |\\eta \\rangle = \\mathrm{e}^{\\bar{\\zeta}\\eta} \\).\n\n(28.2) Find (a) \\(\\int \\mathrm{d}\\bar{\\eta} \\mathrm{d}\\eta \\, \\eta \\bar{\\eta}\\) and (b) \\(\\int \\mathrm{d}\\bar{\\eta} \\mathrm{d}\\eta \\, \\bar{\\eta} \\eta\\).\n\n(28.3) Show that \\(\\int \\mathrm{d}^2\\eta \\mathrm{d}^2\\bar{\\eta} = \\mathrm{e}^{\\bar{\\eta}\\mathbf{A}\\eta}\\) et \\(\\mathbf{A}\\), where \\(\\bar{\\eta} = \\left( \\begin{array}{cc} \\eta_1 & \\\\ & \\bar{\\eta} \\end{array} \\right)\\), \\(\\bar{\\eta} = \\left( \\begin{array}{cc} \\bar{\\eta}_1 & \\bar{\\eta}_2 \\end{array} \\right)\\), \\(\\mathrm{d}^2\\eta \\mathrm{d}^2\\bar{\\eta} = \\mathrm{d}\\eta_1 \\mathrm{d}\\bar{\\eta}_1 \\mathrm{d}\\eta_2 \\mathrm{d}\\bar{\\eta}_2\\), and \\(\\mathbf{A}\\) is a \\(2 \\times 2\\) matrix.\n\n$$\n\\int \\mathrm{d} \\eta \\mathrm{d} \\bar {\\eta} \\mathrm{e} ^ {\\bar {\\eta} \\eta} | \\bar {\\eta} \\rangle \\langle \\eta | = | 0 \\rangle \\langle 0 | + | 1 \\rangle \\langle 1 |. \\tag{28.25}\n$$\n\nand may therefore be taken as a resolution of the identity.\n\n(28.5) Verify eqn 28.21.",
+  "region_results": [
+    {
+      "bbox": [
+        46,
+        63,
+        77,
+        76
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 452,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        88,
+        63,
+        629,
+        78
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 375,
+      "chars": 69
+    },
+    {
+      "bbox": [
+        43,
+        106,
+        320,
+        169
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 766,
+      "chars": 143
+    },
+    {
+      "bbox": [
+        43,
+        172,
+        318,
+        246
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1250,
+      "chars": 176
+    },
+    {
+      "bbox": [
+        862,
+        136,
+        920,
+        154
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 296,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        43,
+        433,
+        319,
+        465
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 750,
+      "chars": 102
+    },
+    {
+      "bbox": [
+        334,
+        106,
+        849,
+        123
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 453,
+      "chars": 71
+    },
+    {
+      "bbox": [
+        363,
+        134,
+        837,
+        155
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1108,
+      "chars": 157
+    },
+    {
+      "bbox": [
+        861,
+        202,
+        920,
+        219
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        333,
+        169,
+        620,
+        185
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 33
+    },
+    {
+      "bbox": [
+        481,
+        193,
+        777,
+        227
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1109,
+      "chars": 168
+    },
+    {
+      "bbox": [
+        334,
+        238,
+        924,
+        307
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 952,
+      "chars": 286
+    },
+    {
+      "bbox": [
+        335,
+        307,
+        923,
+        341
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 516,
+      "chars": 132
+    },
+    {
+      "bbox": [
+        390,
+        352,
+        809,
+        386
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1500,
+      "chars": 230
+    },
+    {
+      "bbox": [
+        861,
+        360,
+        920,
+        378
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 264,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        333,
+        398,
+        923,
+        450
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1110,
+      "chars": 235
+    },
+    {
+      "bbox": [
+        512,
+        460,
+        745,
+        483
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 875,
+      "chars": 118
+    },
+    {
+      "bbox": [
+        861,
+        465,
+        920,
+        483
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        334,
+        496,
+        921,
+        531
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 608,
+      "chars": 118
+    },
+    {
+      "bbox": [
+        336,
+        556,
+        583,
+        579
+      ],
+      "label": "paragraph_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 218,
+      "chars": 15
+    },
+    {
+      "bbox": [
+        354,
+        605,
+        916,
+        638
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 406,
+      "chars": 69
+    },
+    {
+      "bbox": [
+        354,
+        643,
+        915,
+        678
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 703,
+      "chars": 157
+    },
+    {
+      "bbox": [
+        45,
+        774,
+        173,
+        794
+      ],
+      "label": "paragraph_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 217,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        39,
+        812,
+        620,
+        845
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1110,
+      "chars": 204
+    },
+    {
+      "bbox": [
+        37,
+        849,
+        385,
+        867
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1078,
+      "chars": 152
+    },
+    {
+      "bbox": [
+        37,
+        870,
+        476,
+        929
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 2858,
+      "chars": 483
+    },
+    {
+      "bbox": [
+        867,
+        847,
+        919,
+        863
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        571,
+        840,
+        832,
+        870
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1077,
+      "chars": 169
+    },
+    {
+      "bbox": [
+        530,
+        879,
+        923,
+        910
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 360,
+      "chars": 59
+    },
+    {
+      "bbox": [
+        483,
+        915,
+        666,
+        931
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 389,
+      "chars": 24
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3030,
+    "completion_tokens": 1304,
+    "total_tokens": 4334
+  },
+  "layout_ms": 3312,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "d7285cde8eb247982930166aed42dedb8b92151c8140fe18bcf67f35276164c2",
+  "schema": 1,
+  "cache_key": "b3b0ce15f1de742cb88cbd67fe1dc826b45612717c21d1c4cbfeff320a7ce8c2",
+  "pdf_page": 277,
+  "source": "D:\\Work\\Problem-Solving-Book\\Quantum Field Theory for the Gifted Amateur做题本\\Quantum Field Theory for the Gifted Amateur (Tom Lancaster, Stephen J. Blundell) (Z-Library).pdf",
+  "render_seconds": 0.047,
+  "ocr_seconds": 25.359
+}

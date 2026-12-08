@@ -1,0 +1,376 @@
+{
+  "mode": "region",
+  "regions": 27,
+  "markdown": "The point of finding the generating specification is to give us access to proper generators. Specifically we have to give field given, in terms of the functional, by general functional, by\n\n$$\n\\begin{array}{r c l} G _ {0} ^ {(n)} (x _ {1},..., x _ {n}) & = & \\frac {1}{\\mathrm{i} ^ {n}} \\left. \\frac {\\delta^ {n} \\mathcal {Z} _ {0} [ J ]}{\\delta J (x _ {1}) . . . \\delta J (x _ {n})} \\right| _ {J = 0} \\\\ & = & \\frac {1}{\\mathrm{i} ^ {n}} \\frac {1}{Z _ {0} [ J = 0 ]} \\left. \\frac {\\delta^ {n} Z _ {0} [ J ]}{\\delta J (x _ {1}) . . . \\delta J (x _ {n})} \\right| _ {J = 0} \\end{array} \\tag{24.20}\n$$\n\nWe'll evaluate this in two different ways for the single type propagating \\( G(\\mathbf{e},y) \\). Integrating the expansion for functional integral \\( \\mathcal{Z}[J] \\) with respect to the \\( \\mathcal{Z} \\) function\n\n$$\nG _ {0} (x, y) = \\frac {\\int \\mathcal {D} \\phi \\phi (x) \\phi (y) \\mathrm{e} ^ {\\mathrm{i} \\int \\mathrm{d} ^ {4} x \\mathcal {L} _ {0} [ \\phi ]}}{\\int \\mathcal {D} \\phi \\mathrm{e} ^ {\\mathrm{i} \\int \\mathrm{d} ^ {4} x \\mathcal {L} _ {0} [ \\phi ]}}, \\tag{24.21}\n$$\n\nwhile differentiating the expression for the normalized generating functional  \\( \\mathcal{Z}_{0}[J]=\\mathrm{e}^{-\\frac{1}{2}\\int\\mathrm{d}^{4}x\\mathrm{d}^{4}yJ(x)\\Delta(x,y)J(y)} \\)  gives us the expected answer  \\( G_{0}(x,y)=\\Delta(x,y) \\) . Thus the Green's function, which we wrote down as  \\( \\langle\\Omega|T\\dot{\\phi}_{\\mathrm{H}}(x)\\dot{\\phi}_{\\mathrm{H}}(y)|\\Omega\\rangle \\) , is obtained by integrating two fields weighted by a factor  \\( \\mathrm{e}^{\\int\\mathrm{d}^{4}x\\mathcal{L}[\\phi]} \\)  which tells us how the amplitudes of different field trajectories are distributed. \\( ^{4} \\)\n\n## Example 24.4\n\nWe'll apply what we've learnt to the interesting case of the free massive vector field theory from Chapter 13 described by\n\n$$\n\\begin{array}{rcl}{{\\cal L}}&{{=}}&{{\\displaystyle-\\frac{1}{4}(F_{\\mu\\nu}F^{\\mu\\nu})+\\frac{1}{2}m^{2}A_{\\mu}A^{\\mu}}}\\\\ {{}}&{{=}}&{{\\displaystyle-\\frac{1}{2}(\\partial_{\\mu}A_{\\nu}\\partial^{\\mu}A^{\\nu}-\\partial_{\\mu}A_{\\nu}\\partial^{\\nu}A^{\\mu})+\\frac{1}{2}m^{2}A^{\\mu}A_{\\mu}}}\\end{array} \\tag{24.23}\n$$\n\n(see Exercise 13.4 if in doubt). The only complication with this is the different components of the \\(A^{\\mu}\\) field. Note that in this case the result of the one functional integral that we can do is written\n\n$$\n\\mathcal {Z} _ {0} [ J ] = \\frac {\\int \\mathcal {D} A \\mathrm{e} ^ {\\frac {\\mathrm{i}}{2} \\int \\mathrm{d} ^ {4} x A ^ {\\mu} \\hat {K} _ {\\mu \\nu} A ^ {\\nu} + \\mathrm{i} \\int \\mathrm{d} ^ {4} x J _ {\\mu} A ^ {\\mu}}}{\\int \\mathcal {D} A \\mathrm{e} ^ {\\frac {\\mathrm{i}}{2} \\int \\mathrm{d} ^ {4} x A ^ {\\mu} \\hat {K} _ {\\mu \\nu} A ^ {\\nu}}} = \\mathrm{e} ^ {- \\frac {1}{2} \\int \\mathrm{d} ^ {4} x \\mathrm{d} ^ {4} y J ^ {\\mu} (x) [ \\mathrm{i} \\hat {K} _ {\\mu \\nu} ^ {- 1} ] J ^ {\\nu} (y)}. \\tag{24.24}\n$$\n\nWe can, therefore, only do our functional integral if the Lagrangian is in the form  $\\frac{1}{2}\\mu\\hat{K}_{\\mu\\nu}A^{\\mu}$, while  $\\hat{K}_{\\mu\\nu}$ is a diffeential operator (with any power). Just as before, the way to achieve this is, as used to calculate the parity of the three terms in the Lagrangian, the one is already in the first one, regardless the boundary term, we get  $\\frac{1}{2}\\mu\\partial^{2}\\theta_{\\mu\\nu}A^{\\mu}$. The second terms  $-\\frac{1}{2}A^{\\mu}\\partial_{\\mu}A^{\\nu}$ The result is that\n\n$$\n\\frac {1}{2} A ^ {\\mu} \\hat {K} _ {\\mu \\nu} A ^ {\\nu} = \\frac {1}{2} A ^ {\\mu} \\left[ (\\partial^ {2} + m ^ {2}) g _ {\\mu \\nu} - \\partial_ {\\mu} \\partial_ {\\nu} \\right] A ^ {\\nu}. \\tag{24.25}\n$$\n\nWe therefore do the integral\n\n$$\n\\begin{array} { r l } { { \\mathcal { Z } } _ { 0 } [ J ] } & { = \\frac { \\int { \\mathcal { D } } A \\, \\mathrm { e } ^ { \\frac { \\mathrm { i } } { 2 } \\int \\mathrm { d } ^ { 4 } x \\, A ^ { \\mu } [ ( \\partial ^ { 2 } + m ^ { 2 } ) g _ { \\mu \\nu } - \\partial _ { \\mu } \\partial _ { \\nu } ] A ^ { \\nu } + \\mathrm { i } \\int \\mathrm { d } ^ { 4 } x \\, q _ { \\mu } A ^ { \\mu } } } { \\int { \\mathcal { D } } A \\, \\mathrm { e } ^ { \\frac { \\mathrm { i } } { 2 } \\int \\mathrm { d } ^ { 4 } x \\, A ^ { \\mu } [ ( \\partial ^ { 2 } + m ^ { 2 } ) q _ { \\mu \\nu } - \\partial _ { \\mu } \\partial _ { \\nu } ] A ^ { \\nu } } } } \\\\ & { = \\mathrm { e } ^ { - \\frac { \\mathrm { i } } { 2 } \\int \\mathrm { d } ^ { 4 } x \\, \\mathrm { d } ^ { 4 } y \\, J ^ { \\mu } ( x ) [ \\mathrm { i } \\partial _ { \\mu } - 1 \\, J ^ { \\nu } ( y ) , } } \\end{array} \\tag{24.26}\n$$\n\n\\(^{4}\\)This is just as we have in classical statistical physics, where the analogous expression for the average of two fields is\n\n$$\n\\langle \\phi_ {1} \\phi_ {2} \\rangle_ {\\mathrm{t}} = \\frac {\\sum_ {i j} \\phi_ {i} \\phi_ {j} \\mathrm{e} ^ {- \\beta H (\\phi_ {i} , \\phi_ {j})}}{\\sum_ {i j} \\mathrm{e} ^ {- \\beta H (\\phi_ {i} , \\phi_ {j})}} \\tag{24.22}\n$$\n\nwhere the sum is over all configurations of  \\( \\phi_{i} \\)  and  \\( \\phi_{j} \\)  weighted by the Boltzmann factor and divided by the normalizing partition function.\n\n\\(^{5}\\)You are invited to confirm this result in Exercise 24.1.",
+  "region_results": [
+    {
+      "bbox": [
+        542,
+        63,
+        912,
+        78
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 625,
+      "chars": 49
+    },
+    {
+      "bbox": [
+        921,
+        63,
+        951,
+        77
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 233,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        72,
+        105,
+        662,
+        156
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 641,
+      "chars": 188
+    },
+    {
+      "bbox": [
+        135,
+        167,
+        594,
+        245
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 2625,
+      "chars": 394
+    },
+    {
+      "bbox": [
+        600,
+        216,
+        658,
+        232
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        73,
+        255,
+        659,
+        307
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 922,
+      "chars": 214
+    },
+    {
+      "bbox": [
+        210,
+        316,
+        523,
+        358
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1671,
+      "chars": 250
+    },
+    {
+      "bbox": [
+        600,
+        329,
+        658,
+        346
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        73,
+        370,
+        663,
+        474
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 2750,
+      "chars": 596
+    },
+    {
+      "bbox": [
+        75,
+        524,
+        189,
+        537
+      ],
+      "label": "paragraph_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 296,
+      "chars": 12
+    },
+    {
+      "bbox": [
+        73,
+        541,
+        660,
+        569
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 514,
+      "chars": 122
+    },
+    {
+      "bbox": [
+        180,
+        574,
+        555,
+        630
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 2094,
+      "chars": 293
+    },
+    {
+      "bbox": [
+        609,
+        609,
+        657,
+        622
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 280,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        73,
+        635,
+        660,
+        676
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 844,
+      "chars": 209
+    },
+    {
+      "bbox": [
+        92,
+        681,
+        640,
+        721
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 3093,
+      "chars": 488
+    },
+    {
+      "bbox": [
+        609,
+        718,
+        658,
+        731
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        72,
+        729,
+        661,
+        817
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 2280,
+      "chars": 516
+    },
+    {
+      "bbox": [
+        199,
+        821,
+        536,
+        850
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1282,
+      "chars": 182
+    },
+    {
+      "bbox": [
+        609,
+        829,
+        658,
+        843
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 296,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        74,
+        853,
+        277,
+        868
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 28
+    },
+    {
+      "bbox": [
+        142,
+        873,
+        592,
+        934
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 4750,
+      "chars": 826
+    },
+    {
+      "bbox": [
+        609,
+        919,
+        658,
+        934
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 264,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        676,
+        456,
+        952,
+        512
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 563,
+      "chars": 129
+    },
+    {
+      "bbox": [
+        698,
+        516,
+        927,
+        554
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1421,
+      "chars": 206
+    },
+    {
+      "bbox": [
+        900,
+        552,
+        949,
+        565
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        677,
+        566,
+        952,
+        621
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 781,
+      "chars": 165
+    },
+    {
+      "bbox": [
+        675,
+        797,
+        952,
+        827
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 452,
+      "chars": 64
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2672,
+    "completion_tokens": 2002,
+    "total_tokens": 4674
+  },
+  "layout_ms": 3468,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "d7285cde8eb247982930166aed42dedb8b92151c8140fe18bcf67f35276164c2",
+  "schema": 1,
+  "cache_key": "b3b0ce15f1de742cb88cbd67fe1dc826b45612717c21d1c4cbfeff320a7ce8c2",
+  "pdf_page": 244,
+  "source": "D:\\Work\\Problem-Solving-Book\\Quantum Field Theory for the Gifted Amateur做题本\\Quantum Field Theory for the Gifted Amateur (Tom Lancaster, Stephen J. Blundell) (Z-Library).pdf",
+  "render_seconds": 0.047,
+  "ocr_seconds": 33.688
+}
