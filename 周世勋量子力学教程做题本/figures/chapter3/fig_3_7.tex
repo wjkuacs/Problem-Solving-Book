@@ -1,0 +1,53 @@
+\begin{tikzpicture}[scale=1.25, >=Latex]
+  % 坐标轴
+  \draw[->] (0,0) -- (0,4.2) node[left] {$z$};
+  \draw[->] (0,0) -- (2.6,0) node[below] {$y$};
+  \draw[->] (0,0) -- (-1.65,-1.2) node[below left] {$x$};
+
+  % xy 平面投影线与方位角 phi
+  \draw[thin, gray!70] (0,0) -- (1.15,-0.55);
+  \draw[->] (-0.48,-0.35) arc[start angle=216, end angle=334, radius=0.58];
+  \node[below] at (0.18,-0.58) {$\varphi$};
+
+  % 圆环电流（三维透视椭圆环）
+  \def\yc{2.75}
+  \def\rout{1.55}
+  \def\rin{1.15}
+  \def\ryout{0.46}
+  \def\ryin{0.31}
+
+  % 环填充（外环减内环）
+  \fill[gray!28, even odd rule]
+    (0,\yc) ellipse[x radius=\rout, y radius=\ryout]
+    (0,\yc) ellipse[x radius=\rin, y radius=\ryin];
+
+  % 外轮廓与内轮廓
+  \draw[thick] (0,\yc) ellipse[x radius=\rout, y radius=\ryout];
+  \draw[thick] (0,\yc) ellipse[x radius=\rin, y radius=\ryin];
+
+  % z 轴穿过环的遮挡重绘（上半部分可见）
+  \draw[thick, white, line width=2.4pt] (0,\yc+\ryin) -- (0,\yc+\ryout+0.05);
+  \draw[->] (0,\yc-\ryin+0.02) -- (0,4.2) node[left] {$z$};
+
+  % 右侧截面 dS（阴影椭圆）
+  \fill[pattern=north east lines, pattern color=black!80]
+    (1.35,\yc) ellipse[x radius=0.20, y radius=0.11];
+  \draw[thick] (1.35,\yc) ellipse[x radius=0.20, y radius=0.11];
+  \node[right] at (1.62,\yc) {$\mathrm{d}S$};
+
+  % 前侧截面与电流密度 J_{e\varphi}
+  \fill[pattern=north east lines, pattern color=black!80]
+    (-0.35,\yc-0.37) ellipse[x radius=0.12, y radius=0.09];
+  \draw[thick] (-0.35,\yc-0.37) ellipse[x radius=0.12, y radius=0.09];
+  \draw[->, thick] (-0.18,\yc-0.38) arc[start angle=-98, end angle=-75, radius=1.55]
+    node[midway, below=1pt] {$J_{e\varphi}$};
+
+  % 半径 r\sin\theta 标注
+  \draw[<->, thin] (0,\yc) -- (1.15,\yc) node[midway, above=2pt, fill=white, inner sep=1pt] {\small $r\sin\theta$};
+
+  % 矢径 r 与极角 theta
+  \draw[->, thick] (0,0) -- (1.33,\yc-0.08) node[midway, right=2pt] {$r$};
+  \draw[->] (0,0.85) arc[start angle=90, end angle=64, radius=0.85];
+  \node at (0.24,1.02) {$\theta$};
+  \node[left] at (-0.05,-0.05) {$O$};
+\end{tikzpicture}

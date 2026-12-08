@@ -1,0 +1,36 @@
+\usepackage[a4paper,left=22mm,right=22mm,top=22mm,bottom=21mm,headheight=16pt]{geometry}
+\usepackage{amsmath,amssymb,mathtools,esint,bm,enumitem,graphicx,booktabs,array,tabularx}
+\usepackage{siunitx,fancyhdr,tcolorbox,tikz,pgfplots,circuitikz}
+\tcbuselibrary{skins,breakable}
+\pgfplotsset{compat=1.18}
+\usetikzlibrary{arrows.meta,calc,patterns,decorations.pathmorphing,decorations.markings,decorations.pathreplacing,positioning,angles,quotes,shapes.geometric,intersections,3d}
+\usepackage[unicode,hidelinks,bookmarksopen=true,bookmarksopenlevel=1,pdftitle={周世勋量子力学教程做题本}]{hyperref}
+\usepackage{bookmark}
+\pdfstringdefDisableCommands{\def\quad{ }}
+\everymath{\displaystyle}
+\setlength{\lineskiplimit}{5pt}
+\setlength{\lineskip}{5pt}
+\setlength{\parindent}{2em}
+\setlength{\emergencystretch}{3em}
+\linespread{1.08}
+\setlist[enumerate]{label=(\arabic*),leftmargin=2.3em,itemsep=.25em,topsep=.35em,parsep=0pt}
+\setlist[itemize]{nosep,leftmargin=2em}
+\widowpenalty=10000
+\clubpenalty=10000
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small 周世勋《量子力学教程》（第3版）做题本}
+\fancyhead[R]{\small\nouppercase{\leftmark}}
+\fancyfoot[C]{\thepage}
+\newcommand{\bookchapter}[2]{\clearpage\setcounter{chapter}{#1}\markboth{第 #1 章\quad #2}{}\phantomsection\addcontentsline{toc}{chapter}{第 #1 章\quad #2}}
+\newcommand{\booksection}[1]{\clearpage\phantomsection\addcontentsline{toc}{section}{#1}}
+\newcounter{probidx}
+\newenvironment{problem}[2]{%
+ \clearpage\stepcounter{probidx}\pdfbookmark[2]{#1}{prob:\theprobidx}%
+ \begin{tcolorbox}[enhanced,colback=gray!7,colframe=gray!65,boxrule=.5pt,leftrule=2.5pt,arc=1pt,left=7pt,right=7pt,top=4pt,bottom=4pt,before skip=0pt,after skip=9pt]
+ \textbf{\large #1}\hfill{\small #2}\end{tcolorbox}\par\noindent
+}{\par\vfill\clearpage}
+\newcommand{\avg}[1]{\left\langle #1\right\rangle}
+\newcommand{\dd}{\mathrm{d}}
+\newcommand{\ee}{\mathrm{e}}
+\newcommand{\ii}{\mathrm{i}}
+\tikzset{>=Latex,axis/.style={->,thin},vec/.style={->,thick},wall/.style={pattern=north east lines,pattern color=gray!60},spring/.style={decorate,decoration={coil,aspect=.4,segment length=2.5mm,amplitude=1.5mm}}}
