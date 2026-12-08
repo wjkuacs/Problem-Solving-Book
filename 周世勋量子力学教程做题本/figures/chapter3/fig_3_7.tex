@@ -1,6 +1,6 @@
 \begin{tikzpicture}[scale=1.25, >=Latex]
   % 坐标轴
-  \draw[->] (0,0) -- (0,4.2) node[left] {$z$};
+  \draw[->] (0,0) -- (0,4.25) node[left] {$z$};
   \draw[->] (0,0) -- (2.6,0) node[below] {$y$};
   \draw[->] (0,0) -- (-1.65,-1.2) node[below left] {$x$};
 
@@ -13,8 +13,8 @@
   \def\yc{2.75}
   \def\rout{1.55}
   \def\rin{1.15}
-  \def\ryout{0.46}
-  \def\ryin{0.31}
+  \def\ryout{0.52}
+  \def\ryin{0.36}
 
   % 环填充（外环减内环）
   \fill[gray!28, even odd rule]
@@ -25,9 +25,8 @@
   \draw[thick] (0,\yc) ellipse[x radius=\rout, y radius=\ryout];
   \draw[thick] (0,\yc) ellipse[x radius=\rin, y radius=\ryin];
 
-  % z 轴穿过环的遮挡重绘（上半部分可见）
-  \draw[thick, white, line width=2.4pt] (0,\yc+\ryin) -- (0,\yc+\ryout+0.05);
-  \draw[->] (0,\yc-\ryin+0.02) -- (0,4.2) node[left] {$z$};
+  % z 轴在环后侧部分保持清晰，前侧环遮挡 z 轴
+  \draw[->] (0,\yc+\ryin) -- (0,4.25) node[left] {$z$};
 
   % 右侧截面 dS（阴影椭圆）
   \fill[pattern=north east lines, pattern color=black!80]
@@ -35,15 +34,15 @@
   \draw[thick] (1.35,\yc) ellipse[x radius=0.20, y radius=0.11];
   \node[right] at (1.62,\yc) {$\mathrm{d}S$};
 
-  % 前侧截面与电流密度 J_{e\varphi}
+  % 前侧截面与电流密度 J_{e\varphi}（避开 z 轴）
   \fill[pattern=north east lines, pattern color=black!80]
-    (-0.35,\yc-0.37) ellipse[x radius=0.12, y radius=0.09];
-  \draw[thick] (-0.35,\yc-0.37) ellipse[x radius=0.12, y radius=0.09];
-  \draw[->, thick] (-0.18,\yc-0.38) arc[start angle=-98, end angle=-75, radius=1.55]
-    node[midway, below=1pt] {$J_{e\varphi}$};
+    (-0.72,\yc-0.37) ellipse[x radius=0.11, y radius=0.085];
+  \draw[thick] (-0.72,\yc-0.37) ellipse[x radius=0.11, y radius=0.085];
+  \draw[->, thick] (-0.56,\yc-0.41) arc[start angle=-110, end angle=-94, radius=1.65];
+  \node[below] at (-0.36,\yc-0.46) {$J_{e\varphi}$};
 
-  % 半径 r\sin\theta 标注
-  \draw[<->, thin] (0,\yc) -- (1.15,\yc) node[midway, above=2pt, fill=white, inner sep=1pt] {\small $r\sin\theta$};
+  % 半径 r\sin\theta 标注（置于内孔上方空白处，不触碰椭圆）
+  \draw[<->, thin] (0,\yc) -- (1.15,\yc) node[pos=0.43, above=1.5pt] {\small $r\sin\theta$};
 
   % 矢径 r 与极角 theta
   \draw[->, thick] (0,0) -- (1.33,\yc-0.08) node[midway, right=2pt] {$r$};
