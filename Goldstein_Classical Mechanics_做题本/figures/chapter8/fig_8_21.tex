@@ -1,0 +1,20 @@
+\begin{tikzpicture}[scale=1.0]
+  % Horizontal track
+  \draw[thick] (-1.6,0) -- (3.4,0);
+  % Flywheel center (0,0) radius 1.0
+  \draw[thick] (0,0) circle (1.0);
+  \fill (0,0) circle (1.8pt);
+  \node[font=\small] at (0,0.45) {$M$};
+  % Radius vector a
+  \draw[->] (0,0) -- (-130:1.0) node[midway, left=-1pt, font=\small] {$a$};
+  % Point on circumference at 30 deg
+  \coordinate (P) at (30:1.0);
+  % Suspension point on track
+  \coordinate (S) at (2.1,0);
+  % Connecting rod of length a
+  \draw[thick] (P) -- (S) node[midway, above right=-2pt, font=\small] {$a$};
+  % Pendulum of length l and mass m
+  \coordinate (M) at ($(S)+(-120:1.5)$);
+  \draw[thick] (S) -- (M) node[midway, right, font=\small] {$l$};
+  \fill (M) circle (2.2pt) node[right=2pt, font=\small] {$m$};
+\end{tikzpicture}

@@ -1,0 +1,13 @@
+\begin{tikzpicture}[scale=1.0]
+  % Ground line
+  \draw[thick] (-2.2,0) -- (2.2,0);
+  % Big cylinder of radius R (truncated slightly at bottom as in book)
+  \draw[thick] (-1.35,0) arc (205:-25:1.5);
+  % Center of big cylinder at (0, 0.634)
+  \coordinate (C1) at (0,0.634);
+  \draw[->] (C1) -- ++(30:1.5) node[midway, below right=-2pt, font=\small] {$R$};
+  % Small hoop of radius r on top: center at (0, 0.634 + 1.5 + 0.75) = (0, 2.884)
+  \coordinate (C2) at (0,2.884);
+  \draw[thick] (C2) circle (0.75);
+  \draw[->] (C2) -- ++(25:0.75) node[midway, below right=-2pt, font=\small] {$r$};
+\end{tikzpicture}

@@ -1,0 +1,348 @@
+\bookchapter{3}{The Central Force Problem}
+\booksection{Derivations}
+\begin{problem}{Derivation 3.1}{Chapter 3}
+Consider a system in which the total forces acting on the particles consist of conservative forces $\vec{F}_i'$ and frictional forces $\vec{f}_i$ proportional to the velocity. Show that for such a system the virial theorem holds in the form
+
+\[
+\overline {{{T}}} = - \frac {1}{2} \overline {{\sum_ {i} \vec{F} _ {i} ^ {\prime} \cdot \vec{r} _ {i}}},
+\]
+
+providing the motion reaches a steady state and is not allowed to die down as a result of the frictional forces.
+\end{problem}
+
+\begin{problem}{Derivation 3.2}{Chapter 3}
+By expanding $e \sin \psi$ in a Fourier series in $\omega t$, show that Kepler's equation has the formal solution
+
+\[
+\psi = \omega t + \sum_{n=1}^{\infty} \frac{2}{n} J_n(ne) \sin n \omega t,
+\]
+
+where $J_{n}$ is the Bessel function of order $n$. For small argument, the Bessel function can be approximated in a power series of the argument. Accordingly, from this result derive the first few terms in the expansion of $\psi$ in powers of $e$.
+\end{problem}
+
+\begin{problem}{Derivation 3.3}{Chapter 3}
+If the difference $\psi -\omega t$ is represented by $\rho$, Kepler's equation can be written
+
+\[
+\rho = e \sin (\omega t + \rho).
+\]
+
+Successive approximations to $\rho$ can be obtained by expanding $\rho$ in $\rho$ and then by using $\rho$ by its equation given that the first approximation by $\rho$ is given by
+
+\[
+\tan \rho_ {1} = \frac {e \sin \omega t}{1 - e \cos \omega t},
+\]
+
+and that the next approximation is found from
+
+\[
+\sin^ {3} (\rho_ {2} - \rho_ {1}) = - \frac {1}{6} e ^ {3} \sin (\omega t + \rho_ {1}) (1 + e \cos \omega t),
+\]
+
+an expression that is accurate through terms of order $e^4$
+\end{problem}
+
+\begin{problem}{Derivation 3.4}{Chapter 3}
+Show that for repulsive scattering, Eq. (3.96) for the angle of scattering as a function of the impact parameter, $s$, can be rewritten as
+
+\[
+\Theta = \pi - 4 s \int_ {0} ^ {1} \frac {\rho d \rho}{\sqrt {r _ {n} ^ {2} \left(1 - \frac {V}{E}\right) ^ {2} - s ^ {2} (1 - \rho^ {2})}},
+\]
+
+or
+
+\[
+\Theta = \pi - 4 s \int_ {0} ^ {1} \frac {d \rho}{\sqrt {\frac {r _ {m} ^ {2}}{\rho^ {2} E} (V (r _ {m}) - V (r)) + s ^ {2} (2 - \rho^ {2})}},
+\]
+
+by changing the variable of integration to some function $f(r)$. Show that a representative singular in the limit $r \to r_m$. Because of the definite limits, these formulas have advantages for numerical computation of $\phi(s)$ and allow naturally for use of Gauss-Legendature schemes.
+\end{problem}
+
+\begin{problem}{Derivation 3.5}{Chapter 3}
+Apply the formulation of the preceding exercise to compute numerically $\Theta(s)$ and the differential cross section of $\sigma(\Theta)$ for the repulsive potential
+
+\[
+V = \frac {v _ {0}}{1 + r}
+\]
+
+and for a total energy $E = 1.2V_{0}$. It is suggested that 16-point Gauss-Legendre quadrature will give adequate accuracy. Does the scattering exhibit a rainbow?
+\end{problem}
+
+\begin{problem}{Derivation 3.6}{Chapter 3}
+If a repulsive potential drops of monotonically with $r$, then for energies high compared to $V(r_m)$ the angle of scattering will be small. Under these conditions show that Eq. (3.97) can be manipulated so that the deflection angle is given approximately by
+
+\[
+\Theta = \frac {1}{E} \int_ {0} ^ {1} \frac {(V (u _ {m}) - V (u)) d y}{(1 - y ^ {2}) ^ {3 / 2}},
+\]
+
+where $y$, obviously, is $u / u_{m}$.
+
+Show further, that if $V(u)$ is of the form $Cu^n$, where $n$ is a positive integer, then in the high-energy limit the cross section is proportional to $\Theta^{-2(1 + 1 / n)}$.
+\end{problem}
+
+\begin{problem}{Derivation 3.7}{Chapter 3}
+\begin{enumerate}
+  \item Show that the angle of recoil of the target particle relative to the incident direction of the scattered particle is simply $\Phi = \frac{1}{2} (\pi -\Theta)$.
+  \item It is observed that in elastic scattering the scattering cross section is atropic in response to it. What is the corresponding scattering distribution of the re-scattered energy of the incident particle, $E_{1}$, target for the recoil energy of the target particle, $E_{2}$?
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{Derivation 3.8}{Chapter 3}
+Show that the angle of scattering in the laboratory system, $\vartheta$, is related to the energy before scattering, $E_0$, and the energy after scattering $E_{1}$, according to the equation
+
+\[
+\cos \vartheta = \frac {m _ {2} + m _ {1}}{2 m _ {1}} \sqrt {\frac {E _ {1}}{E _ {0}}} - \frac {m _ {2} - m _ {1}}{2 m _ {1}} \sqrt {\frac {E _ {0}}{E _ {1}}} - \frac {m _ {2} Q}{2 m _ {1} \sqrt {E _ {0} E _ {1}}}.
+\]
+\end{problem}
+
+\begin{problem}{Derivation 3.9}{Chapter 3}
+Show that the central force problem is soluble in terms of elliptic functions when the force is a power-law function of the distance with the following fractional exponents:
+
+\[
+n = - \frac {3}{2}, - \frac {5}{2}, - \frac {1}{3}, - \frac {5}{3}, - \frac {7}{3}.
+\]
+\end{problem}
+
+\booksection{Exercises}
+\begin{problem}{Exercise 3.10}{Chapter 3}
+A planet of mass $M$ is in an orbit of eccentricity $e = 1 - \alpha$ where $\alpha \ll 1$, about the Sun. Assume the motion of the Sun can be neglected and that only gravitational forces act. When the planet is at its greatest distance from the Sun, it is struck by a comet of mass $m$, where $m \ll M$ traveling in a tangential direction. Assuming the collision is completely inelastic, find the minimum kinetic energy the comet must have to change the new orbit to a parabola.
+\end{problem}
+
+\begin{problem}{Exercise 3.11}{Chapter 3}
+Two particles move about each other in circular orbits under the influence of gravitational forces, with a period $\tau$. Their motion is suddenly stopped at a given instant of time, and they are then released and allowed to fall into each other. Prove that they collide after a time $\tau / 4\sqrt{2}$.
+\end{problem}
+
+\begin{problem}{Exercise 3.12}{Chapter 3}
+Suppose that there are long-range interactions between atoms in a gas in the form of central forces derivable from a potential
+
+\[
+U (r) = \frac {k}{r ^ {m}},
+\]
+
+where $r$ is the distance between any pair of atoms and $m$ is a positive integer. Assume further that relative to any given atom the other atoms are distributed in space such that their volume density is given by the Boltzmann factor:
+
+\[
+\rho (r) = \frac {N}{V} e ^ {- U (r) / k T},
+\]
+
+where $N$ is the total number of atoms in a volume $V$. Find the addition to the virial of Clausius resulting from these forces between pairs of atoms, and compute the resulting correction to Boyle's law. Take $N$ so large that sums may be replaced by integrals. While closed results can be found for any positive $m$, if desired, the mathematics can be simplified by taking $m = +1$.
+\end{problem}
+
+\begin{problem}{Exercise 3.13}{Chapter 3}
+\begin{enumerate}
+  \item Show that if a particle describes a circular orbit under the influence of an attractive central force directed toward a point on the circle, then the force varies as the inverse-fifth power of the distance.
+  \item Show that for the orbit described the total energy of the particle is zero.
+  \item Find the period of the motion.
+  \item Find $\dot{x}$, $\dot{y}$, and $v$ as a function of angle around the circle and show that all three quantities are infinite as the particle goes through the center of force.
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{Exercise 3.14}{Chapter 3}
+\begin{enumerate}
+  \item For circular and parabolic orbits in an attractive $1 / r$ potential having the same angular momentum, show that the perihelion distance of the parabola is one-half the radius of the circle.
+  \item Prove that in the same central force as in part (a) the speed of a particle at any point in a parabolic orbit is $\sqrt{2}$ times the speed in a circular orbit passing through the same point.
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{Exercise 3.15}{Chapter 3}
+A meteor is observed to strike Earth with a speed $v$, making an angle $\phi$ with the zenith. Suppose that far from Earth the meteor's speed was $v'$ and it was proceeding in a direction making a zenith angle $\phi'$, the effect of Earth's gravity being to pull it into
+
+a hyperbolic orbit intersecting Earth's surface. Show how $v'$ and $\phi'$ can be determined from $v$ and $\phi$ in terms of known constants.
+\end{problem}
+
+\begin{problem}{Exercise 3.16}{Chapter 3}
+Prove that in a Kepler elliptic orbit with small eccentricity $e$ the angular motion of a particle as viewed from the empty focus of the ellipse is uniform (the empty focus is the focus that is not the center of attraction) to first order in $e$. It is this theorem that enables the Ptolemaic picture of planetary motion to be a reasonably accurate approximation. On this picture the Sun is assumed to move uniformly on a circle whose center is shifted from Earth by a distance called the equant. If the equant is taken as the distance between the two foci of the correct elliptical orbit, then the angular motion is thus described by the Ptolemaic picture accurately to first order in $e$.
+\end{problem}
+
+\begin{problem}{Exercise 3.17}{Chapter 3}
+One classic theme in science fiction is a twin planet (``Planet X'') to Earth that is identical in mass, energy, and momentum but is located on the orbit $180^\circ$ out of phase with Earth so that it is hidden from the Sun. However, because of the elliptical nature of the orbit, it is not always completely hidden. Assume this twin planet is in the same Keplerian orbit as Earth in such a manner that it is in aphelion when Earth is in perihelion. Calculate to first order in the eccentricity $e$ the maximum angular separation of the twin and the Sun as viewed from the Earth. Could such a twin be visible from Earth? Suppose the twin planet is in an elliptical orbit having the same size and shape as that of Earth, but rotated $180^\circ$ from Earth's orbit, so that Earth and the twin are in perihelion at the same time. Repeat your calculation and compare the visibility in the two situations.
+\end{problem}
+
+\begin{problem}{Exercise 3.18}{Chapter 3}
+At perigee of an elliptic gravitational orbit a particle experiences an impulse $S$ (cf. Exercise 11, Chapter 2) in the radial direction, sending the particle into another elliptic orbit. Determine the new semimajor axis, eccentricity, and orientation in terms of the old.
+\end{problem}
+
+\begin{problem}{Exercise 3.19}{Chapter 3}
+A particle moves in a force field described by the Yukowa potential
+
+\[
+V (r) = - \frac {k}{r} \exp \left(- \frac {r}{a}\right),
+\]
+
+where $k$ and $\alpha$ are positive.
+
+\begin{enumerate}
+  \item Write the equations of motion and reduce them to the equivalent one-dimensional problem. Use the effective potential to discuss the qualitative nature of the orbits for different values of the energy and the angular momentum.
+  \item Show that if the orbit is nearly circular, the apsides will advance approximately by $\pi \rho /a$ per revolution, where $\rho$ is the radius of the circular orbit.
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{Exercise 3.20}{Chapter 3}
+A uniform distribution of dust in the solar system adds to the gravitational attraction of the Sun on a planet an additional force
+
+\[
+\vec{F} = - m C \vec{r},
+\]
+
+where $m$ is the mass of the planet, $C$ is a constant proportional to the gravitational constant and the density of the dust, and $\vec{r}$ is the radius vector from the Sun to the planet (both considered as points). This additional force is very small compared to the direct Sun--planet gravitational force.
+
+\begin{enumerate}
+  \item Calculate the period for a circular orbit of radius $r_0$ of the planet in this combined field.
+  \item Calculate the period of radial oscillations for slight disturbances from this circular orbit.
+  \item Show that nearly circular orbits can be approximated by a precessing ellipse and find the precession frequency. Is the precession in the same or opposite direction to the orbital angular velocity?
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{Exercise 3.21}{Chapter 3}
+Show that the motion of a particle in the potential field
+
+\[
+V (r) = - \frac {k}{r} + \frac {h}{r ^ {2}}
+\]
+
+is the same as that of the motion under the Kepler potential alone when expressed in terms of a coordinate system rotating or precessing around the center of force.
+
+For negative total energy, show that if the additional potential term is very small compared to the Kepler potential, then the angular speed of precession of the elliptical orbit is
+
+\[
+\dot {\Omega} = \frac {2 \pi m h}{l ^ {2} \tau}.
+\]
+
+The perihelion of Mercury is observed to precess (after correction for known planetary perturbations) at the rate of about  $40''$  of arc per century. Show that this precession could be accounted for classically if the dimensionless quantity
+
+\[
+\eta = \frac {h}{k a}
+\]
+
+(which is a measure of the perturbing inverse-square potential relative to the gravitational potential) were as small as $7 \times 10^{-8}$. (The eccentricity of Mercury's orbit is 0.206, and its period is 0.24 year.)
+\end{problem}
+
+\begin{problem}{Exercise 3.22}{Chapter 3}
+The additional term in the potential behaving as $r^{-2}$ in Exercise 21 looks very much like the centrifugal barrier term in the equivalent one-dimensional potential. Why is it then that the additional force term causes a precession of the orbit, while an addition to the barrier, through a change in $l$, does not?
+\end{problem}
+
+\begin{problem}{Exercise 3.23}{Chapter 3}
+Evaluate approximately the ratio of mass of the Sun to that of Earth, using only the lengths of the year and of the lunar month (27.3 days), and the mean radii of Earth's orbit $(1.49\times 10^{8}\mathrm{km})$ and of the Moon's orbit $(3.8\times 10^{5}\mathrm{km})$.
+\end{problem}
+
+\begin{problem}{Exercise 3.24}{Chapter 3}
+Show that for ellipses motion be a gravitational field the initial speed can be written as
+
+\[
+\dot {r} = \frac {\omega a}{r} \sqrt {a ^ {2} e ^ {2} - (r - a) ^ {2}}.
+\]
+
+Introduce the eccentric anomaly variable $\psi$ in place of $r$ and show that the resulting differential equation in $\psi$ can be integrated immediately to give Kepler's equation.
+\end{problem}
+
+\begin{problem}{Exercise 3.25}{Chapter 3}
+If the eccentricity $e$ is small, Kepler's equation for the eccentric anomaly $\psi$ as a function of $\omega t$, Eq. (3.76), is easily solved on a computer by an iterative technique that treats the $e\sin \psi$ term as of lower order than $\psi$. Denoting $\psi_{n}$ by the $n$th iterative
+
+solution, the obvious iteration relation is
+
+\[
+\psi_ {n} = \omega t + e \sin \psi_ {n - 1}.
+\]
+
+Using this iteration procedure, find the analytic form for an expansion of $\psi$ in powers of $e$ at least through terms in $e^3$.
+\end{problem}
+
+\begin{problem}{Exercise 3.26}{Chapter 3}
+Earth's period between successive perihelion transits (the "anomalistic year") is 365.2596 mean solar days, and the eccentricity of its orbit is 0.0167504. Assuming motion in a Keplerian elliptical orbit, how far does the Earth move in angle in the orbit, starting from perihelion, in a time equal to one-quarter of the anomalistic year? Give your result in degrees to an accuracy of one second of arc or better. Any method may be used, including numerical computation with a calculator or computer.
+\end{problem}
+
+\begin{problem}{Exercise 3.27}{Chapter 3}
+In hyperbolic motion a 1/np potential, the analogue of the eccentric anomaly is $F$ defined by
+
+\[
+r = a (e \cosh F - 1),
+\]
+
+where $a(e - 1)$ is the distance of closest approach. Find the analogue to Kepler's equation giving $t$ from the time of closest approach as a function of $F$.
+\end{problem}
+
+\begin{problem}{Exercise 3.28}{Chapter 3}
+A magnetic monopole is defined (if one exists) by a magnetic field singularity of the form $\vec{B} = br / r^3$, where $b$ is a constant (a measure of the magnetic charge, as it were). Suppose a particle of mass $m$ moves in the field of a magnetic monopole and a central force field derived from the potential $V(r) = -k / r$.
+
+\begin{enumerate}
+  \item Find the form of Newton's equation of motion, using the Lorentz force given by Eq. (1.60). By looking at the product $\vec{r} \times \dot{\vec{p}}$ show that while the mechanical angular momentum is not conserved (the field of force is noncentral) there is a conserved vector
+
+\[
+\vec{D} = \vec{L} - \frac {q b}{c} \frac {\vec{r}}{r}.
+\]
+  \item By paralleling the steps leading from Eq. (3.79) to Eq. (3.82), show that for some $f(r)$ there is a conserved vector analogous to the Laplace-Runge-Lenz vector in which $\vec{D}$ plays the same role as $\vec{L}$ in the pure Kepler force problem.
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{Exercise 3.29}{Chapter 3}
+If all the momentum vectors of a particle along its trajectory are translated so as to start from the center of force, then the heads of the vectors trace out the particle's hodograph, a locus curve of considerable antiquity in the history of mechanics, with something of a revival in connection with space vehicle dynamics. By taking the cross product of L with the Laplace–Runge–Lenz vector A, show that the hodograph for elliptical Kepler motion is a circle of radius $mk/l$ with origin on the y axis displaced a distance $A/l$ from the center of force.
+\end{problem}
+
+\begin{problem}{Exercise 3.30}{Chapter 3}
+What changes, if any, would there be in Rutherford scattering if the Coulomb force were attractive, instead of repulsive?
+\end{problem}
+
+\begin{problem}{Exercise 3.31}{Chapter 3}
+Examine the scattering produced by a repulsive central force $f = kr^{-3}$. Show that the differential cross section is given by
+
+\[
+\sigma (\Theta) d \Theta = \frac {k}{2 E} \frac {(1 - x) d x}{x ^ {2} (2 - x) ^ {2} \sin \pi x},
+\]
+
+where $x$ is the ratio of $\Theta/\pi$ and $E$ is the energy.
+\end{problem}
+
+\begin{problem}{Exercise 3.32}{Chapter 3}
+A central force potential frequently encountered in nuclear physics is the rectangular well, defined by the potential
+
+\[
+\begin{array}{l l} V = 0 & r > a \\ = - V _ {0} & r \leq a. \end{array}
+\]
+
+Show that the scattering produced by such a potential in classical mechanics is identical with the refraction of light rays by a sphere of radius $a$ and relative index of refraction
+
+\[
+n = \sqrt {\frac {E + V _ {0}}{E}}.
+\]
+
+(This equivalence demonstrates why it was possible to explain refraction phenomena both by Huygen's waves and by Newton's mechanical corpuscles.) Show also that the differential cross section is
+
+\[
+\sigma (\Theta) = \frac {n ^ {2} a ^ {2}}{4 \cos \frac {\Theta}{2}} \frac {(n \cos \frac {\Theta}{2} - 1) (n - \cos \frac {\Theta}{2})}{(1 + n ^ {2} - 2 n \cos \frac {\Theta}{2}) ^ {2}}.
+\]
+
+What is the total cross section?
+\end{problem}
+
+\begin{problem}{Exercise 3.33}{Chapter 3}
+A particle of mass $m$ is constrained to move under gravity without friction on the inside of a paraboloid of revolution whose axis is vertical. Find the one-dimensional problem equivalent to its motion. What is the condition on the particle's initial velocity to produce circular motion? Find the period of small oscillations about this circular motion.
+\end{problem}
+
+\begin{problem}{Exercise 3.34}{Chapter 3}
+Consider a truncated repulsive Coulomb potential defined as
+
+\[
+\begin{array}{l l} V = \frac {k}{r} & r > a \\ = \frac {k}{a} & r \leq a. \end{array}
+\]
+
+For a particle of total energy $E > k/a$, obtain expressions for the scattering angle $\Theta$ as a function of $s/s_0$, where $s_0$ is the impact parameter for which the periapsis occurs at the point $r = a$. (The formulas can be given in closed form but they are not simple!) Make a numerical plot of $\Theta$ versus $s/s_0$ for the special case $E = 2k/a$. What can you deduce about the angular scattering cross section from the dependence of $\Theta$ on $s/s_0$ for this particular case?
+\end{problem}
+
+\begin{problem}{Exercise 3.35}{Chapter 3}
+Another version of the truncated repulsive Coulomb potential has the form
+
+\[
+\begin{array}{l l} V = \frac {k}{r} - \frac {k}{a} & r <  a \\ = 0 & r > a. \end{array}
+\]
+
+Obtain closed-form expressions for the scattering angle and the differential scattering cross section. These are most conveniently expressed in terms of a parameter measuring the distance of closest approach in units of $a$. What is the total cross section?
+\end{problem}
+
+\begin{problem}{Exercise 3.36}{Chapter 3}
+The restricted three-body problem consists of two masses in circular orbits about each other and a third body of much smaller mass whose effect on the two larger bodies can be neglected.
+
+\begin{enumerate}
+  \item Define an effective potential $V(x, y)$ for this problem where the $x$ axis is the line of the two larger masses. Sketch the function $V(x, 0)$ and show that there are two ``valleys'' (points of stable equilibrium) corresponding to the two masses. Also show that there are three ``hills'' (three points of unstable equilibrium).
+  \item Using a computer program, calculate some orbits for the restricted three-body problem. Many orbits will end with ejection of the smaller mass. Start by assuming a position and a vector velocity for the small mass.
+\end{enumerate}
+\end{problem}

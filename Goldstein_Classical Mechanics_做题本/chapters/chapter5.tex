@@ -1,0 +1,217 @@
+\bookchapter{5}{The Rigid Body Equations of Motion}
+\booksection{Derivations}
+\begin{problem}{Derivation 5.1}{Chapter 5}
+If $\mathbf{R}_i$ is an antisymmetric matrix associated with the coordinates of the $i$th mass point of a system, with elements $R_{mn} = \epsilon_{mnl}x_l$ show that the matrix of the inertia tensor can be written as
+
+\[
+\mathbf{I} = - m _ {i} (\mathbf{R} _ {i}) ^ {2}.
+\]
+\end{problem}
+
+\begin{problem}{Derivation 5.2}{Chapter 5}
+Show directly by vector manipulation that the definition of the moment of inertia as
+
+\[
+I = m _ {i} (\vec{r} _ {i} \times \vec{n}) \cdot (\vec{r} _ {i} \times \vec{n})
+\]
+
+reduces to Eq. (5.18).
+\end{problem}
+
+\begin{problem}{Derivation 5.3}{Chapter 5}
+Prove that for a general rigid body motion about a fixed point, the time variation of the kinetic energy $T$ is given by
+
+\[
+\frac {d T}{d t} = \vec{\omega} \cdot \vec{N}.
+\]
+\end{problem}
+
+\begin{problem}{Derivation 5.4}{Chapter 5}
+Derive Euler's equations of motion, Eq. (5.39'), from the Lagrange equation of motion, in the form of Eq. (1.53), for the generalized coordinate $\psi$.
+\end{problem}
+
+\begin{problem}{Derivation 5.5}{Chapter 5}
+Equation (5.38) holds for the motions of systems that are not rigid, relative to a chosen rotating set of coordinates. For general nonrigid motion, if the rotating axes are chosen to coincide with the (instantaneous) principal axes of the continuous system, show that Eqs. (5.39) are to be replaced by
+
+\[
+\frac {d (I _ {i} \omega_ {i})}{d t} + \epsilon_ {i j k} \omega_ {j} \omega_ {k} I _ {k} - \omega_ {i} \frac {d I _ {i}}{d t} = N _ {i}, \quad i = 1, 2, 3,
+\]
+
+where
+
+\[
+I _ {i} = \int d V \rho (\vec{r}) \epsilon_ {i j k} x _ {j} v _ {k} ^ {\prime}
+\]
+
+with $\rho(\vec{r})$ the mass density at point $\vec{r}$, and $\vec{v}'$ the velocity of the system point at $\vec{r}$ relative to the rotating axes. These equations are sometimes known as the \textit{Liouville equations} and have applications for discussing almost-rigid motion, such as that of Earth including the atmosphere and oceans.
+\end{problem}
+
+\begin{problem}{Derivation 5.6}{Chapter 5}
+\begin{enumerate}
+  \item Show that the angular momentum of the torque-free symmetrical top rotates in the body coordinates about the symmetry axis with an angular frequency $\Omega$. Show also that the symmetry axis rotates in space about the fixed direction of the angular momentum with the angular frequency
+
+\[
+\dot {\phi} = \frac {I _ {3} \omega_ {3}}{I _ {1} \cos \theta},
+\]
+
+where  $\phi$  is the Euler angle of the line of nodes with respect to the angular momentum as the space z axis.
+  \item Using the results of Exercise 15, Chapter 4, show that $\omega$ rotates in space about the angular momentum with the same frequency $\dot{\phi}$, but that the angle $\theta'$ between $\omega$ and L is given by
+
+\[
+\sin \theta^ {\prime} = \frac {\Omega}{\dot {\phi}} \sin \theta^ {\prime \prime},
+\]
+
+where $\theta''$ is the inclination of $\vec{\omega}$ to the symmetry axis. Using the data given in Section 5.6, show therefore that Earth's rotation axis and the axis of angular momentum are never more than $1.5\text{ cm}$ apart on Earth's surface.
+  \item Show from parts (a) and (b) that the motion of the force-free symmetrical top can be described in terms of the rotation of a cone fixed in the body whose axis is the symmetry axis, rolling on a fixed cone in space whose axis is along the angular momentum. The angular velocity vector is along the line of contact of the two cones. Show that the same description follows immediately from the Poinsot construction in terms of the inertia ellipsoid.
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{Derivation 5.7}{Chapter 5}
+For the general asymmetrical rigid body, verify analytically the stability theorem shown geometrically above on p. 204 by examining the solution of Euler's equations for small deviations from rotation about each of the principal axes. The direction of $\omega$ is assumed to differ so slightly from a principal axis that the component of $\omega$ along the axis can be taken as constant, while the product of components perpendicular to the axis can be neglected. Discuss the boundedness of the resultant motion for each of the three principal axes.
+\end{problem}
+
+\begin{problem}{Derivation 5.8}{Chapter 5}
+When the rigid body is not symmetrical, an analytic solution to Euler's equation for the torque-free motion cannot be given in terms of elementary functions. Show, however, that the conservation of energy and angular momentum can be used to obtain expressions for the body components of $\omega$ in terms of elliptic integrals.
+\end{problem}
+
+\begin{problem}{Derivation 5.9}{Chapter 5}
+Apply Euler's equations to the problem of the heavy symmetrical top, expressing $\omega_{i}$ in terms of the Euler angles. Show that the two integrals of motion, Eqs. (5.53) and (5.54), can be obtained directly from Euler's equations in this form.
+\end{problem}
+
+\begin{problem}{Derivation 5.10}{Chapter 5}
+Obtain from Euler's equations of motion the condition (5.77) for the uniform precession of a symmetrical top in a gravitational field, by imposing the requirement that the motion be a uniform precession without nutation.
+\end{problem}
+
+\begin{problem}{Derivation 5.11}{Chapter 5}
+Show that the magnitude of the angular momentum for a heavy symmetrical top can be expressed as a function of $\theta$ and the constants of the motion only. Prove that as a result the angular momentum vector precesses uniformly only when there is uniform precession of the symmetry axis.
+\end{problem}
+
+\begin{problem}{Derivation 5.12}{Chapter 5}
+\begin{enumerate}
+  \item Consider a primed set of axes coincident in origin with an inertial set of axes but rotating with respect to the inertial frame with fixed angular velocity $\vec{\omega}_0$. If a system of mass points is subject to forces derived from a conservative potential $V$ depending only on the distance to the origin, show that the Lagrangian for the system in terms of coordinates relative to the primed set can be written as
+
+\[
+L = T ^ {\prime} + \vec{\omega} _ {0} \cdot \vec{L} ^ {\prime} + \frac {1}{2} \vec{\omega} _ {0} \cdot \mathbf{I} ^ {\prime} \cdot \vec{\omega} _ {0} - V,
+\]
+
+where primes indicate the quantities evaluated relative to the primed set of axes. What is the physical significance of each of the two additional terms?
+  \item suppose that $\omega_0$ is in the $x_{2}^{\prime}x_{3}^{\prime}$ plane, and that a symmetric top is constrained to move with its figure axis in the $x_{3}^{\prime}x_{1}^{\prime}$ plane, so that only two Euler angles are needed to describe its orientation. If the body is mounted so that the center of mass is fixed at the origin and $V = 0$, show that the figure axis of the body oscillates about the $x_3'$ axis according to the plane-pendulum equation of motion and find the frequency of small oscillations. This illustrates the principle of the gyro compass.
+\end{enumerate}
+\end{problem}
+
+\booksection{Exercises}
+\begin{problem}{Exercise 5.13}{Chapter 5}
+Two thin rods each of mass $m$ and length $l$ are connected to an ideal (no friction) hinge and a horizontal thread. The system rests on a smooth surface as shown in the figure. At time $t = 0$, the thread is cut. Neglecting the mass of the hinge and the thread, and considering only motion in the $xy$ plane
+
+\begin{enumerate}
+  \item Find the speed at which the hinge hits the floor.
+  \item Find the time it takes for the hinge to hit the floor.
+\end{enumerate}
+\begin{center}
+  \input{figures/chapter5/fig_5_13.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{Exercise 5.14}{Chapter 5}
+What is the height-to-diameter ratio of a right cylinder such that the inertia ellipsoid at the center of the cylinder is a sphere?
+\end{problem}
+
+\begin{problem}{Exercise 5.15}{Chapter 5}
+Find the principal moments of inertia about the center of mass of a flat rigid body in the shape of a $45^{\circ}$ right triangle with uniform mass density. What are the principal axes?
+\end{problem}
+
+\begin{problem}{Exercise 5.16}{Chapter 5}
+Three equal mass points are located at $(a, 0, 0)$, $(0, a, 2a)$, $(0, 2a, a)$. Find the principal moments of inertia about the origin and a set of principal axes.
+\end{problem}
+
+\begin{problem}{Exercise 5.17}{Chapter 5}
+A uniform right circular cone of height $h$, half-angle $\alpha$, and density $\rho$ rolls on its side without slipping on a uniform horizontal plane in such a manner that it returns to its original position in a time $\tau$. Find expressions for the kinetic energy and the components of the angular momentum of the cone.
+\end{problem}
+
+\begin{problem}{Exercise 5.18}{Chapter 5}
+\begin{enumerate}
+  \item A bar of negligible weight and length $l$ has equal mass points $m$ at the two ends. The bar is made to rotate uniformly about an axis passing through the center of the bar and making an angle $\theta$ with the bar. From Euler's equations find the components along the principal axes of the bar of the torque driving the bar.
+  \item From the fundamental torque equation (1.26) find the components of the torque along axes fixed in space. Show that these components are consistent with those found in part (a).
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{Exercise 5.19}{Chapter 5}
+A uniform bar of mass $M$ and length $2l$ is suspended from one end by a spring of force constant $k$. The bar can swing freely only in one vertical plane, and the spring is constrained to move only in the vertical direction. Set up the equations of motion in the Lagrangian formulation.
+\end{problem}
+
+\begin{problem}{Exercise 5.20}{Chapter 5}
+A plane pendulum consists of a uniform rod of length $l$ and negligible thickness with mass $m$, suspended in a vertical plane by one end. At the other end a uniform disk of radius $a$ and mass $M$ is attached so it can rotate freely in its own plane, which is the vertical plane. Set up the equations of motion in the Lagrangian formulation.
+\begin{center}
+  \input{figures/chapter5/fig_5_20.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{Exercise 5.21}{Chapter 5}
+A compound pendulum consists of a rigid body in the shape of a lamina suspended in the vertical plane at a point other than the center of gravity. Compute the period for small oscillations in terms of the radius of gyration about the center of gravity and the separation of the point of suspension from the center of gravity. Show that if the pendulum has the same period for two points of suspension at unequal distances from the center of gravity, then the sum of these distances is equal to the length of the equivalent simple pendulum.
+\end{problem}
+
+\begin{problem}{Exercise 5.22}{Chapter 5}
+A uniform rod slides with its ends inside a smooth vertical circle. If the rod subtends an angle of $120^{\circ}$ at the center of the circle, show that the equivalent simple pendulum has a length equal to the radius of the circle.
+\end{problem}
+
+\begin{problem}{Exercise 5.23}{Chapter 5}
+An automobile is started from rest with one of its doors initially at right angles. If the hinges of the door are toward the front of the car, the door will slam shut as the automobile picks up speed. Obtain a formula for the time needed for the door to close if the acceleration $f$ is constant, the radius of gyration of the door about the axis of rotation is $r_0$, and the center of mass is at a distance $a$ from the hinges. Show that if $f$ is 0.3 m/s$^2$ and the door is a uniform rectangle 1.2 m wide, the time will be approximately 3.04 s.
+\end{problem}
+
+\begin{problem}{Exercise 5.24}{Chapter 5}
+A wheel rolls down a flat inclined surface that makes an angle $\alpha$ with the horizontal. The wheel is constrained so that its plane is always perpendicular to the inclined plane, but it may rotate about the axis normal to the surface. Obtain the solution for the two-dimensional motion of the wheel, using Lagrange's equations and the method of undetermined multipliers.
+\end{problem}
+
+\begin{problem}{Exercise 5.25}{Chapter 5}
+\begin{enumerate}
+  \item Express in terms of Euler's angles the constraint conditions for a uniform sphere rolling without slipping on a flat horizontal surface. Show that they are nonholonomic.
+  \item Set up the Lagrangian equations for this problem by the method of Lagrange multipliers. Show that the translational and rotational parts of the kinetic energy are separately conserved. Are there any other constants of motion?
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{Exercise 5.26}{Chapter 5}
+For the axially symmetric body precessing uniformly in the absence of torques, find analytical solutions for the Euler angles as a function of time.
+\end{problem}
+
+\begin{problem}{Exercise 5.27}{Chapter 5}
+In Section 5.6, the precession of Earth's axis of rotation about the pole was calculated on the basis that there were no torques acting on Earth. Section 5.8, on the other hand, showed that Earth is undergoing a forced precession due to the torques of the Sun and Moon. Actually, both results are valid: The motion of the axis of rotation about the symmetry axis appears as the nutation of the Earth in the course of its forced precession. To prove this statement, calculate $\theta$ and $\dot{\phi}$ as a function of time for a heavy symmetrical top that is given an initial velocity $\dot{\phi}_0$, which is large compared with the net precession velocity $\beta/2a$, but which is small compared with $\omega_3$. Under these conditions, the bounding circles for the figure axis still lie close together, but the orbit of the figure axis appears as in Fig.~5.9(b), that is, shows large loops that move only slowly around the vertical. Show for this case that (5.71) remains valid but now
+
+\[
+x _ {1} = \left(\frac {\beta}{a ^ {2}} - \frac {2 \dot {\phi} _ {0}}{a}\right) \sin^ {2} \theta_ {0}.
+\]
+
+From these values of $\theta$ and $\dot{\phi}$, obtain $\omega_{1}$ and $\omega_{2}$, and show that for $\beta / 2a$ small compared with $\dot{\phi}_{0}$, the vector $\omega$ precesses around the figure axis with an angular velocity
+
+\[
+\Omega = \frac {I _ {3} - I _ {1}}{I _ {1}} \omega_ {3}
+\]
+
+in agreement with Eq. (5.49). Verify from the numbers given in Section 5.6 that $\dot{\phi}_0$ corresponds to a period of about 1600 years, so that $\dot{\phi}_0$ is certainly small compared with the daily rotation and is sufficiently large compared with $\beta /2a$, which corresponds to the precession period of 26,000 years.
+\begin{center}
+  \input{figures/chapter5/fig_5_9.tex}
+  \par\vspace{3pt}{\small Fig.~5.9: The possible shapes for the locus of the figure axis on the unit sphere.}
+\end{center}
+\end{problem}
+
+\begin{problem}{Exercise 5.28}{Chapter 5}
+Suppose that in a symmetrical top each element of mass has a proportionate charge associated with it, so that the $e / m$ ratio is constant—the so-called charged symmetric top. If such a body rotates in a uniform magnetic field the Lagrangian, from (5.108), is
+
+\[
+L = T - \omega_ {l} \cdot L.
+\]
+
+Show that $T$ is a constant (which is a manifestation of the property of the Lorentz force that a magnetic field does no work on a moving charge) and find the other constants of motion. Under the assumption that $\omega_l$ is much smaller than the initial rotational velocity about the figure axis, obtain expressions for the frequencies and amplitudes of nutation and precession. From where do the kinetic energies of nutation and precession come?
+\end{problem}
+
+\begin{problem}{Exercise 5.29}{Chapter 5}
+A homogeneous cube of sides $l$ is initially at rest in unstable equilibrium with one edge in contact with a horizontal plane. The cube is given a small angular displacement and allowed to fall. What is the angular velocity of the cube when one face contacts the plane if:
+
+\begin{enumerate}
+  \item the edge in contact with the plane cannot slide?
+  \item the plane is frictionless so the edge can slide?
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{Exercise 5.30}{Chapter 5}
+A door is constructed of a thin homogeneous material. It has a height of 2 m and a width of 0.9 m. If the door is opened by  $90^{\circ}$  and released from rest, it is observed that the door closes itself in 3 s. Assuming that the hinges are frictionless, what angle do these hinges make with the vertical?
+\end{problem}

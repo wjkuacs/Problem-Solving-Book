@@ -1,0 +1,29 @@
+\begin{tikzpicture}[scale=0.95]
+  % Main beam (tilted at ~35 deg)
+  \draw[thick, fill=white] (-0.4,-0.25) -- (5.2,3.15) -- (5.55,2.85) -- (-0.05,-0.55) -- cycle;
+  % Side edge for 3D thickness
+  \draw[thick] (-0.4,-0.25) -- (-0.4,-0.4) -- (-0.05,-0.7) -- (5.55,2.7) -- (5.55,2.85);
+  \draw[thick] (-0.05,-0.55) -- (-0.05,-0.7);
+
+  % Rotation arrow omega at bottom-left end
+  \draw[->] (-0.35,0.2) arc (130:350:0.25);
+  \node[font=\small] at (-0.25,0.65) {$\omega$};
+
+  % Spring K along main beam
+  \draw[thick, decorate, decoration={coil,aspect=0.5,segment length=3.2mm,amplitude=2.2mm}]
+    (0.0,0.0) -- (3.0,1.82);
+  \node[font=\small] at (1.15,1.25) {$K$};
+
+  % Cross beam (perpendicular rails)
+  \draw[thick, fill=white] (1.6,2.15) -- (4.8,0.25) -- (5.15,0.5) -- (1.95,2.4) -- cycle;
+  \draw[thick] (1.6,2.15) -- (1.6,2.0) -- (4.8,0.1) -- (5.15,0.35) -- (5.15,0.5);
+  \draw[thick] (4.8,0.25) -- (4.8,0.1);
+
+  % Spring k along cross beam
+  \draw[thick, decorate, decoration={coil,aspect=0.5,segment length=2.6mm,amplitude=1.8mm}]
+    (3.35,1.4) -- (2.15,2.1);
+  \node[font=\small] at (2.95,2.05) {$k$};
+
+  % Mass m
+  \fill (2.05,2.15) circle (2.5pt) node[above=2pt, font=\small] {$m$};
+\end{tikzpicture}

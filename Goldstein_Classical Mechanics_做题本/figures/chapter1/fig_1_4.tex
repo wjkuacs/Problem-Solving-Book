@@ -1,0 +1,20 @@
+\begin{tikzpicture}[scale=1.1]
+  \coordinate (O) at (0,0);
+  \coordinate (P1) at (-55:2.2);
+  \coordinate (P2) at ($(P1)+(-115:2.0)$);
+
+  % Vertical dashed reference lines
+  \draw[dashed] (O) -- ++(0,-2.6);
+  \draw[dashed] (P1) -- ++(0,-2.4);
+
+  % Rods
+  \draw[thick] (O) -- (P1) -- (P2);
+
+  % Mass points
+  \fill (P1) circle (2.2pt);
+  \fill (P2) circle (2.2pt);
+
+  % Angles
+  \draw[->] (0,-0.75) arc (-90:-55:0.75) node[midway, below right=-1pt, font=\small] {$\theta_1$};
+  \draw[->] ($(P1)+(0,-0.75)$) arc (-90:-115:0.75) node[midway, below left=-1pt, font=\small] {$\theta_2$};
+\end{tikzpicture}

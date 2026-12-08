@@ -1,0 +1,20 @@
+\begin{tikzpicture}[scale=1.0]
+  % Ceiling
+  \draw[thick] (-2.6,2.0) -- (2.6,2.0);
+  % Bar
+  \draw[thick] (-1.2,0) rectangle (1.2,-0.22);
+  \node[above=1pt, font=\small] at (0,0) {$m$};
+  \node[below=1pt, font=\small] at (0,-0.22) {$l$};
+  % Left spring
+  \draw[thick, decorate, decoration={coil,aspect=0.45,segment length=2mm,amplitude=1.5mm}] (-2.0,2.0) -- (-1.2,0);
+  \node[right=4pt, font=\small] at (-1.6,1.15) {$k$};
+  \draw[dashed] (-2.0,2.0) -- (-2.0,0.4);
+  \draw (-2.0,0.9) arc (-90:-68:1.1);
+  \node[font=\small] at (-1.78,0.6) {$\theta_0$};
+  % Right spring
+  \draw[thick, decorate, decoration={coil,aspect=0.45,segment length=2mm,amplitude=1.5mm}] (2.0,2.0) -- (1.2,0);
+  \node[left=4pt, font=\small] at (1.6,1.15) {$k$};
+  \draw[dashed] (2.0,2.0) -- (2.0,0.4);
+  \draw (2.0,0.9) arc (-90:-112:1.1);
+  \node[font=\small] at (1.78,0.6) {$\theta_0$};
+\end{tikzpicture}

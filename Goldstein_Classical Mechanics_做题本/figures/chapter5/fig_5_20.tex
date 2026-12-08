@@ -1,0 +1,19 @@
+\begin{tikzpicture}[scale=1.0]
+  % Suspension point and rod
+  \coordinate (S) at (1.8,2.2);
+  \coordinate (A) at (0,0.4);
+  \fill (S) circle (2pt);
+  \node[font=\small, align=left, right=6pt] at (S) {suspension\\point};
+  \draw[->] (2.25,2.2) -- (1.92,2.2);
+
+  % Rod (double line / thick bar)
+  \draw[thick] ($(S)+(-0.04,0.04)$) -- ($(A)+(-0.04,0.04)$);
+  \draw[thick] ($(S)+(0.04,-0.04)$) -- ($(A)+(0.04,-0.04)$);
+
+  % Disk attached at A
+  \coordinate (C) at (0,-0.15);
+  \draw[thick] (C) circle (0.55);
+  \fill (A) circle (1.5pt);
+  \node[font=\small, align=right, left=14pt] at (A) {attachment\\point};
+  \draw[->] (-0.65,0.4) -- (-0.15,0.4);
+\end{tikzpicture}

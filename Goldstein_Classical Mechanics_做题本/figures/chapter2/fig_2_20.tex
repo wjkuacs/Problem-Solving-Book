@@ -1,0 +1,18 @@
+\begin{tikzpicture}[scale=1.1]
+  % Ground with hatching
+  \fill[wall] (-0.8,-0.25) rectangle (4.2,0);
+  \draw[thick] (-0.8,0) -- (4.2,0);
+
+  % Wedge of angle alpha
+  \draw[thick] (0,0) -- (3.0,0) -- (3.0,1.9) -- cycle;
+  \node at (2.15,0.65) {$M$};
+
+  % Angle alpha
+  \draw (0.65,0) arc (0:32.35:0.65);
+  \node[font=\small] at (0.85,0.22) {$\alpha$};
+
+  % Particle m on incline
+  \coordinate (P) at (1.75, 1.11);
+  \fill ($(P)+(122.35:0.09)$) circle (2.2pt);
+  \node[font=\small] at ($(P)+(122.35:0.32)$) {$m$};
+\end{tikzpicture}

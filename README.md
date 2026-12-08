@@ -26,6 +26,7 @@
 | 张汉壮《力学》 | 第一至十一章（例题 95 + 习题 316），共 411 题（一页一题，含 202 幅 TikZ 题图） | [进入](张汉壮力学做题本/README.md) | [main.pdf](张汉壮力学做题本/main.pdf) |
 | 强元棨、程稼夫《物理学大题典·力学》 | 第一至十二章，共 1054 题 | [进入](物理学大题典_力学篇_做题本/README.md) | [main.pdf](物理学大题典_力学篇_做题本/main.pdf) |
 | 朗道、栗弗席兹《力学》（第五版） | 第 1–7 章全部习题，共 96 题（一页一题，含 23 个 TikZ 题图文件） | [进入](朗道力学做题本/README.md) | [main.pdf](朗道力学做题本/main.pdf) |
+| Goldstein《Classical Mechanics》（第 3 版） | 第 1–13 章（Derivations 107 + Exercises 234），共 341 题；英文原文（一页一题，含 21 幅 TikZ 题图） | [进入](Goldstein_Classical%20Mechanics_做题本/README.md) | [main.pdf](Goldstein_Classical%20Mechanics_做题本/main.pdf) |
 | 程稼夫《中学奥林匹克竞赛物理教程·力学篇》（第 2 版） | 第一至九章（随堂练习 + 典型例题 + 本章习题），共 531 题（一页一题，含 321 幅 TikZ 题图） | [进入](程稼夫高中物理竞赛教程力学篇/README.md) | [main.pdf](程稼夫高中物理竞赛教程力学篇/main.pdf) |
 | 刘玉鑫《热学》 | 第一至七章，共 236 题 | [进入](刘玉鑫热学做题本/) | [main.pdf](刘玉鑫热学做题本/main.pdf) |
 | 林宗涵《热力学与统计物理学》 | 第 1—11 章，正文编号例子 21＋课后习题 120，共 141 题（一页一题，3 幅 TikZ 题图） | [进入](林宗涵热力学与统计物理做题本/README.md) | [main.pdf](林宗涵热力学与统计物理做题本/main.pdf) |
@@ -62,6 +63,7 @@
 | Griffiths《量子力学概论》 | 第 1–12 章及附录，550 题（例题＋习题），40 幅 TikZ 题图 | [进入](格里菲斯量子力学概论做题本/README.md) | [main.pdf](格里菲斯量子力学概论做题本/main.pdf) |
 | 张永德等《物理学大题典·量子力学》 | 第一至十一章，共 695 题（一页一题，含 71 幅 TikZ 题图） | [进入](物理学大题典_量子力学_做题本/README.md) | [main.pdf](物理学大题典_量子力学_做题本/main.pdf) |
 | 杨保忠等《物理学大题典·原子、亚原子与相对论物理学》 | 第一至二十一章，共 780 题（一页一题，含 82 幅 TikZ 题图） | [进入](物理学大题典_原子亚原子_相对论物理篇_做题本/README.md) | [main.pdf](物理学大题典_原子亚原子_相对论物理篇_做题本/main.pdf) |
+| Srednicki《Quantum Field Theory》 | 全书 97 章，255 题；英文原文，附 203 条被引用公式；12 幅原图以 2 个 TikZ 图版重绘 | [进入](Srednicki_%20Quantum%20field%20theory_做题本/README.md) | [main.pdf](Srednicki_%20Quantum%20field%20theory_做题本/main.pdf) |
 
 ### 综合题集
 

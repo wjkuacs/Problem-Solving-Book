@@ -1,0 +1,15 @@
+\begin{tikzpicture}[scale=1.0]
+  % Cylinder axis
+  \draw[thick] (0,-0.5) -- (0,0.1);
+  \draw[thick] (0,2.5) -- (0,3.1);
+  % Cylinder body
+  \draw[thick] (-0.5,0.25) -- (-0.5,2.35);
+  \draw[thick] (0.5,0.25) -- (0.5,2.35);
+  \draw[thick] (0,2.35) ellipse (0.5 and 0.16);
+  \draw[thick] (-0.5,0.25) arc (180:360:0.5 and 0.16);
+  \draw[dashed] (-0.5,0.25) arc (180:0:0.5 and 0.16);
+  % Helical track on cylinder
+  \draw[thick] (-0.5,2.0) .. controls (-0.1,1.75) and (0.3,1.65) .. (0.5,1.45);
+  \draw[dashed] (0.5,1.45) .. controls (0.2,1.2) and (-0.2,1.1) .. (-0.5,0.85);
+  \draw[thick] (-0.5,0.85) .. controls (-0.1,0.6) and (0.3,0.5) .. (0.5,0.35);
+\end{tikzpicture}

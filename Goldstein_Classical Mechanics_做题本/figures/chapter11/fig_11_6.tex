@@ -1,0 +1,34 @@
+\begin{tikzpicture}[scale=1.0]
+  \begin{axis}[
+    width=6.2cm, height=6.2cm,
+    xmin=-1.05, xmax=1.05,
+    ymin=-0.65, ymax=1.05,
+    xtick={-0.8,-0.4,0,0.4,0.8},
+    ytick={-0.4,0,0.4,0.8},
+    xlabel={$x$},
+    ylabel={$y$},
+    ylabel style={rotate=-90},
+    tick label style={font=\scriptsize},
+    label style={font=\small},
+    axis line style={thick},
+  ]
+    % E = 1/6 equilateral triangle
+    \draw[very thick] (axis cs:0,1) -- (axis cs:-0.866,-0.5) -- (axis cs:0.866,-0.5) -- cycle;
+    % Equipotentials (approximated smooth contours for 1/8, 1/12, 1/24, 10^-2)
+    \draw[thick] plot[smooth cycle, tension=0.7] coordinates {(0,0.72) (-0.56,-0.32) (0.56,-0.32)};
+    \draw[thick] plot[smooth cycle, tension=0.75] coordinates {(0,0.52) (-0.42,-0.22) (0.42,-0.22)};
+    \draw[thick] plot[smooth cycle, tension=0.8] coordinates {(0,0.34) (-0.28,-0.15) (0.28,-0.15)};
+    \draw[thick] (axis cs:0,0) circle [radius=0.14];
+
+    % Labels with arrows
+    \node[font=\scriptsize] at (axis cs:0.25,0.86) {$\frac{1}{6}$};
+    \draw[->, thin] (axis cs:0.35,0.68) -- (axis cs:0.18,0.54);
+    \node[font=\scriptsize] at (axis cs:0.44,0.72) {$\frac{1}{8}$};
+    \draw[->, thin] (axis cs:0.48,0.45) -- (axis cs:0.28,0.28);
+    \node[font=\scriptsize] at (axis cs:0.58,0.48) {$\frac{1}{12}$};
+    \draw[->, thin] (axis cs:0.55,0.20) -- (axis cs:0.24,0.10);
+    \node[font=\scriptsize] at (axis cs:0.68,0.22) {$\frac{1}{24}$};
+    \draw[->, thin] (axis cs:0.56,-0.02) -- (axis cs:0.14,-0.02);
+    \node[font=\scriptsize] at (axis cs:0.82,-0.02) {$10^{-2}$};
+  \end{axis}
+\end{tikzpicture}

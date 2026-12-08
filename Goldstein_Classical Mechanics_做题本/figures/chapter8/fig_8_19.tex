@@ -1,0 +1,12 @@
+\begin{tikzpicture}[scale=1.0]
+  % Axes
+  \draw[thick] (-2.0,0) -- (2.0,0) node[below left=-1pt, font=\small] {$x$};
+  \draw[thick] (0,0) -- (0,2.5) node[below right=-1pt, font=\small] {$z$};
+  % Parabola z = a x^2
+  \draw[very thick, domain=-1.55:1.55, samples=60] plot (\x, {0.9*\x*\x});
+  % Point of suspension at x = 1.25
+  \coordinate (S) at (1.25, {0.9*1.25*1.25});
+  \coordinate (M) at ($(S)+(-60:1.15)$);
+  \draw[thick] (S) -- (M) node[midway, right, font=\small] {$l$};
+  \fill (M) circle (2.2pt) node[below, font=\small] {$m$};
+\end{tikzpicture}

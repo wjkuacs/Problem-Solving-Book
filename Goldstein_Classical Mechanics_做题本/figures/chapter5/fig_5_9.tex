@@ -1,0 +1,52 @@
+\begin{tikzpicture}[scale=0.85]
+  % (a)
+  \begin{scope}[shift={(0,0)}]
+    \draw[thick] (0,0) circle (1.2);
+    \draw[thick] (0,1.2) -- (0,1.55);
+    \draw[thick] (0,-1.2) -- (0,-1.55);
+    \draw[thick] (-1.04,0.6) .. controls (-0.4,0.38) and (0.4,0.38) .. (1.04,0.6);
+    \draw[thick] (-1.16,0.3) .. controls (-0.4,0.05) and (0.4,0.05) .. (1.16,0.3);
+    % Smooth wavy curve between theta_2 and theta_1
+    \draw[thick] (-1.08,0.48) .. controls (-0.95,0.2) and (-0.7,0.2) .. (-0.5,0.45)
+                 .. controls (-0.3,0.45) and (-0.1,0.12) .. (0.15,0.12)
+                 .. controls (0.4,0.12) and (0.55,0.45) .. (0.75,0.45)
+                 .. controls (0.9,0.45) and (1.0,0.2) .. (1.12,0.38);
+    \node[font=\scriptsize] at (1.2,0.72) {$\theta_2$};
+    \node[font=\scriptsize] at (1.32,0.32) {$\theta_1$};
+    \node[font=\scriptsize] at (0,-1.85) {(a)};
+  \end{scope}
+
+  % (b)
+  \begin{scope}[shift={(3.5,0)}]
+    \draw[thick] (0,0) circle (1.2);
+    \draw[thick] (0,1.2) -- (0,1.55);
+    \draw[thick] (0,-1.2) -- (0,-1.55);
+    \draw[thick] (-1.04,0.6) .. controls (-0.4,0.38) and (0.4,0.38) .. (1.04,0.6);
+    \draw[thick] (-1.16,0.3) .. controls (-0.4,0.05) and (0.4,0.05) .. (1.16,0.3);
+    % Looping curve
+    \foreach \x in {-0.75,-0.25,0.25,0.75} {
+      \draw[thick] (\x,0.42) .. controls (\x-0.25,0.25) and (\x-0.15,0.1) .. (\x,0.1)
+                   .. controls (\x+0.15,0.1) and (\x+0.25,0.25) .. (\x,0.42);
+    }
+    \node[font=\scriptsize] at (1.2,0.72) {$\theta_2$};
+    \node[font=\scriptsize] at (1.32,0.32) {$\theta_1$};
+    \node[font=\scriptsize] at (0,-1.85) {(b)};
+  \end{scope}
+
+  % (c)
+  \begin{scope}[shift={(7.0,0)}]
+    \draw[thick] (0,0) circle (1.2);
+    \draw[thick] (0,1.2) -- (0,1.55);
+    \draw[thick] (0,-1.2) -- (0,-1.55);
+    \draw[thick] (-1.04,0.6) .. controls (-0.4,0.38) and (0.4,0.38) .. (1.04,0.6);
+    \draw[thick] (-1.16,0.3) .. controls (-0.4,0.05) and (0.4,0.05) .. (1.16,0.3);
+    % Cusped curve
+    \draw[thick] (-1.04,0.58) .. controls (-0.9,0.2) and (-0.75,0.15) .. (-0.65,0.45)
+                 .. controls (-0.55,0.15) and (-0.25,0.1) .. (-0.1,0.42)
+                 .. controls (0.05,0.1) and (0.35,0.1) .. (0.5,0.44)
+                 .. controls (0.65,0.15) and (0.9,0.2) .. (1.04,0.58);
+    \node[font=\scriptsize] at (1.2,0.72) {$\theta_2$};
+    \node[font=\scriptsize] at (1.32,0.32) {$\theta_1$};
+    \node[font=\scriptsize] at (0,-1.85) {(c)};
+  \end{scope}
+\end{tikzpicture}

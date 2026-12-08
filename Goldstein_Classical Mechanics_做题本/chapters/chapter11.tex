@@ -1,0 +1,162 @@
+\bookchapter{11}{Classical Chaos}
+\booksection{Derivations}
+\begin{problem}{Derivation 11.1}{Chapter 11}
+Show that the system $y_{n + 1} = 1 - \gamma y_n^2$ with $-1 < y < 1$ and $0 < \gamma \leq 2$ can be transformed to the logistic equation (11.31) by the substitution $y = cx + d$. Find $\gamma$, $c$, and $d$ in terms of the control parameter $a$ of the logistic equation.
+\end{problem}
+
+\begin{problem}{Derivation 11.2}{Chapter 11}
+Show that the H\'enon--Heiles Hamiltonian (11.17) can be written in polar coordinates
+
+\[
+H = \frac{p_r^2}{2m} + \frac{p_\theta^2}{2mr^2} + \frac{1}{2}kr^2 + \frac{1}{3}\lambda r^3 \sin 3\theta.
+\]
+
+This form explicitly exhibits the threefold symmetry.
+\end{problem}
+
+\begin{problem}{Derivation 11.3}{Chapter 11}
+Show that for the energy $E = \frac{1}{6}$, the bounding equipotential $(V(r, \theta) = \frac{1}{6})$ for the dimensionless Hénon-Heiles potential
+
+\[
+V (r, \theta) = \frac {1}{2} r ^ {2} + \frac {1}{3} r ^ {3} \sin 3 \theta ,
+\]
+
+forms an equilateral triangle in the $x, y$ plane (cf. Fig. 11.6).
+\begin{center}
+  \input{figures/chapter11/fig_11_6.tex}
+  \par\vspace{3pt}{\small Fig.~11.6: H\'enon--Heiles equipotentials.}
+\end{center}
+\end{problem}
+
+\begin{problem}{Derivation 11.4}{Chapter 11}
+Show that Eq. (11.34b) follows from inserting Eq. (11.34a) into Eq. (11.31). In addition, show that the stability range given in the text (cf. Eq. (11.35)) also follows.
+\end{problem}
+
+\booksection{Exercises}
+\begin{problem}{Exercise 11.5}{Chapter 11}
+Find the first three bifurcations for the system $y_{n + 1} = 1 - by_n^2$, where $-1 < y < 1$ and $0 < b \leq 2$.
+\end{problem}
+
+\begin{problem}{Exercise 11.6}{Chapter 11}
+In an attempt to predict weather patterns, Edward N. Lorenz developed a model in 1969 with the following three coupled equations (Lorenz model) in $x(t)$, $y(t)$, and $z(t)$:
+
+\[
+\frac {d x}{d t} = \sigma (y - x), \quad \frac {d y}{d t} = r x - y - x z, \quad \frac {d z}{d t} = x y - b z,
+\]
+
+where $\sigma, r$, and $b$ are positive constants and $x, y$, and $z$ are real. Lorenz chose, for physical reasons, $\sigma = 10$ and $b = \frac{8}{3}$, and the parameter $r$ is increased from 0. Let $x(0) = 2$, $y(0) = 5$, and $z(0) = 5$. Investigate the behavior for
+
+\begin{enumerate}
+  \item $r = 0, 10$, and 20, $0 \leq t < 20$.
+  \item $r = 28, 0 \leq t < 20$, where chaotic behavior sets in for $t \approx 7$.
+
+In both cases, investigate the trajectories by using either three-dimensional plots of the coordinates $x(t), y(t), z(t)$ for different time steps or, if your numeric programs do not generate such plots, plot $x(t)$ versus $t$.
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{Exercise 11.7}{Chapter 11}
+A system of equations simpler than the Lorenz equations of Exercise 6 were proposed by O. E. Rössler in 1976, with only one nonlinear system coupling term. This system had no physical intent except to show chaos.
+
+\[
+\frac {d x}{d t} = - (y + z), \quad \frac {d y}{d t} = x + a y, \quad \frac {d z}{d t} = b + z (x - c),
+\]
+
+with $a, b$, and $c$ positive constants and $x(t)$, $y(t)$, and $z(t)$ real.
+
+\begin{enumerate}
+  \item Take $a = b = 0.2$, and initial conditions $x(0) = -1$, $y(0) = z(0) = 0$. Investigate the effects of changing $c$ around $c = 5.7$, holding $a$ and $b$ fixed.
+  \item Take $a = b = 0.2$, $c = 5.7$ and investigate the effects of changing the initial conditions starting with $x(0) = -1$, $y(0) = z(0) = 0$.
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{Exercise 11.8}{Chapter 11}
+The general forced damped oscillator equation studied by F. Duffing in 1918 (Duffing oscillator) can be written as
+
+\[
+\frac {d ^ {2} x}{d t ^ {2}} + 2 \gamma \frac {d x}{d t} + \alpha x + \beta x ^ {3} = F \cos \omega t.
+\]
+
+\begin{enumerate}
+  \item Take $\alpha = 1$, $\beta = 0.2$, $\gamma = 0$, $F = 4.0$, $[dx / dt]_{t=0} = 0$ and choose a set of values of $x_{t=0}$ and $\omega$ to show that the amplitude (absolute magnitude of the maximum $x$) of the steady-state oscillation shows hysteresis. This is best done by plotting the behavior for increasing $\omega$ until there is a jump in the amplitude and then continuing the plot for slowly decreasing $\omega$ from a value slightly larger than where the jump occurred.
+  \item Having solved part (a), pick a value of $\omega$ in the range of the jump and slightly vary $F$ to determine how the amplitude varies for a fixed $\omega$ as $F$ is changed.
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{Exercise 11.9}{Chapter 11}
+Study the van der Pol equation (11.11),
+
+\[
+m \frac {d ^ {2} x}{d t ^ {2}} - \varepsilon (1 - x ^ {2}) \frac {d x}{d t} + m \omega_ {0} ^ {2} x = F \cos \omega_ {D} t
+\]
+
+\begin{enumerate}
+  \item For the initial conditions near $x = 0.5$ and $dx / dt = 0$ for the values of $\varepsilon = 0, 0.1, 0.2$, and 0.3. Plot $x(t)$ as a function of time to determine empirically the rate at which the orbit approaches the attractor at $x = 1$.
+  \item Repeat for the initial conditions $x = 1.5$, $dx / dt = 0$.
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{Exercise 11.10}{Chapter 11}
+Construct the Poincaré section $xp$ for the particular Duffing oscillator
+
+\[
+\frac {d ^ {2} x}{d t ^ {2}} + 0. 7 \frac {d x}{d t} + x ^ {3} = 0. 7 5 \cos t,
+\]
+
+where $p = \dot{x} = \frac{dx}{dt}$, with initial conditions $x(0) = \frac{dx}{dt}(0) = 0$.
+\end{problem}
+
+\begin{problem}{Exercise 11.11}{Chapter 11}
+Construct the Poincaré section, as in Exercise 10, for the inverted Duffing oscillator,
+
+\[
+\frac {d ^ {2} x}{d t ^ {2}} + 0. 5 \frac {d x}{d t} - x + x ^ {3} = F \cos t,
+\]
+
+for values of $F$ in the range 0.24 to 0.35. This oscillator is said to be inverted because the coefficient of the linear term is negative.
+\end{problem}
+
+\begin{problem}{Exercise 11.12}{Chapter 11}
+The diffusion equation is $\partial u / \partial t = \nabla^2 u$ where $\partial u(t,s)$ is the density and $\partial t$ is the diffusion rate. The model is defined by Witten and Sadler can be approximated for numerical integration in two dimensions by considering a two-dimensional square lattice and defining the size of a cluster as the minimum radius that includes all of its particles. Mathematically, we perform the following
+
+\begin{enumerate}
+  \item Place a particle at the center of a $25 \times 25$ lattice of spacing $a$.
+  \item Place a particle at a random position away from the center but not adjacent to the center and allow this particle to randomly move one location at a time until it either leaves the lattice or the particle becomes adjacent to the original particle. For the latter eventuality, draw a circle centered at the center of the cluster that minimum radius that just includes these two particles. Call this radius $R_{\mathrm{min}}$. After completing this step $R_{min} = a/2$.
+  \item Repeat this process by adding additional particles at random, increasing $R_{\mathrm{min}}$ if necessary to include all adjacent particles.
+  \item After a reasonable number of particles, $N$, are aggregated, calculate the fractal dimension, $D$, by the rule
+
+\[
+D = \frac {\ln N}{\ln R _ {\mathrm{min}}}.
+\]
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{Exercise 11.13}{Chapter 11}
+Construct a Poincaré section for the H\'enon--Heiles potential. It is suggested that you make the plot in the $y$ plane so that you can compare the results with Figs. 11.7 and 11.8. Choose an energy, $E$, and initial conditions, $x = 0$ and $x = 0$, and initial condition on $y$, and $y$ to satisfy the energy condition and find the boundary curve. The condition on $x$ and $y$ that satisfies the energy condition for $x = 0$ is the equation of motion to find the crossings.
+
+\begin{enumerate}
+  \item Choose $E = \frac{1}{12}$, $y_0 = 0.01$, $\dot{y}_0 = 0.02$, and $x_0 = 0$. Use the energy equation to determine $\dot{x}_0$. Integrate the equations to find the values of $t$ where $x(t) \approx 0$ saving
+
+the values $t$, $x(t) \approx 0$, $\dot{x}(t)$, $y(t)$, $\dot{y}(t)$. Find the first 27 crossings and compare with Fig. 11.7.
+  \item Repeat this process for $E = \frac{1}{8}$ and plot the chaotic behavior.
+\end{enumerate}
+\begin{center}
+  \input{figures/chapter11/fig_11_7.tex}
+  \par\vspace{3pt}{\small Fig.~11.7: Poincar\'e section for $E = 1/12$.}
+\end{center}
+\end{problem}
+
+\begin{problem}{Exercise 11.14}{Chapter 11}
+Construct the entries in Table 11.1 for $a = 3.55$ and $a = 3.60$.
+\end{problem}
+
+\begin{problem}{Exercise 11.15}{Chapter 11}
+Refer to Figs. 11.13 and 11.15 for the logistic equation. Find the values of the three cycle attractors embedded in the region of chaos. Use the control parameter $a = 3.83$. Also find the values of the next higher cycle obtained for a larger control parameter in this same embedded region of normality.
+\end{problem}
+
+\begin{problem}{Exercise 11.16}{Chapter 11}
+Show that in the control parameter range between the first and second bifurcations of the logistic equation the two final values of the attractors, $x_{n}$ and $x_{n + 1}$, such as those given by Eq. (11.36) satisfy the cubic equation
+
+\[
+a ^ {3} x ^ {2} (2 - x) - a ^ {2} (a + 1) x + (a ^ {2} - 1) = 0.
+\]
+\end{problem}

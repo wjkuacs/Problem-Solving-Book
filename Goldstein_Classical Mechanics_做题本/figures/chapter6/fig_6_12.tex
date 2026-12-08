@@ -1,0 +1,25 @@
+\begin{tikzpicture}[scale=1.0]
+  % Walls
+  \fill[wall] (-0.35,-0.55) rectangle (0,0.55);
+  \draw[thick] (0,-0.55) -- (0,0.55);
+  \fill[wall] (6.0,-0.55) rectangle (6.35,0.55);
+  \draw[thick] (6.0,-0.55) -- (6.0,0.55);
+  % Springs & masses
+  \draw[thick] (0,0) -- (0.3,0);
+  \draw[thick, decorate, decoration={coil,aspect=0.45,segment length=2mm,amplitude=1.5mm}] (0.3,0) -- (1.7,0);
+  \node[above=4pt, font=\small] at (1.0,0) {$k$};
+  \node[below=4pt, font=\small] at (1.0,0) {$a$};
+  \draw[thick] (1.7,0) -- (2.0,0);
+  \fill (2.0,0) circle (2.4pt) node[below=4pt, font=\small] {$m$};
+  \draw[thick] (2.0,0) -- (2.3,0);
+  \draw[thick, decorate, decoration={coil,aspect=0.45,segment length=2mm,amplitude=1.5mm}] (2.3,0) -- (3.7,0);
+  \node[above=4pt, font=\small] at (3.0,0) {$3k$};
+  \node[below=4pt, font=\small] at (3.0,0) {$a$};
+  \draw[thick] (3.7,0) -- (4.0,0);
+  \fill (4.0,0) circle (2.4pt) node[below=4pt, font=\small] {$m$};
+  \draw[thick] (4.0,0) -- (4.3,0);
+  \draw[thick, decorate, decoration={coil,aspect=0.45,segment length=2mm,amplitude=1.5mm}] (4.3,0) -- (5.7,0);
+  \node[above=4pt, font=\small] at (5.0,0) {$k$};
+  \node[below=4pt, font=\small] at (5.0,0) {$a$};
+  \draw[thick] (5.7,0) -- (6.0,0);
+\end{tikzpicture}

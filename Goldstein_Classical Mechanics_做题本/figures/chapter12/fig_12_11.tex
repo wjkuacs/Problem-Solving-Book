@@ -1,0 +1,19 @@
+\begin{tikzpicture}[scale=1.0]
+  % Horizontal base (dashed back edge)
+  \draw[thick] (0,0) -- (3.0,0);
+  \draw[thick, dashed] (0,0) -- (1.1,0.38) -- (4.1,0.38);
+  \draw[thick] (3.0,0) -- (4.5,0.22);
+
+  % Inclined plane
+  \draw[thick] (0,0) -- (1.4,1.25) -- (4.4,1.25) -- (3.0,0) -- cycle;
+
+  % Angle alpha
+  \draw (3.55,0.08) arc (8:42:0.55);
+  \node[font=\small] at (3.75,0.28) {$\alpha$};
+
+  % Pendulum on the inclined plane
+  \coordinate (O) at (2.3,1.25);
+  \coordinate (M) at (2.6,0.68);
+  \draw[thick] (O) -- (M) node[midway, right, font=\small] {$l$};
+  \fill (M) circle (2.2pt) node[right=2pt, font=\small] {$m$};
+\end{tikzpicture}
