@@ -1,0 +1,493 @@
+{
+  "mode": "region",
+  "regions": 36,
+  "markdown": "## Exercises\n\n(23.1) A back of the envelope derivation of the most important result of the chapter.\n\nportant result of the change\n\nStart with a Lagrangian be  $\\frac{1}{2}x\\hat{A}x$ and treat where  $\\hat{A}$ is the operator. We will be brash and treat  $\\hat{A}$ as a number. Use the Euler-Lagrange equation to find a solution that the Lagrangian may be expressed equivalently as  $L = -b\\frac{1}{2}b$.\n\n(23.2) The path integral derivation of Wick's theorem.\n\n(a) Calculate \\(\\int_{-\\infty}^{\\infty}\\mathrm{d}x x^{2}\\mathrm{e}^{-\\frac{1}{2}ax^{2}}.\\)\n\n(b) Define\n\n$$\n\\langle x ^ {n} \\rangle = \\frac {\\int_ {- \\infty} ^ {\\infty} \\mathrm{d} x x ^ {n} \\mathrm{e} ^ {- \\frac {1}{2} a x ^ {2}}}{\\int_ {- \\infty} ^ {\\infty} \\mathrm{d} x \\mathrm{e} ^ {- \\frac {1}{2} a x ^ {2}}}. \\tag{23.45}\n$$\n\nCalculate (i) \\(\\langle x^2\\rangle\\), (ii) \\(\\langle x^4\\rangle\\) and (iii) \\(\\langle x^n\\rangle\\)\n\n(c) Make sense of the result for  \\( \\langle x^{n}\\rangle \\)  diagrammatically, representing each factor of  \\( \\frac{1}{a} \\)  as a line linking factors of x.\n\n(d) Now consider the \\(N\\)-dimensional vector \\(\\mathbf{x}\\) and the integral\n\n$$\n\\begin{array} { r c l } { { \\mathcal { K } } } & { { = } } & { { \\displaystyle \\int \\mathrm { d } x _ { 1 } \\dots d x _ { N } \\, \\mathrm { e } ^ { - \\frac { 1 } { 2 } { \\bf x } ^ { \\mathrm { T } } { \\bf A } { \\bf x } + { \\bf b } ^ { \\mathrm { T } } { \\bf x } } } } \\\\ { { } } & { { = } } & { { \\left( \\frac { ( 2 \\pi ) ^ { N } } { \\operatorname* { d e t } { \\bf A } } \\right) ^ { \\frac { 1 } { 2 } } \\mathrm { e } ^ { \\frac { 1 } { 2 } { \\bf b } ^ { \\mathrm { T } } { \\bf A } ^ { - 1 } { \\bf b } } . } } \\end{array} \\tag{23.46}\n$$\n\nBy differentiating with respect to components of the vector \\(\\mathbf{b}\\), and then setting \\(\\mathbf{b} = 0\\), show that\n\n$$\n\\langle x _ {i} x _ {j} \\rangle = \\frac {\\int \\mathrm{d} x _ {1} \\dots \\mathrm{d} x _ {N} x _ {i} x _ {j} \\mathrm{e} ^ {- \\frac {1}{2} \\mathbf {x} ^ {\\mathrm{T}} \\mathbf {A} \\mathbf {x}}}{\\int \\mathrm{d} x _ {1} \\dots \\mathrm{d} x _ {N} \\mathrm{e} ^ {- \\frac {1}{2} \\mathbf {x} ^ {\\mathrm{T}} \\mathbf {A} \\mathbf {x}}} = (\\mathbf {A} ^ {- 1}) _ {i j}. \\tag{23.47}\n$$\n\n(e) Using these results, argue that\n\n$$\n\\begin{array}{r c l} \\langle x _ {i} x _ {j} x _ {k} x _ {l} \\rangle & = & (\\mathbf {A} ^ {- 1}) _ {i j} (\\mathbf {A} ^ {- 1}) _ {k l} + (\\mathbf {A} ^ {- 1}) _ {i k} (\\mathbf {A} ^ {- 1}) _ {j l} \\\\ & & + (\\mathbf {A} ^ {- 1}) _ {i l} (\\mathbf {A} ^ {- 1}) _ {j k}. \\end{array} \\tag {23.48}\n$$\n\n(f) Write down an expression for the general case \\(\\langle x_i \\ldots x_z \\rangle\\). This is the proof of the theorem in the proof of the theorem.\n\n(23.3) Consider the forced quantum oscillator from Exercise 22.1\n\n$$\nL = \\frac{1}{2} m \\dot{x}(t)^2 - \\frac{1}{2} m \\omega^2 x(t)^2 + f(t) x(t). \\tag{23.49}\n$$\n\nTake \\( f(t) \\) to be a constant force \\( f_0 \\) which acts only for a finite length of time: \\( 0 \\leq t \\leq T \\).\n\n(a) Show that the amplitude for a particle that is in the ground state at \\( t = 0 \\) to be in the ground state at \\( t = T \\) is given by\n\n$$\n\\mathcal {A} = \\mathrm{e} ^ {- \\frac {1}{2} \\int \\mathrm{d} t ^ {\\prime} \\mathrm{d} t f (t) G (t, t ^ {\\prime}) f (t ^ {\\prime})}, \\tag{23.50}\n$$\n\nwhere\n\n$$\nG (t, t ^ {\\prime}) = \\frac {\\theta (t - t ^ {\\prime}) \\mathrm{e} ^ {- \\mathrm{i} \\omega (t - t ^ {\\prime})} + \\theta (t ^ {\\prime} - t) \\mathrm{e} ^ {\\mathrm{i} \\omega (t - t ^ {\\prime})}}{2 m \\omega}. \\tag{23.51}\n$$\n\n(b) Carry out the integral (being careful of the limits) and show that the amplitude is given by\n\n$$\n\\mathcal {A} = \\exp \\left[ \\frac {\\mathrm{i} f _ {0} ^ {2}}{2 m \\omega^ {2}} \\left(T - \\frac {\\sin \\omega T}{\\omega} + \\mathrm{i} \\frac {2}{\\omega} \\sin^ {2} \\frac {\\omega T}{2}\\right) \\right]. \\tag{23.52}\n$$\n\n(c) What is the probability for the oscillator to still be in its ground state at \\( t = T \\)? Compare this with the result of Exercise 22.1.\n\n(d) What is the physical meaning of the imaginary part of the argument in the exponential?",
+  "region_results": [
+    {
+      "bbox": [
+        46,
+        63,
+        77,
+        76
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 500,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        86,
+        63,
+        424,
+        78
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 360,
+      "chars": 45
+    },
+    {
+      "bbox": [
+        45,
+        148,
+        173,
+        168
+      ],
+      "label": "paragraph_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 217,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        36,
+        186,
+        479,
+        216
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 453,
+      "chars": 85
+    },
+    {
+      "bbox": [
+        36,
+        209,
+        479,
+        296
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1375,
+      "chars": 302
+    },
+    {
+      "bbox": [
+        37,
+        301,
+        451,
+        318
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 360,
+      "chars": 54
+    },
+    {
+      "bbox": [
+        89,
+        315,
+        330,
+        335
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 718,
+      "chars": 90
+    },
+    {
+      "bbox": [
+        91,
+        335,
+        173,
+        349
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 217,
+      "chars": 10
+    },
+    {
+      "bbox": [
+        157,
+        354,
+        357,
+        398
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1391,
+      "chars": 209
+    },
+    {
+      "bbox": [
+        422,
+        369,
+        475,
+        384
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        89,
+        402,
+        402,
+        420
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 656,
+      "chars": 98
+    },
+    {
+      "bbox": [
+        89,
+        420,
+        478,
+        465
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 781,
+      "chars": 159
+    },
+    {
+      "bbox": [
+        88,
+        467,
+        478,
+        498
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 453,
+      "chars": 77
+    },
+    {
+      "bbox": [
+        141,
+        502,
+        423,
+        572
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 3061,
+      "chars": 519
+    },
+    {
+      "bbox": [
+        422,
+        549,
+        475,
+        564
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 282,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        87,
+        577,
+        479,
+        607
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 608,
+      "chars": 122
+    },
+    {
+      "bbox": [
+        97,
+        611,
+        467,
+        652
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 2250,
+      "chars": 355
+    },
+    {
+      "bbox": [
+        422,
+        649,
+        474,
+        664
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 266,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        90,
+        665,
+        353,
+        681
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 296,
+      "chars": 35
+    },
+    {
+      "bbox": [
+        90,
+        684,
+        483,
+        723
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 2031,
+      "chars": 295
+    },
+    {
+      "bbox": [
+        530,
+        187,
+        922,
+        250
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 687,
+      "chars": 147
+    },
+    {
+      "bbox": [
+        483,
+        255,
+        923,
+        285
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 437,
+      "chars": 64
+    },
+    {
+      "bbox": [
+        552,
+        298,
+        849,
+        329
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 703,
+      "chars": 79
+    },
+    {
+      "bbox": [
+        867,
+        306,
+        919,
+        322
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        533,
+        343,
+        922,
+        374
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 687,
+      "chars": 116
+    },
+    {
+      "bbox": [
+        533,
+        376,
+        923,
+        422
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 656,
+      "chars": 138
+    },
+    {
+      "bbox": [
+        594,
+        435,
+        809,
+        457
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 952,
+      "chars": 134
+    },
+    {
+      "bbox": [
+        867,
+        441,
+        920,
+        457
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        534,
+        476,
+        585,
+        490
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 202,
+      "chars": 5
+    },
+    {
+      "bbox": [
+        544,
+        504,
+        905,
+        539
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1219,
+      "chars": 206
+    },
+    {
+      "bbox": [
+        867,
+        535,
+        919,
+        549
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 265,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        533,
+        549,
+        922,
+        582
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 468,
+      "chars": 96
+    },
+    {
+      "bbox": [
+        543,
+        597,
+        905,
+        633
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1235,
+      "chars": 197
+    },
+    {
+      "bbox": [
+        867,
+        630,
+        919,
+        644
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 264,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        534,
+        645,
+        922,
+        690
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 656,
+      "chars": 141
+    },
+    {
+      "bbox": [
+        534,
+        691,
+        923,
+        724
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 422,
+      "chars": 90
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3523,
+    "completion_tokens": 1586,
+    "total_tokens": 5109
+  },
+  "layout_ms": 3750,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "d7285cde8eb247982930166aed42dedb8b92151c8140fe18bcf67f35276164c2",
+  "schema": 1,
+  "cache_key": "b3b0ce15f1de742cb88cbd67fe1dc826b45612717c21d1c4cbfeff320a7ce8c2",
+  "pdf_page": 239,
+  "source": "D:\\Work\\Problem-Solving-Book\\Quantum Field Theory for the Gifted Amateur做题本\\Quantum Field Theory for the Gifted Amateur (Tom Lancaster, Stephen J. Blundell) (Z-Library).pdf",
+  "render_seconds": 0.078,
+  "ocr_seconds": 29.859
+}

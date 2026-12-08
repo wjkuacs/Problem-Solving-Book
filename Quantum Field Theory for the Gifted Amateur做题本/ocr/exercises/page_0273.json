@@ -1,0 +1,584 @@
+{
+  "mode": "region",
+  "regions": 43,
+  "markdown": "(27.6) Show that\n\n$$\n\\left[ \\hat{n}, \\mathrm{e}^{\\mathrm{i}\\hat{\\phi}} \\right] = -\\mathrm{e}^{\\mathrm{i}\\hat{\\phi}}. \\tag{27.42}\n$$\n\n(27.7) Once again consider the forced quantum oscillator\n\n$$\nL = \\frac{1}{2} m \\dot{x}(t)^2 - \\frac{1}{2} m \\omega^2 x(t)^2 + f(t) x(t), \\tag{27.43) (27.8}\n$$\n\nwhere \\( f(t) \\) is the force with you should assume acts only for a finite time. The time \\( t \\leq T \\). The given of \\( \\langle e \\rangle \\) sum will be given of the sum of the time dependence in the absence of the force added to the response.\n\n$$\n\\hat{x}(t) = \\hat{x}_0(t) + \\int \\mathrm{d}t' \\chi(t - t') f(t'). \\tag{27.44}\n$$\n\n(a) Show that \\(\\hat{x}(t)\\) is given by\n\n$$\n\\begin{array}{r l r}{\\hat{x}(t)}&{=}&{\\left(\\frac{1}{2m\\omega}\\right)^{\\frac{1}{2}}\\left(\\hat{a}\\mathrm{e}^{-\\mathrm{i}\\omega t}+a^{\\dagger}\\mathrm{e}^{\\mathrm{i}\\omega t}\\right)\\quad(27.45)}\\\\ &{}&{+\\theta(t-t^{\\prime})\\int\\mathrm{d}t^{\\prime}\\frac{\\mathrm{i}f(t^{\\prime})}{2m\\omega}\\left(\\mathrm{e}^{-\\mathrm{i}\\omega(t-t^{\\prime})}-\\mathrm{e}^{\\mathrm{i}\\omega(t-t^{\\prime})}\\right)}\\end{array}\n$$\n\nHint: Use the definition of the susceptibility in Exercise 21.2.\n\n(b) For times \\( t > T \\) verify that this may be written\n\n$$\n\\begin{array}{r c l} \\hat {x} (t) & = & \\left(\\frac {1}{2 m \\omega}\\right) ^ {\\frac {1}{2}} \\left[ \\left(\\hat {a} + \\frac {\\mathrm{i}}{(2 m \\omega) ^ {\\frac {1}{2}}} \\tilde {f} (\\omega)\\right) \\mathrm{e} ^ {- \\mathrm{i} \\omega t} \\right. \\\\ & & \\left. + \\left(\\hat {a} ^ {\\dagger} - \\frac {\\mathrm{i}}{(2 m \\omega) ^ {\\frac {1}{2}}} \\tilde {f} (- \\omega)\\right) \\mathrm{e} ^ {\\mathrm{i} \\omega t} \\right]. \\end{array} \\tag {27.46}\n$$\n\n(c) Argue that the Hamiltonian must take the form\n\n$$\n\\hat {H} = \\omega \\left(\\hat {a} ^ {\\dagger} - \\frac {\\mathrm{i}}{(2 m \\omega) ^ {\\frac {1}{2}}} \\tilde {f} (- \\omega)\\right) \\left(\\hat {a} + \\frac {\\mathrm{i}}{(2 m \\omega) ^ {\\frac {1}{2}}} \\tilde {f} (\\omega)\\right). \\tag{27.47}\n$$\n\n(d) Show that this Hamiltonian is diagonalized by the coherent state \\(|\\alpha\\rangle\\) which is the eigenstate of the \\(\\hat{a}\\) operator and find \\(\\alpha\\).\n\n(e) Show that the number of quanta emitted by the source is\n\n$$\n\\langle \\hat {n} \\rangle = \\frac {| \\tilde {f} (\\omega) | ^ {2}}{2 m \\omega}. \\tag{27.48}\n$$\n\nand find the energy imparted to the system by the source.\n\n(f) Find an expression for \\( |\\alpha \\rangle \\) in terms of the unforced ground state \\( |0\\rangle \\).\n\nConsider (yet again) the forced quantum oscillator from the previous question with the forcing part expressed as an interaction.\n\n(a) Show that\n\n$$\n- \\mathrm{i} \\int \\mathrm{d} t \\hat {H} _ {\\mathrm{I}} (t) | 0 \\rangle \\stackrel {\\perp} {=} \\frac {\\mathrm{i} \\tilde {j} (\\omega)}{(2 m \\omega) ^ {\\frac {1}{2}}} | 1 \\rangle . \\tag{27.49}\n$$\n\n(b) By considering the S-matrix, show that the amplitude for the source to create a state containing a single quantum is given by\n\n$$\n\\mathcal {A} _ {1} = \\frac {\\mathrm{i} \\tilde {f} (\\omega)}{(2 m \\omega) ^ {\\frac {1}{2}}} \\mathrm{e} ^ {(\\text {Dumbbell})}, \\tag{27.50}\n$$\n\nwhere (Dumbbell) denotes the Feynman diagram in Fig. 22.2.\n\n(c) Extend the previous result to show that the amplitude for the source emitting \\( n \\) quanta is given by\n\n$$\n\\mathcal {A} _ {n} = \\frac {1}{\\sqrt {n !}} \\left(\\frac {\\mathrm{i} \\tilde {f} (\\omega)}{(2 m \\omega) ^ {\\frac {1}{2}}}\\right) ^ {n} \\mathrm{e} ^ {(\\text {Dumbbell})}. \\tag{27.51}\n$$\n\n(d) Show that the probability of the source emitting \\( n \\) quanta is given by\n\n$$\nP_{n} = \\frac{|\\alpha|^{2n}}{n!} \\mathrm{e}^{-|\\alpha|^{2}}, \\tag{27.52}\n$$\n\nwhere \\( |\\alpha| = \\frac{|\\bar{f}(\\omega)|}{(2m\\omega)^{\\frac{1}{2}}} \\). Comparing with the previous question, explain why this result was inevitable.\n\nA coherent state is an eigenstate of the annihilation operator \\(\\hat{a}\\). Why do we never bother with the eigenstates of the creation operator \\(\\hat{a}^{\\dagger}\\)?",
+  "region_results": [
+    {
+      "bbox": [
+        46,
+        63,
+        77,
+        76
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 468,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        90,
+        63,
+        208,
+        78
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 250,
+      "chars": 15
+    },
+    {
+      "bbox": [
+        38,
+        106,
+        174,
+        121
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 312,
+      "chars": 16
+    },
+    {
+      "bbox": [
+        223,
+        117,
+        345,
+        144
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 718,
+      "chars": 99
+    },
+    {
+      "bbox": [
+        422,
+        124,
+        475,
+        139
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 266,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        37,
+        146,
+        473,
+        162
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 389,
+      "chars": 56
+    },
+    {
+      "bbox": [
+        108,
+        167,
+        405,
+        197
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 750,
+      "chars": 79
+    },
+    {
+      "bbox": [
+        421,
+        174,
+        527,
+        190
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 343,
+      "chars": 14
+    },
+    {
+      "bbox": [
+        484,
+        174,
+        527,
+        189
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 6
+    },
+    {
+      "bbox": [
+        87,
+        202,
+        478,
+        281
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1000,
+      "chars": 246
+    },
+    {
+      "bbox": [
+        127,
+        286,
+        387,
+        317
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 656,
+      "chars": 69
+    },
+    {
+      "bbox": [
+        421,
+        294,
+        475,
+        310
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        90,
+        324,
+        322,
+        340
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 375,
+      "chars": 40
+    },
+    {
+      "bbox": [
+        87,
+        348,
+        513,
+        417
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 2328,
+      "chars": 401
+    },
+    {
+      "bbox": [
+        89,
+        423,
+        478,
+        453
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 390,
+      "chars": 64
+    },
+    {
+      "bbox": [
+        90,
+        455,
+        478,
+        470
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 406,
+      "chars": 57
+    },
+    {
+      "bbox": [
+        94,
+        477,
+        473,
+        560
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 2468,
+      "chars": 434
+    },
+    {
+      "bbox": [
+        90,
+        567,
+        478,
+        583
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 343,
+      "chars": 49
+    },
+    {
+      "bbox": [
+        89,
+        589,
+        489,
+        632
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1312,
+      "chars": 224
+    },
+    {
+      "bbox": [
+        422,
+        629,
+        475,
+        643
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        89,
+        643,
+        479,
+        690
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 750,
+      "chars": 160
+    },
+    {
+      "bbox": [
+        89,
+        691,
+        478,
+        721
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 389,
+      "chars": 59
+    },
+    {
+      "bbox": [
+        227,
+        716,
+        340,
+        750
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 671,
+      "chars": 81
+    },
+    {
+      "bbox": [
+        422,
+        727,
+        475,
+        743
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 282,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        484,
+        698,
+        527,
+        713
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 264,
+      "chars": 6
+    },
+    {
+      "bbox": [
+        532,
+        106,
+        922,
+        136
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 360,
+      "chars": 57
+    },
+    {
+      "bbox": [
+        534,
+        136,
+        922,
+        169
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 531,
+      "chars": 103
+    },
+    {
+      "bbox": [
+        534,
+        174,
+        923,
+        220
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 514,
+      "chars": 128
+    },
+    {
+      "bbox": [
+        536,
+        222,
+        647,
+        237
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 266,
+      "chars": 13
+    },
+    {
+      "bbox": [
+        583,
+        253,
+        819,
+        290
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1155,
+      "chars": 180
+    },
+    {
+      "bbox": [
+        867,
+        263,
+        920,
+        280
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 266,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        533,
+        306,
+        923,
+        354
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 531,
+      "chars": 129
+    },
+    {
+      "bbox": [
+        592,
+        369,
+        809,
+        407
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 922,
+      "chars": 129
+    },
+    {
+      "bbox": [
+        867,
+        379,
+        919,
+        396
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 280,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        533,
+        423,
+        922,
+        453
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 469,
+      "chars": 58
+    },
+    {
+      "bbox": [
+        534,
+        454,
+        923,
+        486
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 500,
+      "chars": 108
+    },
+    {
+      "bbox": [
+        553,
+        501,
+        847,
+        543
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1140,
+      "chars": 171
+    },
+    {
+      "bbox": [
+        867,
+        513,
+        919,
+        531
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        534,
+        559,
+        923,
+        591
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 437,
+      "chars": 79
+    },
+    {
+      "bbox": [
+        659,
+        605,
+        797,
+        638
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 640,
+      "chars": 64
+    },
+    {
+      "bbox": [
+        867,
+        614,
+        919,
+        630
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 264,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        533,
+        654,
+        923,
+        693
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 797,
+      "chars": 152
+    },
+    {
+      "bbox": [
+        533,
+        698,
+        924,
+        746
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 766,
+      "chars": 167
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 4244,
+    "completion_tokens": 1446,
+    "total_tokens": 5690
+  },
+  "layout_ms": 3077,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "d7285cde8eb247982930166aed42dedb8b92151c8140fe18bcf67f35276164c2",
+  "schema": 1,
+  "cache_key": "b3b0ce15f1de742cb88cbd67fe1dc826b45612717c21d1c4cbfeff320a7ce8c2",
+  "pdf_page": 273,
+  "source": "D:\\Work\\Problem-Solving-Book\\Quantum Field Theory for the Gifted Amateur做题本\\Quantum Field Theory for the Gifted Amateur (Tom Lancaster, Stephen J. Blundell) (Z-Library).pdf",
+  "render_seconds": 0.047,
+  "ocr_seconds": 29.297
+}

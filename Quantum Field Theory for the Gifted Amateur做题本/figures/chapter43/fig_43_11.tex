@@ -1,0 +1,16 @@
+\begin{tikzpicture}[thick]
+  \tikzset{vtx/.style={circle, fill=black, inner sep=1.3pt}}
+  \tikzset{fline/.style={postaction={decorate},decoration={markings,mark=at position 0.55 with {\arrow{Latex}}}}}
+  \tikzset{pline/.style={decorate,decoration={snake,amplitude=1.5pt,segment length=5pt}}}
+  \node[vtx] (v1) at (0,-0.55) {};
+  \node[vtx] (v2) at (0,0.55) {};
+  \node[vtx] (v3) at (1.1,-0.55) {};
+  \node[vtx] (v4) at (1.1,0.55) {};
+  \draw[fline] (0,-1.1) -- (v1);
+  \draw[fline] (v1) -- (v2);
+  \draw[fline] (v2) -- (0,1.1);
+  \draw[pline] (v1) -- (v3);
+  \draw[pline] (v2) -- (v4);
+  \draw[fline] (v3) .. controls (0.85,-0.2) and (0.85,0.2) .. (v4);
+  \draw[fline] (v4) .. controls (1.35,0.2) and (1.35,-0.2) .. (v3);
+\end{tikzpicture}

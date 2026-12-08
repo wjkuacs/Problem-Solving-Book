@@ -1,0 +1,22 @@
+\begin{tikzpicture}[thick]
+  \tikzset{vtx/.style={circle, fill=black, inner sep=1.3pt}}
+  % (a) Self-energy loop
+  \begin{scope}[shift={(0,0)}]
+    \node at (-0.8,0.55) {(a)};
+    \draw (-0.8,0) -- (-0.35,0);
+    \draw (0.35,0) -- (0.8,0);
+    \node[vtx] at (-0.35,0) {};
+    \node[vtx] at (0.35,0) {};
+    \draw (0,0) circle (0.35);
+  \end{scope}
+  % (b) Triangle vertex correction
+  \begin{scope}[shift={(3.2,0)}]
+    \node at (-0.8,0.55) {(b)};
+    \node[vtx] (L) at (-0.35,0) {};
+    \node[vtx] (T) at (0.25,0.45) {};
+    \node[vtx] (B) at (0.25,-0.45) {};
+    \draw (-0.85,0) -- (L) -- (T) -- (B) -- (L);
+    \draw (T) -- (0.7,0.8);
+    \draw (B) -- (0.7,-0.8);
+  \end{scope}
+\end{tikzpicture}

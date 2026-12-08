@@ -1,0 +1,376 @@
+{
+  "mode": "region",
+  "regions": 27,
+  "markdown": "the Green's function \\( G(t,u) \\) for a simple harmonic oscillator is given by\n\n$$\nG(t, u) = -\\frac{1}{m} \\int \\frac{\\mathrm{d}\\omega}{2\\pi} \\frac{\\mathrm{e}^{-\\mathrm{i}\\omega(t-u)}}{\\omega^2 - \\omega_0^2} + B(t). \\tag{16.43}\n$$\n\n(c) If \\( G(t,u) \\) is subject to the boundary conditions that at \\( t = 0 \\) we have \\( G = 0 \\) and \\( \\dot{G} = 0 \\), show that\n\n$$\nG ^ {+} (t, u) = \\frac {1}{m \\omega_ {0}} \\sin \\omega_ {0} (t - u), \\tag{16.44}\n$$\n\nfor \\(0 < u < t\\). Hint: I would be great with a Laplacian transform of the differential equation for the Geometric functionality using complex analysis to do integral integration problems subject to the boundary conditions.\n\n(d) Show that the trajectory of a particle in a simple harmonic potential subject to a force \\( f(t) = F_0 \\sin \\omega_0 t \\) is given by \\( \\frac{F_0}{2m\\omega_0^2} (\\sin \\omega_0 t - \\omega_0 t \\cos \\omega_0 t) \\).\n\n$$\n(\\nabla^ {2} + \\boldsymbol {k} ^ {2}) G _ {k} (\\boldsymbol {x}) = \\delta^ {(3)} (\\boldsymbol {x}),\n$$\n\n(16.4) (a) By taking the Fourier transform of the equation\n\nshow that the momentum Green's function implied is\n\n$$\n\\tilde {G} _ {\\boldsymbol {k}} (\\boldsymbol {q}) = \\frac {1}{\\boldsymbol {k} ^ {2} - \\boldsymbol {q} ^ {2}}. \\tag{16.46}\n$$\n\nNote that \\(\\tilde{G}_k(q)\\) is undefined when \\(q^2 = k^2\\). This reflects the fact that there is a ambiguity in \\(\\tilde{C}(q)\\), in that we don't know if the wave is incoming, outgith is started and wave. This is sorted out with\n\nan ie factor as shown in the next part.\n\n(b) Take the Fourier transform of \\( G_{k}^{+}(x) = -\\frac{\\mathrm{e}^{\\mathrm{i}\\pi |x|}}{4\\pi |x|} \\) to show that, for outgoing waves,\n\n$$\n\\tilde{G}_{k}^{+}(q) = \\frac{1}{k^{2} - q^{2} + \\mathrm{i}\\epsilon}. \\tag{16.47}\n$$\n\nHint: To ensure outgoing waves, you could include a damping factor \\(\\mathrm{e}^{-\\epsilon|\\boldsymbol{x}|}\\) to damp out waves for \\(|\\boldsymbol{x}| \\to \\infty\\).\n\n*(c) (For aficionados of complex analysis.) Take an inverse Fourier transform of \\(\\tilde{G}_{k}^{+}(q) = \\frac{1}{k^{2} - q^{2} + i\\epsilon}\\) to show that it corresponds to the outgoing wave solution \\(G_{k}^{+}(x) = -\\frac{\\mathrm{e}^{\\mathrm{i}|k||x|}}{4\\pi|x|}\\).\n\nHint: On doing the angular part of the integral you should obtain:\n\n$$\nG _ {k} ^ {+} (\\boldsymbol {x}) = \\frac {- 1}{4 \\pi^ {2}} \\int_ {0} ^ {\\infty} \\frac {| \\boldsymbol {q} | \\mathrm{d} | \\boldsymbol {q} |}{\\boldsymbol {q} ^ {2} - \\boldsymbol {k} ^ {2} - \\mathrm{i} \\epsilon} \\left(\\frac {\\mathrm{e} ^ {\\mathrm{i} | \\boldsymbol {q} | | \\boldsymbol {x} |} - \\mathrm{e} ^ {- \\mathrm{i} | \\boldsymbol {q} | | \\boldsymbol {x} |}}{\\mathrm{i} | \\boldsymbol {x} |}\\right) \\tag{16.48}\n$$\n\nExtend the lower limit of the integration to \\(|\\mathbf{q}| = -\\infty\\) and identify the positions of the poles in the complex \\(|\\mathbf{q}|\\) plane. For an outgoing wave, the contour over which the \\(\\mathrm{e}^{\\mathrm{i}|\\mathbf{q}||\\mathbf{x}|}\\) part is integrated must be completed in the upper half-plane; the contour over which the \\(\\mathrm{e}^{-\\mathrm{i}|\\mathbf{q}||\\mathbf{x}|}\\) part is integrated must be completed in the lower half-plane.\n\n*(d) What do you expect for an incoming wave solution?",
+  "region_results": [
+    {
+      "bbox": [
+        839,
+        64,
+        952,
+        77
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 452,
+      "chars": 13
+    },
+    {
+      "bbox": [
+        117,
+        106,
+        507,
+        137
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 453,
+      "chars": 78
+    },
+    {
+      "bbox": [
+        139,
+        144,
+        432,
+        178
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 983,
+      "chars": 135
+    },
+    {
+      "bbox": [
+        451,
+        154,
+        504,
+        169
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        118,
+        184,
+        506,
+        217
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 796,
+      "chars": 130
+    },
+    {
+      "bbox": [
+        170,
+        223,
+        401,
+        253
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 672,
+      "chars": 71
+    },
+    {
+      "bbox": [
+        451,
+        230,
+        504,
+        245
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        117,
+        258,
+        510,
+        336
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 750,
+      "chars": 224
+    },
+    {
+      "bbox": [
+        117,
+        336,
+        506,
+        387
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1171,
+      "chars": 216
+    },
+    {
+      "bbox": [
+        181,
+        414,
+        391,
+        432
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 782,
+      "chars": 102
+    },
+    {
+      "bbox": [
+        67,
+        390,
+        507,
+        407
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 389,
+      "chars": 58
+    },
+    {
+      "bbox": [
+        452,
+        416,
+        504,
+        431
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 266,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        117,
+        442,
+        507,
+        471
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 327,
+      "chars": 50
+    },
+    {
+      "bbox": [
+        241,
+        468,
+        382,
+        498
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 812,
+      "chars": 112
+    },
+    {
+      "bbox": [
+        451,
+        475,
+        504,
+        490
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        117,
+        501,
+        508,
+        567
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1093,
+      "chars": 231
+    },
+    {
+      "bbox": [
+        562,
+        106,
+        858,
+        120
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 328,
+      "chars": 39
+    },
+    {
+      "bbox": [
+        562,
+        118,
+        949,
+        154
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 875,
+      "chars": 137
+    },
+    {
+      "bbox": [
+        668,
+        170,
+        845,
+        202
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 656,
+      "chars": 72
+    },
+    {
+      "bbox": [
+        896,
+        177,
+        949,
+        194
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        562,
+        219,
+        954,
+        266
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 765,
+      "chars": 164
+    },
+    {
+      "bbox": [
+        562,
+        265,
+        952,
+        338
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1406,
+      "chars": 268
+    },
+    {
+      "bbox": [
+        563,
+        329,
+        953,
+        360
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 358,
+      "chars": 66
+    },
+    {
+      "bbox": [
+        567,
+        375,
+        941,
+        412
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 2266,
+      "chars": 399
+    },
+    {
+      "bbox": [
+        896,
+        409,
+        949,
+        423
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 266,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        562,
+        425,
+        954,
+        533
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1764,
+      "chars": 455
+    },
+    {
+      "bbox": [
+        562,
+        534,
+        951,
+        563
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 360,
+      "chars": 54
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2658,
+    "completion_tokens": 1135,
+    "total_tokens": 3793
+  },
+  "layout_ms": 3422,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "d7285cde8eb247982930166aed42dedb8b92151c8140fe18bcf67f35276164c2",
+  "schema": 1,
+  "cache_key": "b3b0ce15f1de742cb88cbd67fe1dc826b45612717c21d1c4cbfeff320a7ce8c2",
+  "pdf_page": 172,
+  "source": "D:\\Work\\Problem-Solving-Book\\Quantum Field Theory for the Gifted Amateur做题本\\Quantum Field Theory for the Gifted Amateur (Tom Lancaster, Stephen J. Blundell) (Z-Library).pdf",
+  "render_seconds": 0.078,
+  "ocr_seconds": 22.672
+}

@@ -1,0 +1,87 @@
+\bookchapter{22}{The generating functional for fields}
+
+\begin{problem}{Exercise 22.1}{Chapter 22}
+Consider the forced quantum oscillator
+
+\[
+L = \frac{1}{2} m \dot{x}(t)^2 - \frac{1}{2} m \omega^2 x(t)^2 + f(t) x(t),
+\]
+
+where $f(t)$ is a constant for $f_0$ which uniquely for a finite length of time $0 \leq T$. We note the $S$-matrix to work out the generating functional for this theory, by treating $f_{(t)}$ as an reaction term.
+
+(a) Explain why we may write $\langle 0|\hat{S} |0\rangle = Z[f(t)]$ for this theory.
+
+(b) By expanding the $\hat{S}$-matrix show that $Z[f(t)] = \mathrm{e}^{(\mathrm{Dumbbell})}$, where $(\mathrm{Dumbbell})$ is the Feynman diagram shown in Fig. 22.2(a) whose amplitude is
+
+\[
+(\text {Dumbbell}) = \frac {(- \mathrm{i}) ^ {2}}{2} \int \mathrm{d} t \mathrm{d} t ^ {\prime} f (t) \langle 0 | T \hat {x} (t) \hat {x} (t ^ {\prime}) | 0 \rangle f (t ^ {\prime}).
+\]
+
+(c) Working in frequency space, show that the Dumbbell may be written
+
+\[
+(\text {Dumbbell}) = - \frac {1}{2 m} \int \frac {\mathrm{d} \nu}{2 \pi} \tilde {f} (- \nu) \frac {\mathrm{i}}{\nu^ {2} - \omega^ {2} + \mathrm{i} \epsilon} \tilde {f} (\nu),
+\]
+
+where $\tilde{f} (\nu) = \frac{\mathrm{i}f_0}{\nu}\left(1 - \mathrm{e}^{\mathrm{i}\nu T}\right)$.
+
+(d) What does the quantity $|Z[f(t)]|^2$ describe physically? Using the identity $\frac{1}{E + i\epsilon} = \mathcal{P}\frac{1}{E} - i\pi \delta(E)$, where $\mathcal{P}$ is the principal part (see Appendix B), show that this quantity is given by
+
+\[
+|Z[f(t)]|^2 = \exp\left(-\frac{2f_0^2}{m\omega^3}\sin^2\frac{\omega T}{2}\right).
+\]
+
+\begin{center}
+\input{figures/chapter22/fig_22_2.tex}\\
+{\small Fig.\ 22.2: (a) Dumbbell diagram for Exercise 22.1; (b) Dumbbell diagram for Exercise 22.2.}
+\end{center}
+\end{problem}
+
+\begin{problem}{Exercise 22.2}{Chapter 22}
+Now consider scalar field theory in the presence of a source field
+
+\[
+\mathcal{L} = \frac{1}{2}[\partial_{\mu}\phi(x)]^2 - \frac{m^2}{2}\phi(x)^2 + gJ(x)\phi(x).
+\]
+
+Notice the resemblance between this theory and the forced oscillator.
+
+(a) Show that the amplitude for the Dumbbell diagram in this theory [Fig. 22.2(b)] is given by
+
+\[
+\frac {(- \mathrm{i} g) ^ {2}}{2} \int \mathrm{d} ^ {4} x \mathrm{d} ^ {4} y \int \frac {\mathrm{d} ^ {4} p}{(2 \pi) ^ {4}} J (x) \frac {\mathrm{i} \mathrm{e} ^ {- \mathrm{i} p \cdot (x - y)}}{p ^ {2} - m ^ {2} + \mathrm{i} \epsilon} J (y).
+\]
+
+(b) Consider a source field describing two static sources localized at $\bm{x}_1$ and $\bm{x}_2$:
+
+\[
+J(x) = \delta^{(3)}(\bm{x} - \bm{x}_1) + \delta^{(3)}(\bm{x} - \bm{x}_2).
+\]
+
+Show that the interaction between the two sources can be written
+
+\[
+\begin{array}{l} \left(\text {Dumbbell}\right) _ {1 2} \propto - \mathrm{i} g ^ {2} \left(\int \mathrm{d} x ^ {0} \mathrm{d} y ^ {0} \frac {\mathrm{d} p ^ {0}}{2 \pi} \mathrm{e} ^ {- \mathrm{i} p ^ {0} (x ^ {0} - y ^ {0})}\right) \\ \times \int \frac {\mathrm{d} ^ {3} p}{(2 \pi) ^ {3}} \frac {\mathrm{e} ^ {\mathrm{i} \bm {p} \cdot (\bm {x} _ {1} - \bm {x} _ {2})}}{p ^ {2} - m ^ {2} + \mathrm{i} \epsilon}, \end{array}
+\]
+
+where the self-interaction of the sources is ignored. (c) Show further that
+
+\[
+\left(\text {Dumbbell}\right) _ {1 2} \propto \mathrm{i} g ^ {2} \int \mathrm{d} x ^ {0} \int \frac {\mathrm{d} ^ {3} p}{(2 \pi) ^ {3}} \frac {\mathrm{e} ^ {\mathrm{i} \bm {p} \cdot (\bm {x} _ {1} - \bm {x} _ {2})}}{\bm {p} ^ {2} + m ^ {2}}.
+\]
+
+(d) Finally, using the fact  $\mathrm{e}^{-\mathrm{i}ET} = \mathrm{e}^{\mathrm{i}|\hat{0}|} = \mathrm{e}^{\mathrm{Dumbbell}}$, see here the 23 time order which the source in (see E) shows if in (t) show that the interaction by between spatially separate sources is  $\mathrm{e}^{\mathrm{i}T}$ by
+
+\[
+E \propto - g ^ {2} \int \frac {\mathrm{d} ^ {3} p}{(2 \pi) ^ {3}} \frac {\mathrm{e} ^ {\mathrm{i} p \cdot (x _ {1} - x _ {2})}}{p ^ {2} + m ^ {2}}.
+\]
+
+The important feature here is that the energy is negative. The two sources therefore attract each other by exchanging a virtual particle of mass m.
+
+*(e) Compare the previous result to the corresponding one for a (spin-1) vector field dealt with in Chapter 24. Is the interaction attractive or repulsive? A graviton is a spin-2 object. What would you expect for the interaction of sources in a gravitational field. See Feynman's Lectures on Gravitation, Chapter 3, for a discussion.
+
+\begin{center}
+\input{figures/chapter22/fig_22_2.tex}\\
+{\small Fig.\ 22.2: (a) Dumbbell diagram for Exercise 22.1; (b) Dumbbell diagram for Exercise 22.2.}
+\end{center}
+\end{problem}

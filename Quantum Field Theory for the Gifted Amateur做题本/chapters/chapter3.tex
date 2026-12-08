@@ -1,0 +1,75 @@
+\bookchapter{3}{Occupation number representation}
+
+\begin{problem}{Exercise 3.1}{Chapter 3}
+For boson operators satisfying
+
+\[
+\left[ \hat {a} _ {p}, \hat {a} _ {q} ^ {\dagger} \right] = \delta_ {p q},
+\]
+
+show that
+
+\[
+\frac {1}{\mathcal {V}} \sum_ {p, q} \mathrm{e} ^ {\mathrm{i} (p \cdot x - q \cdot y)} \left[ \hat {a} _ {p}, \hat {a} _ {q} ^ {\dagger} \right] = \delta^ {(3)} (x - y),
+\]
+
+where V is the volume of space over which the system is defined. Repeat this for fermion commutation operator.
+\end{problem}
+
+\begin{problem}{Exercise 3.2}{Chapter 3}
+Show that for the simple harmonic oscillator:
+
+\[
+[ \hat {a}, (\hat {a} ^ {\dagger}) ^ {n} ] = n (\hat {a} ^ {\dagger}) ^ {n - 1},
+\]
+
+\[
+\langle 0 | \hat{a}^n (\hat{a}^\dagger)^m | 0 \rangle = n! \delta_{nm},
+\]
+
+\[
+\langle m | \hat {a} ^ {\dagger} | n \rangle = \sqrt {n + 1} \delta_ {m, n + 1},
+\]
+
+\[
+\langle m | \hat {a} | n \rangle = \sqrt {n} \delta_ {m, n - 1}.
+\]
+\end{problem}
+
+\begin{problem}{Exercise 3.3}{Chapter 3}
+The three-dimensional harmonic oscillator is described by the Hamiltonian
+
+\[
+\hat {H} = \frac {1}{2 m} (\hat {p} _ {1} ^ {2} + \hat {p} _ {2} ^ {2} + \hat {p} _ {3} ^ {2}) + \frac {1}{2} m \omega^ {2} (\hat {x} _ {1} ^ {2} + \hat {x} _ {2} ^ {2} + \hat {x} _ {3} ^ {2}).
+\]
+
+Define creation operators $\hat{a}_1^\dagger$, $\hat{a}_2^\dagger$ and $\hat{a}_3^\dagger$ so that $[\hat{a}_i, \hat{a}_j^\dagger] = \delta_{ij}$ and show that $\hat{H} = \hbar \omega \sum_{i=1}^{3} (\frac{1}{2} + \hat{a}_i^\dagger \hat{a}_i)$. Angular momentum can be defined as
+
+\[
+\hat {L} ^ {i} = - \mathrm{i} \hbar \epsilon^ {i j k} \hat {a} _ {j} ^ {\dagger} \hat {a} _ {k},
+\]
+
+so that for example $\hat{L}^3 = -\mathrm{i}\hbar (\hat{a}_1^\dagger \hat{a}_2 - \hat{a}_2^\dagger \hat{a}_1)$. Define new creation operators
+
+\[
+\begin{array}{r c l} \hat {b} _ {1} ^ {\dagger} & = & - \frac {1}{\sqrt {2}} (\hat {a} _ {1} ^ {\dagger} + \mathrm{i} \hat {a} _ {2} ^ {\dagger}), \\ \hat {b} _ {0} ^ {\dagger} & = & \hat {a} _ {3} ^ {\dagger}, \\ \hat {b} _ {- 1} ^ {\dagger} & = & \frac {1}{\sqrt {2}} (\hat {a} _ {1} ^ {\dagger} - \mathrm{i} \hat {a} _ {2} ^ {\dagger}), \end{array}
+\]
+
+and show that $[\hat{b}_i,\hat{b}_j^\dagger ] = \delta_{ij}$, the Hamiltonian is $\hat{H} = \hbar \omega \sum_{m = -1}^{1}(\frac{1}{2} +\hat{b}_{m}^{\dagger}\hat{b}_{m})$ and $\hat{L}^3 = \hbar \sum_{m = -1}^{1}m\hat{b}_m^\dagger \hat{b}_m$.
+\end{problem}
+
+\begin{problem}{Exercise 3.4}{Chapter 3}
+Since for fermions we have that $\hat{c}_1^\dagger \hat{c}_2^\dagger |0\rangle = -\hat{c}_2^\dagger \hat{c}_1^\dagger |0\rangle$, then the state $|11\rangle$ depends on which fermion is added first. If we put the first fermion into the state $\psi_i(r_1)$ and the second fermion into the state $\psi_j(r_2)$, a representation for $|11\rangle$ is
+
+\[
+\Psi(r_1, r_2) = \frac{1}{\sqrt{2}} \left[ \psi_1(r_1) \psi_2(r_2) - \psi_2(r_1) \psi_1(r_2) \right].
+\]
+
+Show that a generalization of this result for N fermions is  $\Psi(r_{1}\cdots r_{N})$ , which can be written out as
+
+\[
+\frac {1}{\sqrt {N !}} \left| \begin{array}{c c c c} \psi_ {1} (r _ {1}) & \psi_ {2} (r _ {1}) & \dots & \psi_ {N} (r _ {1}) \\ \psi_ {1} (r _ {2}) & \psi_ {2} (r _ {2}) & \dots & \psi_ {N} (r _ {2}) \\ \vdots & \vdots & & \vdots \\ \psi_ {1} (r _ {N}) & \psi_ {2} (r _ {N}) & \dots & \psi_ {N} (r _ {N}) \end{array} \right|.
+\]
+
+This expression is known as a Slater determinant.
+\end{problem}

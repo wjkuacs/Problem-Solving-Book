@@ -1,0 +1,77 @@
+\bookchapter{23}{Path integrals: I said to him, 'You're crazy'}
+
+\begin{problem}{Exercise 23.1}{Chapter 23}
+A back of the envelope derivation of the most important result of the chapter.
+
+portant result of the change
+
+Start with a Lagrangian be  $\frac{1}{2}x\hat{A}x$ and treat where  $\hat{A}$ is the operator. We will be brash and treat  $\hat{A}$ as a number. Use the Euler-Lagrange equation to find a solution that the Lagrangian may be expressed equivalently as  $L = -b\frac{1}{2}b$.
+\end{problem}
+
+\begin{problem}{Exercise 23.2}{Chapter 23}
+The path integral derivation of Wick's theorem.
+
+(a) Calculate $\int_{-\infty}^{\infty}\mathrm{d}x x^{2}\mathrm{e}^{-\frac{1}{2}ax^{2}}.$
+
+(b) Define
+
+\[
+\langle x ^ {n} \rangle = \frac {\int_ {- \infty} ^ {\infty} \mathrm{d} x x ^ {n} \mathrm{e} ^ {- \frac {1}{2} a x ^ {2}}}{\int_ {- \infty} ^ {\infty} \mathrm{d} x \mathrm{e} ^ {- \frac {1}{2} a x ^ {2}}}.
+\]
+
+Calculate (i) $\langle x^2\rangle$, (ii) $\langle x^4\rangle$ and (iii) $\langle x^n\rangle$
+
+(c) Make sense of the result for  $\langle x^{n}\rangle$  diagrammatically, representing each factor of  $\frac{1}{a}$  as a line linking factors of x.
+
+(d) Now consider the $N$-dimensional vector $\mathbf{x}$ and the integral
+
+\[
+\begin{array} { r c l } { { \mathcal { K } } } & { { = } } & { { \displaystyle \int \mathrm { d } x _ { 1 } \dots d x _ { N } \, \mathrm { e } ^ { - \frac { 1 } { 2 } { \bf x } ^ { \mathrm { T } } { \bf A } { \bf x } + { \bf b } ^ { \mathrm { T } } { \bf x } } } } \\ { { } } & { { = } } & { { \left( \frac { ( 2 \pi ) ^ { N } } { \operatorname* { d e t } { \bf A } } \right) ^ { \frac { 1 } { 2 } } \mathrm { e } ^ { \frac { 1 } { 2 } { \bf b } ^ { \mathrm { T } } { \bf A } ^ { - 1 } { \bf b } } . } } \end{array}
+\]
+
+By differentiating with respect to components of the vector $\mathbf{b}$, and then setting $\mathbf{b} = 0$, show that
+
+\[
+\langle x _ {i} x _ {j} \rangle = \frac {\int \mathrm{d} x _ {1} \dots \mathrm{d} x _ {N} x _ {i} x _ {j} \mathrm{e} ^ {- \frac {1}{2} \mathbf {x} ^ {\mathrm{T}} \mathbf {A} \mathbf {x}}}{\int \mathrm{d} x _ {1} \dots \mathrm{d} x _ {N} \mathrm{e} ^ {- \frac {1}{2} \mathbf {x} ^ {\mathrm{T}} \mathbf {A} \mathbf {x}}} = (\mathbf {A} ^ {- 1}) _ {i j}.
+\]
+
+(e) Using these results, argue that
+
+\[
+\begin{array}{r c l} \langle x _ {i} x _ {j} x _ {k} x _ {l} \rangle & = & (\mathbf {A} ^ {- 1}) _ {i j} (\mathbf {A} ^ {- 1}) _ {k l} + (\mathbf {A} ^ {- 1}) _ {i k} (\mathbf {A} ^ {- 1}) _ {j l} \\ & & + (\mathbf {A} ^ {- 1}) _ {i l} (\mathbf {A} ^ {- 1}) _ {j k}. \end{array}
+\]
+
+(f) Write down an expression for the general case $\langle x_i \ldots x_z \rangle$. This is the proof of the theorem in the proof of the theorem.
+\end{problem}
+
+\begin{problem}{Exercise 23.3}{Chapter 23}
+Consider the forced quantum oscillator from Exercise 22.1
+
+\[
+L = \frac{1}{2} m \dot{x}(t)^2 - \frac{1}{2} m \omega^2 x(t)^2 + f(t) x(t).
+\]
+
+Take $f(t)$ to be a constant force $f_0$ which acts only for a finite length of time: $0 \leq t \leq T$.
+
+(a) Show that the amplitude for a particle that is in the ground state at $t = 0$ to be in the ground state at $t = T$ is given by
+
+\[
+\mathcal {A} = \mathrm{e} ^ {- \frac {1}{2} \int \mathrm{d} t ^ {\prime} \mathrm{d} t f (t) G (t, t ^ {\prime}) f (t ^ {\prime})},
+\]
+
+where
+
+\[
+G (t, t ^ {\prime}) = \frac {\theta (t - t ^ {\prime}) \mathrm{e} ^ {- \mathrm{i} \omega (t - t ^ {\prime})} + \theta (t ^ {\prime} - t) \mathrm{e} ^ {\mathrm{i} \omega (t - t ^ {\prime})}}{2 m \omega}.
+\]
+
+(b) Carry out the integral (being careful of the limits) and show that the amplitude is given by
+
+\[
+\mathcal {A} = \exp \left[ \frac {\mathrm{i} f _ {0} ^ {2}}{2 m \omega^ {2}} \left(T - \frac {\sin \omega T}{\omega} + \mathrm{i} \frac {2}{\omega} \sin^ {2} \frac {\omega T}{2}\right) \right].
+\]
+
+(c) What is the probability for the oscillator to still be in its ground state at $t = T$? Compare this with the result of Exercise 22.1.
+
+(d) What is the physical meaning of the imaginary part of the argument in the exponential?
+\end{problem}

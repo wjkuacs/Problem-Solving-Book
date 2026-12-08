@@ -1,0 +1,21 @@
+\begin{tikzpicture}[thick]
+  \tikzset{src/.style={circle, draw=black, fill=white, pattern=north east lines, pattern color=black!75, minimum size=12pt, inner sep=0pt}}
+  % (a)
+  \begin{scope}[shift={(0,0)}]
+    \node at (0,1.25) {(a)};
+    \node[src] (topA) at (0,0.7) {};
+    \node[src] (botA) at (0,-0.7) {};
+    \draw (topA) -- (botA);
+    \node[right=4pt of topA] {$f(t)$};
+    \node[right=4pt of botA] {$f(t')$};
+  \end{scope}
+  % (b)
+  \begin{scope}[shift={(2.6,0)}]
+    \node at (0,1.25) {(b)};
+    \node[src] (topB) at (0,0.7) {};
+    \node[src] (botB) at (0,-0.7) {};
+    \draw (topB) -- (botB);
+    \node[right=4pt of topB] {$J(x)$};
+    \node[right=4pt of botB] {$J(y)$};
+  \end{scope}
+\end{tikzpicture}

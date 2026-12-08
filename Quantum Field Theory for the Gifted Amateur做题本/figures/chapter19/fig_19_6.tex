@@ -1,0 +1,94 @@
+\begin{tikzpicture}[thick, node distance=1.2cm]
+  \tikzset{vtx/.style={circle, fill=black, inner sep=1.2pt}}
+  % (a) Bubble propagator
+  \begin{scope}[shift={(0,0)}]
+    \node[anchor=east] at (-0.9,0.25) {(a)};
+    \draw (-0.7,0) -- (0.7,0);
+    \node[vtx] at (0,0) {};
+    \draw (0,0) .. controls (-0.45,0.75) and (0.45,0.75) .. (0,0);
+  \end{scope}
+  % (b) Two-bubble propagator
+  \begin{scope}[shift={(3.2,0)}]
+    \node[anchor=east] at (-1.0,0.25) {(b)};
+    \draw (-0.9,0) -- (0.9,0);
+    \node[vtx] at (-0.35,0) {};
+    \node[vtx] at (0.35,0) {};
+    \draw (-0.35,0) .. controls (-0.7,0.7) and (0.0,0.7) .. (-0.35,0);
+    \draw (0.35,0) .. controls (0.0,0.7) and (0.7,0.7) .. (0.35,0);
+  \end{scope}
+  % (c) Double-bubble vacuum graph
+  \begin{scope}[shift={(6.6,0)}]
+    \node[anchor=east] at (-0.9,0.25) {(c)};
+    \node[vtx] at (0,0.25) {};
+    \draw (0,0.25) .. controls (-0.65,0.75) and (-0.65,-0.25) .. (0,0.25);
+    \draw (0,0.25) .. controls (0.65,0.75) and (0.65,-0.25) .. (0,0.25);
+  \end{scope}
+  % (d) Saturn diagram
+  \begin{scope}[shift={(0,-1.8)}]
+    \node[anchor=east] at (-0.9,0) {(d)};
+    \draw (-0.8,0) -- (0.8,0);
+    \node[vtx] at (-0.4,0) {};
+    \node[vtx] at (0.4,0) {};
+    \draw (-0.4,0) arc (180:0:0.4);
+    \draw (-0.4,0) arc (-180:0:0.4);
+  \end{scope}
+  % (e)
+  \begin{scope}[shift={(3.2,-1.8)}]
+    \node[anchor=east] at (-0.9,0.25) {(e)};
+    \draw (-0.7,0) -- (0.7,0);
+    \node[vtx] at (0,0) {};
+    \node[vtx] at (0,0.5) {};
+    \draw (0,0) .. controls (-0.35,0.15) and (-0.35,0.35) .. (0,0.5);
+    \draw (0,0) .. controls (0.35,0.15) and (0.35,0.35) .. (0,0.5);
+    \draw (0,0.5) .. controls (-0.35,1.05) and (0.35,1.05) .. (0,0.5);
+  \end{scope}
+  % (f)
+  \begin{scope}[shift={(6.6,-1.8)}]
+    \node[anchor=east] at (-0.9,0) {(f)};
+    \draw (-0.75,0.3) -- (-0.45,0) -- (-0.75,-0.3);
+    \draw (0.75,0.3) -- (0.45,0) -- (0.75,-0.3);
+    \node[vtx] at (-0.45,0) {};
+    \node[vtx] at (0,0) {};
+    \node[vtx] at (0.45,0) {};
+    \draw (-0.45,0) .. controls (-0.25,0.3) and (-0.2,0.3) .. (0,0);
+    \draw (-0.45,0) .. controls (-0.25,-0.3) and (-0.2,-0.3) .. (0,0);
+    \draw (0,0) .. controls (0.2,0.3) and (0.25,0.3) .. (0.45,0);
+    \draw (0,0) .. controls (0.2,-0.3) and (0.25,-0.3) .. (0.45,0);
+  \end{scope}
+  % (g)
+  \begin{scope}[shift={(0,-3.8)}]
+    \node[anchor=east] at (-0.9,0) {(g)};
+    \draw (-0.75,0.35) -- (-0.35,0) -- (-0.75,-0.35);
+    \draw (0.75,0.35) -- (0.35,0) -- (0.75,-0.35);
+    \node[vtx] at (-0.35,0) {};
+    \node[vtx] at (0.35,0) {};
+    \node[vtx] at (0,-0.25) {};
+    \draw (-0.35,0) .. controls (-0.15,0.35) and (0.15,0.35) .. (0.35,0);
+    \draw (-0.35,0) -- (0,-0.25) -- (0.35,0);
+    \draw (0,-0.25) .. controls (-0.3,-0.75) and (0.3,-0.75) .. (0,-0.25);
+  \end{scope}
+  % (h)
+  \begin{scope}[shift={(3.2,-3.8)}]
+    \node[anchor=east] at (-0.9,0) {(h)};
+    \draw (-0.75,0.35) -- (-0.35,0) -- (-0.75,-0.35);
+    \draw (0.75,0.35) -- (0.35,0) -- (0.75,-0.35);
+    \node[vtx] at (-0.35,0) {};
+    \node[vtx] at (0.35,0) {};
+    \node[vtx] at (0,0.3) {};
+    \node[vtx] at (0,-0.3) {};
+    \draw (-0.35,0) -- (0,0.3) -- (0.35,0) -- (0,-0.3) -- (-0.35,0);
+    \draw (0,0.3) .. controls (-0.35,0.85) and (0.35,0.85) .. (0,0.3);
+    \draw (0,-0.3) .. controls (-0.35,-0.85) and (0.35,-0.85) .. (0,-0.3);
+  \end{scope}
+  % (i)
+  \begin{scope}[shift={(6.6,-3.8)}]
+    \node[anchor=east] at (-0.9,0) {(i)};
+    \node[vtx] at (0,0.3) {};
+    \node[vtx] at (-0.35,-0.2) {};
+    \node[vtx] at (0.35,-0.2) {};
+    \draw (-0.6,-0.5) -- (-0.35,-0.2) -- (0,0.3) -- (0.35,-0.2) -- (0.6,-0.5);
+    \draw (-0.35,-0.2) .. controls (-0.1,-0.35) and (0.1,-0.35) .. (0.35,-0.2);
+    \draw (-0.35,-0.2) .. controls (-0.1,-0.05) and (0.1,-0.05) .. (0.35,-0.2);
+    \draw (-0.5,0.5) -- (0,0.3) -- (0.5,0.5);
+  \end{scope}
+\end{tikzpicture}

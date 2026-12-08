@@ -1,0 +1,97 @@
+\bookchapter{16}{Propagators and Green's functions}
+
+\begin{problem}{Exercise 16.1}{Chapter 16}
+(a) Solve the Schrödinger equation to find the wave functions $\phi_n(x)$ for a particle in a one-dimensional square well defined by $V(x) = 0$ for $0 \leq x \leq a$ and $V(x) = \infty$ for $x < 0$ and $x > a$.
+
+(b) Show that the retarded Green's function for this particle is given by
+
+\[
+\bar {G} ^ {+} (n, t _ {2}, t _ {1}) = \theta (t _ {2} - t _ {1}) \mathrm{e} ^ {- \mathrm{i} \left(\frac {n ^ {2} \pi^ {2}}{2 m a ^ {2}}\right) (t _ {2} - t _ {1})}.
+\]
+
+(c) Find $G^{+}(n,\omega)$ for the particle.
+\end{problem}
+
+\begin{problem}{Exercise 16.2}{Chapter 16}
+(a) Using a damping factor $\mathrm{e}^{-\epsilon t}$, show that $G_0^+(x,y,E)=\sum_n \frac{\mathrm{i}\phi_n(x)\phi_n^*(y)}{E-E+\mathrm{i}\epsilon}$.
+
+(b) The $\theta$-function may be written as an integral
+
+\[
+\theta (t) = \mathrm{i} \int_ {- \infty} ^ {\infty} \frac {\mathrm{d} z}{2 \pi} \frac {\mathrm{e} ^ {- \mathrm{i} z t}}{z + \mathrm{i} \epsilon}.
+\]
+
+Use this to derive $G_0^+(p,E) = \frac{\mathrm{i}}{E - E_p + \mathrm{i}\epsilon}$, without recourse to a damping factor.
+\end{problem}
+
+\begin{problem}{Exercise 16.3}{Chapter 16}
+Consider the one-dimensional simple harmonic oscillator with a forcing function $f(t) = \tilde{F}(\omega)\mathrm{e}^{-\mathrm{i}\omega (t - u)}$ described by an equation of motion:
+
+\[
+m \frac {\partial^ {2}}{\partial t ^ {2}} A (t - u) + m \omega_ {0} ^ {2} A (t - u) = \tilde {F} (\omega) \mathrm{e} ^ {- \mathrm{i} \omega (t - u)}.
+\]
+
+(a) Show that the solution to this equation is
+
+\[
+A (t - u) = - \frac {\tilde {F} (\omega)}{m} \frac {\mathrm{e} ^ {- \mathrm{i} \omega (t - u)}}{\omega^ {2} - \omega_ {0} ^ {2}} + B (t),
+\]
+
+where $B(t)$ is the solution to the homogeneous equation of motion.
+
+(b) Use this result to show that the general form of
+
+the Green's function $G(t,u)$ for a simple harmonic oscillator is given by
+
+\[
+G(t, u) = -\frac{1}{m} \int \frac{\mathrm{d}\omega}{2\pi} \frac{\mathrm{e}^{-\mathrm{i}\omega(t-u)}}{\omega^2 - \omega_0^2} + B(t).
+\]
+
+(c) If $G(t,u)$ is subject to the boundary conditions that at $t = 0$ we have $G = 0$ and $\dot{G} = 0$, show that
+
+\[
+G ^ {+} (t, u) = \frac {1}{m \omega_ {0}} \sin \omega_ {0} (t - u),
+\]
+
+for $0 < u < t$. Hint: I would be great with a Laplacian transform of the differential equation for the Geometric functionality using complex analysis to do integral integration problems subject to the boundary conditions.
+
+(d) Show that the trajectory of a particle in a simple harmonic potential subject to a force $f(t) = F_0 \sin \omega_0 t$ is given by $\frac{F_0}{2m\omega_0^2} (\sin \omega_0 t - \omega_0 t \cos \omega_0 t)$.
+
+\[
+(\nabla^ {2} + \bm {k} ^ {2}) G _ {k} (\bm {x}) = \delta^ {(3)} (\bm {x}),
+\]
+\end{problem}
+
+\begin{problem}{Exercise 16.4}{Chapter 16}
+(a) By taking the Fourier transform of the equation
+
+show that the momentum Green's function implied is
+
+\[
+\tilde {G} _ {\bm {k}} (\bm {q}) = \frac {1}{\bm {k} ^ {2} - \bm {q} ^ {2}}.
+\]
+
+Note that $\tilde{G}_k(q)$ is undefined when $q^2 = k^2$. This reflects the fact that there is a ambiguity in $\tilde{C}(q)$, in that we don't know if the wave is incoming, outgith is started and wave. This is sorted out with
+
+an ie factor as shown in the next part.
+
+(b) Take the Fourier transform of $G_{k}^{+}(x) = -\frac{\mathrm{e}^{\mathrm{i}\pi |x|}}{4\pi |x|}$ to show that, for outgoing waves,
+
+\[
+\tilde{G}_{k}^{+}(q) = \frac{1}{k^{2} - q^{2} + \mathrm{i}\epsilon}.
+\]
+
+Hint: To ensure outgoing waves, you could include a damping factor $\mathrm{e}^{-\epsilon|\bm{x}|}$ to damp out waves for $|\bm{x}| \to \infty$.
+
+*(c) (For aficionados of complex analysis.) Take an inverse Fourier transform of $\tilde{G}_{k}^{+}(q) = \frac{1}{k^{2} - q^{2} + i\epsilon}$ to show that it corresponds to the outgoing wave solution $G_{k}^{+}(x) = -\frac{\mathrm{e}^{\mathrm{i}|k||x|}}{4\pi|x|}$.
+
+Hint: On doing the angular part of the integral you should obtain:
+
+\[
+G _ {k} ^ {+} (\bm {x}) = \frac {- 1}{4 \pi^ {2}} \int_ {0} ^ {\infty} \frac {| \bm {q} | \mathrm{d} | \bm {q} |}{\bm {q} ^ {2} - \bm {k} ^ {2} - \mathrm{i} \epsilon} \left(\frac {\mathrm{e} ^ {\mathrm{i} | \bm {q} | | \bm {x} |} - \mathrm{e} ^ {- \mathrm{i} | \bm {q} | | \bm {x} |}}{\mathrm{i} | \bm {x} |}\right)
+\]
+
+Extend the lower limit of the integration to $|\mathbf{q}| = -\infty$ and identify the positions of the poles in the complex $|\mathbf{q}|$ plane. For an outgoing wave, the contour over which the $\mathrm{e}^{\mathrm{i}|\mathbf{q}||\mathbf{x}|}$ part is integrated must be completed in the upper half-plane; the contour over which the $\mathrm{e}^{-\mathrm{i}|\mathbf{q}||\mathbf{x}|}$ part is integrated must be completed in the lower half-plane.
+
+*(d) What do you expect for an incoming wave solution?
+\end{problem}

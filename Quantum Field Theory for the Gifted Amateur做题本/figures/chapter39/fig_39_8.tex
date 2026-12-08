@@ -1,0 +1,76 @@
+\begin{tikzpicture}[thick, scale=0.78, transform shape]
+  \tikzset{vtx/.style={circle, fill=black, inner sep=1.2pt}}
+  \tikzset{fline/.style={postaction={decorate},decoration={markings,mark=at position 0.55 with {\arrow{Latex}}}}}
+  \tikzset{pline/.style={decorate,decoration={snake,amplitude=1.5pt,segment length=5pt}}}
+  % (a)
+  \begin{scope}[shift={(0,0)}]
+    \node[anchor=east] at (-1.05,1.1) {(a)};
+    \node[vtx] (bl) at (-0.6,-0.55) {};
+    \node[vtx] (br) at (0.6,-0.55) {};
+    \node[vtx] (tl) at (-0.6,0.55) {};
+    \node[vtx] (tr) at (0.6,0.55) {};
+    \draw[fline] (-1.0,-1.0) -- node[below right=-1pt]{\small $\ell$} (bl);
+    \draw[fline] (bl) -- node[left]{\small $(\ell-k)$} (tl);
+    \draw[fline] (tl) -- node[above left=-1pt]{\small $\ell'$} (-1.0,1.0);
+    \draw[fline] (1.0,-1.0) -- node[below left=-1pt]{\small $p$} (br);
+    \draw[fline] (br) -- node[right]{\small $(p+k)$} (tr);
+    \draw[fline] (tr) -- node[above right=-1pt]{\small $p'$} (1.0,1.0);
+    \draw[pline] (bl) -- node[below=2pt]{\small $k$} (br);
+    \draw[pline] (tl) -- node[above=2pt]{\small $q$} (tr);
+    \node[above left=1pt] at (tl) {\small $\lambda$};
+    \node[above right=1pt] at (tr) {\small $\eta$};
+    \node[below left=1pt] at (bl) {\small $\mu$};
+    \node[below right=1pt] at (br) {\small $\nu$};
+  \end{scope}
+  % (b)
+  \begin{scope}[shift={(4.4,0)}]
+    \node[anchor=east] at (-1.05,1.1) {(b)};
+    \node[vtx] (bl) at (-0.6,-0.55) {};
+    \node[vtx] (br) at (0.6,-0.55) {};
+    \node[vtx] (tl) at (-0.6,0.55) {};
+    \node[vtx] (tr) at (0.6,0.55) {};
+    \draw[dotted, thick] (-1.0,-1.0) -- (bl) -- (tl) -- (-1.0,1.0);
+    \draw[dotted, thick] (tl) -- (tr);
+    \draw[dotted, thick] (bl) -- node[below=2pt]{\small $k$} (br);
+    \draw[fline] (1.0,-1.0) -- node[below left=-1pt]{\small $p$} (br);
+    \draw[fline] (br) -- node[right]{\small $(p+k)$} (tr);
+    \draw[fline] (tr) -- node[above right=-1pt]{\small $p'$} (1.0,1.0);
+  \end{scope}
+  % (c)
+  \begin{scope}[shift={(9.2,0)}]
+    \node[anchor=east] at (-1.05,1.1) {(c)};
+    \node[vtx] (bl) at (-0.6,-0.55) {};
+    \node[vtx] (br) at (0.6,-0.55) {};
+    \node[vtx] (tl) at (-0.6,0.55) {};
+    \node[vtx] (tr) at (0.6,0.55) {};
+    \draw[fline] (-1.0,-1.0) -- node[below right=-1pt]{\small $\ell$} (bl);
+    \draw[fline] (bl) -- node[left]{\small $(\ell'-k)$} (tl);
+    \draw[fline] (tl) -- node[above left=-1pt]{\small $\ell'$} (-1.0,1.0);
+    \draw[fline] (1.0,-1.0) -- node[below left=-1pt]{\small $p$} (br);
+    \draw[fline] (br) -- node[right]{\small $(p'-k)$} (tr);
+    \draw[fline] (tr) -- node[above right=-1pt]{\small $p'$} (1.0,1.0);
+    \draw[pline] (bl) -- (tr);
+    \draw[pline] (tl) -- (br);
+    \node[above] at (0,0.4) {\small $q$};
+    \node[below] at (0,-0.4) {\small $k$};
+  \end{scope}
+  % (d)
+  \begin{scope}[shift={(14.0,0)}]
+    \node[anchor=east] at (-1.05,1.1) {(d)};
+    \node[vtx] (bl) at (-0.6,-0.55) {};
+    \node[vtx] (br) at (0.6,-0.55) {};
+    \node[vtx] (tl) at (-0.6,0.55) {};
+    \node[vtx] (tr) at (0.6,0.55) {};
+    \draw[dotted, thick] (-1.0,-1.0) -- (bl) -- (tl) -- (-1.0,1.0);
+    \draw[dotted, thick] (tl) -- (br);
+    \draw[dotted, thick] (bl) -- (tr);
+    \draw[fline] (1.0,-1.0) -- node[below left=-1pt]{\small $p$} (br);
+    \draw[fline] (br) -- node[right]{\small $(p'-k)$} (tr);
+    \draw[fline] (tr) -- node[above right=-1pt]{\small $p'$} (1.0,1.0);
+    \node[above] at (0,0.45) {\small $k$};
+    \node[above left=1pt] at (tl) {\small $\lambda$};
+    \node[above right=1pt] at (tr) {\small $\nu$};
+    \node[below left=1pt] at (bl) {\small $\mu$};
+    \node[below right=1pt] at (br) {\small $\eta$};
+  \end{scope}
+\end{tikzpicture}

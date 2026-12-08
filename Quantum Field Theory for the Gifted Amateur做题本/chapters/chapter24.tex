@@ -1,0 +1,99 @@
+\bookchapter{24}{Field integrals}
+
+\begin{problem}{Exercise 24.1}{Chapter 24}
+(a) Verify eqn 24.25.
+
+(b) Show that eqn 24.29 solves eqn 24.28.
+\end{problem}
+
+\begin{problem}{Exercise 24.2}{Chapter 24}
+Consider the $\phi^4$ Lagrangian $\mathcal{L} = \frac{1}{2} (\partial_{\mu}\phi)^{2} - \frac{m^{2}}{2}\phi^{2} - \frac{g}{8}\phi^{4}$. Shift the Lagrangian by adding a new field $\sigma$ via
+
+\[
+\mathcal{L}' = \mathcal{L} + \frac{1}{2g} \left( \sigma - \frac{g}{2} \phi^2 \right)^2.
+\]
+
+(a) By performing a functional integral over the field $\sigma$, show that $\sigma$ doesn't change the dynamics of the theory.
+
+(b) Confirm that $\sigma$ has no effect on the dynamics of the theory by finding the Euler-Lagrange equation for $\sigma$ and showing that is has no time derivatives. This means that it can only provide a constraint and may be eliminated, much like the component $A^0$ in the massive vector field in Chapter 13.
+
+(c) Contrast the Feynman diagrams of $\phi^4$ theory
+
+with those of the shifted theory involving $\sigma$.
+
+The introduction of a new field to shift the Lagrangian in this way is known as a Hubbard-Stratonovich transformation and is very useful in removing the inconvenient $\phi^4$ term from a theory.
+\end{problem}
+
+\begin{problem}{Exercise 24.3}{Chapter 24}
+In this problem we motivate the perturbation expansion for the functional integral.
+
+We want to do the integral
+
+\[
+Z (J) \doteq \int \mathrm{d} x \mathrm{e} ^ {- \frac {1}{2} A x ^ {2} - \frac {\lambda}{4} x ^ {4} + J x}.
+\]
+
+(a) Show that this integral may be recast as
+
+\[
+Z (J) = \left[ \sum_ {n = 0} ^ {\infty} \frac {1}{n !} \left(- \frac {\lambda}{4 !} \frac {\partial^ {4}}{\partial J ^ {4}}\right) ^ {n} \right] \int \mathrm{d} x \mathrm{e} ^ {- \frac {1}{2} A x ^ {2} + J x},
+\]
+
+which has the advantage that we've the integrity removed the interactoral series inside the integral. (b) In the entialter the series in the first square bracket to give a dion the initial operator acting on an integral to obtain then do the integral to obtain the result
+
+\[
+Z (J) = \left[ \mathrm{e} ^ {- \frac {\lambda}{4 !} \frac {\partial^ {4}}{\partial J ^ {4}}} \right] \left[ \left(\frac {2 \pi}{A}\right) ^ {\frac {1}{2}} \mathrm{e} ^ {\frac {J ^ {2}}{2 A}} \right].
+\]
+
+We now have a perturbation series that can be expanded by operating on the free generating function $Z_0(J) = \left(\frac{2\pi}{A}\right)^{\frac{1}{2}} e^{\frac{J^2}{2A}}$.
+\end{problem}
+
+\begin{problem}{Exercise 24.4}{Chapter 24}
+By analogy with the previous problem, the generating functional for $\phi^4$ theory is given by
+
+\[
+Z [ J ] = \left[ \mathrm{e} ^ {- \frac {\mathrm{i} \lambda}{4 !} \int \mathrm{d} ^ {4} z \frac {\delta^ {4}}{\delta J (z) ^ {4}}} \right] \mathcal {Z} _ {0} [ J ],
+\]
+
+where $\mathcal{Z}_0[J]$ is the norm field generating functional for the free element. In the problem we infer to gate the ex-der term in the expansion $Z[J]$,
+
+\[
+Z _ {1} [ J ] = \left[ - \frac {\mathrm{i} \lambda}{4 !} \int \mathrm{d} ^ {4} z \frac {\delta^ {4}}{\delta J (z) ^ {4}} \right] \mathrm{e} ^ {- \frac {1}{2} \int \mathrm{d} ^ {4} x \mathrm{d} ^ {4} y J (x) \Delta (x - y) J (y)}.
+\]
+
+We will act on $\mathcal{Z}_0[J] = e^{-\frac{1}{2}\int J}dJ$ with $\frac{\delta}{\delta f(z)}$ four times. This will rely on some functional differentiation from Chapter 1.
+
+(a) Verify that hitting $\mathcal{Z}_0[J]$ once gives us
+
+\[
+\frac{\delta \mathcal{Z}_0[J]}{\delta J(z)} = \left[ - \int \mathrm{d}^4 y \, \Delta(z-y) J(y) \right] \mathcal{Z}_0[J];
+\]
+
+(b) the second time:
+
+\[
+\begin{array}{l} \frac {\delta^ {2} \mathcal {Z} _ {0} [ J ]}{\delta J (z) ^ {2}} = \left[ - \Delta (z - z) \right. \\ + \left\{\int \mathrm {d} \Gamma^ {4} y \Delta (z - y) J (y) \right\} ^ {2} \Bigg ] \mathcal {Z} _ {0} [ J ]; \\ \end{array}
+\]
+
+(c) the third:
+
+\[
+\begin{array}{l} \frac {\delta^ {3} \mathcal {Z} _ {0} [ J ]}{\delta J (z) ^ {3}} = \left[ 3 \Delta (z - z) \left\{\int_ {J} \mathrm{d} ^ {4} y \Delta (z - y) J (y) \right\} \right. \\ \left. - \left\{\int \mathrm{d} ^ {4} y \Delta (z - y) J (y) \right\} ^ {3} \right| \mathcal {Z} _ {0} [ J ]; \end{array}
+\]
+
+(d) and finally the fourth:
+
+\[
+\begin{array}{rcl}\frac{\delta^{4}\mathcal{Z}_{0}[J]}{\delta J(z)^{4}} & = & \left[3\Delta(z-z)^{2}\right.\\ & & (24.39)\\ & & -6\Delta(z-z)\left\{\int\mathrm{d}^{4}y\,\Delta(z-y)J(y)\right\}^{2}\\ & & \left.+\left\{\int\mathrm{d}^{4}y\,\Delta(z-y)J(y)\right\}^{4}\right]\mathcal{Z}_{0}[J].\end{array}
+\]
+
+(e) Expand the bracket, multiply by $-i\lambda /4!$ and integrate $J_{[i]}^{\prime}$ to end up with the final result that $J_{[i]}^{\prime}[j]$ is given by
+
+\[
+\begin{array}{l} Z _ {1} [ J ] = - \mathrm {i} \lambda \left[ \frac {1}{8} \int \mathrm {d} ^ {4} z \Delta (z - z) ^ {2} \right. (24.40) \\ - \frac {1}{4} \left\{\int \mathrm {d} ^ {4} z \mathrm {d} ^ {4} y _ {1} \mathrm {d} ^ {4} y _ {2} \Delta (z - z) \right. \\ \times \Delta (z - y _ {1}) J \left(y _ {1}\right) \Delta \left(z - y _ {2}\right) J \left(y _ {2}\right) \Bigg \} \\ + \frac {1}{4 !} \left\{\int \mathrm {d} ^ {4} z \mathrm {d} ^ {4} y _ {1} \mathrm {d} ^ {4} y _ {2} \mathrm {d} ^ {4} y _ {3} \mathrm {d} ^ {4} y _ {4} \Delta (z - y _ {1}) \right. \\ \times J \left(y _ {1}\right) \Delta \left(z - y _ {2}\right) J \left(y _ {2}\right) \Delta \left(z - y _ {3}\right) J \left(y _ {3}\right) \\ \times \Delta \left(z - y _ {4}\right) J \left(y _ {4}\right) \Bigg \} \Bigg ] \mathcal {Z} _ {0} [ J ]. \\ \end{array}
+\]
+
+We see that this has given us terms in $J$ of order $O(J) = 0, 2$ and 4.
+
+(f) Interpret this result by drawing new diagrams for each term. This procedure can be used to work out the Feynman chart for a theory. For more details see Ryder, Chapter 6.
+\end{problem}
