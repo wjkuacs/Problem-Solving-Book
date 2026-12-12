@@ -1,0 +1,13 @@
+% Rope is parallel to the incline and tangent to the drum at its upper side.
+\begin{tikzpicture}[>=Latex,line width=.6pt,font=\small,scale=.9]
+\def\ang{24.77514}\coordinate(C)at(1.9,1);\coordinate(B)at(-.5,-.1076923);
+\draw[thick](-2,-.8)--(1.9,1);\draw(-2,-.8)--(1,-.8)--(1,.5846154);
+\draw(-1.25,-.8)arc(0:\ang:.75);\node at(-.9,-.57){$\theta$};
+\draw(C)circle(.43);\draw(C)circle(.20);
+\begin{scope}[shift={(B)},rotate=\ang]
+\draw[fill=gray!10](-.4,0)rectangle(.4,.43);\node at(0,.215){$m$};
+\draw[thick](0,.43)--(2.643257,.43);
+\end{scope}
+\draw[->](C)--++(114.77514:.43)node[above left]{$R$};
+\draw[->](1.42,1.34)arc(145:20:.6);\node at(2.1,1.86){$M$};
+\end{tikzpicture}

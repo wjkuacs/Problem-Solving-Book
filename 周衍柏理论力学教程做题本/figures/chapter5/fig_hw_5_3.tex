@@ -1,0 +1,8 @@
+\begin{tikzpicture}[scale=.9]
+\coordinate(A)at(0,2.4);\coordinate(B)at(-1.4,0);\coordinate(C)at(0,-2.4);\coordinate(D)at(1.4,0);
+\draw[thick](A)--node[left]{$l$}(B)--node[left]{$l$}(C)--node[right]{$l$}(D)--node[right]{$l$}(A);\draw[thick](B)--(D);
+\draw[dashed](A)--(C);\fill(-.6,1.3714)circle(2.6pt);\fill(.6,1.3714)circle(2.6pt);
+\draw[<->](-.6,1.17)--node[below]{$2a$}(.6,1.17);
+\draw($(A)+(0,-.7)$)arc(-90:-120.26:.7)node[midway,below left]{$\alpha$};\draw($(A)+(0,-.7)$)arc(-90:-59.74:.7)node[midway,below right]{$\alpha$};
+\foreach\p/\pos in{A/above,B/left,C/below right,D/right}{\node[\pos]at(\p){$\p$};}\draw[->](C)--(0,-3.15)node[right]{$G$};
+\end{tikzpicture}

@@ -1,0 +1,496 @@
+{
+  "question_reference_targets": 20,
+  "formula_reference_targets": 12,
+  "affected_problems": 32,
+  "materials": {
+    "parallel_axis": {
+      "title": "原书式（3.5.12）",
+      "source_pdf_pages": [
+        141
+      ],
+      "equation_numbers": [
+        "3.5.12"
+      ],
+      "tex": "\\[I=I_C+md^2.\\qquad(3.5.12)\\]\n$I$ 是刚体对某轴线的转动惯量，$I_C$ 是对通过质心且与该轴线平行的轴线的转动惯量；$d$ 是两条平行轴线间的垂直距离，$m$ 为刚体质量。"
+    },
+    "plane_motion": {
+      "title": "原书式（3.7.1）、（3.7.4）",
+      "source_pdf_pages": [
+        155
+      ],
+      "equation_numbers": [
+        "3.7.1",
+        "3.7.4"
+      ],
+      "tex": "\\[\n\\begin{aligned}\n\\vec v&=\\vec v_A+\\vec\\omega\\times\\vec r^{\\prime}\n       =\\vec v_A+\\vec\\omega\\times(\\vec r-\\vec r_0), &&(3.7.1)\\\\\n\\vec a&=\\vec a_A+\\frac{\\mathrm d\\vec\\omega}{\\mathrm dt}\\times\\vec r^{\\prime}\n       -\\omega^2\\vec r^{\\prime}. &&(3.7.4)\n\\end{aligned}\n\\]\n$A$ 为基点，$P$ 为所研究的刚体质点；$\\vec r$、$\\vec r_0$ 分别为 $P$、$A$ 对固定点 $O$ 的位矢，$\\vec r^{\\prime}=\\vec r-\\vec r_0$。$\\vec v_A$、$\\vec a_A$ 为基点的速度、加速度，$\\vec\\omega$ 垂直于平面运动所在平面。"
+    },
+    "rotating_basis": {
+      "title": "原书式（4.1.2）、（4.2.3）",
+      "source_pdf_pages": [
+        193,
+        196
+      ],
+      "equation_numbers": [
+        "4.1.2",
+        "4.2.3"
+      ],
+      "tex": "平面参考系以角速度 $\\vec\\omega=\\omega\\vec k$ 转动时：\n\\[\n\\frac{\\mathrm d\\vec i}{\\mathrm dt}=\\omega\\vec j,\\qquad\n\\frac{\\mathrm d\\vec j}{\\mathrm dt}=-\\omega\\vec i.\n\\qquad(4.1.2)\n\\]\n空间参考系以角速度 $\\vec\\omega$ 转动时：\n\\[\n\\begin{aligned}\n\\frac{\\mathrm d\\vec i}{\\mathrm dt}&=\\vec\\omega\\times\\vec i,\\\\\n\\frac{\\mathrm d\\vec j}{\\mathrm dt}&=\\vec\\omega\\times\\vec j,\\\\\n\\frac{\\mathrm d\\vec k}{\\mathrm dt}&=\\vec\\omega\\times\\vec k.\n\\end{aligned}\\qquad(4.2.3)\n\\]\n$\\vec i$、$\\vec j$、$\\vec k$ 固定在转动参考系上；这里的时间导数均相对于静止参考系取值。"
+    },
+    "lagrange": {
+      "title": "原书式（5.3.13）、（5.3.14）",
+      "source_pdf_pages": [
+        226
+      ],
+      "equation_numbers": [
+        "5.3.13",
+        "5.3.14"
+      ],
+      "tex": "\\[\n\\sum_{\\alpha=1}^{s}\\left[-\\frac{\\mathrm d}{\\mathrm dt}\n \\left(\\frac{\\partial T}{\\partial\\dot q_\\alpha}\\right)\n +\\frac{\\partial T}{\\partial q_\\alpha}+Q_\\alpha\\right]\\delta q_\\alpha=0.\n\\qquad(5.3.13)\n\\]\n\\[\n\\frac{\\mathrm d}{\\mathrm dt}\\left(\\frac{\\partial T}{\\partial\\dot q_\\alpha}\\right)\n -\\frac{\\partial T}{\\partial q_\\alpha}=Q_\\alpha,\n\\qquad \\alpha=1,2,\\ldots,s.\\qquad(5.3.14)\n\\]\n$T$ 为动能，$q_\\alpha$ 为广义坐标，$\\dot q_\\alpha$ 为广义速度，$Q_\\alpha$ 为相应广义力，$\\delta q_\\alpha$ 为虚位移，$s$ 为自由度数。"
+    },
+    "action_angle": {
+      "title": "原书式（5.5.15）、（5.10.10）、（5.10.11）",
+      "source_pdf_pages": [
+        247,
+        272,
+        273
+      ],
+      "equation_numbers": [
+        "5.5.15",
+        "5.10.10",
+        "5.10.11"
+      ],
+      "tex": "\\[\n\\dot q_\\alpha=\\frac{\\partial H}{\\partial p_\\alpha},\\qquad\n\\dot p_\\alpha=-\\frac{\\partial H}{\\partial q_\\alpha},\n\\quad \\alpha=1,\\ldots,s.\\qquad(5.5.15)\n\\]\n原书取相积分 $J_i=\\oint p_i\\,\\mathrm dq_i$，角变数 $w_i=\\frac{\\partial W}{\\partial J_i}$，并把体系总能量写成 $E=E(J_1,\\ldots,J_s)$，其中 $W$ 为特征函数。相应方程为\n\\[\n\\begin{aligned}\n\\dot w_i&=\\frac{\\partial E}{\\partial J_i},\\quad i=1,\\ldots,s, &&(5.10.10)\\\\\n\\dot J_i&=-\\frac{\\partial E}{\\partial w_i}=0,\\quad i=1,\\ldots,s. &&(5.10.11)\n\\end{aligned}\n\\]\n此处沿用原书未除以 $2\\pi$ 的相积分定义。"
+    },
+    "elliptic_hj": {
+      "title": "原书式（5.9.29）—（5.9.32）",
+      "source_pdf_pages": [
+        269,
+        270
+      ],
+      "equation_numbers": [
+        "5.9.29",
+        "5.9.30",
+        "5.9.31",
+        "5.9.32"
+      ],
+      "tex": "从柱坐标 $(r,\\theta,z)$ 变换到椭圆坐标 $(\\xi,\\eta,\\theta)$：\n\\[\nr=\\sigma\\sqrt{(\\xi^2-1)(1-\\eta^2)},\\qquad z=\\sigma\\xi\\eta.\n\\qquad(5.9.29)\n\\]\n$\\sigma$ 为变换常量，$1\\leqslant\\xi<\\infty$，$-1\\leqslant\\eta\\leqslant1$。势能取\n\\[\nE_{\\mathrm p}=\\frac{a(\\xi)+b(\\eta)}{\\xi^2-\\eta^2}.\n\\qquad(5.9.30)\n\\]\n相应哈密顿函数为\n\\[\n\\begin{aligned}\nH={}&\\frac{1}{2m\\sigma^2(\\xi^2-\\eta^2)}\n \\bigg[(\\xi^2-1)p_\\xi^2+(1-\\eta^2)p_\\eta^2\\\\\n &\\hspace{2em}+\\left(\\frac1{\\xi^2-1}+\\frac1{1-\\eta^2}\\right)p_\\theta^2\\bigg]\n +\\frac{a(\\xi)+b(\\eta)}{\\xi^2-\\eta^2}.\n\\end{aligned}\\qquad(5.9.31)\n\\]\n主函数为\n\\[\n\\begin{aligned}\nS={}&-Et+p_\\theta\\theta\\\\\n&+\\int\\sqrt{2m\\sigma^2E+\n \\frac{\\alpha_2-2m\\sigma^2a(\\xi)}{\\xi^2-1}\n -\\frac{p_\\theta^2}{(\\xi^2-1)^2}}\\,\\mathrm d\\xi\\\\\n&+\\int\\sqrt{2m\\sigma^2E-\n \\frac{\\alpha_2+2m\\sigma^2b(\\eta)}{1-\\eta^2}\n -\\frac{p_\\theta^2}{(1-\\eta^2)^2}}\\,\\mathrm d\\eta.\n\\end{aligned}\\qquad(5.9.32)\n\\]\n式中 $m$ 为质点质量，$p_\\xi,p_\\eta,p_\\theta$ 为共轭动量，$E,p_\\theta,\\alpha_2$ 为积分常量。"
+    },
+    "rocket": {
+      "title": "原书 §2.7（2）火箭中的公式",
+      "source_pdf_pages": [
+        113,
+        114,
+        115
+      ],
+      "equation_numbers": [
+        "2.7.5",
+        "2.7.6",
+        "2.7.7",
+        "2.7.8",
+        "2.7.9",
+        "2.7.10",
+        "2.7.11",
+        "2.7.12",
+        "2.7.13",
+        "2.7.14",
+        "2.7.15"
+      ],
+      "tex": "$m$ 为火箭瞬时质量，$\\vec v$ 为火箭速度，$\\vec u$ 为喷出物质的绝对速度，$\\vec v_r=\\vec u-\\vec v$ 为相对速度，$v_r$ 表示其量值，$\\vec F$ 为外力。原书给出\n\\[\n\\begin{aligned}\nm\\frac{\\mathrm d\\vec v}{\\mathrm dt}&=\\vec F+\n \\frac{\\mathrm dm}{\\mathrm dt}(\\vec u-\\vec v), &&(2.7.5)\\\\\n\\frac{\\mathrm dm}{\\mathrm dt}(\\vec u-\\vec v)&=\n \\frac{\\mathrm dm}{\\mathrm dt}\\vec v_r=\\vec F_r, &&(2.7.6)\\\\\nm\\frac{\\mathrm d\\vec v}{\\mathrm dt}&=\\vec F+\n \\frac{\\mathrm dm}{\\mathrm dt}\\vec v_r=\\vec F+\\vec F_r, &&(2.7.7)\\\\\n\\vec u-\\vec v&=-\\vec i\\,v_r, &&(2.7.8)\\\\\nm\\frac{\\mathrm d\\vec v}{\\mathrm dt}&=\\vec F-\n \\frac{\\mathrm dm}{\\mathrm dt}v_r\\vec i. &&(2.7.9)\n\\end{aligned}\n\\]\n不受外力、反向喷射且 $v_r$ 为常量时，令 $m=m_0f(t)$、$f(0)=1$：\n\\[\n\\begin{aligned}\nm\\frac{\\mathrm dv}{\\mathrm dt}&=-v_r\\frac{\\mathrm dm}{\\mathrm dt},\n \\quad \\frac{\\mathrm dv}{v_r}=-\\frac{\\mathrm dm}{m}, &&(2.7.10)\\\\\nv&=v_0-v_r\\ln f=v_0+v_r\\ln\\frac{m_0}{m}, &&(2.7.11)\\\\\nv\\big|_{v_0=0}&=v_r\\ln\\frac{m_s+m^{\\prime}}{m_s}\n =2.3v_r\\lg\\left(1+\\frac{m^{\\prime}}{m_s}\\right), &&(2.7.12)\\\\\ns&=s_0+v_0t-v_r\\int_0^t\\ln f\\,\\mathrm dt, &&(2.7.13)\\\\\ns\\big|_{f=1-\\alpha t}&=s_0+v_0t+\n \\frac{v_r}{\\alpha}\\big[(1-\\alpha t)\\ln(1-\\alpha t)+\\alpha t\\big], &&(2.7.14)\\\\\ns\\big|_{f=\\mathrm e^{-\\alpha t}}&=s_0+v_0t+\\frac12\\alpha v_rt^2. &&(2.7.15)\n\\end{aligned}\n\\]\n$\\vec i$ 沿轨道切线方向；$m_0$ 为初始总质量，$m_s$ 为空火箭质量，$m^{\\prime}$ 为燃料质量，$\\alpha$ 为质量变化规律中的常量。考虑恒定重力时，原书在速度、位移中分别加入 $-gt$、$-\\frac12gt^2$ 项。"
+    },
+    "kepler": {
+      "title": "原书行星运动关系及待验证的位力定理",
+      "source_pdf_pages": [
+        58,
+        61,
+        62,
+        63,
+        65,
+        66,
+        67,
+        116,
+        117
+      ],
+      "equation_numbers": [
+        "1.9.4",
+        "1.9.13",
+        "1.9.18",
+        "1.9.19",
+        "1.9.20",
+        "1.9.21",
+        "1.9.22",
+        "1.9.25",
+        "1.9.27",
+        "1.9.29",
+        "2.8.6"
+      ],
+      "tex": "太阳固定，质量为 $m_s$，行星质量为 $m$；令 $k^2=Gm_s$，$a,b,e,p$ 分别为椭圆半长轴、半短轴、偏心率和半正焦弦，$\\tau$ 为周期。原书同节关系为\n\\[\n\\begin{aligned}\nr^2\\dot\\theta&=h, &&(1.9.4)\\\\\nF&=-\\frac{Gm_sm}{r^2}=-\\frac{k^2m}{r^2}, &&(1.9.13)\\\\\nr&=\\frac p{1+e\\cos\\theta}, &&(1.9.18)\\\\\np&=\\frac{h^2}{k^2}=a(1-e^2), &&(1.9.19),(1.9.20)\\\\\nE_{\\mathrm p}(r)&=-\\frac{k^2m}{r}, &&(1.9.21)\\\\\n\\frac12m(\\dot r^2+r^2\\dot\\theta^2)-\\frac{k^2m}{r}&=E, &&(1.9.22)\\\\\n2\\dot A&=r^2\\dot\\theta, &&(1.9.25)\\\\\n\\tau&=\\frac{2\\pi a^{3/2}}k, &&(1.9.27)\\\\\nE&=-\\frac{k^2m}{2a}. &&(1.9.29)\n\\end{aligned}\n\\]\n其中 $A$ 为径矢扫过的面积；另有 $b=a\\sqrt{1-e^2}$、$\\tau=\\frac{2\\pi ab}{h}$。平均值按一个轨道周期取，即 $\\overline f=\\frac1\\tau\\int_0^\\tau f(t)\\,\\mathrm dt$。待验证的位力定理为\n\\[\\overline{E_k}=-\\frac12\\sum_{i=1}^n\\overline{\\vec F_i\\cdot\\vec r_i}.\n\\qquad(2.8.6)\\]\n本题中只有一个行星质点，$\\vec r$ 是对太阳的位矢，$\\vec F$ 是太阳对行星的引力。"
+    },
+    "symmetric_top": {
+      "title": "原书 §3.9：对称陀螺的条件及三个第一积分",
+      "source_pdf_pages": [
+        171,
+        172,
+        283
+      ],
+      "equation_numbers": [
+        "3.9.19",
+        "3.9.21",
+        "3.9.22"
+      ],
+      "tex": "刚体质量为 $m$，固定点为 $O$，重心为 $G$，$OG=l$；$I_1=I_2$，$I_3$ 为对称轴上的主转动惯量。欧拉角为 $\\theta,\\varphi,\\psi$，其中 $\\theta$ 是对称轴与竖直向上方向的夹角。原书动能、势能写成\n\\[\nT=\\frac{I_1}{2}(\\dot\\theta^2+\\dot\\varphi^2\\sin^2\\theta)\n +\\frac{I_3}{2}(\\dot\\psi+\\dot\\varphi\\cos\\theta)^2,\n\\qquad V=mgl\\cos\\theta.\n\\]\n所指的三个第一积分为\n\\[\n\\begin{aligned}\n\\omega_z=\\dot\\varphi\\cos\\theta+\\dot\\psi&=s, &&(3.9.19)\\\\\nI_1(\\dot\\theta^2+\\dot\\varphi^2\\sin^2\\theta)+I_3s^2\n &=2(E-mgl\\cos\\theta), &&(3.9.21)\\\\\nI_1\\dot\\varphi\\sin^2\\theta+I_3s\\cos\\theta&=\\alpha. &&(3.9.22)\n\\end{aligned}\n\\]\n$s$、$E$、$\\alpha$ 为常量；这里 $s$ 表示对称轴上的角速度分量。"
+    },
+    "parabolic_coordinates": {
+      "title": "原书式（5.9.21）：抛物线坐标定义",
+      "source_pdf_pages": [
+        268
+      ],
+      "equation_numbers": [
+        "5.9.21"
+      ],
+      "tex": "原书由柱坐标 $(r,\\theta,z)$ 变换到抛物线坐标 $(\\xi,\\eta,\\theta)$，采用\n\\[z=\\frac{\\xi-\\eta}{2},\\qquad r=\\sqrt{\\xi\\eta}.\n\\qquad(5.9.21)\\]\n其中 $0\\leqslant\\xi,\\eta<\\infty$，$\\theta$ 为方位角，$R=\\sqrt{r^2+z^2}$。"
+    }
+  },
+  "problems": {
+    "ex_1_5_2": {
+      "question_refs": [
+        "ex_1_5_1"
+      ],
+      "material_refs": [],
+      "quoted_problem_source_pages": {
+        "ex_1_5_1": [
+          38
+        ]
+      },
+      "latex_file": "references/ref_ex_1_5_2.tex"
+    },
+    "ex_1_7_2": {
+      "question_refs": [
+        "ex_1_7_1"
+      ],
+      "material_refs": [],
+      "quoted_problem_source_pages": {
+        "ex_1_7_1": [
+          47
+        ]
+      },
+      "latex_file": "references/ref_ex_1_7_2.tex"
+    },
+    "ex_3_7_1": {
+      "question_refs": [
+        "ex_1_2_1"
+      ],
+      "material_refs": [],
+      "quoted_problem_source_pages": {
+        "ex_1_2_1": [
+          17
+        ]
+      },
+      "latex_file": "references/ref_ex_3_7_1.tex"
+    },
+    "hw_1_12": {
+      "question_refs": [
+        "hw_1_11"
+      ],
+      "material_refs": [],
+      "quoted_problem_source_pages": {
+        "hw_1_11": [
+          86
+        ]
+      },
+      "latex_file": "references/ref_hw_1_12.tex"
+    },
+    "hw_1_23": {
+      "question_refs": [
+        "hw_1_22"
+      ],
+      "material_refs": [],
+      "quoted_problem_source_pages": {
+        "hw_1_22": [
+          88
+        ]
+      },
+      "latex_file": "references/ref_hw_1_23.tex"
+    },
+    "hw_1_30": {
+      "question_refs": [
+        "hw_1_29"
+      ],
+      "material_refs": [],
+      "quoted_problem_source_pages": {
+        "hw_1_29": [
+          89
+        ]
+      },
+      "latex_file": "references/ref_hw_1_30.tex"
+    },
+    "hw_1_42": {
+      "question_refs": [
+        "hw_1_41"
+      ],
+      "material_refs": [],
+      "quoted_problem_source_pages": {
+        "hw_1_41": [
+          91
+        ]
+      },
+      "latex_file": "references/ref_hw_1_42.tex"
+    },
+    "hw_2_19": {
+      "question_refs": [],
+      "material_refs": [
+        "kepler"
+      ],
+      "quoted_problem_source_pages": {},
+      "latex_file": "references/ref_hw_2_19.tex"
+    },
+    "hw_3_27": {
+      "question_refs": [
+        "hw_3_26"
+      ],
+      "material_refs": [],
+      "quoted_problem_source_pages": {
+        "hw_3_26": [
+          190,
+          191
+        ]
+      },
+      "latex_file": "references/ref_hw_3_27.tex"
+    },
+    "hw_4_9": {
+      "question_refs": [
+        "hw_4_8"
+      ],
+      "material_refs": [],
+      "quoted_problem_source_pages": {
+        "hw_4_8": [
+          211
+        ]
+      },
+      "latex_file": "references/ref_hw_4_9.tex"
+    },
+    "hw_5_1": {
+      "question_refs": [
+        "hw_3_1"
+      ],
+      "material_refs": [],
+      "quoted_problem_source_pages": {
+        "hw_3_1": [
+          186
+        ]
+      },
+      "latex_file": "references/ref_hw_5_1.tex"
+    },
+    "hw_5_10": {
+      "question_refs": [
+        "hw_2_4"
+      ],
+      "material_refs": [],
+      "quoted_problem_source_pages": {
+        "hw_2_4": [
+          123
+        ]
+      },
+      "latex_file": "references/ref_hw_5_10.tex"
+    },
+    "hw_5_11": {
+      "question_refs": [
+        "hw_3_20"
+      ],
+      "material_refs": [],
+      "quoted_problem_source_pages": {
+        "hw_3_20": [
+          189,
+          190
+        ]
+      },
+      "latex_file": "references/ref_hw_5_11.tex"
+    },
+    "hw_5_18": {
+      "question_refs": [
+        "hw_5_17"
+      ],
+      "material_refs": [],
+      "quoted_problem_source_pages": {
+        "hw_5_17": [
+          291
+        ]
+      },
+      "latex_file": "references/ref_hw_5_18.tex"
+    },
+    "hw_5_2": {
+      "question_refs": [
+        "hw_3_4"
+      ],
+      "material_refs": [],
+      "quoted_problem_source_pages": {
+        "hw_3_4": [
+          186
+        ]
+      },
+      "latex_file": "references/ref_hw_5_2.tex"
+    },
+    "hw_5_22": {
+      "question_refs": [],
+      "material_refs": [
+        "symmetric_top"
+      ],
+      "quoted_problem_source_pages": {},
+      "latex_file": "references/ref_hw_5_22.tex"
+    },
+    "hw_5_23": {
+      "question_refs": [
+        "hw_4_10"
+      ],
+      "material_refs": [],
+      "quoted_problem_source_pages": {
+        "hw_4_10": [
+          211
+        ]
+      },
+      "latex_file": "references/ref_hw_5_23.tex"
+    },
+    "hw_5_29": {
+      "question_refs": [
+        "hw_4_10"
+      ],
+      "material_refs": [],
+      "quoted_problem_source_pages": {
+        "hw_4_10": [
+          211
+        ]
+      },
+      "latex_file": "references/ref_hw_5_29.tex"
+    },
+    "hw_5_31": {
+      "question_refs": [
+        "hw_5_9"
+      ],
+      "material_refs": [],
+      "quoted_problem_source_pages": {
+        "hw_5_9": [
+          289
+        ]
+      },
+      "latex_file": "references/ref_hw_5_31.tex"
+    },
+    "hw_5_40": {
+      "question_refs": [],
+      "material_refs": [
+        "elliptic_hj"
+      ],
+      "quoted_problem_source_pages": {},
+      "latex_file": "references/ref_hw_5_40.tex"
+    },
+    "hw_5_41": {
+      "question_refs": [],
+      "material_refs": [
+        "parabolic_coordinates"
+      ],
+      "quoted_problem_source_pages": {},
+      "latex_file": "references/ref_hw_5_41.tex"
+    },
+    "hw_5_6": {
+      "question_refs": [
+        "hw_4_10"
+      ],
+      "material_refs": [],
+      "quoted_problem_source_pages": {
+        "hw_4_10": [
+          211
+        ]
+      },
+      "latex_file": "references/ref_hw_5_6.tex"
+    },
+    "hw_5_7": {
+      "question_refs": [
+        "supp_5_3"
+      ],
+      "material_refs": [],
+      "quoted_problem_source_pages": {
+        "supp_5_3": [
+          285,
+          286,
+          287
+        ]
+      },
+      "latex_file": "references/ref_hw_5_7.tex"
+    },
+    "supp_5_1": {
+      "question_refs": [],
+      "material_refs": [
+        "symmetric_top"
+      ],
+      "quoted_problem_source_pages": {},
+      "latex_file": "references/ref_supp_5_1.tex"
+    },
+    "thought_1_14": {
+      "question_refs": [
+        "thought_1_13"
+      ],
+      "material_refs": [],
+      "quoted_problem_source_pages": {
+        "thought_1_13": [
+          84
+        ]
+      },
+      "latex_file": "references/ref_thought_1_14.tex"
+    },
+    "thought_2_10": {
+      "question_refs": [],
+      "material_refs": [
+        "rocket"
+      ],
+      "quoted_problem_source_pages": {},
+      "latex_file": "references/ref_thought_2_10.tex"
+    },
+    "thought_3_6": {
+      "question_refs": [],
+      "material_refs": [
+        "parallel_axis"
+      ],
+      "quoted_problem_source_pages": {},
+      "latex_file": "references/ref_thought_3_6.tex"
+    },
+    "thought_3_7": {
+      "question_refs": [],
+      "material_refs": [
+        "plane_motion"
+      ],
+      "quoted_problem_source_pages": {},
+      "latex_file": "references/ref_thought_3_7.tex"
+    },
+    "thought_4_2": {
+      "question_refs": [],
+      "material_refs": [
+        "rotating_basis"
+      ],
+      "quoted_problem_source_pages": {},
+      "latex_file": "references/ref_thought_4_2.tex"
+    },
+    "thought_5_16": {
+      "question_refs": [],
+      "material_refs": [
+        "action_angle"
+      ],
+      "quoted_problem_source_pages": {},
+      "latex_file": "references/ref_thought_5_16.tex"
+    },
+    "thought_5_4": {
+      "question_refs": [],
+      "material_refs": [
+        "lagrange"
+      ],
+      "quoted_problem_source_pages": {},
+      "latex_file": "references/ref_thought_5_4.tex"
+    },
+    "thought_5_5": {
+      "question_refs": [],
+      "material_refs": [
+        "lagrange"
+      ],
+      "quoted_problem_source_pages": {},
+      "latex_file": "references/ref_thought_5_5.tex"
+    }
+  },
+  "source_pdf_sha256": "eb1386c0c3f4801be9b469d100abc86c2ce8ffef197afd7279c42b19e1eca3e9"
+}

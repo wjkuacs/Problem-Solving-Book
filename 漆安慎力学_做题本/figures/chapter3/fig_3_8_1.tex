@@ -1,0 +1,4 @@
+% apparatus/geometry redrawn from the cited source figure; schematic scale
+\begin{tikzpicture}[>=Stealth,font=\small,line cap=round,line join=round]
+\draw[->] (0,0)--(4.3,0) node[right]{$x$};\draw[->] (0,0)--(0,2) node[above]{$y$};\draw[dashed,domain=0:3.2,samples=40] plot(\x,{\x-\x*\x/3.2});\draw[->,thick] (0,0)--(.6,.6);\draw (.35,0) arc(0:45:.35);\node at(.62,.2){$45^\circ$};\draw[->,thick] (3.2,0)--(4, .8) node[above]{$v_1$};\draw[->,thick] (3.2,0)--(4,-.8) node[right]{$v_2$};\draw[->,thick] (3.2,0)--(3.2,-1) node[right]{$v_3$};
+\end{tikzpicture}

@@ -1,0 +1,7 @@
+% Pure TikZ schematic; source geometry reviewed.
+\begin{tikzpicture}[>=Latex,font=\small,line cap=round,line join=round]
+
+\draw[thick] (-.3,0)--(4.7,0);\draw[fill=white] (-.2,-.12) rectangle(.3,.12);\node[below] at (0,-.2){$A$};\node[below] at (3.2,-.2){$B$};
+\draw (0,0)--(3.2,2.4)--(3.8,1.6);\draw (3.2,2.4) circle(.09);\draw[->,thick] (3.8,1.6)--(4.2,1) node[right]{$F$};\draw[dashed] (3.2,0)--(3.2,2.4);\draw[<->] (.65,.15)--(.65,2.4) node[midway,left]{$3\,\mathrm m$};\draw[<->] (0,-.65)--(3.2,-.65) node[midway,below]{$4\,\mathrm m$};
+
+\end{tikzpicture}

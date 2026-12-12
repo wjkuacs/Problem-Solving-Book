@@ -1,0 +1,15 @@
+% Schematic geometry redrawn from the referenced source figure.
+\begin{tikzpicture}[>=stealth,scale=.8,every node/.style={font=\small},line cap=round,line join=round]
+
+\begin{scope}[shift={(-2,0)}]
+\draw[thick](-1.5,.15)--(-.2,.15) .. controls (.4,.15) and (.5,.4) ..(.5,1.25);
+\draw[thick](-1.5,-.15)--(-.2,-.15) .. controls (.4,-.15) and (.5,-.4) ..(.5,-1.25);
+\draw[line width=1.5pt](.65,-1.3)--(.65,1.3);\draw[->](-1.4,0)--(-.65,0)node[midway,above]{$v$};\node at(-.2,-1.65){(a)};
+\end{scope}
+\begin{scope}[shift={(1.8,0)}]
+\draw[thick](-1.6,.15)--(-.35,.15) .. controls (.3,.15) and (.45,.3) ..(1.1,.7);
+\draw[thick](-1.6,-.15)--(-.35,-.15) .. controls (-.15,-.15) and (-.4,-.3) ..(-.7,-.55);
+\draw[line width=1.3pt](-1.1,-.85)--(1.2,.85);\draw[dashed](-.2,0)--(1.2,0);\draw[->](-1.5,0)--(-.75,0)node[midway,above]{$v$};\draw(.6,0)arc(0:36:.6);\node at(.55,.16){$\alpha$};\node at(-.2,-1.65){(b)};
+\end{scope}
+
+\end{tikzpicture}

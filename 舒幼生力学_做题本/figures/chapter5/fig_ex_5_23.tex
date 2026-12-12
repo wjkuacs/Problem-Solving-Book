@@ -1,0 +1,9 @@
+\begin{tikzpicture}[>=Latex,scale=.85]
+\draw(0,0)circle(1.5);\draw[domain=-2.2:2.2,samples=60]plot({2.1213-\x*\x/(4*2.1213)},\x);
+\fill(0,0)circle(1.5pt)node[left,align=center]{恒\\星};
+\draw[->,dashed](0,0)--(-40:1.5)node[midway,below left]{$R_1$};\draw[dashed](0,0)--(2.12,0)node[midway,below]{$R_2$};
+\draw[fill=white](1.5,0)circle(.11)node[above left]{$A$};\draw[fill=white](2.1213,0)circle(.11)node[above left]{$B$};
+\foreach \x/\v in {1.5/v_1,2.1213/v_2}{\draw[->](\x,.13)--(\x,1)node[above]{$\v$};\draw[->](\x+.19,-.2)arc(-40:40:.3);\node[right]at(\x+.27,.05){$\omega_0$};}
+\draw[->](330:1.5)arc(330:345:1.5);\draw[->](1.6,-2.1)--(1.73,-1.85);
+\node at(.7,-2.7){\small 图 5-48};
+\end{tikzpicture}

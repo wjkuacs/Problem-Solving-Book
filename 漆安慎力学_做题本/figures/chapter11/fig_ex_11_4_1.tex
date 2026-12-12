@@ -1,0 +1,13 @@
+% Schematic geometry redrawn from the referenced source figure.
+\begin{tikzpicture}[>=stealth,scale=.8,every node/.style={font=\small},line cap=round,line join=round]
+
+\draw[thick](-2.6,1.3)--(-1.4,1.3)--(-.4,1.05)--(.5,1.05)--(1.5,1.3)--(2.6,1.3);
+\draw[thick](-2.6,.6)--(-1.4,.6)--(-.4,.85)--(.5,.85)--(1.5,.6)--(2.6,.6);
+\foreach \y in {.75,.95,1.15}\draw[->](-2.5,\y) .. controls (-.6,\y) and (-.8,.95) .. (0,.95) .. controls (.8,.95) and (.9,\y) ..(2.5,\y);
+\draw[thick](-1.65,.6)--(-1.65,-1.1) arc(180:360:.65)--(-.35,.85);
+\draw[thick](-1.47,.6)--(-1.47,-1.1) arc(180:360:.47)--(-.53,.85);
+\fill (-1.65,-.75)--(-1.65,-1.1) arc(180:360:.65)--(-.35,-.25)--(-.53,-.25)--(-.53,-1.1) arc(0:-180:.47)--(-1.47,-.75)--cycle;
+\draw[dashed](-1.45,-.75)--(.25,-.75);\draw[dashed](-.52,-.25)--(.25,-.25);\draw[<->](.16,-.75)--(.16,-.25) node[midway,right]{$h$};
+\fill(-1.55,.95) circle(1pt) node[above left=7pt,font=\scriptsize]{$p_1,S_1$};\fill(-.44,.95) circle(1pt) node[above right=7pt,font=\scriptsize]{$p_2,S_2$};
+
+\end{tikzpicture}

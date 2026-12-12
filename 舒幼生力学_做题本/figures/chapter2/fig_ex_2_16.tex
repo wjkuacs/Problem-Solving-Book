@@ -1,0 +1,16 @@
+\begin{tikzpicture}[scale=.9,>=Latex,line cap=round]
+\draw[thick] (-.8,0)--(2.05,0);
+\foreach \x in {-.7,-.45,...,2} \draw (\x,0)--++(-.12,-.13);
+\draw[->] (1.35,0)--(1.35,3.05) node[above] {$x$};
+\node[below right] at (1.35,0) {$O$};
+\draw[dashed] (0,2.25)--(1.35,2.25) node[right] {$x$};
+\draw[thick] plot[domain=.06:2.13,samples=150] ({.045*sin(1440*\x)},\x);
+\draw[thick] plot[domain=.06:2.13,samples=150] ({-.045*sin(1440*\x)},\x);
+\draw[thick,fill=white] (0,2.25) circle (.12);
+\draw (0,2.25) circle (.065);
+\node[left] at (-.14,2.25) {$m$};
+\node[left] at (-.13,1.05) {$\lambda x$};
+\draw[->,thick] (0,2.37)--(0,2.93) node[left] {$v$};
+\draw (-.16,.035) ellipse (.24 and .045);
+\draw (-.10,.065) ellipse (.20 and .045);
+\end{tikzpicture}

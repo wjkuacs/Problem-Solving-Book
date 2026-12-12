@@ -1,6 +1,7 @@
-\begin{tikzpicture}[scale=.9,>=stealth]
-\draw[->](0,0)--(3,0)node[right]{$x$};\draw[->](0,0)--(0,3)node[above]{$z$};
-\draw[thick]plot[smooth]coordinates{(0,.25)(.4,.4)(.8,.9)(1.3,1.1)(1.8,1.4)(2.2,2.2)(2.5,2.8)};
-\fill(2.2,2.2)circle(3pt)node[right]{$m$};\node at(1.4,1.65){$z(x)$};
-\draw[->](-.3,2.6)arc[start angle=180,end angle=500,x radius=.3,y radius=.12];\node at(-.55,2.6){$\omega$};
+\begin{tikzpicture}[scale=.85,>=stealth,font=\small]
+\draw[->](0,0)--(3.7,0)node[right]{$x$};\draw[->](0,0)--(0,3.25)node[above]{$z$};
+\draw[thick](0,.25)..controls(.9,.3)and(.65,1.25)..(1.55,1.5)..controls(2.5,1.65)and(2.9,2.2)..(3.2,2.9);
+\path(1.55,1.5)..controls(2.5,1.65)and(2.9,2.2)..(3.2,2.9)coordinate[pos=.7](M);
+\fill(M)circle(3pt)node[right]{$m$};\node at(1.2,1.8){$z(x)$};
+\draw[->](.05,2.85)..controls(.7,2.7)and(.75,3.08)..(.25,3.14);\node[right]at(.7,3.04){$\omega$};
 \end{tikzpicture}

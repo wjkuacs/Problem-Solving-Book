@@ -1,0 +1,9 @@
+% Hand-redrawn from the cited problem figure; geometry is schematic.
+\begin{tikzpicture}[>=Latex,line width=.65pt,font=\small]
+
+\begin{scope}[xscale=1.35,yscale=.5]\draw[->](-.1,0)--(2.8,0)node[right]{$x/\mathrm m$};\draw[->](0,-2.6)--(0,2.8)node[above]{$y/\mathrm m$};\draw[domain=0:2.4,samples=70]plot(\x,{2*cos(180*\x)});\foreach \v in {-2,2}{\draw[dashed](0,\v)--(2,\v);\node[left]at(0,\v){$\v$};}\foreach \v in {1,2}\node[below]at(\v,0){$\v$};\node[below left]at(0,0){$O$};\draw[->](1,2.8)--(1.6,2.8);\end{scope}
+\node at(1.7,-1.85){(a) $t=0$};
+\begin{scope}[xshift=4.7cm,xscale=1.35,yscale=.5]\draw[->](-.1,0)--(2.8,0)node[right]{$x/\mathrm m$};\draw[->](0,-2.6)--(0,2.8)node[above]{$y/\mathrm m$};\draw[domain=0:2.4,samples=70]plot(\x,{2*sin(180*\x)});\foreach \v in {-2,2}{\draw[dashed](0,\v)--(2,\v);\node[left]at(0,\v){$\v$};}\foreach \v in {1,2}\node[below]at(\v,0){$\v$};\node[below left]at(0,0){$O$};\draw[->](1,2.8)--(1.6,2.8);\end{scope}
+\node at(6.4,-1.85){(b) $t=2\,\mathrm s$};
+
+\end{tikzpicture}

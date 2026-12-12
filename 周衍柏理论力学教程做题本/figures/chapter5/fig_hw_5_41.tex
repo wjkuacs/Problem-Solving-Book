@@ -1,0 +1,6 @@
+\begin{tikzpicture}[x={(-.8cm,-.4cm)},y={(1cm,0cm)},z={(0cm,1cm)},scale=1.1]
+\coordinate(O)at(0,0,0);\coordinate(Q)at(.7,2.2,0);\coordinate(P)at(.7,2.2,2);
+\draw[axis](O)--(2,0,0)node[below]{$x$};\draw[axis](O)--(0,3,0)node[right]{$y$};\draw[axis](O)--(0,0,2.8)node[above]{$z$};
+\draw[thick](O)--node[above left]{$R$}(P);\draw(O)--node[below]{$r$}(Q);\draw[dashed](Q)--node[right]{$z$}(P);\draw[dashed](P)--(0,0,2);
+\fill(P)circle(1.7pt)node[right]{$P$};\node[above left]at(O){$O$};\draw[domain=0:72.35,samples=30]plot({.8*cos(\x)},{.8*sin(\x)},0);\node[below]at(.7,.6,0){$\theta$};
+\end{tikzpicture}

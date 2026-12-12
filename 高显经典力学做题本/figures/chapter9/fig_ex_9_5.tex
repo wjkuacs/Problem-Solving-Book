@@ -1,4 +1,6 @@
-\begin{tikzpicture}[>=stealth,scale=.85]
-\draw[thick](0,0)circle(1.4);\draw[dashed](0,1.9)--(0,-1.75);\draw[->](-.35,1.85)arc(180:500:.35 and .12)node[right]{$\omega$};
-\coordinate(P)at(.9,-1.073);\draw(0,0)--node[above right]{$R$}(P);\fill(P)circle(3pt)node[right]{$m$};\draw(0,-.55)arc(-90:-50:.55);\node at(.25,-.75){$\theta$};
+\begin{tikzpicture}[scale=.9,>=stealth,font=\small]
+\draw[thick](0,0)circle(1.4);\draw[->](0,-1.7)--(0,2.05);\coordinate(P)at(-50:1.4);
+\draw[dashed](0,0)--(P);\fill(0,0)circle(1.4pt);\fill(P)circle(3pt)node[right]{$m$};\node[above right]at(.48,-.57){$R$};
+\draw[dashed](0,-.6)arc(-90:-50:.6);\node at(.25,-.8){$\theta$};
+\draw[->](-.35,1.8)arc(180:500:.35 and .12);\node[right]at(.55,1.8){$\omega$};
 \end{tikzpicture}

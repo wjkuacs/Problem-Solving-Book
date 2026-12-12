@@ -1,0 +1,20 @@
+% Orbital diagram, schematic scale as in the source figure.
+\begin{tikzpicture}[>=Latex,line cap=round,line join=round,scale=1,font=\small]
+\draw[thick] (0,0) ellipse (2 and 1.15);
+\draw (-2.25,0)--(2.35,0);\draw (0,-1.4)--(0,1.55);
+\draw[dashed] (.7,0)--(-.3,1.64);
+\fill (.7,0) circle(1.8pt) node[below right] {$M$};
+\node[below] at (.26,0) {$C$};
+\node[below] at (-1,0) {$A$};\node[left] at (0,.57) {$B$};
+\node[right] at (.43,.55) {$A$};
+\fill (2,0) circle(1.5pt) node[below right] {1};
+\fill (-2,0) circle(1.5pt) node[above left] {2};
+\fill (0,1.15) circle(1.5pt) node[above right] {3};
+\draw[->] (2,0)--(2,.9) node[above] {$v_1$};
+\draw[->] (-2,0)--(-2,-.8) node[below] {$v_2$};
+\draw[->] (0,1.15)--(-.95,1.15) node[above] {$v_3$};
+\draw[->] ({2*cos(30)},{1.15*sin(30)}) arc[start angle=30,end angle=52,x radius=2,y radius=1.15];
+\node[right] at (1.5,.88) {$m$};
+\draw (-.31,1.15) arc[start angle=180,end angle=121,radius=.31];
+\node[above left] at (-.16,1.38) {$\phi$};
+\end{tikzpicture}

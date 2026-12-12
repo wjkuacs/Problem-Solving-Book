@@ -1,0 +1,7 @@
+\begin{tikzpicture}[scale=1.1]
+\coordinate(O)at(0,0);\coordinate(A)at(1,-1.8);\coordinate(B)at(2.5,-2.7);
+\draw[axis](O)--(3.1,0)node[right]{$y$};\draw[axis](O)--(0,-3.2)node[below]{$x$};
+\draw[very thick](O)--node[left]{$l_1$}(A)--node[below]{$l_2$}(B);\draw[dashed](A)--(2.4,-1.8);
+\draw(.6,0)arc(0:-60.95:.6)node[midway,right]{$\alpha$};\draw($(A)+(.65,0)$)arc(0:-30.96:.65)node[midway,right]{$\beta$};
+\foreach\p/\pos in{O/above left,A/below left,B/below}{\fill(\p)circle(1.3pt)node[\pos]{$\p$};}\draw[->](B)--(3.6,-2.7)node[right]{$F$};
+\end{tikzpicture}

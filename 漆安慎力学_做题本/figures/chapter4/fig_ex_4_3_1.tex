@@ -1,0 +1,9 @@
+% Pure TikZ schematic; source geometry reviewed.
+\begin{tikzpicture}[>=Latex,font=\small,line cap=round,line join=round]
+
+\draw[thick,rounded corners=2pt] (0,.35)--(0,1.4)--(.8,1.4)--(1.25,.95)--(1.25,.35)--cycle;
+\draw[thick] (1.25,.35) rectangle (4.6,.7); \draw[thick] (2.25,.7) rectangle (3.35,1.6);\node at (2.8,1.15){$m$};\node at (1.75,.1){$m_0$};
+\foreach \x in {.55,3.9}{\draw[fill=white,thick] (\x,.25) circle(.25);}
+\draw[thick] (-.3,0)--(5,0);\draw[->,thick] (3.7,1.5)--(4.9,1.5) node[right]{$\bm v$};
+
+\end{tikzpicture}

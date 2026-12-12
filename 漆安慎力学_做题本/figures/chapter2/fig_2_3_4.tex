@@ -1,0 +1,8 @@
+% Geometry redrawn from the cited source; schematic dimensions.
+\begin{tikzpicture}[>=Latex,font=\small,line width=.65pt,scale=.9]
+
+\draw[->](0,0)--(5.25,0)node[right]{$x/\mathrm{km}$};\draw[->](0,0)--(0,2.75)node[above]{$v/(\mathrm{km}\,\mathrm{h}^{-1})$};
+\draw plot[domain=0:2.5,samples=70]({1.8*\x},{2.15*cos(36*\x)});
+\foreach \x in {1,2}{\draw(1.8*\x,0)--++(0,.08)node[below=3pt]{$\x.0$};}
+\node[below left]at(0,0){$0$};\node[left]at(0,2.15){$v_0$};\node at(3.4,2.1){$v=v_0\cos\dfrac{\pi x}{5}$};
+\end{tikzpicture}

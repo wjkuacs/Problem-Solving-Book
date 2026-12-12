@@ -1,0 +1,14 @@
+\begin{tikzpicture}[scale=1.05,>=Latex,font=\small]
+\draw[thick] (-1.65,2.25)--(-1.65,0)--(1.65,0)--(1.65,2.25);
+\draw[thick] (-1.65,1.95)--(1.65,1.95);
+\draw (-1.65,1)--(-.58,1) (.58,1)--(1.65,1);
+\foreach \y in {.23,.50,.76,1.27,1.55,1.80}{\draw[dashed,gray] (-1.5,\y)--(-.72,\y) (.72,\y)--(1.5,\y);}
+\draw[thick,fill=white] (-.58,.69) rectangle (.58,1.67);
+\node at (0,1.18) {$\rho_0/2$};
+\node[right,fill=white,inner sep=1pt] at (.85,1.53) {$\rho_0/3$};
+\node[right,fill=white,inner sep=1pt] at (.85,.60) {$\rho_0$};
+\draw[<->] (-.94,.69)--node[left]{$h_1$}(-.94,1);
+\draw[<->] (-.94,1)--node[left]{$h_2$}(-.94,1.67);
+\draw (-1.85,0)--(1.85,0);
+\foreach \x in {-1.8,-1.5,...,1.8}{\draw (\x,0)--++(-.12,-.14);}
+\end{tikzpicture}

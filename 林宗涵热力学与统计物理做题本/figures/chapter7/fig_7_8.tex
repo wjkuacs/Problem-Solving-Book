@@ -1,0 +1,16 @@
+% Frenkel defects: two lattice vacancies and two interstitial atoms.
+\begin{tikzpicture}[x=.48cm,y=.48cm,>=Latex]
+\draw[gray!50,line width=.25pt] (-.55,-.55) rectangle (5.55,5.55);
+\foreach \x in {0,...,5}{\foreach \y in {0,...,5}{%
+  \pgfmathtruncatemacro{\vacant}{(\x==1 && \y==1)||(\x==4 && \y==3)}
+  \ifnum\vacant=1
+    \draw[densely dotted,gray] (\x,\y) circle[radius=.14];
+  \else
+    \fill (\x,\y) circle[radius=.14];
+  \fi
+}}
+\draw[->,thin] (1,1.18) -- (1.5,3.27);
+\draw[->,thin] (3.92,2.83) -- (3.57,1.72);
+\fill (1.5,3.5) circle[radius=.14];
+\fill (3.5,1.5) circle[radius=.14];
+\end{tikzpicture}

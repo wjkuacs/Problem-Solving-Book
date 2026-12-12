@@ -1,0 +1,8 @@
+\begin{tikzpicture}[scale=1.05]
+\coordinate(A)at(3.4,0);\coordinate(B)at(0,2.1);\coordinate(M)at($(A)!.57!(B)$);
+\draw[axis](-.3,0)--(4,0)node[right]{$x$};\draw[axis](0,-.3)--(0,2.7)node[above]{$y$};
+\draw[very thick](A)--node[above right]{$a$}(M)--node[above right]{$b$}(B);
+\foreach\p/\pos in{A/below,B/left,M/above right}{\fill(\p)circle(1.5pt)node[\pos]{$\p$};}\node[below left]at(0,0){$O$};
+\draw (0,1.5)arc(-90:-31.7:.6)node[midway,below right]{$\theta$};
+\draw[->](-.4,2.2)--(-.4,1.4)node[midway,left]{$c$};
+\end{tikzpicture}

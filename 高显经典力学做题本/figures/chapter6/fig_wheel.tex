@@ -1,5 +1,12 @@
-\begin{tikzpicture}[scale=.85,>=stealth]
-\draw[->](-2,-.9)--(2.6,-.9)node[right]{$y$};\draw[->](-2,-.9)--(-2,2.3)node[above]{$z$};\draw[->](-2,-.9)--(-3,-1.8)node[left]{$x$};
-\draw[thick,fill=gray!12](.3,.5)ellipse[x radius=.6,y radius=1.4];\fill(.3,.5)circle(2pt);\draw[dashed](.3,.5)--(.3,-.9)node[midway,right]{$R$};
-\draw[->](.3,-.9)--(1.8,-.1);\draw(.95,-.9)arc[start angle=0,end angle=28,radius=.65];\node at(1.25,-.61){$\theta$};\draw[->](.7,1.75)arc[start angle=30,end angle=145,x radius=.38,y radius=.17];\node at(.3,2.1){$\varphi$};
+\begin{tikzpicture}[scale=.85,>=stealth,font=\small,x={(-.7cm,-.45cm)},y={(1cm,0cm)},z={(0cm,1cm)}]
+\def\rr{1.25}\def\az{70}\def\cx{.4}\def\cy{2.05}
+\coordinate(O)at(0,0,0);\coordinate(C)at(\cx,\cy,\rr);\coordinate(P)at(\cx,\cy,0);
+\draw[->](O)--(2.2,0,0)node[below left]{$x$};\draw[->](O)--(0,3.6,0)node[right]{$y$};\draw[->](O)--(0,0,2.6)node[above]{$z$};
+\draw[fill=gray!12,thick,domain=0:360,samples=81]plot({\cx+\rr*sin(\x)*cos(\az)},{\cy+\rr*sin(\x)*sin(\az)},{\rr+\rr*cos(\x)})--cycle;
+\draw[dashed](C)--(P);\node[right]at(\cx,\cy,.56){$R$};\fill(C)circle(1.4pt);
+\draw[dashed](O)--({1.35*cos(\az)},{1.35*sin(\az)},0);
+\draw[domain=0:\az,samples=25]plot({.72*cos(\x)},{.72*sin(\x)},0);\node at(.7,.3,-.2){$\theta$};
+\draw[dashed](C)--({\cx+\rr*sin(232)*cos(\az)},{\cy+\rr*sin(232)*sin(\az)},{\rr+\rr*cos(232)});
+\draw[domain=180:232,samples=20]plot({\cx+.45*sin(\x)*cos(\az)},{\cy+.45*sin(\x)*sin(\az)},{\rr+.45*cos(\x)});\node at(\cx,1.77,.71){$\phi$};
+\draw[->,domain=35:110,samples=25]plot({\cx+1.52*sin(\x)*cos(\az)},{\cy+1.52*sin(\x)*sin(\az)},{\rr+1.52*cos(\x)});\node[right]at(.95,3.35,1.8){$\dot\phi$};
 \end{tikzpicture}

@@ -1,0 +1,4 @@
+% apparatus/geometry redrawn from the cited source figure; schematic scale
+\begin{tikzpicture}[>=Stealth,font=\small,line cap=round,line join=round]
+\coordinate(A)at(-1.2,1);\coordinate(B)at(.3,1);\coordinate(C)at(1.2,1.7);\coordinate(D)at(-.3,1.7);\coordinate(P)at(0,-.5);\draw[dashed] (A)--(B)--(C)--(D)--cycle;\foreach \p in {A,B,C,D}{\draw (\p)--(P);\fill (\p) circle(.035);}\draw[dashed] (0,1.35)--(P);\draw (P)--(0,-1);\draw[fill=gray!15] (-.28,-1) rectangle(.28,-1.55);\node at(0,-1.28){$W$};\node at(.23,.3){$\alpha$};
+\end{tikzpicture}

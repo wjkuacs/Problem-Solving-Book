@@ -1,0 +1,28 @@
+\begin{tikzpicture}[>=Latex,font=\small]
+% Large open reservoir and narrow horizontal discharge tube.
+\draw[thick] (0,3.25)--(0,.25)--(1.4,.25)--(1.4,.39)--(5.6,.39);
+\draw[thick] (1.4,3.25)--(1.4,.55)--(2.24,.55);
+\draw[thick] (2.36,.55)--(3.34,.55) (3.46,.55)--(4.44,.55) (4.56,.55)--(5.6,.55);
+\draw[thick] (0,2.9)--(1.4,2.9);
+\foreach \y in {.65,.9,1.15,1.4,1.65,1.9,2.15,2.4,2.65}{\draw[dashed,gray] (.12,\y)--(1.22,\y);}
+\node at (.7,3.10) {$p_0$};
+\draw[<->] (1.12,.47)--node[left,fill=white,inner sep=1pt]{$h_1$}(1.12,2.9);
+% Three open piezometers, evenly spaced, with collinear liquid levels.
+\foreach \x/\h/\i in {2.3/2.12/2,3.4/1.57/3,4.5/1.02/4}{
+ \draw[thick] ({\x-.06},.55)--({\x-.06},3.25);
+ \draw[thick] ({\x+.06},.55)--({\x+.06},3.25);
+ \draw[thick] ({\x-.06},\h)--({\x+.06},\h);
+ \draw[<->] ({\x-.28},.47)--node[left,inner sep=1pt]{$h_\i$}({\x-.28},\h);
+ \node[above] at (\x,3.25) {$p_0$};
+ \node[below] at (\x,.29) {$\i$};
+}
+\node[below] at (1.4,.29) {$1$};
+\draw[dashed] (2.36,2.09)--(5.6,.47);
+\draw[->,thick] (5.6,.47)--(6.2,.47) node[right]{$v$};
+% Lengths below the pipe, without sharing labels with the pressure taps.
+\foreach \x in {1.4,2.3,3.4,4.5,5.6}{\draw (\x,-.08)--(\x,-.42);}
+\draw[<->] (1.4,-.28)--node[below]{$l_1$}(2.3,-.28);
+\draw[<->] (2.3,-.28)--node[below]{$l_2$}(3.4,-.28);
+\draw[<->] (3.4,-.28)--node[below]{$l_3$}(4.5,-.28);
+\draw[<->] (4.5,-.28)--node[below]{$l_4$}(5.6,-.28);
+\end{tikzpicture}

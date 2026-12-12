@@ -1,0 +1,441 @@
+{
+  "mode": "region",
+  "regions": 32,
+  "markdown": "[例] 试由哈密顿原理导出正则方程.\n\n[解] 由式(5.5.10)，知\n\n$$\nH = - L + \\sum_ {\\alpha = 1} ^ {s} p _ {\\alpha} \\dot {q} _ {\\alpha}\n$$\n\n故\n\n$$\nL = \\sum_ {\\alpha = 1} ^ {s} p _ {\\alpha} \\dot {q} _ {\\alpha} - H \\tag{1}\n$$\n\n把(1)式中的L代入哈密顿原理式(5.7.12)中，得\n\n$$\n\\delta \\int_ {t _ {1}} ^ {t _ {2}} \\left(\\sum_ {\\alpha = 1} ^ {s} p _ {\\alpha} \\dot {q} _ {\\alpha} - H\\right) \\mathrm{d} t = 0 \\tag{2}\n$$\n\n因 \\(H\\) 是 \\(p, q, t\\) 的函数，故算出(2)式中的变分，并记住 \\(\\delta t = 0\\)，就得到\n\n$$\n\\int_ {t _ {1}} ^ {t _ {2}} \\sum_ {\\alpha = 1} ^ {s} \\left(p _ {\\alpha} \\delta \\dot {q} _ {\\alpha} + \\dot {q} _ {\\alpha} \\delta p _ {\\alpha} - \\frac {\\partial H}{\\partial p _ {\\alpha}} \\delta p _ {\\alpha} - \\frac {\\partial H}{\\partial q _ {\\alpha}} \\delta q _ {\\alpha}\\right) \\mathrm{d} t = 0 \\tag{3}\n$$\n\n但\n\n$$\n\\sum_ {\\alpha = 1} ^ {s} \\left(p _ {\\alpha} \\delta \\dot {q} _ {\\alpha}\\right) = \\sum_ {\\alpha = 1} ^ {s} \\left[ p _ {\\alpha} \\frac {\\mathrm{d}}{\\mathrm{d} t} (\\delta q _ {\\alpha}) \\right] = \\frac {\\mathrm{d}}{\\mathrm{d} t} \\Bigl (\\sum_ {\\alpha = 1} ^ {s} p _ {\\alpha} \\delta q _ {\\alpha} \\Bigr) - \\sum_ {\\alpha = 1} ^ {s} \\dot {p} _ {\\alpha} \\delta q _ {\\alpha} \\tag{4}\n$$\n\n把(4)式代入(3)式，得\n\n$$\n\\sum_ {\\alpha = 1} ^ {s} p _ {\\alpha} \\delta q _ {\\alpha} \\Big | _ {t _ {1}} ^ {t _ {2}} + \\int_ {t _ {1}} ^ {t _ {2}} \\sum_ {\\alpha = 1} ^ {s} \\left[ \\left(\\dot {q} _ {\\alpha} - \\frac {\\partial H}{\\partial p _ {\\alpha}}\\right) \\delta p _ {\\alpha} - \\left(\\dot {p} _ {\\alpha} + \\frac {\\partial H}{\\partial q _ {\\alpha}}\\right) \\delta q _ {\\alpha} \\right] \\mathrm{d} t = 0 \\tag{5}\n$$\n\n因两端点相同，故\n\n$$\n\\delta q _ {\\alpha} \\mid_ {t = t _ {1}} = \\delta q _ {\\alpha} \\mid_ {t = t _ {2}} = 0 (\\alpha = 1, 2, \\dots , s)\n$$\n\n故(5)式中的第一项为零，而(5)式则简化为\n\n$$\n\\int_ {t _ {1}} ^ {t _ {2}} \\sum_ {\\alpha = 1} ^ {s} \\left[ \\left(\\dot {q} _ {\\alpha} - \\frac {\\partial H}{\\partial p _ {\\alpha}}\\right) \\delta p _ {\\alpha} - \\left(\\dot {p} _ {\\alpha} + \\frac {\\partial H}{\\partial q _ {\\alpha}}\\right) \\delta q _ {\\alpha} \\right] \\mathrm{d} t = 0 \\tag{6}\n$$\n\n因 \\(\\delta p_{a}\\) 及 \\(\\delta q_{a}(\\alpha=1,2,\\cdots,s)\\) 在积分范围内是任意的，而且是相互独立的，故得\n\n$$\n\\left. \\begin{array}{l} {\\dot {q} _ {\\alpha} = \\frac {\\partial H}{\\partial p _ {\\alpha}}} \\\\ {\\dot {p} _ {\\alpha} = - \\frac {\\partial H}{\\partial q _ {\\alpha}}} \\end{array} \\right\\} (\\alpha = 1, 2, \\dots , s) \\tag{7}\n$$\n\n这就是所要求的正则方程.\n\n## § 5.8\n\n## 正则变换\n\n## (1) 正则变换的目的和条件\n\n在 §5.5 中，我们已经指出，哈密顿函数是 \\(p_{\\alpha}, q_{\\alpha} (\\alpha = 1, 2, \\cdots, s)\\) 和 \\(t\\) 的函数。而哈密顿正则方程则是 \\(2s\\) 个一阶微分方程。如果 \\(H\\) 中不出现某个 \\(q\\)，例如 \\(q_i\\)，则这个不出现的 \\(q_i\\) 就是循环坐标，而我们也将由正则方程式 (5.5.15) 得出一个对",
+  "region_results": [
+    {
+      "bbox": [
+        243,
+        93,
+        614,
+        111
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 562,
+      "chars": 18
+    },
+    {
+      "bbox": [
+        243,
+        116,
+        482,
+        133
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 358,
+      "chars": 16
+    },
+    {
+      "bbox": [
+        487,
+        140,
+        665,
+        176
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 610,
+      "chars": 71
+    },
+    {
+      "bbox": [
+        200,
+        190,
+        227,
+        206
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 202,
+      "chars": 1
+    },
+    {
+      "bbox": [
+        495,
+        181,
+        661,
+        215
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 578,
+      "chars": 69
+    },
+    {
+      "bbox": [
+        916,
+        189,
+        951,
+        205
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 233,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        199,
+        219,
+        671,
+        236
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 469,
+      "chars": 27
+    },
+    {
+      "bbox": [
+        459,
+        240,
+        698,
+        274
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 937,
+      "chars": 130
+    },
+    {
+      "bbox": [
+        918,
+        248,
+        952,
+        264
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 217,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        201,
+        277,
+        838,
+        295
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 672,
+      "chars": 62
+    },
+    {
+      "bbox": [
+        350,
+        300,
+        809,
+        337
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1625,
+      "chars": 296
+    },
+    {
+      "bbox": [
+        918,
+        309,
+        952,
+        325
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 234,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        202,
+        353,
+        229,
+        369
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 203,
+      "chars": 1
+    },
+    {
+      "bbox": [
+        293,
+        342,
+        867,
+        380
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 2062,
+      "chars": 365
+    },
+    {
+      "bbox": [
+        919,
+        353,
+        952,
+        368
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 234,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        201,
+        384,
+        427,
+        402
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 358,
+      "chars": 13
+    },
+    {
+      "bbox": [
+        288,
+        407,
+        873,
+        444
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 2094,
+      "chars": 375
+    },
+    {
+      "bbox": [
+        919,
+        417,
+        954,
+        432
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 233,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        202,
+        449,
+        374,
+        466
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 280,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        380,
+        470,
+        776,
+        490
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 875,
+      "chars": 116
+    },
+    {
+      "bbox": [
+        201,
+        494,
+        628,
+        511
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 391,
+      "chars": 22
+    },
+    {
+      "bbox": [
+        351,
+        516,
+        809,
+        553
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1578,
+      "chars": 284
+    },
+    {
+      "bbox": [
+        920,
+        526,
+        954,
+        541
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 218,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        203,
+        557,
+        939,
+        576
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 719,
+      "chars": 81
+    },
+    {
+      "bbox": [
+        432,
+        581,
+        724,
+        661
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1171,
+      "chars": 212
+    },
+    {
+      "bbox": [
+        922,
+        612,
+        955,
+        627
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 266,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        204,
+        667,
+        459,
+        683
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 266,
+      "chars": 12
+    },
+    {
+      "bbox": [
+        211,
+        703,
+        289,
+        727
+      ],
+      "label": "paragraph_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 280,
+      "chars": 5
+    },
+    {
+      "bbox": [
+        214,
+        734,
+        355,
+        758
+      ],
+      "label": "paragraph_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 219,
+      "chars": 4
+    },
+    {
+      "bbox": [
+        249,
+        798,
+        561,
+        817
+      ],
+      "label": "paragraph_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 312,
+      "chars": 14
+    },
+    {
+      "bbox": [
+        204,
+        843,
+        959,
+        908
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1625,
+      "chars": 197
+    },
+    {
+      "bbox": [
+        164,
+        929,
+        359,
+        944
+      ],
+      "label": "footer",
+      "bucket": "text",
+      "ok": true,
+      "ms": 280,
+      "chars": 11
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3130,
+    "completion_tokens": 1202,
+    "total_tokens": 4332
+  },
+  "layout_ms": 3625,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "eb1386c0c3f4801be9b469d100abc86c2ce8ffef197afd7279c42b19e1eca3e9",
+  "schema": 1,
+  "cache_key": "eaa94e242e53e0c2d61c316a228e00dd0f5f311e1ab76974d99df2c04ff52524",
+  "pdf_page": 258,
+  "source": "D:\\Work\\Problem-Solving-Book\\周衍柏理论力学教程做题本\\理论力学教程(第5版) (周衍柏) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+  "render_seconds": 0.094,
+  "ocr_seconds": 24.125
+}

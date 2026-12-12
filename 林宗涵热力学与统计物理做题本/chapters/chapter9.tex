@@ -1,0 +1,155 @@
+\bookchapter{9}{相变和临界现象的统计理论简介}
+\booksection{课后习题}
+
+\begin{problem}{9-1}{课后习题}
+范德瓦耳斯方程的另一种推导方法是作平均场近似. 设气体的哈密顿量为
+
+\[
+H = \sum_ {i = 1} ^ {N} \frac {\vec{p} _ {i} ^ {2}}{2 m} + \sum_ {i <  j} \phi (r _ {i j}),
+\]
+
+今假设第 $i$ 个分子所受其他分子的相互作用可以用平均场 $\phi_{\mathrm{mf}}(\vec r)$ 来近似表达，即 $H$ 近似用下列平均场哈密顿量代替：
+
+\[
+H _ {\mathrm{mf}} = \sum_ {i = 1} ^ {N} \left\{\frac {\vec p _ {i} ^ {2}}{2 m} + \phi_ {\mathrm{mf}} (\vec r _ {i}) \right\}.
+\]
+
+现对平均场作为进一步简化，假设 $\phi_{\mathrm{mf}}(\vec r)$ 取下列形式：
+
+\[
+\phi_ {\mathrm{mf}} (\vec r) = \left\{ \begin{array}{l l} \infty , & r <  r _ {0}, \\ \bar {\phi}, & r \geqslant r _ {0}, \end{array} \right.
+\]
+
+其中 $\bar{\phi}$ 是一常数. 上述互作用势相当于直径为 $r_{0}$ 的刚球, 在 $r > r_{0}$ 时互作用势为常数.
+
+(1) 证明正则系综的配分函数为
+
+\[
+Z _ {N} = \frac {1}{N !} \left[ \frac {1}{h ^ {3}} \left(\frac {2 \pi m}{\beta}\right) ^ {3 / 2} (V - V _ {0}) \mathrm{e} ^ {- \beta \bar {\phi}} \right] ^ {N}.
+\]
+
+$V_0$ 代表由于刚球不可入使在空间积分时应从总体积中扣除的部分.
+
+(2) 令 $V_{0} \equiv Nb, \overline{\phi} \equiv \frac{N}{V}a$，证明由上述 $Z_{N}$ 计算的压强遵从范德瓦耳斯方程。
+\end{problem}
+
+\begin{problem}{9-2}{课后习题}
+伊辛模型的哈密顿量为
+
+\[
+H = - J \sum_ {\langle i j\rangle} s _ {i} s _ {j} - \mu \mathcal {H} \sum_ {i} s _ {i},
+\]
+
+在平均场近似下(即公式(9.1.10)与(9.1.11))，证明正则系综的配分函数为公式(9.1.14)
+
+\[
+Z _ {N} = \left[ 2 \mathrm{cosh} \left(\frac {\mu \mathcal {H}}{k T} + \frac {z J}{k T} \bar {s}\right) \right] ^ {N},
+\]
+
+以及确定 $\bar{s}$ 的自洽方程为公式(9.1.17)
+
+\[
+\bar {s} = \tanh \left(\frac {\mu \mathcal {H}}{k T} + \frac {z J}{k T} \bar {s}\right).
+\]
+\end{problem}
+
+\begin{problem}{9-3}{课后习题}
+证明伊辛模型在平均场近似下的临界指数为 $\beta=\frac12$，$\alpha=0$，$\gamma=1$，$\delta=\frac13$。
+\end{problem}
+
+\begin{problem}{9-4}{课后习题}
+对一维伊辛模型，在磁场为零的情况下，由公式
+
+(9.2.10)、(9.2.11)，证明在热力学极限下，正则系综的配分函数为
+
+\[
+Z _ {N} = 2 ^ {N} \left(\cosh \frac {J}{k T}\right) ^ {N},
+\]
+
+并由此计算自由能、内能、熵与热容.
+\end{problem}
+
+\begin{problem}{9-5}{课后习题}
+对一维伊辛模型，磁场为零时：
+
+(1) 若取周期性边界条件，即令 $s_{N+1}=s_1$，其哈密顿量为
+
+\[
+H = - J \sum_ {i = 1} ^ {N} s _ {i} s _ {i + 1},
+\]
+
+其正则系综的配分函数为
+
+\[
+\begin{array}{l} Z _ {N} = \sum_ {s _ {1} = \pm 1} \dots \sum_ {s _ {N} = \pm 1} \exp \left\{K s _ {1} s _ {2} + K s _ {2} s _ {3} + \dots + K s _ {N} s _ {1} \right\} \\ (K \equiv J / k T), \end{array}
+\]
+
+利用恒等式
+
+$e^{Kss'} \equiv \cosh K + ss' \sinh K$，(对 $s, s'$ 取 $\pm 1$ 的任何值均成立)
+
+又利用 $s_i = \pm 1, s_i^2 = 1$，故 $\sum_{s_i=\pm1} s_i = 0$，$\sum_{s_i=\pm1} s_i^2 = 2$，试证明
+
+\[
+Z _ {N} = 2 ^ {N} \left\{\left(\cosh K\right) ^ {N} + \left(\sinh K\right) ^ {N} \right\},
+\]
+
+并证明在 $N \to \infty$ 的极限下（即热力学极限下），对 $T > 0$ 的一切温度，有
+
+\[
+Z _ {N} = 2 ^ {N} (\cosh K) ^ {N}.
+\]
+
+(2) 若取自由边界条件，即 $s_1$ 与 $s_N$ 可以独立取值，此时 $H$ 为
+
+\[
+H = - J (s _ {1} s _ {2} + s _ {2} s _ {3} + \dots + s _ {N - 1} s _ {N}),
+\]
+相应有
+
+\[
+Z _ {N} = \sum_ {s _ {1} = \pm 1} \dots \sum_ {s _ {N} = \pm 1} \exp \left\{K s _ {1} s _ {2} + K s _ {2} s _ {3} + \dots + K s _ {N - 1} s _ {N} \right\}.
+\]
+
+证明：
+
+\[
+Z _ {N} = 2 ^ {N} (\cosh K) ^ {N}.
+\]
+
+即与周期性边界条件下的结果(在热力学极限下)相同。这告诉我们，在热力学极限下，配分函数(因而一切热力学量)与边界条件的选择无关。
+\end{problem}
+
+\begin{problem}{9-6}{课后习题}
+对伊辛模型，证明磁化率 $\chi$ 与自旋关联函数 $g(i,j) \equiv \overline{(s_i - \bar{s}_i)(s_j - \bar{s}_j)}$ 有下列关系（公式（9.4.2））：
+
+\[
+\chi = \beta \mu^2 \sum_i \sum_j g(i, j).
+\]
+\end{problem}
+
+\begin{problem}{9-7}{课后习题}
+根据 § 9.4，对伊辛模型：
+
+(1) 证明在平均场近似下，关联函数 $g(\vec{r})$ 的傅里叶变换 $\widetilde{g}(\vec{k})$ 在临界点 $T=T_{c}$ 遵从幂律行为
+
+\[
+\tilde {g} (k) \sim k ^ {- 2},
+\]
+
+因而相应的临界指数 $\eta = 0$；
+
+(2) 证明在临界点的邻域，关联函数遵从
+
+\[
+g (\vec{r}) \sim \frac {1}{r} \mathrm{e} ^ {- r / \xi},
+\]
+
+其中关联长度 $\xi$ 满足
+
+\[
+\xi \sim (T - T _ {c}) ^ {- \frac {1}{2}},
+\]
+
+因而相应的临界指数 $\nu = \frac{1}{2}$.
+\end{problem}

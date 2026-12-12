@@ -1,0 +1,10 @@
+% Schematic geometry redrawn from the cited textbook figure; labels retain source data.
+\begin{tikzpicture}[>=Latex,line width=.6pt,font=\small,scale=.73]
+
+\foreach \i in {0,1,2} {\begin{scope}[xshift={3.1*\i cm}]
+\draw[fill=gray!10] (0,0) rectangle (2.4,.14);\node at (1.2,-.8) {(\the\numexpr\i+1\relax)};
+\end{scope}}
+\draw[->,thick] (.4,1)--(.4,.14) node[pos=0,above] {$F$};\draw[->,thick] (.4,-.7)--(.4,0) node[pos=0,left] {$F'$};
+\draw[->,thick] (3.5,1)--(3.5,.14) node[pos=0,above] {$F$};\draw[->,thick] (4.3,-.7)--(4.3,0) node[pos=0,left] {$F'$};
+\draw[->,thick] (5.7,1)--(6.2,.14) node[pos=0,left] {$F$};\draw[->,thick] (8.6,.14)--(8.1,1) node[above] {$F'$};
+\end{tikzpicture}

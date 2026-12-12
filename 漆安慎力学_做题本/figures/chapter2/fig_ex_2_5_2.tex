@@ -1,0 +1,11 @@
+% Geometry redrawn from the cited source; schematic dimensions.
+\begin{tikzpicture}[>=Latex,font=\small,line width=.65pt,scale=.9]
+
+\draw (-.3,0)--(5,0);
+\coordinate (O) at (0,0);\coordinate(A)at(3.3,2.7);\coordinate(P)at(3.3,.95);
+\draw[dashed] (O)--(A);\fill(A)circle(1.5pt)node[above]{$A$};
+\draw[dashed] plot[domain=0:4.65,samples=45](\x,{.81818*\x-.16*\x*\x});
+\draw[->] (O)--(.8,.85)node[left]{$\bm v_0$};
+\draw[dashed] (A)--(3.3,0);\draw[->](3.65,2.5)--(3.65,1.5);
+\fill(P)circle(1.5pt)node[right]{$P$};\node[below]at(O){$O$};
+\end{tikzpicture}

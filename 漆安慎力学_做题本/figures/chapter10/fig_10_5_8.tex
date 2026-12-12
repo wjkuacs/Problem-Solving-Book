@@ -1,0 +1,8 @@
+% Hand-redrawn from the cited problem figure; geometry is schematic.
+\begin{tikzpicture}[>=Latex,line width=.65pt,font=\small]
+
+\draw[->](-.4,0)--(5.25,0)node[right]{$t/\mathrm s$};\draw[->](0,-1.35)--(0,1.45)node[above]{$x/\mathrm m$};\node[below left]at(0,0){$O$};
+\draw[domain=0:4.7,samples=100]plot(\x,{-sin(180*\x)});
+\draw[dashed](0,1)--(1.5,1)(0,-1)--(2.5,-1);\node[left]at(0,1){$0.2$};\node[left]at(0,-1){$-0.2$};\foreach \v in {1,2,3,4}\node[below]at(\v,0){$\v$};
+
+\end{tikzpicture}

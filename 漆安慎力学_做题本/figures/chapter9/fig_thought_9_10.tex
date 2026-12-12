@@ -1,0 +1,10 @@
+% Hand-redrawn from the cited problem figure; geometry is schematic.
+\begin{tikzpicture}[>=Latex,line width=.65pt,font=\small]
+
+\draw(-3.8,.65)--(-1.5,.65)(-3.8,-.65)--(-1.5,-.65);\foreach \x in {-3.7,-3.4,...,-1.6}\draw(\x,.65)--(\x+.12,.8);
+\draw[fill=gray!20](-3.5,-.5)rectangle(-2.4,.5);\coordinate(B)at(-2.35,0);\coordinate(O)at(2,0);\coordinate(A)at(1,-.65);
+\draw(O)circle(1.2);\draw[dash dot](-4,0)--(3.4,0);\draw[thick](B)--(A)--(O);
+\foreach \p/\n in {A/A,B/B,O/O}{\draw[fill=white](\p)circle(.055);\node[above]at(\p){$\n$};}
+\node[below]at(-.7,-.3){$l$};\node[below right]at(1.45,-.25){$r$};
+
+\end{tikzpicture}

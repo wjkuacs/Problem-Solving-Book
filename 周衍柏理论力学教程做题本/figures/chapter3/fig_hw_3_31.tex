@@ -1,0 +1,10 @@
+\begin{tikzpicture}[scale=1.05]
+\coordinate(O)at(0,0);\coordinate(E)at(0,3.3);\coordinate(C)at(1.15,3.3);\coordinate(D)at(.575,1.65);
+\coordinate(A)at(-.525,2.05);\coordinate(B)at(1.675,1.25);
+\draw[wall](-.45,-.15)rectangle(.45,-.05);\draw[dashed](O)--(E);\draw[thick](O)--(C);\draw[very thick](A)--(B);
+\draw[densely dashed](E)ellipse(1.15 and .3);\draw[thin](O)--(-1.15,3.3);
+\draw(0,.75)arc(90:69:.75)node[midway,above]{$\theta$};
+\foreach\p/\pos in{O/below,E/above,C/right,A/above left,B/below right,D/above right}{\node[\pos]at(\p){$\p$};}
+\draw[->](-.35,2.65)arc(180:-40:.35 and .12);\node[left]at(-.4,2.6){$\omega_2$};
+\node[right]at(.95,2.3){$\omega_1$};\path(O)--node[right]{$b$}(D);
+\end{tikzpicture}

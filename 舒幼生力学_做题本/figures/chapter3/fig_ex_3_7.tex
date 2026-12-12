@@ -1,0 +1,20 @@
+\begin{tikzpicture}[>=Latex,font=\small,line cap=round,scale=.95]
+\foreach \r in {1.48,1.6}{
+  \draw[thick] (57:\r) arc[start angle=57,end angle=303,radius=\r];
+  \draw[thick] (-53:\r) arc[start angle=-53,end angle=53,radius=\r];
+}
+\draw[dashed] (0,-1.6)--(0,1.6);
+\draw[dashed] (0,0)--(55:1.65) (0,0)--(-55:1.65);
+\fill (0,0) circle(1pt) node[left] {$O$};
+\node[left] at (0,.75) {$R$}; \node[left] at (0,-.8) {$R$};
+\draw[->] (0,.55) arc[start angle=90,end angle=55,radius=.55];
+\node at (72.5:.82) {$\phi$};
+\draw[->] (0,-.55) arc[start angle=-90,end angle=-55,radius=.55];
+\node at (-72.5:.82) {$\phi$};
+\fill (0,1.54) circle(1.6pt) node[above left] {$A_1$};
+\fill (0,-1.54) circle(1.6pt) node[below left] {$A_2$};
+\draw[->,thick] (0,1.54)--(.95,1.54) node[above] {$v_0$};
+\draw[->,thick] (0,-1.54)--(.95,-1.54) node[below] {$v_0$};
+\node[right] at (55:1.72) {$P_1$};
+\node[right] at (-55:1.72) {$P_2$};
+\end{tikzpicture}

@@ -1,0 +1,7 @@
+% Geometry redrawn from the cited source; schematic dimensions.
+\begin{tikzpicture}[>=Latex,font=\small,line width=.65pt,scale=.9]
+
+\draw(-.25,0)--(5.2,0);
+\draw[dashed] plot[domain=0:5,samples=50](\x,{.3*\x*(5-\x)});
+\foreach \x/\lab/\pos in {0/A/above left,1/B/above left,2.5/C/above,4/D/above right,5/E/above right}{\fill(\x,{.3*\x*(5-\x)})circle(1.5pt)node[\pos]{$\lab$};}
+\end{tikzpicture}

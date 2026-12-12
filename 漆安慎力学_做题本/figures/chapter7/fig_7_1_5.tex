@@ -1,0 +1,7 @@
+% Schematic geometry redrawn from the cited textbook figure; labels retain source data.
+\begin{tikzpicture}[>=Latex,line width=.6pt,font=\small,scale=.9]
+
+\draw[thick] (-.5,2.5)--(2.5,2.5);\coordinate (A) at (0,2.5);\coordinate (C) at (1.25,2.5);\coordinate (B) at (-1,1.5);\coordinate (D) at (.25,1.5);
+\draw[double,thick] (A)--(B) (C)--(D);\draw[fill=gray!10] (-1.15,-.3) rectangle (.4,1.5);\fill (-.375,.65) circle (1.5pt) node[below] {$G$};
+\foreach \p in {A,B,C,D}{\fill (\p) circle (1.5pt) node[above right] {$\p$};}\draw[dashed] (A)--(0,1.3);\node[right] at (0,1.95) {$45^\circ$};\node[left] at (-.65,2.1) {$1.5\,\mathrm m$};
+\end{tikzpicture}

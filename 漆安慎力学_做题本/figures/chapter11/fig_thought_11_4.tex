@@ -1,0 +1,13 @@
+% Schematic geometry redrawn from the referenced source figure.
+\begin{tikzpicture}[>=stealth,scale=.8,every node/.style={font=\small},line cap=round,line join=round]
+
+\draw[thick](-2.6,1.55)--(-2.1,.45)--(-2.1,-.35) (-.4,1.55)--(-.9,.45)--(-.9,-.35);
+\draw[thick](1.2,1.55)--(.95,.45)--(.95,-.35) (1.8,1.55)--(2.05,.45)--(2.05,-.35);
+\draw[pattern=north east lines](-2.1,.05)rectangle(-.9,.22);\draw[pattern=north east lines](.95,.05)rectangle(2.05,.22);
+\draw(-2.1,-.35)--(-2.7,-.35) (-.9,-.35)--(-.7,-.35) (.95,-.35)--(.75,-.35) (2.05,-.35)--(2.7,-.35);
+\draw(-1.5,.05)--(-1.5,-.65)--(1.5,-.65)--(1.5,.05);\draw[thick](0,-.65)--(-.2,-.95)--(.2,-.95)--cycle;
+\draw[dashed](-2.5,1.15)--(2.4,1.15);
+\foreach \y in {.45,.7,.95}{\draw[gray](-1.95,\y)--(-1.05,\y);\draw[gray](1.1,\y)--(1.9,\y);}
+\fill(-1.5,2)circle(.2);\fill(1.5,2)circle(.2);
+
+\end{tikzpicture}

@@ -1,0 +1,17 @@
+\begin{tikzpicture}[>=Latex,scale=.9]
+\coordinate (F) at (0,1.4756);
+\coordinate (A) at ({1.35*cos(163)},{2*sin(163)});
+\coordinate (B) at ({1.35*cos(322)},{2*sin(322)});
+\draw[thick] (0,0) ellipse[x radius=1.35,y radius=2];
+\draw[dashed] (0,-2.4)--(0,2.5);
+\draw[dashed] (-1.9,1.4756)--(1.9,1.4756) node[right] {水平线};
+\fill (F) circle(1.5pt) node[above right] {$F$};
+\draw[thick] (A)--(F)--(B);
+\draw[fill=white,thick] (A) circle(.055);\fill (B) circle(.055);
+\node[left] at ($(A)!.55!(F)$) {$r_1$};
+\node[right] at ($(F)!.5!(B)$) {$r_2$};
+\draw ($(F)+(90:.43)$) arc[start angle=90,end angle=214.5,radius=.43];
+\node at ($(F)+(-.37,.27)$) {$\theta_1$};
+\draw[->] ($(F)+(90:.28)$) arc[start angle=90,end angle=291.9,radius=.28];
+\node[below left] at ($(F)+(-.10,-.35)$) {$\theta_2$};
+\end{tikzpicture}

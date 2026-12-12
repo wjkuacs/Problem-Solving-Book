@@ -1,0 +1,9 @@
+% Pure TikZ schematic; source geometry reviewed.
+\begin{tikzpicture}[>=Latex,font=\small,line cap=round,line join=round]
+
+\foreach \x in {0,3.5}{\draw[thick] (\x,0) circle(.75);}
+\draw[thick] (0,0)--(1.4,0)--(.9,1.3)--(0,0) (1.4,0)--(2.6,1.3)--(3.5,0)--(1.4,0) (.9,1.3)--(2.6,1.3);
+\draw[thick] (1.4,0) circle(.3);\draw[thick] (1.4,.3)--(1.4,-.3);\fill (1.4,.3) circle(.05) node[right]{$A$};\fill (1.4,-.3) circle(.05) node[right]{$B$};
+\draw[->] (1.4,-.38) arc(-90:-250:.4);\draw[->,thick] (1.4,1.2)--(1.4,.45) node[right,midway]{$mg$};\draw (-.9,-.8)--(4.4,-.8);
+
+\end{tikzpicture}

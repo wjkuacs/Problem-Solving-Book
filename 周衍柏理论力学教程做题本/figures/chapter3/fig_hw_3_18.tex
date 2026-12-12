@@ -1,0 +1,8 @@
+\begin{tikzpicture}[scale=1]
+\coordinate(C)at(3.2,1);\coordinate(B)at(2.493,.293);\coordinate(A)at(-.6,0);
+\draw[wall](-1,-.15)rectangle(4.7,-.05);\draw[thick](C)circle(1);\draw[very thick](A)--node[above]{$l$}(B);
+\draw(C)--node[above left]{$r$}(B);\draw[dashed](C)--(3.2,0);
+\draw($(C)+(0,-.45)$)arc(-90:-135:.45)node[midway,below left]{$\varphi$};
+\node[below]at(A){$A$};\fill(B)circle(1.6pt)node[above left]{$B$};\fill(C)circle(1.2pt);
+\draw[->](3.1,2.3)--(4,2.3)node[midway,above]{$v_0$};
+\end{tikzpicture}

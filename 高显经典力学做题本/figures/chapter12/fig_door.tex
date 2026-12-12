@@ -1,10 +1,10 @@
-\begin{tikzpicture}[>=stealth,font=\small]
-\draw[fill=gray!15] (0,0)--(1.05,-.55)--(1.05,1.65)--(0,2.2)--cycle;
-\draw[->](0,0)--(1.6,-.84)node[right]{$\vec e_1$};
-\draw[->](0,0)--(1.25,.72)node[right]{$\vec e_2$};
-\draw[->](0,0)--(0,2.8)node[above]{$\vec e_3$};
-\node[left]at(0,0){$O$};\node[left]at(0,1.1){$h$};
-\node[above]at(.55,1.97){$l$};
-\draw[->](-.33,2.36)arc[start angle=180,end angle=-130,x radius=.33,y radius=.12];
-\node[right]at(.4,2.38){$\omega$};
+\begin{tikzpicture}[>=stealth,font=\small,x={(-.7cm,-.4cm)},y={(1cm,0cm)},z={(0cm,1cm)}]
+\def\psi{65}\def\lw{2.1}\def\hh{2.2}
+\coordinate(O)at(0,0,0);\coordinate(B)at({\lw*cos(\psi)},{\lw*sin(\psi)},0);\coordinate(T)at(0,0,\hh);\coordinate(A)at({\lw*cos(\psi)},{\lw*sin(\psi)},\hh);
+\filldraw[fill=gray!18,thick](O)--(B)--(A)--(T)--cycle;
+\draw[->](O)--(1.6,0,0)node[below left]{$x$};\draw[->](O)--(0,2.55,0)node[right]{$y$};\draw[->](O)--(0,0,2.9)node[above]{$z,\vec e_3$};
+\draw[->](B)--({(\lw+.8)*cos(\psi)},{(\lw+.8)*sin(\psi)},0)node[right]{$\vec e_1$};
+\draw[dashed](O)--({-1.3*sin(\psi)},{1.3*cos(\psi)},0);\draw[->]({-1.3*sin(\psi)},{1.3*cos(\psi)},0)--({-2*sin(\psi)},{2*cos(\psi)},0)node[right]{$\vec e_2$};
+\node[below left]at(O){$O$};\node[left]at(0,0,1.1){$h$};\node[above]at({.5*\lw*cos(\psi)},{.5*\lw*sin(\psi)},\hh){$l$};
+\draw[->,domain=15:325,samples=55]plot({.34*cos(\x)},{.34*sin(\x)},2.55);\node[right]at(0,.6,2.55){$\omega$};
 \end{tikzpicture}

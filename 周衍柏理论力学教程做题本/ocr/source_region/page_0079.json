@@ -1,0 +1,441 @@
+{
+  "mode": "region",
+  "regions": 32,
+  "markdown": "消去 \\(\\varphi\\) ，得 \\(M\\) 点的轨道方程为\n\n$$\n\\begin{array}{l} \\frac {x ^ {2}}{d ^ {2} \\left(\\frac {d}{y} - 1\\right) ^ {2}} + \\frac {y ^ {2}}{d ^ {2}} = 1 \\\\ \\frac {x ^ {2} y ^ {2}}{d ^ {2} (d - y) ^ {2}} + \\frac {y ^ {2}}{d ^ {2}} = 1 \\\\ y ^ {2} + y ^ {2} (d - y) ^ {2} = d ^ {2} (d - y) ^ {2} \\\\ x ^ {2} y ^ {2} + \\left(y ^ {2} - d ^ {2}\\right) (d - y) ^ {2} = 0 \\\\ \\end{array}\n$$\n\n即\n\n这就是所求的 \\(M\\) 点的轨道方程.\n\n欲求速度 \\(v\\)，应先求 \\(\\dot{x}\\) 及 \\(\\dot{y}\\)。由(1)式及(2)式，得\n\n$$\n\\dot {x} = - d \\dot {\\varphi} \\csc^ {2} \\varphi + d \\dot {\\varphi} \\sin \\varphi \\tag{4}\n$$\n\n$$\n\\dot {y} = d \\dot {\\varphi} \\cos \\varphi \\tag{5}\n$$\n\n\\(\\dot{\\varphi}\\) 之值可自题中所给的条件求出，即由已知 \\(A\\) 点的速度求出。因\n\n$$\nx _ {A} = d \\cot \\varphi\n$$\n\n故\n\n$$\n\\dot {x} _ {A} = - d \\dot {\\varphi} \\mathrm{csc} ^ {2} \\varphi = c\n$$\n\n由此得出\n\n$$\n\\dot {\\varphi} = - \\frac {c}{d \\mathrm{csc} ^ {2} \\varphi} = - \\frac {c}{d} \\sin^ {2} \\varphi \\tag{6}\n$$\n\n把(6)式 \\(\\dot{\\varphi}\\) 之值代入(4)式及(5)式，得\n\n$$\n\\dot {x} = c - c \\sin^ {3} \\varphi , \\quad \\dot {y} = - c \\cos \\varphi \\sin^ {2} \\varphi \\tag{7}\n$$\n\n由此可求出\n\n$$\n\\begin{array}{l} v = \\sqrt {\\dot {x} ^ {2} + \\dot {y} ^ {2}} = [ (c - c \\sin^ {3} \\varphi) ^ {2} + (- c \\cos \\varphi \\sin^ {2} \\varphi) ^ {2} ] ^ {\\frac {1}{2}} \\\\ = c (1 - 2 \\sin^ {3} \\varphi + \\sin^ {6} \\varphi + \\cos^ {2} \\varphi \\sin^ {4} \\varphi) ^ {\\frac {1}{2}} \\\\ = c \\sqrt {1 - 2 \\sin^ {3} \\varphi + \\sin^ {4} \\varphi} \\end{array} \\tag{8}\n$$\n\n欲求加速度 \\(a\\)，应先求 \\(\\ddot{x}\\) 及 \\(\\ddot{y}\\)。（能否由 \\(\\frac{\\mathrm{d}v}{\\mathrm{d}t}\\) 求出，何故？）利用(7)式，我们可以得到：\n\n$$\n\\begin{array}{l} \\ddot {x} = - 3 c \\dot {\\varphi} \\sin^ {2} \\varphi \\cos \\varphi = - 3 c \\sin^ {2} \\varphi \\cos \\varphi \\left(- \\frac {c}{d} \\sin^ {2} \\varphi\\right) \\\\ = 3 \\frac {c ^ {2}}{d} \\sin^ {4} \\varphi \\cos \\varphi \\end{array} \\tag{9}\n$$\n\n$$\n\\begin{array}{l} \\ddot {y} = - 2 c \\dot {\\varphi} \\sin \\varphi \\cos^ {2} \\varphi + c \\dot {\\varphi} \\sin \\varphi \\cos \\varphi (\\sin^ {2} \\varphi - 2 \\cos^ {2} \\varphi) \\left(- \\frac {1}{d} \\sin \\varphi\\right) \\\\ = - \\frac {c ^ {2}}{d} \\sin^ {3} \\varphi (\\sin^ {2} \\varphi - 2 \\cos^ {2} \\varphi) \\end{array} \\tag{10}\n$$\n\n由此可求出\n\n$$\n\\begin{array}{l} a = \\sqrt {\\ddot {x} ^ {2} + \\ddot {y} ^ {2}} \\\\ = \\frac {c ^ {2}}{d} \\sin^ {3} \\varphi (9 \\sin^ {2} \\varphi \\cos^ {2} \\varphi + \\sin^ {4} \\varphi - 4 \\sin^ {2} \\varphi \\cos^ {2} \\varphi + 4 \\cos^ {4} \\varphi) ^ {\\frac {1}{2}} \\end{array}\n$$",
+  "region_results": [
+    {
+      "bbox": [
+        46,
+        91,
+        295,
+        106
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 656,
+      "chars": 31
+    },
+    {
+      "bbox": [
+        304,
+        110,
+        558,
+        243
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 2405,
+      "chars": 337
+    },
+    {
+      "bbox": [
+        48,
+        227,
+        73,
+        241
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 219,
+      "chars": 1
+    },
+    {
+      "bbox": [
+        770,
+        227,
+        802,
+        241
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 218,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        48,
+        247,
+        312,
+        262
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 344,
+      "chars": 20
+    },
+    {
+      "bbox": [
+        85,
+        274,
+        502,
+        289
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 639,
+      "chars": 53
+    },
+    {
+      "bbox": [
+        315,
+        298,
+        534,
+        316
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 641,
+      "chars": 83
+    },
+    {
+      "bbox": [
+        771,
+        301,
+        801,
+        315
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 233,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        366,
+        325,
+        483,
+        343
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 453,
+      "chars": 44
+    },
+    {
+      "bbox": [
+        771,
+        327,
+        801,
+        341
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 219,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        49,
+        353,
+        580,
+        369
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 577,
+      "chars": 51
+    },
+    {
+      "bbox": [
+        369,
+        376,
+        478,
+        391
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 360,
+      "chars": 28
+    },
+    {
+      "bbox": [
+        48,
+        401,
+        73,
+        415
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 217,
+      "chars": 1
+    },
+    {
+      "bbox": [
+        335,
+        398,
+        514,
+        417
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 641,
+      "chars": 70
+    },
+    {
+      "bbox": [
+        48,
+        422,
+        129,
+        435
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 218,
+      "chars": 4
+    },
+    {
+      "bbox": [
+        308,
+        444,
+        538,
+        475
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 812,
+      "chars": 97
+    },
+    {
+      "bbox": [
+        772,
+        451,
+        801,
+        465
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 235,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        84,
+        486,
+        420,
+        502
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 546,
+      "chars": 39
+    },
+    {
+      "bbox": [
+        269,
+        511,
+        578,
+        529
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 750,
+      "chars": 92
+    },
+    {
+      "bbox": [
+        772,
+        514,
+        801,
+        528
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 233,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        49,
+        533,
+        149,
+        548
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 233,
+      "chars": 5
+    },
+    {
+      "bbox": [
+        192,
+        557,
+        660,
+        628
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 2250,
+      "chars": 343
+    },
+    {
+      "bbox": [
+        772,
+        615,
+        801,
+        628
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 219,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        48,
+        639,
+        749,
+        661
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 921,
+      "chars": 106
+    },
+    {
+      "bbox": [
+        209,
+        675,
+        638,
+        741
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1578,
+      "chars": 238
+    },
+    {
+      "bbox": [
+        772,
+        719,
+        801,
+        733
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 250,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        133,
+        752,
+        715,
+        816
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1953,
+      "chars": 310
+    },
+    {
+      "bbox": [
+        762,
+        795,
+        802,
+        809
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 250,
+      "chars": 4
+    },
+    {
+      "bbox": [
+        49,
+        824,
+        150,
+        839
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 250,
+      "chars": 5
+    },
+    {
+      "bbox": [
+        174,
+        845,
+        681,
+        904
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1750,
+      "chars": 259
+    },
+    {
+      "bbox": [
+        692,
+        926,
+        848,
+        942
+      ],
+      "label": "footer",
+      "bucket": "text",
+      "ok": true,
+      "ms": 250,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        883,
+        925,
+        911,
+        942
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 234,
+      "chars": 2
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3116,
+    "completion_tokens": 1224,
+    "total_tokens": 4340
+  },
+  "layout_ms": 3093,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "eb1386c0c3f4801be9b469d100abc86c2ce8ffef197afd7279c42b19e1eca3e9",
+  "schema": 1,
+  "cache_key": "eaa94e242e53e0c2d61c316a228e00dd0f5f311e1ab76974d99df2c04ff52524",
+  "pdf_page": 79,
+  "source": "D:\\Work\\Problem-Solving-Book\\周衍柏理论力学教程做题本\\理论力学教程(第5版) (周衍柏) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+  "render_seconds": 0.046,
+  "ocr_seconds": 23.953
+}

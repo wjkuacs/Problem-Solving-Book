@@ -1,12 +1,9 @@
 \begin{tikzpicture}[>=stealth,font=\small,x={(1cm,0cm)},y={(-.55cm,-.4cm)},z={(0cm,1cm)}]
 \coordinate(O)at(0,0,0);\coordinate(A)at(1.5,1.5,1.5);
-\draw[->] (O)--(2.15,0,0) node[right]{$\vec e_2$};
-\draw[->] (O)--(0,2.1,0) node[below]{$\vec e_1$};
-\draw[->] (O)--(0,0,2.1) node[above]{$\vec e_3$};
-\draw (0,0,0)--(1.5,0,0)--(1.5,1.5,0)--(0,1.5,0)--cycle;
-\draw (0,0,1.5)--(1.5,0,1.5)--(1.5,1.5,1.5)--(0,1.5,1.5)--cycle;
-\foreach \x/\y in {0/0,1.5/0,1.5/1.5,0/1.5}{\draw(\x,\y,0)--(\x,\y,1.5);}
-\draw[dashed](O)--(A);\fill(O)circle(1.4pt)node[above right]{$O$};
-\fill(A)circle(1.4pt)node[above]{$A$};
-\node[right] at(1.5,0,.75){$l$};\node[below]at(.75,1.5,0){$l$};
+\draw[dashed](O)--(1.5,0,0) (O)--(0,1.5,0) (O)--(0,0,1.5);
+\draw[thick](1.5,0,0)--(1.5,1.5,0)--(0,1.5,0)--(0,1.5,1.5)--(0,0,1.5)--(1.5,0,1.5)--(1.5,0,0);
+\draw[thick](0,1.5,1.5)--(A)--(1.5,0,1.5) (A)--(1.5,1.5,0);
+\draw[->](1.5,0,0)--(2.15,0,0)node[right]{$\vec e_2$};\draw[->](0,1.5,0)--(0,2.1,0)node[below left]{$\vec e_1$};\draw[->](0,0,1.5)--(0,0,2.1)node[above]{$\vec e_3$};
+\fill(O)circle(1.5pt)node[above left]{$O$};\fill(A)circle(1.7pt)node[above]{$A$};
+\node[right]at(1.5,0,.75){$l$};\node[below]at(.75,1.5,0){$l$};\node[right]at(1.5,.75,0){$l$};
 \end{tikzpicture}

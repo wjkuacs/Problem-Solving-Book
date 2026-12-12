@@ -1,4 +1,4 @@
-\begin{tikzpicture}[scale=.9,>=stealth,font=\small]
+\begin{tikzpicture}[scale=.9,font=\small,decoration={coil,aspect=.5,segment length=3pt,amplitude=2pt}]
 \coordinate(A)at(0,0);\coordinate(B)at(2.7,.9);\coordinate(C)at(1,-1.8);
-\draw[decorate,decoration={zigzag,segment length=4pt,amplitude=2pt}](A)--(B);\draw[decorate,decoration={zigzag,segment length=4pt,amplitude=2pt}](B)--(C);\draw[decorate,decoration={zigzag,segment length=4pt,amplitude=2pt}](C)--(A);\foreach \p in {A,B,C}{\fill(\p)circle(2.5pt);}
+\draw[decorate](A)--(B);\draw[decorate](B)--(C);\draw[decorate](C)--(A);\foreach \p in {A,B,C}{\fill(\p)circle(3pt);}
 \end{tikzpicture}

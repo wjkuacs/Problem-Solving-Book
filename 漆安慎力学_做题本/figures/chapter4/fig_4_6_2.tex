@@ -1,0 +1,6 @@
+% Pure TikZ schematic; source geometry reviewed.
+\begin{tikzpicture}[>=Latex,font=\small,line cap=round,line join=round]
+
+\draw[thick] (-.2,0)--(5.2,0);\foreach \x in {0,2.8}{\draw[thick,rounded corners=2pt] (\x,.3) rectangle +(2,1);\foreach \w in {.35,1.65}{\draw[fill=white] (\x+\w,.2) circle(.2);}}\draw (2, .6)--(2.8,.6);\node at (1,.8){$m_2$};\node at (3.8,.8){$m_1$};\draw[->,thick] (4.2,1.65)--(3.2,1.65) node[midway,above]{$v$};
+
+\end{tikzpicture}

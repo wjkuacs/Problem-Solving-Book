@@ -1,0 +1,15 @@
+\begin{tikzpicture}[>=Latex,font=\small,scale=1.05]
+\draw[thick] (-1.4,2.5)--(-1.4,.15) arc[start angle=180,end angle=360,x radius=1.4,y radius=.24]--(1.4,2.5);
+\draw[dashed] (-1.4,.15) arc[start angle=180,end angle=0,x radius=1.4,y radius=.24];
+\draw[thick,domain=-1.4:1.4,samples=41] plot (\x,{1.1+.49*\x*\x});
+\foreach \y in {.45,.7,.95}{\draw[dashed,gray] (-1.36,\y)--(1.36,\y);}
+\draw[dashed,gray] (-1.36,1.25)--(-.56,1.25) (.56,1.25)--(1.36,1.25);
+\draw[dashed,gray] (-1.36,1.55)--(-.96,1.55) (.96,1.55)--(1.36,1.55);
+\draw[dashed] (0,-.15)--(0,2.9);
+\draw[->,thick] (0,2.45)--(0,3.15) node[right]{$\omega$};
+\draw[->] (.42,2.7) arc[start angle=0,end angle=285,x radius=.42,y radius=.13];
+\draw[dashed] (0,1.1)--(1.8,1.1);
+\draw[<->] (1.72,.43)--node[right]{$h$}(1.72,1.1);
+\fill (1.4,.43) circle(1.5pt);
+\draw[->,thick] (1.4,.43)--(2.25,.43) node[right]{$v$};
+\end{tikzpicture}

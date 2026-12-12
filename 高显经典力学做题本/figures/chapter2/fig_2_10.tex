@@ -1,4 +1,13 @@
-\begin{tikzpicture}[scale=.85,>=stealth,font=\small]
-\draw[thick](0,0)ellipse(1.05 and 1.65);\draw[dashed](0,0)ellipse(1.7 and .5);\draw[->](0,-1.9)--(0,2.1)node[above]{$z$};\draw[->](0,0)--(2,0)node[right]{$y$};\draw[->](0,0)--(-1.4,-.8)node[below]{$x$};
-\fill(.87,.92)circle(2.5pt);\draw(0,0)--(.87,.92);\draw(0,.6)arc(90:46.6:.6)node[midway,above right]{$\theta$};\draw[->](.5,1.8)arc(0:270:.3 and .13)node[right]{$\omega$};
+\begin{tikzpicture}[scale=.85,>=stealth,font=\small,x={(-.7cm,-.45cm)},y={(1cm,0cm)},z={(0cm,1cm)}]
+\def\rr{1.5}\def\az{68}\def\pol{53}
+\draw[dashed,domain=0:360,samples=81]plot({1.75*cos(\x)},{1.75*sin(\x)},0);
+\draw[->](0,0,-1.85)--(0,0,2.15)node[above]{$z$};
+\draw[->](0,0,0)--(2.3,0,0)node[below left]{$x$};\draw[->](0,0,0)--(0,2.35,0)node[right]{$y$};
+\draw[thick,domain=0:360,samples=91]plot({\rr*sin(\x)*cos(\az)},{\rr*sin(\x)*sin(\az)},{\rr*cos(\x)});
+\coordinate(P)at({\rr*sin(\pol)*cos(\az)},{\rr*sin(\pol)*sin(\az)},{\rr*cos(\pol)});
+\coordinate(H)at({\rr*sin(\pol)*cos(\az)},{\rr*sin(\pol)*sin(\az)},0);
+\draw[dashed](0,0,0)--(P)node[pos=.65,below right]{$R$};\draw[dashed](P)--(H)--(0,0,0);\fill(P)circle(2.7pt)node[right]{$m$};
+\draw[domain=0:\pol,samples=25]plot({.63*sin(\x)*cos(\az)},{.63*sin(\x)*sin(\az)},{.63*cos(\x)});\node at(-.1,.12,.9){$\theta$};
+\draw[domain=0:\az,samples=25]plot({.68*cos(\x)},{.68*sin(\x)},0);\node at(.67,.27,-.12){$\phi$};
+\draw[->,domain=25:310,samples=50]plot({.37*cos(\x)},{.37*sin(\x)},1.95);\node at(0,.66,1.98){$\omega$};
 \end{tikzpicture}

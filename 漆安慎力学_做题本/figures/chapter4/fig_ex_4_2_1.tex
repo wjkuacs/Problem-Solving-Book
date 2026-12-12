@@ -1,0 +1,10 @@
+% Pure TikZ schematic; source geometry reviewed.
+\begin{tikzpicture}[>=Latex,font=\small,line cap=round,line join=round]
+
+\draw[thick] (0,-.25)--(5,-.25) (0,-.25)--(0,1.1);
+\draw[decorate,decoration={coil,segment length=3mm,amplitude=1.5mm}] (0,.35)--(2.9,.35);
+\fill (3.15,.35) circle(.28); \node[above] at (1.5,.6) {$k$};
+\draw[->] (.3,-1)--(5.1,-1) node[right]{$x$};
+\foreach \x/\t in {2/O,3.15/x_0,4.3/x_1}{\draw[dashed] (\x,-.2)--(\x,-1.1);\node[below] at (\x,-1.1){$\t$};}
+
+\end{tikzpicture}

@@ -1,0 +1,25 @@
+% Redrawn against the supplied source; angle vertices and guide line match it.
+\begin{tikzpicture}[>=Latex,font=\small,line width=.65pt,scale=.9]
+\begin{scope}[x=.065cm,y=.065cm]
+\draw[->](-24,0)--(58,0)node[right]{$t/\mathrm{s}$};
+\draw[->](0,-29)--(0,39)node[above]{$x/\mathrm{m}$};
+% Original line positions: a ends on the time axis at the 10-s tick.
+\draw(-7,34)node[above left]{$a$}--(10,0);
+\draw(-17.3205,0)--(27.5,25.8771)node[above right]{$b$};
+\draw(0,-25)--(50.5,25.5)node[above right]{$c$};
+\foreach \t in {10,20,30}{\draw(\t,0)--(\t,1.25);}\node[anchor=north,inner sep=0pt,yshift=-.8pt]at(10,0){\scriptsize10};\node[anchor=north,inner sep=0pt,yshift=-.8pt]at(20,0){\scriptsize20};\node[anchor=north,inner sep=0pt,yshift=-.8pt]at(30,0){\scriptsize30};
+\foreach \xx in {-20,-10,10,20}{\draw(0,\xx)--(1.2,\xx);\node[left=2pt]at(0,\xx){\scriptsize\xx};}
+\node[below left=2pt]at(0,0){$0$};
+% The 30-degree angle is based at the b-line's position-axis intercept.
+\draw[dashed](0,10)--(25.5,10);
+\draw(10.5,10)arc[start angle=0,end angle=30,radius=10.5];
+\node at(17.4,14.8){\scriptsize$30^\circ$};
+% The source labels this angle 120 degrees; it is based at a's axis crossing.
+% Like the printed source, the line intercept and schematic angle are retained.
+\draw(16.7,0)arc[start angle=0,end angle=116.565051,radius=6.7];
+\node at(20,5.3){\scriptsize$120^\circ$};
+% The 45-degree arc is based at c's time-axis intercept.
+\draw(30.6,0)arc[start angle=0,end angle=45,radius=5.6];
+\node at(36.2,4.1){\scriptsize$45^\circ$};
+\end{scope}
+\end{tikzpicture}

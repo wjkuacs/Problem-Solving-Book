@@ -1,0 +1,7 @@
+% Pure TikZ schematic; source geometry reviewed.
+\begin{tikzpicture}[>=Latex,font=\small,line cap=round,line join=round]
+
+\draw[thick] (0,2.5) ..controls(.5,1.2)and(1.4,-.1)..(2.7,0);\draw[thick] (2.7,0)--(2.7,-.7)--(4.9,-.7)--(4.9,1)--(6,1);\draw[dashed] (2.7,0)..controls(3.6,.65)and(4.2,1)..(4.9,1);
+\node[above] at (0,2.5){$A$};\node[below left] at (2.7,0){$B$};\node[above] at (4.9,1){$C$};\draw[->] (2.7,0)--(3.65,.55) node[above]{$v_B$};\draw[->] (4.9,1.15)--(5.7,1.15) node[right]{$v_C$};\draw[dashed] (0,2.5)--(4,2.5) (2.7,0)--(5.8,0);\draw[<->] (3.8,0)--(3.8,2.5) node[midway,left]{$25\,\mathrm m$};\draw[<->] (2.7,-1)--(4.9,-1) node[midway,below]{$d$};\draw[<->] (5.55,0)--(5.55,1) node[midway,right]{$h$};\node at (3.35,.15){$30^\circ$};
+
+\end{tikzpicture}

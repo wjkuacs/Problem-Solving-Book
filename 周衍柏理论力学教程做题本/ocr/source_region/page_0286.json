@@ -1,0 +1,480 @@
+{
+  "mode": "region",
+  "regions": 35,
+  "markdown": "$$\nE _ {\\mathrm{k}} = \\frac {1}{2} m [ (\\dot {x} ^ {2} + \\dot {y} ^ {2}) + \\omega^ {2} x ^ {2} ] \\tag{1}\n$$\n\n又势能\n\n$$\nE _ {\\mathrm{p}} = m g y \\tag{2}\n$$\n\n由于约束关系(约束方程为 \\(x^{2}=4ay\\))，故本题中自由度为1，今选 \\(x\\) 为广义坐标。由约束方程，知\n\n$$\ny = \\frac {x ^ {2}}{4 a}, \\quad \\dot {y} = \\frac {x}{2 a} \\dot {x} \\tag{3}\n$$\n\n把(3)式中的y及\\(\\dot{y}\\)代入(1)式与(2)式中，得\n\n$$\n\\begin{array}{r l} E _ {\\mathrm{k}} & = \\frac {m}{2} \\left[ \\dot {x} ^ {2} \\left(1 + \\frac {x ^ {2}}{4 a ^ {2}}\\right) + \\omega^ {2} x ^ {2} \\right] \\\\ E _ {\\mathrm{p}} & = m g \\frac {x ^ {2}}{4 a} \\end{array}\n$$\n\n而拉氏函数 \\(L\\) 则为\n\n$$\nL = E _ {k} - E _ {p} = \\frac {1}{2} m \\left[ x ^ {2} \\left(1 + \\frac {x ^ {2}}{4 a ^ {2}}\\right) + \\omega^ {2} x ^ {2} \\right] - m g \\frac {x ^ {2}}{4 a} \\tag{4}\n$$\n\n因小环只受重力 \\(mg\\) 的作用，故应为保守系，但动能 \\(E_{k}\\) 并不是广义速度的二次齐次式，故应由广义能量积分求哈密顿函数 \\(H\\)，根据式(5.3.20)求出 \\(E_{k2}\\) 与 \\(E_{k0}\\)，即\n\n$$\nH = E _ {\\mathrm{k2}} - E _ {\\mathrm{k0}} + E _ {\\mathrm{p}} = \\frac {1}{2} m \\left[ \\dot {x} ^ {2} \\left(1 + \\frac {x ^ {2}}{4 a ^ {2}}\\right) - \\omega^ {2} x ^ {2} \\right] + m g \\frac {x ^ {2}}{4 a} \\tag{5}\n$$\n\n当然，由 \\(H = -L + p_{x}\\dot{x}\\) 的关系，也能求出 \\(H\\)，但计算比较烦琐。\n\n现在用 \\(p_{x}\\) 来代换 \\(\\dot{x}\\). 由(4)式，\n\n$$\np _ {x} = \\frac {\\partial L}{\\partial \\dot {x}} = m \\dot {x} \\left(1 + \\frac {x ^ {2}}{4 a ^ {2}}\\right) \\tag{6}\n$$\n\n即\n\n$$\n\\dot {x} = \\frac {p _ {x}}{m (1 + x ^ {2} / 4 a ^ {2})} \\tag{7}\n$$\n\n把(7)式中的 \\( \\dot{x} \\) 代入(5)式，得\n\n$$\nH = \\frac {1}{2 m} \\left(\\frac {1 - p _ {s} ^ {2}}{1 + x ^ {2} / 4 a ^ {2}}\\right) - \\frac {m}{2} \\omega^ {2} x ^ {2} + m g \\frac {x ^ {2}}{4 a}\n$$\n\n现在，可以由正则方程来求小环的运动微分方程了。由式(5.5.15)中的第二式，我们有\n\n$$\n\\overline {{p}} _ {x} = - \\frac {\\partial H}{\\partial x} \\tag{9}\n$$\n\n把(6)式中的 \\(p_{x}\\) 及(8)式中的 \\(H\\) 代入(9)式，得\n\n$$\nm \\left(1 + \\frac {x ^ {2}}{4 a ^ {2}}\\right) \\ddot {x} + m \\dot {x} ^ {2} \\frac {x}{2 a ^ {2}} = \\frac {p _ {s} ^ {2}}{2 m} \\cdot \\frac {\\frac {x}{2 a ^ {2}}}{\\left(1 + x ^ {2} / 4 a ^ {2}\\right) ^ {2}} + m \\omega^ {2} x - m g \\frac {x}{2 a}\n$$\n\n由(7)式，即得\n\n$$\nm \\left(1 + \\frac {x ^ {2}}{4 a ^ {2}}\\right) \\ddot {x} + m \\frac {x}{4 a ^ {2}} \\dot {x} ^ {2} - m \\omega^ {2} x + m g \\frac {x}{2 a} = 0 \\tag{10}\n$$\n\n这就是所求的小环运动微分方程。显然，用正则方程来解这类问题反而比较迂回，不如用第",
+  "region_results": [
+    {
+      "bbox": [
+        455,
+        94,
+        680,
+        123
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1047,
+      "chars": 97
+    },
+    {
+      "bbox": [
+        913,
+        101,
+        944,
+        115
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 250,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        192,
+        130,
+        255,
+        145
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 234,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        525,
+        150,
+        614,
+        166
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 375,
+      "chars": 28
+    },
+    {
+      "bbox": [
+        913,
+        151,
+        944,
+        164
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 233,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        190,
+        172,
+        946,
+        207
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 656,
+      "chars": 60
+    },
+    {
+      "bbox": [
+        480,
+        212,
+        657,
+        243
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 640,
+      "chars": 70
+    },
+    {
+      "bbox": [
+        914,
+        221,
+        944,
+        234
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 219,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        191,
+        254,
+        570,
+        269
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 515,
+      "chars": 34
+    },
+    {
+      "bbox": [
+        434,
+        274,
+        695,
+        342
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1405,
+      "chars": 213
+    },
+    {
+      "bbox": [
+        193,
+        350,
+        351,
+        364
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 312,
+      "chars": 14
+    },
+    {
+      "bbox": [
+        354,
+        369,
+        788,
+        402
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1203,
+      "chars": 158
+    },
+    {
+      "bbox": [
+        915,
+        379,
+        946,
+        393
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 250,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        191,
+        407,
+        949,
+        444
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1125,
+      "chars": 115
+    },
+    {
+      "bbox": [
+        326,
+        449,
+        818,
+        482
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1375,
+      "chars": 204
+    },
+    {
+      "bbox": [
+        916,
+        459,
+        946,
+        473
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 233,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        193,
+        492,
+        674,
+        508
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 578,
+      "chars": 54
+    },
+    {
+      "bbox": [
+        231,
+        517,
+        488,
+        532
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 500,
+      "chars": 37
+    },
+    {
+      "bbox": [
+        463,
+        542,
+        671,
+        579
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 780,
+      "chars": 108
+    },
+    {
+      "bbox": [
+        917,
+        553,
+        946,
+        566
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 234,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        195,
+        601,
+        219,
+        614
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 202,
+      "chars": 1
+    },
+    {
+      "bbox": [
+        484,
+        594,
+        658,
+        626
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 625,
+      "chars": 59
+    },
+    {
+      "bbox": [
+        917,
+        600,
+        946,
+        614
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 235,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        194,
+        639,
+        446,
+        654
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 452,
+      "chars": 30
+    },
+    {
+      "bbox": [
+        398,
+        661,
+        748,
+        693
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1156,
+      "chars": 148
+    },
+    {
+      "bbox": [
+        194,
+        700,
+        895,
+        715
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 562,
+      "chars": 42
+    },
+    {
+      "bbox": [
+        526,
+        721,
+        619,
+        750
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 467,
+      "chars": 60
+    },
+    {
+      "bbox": [
+        918,
+        729,
+        947,
+        742
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 219,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        194,
+        758,
+        584,
+        772
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 562,
+      "chars": 40
+    },
+    {
+      "bbox": [
+        305,
+        783,
+        844,
+        828
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1717,
+      "chars": 246
+    },
+    {
+      "bbox": [
+        197,
+        834,
+        320,
+        849
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        380,
+        856,
+        770,
+        887
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1140,
+      "chars": 142
+    },
+    {
+      "bbox": [
+        910,
+        863,
+        949,
+        877
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 219,
+      "chars": 4
+    },
+    {
+      "bbox": [
+        195,
+        893,
+        952,
+        908
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 515,
+      "chars": 40
+    },
+    {
+      "bbox": [
+        152,
+        928,
+        348,
+        943
+      ],
+      "label": "footer",
+      "bucket": "text",
+      "ok": true,
+      "ms": 280,
+      "chars": 11
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3469,
+    "completion_tokens": 1189,
+    "total_tokens": 4658
+  },
+  "layout_ms": 3046,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "eb1386c0c3f4801be9b469d100abc86c2ce8ffef197afd7279c42b19e1eca3e9",
+  "schema": 1,
+  "cache_key": "eaa94e242e53e0c2d61c316a228e00dd0f5f311e1ab76974d99df2c04ff52524",
+  "pdf_page": 286,
+  "source": "D:\\Work\\Problem-Solving-Book\\周衍柏理论力学教程做题本\\理论力学教程(第5版) (周衍柏) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+  "render_seconds": 0.047,
+  "ocr_seconds": 23.984
+}

@@ -1,0 +1,10 @@
+% Schematic geometry redrawn from the referenced source figure.
+\begin{tikzpicture}[>=stealth,scale=.8,every node/.style={font=\small},line cap=round,line join=round]
+
+\foreach \y in {-.9,-.6,-.3,0,.3,.6,.9,1.2,1.5}\draw[->](-2,\y)--(.8,\y) .. controls (1.5,\y) and (1.9,\y+.1) ..(2.7,\y+.6);
+\draw[fill=gray!15](-1.1,-.25)rectangle(-.86,1.1);
+\node[right]at(-.8,.88){$A$};\node[right]at(-.8,-.03){$B$};
+\draw[<->](-1.55,0)--(-1.55,.9) node[midway,left]{$h_{AB}$};
+\draw[thick,->](-.98,1.65)--(-.98,1.1)node[pos=0,left]{$p_A\Delta S$};\draw[thick,->](-.98,-.8)--(-.98,-.25)node[pos=0,left]{$p_B\Delta S$};\fill(1.7,1.28) circle(1pt)node[above]{$C$};\fill(2.05,-.05)circle(1pt)node[below]{$D$};
+
+\end{tikzpicture}

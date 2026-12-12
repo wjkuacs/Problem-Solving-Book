@@ -1,0 +1,7 @@
+\begin{tikzpicture}[scale=1.05]
+\coordinate(O)at(0,0);\coordinate(A)at(.6,-1.65);\coordinate(B)at(2,-3.1);
+\draw[wall](-.55,0)rectangle(.55,.12);\draw[thick](O)--node[left]{$l_1$}(A)--node[above right]{$l_2$}(B);
+\draw[dashed](O)--(0,-1.6)(A)--(.6,-3.1);
+\draw(0,-.55)arc(-90:-70:.55)node[midway,below]{$\theta_1$};\draw($(A)+(0,-.6)$)arc(-90:-46:.6)node[midway,below]{$\theta_2$};
+\fill(A)circle(2.5pt)node[right]{$M_1,m_1$};\fill(B)circle(2.5pt)node[right]{$M_2,m_2$};\node[above right]at(O){$O$};
+\end{tikzpicture}

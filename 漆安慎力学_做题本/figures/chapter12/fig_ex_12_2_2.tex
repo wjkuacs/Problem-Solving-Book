@@ -1,0 +1,12 @@
+% Schematic geometry redrawn from the referenced source figure.
+\begin{tikzpicture}[>=stealth,scale=.8,every node/.style={font=\small},line cap=round,line join=round]
+
+% Preserve only the tracks needed for the K0 flight and two-pion decay.
+\coordinate (C) at(-.6,-1);\coordinate (D) at(.3,.85);
+\draw[thick,->](-.6,-2)--(C)node[below left]{$\pi$};\node[left]at(C){$K^+$};\draw[thick,->](C)--(1.4,.6)node[right]{$\pi^-$};\draw[dashed,thick,->](C)--(D)node[midway,left]{$K^0$};
+\fill(C)circle(1.1pt);\fill(D)circle(1.1pt);
+\draw[thick,->](D) .. controls (.1,1.6) and (-1.1,1.9) ..(-1.9,1.4) node[left]{$\pi^+$};
+\draw[thick,->](D) .. controls (.85,1.2) and (1.25,1.6) ..(1.6,2.05)node[right]{$\pi^-$};
+\draw[<->](.1,-1.15)--(1, .7)node[midway,right]{$d$};
+
+\end{tikzpicture}

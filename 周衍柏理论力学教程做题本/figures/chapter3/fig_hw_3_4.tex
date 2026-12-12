@@ -1,0 +1,12 @@
+\begin{tikzpicture}[scale=.9]
+\coordinate(O)at(0,4.5);\coordinate(C)at(0,1.2);\coordinate(L)at(-.8,0);\coordinate(R)at(.8,0);
+\draw[wall](-.6,4.55)rectangle(.6,4.68);\fill(O)circle(1.5pt)node[above right]{$O$};
+\draw[thick](L)circle(.7211)(R)circle(.7211)(C)circle(.7211);
+\draw[thick](O)--(-1.49,.238)(O)--(1.49,.238);
+\draw[dashed](O)--(0,-.7);\draw(C)--(L)(C)--(R);
+\draw($(O)+(0,-.85)$)arc(-90:-109.26:.85)node[midway,below left]{$\alpha$};
+\draw($(O)+(0,-.85)$)arc(-90:-70.74:.85)node[midway,below right]{$\alpha$};
+\draw($(C)+(0,-.48)$)arc(-90:-123.69:.48)node[midway,below left]{$\beta$};
+\draw($(C)+(0,-.48)$)arc(-90:-56.31:.48)node[midway,below right]{$\beta$};
+\foreach\p in{L,R,C}{\fill(\p)circle(1.2pt);}
+\end{tikzpicture}

@@ -1,0 +1,7 @@
+% Pure TikZ schematic; source geometry reviewed.
+\begin{tikzpicture}[>=Latex,font=\small,line cap=round,line join=round]
+
+\draw[thick] (3,0)--(3,2.7);\coordinate(A)at(3,.7);\coordinate(B)at(-.3,-.25);\coordinate(C)at(2.67,.605);\coordinate(O)at(3,2.3);
+\draw[thick] (A)--(B);\fill (B) circle(.12) node[below]{$B$};\draw[fill=white] (A) circle(.06) node[right]{$A$};\draw[fill=white] (C) circle(.06) node[below left=3pt]{$C$};\draw[decorate,decoration={coil,segment length=2.5mm,amplitude=1.3mm}] (C)--(O);\node[left] at (3,2.4){$O$};\draw[dashed] (A)--(-.1,.7);
+
+\end{tikzpicture}

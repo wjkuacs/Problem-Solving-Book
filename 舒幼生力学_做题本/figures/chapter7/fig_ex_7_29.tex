@@ -1,0 +1,10 @@
+\begin{tikzpicture}[>=Latex,font=\small]
+\draw[thick](-2.2,-.3)--(2.5,-.3);\draw[thick](-2.2,-1.3)--(2.5,-1.3);
+\draw[dashed](-2.1,-.8)--(2.4,-.8);\node[left]at(-2.2,-.8){血管};
+\coordinate(P)at(.5,-.8);\fill(P)circle(2pt)node[right=5pt]{红细胞};
+\draw[->,thick](P)--++(-1,0)node[below,midway]{$v$};
+\draw[thick,rotate around={45:(-1.2,1.1)}](-1.45,.9)rectangle(-.95,1.55);\node[above]at(-1.2,1.85){多普勒流速计};
+\draw[->,thick](-1.3,1)--(P)node[midway,left=3pt]{入射波};
+\draw[->,thick](P)--(-1,1)node[midway,right=3pt]{反射波};
+\draw(-.1,-.8)arc[start angle=180,end angle=135,radius=.6];\node at(-.25,-.48){$\theta$};
+\node at(.1,-1.85){图7-74};\end{tikzpicture}

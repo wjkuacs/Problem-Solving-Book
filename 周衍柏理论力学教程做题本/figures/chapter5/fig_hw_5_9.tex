@@ -1,0 +1,8 @@
+\begin{tikzpicture}[x={(-.8cm,-.4cm)},y={(1cm,0cm)},z={(0cm,1cm)},scale=1.1]
+\coordinate(O)at(0,0,0);\coordinate(P)at(.3,1,2);\coordinate(Q)at(.3,1,0);
+\draw[axis](O)--(2.3,0,0)node[below]{$x$};\draw[axis](O)--(0,2.1,0)node[right]{$y$};\draw[axis](O)--(0,0,3.15)node[above]{$z$};
+\draw[thick,domain=0:360,samples=100]plot({1.3*cos(\x)},{1.3*sin(\x)},2.5);
+\draw[thick](O)--(1.3,0,2.5)(O)--(-1.3,0,2.5);
+\draw[thick](O)--node[above left]{$r$}(P);\draw[dashed](P)--(Q);\draw(O)--node[below]{$r^{\prime}$}(Q);\fill(P)circle(1.8pt)node[right]{$m$};
+\node[above left]at(O){$O$};\node at(0,.22,.7){$\alpha$};\node[below] at(1,.8,0){$\theta$};
+\end{tikzpicture}

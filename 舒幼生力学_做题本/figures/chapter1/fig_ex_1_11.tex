@@ -1,0 +1,9 @@
+\begin{tikzpicture}[>=Latex,font=\small]
+\draw (0,0) circle(1.15);\draw (-1.8,-1.15)--(2.2,-1.15);
+\foreach \x in {-1.8,-1.6,...,2.1}{\draw (\x,-1.15)--++(-.12,-.12);}
+\draw[->] (0,0)--(2.1,0) node[right]{$x$};\draw[->] (0,0)--(0,1.85) node[above]{$y$};
+\draw[->] (.09,.09)--(2.2,.09) node[above]{$x'$};\draw[->] (.09,.09)--(.09,1.85) node[right]{$y'$};
+\draw[->] (0,0)--(145:1.15) node[midway,above]{$R$};
+\draw[->] (-145:.9) arc[start angle=215,end angle=270,radius=.9] node[midway,below left]{$\omega_0$};
+\draw[->] (1.9,.45) arc[start angle=14,end angle=-14,radius=1.95] node[midway,right]{$\omega_0$};
+\node at (.2,-1.75){图1-34};\end{tikzpicture}

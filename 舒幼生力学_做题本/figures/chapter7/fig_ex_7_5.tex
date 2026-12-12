@@ -1,0 +1,15 @@
+\begin{tikzpicture}[>=Latex,scale=.9]
+\draw[thick] (-.8,3.8)--(.8,3.8);
+\foreach \x in {-.75,-.5,-.25,0,.25,.5,.75}\draw (\x,3.8)--++(.17,.17);
+\draw (0,3.8)--(0,3.55);
+\draw[decorate,decoration={coil,segment length=3.5mm,amplitude=2mm}] (0,3.55)--(0,2.25);
+\node[right] at (.25,2.96) {$k$};
+\draw[thick] (-.9,.65)--(0,2.25)--(.9,.65);
+\draw[thick] (-.9,.65) rectangle (.9,.54);
+\node[above] at (0,.65) {$M$};
+\fill (0,2.25) circle(1.5pt);
+\node[left] at (-.25,2.30) {$M$};
+\draw[dashed] (0,2.25)--(1.25,2.25);
+\draw[dashed] (.9,.65)--(1.25,.65);
+\draw[<->] (1.14,.65)--(1.14,2.25) node[midway,right] {$h$};
+\end{tikzpicture}

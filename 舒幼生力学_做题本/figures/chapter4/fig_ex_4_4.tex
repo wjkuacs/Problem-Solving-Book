@@ -1,0 +1,16 @@
+\begin{tikzpicture}[>=Latex,line cap=round,line join=round,scale=1.05,font=\small]
+\draw (-2.55,0)--(2.65,0);
+\foreach \x in {-2.4,-2.1,...,2.4} \draw (\x,0)--++(-.12,-.13);
+\draw[thick] (-2.1,0)--(2.1,1.1);
+\draw (0,0)--(0,.55);
+\node[right] at (0,.27) {$h$};
+\node[above,rotate=14.7] at (-1.05,.275) {$l$};
+\node[above,rotate=14.7] at (1.05,.825) {$l$};
+\foreach \x/\y/\lab in {-2.1/0/m_1,2.1/1.1/m_2}{
+ \draw (\x,\y+.36) circle(.075);
+ \draw (\x,\y+.28)--(\x,\y+.11);
+ \draw (\x-.09,\y+.21)--(\x+.09,\y+.21);
+ \draw (\x-.08,\y+.03)--(\x,\y+.11)--(\x+.08,\y+.03);
+ \node[left] at (\x-.1,\y+.25) {$\lab$};
+}
+\end{tikzpicture}

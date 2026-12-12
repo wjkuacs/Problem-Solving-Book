@@ -1,0 +1,17 @@
+\begin{tikzpicture}[>=Latex,line cap=round,font=\small,scale=0.95]
+\coordinate (Q) at (0,2); \coordinate (A) at (2.25,.5);
+\draw[thick] (-.35,2.65)--(.35,2.65);
+\foreach \x in {-.3,-.15,0,.15,.3}{\draw (\x,2.65)--++(.12,.13);}
+\draw[thick] (0,2.65)--(0,2.16);
+\draw[thick] (Q) circle(.14);
+\draw[thick] (-.14,2)--(-.14,-.25);
+\draw[thick,fill=white] (-.28,-.52) rectangle (0,-.25);
+\node[right] at (.03,-.4) {$m$};
+\draw[thick] (Q)--(A);
+\node[below left] at (1.18,1.18) {$l$};
+\fill (A) circle(1.4pt); \node[below left] at (A) {$A$};
+\draw[dashed] (.15,2)--(2.45,2);
+\draw[<->] (2.25,2)--(A) node[midway,right] {$h$};
+\draw[->,thick] (A)--++(1.05,0) node[above] {$\bm{v}_0$};
+\draw[->,thick] (A)--++(.85,-.57) node[right] {$\bm{F}$};
+\end{tikzpicture}

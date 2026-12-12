@@ -1,0 +1,19 @@
+\begin{tikzpicture}[scale=.9,line cap=round,>=Latex]
+\draw[thick] (-1.1,0)--(1.65,0);
+\foreach \x in {-1,-.75,...,1.5} \draw (\x,0)--++(-.13,-.13);
+\draw[thick] (-1.05,2.4)--(-.12,2.4) (.12,2.4)--(1.55,2.4);
+\draw[thick] (1.32,2.4)--(1.32,0);
+\draw[line width=1.8pt] (0,1.25)--(0,3.55);
+\node[left] at (0,3.05) {$M$};
+\draw (0,2.4)--(.68,2.4);
+\draw[|<->|] (.55,2.4)--(.55,3.55) node[midway,right] {$\dfrac L2$};
+\draw[|<->|] (.55,1.25)--(.55,2.4) node[midway,right] {$\dfrac L2$};
+\filldraw[fill=white,thick] (0,1.25) ellipse (.08 and .13);
+\draw (-.08,1.31)--(-.16,1.36) (.08,1.31)--(.16,1.36);
+\draw (-.08,1.23)--(-.16,1.18) (.08,1.23)--(.16,1.18);
+\node[right] at (.10,1.12) {$m$};
+\draw[thick] (-.11,0) rectangle (.11,.42);
+\draw (0,.42)--(0,.49);
+\draw (0,.49) .. controls (-.16,.58) and (.09,.65) .. (0,.76)
+ .. controls (.18,.62) and (.13,.55) .. (0,.49);
+\end{tikzpicture}

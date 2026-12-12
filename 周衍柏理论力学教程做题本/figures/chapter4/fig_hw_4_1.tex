@@ -1,0 +1,6 @@
+\begin{tikzpicture}[scale=1.05]
+\coordinate(O)at(0,0);\coordinate(B)at(2.6,0);\coordinate(A)at(2.6,2.6);\coordinate(P)at(2.6,1.8);
+\draw[thick](O)--(B)--node[right]{$b$}(A)--cycle;\draw(2.35,0)--(2.35,.25)--(2.6,.25);
+\foreach\p/\pos in{O/below left,A/above,B/below right,P/right}{\node[\pos]at(\p){$\p$};}\fill(P)circle(1.5pt);
+\draw[->](.7,0)arc(0:38:.7)node[midway,right]{$\omega$};
+\end{tikzpicture}

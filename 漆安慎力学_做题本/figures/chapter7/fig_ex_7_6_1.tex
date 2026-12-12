@@ -1,0 +1,15 @@
+% Geometry matches 30-degree rail, 30-degree support-to-vertical, BE=2 m and normal offsets.
+\begin{tikzpicture}[>=Latex,line width=.6pt,font=\small,scale=1.05]
+\coordinate (E) at (0,0);\coordinate (B) at (1.732,1);\coordinate (A) at (0,-2);
+\draw[double,thick] (E)--(3.3,1.905);\draw[thick] (A)--(B);\draw[thick] (0,-2.3)--(0,.3);
+\fill (E) circle (1.7pt) node[left] {$E$};\fill (A) circle (1.7pt) node[left] {$A$};\fill (B) circle (1.7pt) node[below right] {$B$};
+\draw[fill=gray!15,rotate around={30:(0,0)}] (1.4,.4)--(3.3,.4)--(3.6,.55)--(3.3,.7)--(1.4,.7)--cycle;
+\coordinate (Cp) at (1.632,1.173);\coordinate (C) at (1.482,1.433);\fill (C) circle (1.2pt);\fill (Cp) circle (1.2pt);\draw[dashed] (B)--(C);
+\draw (C)--(.9,1.95) node[above] {$C$};\draw (Cp)--(.8,1.5) node[left] {$C'$};
+\draw[dashed] (0,0)--(2.4,0);\draw (.75,0) arc[start angle=0,end angle=30,radius=.75];\node at (.95,.25) {$30^\circ$};
+\draw (0,-1.35) arc[start angle=90,end angle=60,radius=.65];\node at (.27,-1.15) {$30^\circ$};
+\draw[<->] (.1,-.35)--(1.832,.65) node[midway,below,sloped] {$2.0\,\mathrm m$};
+\draw[thin] (1.732,1)--(2.75,1.59) (1.632,1.173)--(2.65,1.763) (1.482,1.433)--(2.5,2.023);
+\draw[<->] (2.75,1.59)--(2.65,1.763);\node[right] at (2.85,1.58) {$0.2\,\mathrm m$};
+\draw[<->] (2.65,1.763)--(2.5,2.023);\node[right] at (2.75,2.08) {$0.3\,\mathrm m$};
+\end{tikzpicture}

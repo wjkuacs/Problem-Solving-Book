@@ -1,0 +1,37 @@
+\par\medskip
+\begingroup\small\setlength{\parindent}{0pt}
+\begin{tcolorbox}[enhanced,breakable,colback=gray!3,colframe=gray!45,
+boxrule=.35pt,arc=1pt,left=6pt,right=6pt,top=5pt,bottom=5pt,
+fonttitle=\bfseries\small,coltitle=black,colbacktitle=gray!10,
+title={引用公式与条件：原书 §2.7（2）火箭中的公式}]
+$m$ 为火箭瞬时质量，$\vec v$ 为火箭速度，$\vec u$ 为喷出物质的绝对速度，$\vec v_r=\vec u-\vec v$ 为相对速度，$v_r$ 表示其量值，$\vec F$ 为外力。原书给出
+\[
+\begin{aligned}
+m\frac{\mathrm d\vec v}{\mathrm dt}&=\vec F+
+ \frac{\mathrm dm}{\mathrm dt}(\vec u-\vec v), &&(2.7.5)\\
+\frac{\mathrm dm}{\mathrm dt}(\vec u-\vec v)&=
+ \frac{\mathrm dm}{\mathrm dt}\vec v_r=\vec F_r, &&(2.7.6)\\
+m\frac{\mathrm d\vec v}{\mathrm dt}&=\vec F+
+ \frac{\mathrm dm}{\mathrm dt}\vec v_r=\vec F+\vec F_r, &&(2.7.7)\\
+\vec u-\vec v&=-\vec i\,v_r, &&(2.7.8)\\
+m\frac{\mathrm d\vec v}{\mathrm dt}&=\vec F-
+ \frac{\mathrm dm}{\mathrm dt}v_r\vec i. &&(2.7.9)
+\end{aligned}
+\]
+不受外力、反向喷射且 $v_r$ 为常量时，令 $m=m_0f(t)$、$f(0)=1$：
+\[
+\begin{aligned}
+m\frac{\mathrm dv}{\mathrm dt}&=-v_r\frac{\mathrm dm}{\mathrm dt},
+ \quad \frac{\mathrm dv}{v_r}=-\frac{\mathrm dm}{m}, &&(2.7.10)\\
+v&=v_0-v_r\ln f=v_0+v_r\ln\frac{m_0}{m}, &&(2.7.11)\\
+v\big|_{v_0=0}&=v_r\ln\frac{m_s+m^{\prime}}{m_s}
+ =2.3v_r\lg\left(1+\frac{m^{\prime}}{m_s}\right), &&(2.7.12)\\
+s&=s_0+v_0t-v_r\int_0^t\ln f\,\mathrm dt, &&(2.7.13)\\
+s\big|_{f=1-\alpha t}&=s_0+v_0t+
+ \frac{v_r}{\alpha}\big[(1-\alpha t)\ln(1-\alpha t)+\alpha t\big], &&(2.7.14)\\
+s\big|_{f=\mathrm e^{-\alpha t}}&=s_0+v_0t+\frac12\alpha v_rt^2. &&(2.7.15)
+\end{aligned}
+\]
+$\vec i$ 沿轨道切线方向；$m_0$ 为初始总质量，$m_s$ 为空火箭质量，$m^{\prime}$ 为燃料质量，$\alpha$ 为质量变化规律中的常量。考虑恒定重力时，原书在速度、位移中分别加入 $-gt$、$-\frac12gt^2$ 项。
+\end{tcolorbox}
+\endgroup

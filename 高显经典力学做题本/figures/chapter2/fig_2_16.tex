@@ -1,3 +1,7 @@
 \begin{tikzpicture}[scale=.85,>=stealth,font=\small]
-\draw[->](0,0)--(3.5,0)node[right]{$x$};\draw[->](0,0)--(0,3)node[above]{$z$};\draw[thick](0,.25)..controls(1.4,.25)and(2.1,1.15)..(3,2.65);\node[left]at(1.9,1.4){$z(x)$};\fill(2.7,2.2)circle(2.6pt)node[right]{$m$};\draw[->](.45,2.6)arc(0:280:.4 and .13)node[left]{$\omega$};
+\draw[->](0,0)--(3.7,0)node[right]{$x$};\draw[->](0,0)--(0,3.25)node[above]{$z$};
+\draw[thick](0,.25)..controls(.9,.3)and(.65,1.25)..(1.55,1.5)..controls(2.5,1.65)and(2.9,2.2)..(3.2,2.9);
+\path(1.55,1.5)..controls(2.5,1.65)and(2.9,2.2)..(3.2,2.9)coordinate[pos=.7](M);
+\fill(M)circle(3pt)node[right]{$m$};\node at(1.2,1.8){$z(x)$};
+\draw[->](.05,2.85)..controls(.7,2.7)and(.75,3.08)..(.25,3.14);\node[right]at(.7,3.04){$\omega$};
 \end{tikzpicture}

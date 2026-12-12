@@ -1,4 +1,6 @@
-\begin{tikzpicture}[scale=.9,>=stealth]
-\draw[thick](0,0)circle(1.4);\draw[dashed](0,0)--(0,1.4);\draw[dashed](0,0)--(.9,1.07)node[midway,right]{$R$};\fill(.9,1.07)circle(3pt)node[right]{$m$};\node at(-.14,-.14){$O$};
-\draw(0,.55)arc[start angle=90,end angle=50,radius=.55];\node at(.23,.77){$\varphi$};\draw[->](.96,1.15)--(1.38,1.66)node[right]{$Q_r$};
+\begin{tikzpicture}[scale=.95,>=stealth,font=\small]
+\draw[thick](0,0)circle(1.4);\coordinate(P)at(48:1.4);\coordinate(I)at(0,1.4);
+\draw[dashed](0,0)--(I) (0,0)--(P);\fill[gray!50](I)circle(3pt);\fill(P)circle(3pt)node[below right]{$m$};
+\draw[dashed](0,.57)arc(90:48:.57);\node at(.25,.8){$\phi$};\node at(-.22,.65){$R$};
+\draw[->](80:1.65)arc(80:53:1.65);\draw[->](P)--(48:2.15)node[above right]{$Q_r$};\node[below left]at(0,0){$O$};
 \end{tikzpicture}

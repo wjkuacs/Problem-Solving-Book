@@ -1,6 +1,7 @@
-\begin{tikzpicture}[>=stealth,scale=.9]
-\draw[->](0,0)--(3.4,0)node[right]{$x$};\draw[->](0,0)--(0,1)node[above]{$y$};\node[above left]at(0,0){$O$};
-\draw[thick](0,0)--node[above right]{$l_1$}(1,-1.6)--node[above right]{$l_2$}(2.5,-2.3);
-\fill(1,-1.6)circle(3pt)node[right]{$m_1,e_1$};\fill(2.5,-2.3)circle(3pt)node[right]{$m_2,e_2$};
-\draw[->,thick](2,-.65)--(2.8,-.65)node[midway,below]{$\vec E$};\draw[->,thick](.1,-1.25)--(.1,-2.15)node[midway,left]{$\vec g$};
+\begin{tikzpicture}[scale=.9,>=stealth,font=\small]
+\draw[->](-.2,0)--(3.4,0)node[right]{$x$};\draw[->](0,-3.1)--(0,.6)node[above]{$y$};\node[above left]at(0,0){$O$};
+\coordinate(A)at(1,-1.6);\coordinate(B)at(2.6,-2.55);\draw[thick](0,0)--(A) (A)--(B);
+\node[above right]at(.45,-.7){$l_1$};\node[above right]at(1.9,-1.96){$l_2$};
+\fill(A)circle(3pt);\node at(.65,-1.92){$m_1,e_1$};\fill(B)circle(3pt)node[right]{$m_2,e_2$};
+\draw[->,thick](2,-.65)--(2.9,-.65)node[right]{$\vec E$};\draw[->,thick](.25,-2.3)--(.25,-3.1)node[right]{$\vec g$};
 \end{tikzpicture}

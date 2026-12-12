@@ -1,0 +1,6 @@
+\begin{tikzpicture}[scale=1.1]
+\draw[axis](-.5,0)--(4.7,0)node[right]{$x$};
+\draw[spring](0,0)--(2,0);\draw[spring](2,0)--(4,0);
+\foreach\x/\m/\i in{0/m/1,2/m^{\prime}/2,4/m/3}{\fill(\x,0)circle(2.4pt)node[above=4pt]{$\m$}node[below=4pt]{$x_\i$};}
+\node[above]at(1,.25){$k$};\node[above]at(3,.25){$k$};\draw[<->](0,-.6)--node[below]{$b$}(2,-.6);\draw[<->](2,-.6)--node[below]{$b$}(4,-.6);
+\end{tikzpicture}

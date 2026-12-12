@@ -1,0 +1,350 @@
+{
+  "mode": "region",
+  "regions": 25,
+  "markdown": "利用泊松定理，似乎只要知道正则方程的两个积分，就可以求出其余的积分，但实际上，它常常只能给出原有积分的线性组合或者恒等式，不能提供新的积分，所以在求正则方程的积分时，并不能完全依靠它。\n\n在 \\(H\\) 不是 \\(t\\) 的显函数的情形下，\\(H = h\\) 是正则方程的一个积分，参看 §5.5. 因此，如果知道正则方程的另一积分\n\n$$\n\\varphi (p _ {1}, p _ {2}, \\dots , p _ {s}; q _ {1}, q _ {2}, \\dots , q _ {s}; t) = C _ {1}\n$$\n\n那么根据泊松定理\n\n$$\n[ \\varphi , H ] = C _ {1} ^ {\\prime}\n$$\n\n也是正则方程的积分.但\n\n$$\n[ \\varphi , H ] = - \\frac {\\partial \\varphi}{\\partial t} = C _ {1} ^ {\\prime}\n$$\n\n故\n\n$$\n\\frac {\\partial \\varphi}{\\partial t} = C _ {2} ^ {\\prime}\n$$\n\n也是正则方程的积分. 依此类推, \\(\\frac{\\partial^{2}\\varphi}{\\partial t^{2}} = C_{3}^{\\prime}, \\frac{\\partial^{3}\\varphi}{\\partial t^{3}} = C_{4}^{\\prime}\\) 等也都是正则方程的积分. 但如 \\(\\varphi\\) 不是时间 \\(t\\) 的显函数, 则\n\n$$\n\\frac {\\partial \\varphi}{\\partial t} = 0\n$$\n\n而 \\([\\varphi, H] = 0\\) 变成一恒等式，不能提供任何新的积分.\n\n泊松括号和量子力学有密切的关系。方程式(5.6.14)是和量子条件相合的。正则方程用泊松括号表示的形式，即式(5.6.5)，在量子力学中也常用到。\n\n[例] 一组质点只在保守内力作用下运动. 如 x、y 方向的两分动量矩为常量, 则 z 方向的分动量矩也必定是一个常量, 试用泊松定理加以证明.\n\n[解] 根据第二章 §2.3 中的公式,我们知道:\n\n$$\n\\left. \\begin{array}{l} J _ {x} = \\sum_ {i = 1} ^ {n} m _ {i} (y _ {i} \\dot {z} _ {i} - z _ {i} \\dot {y} _ {i}) = \\sum_ {i = 1} ^ {n} (y _ {i} p _ {i z} - z _ {i} p _ {i y}) \\\\ J _ {y} = \\sum_ {i = 1} ^ {n} m _ {i} (z _ {i} \\dot {x} _ {i} - x _ {i} \\dot {z} _ {i}) = \\sum_ {i = 1} ^ {n} (z _ {i} p _ {i x} - x _ {i} p _ {i z}) \\\\ J _ {z} = \\sum_ {i = 1} ^ {n} m _ {i} (x _ {i} \\dot {y} _ {i} - y _ {i} \\dot {x} _ {i}) = \\sum_ {i = 1} ^ {n} (x _ {i} p _ {i y} - y _ {i} p _ {i x}) \\end{array} \\right\\} \\tag{1}\n$$\n\n式中 \\(J_{x}, J_{y}, J_{z}\\) 是动量矩 \\(\\boldsymbol{J}\\) 在三坐标轴 \\(x, y, z\\) 上的分量，而 \\(p_{ix}, p_{iy}, p_{iz}\\) 则是动量 \\(\\boldsymbol{p}_{i}\\) 的三个分量。由题给条件，知\n\n$$\nJ _ {x} = C _ {1}, \\quad J _ {y} = C _ {2} \\tag{2}\n$$\n\n故根据泊松定理，应有\n\n$$\n[ J _ {x}, J _ {y} ] = C _ {3} = \\text {常量} \\tag{3}\n$$\n\n现在来计算 \\(J_{x}\\)、\\(J_{y}\\) 所组成的泊松括号 \\([J_{x}, J_{y}]\\) 的表达式，看看它和 \\(J_{z}\\) 有什么关系？",
+  "region_results": [
+    {
+      "bbox": [
+        30,
+        91,
+        791,
+        154
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1093,
+      "chars": 92
+    },
+    {
+      "bbox": [
+        30,
+        157,
+        790,
+        199
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 734,
+      "chars": 72
+    },
+    {
+      "bbox": [
+        239,
+        204,
+        582,
+        222
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 827,
+      "chars": 95
+    },
+    {
+      "bbox": [
+        31,
+        225,
+        220,
+        243
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 282,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        350,
+        247,
+        474,
+        267
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 467,
+      "chars": 40
+    },
+    {
+      "bbox": [
+        32,
+        271,
+        278,
+        288
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 11
+    },
+    {
+      "bbox": [
+        317,
+        296,
+        508,
+        329
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 593,
+      "chars": 81
+    },
+    {
+      "bbox": [
+        33,
+        347,
+        64,
+        363
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 203,
+      "chars": 1
+    },
+    {
+      "bbox": [
+        370,
+        339,
+        456,
+        372
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 483,
+      "chars": 61
+    },
+    {
+      "bbox": [
+        31,
+        380,
+        791,
+        442
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1296,
+      "chars": 188
+    },
+    {
+      "bbox": [
+        378,
+        449,
+        452,
+        481
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 407,
+      "chars": 44
+    },
+    {
+      "bbox": [
+        34,
+        488,
+        538,
+        506
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 500,
+      "chars": 41
+    },
+    {
+      "bbox": [
+        34,
+        511,
+        792,
+        552
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 812,
+      "chars": 73
+    },
+    {
+      "bbox": [
+        35,
+        556,
+        795,
+        596
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 812,
+      "chars": 72
+    },
+    {
+      "bbox": [
+        82,
+        600,
+        535,
+        618
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 405,
+      "chars": 25
+    },
+    {
+      "bbox": [
+        193,
+        624,
+        632,
+        750
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 3703,
+      "chars": 504
+    },
+    {
+      "bbox": [
+        756,
+        679,
+        791,
+        696
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 250,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        35,
+        753,
+        796,
+        794
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1187,
+      "chars": 144
+    },
+    {
+      "bbox": [
+        328,
+        799,
+        505,
+        816
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 500,
+      "chars": 46
+    },
+    {
+      "bbox": [
+        757,
+        799,
+        791,
+        815
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 234,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        37,
+        820,
+        258,
+        838
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 265,
+      "chars": 10
+    },
+    {
+      "bbox": [
+        318,
+        843,
+        519,
+        861
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 516,
+      "chars": 47
+    },
+    {
+      "bbox": [
+        757,
+        844,
+        792,
+        859
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 233,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        37,
+        866,
+        795,
+        907
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 796,
+      "chars": 80
+    },
+    {
+      "bbox": [
+        683,
+        926,
+        839,
+        941
+      ],
+      "label": "footer",
+      "bucket": "text",
+      "ok": true,
+      "ms": 235,
+      "chars": 8
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2502,
+    "completion_tokens": 1014,
+    "total_tokens": 3516
+  },
+  "layout_ms": 3891,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "eb1386c0c3f4801be9b469d100abc86c2ce8ffef197afd7279c42b19e1eca3e9",
+  "schema": 1,
+  "cache_key": "eaa94e242e53e0c2d61c316a228e00dd0f5f311e1ab76974d99df2c04ff52524",
+  "pdf_page": 253,
+  "source": "D:\\Work\\Problem-Solving-Book\\周衍柏理论力学教程做题本\\理论力学教程(第5版) (周衍柏) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+  "render_seconds": 0.094,
+  "ocr_seconds": 21.188
+}

@@ -1,0 +1,17 @@
+\begin{tikzpicture}[>=Latex,scale=1]
+\coordinate (O) at (0,0);\coordinate (C) at (-55:1.6);\coordinate (P) at (-55:2);
+\draw[thick] (-2,0)--(2,0);\draw[thick] (-2,0) arc[start angle=180,end angle=360,radius=2];
+\node[above] at (1.1,0) {水平直径};
+\fill (O) circle(1.5pt) node[above] {$O$};
+\draw[dashed] (O)--(0,-2) node[midway,left] {$R$};
+\draw[dashed] (O)--(P);
+\draw (0,-.43) arc[start angle=-90,end angle=-55,radius=.43];
+\node at (-73:.69) {$\theta$};
+\draw[thick] (C) circle(.4);
+\fill (C) circle(1.3pt) node[below right] {$C$};
+\draw[dashed] (C)--++(0,-.76);
+\draw[->] (C) ++(.08,.12)--++(.60,.42) node[above] {$v_{C\text{切}}$};
+\draw[->] (C) ++(.28,-.18)--++(.55,.39) node[right] {$a_{C\text{切}}$};
+\draw[->] (C) ++(135:.28) arc[start angle=135,end angle=245,radius=.28];
+\node[left] at ($(C)+(-.35,-.08)$) {$\phi$};
+\end{tikzpicture}

@@ -1,0 +1,13 @@
+% Schematic geometry redrawn from the cited textbook figure; labels retain source data.
+\begin{tikzpicture}[>=Latex,line width=.6pt,font=\small,scale=.9]
+
+\begin{scope}
+\draw[thick] (0,0)--(2,0);\draw[very thick] (1.732,-1) arc[start angle=-30,end angle=30,radius=2];
+\fill (0,0) circle (2pt) node[left] {$O$};\draw (0,0)--(1.732,-1) (0,0)--(1.732,1);
+\fill (1.333,0) circle (1.4pt) node[below] {$C$};\draw[->] (1.732,1)--(1.732,2) node[above] {$F_{\mathrm T}$};
+\draw[<->] (0,-1.3)--(2,-1.3) node[midway,below] {$R$};\node at (1,-1.8) {(a)};
+\end{scope}
+\begin{scope}[xshift=4cm]
+\draw[very thick] (0,-1)--(0,1);\draw[->] (0,1)--(0,2) node[above] {$F'_{\mathrm T}$};\node at (0,-1.8) {(b)};
+\end{scope}
+\end{tikzpicture}

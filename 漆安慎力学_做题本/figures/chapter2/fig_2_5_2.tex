@@ -1,0 +1,8 @@
+% Geometry redrawn from the cited source; schematic dimensions.
+\begin{tikzpicture}[>=Latex,font=\small,line width=.65pt,scale=.9]
+
+\draw(-.3,0)--(6.3,0);\node[below]at(0,0){$A$};\node[below]at(2,0){$B$};
+\draw plot[domain=0:6,samples=40](\x,{.57735*\x-.096225*\x*\x});\draw plot[domain=2:4,samples=40](\x,{1.73205*(\x-2)-.866025*(\x-2)*(\x-2)});
+\draw[->](0,0)--(1.15,.664)node[above left]{$v_A$};\draw[->](2,0)--(2.55,.953)node[left]{$v_B$};
+\draw(.7,0)arc(0:30:.7);\node at(.9,.23){$30^\circ$};\draw(2.45,0)arc(0:60:.45);\node at(2.63,.38){$60^\circ$};
+\end{tikzpicture}

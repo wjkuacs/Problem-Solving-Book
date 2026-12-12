@@ -1,0 +1,9 @@
+\begin{tikzpicture}[scale=1.1]
+\coordinate(O)at(0,0);\coordinate(C)at(.9,1.2);\coordinate(M)at(1.085,2.688);
+\draw[axis](-.3,0)--(3,0)node[right]{$x$};\draw[axis](0,-.3)--(0,3.2)node[above]{$y$};
+\draw[thick](C)circle(1.5);\draw[thick](O)--(C)--node[right]{$a$}(M);\draw[dashed](C)--($(C)!-.7!(O)$);
+\fill(M)circle(1.5pt)node[above right]{$M$};\node[left]at(C){$C$};\node[below left]at(O){$O$};
+\draw(.65,0)arc(0:53.13:.65)node[midway,right]{$\omega t$};
+\draw($(C)+(.3,.4)$)arc(53.13:82.91:.5);\node[right]at(1.03,1.95){$\theta$};
+\draw[->](2.25,1.2)arc(0:40:1.35);\node[right]at(2.15,2.1){$\omega$};
+\end{tikzpicture}

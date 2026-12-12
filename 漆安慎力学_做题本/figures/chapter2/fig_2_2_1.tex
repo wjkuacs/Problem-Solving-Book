@@ -1,0 +1,8 @@
+% Geometry redrawn from the cited source; schematic dimensions.
+\begin{tikzpicture}[>=Latex,font=\small,line width=.65pt,scale=.9]
+
+\draw[->](0,0)--(5,0);\draw[dashed](0,0)--(3.7,2.3)node[midway,above]{$R$};
+\draw(0.85,0)arc(0:32:.85)node[right]at(.8,.25){$\theta$};\node[below]at(0,0){雷达};
+\begin{scope}[shift={(3.7,2.3)},rotate=-45]\draw[fill=gray!12](-.55,-.08)--(-.12,-.08)--(.15,-.45)--(.26,-.45)--(.13,-.08)--(.6,0)--(.13,.08)--(.26,.45)--(.15,.45)--(-.12,.08)--(-.55,.08)--cycle;\end{scope}
+\draw[dashed](3.7,2.3)--(5,2.3);\draw[dashed](3.7,2.3)--(4.6,1.4);\draw(4.35,2.3)arc(0:-45:.65);\node at(4.6,1.98){$\alpha$};
+\end{tikzpicture}

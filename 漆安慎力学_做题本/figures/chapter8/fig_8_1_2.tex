@@ -1,0 +1,12 @@
+% Hand-redrawn from the cited problem figure; geometry is schematic.
+\begin{tikzpicture}[>=Latex,line width=.65pt,font=\small]
+
+\draw[thick] (0,0)--(0,2.3);\foreach \y in {0,.2,...,2.2}\draw (0,\y)--(-.12,\y-.12);
+\draw[thick] (0,0) rectangle (4,-.18);\draw[thick] (0,2)--(2.5,0);
+\foreach \x/\y/\n in {0/0/A,0/2/C,2.5/0/D,4/0/B}{\fill[white] (\x,\y)circle(.055);\draw (\x,\y)circle(.055);\node[above right] at(\x,\y){$\n$};}
+\draw[->] (4,-.2)--(4,-.95) node[right]{$W$};
+\draw[<->] (-.45,0)--node[left]{$0.8\,\mathrm m$}(-.45,2);
+\draw[<->] (0,-.65)--node[below]{$1.0\,\mathrm m$}(2.5,-.65);
+\draw[<->] (2.5,-.65)--node[below]{$0.6\,\mathrm m$}(4,-.65);
+
+\end{tikzpicture}

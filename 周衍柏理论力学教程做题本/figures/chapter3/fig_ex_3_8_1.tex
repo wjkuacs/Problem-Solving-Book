@@ -1,0 +1,8 @@
+\begin{tikzpicture}[x={(1cm,0cm)},y={(-.55cm,-.35cm)},z={(0cm,1cm)},scale=1.05]
+\coordinate(A)at(0,0,0);\coordinate(O)at(3,0,0);\coordinate(B)at(-.7,0,1.8);
+\draw[axis](A)--(-1.4,0,0)node[left]{$\vec i$};\draw[axis](A)--(0,1.4,0)node[below]{$\vec j$};\draw[axis](A)--(0,0,2.4)node[above]{$\vec k$};
+\draw[dashed,domain=150:210,samples=70]plot({3+3*cos(\x)},{3*sin(\x)},0);\node at(.35,-1.1,0){$C$};
+\draw[thick](A)--node[above]{$R$}(O);\node[right]at(O){$O$};\node[below right]at(A){$A$};
+\draw[double,double distance=1.5pt](B)--(.7,0,-1.8);\fill(B)circle(1.4pt)node[above left]{$B$};\path(A)--node[left]{$l$}(B);
+\draw[canvas is xz plane at y=0](0,.7)arc(90:111.25:.7)node[midway,above left]{$\theta$};\node at(-1.1,.2,-.65){$\omega_1$};
+\end{tikzpicture}

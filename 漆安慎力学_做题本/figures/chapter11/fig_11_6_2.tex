@@ -1,0 +1,10 @@
+% Schematic geometry redrawn from the referenced source figure.
+\begin{tikzpicture}[>=stealth,scale=.8,every node/.style={font=\small},line cap=round,line join=round]
+
+\draw[thick](-2.5,1.8)--(-2.5,-1.2)arc(180:270:.2)--(3.2,-1.4) (3.2,-1.2)--(-.4,-1.2)--(-.4,1.8);\draw(-2.6,1.8)--(-.3,1.8);\draw(-2.45,.8)--(-.45,.8);
+\foreach \x/\y in {.8/0,2/-.55}{\draw[thick](\x,-1.2)--(\x,1.8) (\x+.1,1.8)--(\x+.1,-1.2);\draw(\x,\y)--(\x+.1,\y);}
+\draw[<->](-.95,-1.2)--(-.95,.8)node[midway,left]{$0.18\,\mathrm m$};\draw[<->](1.35,-1.2)--(1.35,0)node[midway,sloped,above,font=\scriptsize]{$0.10\,\mathrm m$};\draw[<->](2.55,-1.2)--(2.55,-.55)node[midway,sloped,above,font=\scriptsize]{$0.05\,\mathrm m$};
+\foreach \x in {-.4,.8,2,3.2}\draw(\x,-1.4)--(\x,-1.9);
+\draw[<->](-.4,-1.75)--(.8,-1.75)node[midway,below,font=\scriptsize]{$0.1\,\mathrm m$};\draw[<->](.8,-1.75)--(2,-1.75)node[midway,below,font=\scriptsize]{$0.1\,\mathrm m$};\draw[<->](2,-1.75)--(3.2,-1.75)node[midway,below,font=\scriptsize]{$0.1\,\mathrm m$};\draw[dashed](3.2,-1.25)..controls(3.4,-1.3)and(3.55,-1.5)..(3.65,-1.8);
+
+\end{tikzpicture}

@@ -1,0 +1,6 @@
+% Schematic geometry redrawn from the cited textbook figure; labels retain source data.
+\begin{tikzpicture}[>=Latex,line width=.6pt,font=\small,scale=.9]
+
+\draw (0,0) circle (1.3);\foreach \a in {0,60,...,300}{\draw[thick] (0,0)--(\a:1.3);\draw[very thick] (\a:1.3)++(\a+90:.25)--++(\a-90:.5);}
+\draw[->] (-.6,1.7) arc[start angle=115,end angle=200,radius=.65];\draw[->,thick] (1.5,0)--(2.4,0) node[right] {$1.2\,\mathrm{m/s}$};\draw[thick] (-1.7,-1.5)--(2,-1.5);\node at (0,1.9) {$22\,\mathrm{r/min}$};
+\end{tikzpicture}

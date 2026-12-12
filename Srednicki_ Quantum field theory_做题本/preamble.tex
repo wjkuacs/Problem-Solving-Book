@@ -1,0 +1,72 @@
+\usepackage[margin=20mm,top=18mm,bottom=18mm]{geometry}
+\usepackage{amsmath,amssymb,bm,esint,slashed,mathtools}
+\usepackage{tikz,pgfplots,circuitikz,siunitx,booktabs,array,enumitem}
+\usetikzlibrary{arrows.meta,decorations.markings,decorations.pathmorphing,calc,positioning}
+\pgfplotsset{compat=1.18}
+\usepackage[most]{tcolorbox}
+\usepackage{fancyhdr}
+\usepackage[unicode,colorlinks=true,linkcolor=black,urlcolor=blue]{hyperref}
+\hypersetup{pdftitle={Srednicki: Quantum Field Theory — Problem Workbook},pdfauthor={}}
+\everymath{\displaystyle}
+\setlength{\lineskiplimit}{5pt}
+\setlength{\lineskip}{5pt}
+\linespread{1.08}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{3pt}
+\setlist[enumerate]{nosep,leftmargin=1.8em,topsep=2pt}
+\setlist[itemize]{nosep,leftmargin=1.8em,topsep=2pt}
+\setlength{\abovedisplayskip}{6pt plus 2pt minus 2pt}
+\setlength{\belowdisplayskip}{6pt plus 2pt minus 2pt}
+\ctexset{chapter={name={Chapter\space,},number=\arabic{chapter},format=\Large\bfseries,beforeskip=0pt,afterskip=8pt},section={format=\large\bfseries,beforeskip=3pt,afterskip=4pt}}
+\renewcommand{\contentsname}{Contents}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small Srednicki: Quantum Field Theory}
+\fancyhead[R]{\small Problem Workbook}
+\fancyfoot[C]{\thepage}
+\setlength{\headheight}{14pt}
+\newcounter{workbookproblem}
+\newenvironment{problem}[1]{%
+ \refstepcounter{workbookproblem}\def\currentproblemid{#1}\typeout{WBSTART:#1:\thepage}%
+ \pdfbookmark[2]{Problem #1}{problem.#1}%
+ \begin{tcolorbox}[colback=black!3,colframe=black!35,boxrule=.4pt,arc=1pt,left=7pt,right=7pt,top=3pt,bottom=3pt]
+ \textbf{Problem #1}\end{tcolorbox}\nobreak\ignorespaces
+}{\par\typeout{WBEND:\currentproblemid:\thepage}\vfill\clearpage}
+\newcommand{\sourceeq}[1]{\textup{(#1)}}
+
+\makeatletter
+\newcommand{\emptychapter}[1]{%
+  \stepcounter{chapter}%
+  \immediate\write\@auxout{\string\@writefile{toc}{\string\contentsline{chapter}{\string\numberline{\thechapter}\unexpanded{#1}\space (no numbered problems)}{}{}}}%
+}
+\makeatother
+
+% Reference equations are kept with their problem. Long blocks receive clearly
+% labelled continuation pages; the original question is never abbreviated.
+\newsavebox{\referenceequationbox}
+\newcommand{\referencedequations}[2]{%
+  \par\typeout{WBBODYEND:#1:\thepage}%
+  \begingroup\small
+  \setlength{\parskip}{2pt}%
+  \setbox\referenceequationbox=\vbox{%
+    \hsize=\linewidth
+    \noindent\textbf{Referenced equations --- Problem #1}\par\smallskip
+    \input{#2}\par
+  }%
+  \ifdim\dimexpr\ht\referenceequationbox+\dp\referenceequationbox\relax>.84\textheight
+    \clearpage
+    \begin{tcolorbox}[enhanced,breakable,colback=white,colframe=black!25,
+      boxrule=.3pt,arc=0pt,left=5pt,right=5pt,top=4pt,bottom=4pt,
+      title={Referenced equations --- Problem #1},
+      title after break={Referenced equations --- Problem #1 (continued)},
+      colbacktitle=black!5,coltitle=black,fonttitle=\small\bfseries]
+      \input{#2}
+    \end{tcolorbox}%
+  \else
+    \ifdim\dimexpr\ht\referenceequationbox+\dp\referenceequationbox+20pt\relax>\dimexpr\pagegoal-\pagetotal\relax
+      \clearpage
+    \fi
+    \par\medskip\noindent\usebox{\referenceequationbox}\par
+  \fi
+  \endgroup
+}

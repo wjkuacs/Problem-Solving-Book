@@ -1,0 +1,8 @@
+% Geometry redrawn from the cited source; schematic dimensions.
+\begin{tikzpicture}[>=Latex,font=\small,line width=.65pt,scale=.9]
+
+\draw[dashed](-.4,0)--(4.4,0);
+\foreach \x/\lab in {0/甲,4/乙}{\draw(\x-.16,-.35)--(\x-.2,.42)--(\x,.65)--(\x+.2,.42)--(\x+.16,-.35)--cycle;\node[right]at(\x+.2,0){\lab};}
+\draw[->](0,-.5)--(0,-1.45)node[right]{$v_1$};\draw[->](4,.8)--(4,1.7)node[right]{$v_2$};
+\draw[->](4.9,-.7)--(4.9,1.6)node[above]{北};\node[below]at(4.9,-.7){南};
+\end{tikzpicture}

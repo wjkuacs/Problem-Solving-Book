@@ -1,0 +1,9 @@
+% Hand-redrawn from the cited problem figure; geometry is schematic.
+\begin{tikzpicture}[>=Latex,line width=.65pt,font=\small]
+
+\draw[->](-.2,0)--(4.7,0)node[right]{$t$};\draw[->](0,-1.4)--(0,1.5)node[above]{$x$};\node[below left]at(0,0){$O$};
+\draw[domain=0:4.3,samples=80]plot(\x,{1.08*cos(100*\x-20)});
+\fill(.65,{1.08*cos(45)})circle(.03)node[above right]{$P_1$};\draw[dashed](.65,0)--(.65,{1.08*cos(45)});\node[below]at(.65,0){$t_1$};
+\fill(2.65,{1.08*cos(245)})circle(.03)node[below right]{$P_2$};\draw[dashed](2.65,0)--(2.65,{1.08*cos(245)});\node[below]at(2.65,0){$t_2$};
+
+\end{tikzpicture}

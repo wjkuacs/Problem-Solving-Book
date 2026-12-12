@@ -1,0 +1,9 @@
+\begin{tikzpicture}[>=Latex,xscale=1.15]
+\draw(-.5,0)--(4.7,0);\node[left]at(-.5,0){$M$};\node[right]at(4.7,0){$N$};
+\foreach \x/\m/\n in {0/m_1/1,2.8/m_2/2}{
+\draw[fill=white](\x,.45)--(\x+.9,.45)arc(90:-90:.15 and .45)--(\x,-.45)arc(270:90:.15 and .45);
+\draw(\x+.9,0)ellipse(.15 and .45);\node at(\x+.4,.07){$\m$};\node[below]at(\x+.4,-.5){$\n$};
+\draw[->](\x+.9,0)--(\x+.9,-.45)node[right]{$R$};}
+\draw[->](-.35,.22)arc(160:220:.65);\node[left]at(-.4,-.3){$\omega_0$};
+\node at(2,-1.1){\small 图 5-30};
+\end{tikzpicture}

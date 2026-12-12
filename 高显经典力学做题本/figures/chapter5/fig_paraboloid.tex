@@ -1,13 +1,17 @@
-\begin{tikzpicture}[scale=.75,>=stealth]
+\begin{tikzpicture}[scale=.8,>=stealth,font=\small]
 \begin{scope}
-\draw[->](0,0)--(0,3.5)node[above]{$z$};\draw[->](0,0)--(1.8,-.5)node[right]{$x$};\draw[->](0,0)--(-1.5,-.5)node[left]{$y$};
-\foreach \h in {.4,.8,1.2,1.6,2,2.4,2.8}{\pgfmathsetmacro{\r}{sqrt(\h)}\draw[gray] (0,\h)ellipse[x radius=\r,y radius=.25*\r];}
-\draw[thick]plot[domain=-1.67:1.67,samples=40]({\x},{\x*\x});\node at(0,-.95){(a) $z=x^2+y^2$};
+\draw[->](0,0)--(0,3.25)node[above]{$F(x,y)$};\draw[->](0,0)--(-1.55,-.65)node[below left]{$x$};\draw[->](0,0)--(1.85,0)node[right]{$y$};
+\foreach \h in {.45,1.2,2.4}{\pgfmathsetmacro{\rad}{sqrt(\h)}\draw(0,\h)ellipse[x radius=\rad,y radius=.27*\rad];}
+\draw[thick,domain=-1.549:1.549,samples=61]plot(\x,{\x*\x});\fill(0,0)circle(2pt);
+\draw[->](1.65,2.65)..controls(2.2,2.7)and(2.1,3.14)..(1.62,3.17);\node[right]at(2,3.2){旋转};
+\node at(0,-1){(a) $F=x^2+y^2$};
 \end{scope}
-\begin{scope}[xshift=6cm]
-\draw[->](-2,0)--(2,0)node[right]{$x$};\draw[->](0,-1.9)--(0,2)node[above]{$y$};
-\foreach \r in {.55,1.1,1.65}{\draw[gray](0,0)circle(\r);}
-\foreach \a in {20,70,120,170,220,270,320}{\draw[->,thick]({.8*cos(\a)},{.8*sin(\a)})--({1.45*cos(\a)},{1.45*sin(\a)});}
-\node at(0,-2.35){(b) $\nabla F$ 与等高线};
+\begin{scope}[xshift=6.2cm,yshift=.4cm]
+\draw[->](-1.8,0)--(2.3,0)node[right]{$x$};\draw[->](0,-1.65)--(0,2.25)node[above]{$y$};
+\foreach \r in {.65,1.34,1.9}{\draw[gray](0,0)circle(\r);}
+\coordinate(P)at(1.2,.6);\fill(P)circle(1.8pt);\draw[dashed](0,0)--(P);
+\draw[->,thick](P)--(2.04,1.02)node[right]{$\nabla F$};
+\draw[->,thick](P)--(.78,1.44)node[above]{$\delta_s\vec x$};
+\node at(.1,-2.3){(b) 等高线与对称变换};
 \end{scope}
 \end{tikzpicture}

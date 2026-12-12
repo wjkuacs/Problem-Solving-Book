@@ -1,0 +1,17 @@
+\begin{tikzpicture}[scale=.9,>=Latex,line cap=round,line join=round]
+\draw[thick] (-1.05,3.1)--(1.05,3.1);
+\foreach \x in {-1,-.8,...,1} \draw (\x,3.1)--++(.12,.12);
+\draw (0,3.1)--(0,2.15);
+\draw[thick] (0,2.15) circle (.62);
+\draw[thick] (-.62,.63)--(-.62,2.15) arc (180:0:.62)--(.62,.33);
+\draw[thick,fill=white] (-.89,.15) rectangle (-.35,.63);
+\draw[thick,fill=white] (.35,-.15) rectangle (.89,.33);
+\node at (-.62,.39) {$m_1$}; \node at (.62,.09) {$m_2$};
+\node[left] at (-.62,1.3) {$T_1$}; \node[right] at (.62,1.05) {$T_2$};
+\draw[->] (-1.12,.74)--(-1.12,-.05) node[midway,left] {$a$};
+\draw[->] (1.12,-.05)--(1.12,.74) node[midway,right] {$a$};
+\draw[->] (0,2.15)--++(35:.62) node[above right] {$R$};
+\draw[dashed] (0,2.15)--(.85,2.15);
+\draw (.26,2.15) arc (0:35:.26);
+\node at (.40,2.27) {$\theta$};
+\end{tikzpicture}

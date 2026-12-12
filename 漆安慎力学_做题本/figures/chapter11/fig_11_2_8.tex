@@ -1,0 +1,9 @@
+% Schematic geometry redrawn from the referenced source figure.
+\begin{tikzpicture}[>=stealth,scale=.8,every node/.style={font=\small},line cap=round,line join=round]
+
+\draw[dash dot](-1,-1.7)--(-1,1.7) (-2.4,.7)--(2.5,.7);
+\draw[thick](-2.3,-.8)--(-1,-.8) arc(270:360:1.5)--(.5,1.55)--(.85,1.55)--(.85,.7) arc(0:-90:1.85)--(-2.3,-1.15);
+\draw(.85,1.3)--(2.6,1.3);\foreach \y in {.95,1.1}\draw[gray](1.1,\y)--(2.5,\y);
+\draw[<->](1.6,.7)--(1.6,1.3)node[midway,right]{$h$};\draw[->](-1,.7)--(.06,-.36)node[midway,below left]{$R$};
+
+\end{tikzpicture}

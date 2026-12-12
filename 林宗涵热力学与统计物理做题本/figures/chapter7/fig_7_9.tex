@@ -1,0 +1,16 @@
+% Schottky defects: two vacancies, with atoms moved to surface sites.
+\begin{tikzpicture}[x=.48cm,y=.48cm,>=Latex]
+\draw[gray!50,line width=.25pt] (-.55,-.55) rectangle (5.55,5.55);
+\foreach \x in {0,...,5}{\foreach \y in {0,...,5}{%
+  \pgfmathtruncatemacro{\vacant}{(\x==1 && \y==4)||(\x==3 && \y==1)}
+  \ifnum\vacant=1
+    \draw[densely dotted,gray] (\x,\y) circle[radius=.14];
+  \else
+    \fill (\x,\y) circle[radius=.14];
+  \fi
+}}
+\draw[->,thin] (1.08,4.16) -- (1.91,5.49);
+\draw[->,thin] (3.17,1.06) -- (5.79,1.94);
+\fill (2,5.7) circle[radius=.14];
+\fill (6,2) circle[radius=.14];
+\end{tikzpicture}

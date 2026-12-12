@@ -1,0 +1,9 @@
+% Pure TikZ schematic; source geometry reviewed.
+\begin{tikzpicture}[>=Latex,font=\small,line cap=round,line join=round]
+
+\draw[thick] (0,0)--(4.5,0)--(3.8,1.7)--(.7,1.7)--cycle;\draw (0,0)--(0,-1) (4.5,0)--(4.5,-1);
+\draw (2.2,.8) ellipse(.08 and .04);\draw[thick] (2.2,.8)--(3.1,1.1);\fill (3.1,1.1) circle(.09) node[above]{$m$};
+\draw[smooth] plot[domain=30:620,samples=100] ({2.2+(1.4-.0017*\x)*cos(\x)},{.8+.42*(1.4-.0017*\x)*sin(\x)});
+\draw[->,thick] (2.2,.4)--(2.2,-.8) node[right]{$F$};
+
+\end{tikzpicture}

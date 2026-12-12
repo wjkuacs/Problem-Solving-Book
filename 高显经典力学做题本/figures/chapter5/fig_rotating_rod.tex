@@ -1,5 +1,6 @@
-\begin{tikzpicture}[scale=.9,>=stealth]
-\draw[->](0,0)--(2.9,0)node[right]{$x$};\draw[->](0,0)--(0,2.6)node[above]{$y$};
-\draw[line width=1pt](0,0)--(2.4,2.05);\fill(1.5,1.28)circle(3pt)node[above left]{$m$};\node at(.7,.95){$r$};
-\draw(.7,0)arc[start angle=0,end angle=40.5,radius=.7];\node at(.98,.35){$\varphi$};\draw[->](2.55,1.85)arc[start angle=35,end angle=75,radius=.7];\node at(2.55,2.3){$\omega$};
+\begin{tikzpicture}[scale=.9,>=stealth,font=\small]
+\draw[->](0,0)--(3.3,0)node[right]{$x$};\draw[->](0,0)--(0,2.9)node[above]{$y$};
+\coordinate(M)at(1.65,1.375);\draw[thick](0,0)--(3,2.5);\fill(M)circle(3pt)node[above left]{$m$};
+\node[above left]at(.82,.68){$r$};\draw[dashed](.85,0)arc(0:39.806:.85);\node at(1.07,.35){$\phi$};
+\draw[->](3.15,2.05)..controls(3.25,2.5)and(3,2.83)..(2.65,2.89);\node[right]at(3.25,2.75){$\omega$};
 \end{tikzpicture}

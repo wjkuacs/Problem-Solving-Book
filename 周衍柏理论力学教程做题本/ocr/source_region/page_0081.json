@@ -1,0 +1,532 @@
+{
+  "mode": "region",
+  "regions": 39,
+  "markdown": "由此得\n\n$$\nc = \\sqrt {b ^ {2} + 2 a b}\n$$\n\n故 \\(D\\) 在 \\(A\\) 下方 \\(a + b + \\sqrt{b^2 + 2ab}\\) 处.\n\n现在，我们来求质点在BD间的运动规律。当质点从A到达B时，因系自由落体，故有\n\n$$\nv _ {B} = \\sqrt {2 g a} \\tag{3}\n$$\n\n质点过 \\(B\\) 后，受弹性力及重力的作用而运动。因为重力和弹性力都是保守力，所以质点从 \\(B\\) 点运动到 \\(D\\) 又回到 \\(B\\) 点即振动一周后，质点仍具有原先的速度量值（\\(\\left|v_{B}\\right|=\\sqrt{2ga}\\)），但方向向上（若空气阻力不计）。过 \\(B\\) 点以后，因为弹性绳失去作用，质点又只受重力的作用而运动。所以以 \\(B\\) 点分界，运动具有不同的性质。本题只要求讨论 \\(BD\\) 间的运动，故可以 \\(B\\) 为原点，\\(BD\\) 为 \\(x\\) 轴，则质点在 \\(BD\\) 间的运动微分方程可写为\n\n$$\nm \\ddot {x} = m g - k x (x \\geqslant 0) \\tag{4}\n$$\n\n即\n\n$$\n\\frac {\\mathrm{d} ^ {2}}{\\mathrm{d} t ^ {2}} \\left(x - \\frac {m g}{k}\\right) + \\frac {k}{m} \\left(x - \\frac {m g}{k}\\right) = 0 \\tag{5}\n$$\n\n令 \\(x - \\frac{mg}{k} = x - b = \\xi, \\frac{k}{m} = \\frac{g}{b} = \\omega^2\\)，则(5)式变为\n\n$$\n\\ddot {\\xi} + \\omega^ {2} \\xi = 0 \\tag{6}\n$$\n\n(6) 式是标准的谐振动方程，故其通解为\n\n$$\n\\xi = A ^ {\\prime} \\cos (\\omega t + \\varepsilon) \\tag{7}\n$$\n\n式中 \\(A'\\) 及 \\(\\varepsilon\\) 是两积分常量。\\(A'\\) 代表振幅，即最大位移，故应等于 \\(c\\)；而 \\(\\varepsilon\\) 则可由谐振动的起始条件决定。为简单起见，只考虑质点从 \\(B\\) 运动到 \\(D\\) 所需的时间。由(7)式可得\n\n$$\n\\dot {\\xi} = - c \\omega \\sin (\\omega t + \\varepsilon) \\tag{8}\n$$\n\n设当 \\(t=0, x_{0}=0\\)，故 \\(\\xi_{0}=-b\\)；又 \\(\\dot{\\xi}_{0}=v_{B}=\\sqrt{2ga}\\)，把它们代入(7)式及(8)式，得\n\n$$\n- b = c \\cos \\varepsilon , \\quad \\sqrt {2 g a} = - c \\omega \\sin \\varepsilon\n$$\n\n即\n\n$$\n\\tan \\varepsilon = \\frac {\\sqrt {2 g a}}{\\omega b} = \\sqrt {\\frac {2 a}{b}}\n$$\n\n因\n\n$$\n\\sin \\varepsilon <  0, \\quad \\cos \\varepsilon <  0\n$$\n\n故\n\n$$\n\\varepsilon = \\arctan \\sqrt {\\frac {2 a}{b}} + \\pi \\tag{9}\n$$\n\n由此得质点在BD间的运动规律为\n\n$$\nx = \\xi + b = c \\cos \\left(\\sqrt {\\frac {g}{b}} t + \\arctan \\sqrt {\\frac {2 a}{b}} + \\pi\\right) + b \\tag{10}\n$$\n\n再求从 \\(A\\) 到 \\(D\\) 所需的时间. 这时整个运动可分为两部分：\n\n(1) 从 A 到 B 为自由落体，故所需的时间为 \\(\\sqrt{\\frac{2a}{g}}\\)；\n\n(2) 从 B 到 D 为谐振动，且至 D 返回，\\(x=b+c\\)，故所需时间为 \\(\\omega t+\\varepsilon=2\\pi\\)，即\n\n$$\nt = \\frac {2 \\pi - \\varepsilon}{\\omega} = \\sqrt {\\frac {b}{g}} (2 \\pi - \\varepsilon) = \\sqrt {\\frac {b}{g}} \\left(\\pi - \\arctan \\sqrt {\\frac {2 a}{b}}\\right)\n$$",
+  "region_results": [
+    {
+      "bbox": [
+        41,
+        94,
+        105,
+        109
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 437,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        348,
+        91,
+        484,
+        108
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 390,
+      "chars": 31
+    },
+    {
+      "bbox": [
+        40,
+        118,
+        316,
+        133
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 578,
+      "chars": 50
+    },
+    {
+      "bbox": [
+        74,
+        139,
+        775,
+        154
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 546,
+      "chars": 38
+    },
+    {
+      "bbox": [
+        366,
+        161,
+        473,
+        178
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 375,
+      "chars": 27
+    },
+    {
+      "bbox": [
+        763,
+        163,
+        794,
+        176
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 250,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        40,
+        183,
+        800,
+        285
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 2375,
+      "chars": 278
+    },
+    {
+      "bbox": [
+        309,
+        296,
+        525,
+        314
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 515,
+      "chars": 43
+    },
+    {
+      "bbox": [
+        765,
+        298,
+        795,
+        311
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 234,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        43,
+        329,
+        67,
+        344
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 234,
+      "chars": 1
+    },
+    {
+      "bbox": [
+        282,
+        320,
+        557,
+        353
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 968,
+      "chars": 131
+    },
+    {
+      "bbox": [
+        766,
+        329,
+        795,
+        343
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 233,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        80,
+        363,
+        445,
+        393
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 766,
+      "chars": 82
+    },
+    {
+      "bbox": [
+        362,
+        404,
+        477,
+        421
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 469,
+      "chars": 37
+    },
+    {
+      "bbox": [
+        767,
+        407,
+        796,
+        420
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 250,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        44,
+        427,
+        379,
+        442
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 421,
+      "chars": 20
+    },
+    {
+      "bbox": [
+        337,
+        448,
+        500,
+        462
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 453,
+      "chars": 52
+    },
+    {
+      "bbox": [
+        767,
+        448,
+        796,
+        461
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 250,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        41,
+        468,
+        799,
+        504
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1202,
+      "chars": 138
+    },
+    {
+      "bbox": [
+        327,
+        518,
+        508,
+        538
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 500,
+      "chars": 57
+    },
+    {
+      "bbox": [
+        767,
+        521,
+        796,
+        535
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 219,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        43,
+        548,
+        673,
+        565
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 875,
+      "chars": 90
+    },
+    {
+      "bbox": [
+        270,
+        575,
+        573,
+        592
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 592,
+      "chars": 80
+    },
+    {
+      "bbox": [
+        44,
+        610,
+        70,
+        626
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 219,
+      "chars": 1
+    },
+    {
+      "bbox": [
+        320,
+        601,
+        520,
+        634
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 608,
+      "chars": 79
+    },
+    {
+      "bbox": [
+        44,
+        643,
+        70,
+        658
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 203,
+      "chars": 1
+    },
+    {
+      "bbox": [
+        321,
+        643,
+        521,
+        659
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 530,
+      "chars": 54
+    },
+    {
+      "bbox": [
+        44,
+        679,
+        70,
+        694
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 234,
+      "chars": 1
+    },
+    {
+      "bbox": [
+        327,
+        670,
+        513,
+        702
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 515,
+      "chars": 54
+    },
+    {
+      "bbox": [
+        768,
+        679,
+        797,
+        692
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 234,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        45,
+        711,
+        334,
+        726
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 343,
+      "chars": 15
+    },
+    {
+      "bbox": [
+        211,
+        736,
+        630,
+        772
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 796,
+      "chars": 103
+    },
+    {
+      "bbox": [
+        758,
+        746,
+        798,
+        761
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 265,
+      "chars": 4
+    },
+    {
+      "bbox": [
+        77,
+        783,
+        557,
+        797
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 469,
+      "chars": 38
+    },
+    {
+      "bbox": [
+        83,
+        803,
+        501,
+        838
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 593,
+      "chars": 50
+    },
+    {
+      "bbox": [
+        84,
+        842,
+        690,
+        858
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 719,
+      "chars": 73
+    },
+    {
+      "bbox": [
+        174,
+        870,
+        660,
+        905
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1014,
+      "chars": 161
+    },
+    {
+      "bbox": [
+        690,
+        924,
+        845,
+        939
+      ],
+      "label": "footer",
+      "bucket": "text",
+      "ok": true,
+      "ms": 250,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        878,
+        924,
+        905,
+        940
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 235,
+      "chars": 2
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3903,
+    "completion_tokens": 1046,
+    "total_tokens": 4949
+  },
+  "layout_ms": 3141,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "eb1386c0c3f4801be9b469d100abc86c2ce8ffef197afd7279c42b19e1eca3e9",
+  "schema": 1,
+  "cache_key": "eaa94e242e53e0c2d61c316a228e00dd0f5f311e1ab76974d99df2c04ff52524",
+  "pdf_page": 81,
+  "source": "D:\\Work\\Problem-Solving-Book\\周衍柏理论力学教程做题本\\理论力学教程(第5版) (周衍柏) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+  "render_seconds": 0.047,
+  "ocr_seconds": 23.61
+}

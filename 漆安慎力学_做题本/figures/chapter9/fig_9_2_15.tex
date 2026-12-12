@@ -1,0 +1,8 @@
+% Hand-redrawn from the cited problem figure; geometry is schematic.
+\begin{tikzpicture}[>=Latex,line width=.65pt,font=\small]
+
+\draw[thick](0,0)--(0,2.7)--(4.7,0)--cycle;
+\begin{scope}[shift={(0,2.7)},rotate=-30]\draw[fill=white](.25,0)rectangle(1,.65);\node[above]at(.62,.65){$m$};\draw[fill=white](2.35,0)rectangle(2.55,.65);\node[above]at(2.45,.65){$m'$};\draw[decorate,decoration={zigzag,segment length=4pt,amplitude=2pt}](2.55,.3)--(4.9,.3);\draw(4.9,0)--(4.9,.8);\node[above]at(3.65,.4){$k$};\draw[<->](1,.1)--node[above]{$l$}(2.35,.1);\end{scope}
+\draw(4.05,0)arc(180:150:.65);\node at(3.85,.2){$\theta$};
+
+\end{tikzpicture}

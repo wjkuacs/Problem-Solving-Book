@@ -1,0 +1,9 @@
+\begin{tikzpicture}[scale=1.05]
+\coordinate(A)at(0,0);\coordinate(B)at(3.606,0);\coordinate(C)at(1.109,-1.664);
+\draw[axis](-.2,0)--(4.2,0)node[right]{$y$};\draw[axis](A)--(0,-2.7)node[below]{$x$};
+\draw[thick](A)--node[left]{$l_1$}(C)--node[right]{$l_2$}(B);\draw[dashed](A)--(B);\node[above]at(1.8,.2){$a=\sqrt{l_1^2+l_2^2}$};
+\draw(C)--(1.109,-2.2);\draw[fill=gray!10](.78,-2.6)rectangle(1.438,-2.2);\node[right]at(1.44,-2.4){$G$};
+\draw(.55,0)arc(0:-56.31:.55)node[midway,right]{$\alpha_1$};\draw($(B)+(-.6,0)$)arc(180:213.69:.6)node[midway,left]{$\alpha_2$};
+\draw($(C)!.18!(A)$)--($($(C)!.18!(A)$)+($(C)!.12!(B)$)-(C)$)--($(C)!.12!(B)$);
+\node[above left]at(A){$A$};\node[above right]at(B){$B$};\node[below left]at(C){$C(x,y)$};
+\end{tikzpicture}

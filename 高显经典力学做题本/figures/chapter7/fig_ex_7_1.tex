@@ -1,9 +1,8 @@
-\begin{tikzpicture}[scale=.85,>=stealth]
-\coordinate(A) at(-2,0);\coordinate(B) at(2,0);\coordinate(C) at(0,1.15);\coordinate(D) at(0,-1.15);
-\draw[thick] (A)--node[above left]{$l$}(C)--(B)--(D)--cycle;
-\draw[dashed] (A)--(B) (C)--(D);
-\foreach \P/\pos in {A/below left,B/below right,C/above right,D/below right}{\fill(\P)circle(1.6pt)node[\pos]{$\P$};}
-\draw[->,thick](-2.7,0)--(A)node[midway,above]{$F_1$};\draw[->,thick](2.7,0)--(B)node[midway,above]{$F_1$};
-\draw[->,thick](0,1.85)--(C)node[midway,left]{$F_2$};\draw[->,thick](0,-1.85)--(D)node[midway,left]{$F_2$};
-\draw(-1.5,0)arc(0:30:.5);\node at(-1.28,.2){$\theta$};
+\begin{tikzpicture}[scale=.85,>=stealth,font=\small]
+\coordinate(A)at(-2,0);\coordinate(B)at(2,0);\coordinate(C)at(0,1.15);\coordinate(D)at(0,-1.15);
+\draw[thick](A)--(C)--(B)--(D)--cycle;\draw[dashed](A)--(B) (C)--(D);
+\node[above left]at(-1,.575){$l$};\node[below left]at(A){$A$};\node[below right]at(B){$B$};\node[above right]at(C){$C$};\node[below right]at(D){$D$};\node[below left]at(0,0){$O$};
+\draw[->,thick](-3,0)--(A);\node[above]at(-2.7,0){$F_1$};\draw[->,thick](3,0)--(B);\node[above]at(2.7,0){$F_1$};
+\draw[->,thick](0,2.05)--(C);\node[left]at(0,1.8){$F_2$};\draw[->,thick](0,-2.05)--(D);\node[left]at(0,-1.8){$F_2$};
+\draw[dashed](-1.4,0)arc(0:29.9:.6);\node at(-1.2,.24){$\theta$};
 \end{tikzpicture}

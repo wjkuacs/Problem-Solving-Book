@@ -1,0 +1,12 @@
+% Hand-redrawn from the cited problem figure; geometry is schematic.
+\begin{tikzpicture}[>=Latex,line width=.65pt,font=\small]
+
+\draw(-2,0)--(3.1,0);
+\begin{scope}[shift={(-1.05,1.5)},rotate=-45]\draw[fill=gray!15](-.3,-.35)rectangle(.3,.35);\end{scope}\node at(-1.35,1.7){$T$};
+\draw[->,decorate,decoration={snake,amplitude=1pt,segment length=7pt}](-.75,1.2)--(1.25,-.8);
+\draw[->,decorate,decoration={snake,amplitude=1pt,segment length=7pt}](1.08,-.85)--(-.92,1.15);
+\foreach \x/\y in {1.4/-.95,2.3/-.5,.3/-1.2,-.7/-.6,2.45/-1.25}\draw(\x,\y)ellipse(.18 and .24);
+\draw[->,thick](1.4,-.95)--(.4,-.95)node[below]{$\bm v_{\text{血}}$};
+\draw(.7,-.95)arc(180:135:.7);\node at(.52,-.6){$\theta$};
+
+\end{tikzpicture}

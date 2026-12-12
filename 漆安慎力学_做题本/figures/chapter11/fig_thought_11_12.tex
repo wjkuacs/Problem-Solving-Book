@@ -1,0 +1,13 @@
+% Schematic geometry redrawn from the referenced source figure.
+\begin{tikzpicture}[>=stealth,scale=.8,every node/.style={font=\small},line cap=round,line join=round]
+
+\begin{scope}[shift={(-2.1,0)}]
+\foreach \r in {.6,.8,1,1.2,1.4}{\draw[->](-1.4,-\r)--(-.3,-\r) arc(-90:0:\r)--(\r-.3,1);}
+\draw[dashed](-.9,-.9)--(.8,.8);\node at(-.1,-1.75){(a)};
+\end{scope}
+\begin{scope}[shift={(1.8,0)}]
+\foreach \y in {-.7,-.35,0,.35,.7}{\draw[->](-1.5,\y)--(-.6,\y) .. controls (.2,\y) and (.3,{.4*\y}) ..(.8,{.4*\y})--(1.8,{.4*\y});}
+\draw[dashed](-.35,-.9) .. controls (-.6,-.4) and (-.6,.4) ..(-.35,.9);\node at(.2,-1.75){(b)};
+\end{scope}
+
+\end{tikzpicture}

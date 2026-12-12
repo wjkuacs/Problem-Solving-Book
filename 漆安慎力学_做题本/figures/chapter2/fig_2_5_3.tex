@@ -1,0 +1,7 @@
+% Geometry redrawn from the cited source; schematic dimensions.
+\begin{tikzpicture}[>=Latex,font=\small,line width=.65pt,scale=.9]
+
+\draw[dashed](0,0)--(5,0);\draw[dashed](0,0)--(4.8,2.77);\draw[dashed]plot[domain=0:4.2,samples=40](\x,{1.732*\x-.275*\x*\x});
+\draw[->](0,0)--(.85,1.472)node[left]{$v_0$};\node[below left]at(0,0){$O$};\fill(4.2,2.423)circle(1.2pt)node[right]{$A$};
+\draw(.8,0)arc(0:60:.8);\draw(1.4,0)arc(0:30:1.4);\node at(.62,.55){$60^\circ$};\node at(1.55,.35){$30^\circ$};
+\end{tikzpicture}

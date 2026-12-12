@@ -1,0 +1,7 @@
+\begin{tikzpicture}[>=Latex,font=\small,scale=.9]
+\foreach\y/\name/\lab in{2/S'/x',0/S/x,-2/S''/x''}{\draw[->](-.3,\y)--(5.3,\y)node[right]{$\lab$};\node[left]at(-.3,\y){$\name$系};}
+\draw[dashed](0,-2.3)--(0,2.7);\node[below left]at(0,2){$O'$};\node[below left]at(0,0){$O$};\node[below left]at(0,-2){$O''$};
+\fill(0,2)circle(2pt)node[above=5pt]{哥哥};\fill(0,0)circle(2pt)node[above=5pt]{弟弟};\fill(2.1,0)circle(3pt)node[above=5pt]{星球 $P$}node[below=5pt]{$x_\text{星}$};
+\fill(4,-2)circle(2pt)node[above=5pt]{替身}node[below=5pt]{$x''_\text{替}$};
+\draw[->,thick](3.7,2.65)--(4.8,2.65)node[midway,above]{$v$};\draw[->,thick](1,-2.65)--(0,-2.65)node[midway,below]{$v$};
+\node at(2.3,-3.2){图8-17};\end{tikzpicture}

@@ -1,0 +1,8 @@
+\begin{tikzpicture}[scale=1.1]
+\draw[wall](-.5,-.12)rectangle(4,-.02);\draw[wall](-.5,2.1)rectangle(4,2.2);
+\coordinate(A)at(1,0);\coordinate(M)at(2.7,1.5);\draw[thick](A)--node[above left]{$r$}(M);
+\draw[thick](A)..controls(3.4,.4)and(3.2,1.8)..(2.45,1.95);
+\fill(A)circle(1.5pt)node[below]{$A$};\fill(M)circle(1.5pt)node[above right]{$M$};
+\draw[->](.1,1.6)--(1,1.6)node[midway,above]{$v_1$};\draw[->](2.22,1.08)--(1.7,.62)node[midway,below right]{$v_2$};
+\draw($(A)+(.55,0)$)arc(0:41.42:.55)node[midway,right]{$\varphi$};
+\end{tikzpicture}

@@ -1,0 +1,9 @@
+\begin{tikzpicture}[scale=1.15]
+\coordinate(O) at (0,0);\coordinate(A) at (1.25,1.1);\coordinate(B) at (3.9,0);\coordinate(C) at ($(A)!.5!(B)$);
+\draw[axis] (-.3,0)--(4.6,0) node[right]{$x$};\draw[axis] (0,-.2)--(0,1.9) node[above]{$y$};
+\draw[wall] (-.3,-.17) rectangle (4.2,-.07);\draw[thick] (O)--node[above left]{$r$}(A)--node[above]{$a$}(C)--node[above]{$a$}(B);
+\draw[fill=white] ($(B)+(-.18,-.08)$) rectangle ($(B)+(.18,.08)$);
+\foreach \p/\pos in {O/below left,A/above,C/above,B/below right}{\fill (\p) circle(1.2pt) node[\pos]{$\p$};}
+\draw (.5,0) arc(0:41.35:.5) node[midway,right]{$\varphi$};
+\draw ($(B)+(-.55,0)$) arc(180:157.46:.55) node[midway,left]{$\psi$};
+\end{tikzpicture}

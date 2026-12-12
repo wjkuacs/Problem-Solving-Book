@@ -1,3 +1,5 @@
 \begin{tikzpicture}[scale=.85,>=stealth,font=\small]
-\draw[->](0,0)--(3.3,0)node[right]{$x$};\draw[->](0,0)--(0,2.9)node[above]{$y$};\draw[very thick](1,.55)--(2.2,2.25);\fill(1.6,1.4)circle(1.4pt);\draw[dashed](1.6,1.4)--(2.5,1.4);\draw[->](2.2,2.25)--(2.55,2.75)node[above]{$\vec v$};\draw(2.15,1.4)arc(0:54.8:.55)node[midway,right]{$\theta$};
+\draw[->](0,0)--(3.6,0)node[right]{$x$};\draw[->](0,0)--(0,3.1)node[above]{$y$};
+\begin{scope}[shift={(1.6,1.4)},rotate=54.8]\fill[black](-1.15,0)..controls(-.8,.13)and(.8,.13)..(1.15,0)..controls(.8,-.1)and(-.8,-.1)..cycle;\draw[->,thick](.85,0)--(1.65,0)node[above]{$\vec v$};\end{scope}
+\draw[dashed](1.6,1.4)--(2.65,1.4);\draw(2.2,1.4)arc(0:54.8:.6);\node at(2.37,1.77){$\phi$};
 \end{tikzpicture}

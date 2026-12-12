@@ -1,3 +1,11 @@
-\begin{tikzpicture}[scale=.85,>=stealth,font=\small]
-\filldraw[fill=gray!10,thick](0,0)--(1.4,2.1)--(4.4,0)--cycle;\draw(-.5,-.08)--(4.9,-.08);\draw[thick](.65,1.1)--(1.4,2.2)--(2.7,1.25);\fill(.65,.975)circle(2.7pt)node[left]{$m_1$};\fill(2.7,1.19)circle(2.7pt)node[right]{$m_2$};\node at(1.8,.6){$M$};\draw(.6,0)arc(0:56.3:.6)node[midway,right]{$\theta_1$};\draw(3.8,0)arc(180:145:.6)node[midway,left]{$\theta_2$};\draw[<->](0,-.4)--(4.4,-.4)node[midway,below]{$L$};
+\begin{tikzpicture}[scale=.9,>=stealth,font=\small]
+\coordinate(A)at(0,0);\coordinate(T)at(1.5,2.0);\coordinate(B)at(4.3,0);
+\fill[gray!10](A)--(T)--(B)--cycle;\draw[thick](-.4,0)--(4.7,0);\draw[thick](A)--(T)--(B);
+\coordinate(M1)at(.75,1);\coordinate(M2)at(2.9,1);
+\draw[thick](M1)--(1.44,2.04)..controls(1.49,2.11)and(1.57,2.1)..(1.64,2.04)--(M2);
+\fill(M1)circle(3pt)node[left]{$m_1$};\fill(M2)circle(3pt)node[right]{$m_2$};
+\node at(1.8,.6){$M$};\node[above right]at(2,1.8){$l$};
+\draw(.6,0)arc(0:53.13:.6);\node at(.75,.28){$\theta_1$};
+\draw(3.7,0)arc(180:144.46:.6);\node at(3.47,.25){$\theta_2$};
+\draw[<->](0,-.4)--(4.3,-.4)node[midway,fill=white]{$L$};
 \end{tikzpicture}

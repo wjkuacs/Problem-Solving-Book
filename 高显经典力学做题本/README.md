@@ -55,3 +55,9 @@ xelatex -interaction=nonstopmode -halt-on-error main.tex
 - `figures/chapterN/`：纯 TikZ 题图。
 - `ocr/`：源文件指纹、题目定位及核验记录。
 - `main.pdf`：可阅读与打印的最终做题本。
+
+## 题图复查修订
+
+本轮逐幅对照原书检查 60 幅题图，修订 47 幅、保留 13 幅。已修复接触/相切关系、角度起算方向、三维投影及标注重叠等问题，并重新双遍编译；PDF 仍为 332 页、329 个题目页。
+
+[逐图复查记录](ocr/figure_review.md) · [复查元数据](ocr/figure_review.json)

@@ -1,0 +1,16 @@
+\begin{tikzpicture}[>=Latex,scale=1]
+\draw[thick] (0,-.38)--(4.5,-.38);
+\foreach \x in {.05,.3,...,4.3}\draw (\x,-.38)--++(-.15,-.14);
+\draw[thick] (0,-.4)--(0,1.0);
+\foreach \y in {-.25,0,.25,.5,.75}\draw (0,\y)--++(-.15,-.15);
+\draw (0,.02)--(.25,.02);
+\draw[decorate,decoration={coil,segment length=3mm,amplitude=1.6mm}] (.25,.02)--(2.40,.02);
+\draw (2.40,.02)--(2.80,.02);
+\draw[thick] (3.2,.02) circle(.40);
+\node[above] at (1.3,.48) {$m,k$};\node[above] at (3.2,.50) {$M$};
+\draw[->] (0,-.67)--(4.5,-.67) node[right] {$x$};
+\node[below] at (3.2,-.67) {$x=0$};
+\draw[->] (0,-1.18)--(3.2,-1.18) node[right] {$\xi$};
+\node[below] at (0,-1.18) {$\xi=0$};
+\draw (2.80,-1.14)--(2.80,-1.23);\node[below] at (2.8,-1.18) {$\xi=l_0$};
+\end{tikzpicture}

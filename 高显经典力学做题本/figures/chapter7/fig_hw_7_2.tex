@@ -1,6 +1,9 @@
-\begin{tikzpicture}[>=stealth,scale=.9]
-\draw[very thick](-.5,0)--(.5,0);\coordinate(O)at(0,0);\coordinate(A)at(.7,-1.7);\coordinate(B)at(1.8,-2.9);
-\draw[thick](O)--node[left]{$l_1$}(A)--node[above right]{$l_2$}(B);\draw[dashed](O)--(0,-1.4) (A)--(.7,-3.1);
-\fill(A)circle(3pt)node[left]{$m_1$};\fill(B)circle(3pt)node[right]{$m_2$};
-\draw(0,-.65)arc(-90:-67.6:.65);\node at(.25,-.88){$\theta_1$};\draw(.7,-2.3)arc(-90:-47.5:.6);\node at(1,-2.45){$\theta_2$};
+\begin{tikzpicture}[scale=.85,>=stealth,font=\small]
+\coordinate(O)at(0,0);\coordinate(A)at(1.15,-1.7);\coordinate(B)at(2.7,-2.65);
+\draw[->](-.3,0)--(3.35,0)node[right]{$x$};\draw[->](0,-3)--(0,.4)node[above]{$y$};\node[above left]at(O){$O$};
+\draw[thick](O)--(A);\draw[thick](A)--(B);
+\node[above right]at(.65,-.75){$l_1$};\node[above]at(2.1,-2){$l_2$};
+\fill(A)circle(3pt)node[left=3pt]{$m_1$};\fill(B)circle(3pt)node[right]{$m_2$};
+\draw[dashed](A)--(1.15,-3);\draw[dashed](0,-.8)arc(-90:-55.92:.8);\node at(.3,-1.12){$\theta_1$};
+\draw[dashed](1.15,-2.4)arc(-90:-31.5:.7);\node at(1.55,-2.7){$\theta_2$};
 \end{tikzpicture}

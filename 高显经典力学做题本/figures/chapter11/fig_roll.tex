@@ -1,24 +1,18 @@
-\begin{tikzpicture}[scale=.88,>=stealth,line cap=round,font=\small]
-\draw[dashed] (0,0) ellipse (2.25 and .65);
-\draw[->] (0,0)--(2.9,0) node[right]{$\vec{\bar e}_y$};
-\draw[->] (0,0)--(-1.5,-1.05) node[below]{$\vec{\bar e}_x$};
-\draw[->] (0,0)--(0,2.25) node[above]{$\vec{\bar e}_z$};
-\node[below left] at (0,0){$O$};
-\coordinate (C) at (1.65,.75);
-\draw[dashed] (0,0)--(1.65,0) node[midway,below]{$L$};
-\draw[fill=gray!12] (C) ellipse (.36 and .75);
-\draw[dashed] (1.65,0)--(C);
-\fill (C) circle(1.5pt) node[left]{$C$};
-\draw[->] (C)--(2.15,1.62) node[right]{$\vec e_1$};
-\draw[->] (C)--(.92,1.35) node[left]{$\vec e_2$};
-\draw[->] (C)--(2.85,.4) node[right]{$\vec e_3$};
-\draw[dashed] (C)--(1.65,1.78);
-\draw (1.65,1.23) arc[start angle=90,end angle=59,radius=.48];
-\node at (1.82,1.35){$\varphi$};
-\coordinate (A) at (1.926,1.232);
-\fill (A) circle(1.5pt) node[right]{$A$};
-\draw[->] (1.38,1.63) arc[start angle=145,end angle=35,x radius=.4,y radius=.22];
-\node[above] at (1.75,1.81){$\omega$};
-\draw[->] (-.393,-.275) arc[start angle=215,end angle=360,radius=.48];
-\node at (.05,-.64){$\theta$};
+\begin{tikzpicture}[scale=.9,>=stealth,font=\small,x={(-.8cm,-.45cm)},y={(1cm,0cm)},z={(0cm,1cm)}]
+\def\L{2.3}\def\rr{.9}\def\az{75}\def\spin{38}
+\coordinate(O)at(0,0,0);\coordinate(P)at({\L*cos(\az)},{\L*sin(\az)},0);\coordinate(C)at({\L*cos(\az)},{\L*sin(\az)},\rr);
+\draw[dashed,domain=0:360,samples=101]plot({\L*cos(\x)},{\L*sin(\x)},0);
+\draw[->](O)--(3.05,0,0)node[below left]{$\vec{\bar e}_x$};\draw[->](O)--(0,3.4,0)node[right]{$\vec{\bar e}_y$};\draw[->](O)--(0,0,2.7)node[above]{$\vec{\bar e}_z$};\node[below left]at(O){$O$};
+\draw[dashed](O)--(P);
+\draw[fill=gray!15,thick,domain=0:360,samples=81]plot({\L*cos(\az)-\rr*sin(\x)*sin(\az)},{\L*sin(\az)+\rr*sin(\x)*cos(\az)},{\rr+\rr*cos(\x)})--cycle;
+\draw[dashed](C)--(P);\fill(C)circle(1.4pt)node[left]{$C$};\node[below]at({.27*\L*cos(\az)},{.27*\L*sin(\az)},-.15){$L$};
+\coordinate(A)at({\L*cos(\az)-\rr*sin(\spin)*sin(\az)},{\L*sin(\az)+\rr*sin(\spin)*cos(\az)},{\rr+\rr*cos(\spin)});
+\fill(A)circle(1.6pt)node[right=3pt]{$A$};\draw[dashed](C)--(A);
+\draw[->](C)--({\L*cos(\az)-1.65*sin(\spin)*sin(\az)},{\L*sin(\az)+1.65*sin(\spin)*cos(\az)},{\rr+1.65*cos(\spin)})node[above right]{$\vec e_1$};
+\draw[->](C)--({\L*cos(\az)+1.25*cos(\spin)*sin(\az)},{\L*sin(\az)-1.25*cos(\spin)*cos(\az)},{\rr+1.25*sin(\spin)})node[above left]{$\vec e_2$};
+\draw[->](C)--({(\L+1.35)*cos(\az)},{(\L+1.35)*sin(\az)},\rr)node[right]{$\vec e_3$};
+\draw[dashed](C)--({\L*cos(\az)},{\L*sin(\az)},2.2);
+\draw[domain=0:\spin,samples=20]plot({\L*cos(\az)-.48*sin(\x)*sin(\az)},{\L*sin(\az)+.48*sin(\x)*cos(\az)},{\rr+.48*cos(\x)});\node at({\L*cos(\az)-.2},{\L*sin(\az)+.3},1.6){$\varphi$};
+\draw[domain=0:\az,samples=26]plot({.7*cos(\x)},{.7*sin(\x)},0);\node at(.75,.35,-.15){$\theta$};
+\draw[->,domain=-40:45,samples=30]plot({\L*cos(\az)-1.25*sin(\x)*sin(\az)},{\L*sin(\az)+1.25*sin(\x)*cos(\az)},{\rr+1.25*cos(\x)});\node at({\L*cos(\az)-.15},{\L*sin(\az)+.1},2.35){$\omega$};
 \end{tikzpicture}

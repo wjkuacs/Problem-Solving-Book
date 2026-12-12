@@ -20,6 +20,7 @@
 | --- | --- | --- | --- |
 | 赵凯华、罗蔚茵《新概念物理教程·力学》（第二版） | 第 1—8 章（例题 81＋思考题 156＋习题 240）及附录 A/B/C（习题 13），共 490 题（每页两题，156 个 TikZ 题图文件） | [进入](赵凯华力学做题本/README.md) | [main.pdf](赵凯华力学做题本/main.pdf) |
 | 高显《经典力学》 | 第 1—17 章（例题 121＋习题 208），共 329 题（一页一题，60 个 TikZ 题图文件） | [进入](高显经典力学做题本/README.md) | [main.pdf](高显经典力学做题本/main.pdf) |
+| 周衍柏《理论力学教程》（第 5 版） | 第 1—5 章（正文例题 35＋补充例题 18＋思考题 72＋习题 159），共 284 题（一页一题，32 个 TikZ 题图文件，已补全引用题干与公式） | [进入](周衍柏理论力学教程做题本/README.md) | [main.pdf](周衍柏理论力学教程做题本/main.pdf) |
 | 舒幼生《力学》（校订版） | 第一至八章及数学附录（例题＋章末习题），共 542 题（一页一题，247 个 TikZ 题图文件） | [进入](舒幼生力学_做题本/README.md) | [main.pdf](舒幼生力学_做题本/main.pdf) |
 | 舒幼生《力学》（历史版） | 保留旧版 | [进入](舒幼生力学做题本/README.md) | [main.pdf](舒幼生力学做题本/main.pdf) |
 | 漆安慎、杜婵英《力学》（第三版） | 第 1—12 章及数学准备（例题＋章末习题＋思考题），共 507 题（一页一题，182 个 TikZ 题图文件） | [进入](漆安慎力学_做题本/README.md) | [main.pdf](漆安慎力学_做题本/main.pdf) |
@@ -64,7 +65,7 @@
 | Griffiths《量子力学概论》 | 第 1–12 章及附录，550 题（例题＋习题），40 幅 TikZ 题图 | [进入](格里菲斯量子力学概论做题本/README.md) | [main.pdf](格里菲斯量子力学概论做题本/main.pdf) |
 | 张永德等《物理学大题典·量子力学》 | 第一至十一章，共 695 题（一页一题，含 71 幅 TikZ 题图） | [进入](物理学大题典_量子力学_做题本/README.md) | [main.pdf](物理学大题典_量子力学_做题本/main.pdf) |
 | 杨保忠等《物理学大题典·原子、亚原子与相对论物理学》 | 第一至二十一章，共 780 题（一页一题，含 82 幅 TikZ 题图） | [进入](物理学大题典_原子亚原子_相对论物理篇_做题本/README.md) | [main.pdf](物理学大题典_原子亚原子_相对论物理篇_做题本/main.pdf) |
-| Srednicki《Quantum Field Theory》 | 全书 97 章，255 题；英文原文，附 203 条被引用公式；12 幅原图以 2 个 TikZ 图版重绘 | [进入](Srednicki_%20Quantum%20field%20theory_做题本/README.md) | [main.pdf](Srednicki_%20Quantum%20field%20theory_做题本/main.pdf) |
+| Srednicki《Quantum Field Theory》 | 全书 97 章，255 题（一页一题）；英文原文，附 203 条被引用公式；12 幅原图以 2 个 TikZ 图版重绘 | [进入](Srednicki_%20Quantum%20field%20theory_做题本/README.md) | [main.pdf](Srednicki_%20Quantum%20field%20theory_做题本/main.pdf) |
 | Lancaster & Blundell《Quantum Field Theory for the Gifted Amateur》 | 第 1–50 章全部 Exercises，共 213 题（一页一题，附 65 条被引用公式，含 5 组 TikZ 题图） | [进入](Quantum%20Field%20Theory%20for%20the%20Gifted%20Amateur做题本/README.md) | [main.pdf](Quantum%20Field%20Theory%20for%20the%20Gifted%20Amateur做题本/main.pdf) |
 
 ### 综合题集

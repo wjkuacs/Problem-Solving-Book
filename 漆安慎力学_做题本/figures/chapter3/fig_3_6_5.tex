@@ -1,0 +1,11 @@
+% The lifted mass initially leaves the inextensible rope slack; no elastic spring.
+\begin{tikzpicture}[>=Stealth,font=\small,line cap=round,line join=round]
+\draw[thick](-1.9,0)--(.8,0)--(.8,-2.15);
+\draw[fill=gray!10](-1.5,0)rectangle(-.5,.7);\node at(-1,.35){$m_1$};
+\draw(.9,.1)circle(.22);\draw(-.5,.32)--(.9,.32);
+\draw (1.12,.1)..controls(1.55,-.05)and(.84,-.25)..(1.12,-.48)..controls(1.4,-.6)and(.94,-.75)..(1.12,-.9);
+\draw[fill=gray!10](.9,-.9)rectangle(1.34,-1.25);\node[right]at(1.34,-1.07){$m_2$};
+\draw[dashed](1.12,.1)--(1.12,-1.65);\draw[dashed](.9,-1.65)rectangle(1.34,-2);
+\draw[densely dotted](1.34,-.9)--(2.2,-.9) (1.34,-1.65)--(2.2,-1.65);
+\draw[<->](2.1,-.9)--(2.1,-1.65)node[midway,right]{$h$};
+\end{tikzpicture}

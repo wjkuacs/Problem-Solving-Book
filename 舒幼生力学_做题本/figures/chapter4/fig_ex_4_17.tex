@@ -1,0 +1,13 @@
+\begin{tikzpicture}[>=Latex,line cap=round,line join=round,scale=1,font=\small]
+\coordinate (N) at (0,-.6);\coordinate (P) at (-.7,1.1);
+\draw[thick] (-4,.1) .. controls (-2.5,.1) and (-1.6,.72) .. (P)
+ .. controls (-.05,1.37) and (.5,1.79) .. (1.0,2.3);
+\fill (-4,.1) circle(1.8pt) node[above] {$m,2e$};
+\draw[->] (-3.7,.1)--(-2.6,.1) node[below] {$v_0$};
+\draw[dashed] (-4,.1)--(-2.1,.1);
+\draw[dashed] (-4,-.6)--(N)--(P);
+\fill (N) circle(2pt) node[right] {$Ze$};
+\draw[<->] (-3.75,-.6)--(-3.75,.1) node[midway,right,fill=white,inner sep=1pt] {$b$};
+\node[right] at (-.28,.28) {$d$};
+\draw[->] (P)--++(.98,.4) node[right] {$v_d$};
+\end{tikzpicture}

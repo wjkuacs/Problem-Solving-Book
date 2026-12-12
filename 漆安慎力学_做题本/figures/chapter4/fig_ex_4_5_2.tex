@@ -1,0 +1,8 @@
+% Pure TikZ schematic; source geometry reviewed.
+\begin{tikzpicture}[>=Latex,font=\small,line cap=round,line join=round]
+
+\foreach \y in {-.7,.7}{\foreach \x in {0,.65,1.3,1.95,2.6,3.25,3.9,4.55,5.2}{\draw[fill=gray!15] (\x,\y) circle(.12);}}
+\draw[dashed] (-.4,-.48)--(5.5,-.48) (-.4,.48)--(5.5,.48) (-.5,0)--(5.5,0);
+\draw[thick,->] (-.45,0)--(.65,.35) node[above]{$\bm v$};\draw[thick,smooth] plot[domain=0:5.2,samples=80] (\x,{.4*sin(100*\x)});\node[below] at (.55,0){$\psi$};
+
+\end{tikzpicture}

@@ -1,0 +1,11 @@
+\begin{tikzpicture}[scale=1.05]
+\coordinate(O) at(0,0);\coordinate(B) at(0,2.1);\coordinate(A) at(3.6,0);\coordinate(M) at($(A)!{2.1/4.16893}!(B)$);
+\draw[axis] (-.45,0)--(4.3,0) node[right]{$x$};\draw[axis] (0,-.25)--(0,2.7) node[above]{$y$};
+\draw[wall](-.2,-.15) rectangle(3.9,-.05);\draw[double,double distance=1.4pt] (A)--($(B)!-.1!(A)$);
+\draw[fill=white,rotate around={-30.256:(B)}] ($(B)+(-.22,-.09)$) rectangle ($(B)+(.22,.09)$);
+\draw[dashed] (M)--(M|-O) node[below]{$N$};\draw[dashed] (M)--(M-|O) node[left]{$C$};
+\fill(M) circle(1.2pt) node[above right]{$M$};\node[below left]at(O){$O$};\node[above left]at(B){$B$};\node[below]at(A){$A$};
+\draw[<->](-.5,0)--node[left]{$d$}(-.5,2.1);\path (A)--node[below right]{$d$}(M);
+\draw ($(A)+(-.7,0)$) arc(180:149.74:.7) node[midway,left]{$\varphi$};
+\draw[->] (3.7,-.4)--(4.25,-.4) node[midway,below]{$c$};
+\end{tikzpicture}

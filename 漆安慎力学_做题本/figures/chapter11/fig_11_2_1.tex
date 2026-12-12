@@ -1,0 +1,14 @@
+% Schematic geometry redrawn from the referenced source figure.
+\begin{tikzpicture}[>=stealth,scale=.8,every node/.style={font=\small},line cap=round,line join=round]
+\draw[line width=5pt,line cap=round,line join=round] (-2.6,-.9)--(-2.2,-.9)--(-2.2,-1.35) arc(180:360:.22)--(-1.76,1.3) arc(180:0:.33)--(-1.1,-.6) arc(180:360:.33)--(-.44,1.3) arc(180:0:.33)--(.22,-.6) arc(180:360:.33)--(.88,1.7);\draw[white,line width=3.6pt,line cap=round,line join=round] (-2.6,-.9)--(-2.2,-.9)--(-2.2,-1.35) arc(180:360:.22)--(-1.76,1.3) arc(180:0:.33)--(-1.1,-.6) arc(180:360:.33)--(-.44,1.3) arc(180:0:.33)--(.22,-.6) arc(180:360:.33)--(.88,1.7);
+
+\draw[thick](-3,-.9)circle(.45);\node at(-3,-.9){$A$};
+\draw[line width=3.4pt](-1.1,-.12)--(-1.1,-.6) arc(180:360:.33)--(-.44,.78);
+\draw[line width=3.4pt](.22,.1)--(.22,-.6) arc(180:360:.33)--(.88,1.02);
+\foreach \y in {-.9,-.12,.1,.78,1.02}\draw[dashed](-1.45,\y)--(3.65,\y);
+\draw[<->](1.5,-.9)--(1.5,-.12)node[midway,right,font=\scriptsize]{$\Delta h_4$};
+\draw[<->](2.2,-.12)--(2.2,.78)node[midway,right,font=\scriptsize]{$\Delta h_3$};
+\draw[<->](2.9,.1)--(2.9,.78)node[midway,right,font=\scriptsize]{$\Delta h_2$};
+\draw[<->](3.6,.1)--(3.6,1.02)node[midway,right,font=\scriptsize]{$\Delta h_1$};
+
+\end{tikzpicture}
