@@ -1,0 +1,73 @@
+\chapter{相变：重正化群方法}
+\section{课后习题}
+\begin{problem}{14-1}
+证明一维伊辛模型取标度因子 $l=2$ 的消约变换可以用传递矩阵写成 $P\{K'\}=P^2\{K\}$。对于
+\[P\{K\}=e^{K_0}\begin{pmatrix}e^{K_1+K_2}&e^{-K_1}\\e^{-K_1}&e^{K_1-K_2}\end{pmatrix},\]
+证明得到的变换方程为
+\[e^{K'_0}=2e^{2K_0}[\cosh(2K_1+K_2)\cosh(2K_1-K_2)\cosh^2K_2]^{1/4},\]
+\[e^{K'_1}=\left[\frac{\cosh(2K_1+K_2)\cosh(2K_1-K_2)}{\cosh^2K_2}\right]^{1/4},\quad
+ e^{K'_2}=e^{K_2}\left[\frac{\cosh(2K_1+K_2)}{\cosh(2K_1-K_2)}\right]^{1/2}.\]
+\end{problem}
+\begin{problem}{14-2}
+验证 $f(K_1,0)=-\ln(2\cosh K_1)$ 满足一维无外场伊辛模型泛函方程
+\[f(K_1,0)=-\tfrac12\ln(2\sqrt{\cosh2K_1})+\tfrac12f(\tfrac12\ln\cosh2K_1,0).\]
+证明（或验证）有外场时更一般的表达式
+\[f(K_1,K_2)=-\ln\left[e^{K_1}\cosh K_2+\sqrt{e^{-2K_1}+e^{2K_1}\sinh^2K_2}\right]\]
+满足 $f(K_1,K_2)=-K'_0/2+f(K'_1,K'_2)/2$，其中变换由习题 14-1 给出并取 $K_0=0$。
+\end{problem}
+\begin{problem}{14-3}
+验证 $f(K_1,\Lambda)=\tfrac12\ln[(\Lambda+\sqrt{\Lambda^2-K_1^2})/(2\pi)]$ 满足一维无外场球状模型的泛函方程
+\[f(K_1,\Lambda)=-\frac14\ln\frac\pi\Lambda+\frac12f\left(\frac{K_1^2}{2\Lambda},\Lambda-\frac{K_1^2}{2\Lambda}\right).\]
+有外场时，证明（或验证）
+\[f(K_1,K_2,\Lambda)=\frac12\ln\frac{\Lambda+\sqrt{\Lambda^2-K_1^2}}{2\pi}-\frac{K_2^2}{4(\Lambda-K_1)},\quad
+\frac1{2\sqrt{\Lambda^2-K_1^2}}+\frac{K_2^2}{4(\Lambda-K_1)^2}=1,\]
+满足对应的重正化递归关系；变换量为 $K'_1=K_1^2/(2\Lambda)$、$K'_2=K_2[1+K_1/\Lambda]$、$\Lambda'=\Lambda-K_1^2/(2\Lambda)$、$K'_0=\tfrac12\ln(\pi/\Lambda)+K_2^2/(4\Lambda)$。
+\end{problem}
+\begin{problem}{14-4}
+对一维无外场球状模型，消约后令自旋重新标度 $\sigma'_j=(2\Lambda/K_1)^{1/2}s_j$。证明
+\[Q_N(K_1,\Lambda)=\left(\frac{2\pi}{K_1}\right)^{N'/2}Q_{N'}(K_1,\Lambda''),\quad N'=N/2,\quad\Lambda''=2\Lambda^2/K_1-K_1,\]
+由此得到 $f(K_1,\Lambda)=-\tfrac14\ln(2\pi/K_1)+\tfrac12f(K_1,\Lambda'')$。检验习题 14-3 的无场自由能满足该关系。
+\end{problem}
+\begin{problem}{14-5}
+Migdal--Kadanoff 变换在四方晶格上分两步进行：先移除一半键并把剩余键的耦合从 $J$ 改为 $2J$，然后对图中叉号格点作一维消约，得到耦合 $J'$ 的新晶格。
+\begin{center}\input{figures/chapter14/fig_14_8.tex}\end{center}
+(a) 证明自旋 $1/2$ 伊辛模型的递归关系为 $x'=2x^2/(1+x^4)$，其中 $x=e^{-2K}$、$x'=e^{-2K'}$。除平庸不动点 $0,1$ 外，证明
+\[x^*=\frac13\left[-1+2\sqrt2\sinh\left(\frac13\sinh^{-1}\frac{17}{2\sqrt2}\right)\right]\simeq0.5437.\]
+与严格值 $\sqrt2-1\simeq0.4142$ 比较。
+
+(b) 在该点线性化，证明本征值 $\lambda=2(1-x^*)/x^*\simeq1.6785$，由此 $\nu=\ln2/\ln\lambda\simeq1.338$，与严格值 $\nu=1$ 比较。
+\end{problem}
+\begin{problem}{14-6}
+考虑线性重正化群变换矩阵 $\mathcal A=\begin{pmatrix}a_{11}&a_{12}\\a_{21}&a_{22}\end{pmatrix}$，$\det\mathcal A\ne0$。设广义坐标 $u_1,u_2$ 是系统参量 $k_1,k_2$ 的线性组合，本征值为 $\lambda_1,\lambda_2$。
+
+(a) 证明平面上 $u_1=0$、$u_2=0$ 的斜率分别为
+\[m_1=\frac{a_{21}}{\lambda_2-a_{22}}=\frac{\lambda_2-a_{11}}{a_{12}},\qquad m_2=\frac{a_{21}}{\lambda_1-a_{22}}=\frac{\lambda_1-a_{11}}{a_{12}}.\]
+验证 $m_1m_2=-a_{21}/a_{12}$，从而在适用条件下，当且仅当 $a_{12}=a_{21}$ 时两直线垂直。
+
+(b) 检验 $a_{12}=0,a_{21}\ne0$ 时 $m_1=\infty$、$m_2=a_{21}/(a_{11}-a_{22})$；$a_{21}=0,a_{12}\ne0$ 时 $m_1=(a_{22}-a_{11})/a_{12}$、$m_2=0$。
+
+(c) 考查 $a_{11},a_{22}$ 之一为零的情形。图 14.7 属于 $a_{21}=0$ 的情况，图 14.6 属于 $a_{22}=0$ 的情况。
+\begin{center}\begin{tabular}{cc}\input{figures/chapter14/fig_14_6.tex} & \input{figures/chapter14/fig_14_7.tex} \\ \small 图 14.6 & \small 图 14.7\end{tabular}\end{center}
+\end{problem}
+\begin{problem}{14-7}
+验证 $n\to\infty$ 时，$d=4-\varepsilon$ 的一阶 $\varepsilon$ 展开
+\[\begin{aligned}
+\nu&\simeq\tfrac12+\frac{n+2}{4(n+8)}\varepsilon,\quad
+\alpha\simeq\frac{4-n}{2(n+8)}\varepsilon,\quad\beta\simeq\tfrac12-\frac3{2(n+8)}\varepsilon,\\
+\gamma&\simeq1+\frac{n+2}{2(n+8)}\varepsilon,\quad\delta\simeq3+\varepsilon,\quad\eta\simeq0.
+\end{aligned}\]
+与球状模型在 $d\lesssim4$ 时的临界指数一致。
+\end{problem}
+\begin{problem}{14-8}
+利用原书的 $1/n$ 展开式（$2<d<4$）
+\[\eta=\frac{4(4-d)S_d}{d}\frac1n+O(n^{-2}),\quad
+\gamma=\frac2{d-2}\left[1-\frac{6S_d}{n}+O(n^{-2})\right],\]
+\[\alpha=-\frac{4-d}{d-2}\left[1-\frac{8(d-1)S_d}{(4-d)n}+O(n^{-2})\right],\quad
+S_d=\frac{\sin[\pi(d-2)/2]\Gamma(d-1)}{2\pi\Gamma(d/2)^2},\]
+证明 $d=4-\varepsilon$、$\varepsilon\ll1$ 时
+\[\eta\simeq\frac{\varepsilon^2}{2n},\qquad\gamma\simeq1+\frac12\left(1-\frac6n\right)\varepsilon,\qquad\alpha\simeq-\frac12\left(1-\frac{12}n\right)\varepsilon.\]
+验证结果与习题 14-7 的公式在 $n\gg1$ 时一致。
+\end{problem}
+\begin{problem}{14-9}
+利用临界指数间的标度关系，由习题 14-8 的 $1/n$ 展开中的 $\eta,\gamma,\alpha$ 推导其余指数 $\beta,\delta,\nu$ 的类似表达式。针对这些指数重复习题 14-8 在 $n\gg1$、$\varepsilon=4-d\ll1$ 时的比较。
+\end{problem}

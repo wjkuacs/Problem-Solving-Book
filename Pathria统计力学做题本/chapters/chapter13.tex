@@ -1,0 +1,230 @@
+\chapter{相变：各种模型的严格（或近严格）结果}
+\section{课后习题}
+\begin{problem}{13-1}
+证明在伊辛链中，向上、向下自旋数及三类最近邻对数的期望值为
+\[\bar N_\pm=N\frac{P(\beta,B)\pm\sinh(\beta\mu B)}{2P(\beta,B)},\]
+\[\begin{aligned}
+\bar N_{++}&=\frac N{2D(\beta,B)}e^{\beta\mu B}[P(\beta,B)+\sinh(\beta\mu B)],\\
+\bar N_{--}&=\frac N{2D(\beta,B)}e^{-\beta\mu B}[P(\beta,B)-\sinh(\beta\mu B)].
+\end{aligned}\]
+\[\begin{aligned}
+\bar N_{+-}&=\frac N{D(\beta,B)}e^{-4\beta J},\qquad P(\beta,B)=\sqrt{e^{-4\beta J}+\sinh^2(\beta\mu B)},\\
+D(\beta,B)&=P(\beta,B)[P(\beta,B)+\cosh(\beta\mu B)].
+\end{aligned}\]
+检验各对数之和为 $N$，并检验任意 $B$ 下满足准化学近似 $N_{+-}^2/(N_{++}N_{--})=4e^{-4\beta J}$。
+\end{problem}
+\begin{problem}{13-2}
+(a) 证明伊辛晶格的配分函数可写为
+\[\begin{aligned}
+Q_N(B,T)&=\sum_{N_+,N_{+-}}'g_N(N_+,N_{+-})e^{-\beta H_N(N_+,N_{+-})},\\
+H_N&=-J\left(\tfrac12qN-2N_{+-}\right)-\mu B(2N_+-N).
+\end{aligned}\]
+(b) 确定伊辛链（$q=2$）的组合因子并证明
+\[\begin{aligned}
+\ln g_N\simeq{}&N_+\ln N_++(N-N_+)\ln(N-N_+)\\
+&-\left(N_+-\tfrac12N_{+-}\right)\ln\left(N_+-\tfrac12N_{+-}\right)\\
+&-\left(N-N_+-\tfrac12N_{+-}\right)\ln\left(N-N_+-\tfrac12N_{+-}\right)-N_{+-}\ln\left(\tfrac12N_{+-}\right).
+\end{aligned}\]
+假设 $\ln Q_N$ 近似为求和中最大项的对数，求亥姆霍兹自由能，并重新导出习题 13-1 与伊辛链的结果。
+\end{problem}
+\begin{problem}{13-3}
+用近似式
+\[g_N(N_1,N_{12})\simeq\frac{(qN/2)!}{N_{11}!N_{22}![(N_{12}/2)!]^2}\left(\frac{N_1!N_2!}{N!}\right)^{q-1}\]
+计算伊辛晶格的配分函数，证明结果与 Bethe 近似相同。注意对于 $q=2$，$\ln g_N$ 渐近严格；参见习题 13-2。
+\end{problem}
+\begin{problem}{13-4}
+伊辛链传递矩阵的本征值为
+\[\lambda_{1,2}=e^{\beta J}\left[\cosh(\beta\mu B)\pm\sqrt{\sinh^2(\beta\mu B)+e^{-4\beta J}}\right].\]
+利用关联长度 $\xi^{-1}=a^{-1}\ln(\lambda_1/\lambda_2)$ 确定外磁场下的 $\xi(B,T)$。计算由 $\xi(0,h)\sim h^{-\nu^c}$ 定义的临界指数 $\nu^c$，并验证 $\nu^c=\nu/\Delta$。
+\end{problem}
+\begin{problem}{13-5}
+一维伊辛系统处于涨落磁场 $B$ 中，满足
+\[Q_N(s,T)\sim\int_{-\infty}^{\infty}dB\sum_{\{\sigma_i\}}\exp\left[-\frac{\beta NB^2}{2s}+\sum_{i=1}^N(\beta\mu B\sigma_i+\beta J\sigma_i\sigma_{i+1})\right],\qquad\sigma_{N+1}=\sigma_1.\]
+当 $N\gg1$ 时典型的 $B$ 值很小，但这一涨落场会导致一维系统发生有序--无序相变。确定临界温度。
+\end{problem}
+\begin{problem}{13-6}
+考虑最近邻与次近邻相互作用
+\[H\{\sigma_i\}=-J_1\sum_i\sigma_i\sigma_{i+1}-J_2\sum_i\sigma_i\sigma_{i+2}.\]
+严格求解无外场伊辛链并考查其性质。提示：引入 $\tau_i=\sigma_i\sigma_{i+1}=\pm1$，得到 $H\{\tau_i\}=-J_1\sum_i\tau_i-J_2\sum_i\tau_i\tau_{i+1}$；注意周期边界产生的约束。
+\end{problem}
+\begin{problem}{13-7}
+双伊辛链中，每条链的最近邻耦合为 $J_1$，两链对应自旋间耦合为 $J_2$。无外场时
+\[H=-J_1\sum_i(\sigma_i\sigma_{i+1}+\sigma'_i\sigma'_{i+1})-J_2\sum_i\sigma_i\sigma'_i.\]
+证明配分函数满足
+\[\frac1{2N}\ln Q\simeq\frac12\ln\left\{2\cosh K_2\left[\cosh2K_1+\sqrt{1+\sinh^22K_1\tanh^2K_2}\right]\right\},\]
+其中 $K_i=\beta J_i$，并考查热力学性质。提示：将最后一项写为 $-\tfrac12J_2\sum_i(\sigma_i\sigma'_i+\sigma_{i+1}\sigma'_{i+1})$，再用传递矩阵法。
+\end{problem}
+\begin{problem}{13-8}
+无外场自旋为 1 的一维伊辛模型有哈密顿量
+\[H_N=-J\sum_i\sigma_i\sigma_{i+1},\qquad\sigma_i=-1,0,+1.\]
+写出传递矩阵 $P$，证明自由能为
+\[\frac{A(T)}N=-kT\ln\left\{\frac12\left[1+2\cosh(\beta J)+\sqrt{8+(2\cosh\beta J-1)^2}\right]\right\},\]
+并考查 $T\to0$ 和 $T\to\infty$ 时的极限行为。
+\end{problem}
+\begin{problem}{13-9}
+(a) 应用一维伊辛链理论，证明一维晶格气的压强和每粒子体积为
+\[\frac P{kT}=\ln\left[\frac12\left(y+1+\sqrt{(y-1)^2+4y\eta^2}\right)\right],\quad
+\frac1v=\frac12\left[1+\frac{y-1}{\sqrt{(y-1)^2+4y\eta^2}}\right],\]
+其中 $y=z e^{4\beta J}$、$\eta=e^{-2\beta J}$，$z$ 为逸度。考查高、低温极限。
+
+(b) 取 $J\to-\infty$ 得硬核晶格气，此时 $y\to0$、$\eta\to\infty$，而 $y\eta^2=z$ 保持有限。证明 $P/(kT)=\ln[(1-\rho)/(1-2\rho)]$，其中 $\rho=1/v$。
+\end{problem}
+\begin{problem}{13-10}
+一维系统在所有温度下关联函数具有 $g(r)=\exp(-ra/\xi)$ 的形式，$a$ 为晶格常数。利用涨落--磁化率关系，证明弱场磁化率为
+\[\chi_0=N\beta\mu^2\coth(a/2\xi).\]
+当 $T\to0$、$\xi\to\infty$ 时，验证 $\chi_0$ 正比于 $\xi$。对 $n$ 矢模型还得到
+\[\chi_0=N\beta\mu^2\frac{I_{(n-2)/2}(\beta J)+I_{n/2}(\beta J)}{I_{(n-2)/2}(\beta J)-I_{n/2}(\beta J)}.\]
+验证 $n=1$ 时化为一维伊辛链结果。
+\end{problem}
+\begin{problem}{13-11}
+证明无外场一维伊辛模型满足
+\[\overline{\sigma_k\sigma_l\sigma_m\sigma_n}=(\tanh\beta J)^{n-m+l-k},\qquad k\le l\le m\le n.\]
+\end{problem}
+\begin{problem}{13-12}
+记 $n(r)$ 为晶格上具有 $r$ 条键的闭合图形数目。对于满足周期性边界条件的四方晶格，证明
+\[n(4)=N,\qquad n(6)=2N,\qquad n(8)=\tfrac12N^2+\tfrac92N,\quad\ldots.\]
+代入配分函数的高温展开并取对数，得到
+\[\ln Q(N,T)=N\left[\ln(2\cosh^2K)+v^4+2v^6+\tfrac92v^8+\cdots\right],\qquad v=\tanh K.\]
+解释为什么含 $N^2$ 项及所有更高次幂的项均消失。
+\end{problem}
+\begin{problem}{13-13}
+根据昂萨格理论，无外场长方晶格（两个垂直方向的相互作用分别为 $J,J'$）的配分函数为
+\[\begin{aligned}
+\frac1N\ln Q(T)=\ln2+\frac1{2\pi^2}\int_0^\pi\!\int_0^\pi\ln\bigl\{&\cosh(2\gamma)\cosh(2\gamma')\\
+&-\sinh(2\gamma)\cos\omega-\sinh(2\gamma')\cos\omega'\bigr\}\,d\omega\,d\omega'.
+\end{aligned}\]
+其中 $\gamma=J/(kT)$、$\gamma'=J'/(kT)$。证明 $J'=0$ 时得到零场线形链结果，$J'=J$ 时得到四方晶格结果。找出长方晶格的临界点并研究附近的热力学行为。
+\end{problem}
+\begin{problem}{13-14}
+将完全椭圆积分写成
+\[K_1(\kappa)=\int_0^{\pi/2}\frac{1-\kappa\sin\phi}{\sqrt{1-\kappa^2\sin^2\phi}}\,d\phi+\int_0^{\pi/2}\frac{\kappa\sin\phi}{\sqrt{1-\kappa^2\sin^2\phi}}\,d\phi.\]
+证明当 $\kappa\to1^-$ 时第一项趋于 $\ln2$，第二项约为 $\ln[2/(1-\kappa^2)^{1/2}]$，由此得到 $K_1(\kappa)\simeq\ln(4/|\kappa'|)$，$\kappa'=\sqrt{1-\kappa^2}$。提示：第二项用 $x=\cos\phi$ 代换。
+\end{problem}
+\begin{problem}{13-15}
+证明四方晶格二维伊辛模型在临界点的熵为
+\[\frac{S_c}{Nk}=\frac{2G}{\pi}+\frac12\ln2-\sqrt2K_c\simeq0.3065,\]
+其中 Catalan 常数 $G\simeq0.915966$，$K_c=\tfrac12\ln(1+\sqrt2)$。与 Bragg--Williams 和 Bethe 近似结果比较。
+\end{problem}
+\begin{problem}{13-16}
+当 $T<T_c$ 时，四方晶格二维伊辛模型的自发磁化强度为
+\[m_0=\left[1-\sinh^{-4}(2K)\right]^{1/8},\qquad K=J/(kT).\]
+令 $t=(T-T_c)/T_c<0$ 且 $|t|\ll1$，将其展开为 $B|t|^\beta(1+b|t|+\cdots)$，并证明 $b=(1-9K_c/\sqrt2)/8$。
+\end{problem}
+\begin{problem}{13-17}
+将二维伊辛模型的理论应用于二维晶格气，证明在 $T=T_c$ 处 $kT_c/(P_cv_c)\simeq10.35$。
+\end{problem}
+\begin{problem}{13-18}
+证明一维球状模型中，与常数 $\lambda$ 相对应的自由能是
+\[\frac{\beta A_\lambda}N=\frac12\ln\left[\frac{\beta(\lambda+\sqrt{\lambda^2-J^2})}{2\pi}\right]-\frac{\beta\mu^2B^2}{4(\lambda-J)},\]
+其中 $\lambda$ 由约束方程确定：
+\[\frac1{2\beta\sqrt{\lambda^2-J^2}}+\frac{\mu^2B^2}{4(\lambda-J)^2}=1.\]
+当 $B=0$ 时，$\lambda=\sqrt{1+4\beta^2J^2}/(2\beta)$，由此与球形约束对应的自由能为
+\[\frac{\beta A}{N}=\frac12\ln\left[\frac{\sqrt{1+4\beta^2J^2}+1}{4\pi}\right]-\frac12\sqrt{1+4\beta^2J^2}.\]
+\end{problem}
+\begin{problem}{13-19}
+从一维 $n$ 矢模型配分函数出发，取 $J_1=nJ'$、$K=\beta J'$，证明
+\[\lim_{n,N\to\infty}\frac1{nN}\ln Q_N(nK)=\frac12\left[\sqrt{4K^2+1}-1-\ln\left(\frac{\sqrt{4K^2+1}+1}{2}\right)\right].\]
+说明除了常数项之外该结果与球状模型结果相同；差异源于此处要求 $K=0$ 时 $Q_N=1$。提示：利用 $\nu\gg1$ 时
+\[\begin{aligned}
+\Gamma(\nu)&\simeq(2\pi/\nu)^{1/2}(\nu/e)^\nu,\qquad I_\nu(\nu z)\simeq(2\pi\nu)^{-1/2}(z^2+1)^{-1/4}e^{\nu\eta},\\
+\eta&=\sqrt{z^2+1}-\ln\frac{\sqrt{z^2+1}+1}{z}.
+\end{aligned}\]
+\end{problem}
+\begin{problem}{13-20}
+证明球状模型在 $T<T_c$ 下的弱场磁化率渐近为
+\[\chi_0\simeq\frac{N\mu^2}{k_BT}\,N m_0^2(T),\]
+其中 $m_0(T)$ 为自发磁化强度。注意在热力学极限下，约化磁化率 $k_BT\chi_0/(N\mu^2)$ 对所有 $T<T_c$ 均为无穷大；与习题 13-26 比较。
+\end{problem}
+\begin{problem}{13-21}
+由于相变性质主要由大尺度涨落决定，球状模型关联函数中的量可近似为
+\[\lambda-\mu_{\vec k}=\lambda-J\sum_{j=1}^d\cos(k_ja)\simeq J\left(\phi+\frac{k^2a^2}{2}\right),\qquad\phi=\lambda/J-d.\]
+证明由此所得 $G(R)$ 与原球状模型的大距离关联函数一致，且关联长度相同。原书给出 $\xi=a/\sqrt{2\phi}$ 及
+\[G(R)\simeq\frac1{2(2\pi)^{d/2}K}\int_0^\infty e^{-\phi x-R^2/(2a^2x)}x^{-d/2}\,dx,\qquad K=\beta J.\]
+
+类似地，在理想玻色气体的关联函数中令
+\[e^{\alpha+\beta\varepsilon}-1\simeq\alpha+\beta\varepsilon=\alpha+\frac{\beta\hbar^2}{2m}k^2,\]
+证明所得 $G(R)$ 与其大距离结果及关联长度一致。原书给出 $\xi=\lambda/(2\sqrt{\pi\alpha})$ 及
+\[G(R)=\frac{N_0}{V}+\frac1{\lambda^d}\int_0^\infty e^{-j\alpha-\pi R^2/(\lambda^2j)}j^{-d/2}\,dj,\qquad \lambda=\frac h{\sqrt{2\pi mkT}}.\]
+\end{problem}
+\begin{problem}{13-22}
+考虑球状模型，自旋相互作用势随间距为 $(a/r)^{d+\sigma}$（$\sigma>0$）。当 $\sigma<2$ 时，关联函数中的 $\lambda-\mu_{\vec k}\simeq J[\phi+\tfrac12(ka)^\sigma]$；当 $\sigma>2$ 时为 $J[\phi+\tfrac12(ka)^2]$。假设 $\sigma<2$，证明系统对于所有 $d>\sigma$ 都有有限的相变温度，并证明：
+\[\begin{array}{c|cccccc}
+ &\alpha&\beta&\gamma&\delta&\nu&\eta\\\hline
+\sigma<d<2\sigma&\dfrac{d-2\sigma}{d-\sigma}&\dfrac12&\dfrac{\sigma}{d-\sigma}&\dfrac{d+\sigma}{d-\sigma}&\dfrac1{d-\sigma}&2-\sigma\\
+d>2\sigma&0&\dfrac12&1&3&\dfrac1\sigma&2-\sigma
+\end{array}\]
+\end{problem}
+\begin{problem}{13-23}
+对 $d$ 维理想玻色气体，$N=V\lambda^{-d}g_{d/2}(z)$、$P=NkTg_{(d+2)/2}(z)/[Vg_{d/2}(z)]$、$U=dPV/2$。补充推导：
+\[\frac1z\left(\frac{\partial z}{\partial T}\right)_v=-\frac d{2T}\frac{g_{d/2}}{g_{(d-2)/2}},\qquad\frac1z\left(\frac{\partial z}{\partial T}\right)_P=-\frac{d+2}{2T}\frac{g_{(d+2)/2}}{g_{d/2}},\]
+\[\frac{C_V}{Nk_B}=\frac{d(d+2)}4\frac{g_{(d+2)/2}}{g_{d/2}}-\frac{d^2}4\frac{g_{d/2}}{g_{(d-2)/2}},\]
+\[\frac{C_P}{Nk_B}=\frac{(d+2)^2}4\frac{g_{(d+2)/2}^2g_{(d-2)/2}}{g_{d/2}^3}-\frac{d(d+2)}4\frac{g_{(d+2)/2}}{g_{d/2}},\quad
+\frac{C_P}{C_V}=\frac{d+2}{d}\frac{g_{(d+2)/2}g_{(d-2)/2}}{g_{d/2}^2},\]
+\[\kappa_T=\frac1P\frac{g_{(d+2)/2}g_{(d-2)/2}}{g_{d/2}^2},\qquad\kappa_S=\frac d{(d+2)P}.\]
+各 $g_\nu=g_\nu(z)$；并补充推导 $(\partial C_V/\partial T)_V$，其结果见习题 13-24。
+\end{problem}
+\begin{problem}{13-24}
+证明当 $T>T_c$ 时，$d$ 维理想玻色气体满足（以下 $g_\nu=g_\nu(z)$）
+\[V\left(\frac{\partial^2P}{\partial T^2}\right)_v=\frac{Nk_B}{T}\left[\frac{d(d+2)}4\frac{g_{(d+2)/2}}{g_{d/2}}-\frac d2\frac{g_{d/2}}{g_{(d-2)/2}}-\frac{d^2}4\frac{g_{d/2}^2g_{(d-4)/2}}{g_{(d-2)/2}^3}\right],\]
+\[\left(\frac{\partial^2\mu}{\partial T^2}\right)_v=\frac{k_B}{T}\left[\frac{d(d-2)}4\frac{g_{d/2}}{g_{(d-2)/2}}-\frac{d^2}4\frac{g_{d/2}^2g_{(d-4)/2}}{g_{(d-2)/2}^3}\right],\]
+其中 $\mu=k_BT\ln z$。验证 $VT(\partial^2P/\partial T^2)_v-NT(\partial^2\mu/\partial T^2)_v=C_V$，并考查 $T$ 从上方趋近 $T_c$ 时的奇异行为。
+\end{problem}
+\begin{problem}{13-25}
+证明任何流体都满足
+\[C_P=VT\left(\frac{\partial P}{\partial T}\right)_S\left(\frac{\partial P}{\partial T}\right)_V\kappa_T,\quad
+C_V=VT\left(\frac{\partial P}{\partial T}\right)_S\left(\frac{\partial P}{\partial T}\right)_V\kappa_S.\]
+二相区中它们分别化为 $C_P=VT(dP/dT)^2\kappa_T$ 和 $C_V=VT(dP/dT)^2\kappa_S$。利用最后结果重新推导理想玻色气体 $T<T_c$ 时的比热
+\[\frac{C_V}{Nk_B}=\frac{d(d+2)}4\frac{\zeta((d+2)/2)}{\zeta(d/2)}\left(\frac T{T_c}\right)^{d/2}.\]
+\end{problem}
+\begin{problem}{13-26}
+证明任何流体满足 $\kappa_T=\rho^{-2}(\partial\rho/\partial\mu)_T$，其中 $\rho=N/V$。对于 $T<T_c$ 的理想玻色气体，
+\[\rho=\rho_0+\rho_e\simeq-\frac{k_BT}{V\mu}+\frac{\zeta(d/2)}{\lambda^d}.\]
+证明 $\kappa_T\simeq[V/(k_BT)](\rho_0/\rho)^2$，并与习题 13-20 比较。
+\end{problem}
+\begin{problem}{13-27}
+相对论性理想玻色气体由 $N_1$ 个粒子及 $N_2$ 个反粒子组成，它们的静质量均为 $m_0$，占有数分别为
+\[\frac1{e^{\beta(\varepsilon-\mu_1)}-1},\qquad\frac1{e^{\beta(\varepsilon-\mu_2)}-1},\qquad\varepsilon=c\sqrt{p^2+m_0^2c^2}.\]
+粒子与反粒子成对产生，守恒的是 $Q=N_1-N_2$ 而非两者分别守恒，故 $\mu_1=-\mu_2=\mu$。建立三维系统的热力学函数，考查 $T$ 趋近由 $Q/V$ 决定的临界温度时的玻色--爱因斯坦凝聚，并证明不论相对论效应多显著，它与非相对论性系统属于同一普适类。
+\end{problem}
+\begin{problem}{13-28}
+一维环上 $N$ 个直径为 $D$ 的硬球，其有限系统的对关联函数 $g(x)=\sum_{j=1}^{N-1}g_j(x)$，其中
+\[g_j(x)=\frac{L(N-1)!}{N(L-ND)^{N-1}}\frac{(x-jD)^{j-1}[L-x-(N-j)D]^{N-1-j}}{(j-1)!(N-1-j)!}\]
+定义于 $jD\le x\le L-(N-j)D$。推导热力学极限，并对 $nD=0.25,0.50,0.75,0.90$ 绘制 $g(x)$；数值计算结构因子 $S(k)$ 并作图，比较
+\[S(k)=\frac{(kD)^2}{(kD)^2+2(\beta PD)^2[1-\cos(kD)]+2(\beta PD)(kD)\sin(kD)}.\]
+\end{problem}
+\begin{problem}{13-29}
+一维硬球的对关联函数为 $g(x)=\sum_{j\ge1}g_j(x)$，其中 $x\ge jD$ 时
+\[g_j(x)=\frac{[\beta P(x-jD)]^{j-1}e^{-\beta P(x-jD)}}{(1-nD)(j-1)!},\qquad\beta P=\frac n{1-nD};\]
+其余区域 $g_j(x)=0$。利用这一结果解析求解结构因子，证明它等于习题 13-28 给出的式子；对 $nD=0.25,0.50,0.75,0.90$ 绘制 $g(x)$ 与 $S(k)$。
+\end{problem}
+\begin{problem}{13-30}
+使用一维最近邻系统的高桥等压系综方法，研究由质点及长度为 $a$ 的简谐振弦组成的系统。假设粒子可以互相穿透，使配分函数可用封闭形式计算。证明零压强下系统稳定；确定链上相距甚远的粒子的平均距离及其方差；确定结构因子，并对参量 $m\omega^2a^2/(kT)$ 的不同值绘图，其中 $m\omega^2$ 为弹性系数。证明比热与温度无关。
+\end{problem}
+\begin{problem}{13-31}
+二维伊辛模型的低温级数为
+\[\widetilde Q_{n,m}=2+2nm\,x^4+4nm\,x^6+[(nm)^2+9nm]x^8+[4(nm)^2+24nm]x^{10}+\cdots,\quad x=e^{-2K}.\]
+确认前几项系数。编写程序计算 $4\times4$ 周期晶格全部 $2^{16}$ 个状态的能量，证明系数为
+\[g_q=\{2,0,32,64,424,1728,6688,13568,20524,13568,6688,1728,424,64,32,0,2\}.\]
+修改代码，用它计算具有 $2^{36}$ 个状态的 $6\times6$ 晶格配分函数。
+\end{problem}
+\begin{problem}{13-32}
+计算零场下 $n$ 个自旋组成的周期链的一维伊辛模型严格配分函数，将其写成低温级数形式 $Q_n=e^{nK}\sum_qg_qx^{2q}$，$x=e^{-2K}$。证明 $x\to1$ 时配分函数趋于 $2^n$。计算微正则熵 $S(q)/k=\ln g_q$，并绘制 $n=16$ 时的图像。
+\end{problem}
+\begin{problem}{13-33}
+\small
+使用教材配套代码展开有限二维伊辛晶格的低温配分函数，确定 $8\times8$ 晶格的级数系数，绘制内能--温度和比热--温度曲线；对 $16\times16$、$32\times32$ 晶格重复计算。原书的级数公式如下（本题 $n$ 均为偶数）：
+\[\begin{gathered}
+\widetilde Q_{n,m}=\sum_{q=0}^{nm}g_qx^{2q}=Z_1+Z_2+Z_3+Z_4,\qquad x=e^{-2K},\\
+Z_1=\frac12\prod_{q=0}^{n/2-1}c_{2q+1}^2,\quad Z_2=\frac12\prod_{q=0}^{n/2-1}s_{2q+1}^2,\\
+Z_3=\frac12c_0c_n\prod_{q=1}^{n/2-1}c_{2q}^2,\quad Z_4=\frac12s_0s_n\prod_{q=1}^{n/2-1}s_{2q}^2,\\
+c_0=(1-x)^m+[x(1+x)]^m,\quad s_0=(1-x)^m-[x(1+x)]^m,\\
+c_n=(1+x)^m+[x(1-x)]^m,\quad s_n=(1+x)^m-[x(1-x)]^m,\\
+c_q^2=\frac1{2^{m-1}}\left[\sum_{j=0}^{\lfloor m/2\rfloor}\frac{m!(\alpha_q^2-\beta^2)^j\alpha_q^{m-2j}}{(2j)!(m-2j)!}+\beta^m\right],\\
+s_q^2=\frac1{2^{m-1}}\left[\sum_{j=0}^{\lfloor m/2\rfloor}\frac{m!(\alpha_q^2-\beta^2)^j\alpha_q^{m-2j}}{(2j)!(m-2j)!}-\beta^m\right],\\
+\beta=2x(1-x^2),\qquad\alpha_q=(1+x^2)^2-\beta\cos(\pi q/n).
+\end{gathered}\]
+\end{problem}
+\begin{problem}{13-34}
+使用教材配套数据和习题 13-33 所列公式计算有限二维伊辛晶格的低温级数，绘制 $64\times64$ 晶格的内能--温度曲线和比热--温度曲线，并与图 13.17 的有限尺寸比热曲线比较。
+\begin{center}\input{figures/chapter13/fig_13_17.tex}\end{center}
+\end{problem}

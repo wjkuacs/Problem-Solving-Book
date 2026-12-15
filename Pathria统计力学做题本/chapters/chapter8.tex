@@ -1,0 +1,169 @@
+\chapter{理想费米系统}
+\section{课后习题}
+\begin{problem}{8-1}
+如图 8.13 所示，用折线表示低温下的费米分布，该折线与实际曲线相切于 $\epsilon=\mu$ 处。试证这一近似表示能给出费米气体低温比热的“正确”结果，只是得到的数值因子要再乘上因子 $4/\pi^2$（因而较小）。试定性讨论这个数值偏差的原因。
+\begin{center}\input{figures/chapter8/fig_8_13.tex}
+
+\small 图 8.13 低温下费米分布的近似表示，这里 $x=\epsilon/kT$ 和 $\xi=\mu/kT$。\end{center}
+\end{problem}
+\begin{problem}{8-2}
+对于费米气体，我们可以定义气体的化学势为零（$z=1$）的温度 $T_0$。试用气体的费米温度 $T_F$ 来表示 $T_0$。［提示：使用方程（E.16）式。］
+
+所需的原书公式为 $\displaystyle f_\nu(1)=(1-2^{1-\nu})\zeta(\nu)$，其中 $f_\nu(z)=\sum_{l=1}^\infty(-1)^{l-1}z^l/l^\nu$（在收敛域外按积分形式延拓）。
+\end{problem}
+\begin{problem}{8-3}
+试证对于理想费米气体
+\[ \frac1z\left(\frac{\partial z}{\partial T}\right)_P=-\frac5{2T}\frac{f_{5/2}(z)}{f_{3/2}(z)}; \]
+将之与（8.1.9）式比较。由此证明
+\[ \gamma\equiv\frac{C_P}{C_V}=\frac{(\partial z/\partial T)_P}{(\partial z/\partial T)_V}
+=\frac53\frac{f_{5/2}(z)f_{1/2}(z)}{[f_{3/2}(z)]^2}. \]
+检验在低温下 $\gamma\simeq1+\frac{\pi^2}{3}(kT/\epsilon_F)^2$。
+
+原书式（8.1.9）：$\displaystyle z^{-1}(\partial z/\partial T)_V=-3f_{3/2}(z)/[2Tf_{1/2}(z)]$。
+\end{problem}
+\begin{problem}{8-4}
+(a) 试证理想费米气体的等温压缩率 $\kappa_T$ 和绝热压缩率 $\kappa_S$ 分别是
+\[ \kappa_T=\frac1{nkT}\frac{f_{1/2}(z)}{f_{3/2}(z)},\qquad\kappa_S=\frac3{5nkT}\frac{f_{3/2}(z)}{f_{5/2}(z)}, \]
+其中 $n=N/V$ 是气体的粒子密度。检验在低温下
+\[ \kappa_T\simeq\frac3{2n\epsilon_F}\left[1-\frac{\pi^2}{12}\left(\frac{kT}{\epsilon_F}\right)^2\right],\quad
+\kappa_S\simeq\frac3{2n\epsilon_F}\left[1-\frac{5\pi^2}{12}\left(\frac{kT}{\epsilon_F}\right)^2\right]. \]
+(b) 利用热力学关系式 $\displaystyle C_P-C_V=T(\partial P/\partial T)_V(\partial V/\partial T)_P=TV\kappa_T(\partial P/\partial T)_V^2$，证明
+\[ \frac{C_P-C_V}{C_V}=\frac49\frac{C_V}{Nk}\frac{f_{1/2}(z)}{f_{3/2}(z)}\simeq\frac{\pi^2}3\left(\frac{kT}{\epsilon_F}\right)^2\quad(kT\ll\epsilon_F). \]
+(c) 最后，利用热力学关系式 $\gamma=\kappa_T/\kappa_S$，验证习题 8.3 的结果。
+\end{problem}
+\begin{problem}{8-5}
+估算理想费米气体的 $(\partial^2P/\partial T^2)_V$、$(\partial^2\mu/\partial T^2)_V$ 和 $(\partial^2\mu/\partial T^2)_P$，并检验你的结果符合热力学关系式
+\[ C_V=VT\left(\frac{\partial^2P}{\partial T^2}\right)_V-NT\left(\frac{\partial^2\mu}{\partial T^2}\right)_V,\qquad
+C_P=-NT\left(\frac{\partial^2\mu}{\partial T^2}\right)_P. \]
+考查这些量的低温行为。
+\end{problem}
+\begin{problem}{8-6}
+试证理想费米气体中的声速 $w$ 由下式给出：
+\[ w^2=\frac{5kT}{3m}\frac{f_{5/2}(z)}{f_{3/2}(z)}=\frac59\langle u^2\rangle, \]
+其中 $\langle u^2\rangle$ 是气体中粒子的方均速率。估算 $z\to\infty$ 极限下的 $w$，并将它与费米速度 $u_F$ 比较。
+\end{problem}
+\begin{problem}{8-7}
+试证理想费米气体
+\[ \langle u\rangle\left\langle\frac1u\right\rangle=\frac4\pi\frac{f_1(z)f_2(z)}{[f_{3/2}(z)]^2}, \]
+$u$ 是一个粒子的速率。进一步证明低温下
+\[ \langle u\rangle\left\langle\frac1u\right\rangle\simeq\frac98\left[1+\frac{\pi^2}{12}\left(\frac{kT}{\epsilon_F}\right)^2\right], \]
+与习题 6.6 做比较。习题 6.6 要求证明 $\langle u\rangle\langle1/u\rangle\geqslant1$，并验证麦克斯韦分布对应 $4/\pi$。
+\end{problem}
+\begin{problem}{8-8}
+试求以下系统的费米能（以 $\mathrm{eV}$ 为单位）和费米温度（以 $\mathrm K$ 为单位）的估算值：
+
+(a) 在银、铅和铝中的传导电子；
+
+(b) 在重原子核例如 $^{200}_{80}\mathrm{Hg}$ 中的核子；
+
+(c) 在液氦 $^3\mathrm{He}$ 中的原子（原子体积：每个原子为 $63\,\text{\AA}^3$）。
+\end{problem}
+\begin{problem}{8-9}
+利用索末菲引理（E.17）的另一项，试证明在二级近似下简并性费米气体的化学势为：
+\[ \mu\simeq\epsilon_F\left[1-\frac{\pi^2}{12}\left(\frac{kT}{\epsilon_F}\right)^2-\frac{\pi^4}{80}\left(\frac{kT}{\epsilon_F}\right)^4\right], \]
+并且每个粒子的平均能量为
+\[ \frac UN\simeq\frac35\epsilon_F\left[1+\frac{5\pi^2}{12}\left(\frac{kT}{\epsilon_F}\right)^2-\frac{\pi^4}{16}\left(\frac{kT}{\epsilon_F}\right)^4\right]. \]
+由此，试决定对通常为 $T^1$ 项结果的电子气比热的 $T^3$ 项修正。在诸如铜之类的典型金属中，试将 $T^3$ 项的大小与由于晶格的德拜振动模式所产生的低温比热相比较。
+
+所需的索末菲展开为
+\[ \int_0^\infty\frac{\phi(\epsilon)\,\mathrm d\epsilon}{e^{(\epsilon-\mu)/kT}+1}
+=\int_0^\mu\phi(\epsilon)\,\mathrm d\epsilon+\frac{\pi^2}{6}(kT)^2\phi'(\mu)+\frac{7\pi^4}{360}(kT)^4\phi'''(\mu)+\cdots. \]
+\end{problem}
+\begin{problem}{8-10}
+考虑具有能谱 $\epsilon\propto p^s$ 的理想费米气体，容纳于 $n$ 维空间中“体积”为 $V$ 的盒子中，对于这种系统，试求证：
+\[ \text{(a)}\quad PV=\frac sn U;\qquad
+\text{(b)}\quad\frac{C_V}{Nk}=\frac ns\left(\frac ns+1\right)\frac{f_{n/s+1}(z)}{f_{n/s}(z)}-\left(\frac ns\right)^2\frac{f_{n/s}(z)}{f_{n/s-1}(z)}; \]
+\[ \text{(c)}\quad\frac{C_P-C_V}{Nk}=\left(\frac{sC_V}{nNk}\right)^2\frac{f_{n/s-1}(z)}{f_{n/s}(z)};\qquad
+\text{(d)}\quad PV^{1+s/n}=\mbox{\songti 常数}. \]
+(e) 只有当 $T\gg T_F$ 时，上述方程中的指数 $(1+s/n)$ 才与气体的 $C_P/C_V$ 相一致。另一方面当 $T\ll T_F$ 时，不管 $s$ 和 $n$ 的数值如何，比值 $C_P/C_V\simeq1+(\pi^2/3)(kT/\epsilon_F)^2$。
+\end{problem}
+
+\begin{problem}{8-11}
+试在高温极限（$T\gg T_F$）和低温极限（$T\ll T_F$）两种情形下，讨论上题中 (b) 和 (c) 的结果，并将所得结果与三维下的有关非相对论性气体和极端相对论性气体的两种结果进行比较。
+
+习题 8.10 所引用的结果为
+\[ \frac{C_V}{Nk}=\frac ns\left(\frac ns+1\right)\frac{f_{n/s+1}(z)}{f_{n/s}(z)}-\left(\frac ns\right)^2\frac{f_{n/s}(z)}{f_{n/s-1}(z)},\quad
+\frac{C_P-C_V}{Nk}=\left(\frac{sC_V}{nNk}\right)^2\frac{f_{n/s-1}(z)}{f_{n/s}(z)}. \]
+\end{problem}
+\begin{problem}{8-12}
+试证：在二维下，对于所有的 $N$ 和 $T$ 值，在非相对论性情形下，理想费米气体的比热 $C_V(N,T)$ 与理想玻色气体的相应比热是相同的。
+
+［提示：对于给定的 $N$ 和 $T$，证明两个系统的热能至多相差一个常数就够了。为此，首先证明两个系统的逸度 $z_F$ 和 $z_B$ 之间的关系为
+\[ (1+z_F)(1-z_B)=1,\qquad z_B=\frac{z_F}{1+z_F}. \]
+然后，证明函数 $f_2(z_F)$ 和 $g_2(z_B)$ 两者关系为
+\[ f_2(z_F)=\int_0^{z_F}\frac{\ln(1+z)}z\,\mathrm dz
+=g_2\left(\frac{z_F}{1+z_F}\right)+\tfrac12\ln^2(1+z_F). \]
+现在就可直截了当地证明 $E_F(N,T)=E_B(N,T)+\mathrm{const.}$，其中的常数为 $E_F(N,0)$。］
+\end{problem}
+\begin{problem}{8-13}
+证明一般情况下，理想费米气体的化学势、比热和熵的低温行为由下式给出：
+\[ \mu\simeq\epsilon_F\left[1-\frac{\pi^2}{6}\left(\frac{\partial\ln a(\epsilon)}{\partial\ln\epsilon}\right)_{\epsilon=\epsilon_F}\left(\frac{kT}{\epsilon_F}\right)^2\right],\qquad
+C_V\simeq S\simeq\frac{\pi^2}{3}k^2Ta(\epsilon_F), \]
+其中 $a(\epsilon)$ 是系统的（单粒子）态密度。试对限制在一个 $n$ 维空间中，具有能谱 $\epsilon\propto p^s$ 的气体检验这些结果，并讨论 $n=2$ 和 $3$ 而 $s=1$ 和 $2$ 的特殊情形。［提示：使用附录 E 中的（E.18）式。］
+
+所用的索末菲展开为 $\displaystyle\int_0^\infty\frac{\phi(\epsilon)\,\mathrm d\epsilon}{e^{(\epsilon-\mu)/kT}+1}=\int_0^\mu\phi(\epsilon)\,\mathrm d\epsilon+\frac{\pi^2}{6}(kT)^2\phi'(\mu)+\cdots$。
+\end{problem}
+\begin{problem}{8-14}
+试研究具有内禀磁矩 $\mu^*$ 和自旋 $J\hbar$（$J=\frac12,\frac32,\ldots$）的费米子的理想气体的泡利顺磁性，并推导出对于低温和高温情形下气体的磁化率的表达式。
+\end{problem}
+\begin{problem}{8-15}
+试证明：理想费米气体的顺磁磁化率表达式（8.2.20）能够写成如下形式：
+\[ \chi=\frac{n\mu^{*2}}{kT}\frac{f_{1/2}(z)}{f_{3/2}(z)}. \]
+利用这个结果验证（8.2.24）式和（8.2.27）式。
+
+原书式（8.2.20）为 $\displaystyle\chi=2n\mu^{*2}/[\partial\mu_0(xN)/\partial x]_{x=1/2}$；低温结果（8.2.24）为
+$\displaystyle\chi\simeq\chi_0[1-\frac{\pi^2}{12}(kT/\epsilon_F)^2]$，其中 $\chi_0=3n\mu^{*2}/(2\epsilon_F)$。高温结果（8.2.27）为 $\displaystyle\chi\simeq\chi_\infty[1-n\lambda^3/2^{5/2}]$，其中 $\chi_\infty=n\mu^{*2}/kT$。
+\end{problem}
+\begin{problem}{8-16}
+对于钠，$\gamma$（参见（8.3.6）式）的观测值为 $4.3\times10^{-4}\,\mathrm{cal\,mol^{-1}K^{-2}}$。试估算金属钠中传导电子的费米能量 $\epsilon_F$ 和数密度 $n$。把后者结果与原子数密度进行比较（对于钠，已知 $\rho=0.954\,\mathrm{g\,cm^{-3}}$ 和 $M=23$）。
+
+原书式（8.3.6）：低温比热 $C_V=\gamma T+\delta T^3$。
+\end{problem}
+\begin{problem}{8-17}
+试计算温度为 $3000\,\mathrm K$ 时钨（$\epsilon_F=9.0\,\mathrm{eV}$）中动能 $\epsilon=\frac12mu^2$ 大于 $W=13.5\,\mathrm{eV}$ 的传导电子所占的分数，并计算与电子运动的 $z$ 分量有关的动能，即 $\frac12mu_z^2$，大于 $13.5\,\mathrm{eV}$ 的电子的分数。
+\end{problem}
+
+\begin{problem}{8-18}
+试证明：相对论性电子气的基态能量 $E_0$ 由下式给出：
+\[ E_0=\frac{\pi Vm^4c^5}{3h^3}B(x),\qquad B(x)=8x^3\{(x^2+1)^{1/2}-1\}-A(x), \]
+$A(x)$ 和 $x$ 由（8.5.13）式和（8.5.14）式给出。请检验本题 $E_0$ 的结果和（8.5.12）式中的 $P_0$ 满足下述热力学关系：
+\[ E_0+P_0V=N\mu_0,\qquad P_0=-\left(\frac{\partial E_0}{\partial V}\right)_N. \]
+原书引用公式为
+\[ P_0=\frac{\pi m^4c^5}{3h^3}A(x),\quad A(x)=x\sqrt{x^2+1}(2x^2-3)+3\sinh^{-1}x,\quad x=\frac{p_F}{mc}=\left(\frac{3n}{8\pi}\right)^{1/3}\frac h{mc}. \]
+\end{problem}
+\begin{problem}{8-19}
+求证：在第 8.5 节中研究过的相对论性费米气体的低温比热为：
+\[ \frac{C_V}{Nk}=\pi^2\frac{\sqrt{x^2+1}}{x^2}\frac{kT}{mc^2},\qquad x=\frac{p_F}{mc}. \]
+试验证这个公式不仅对极端相对论情形，而且对非相对论情形都是正确的。
+\end{problem}
+\begin{problem}{8-20}
+试用函数 $\Phi(r)$ 的初始斜率来表示积分（8.6.19）式，并验证（8.6.20）式。
+
+原书式（8.6.19）中的两个积分为 $\int_0^\infty\{\varphi(r)\}^{5/2}r^2\,\mathrm dr$ 和 $\int_0^\infty\{\varphi(r)\}^{3/2}r\,\mathrm dr$；原书式（8.6.20）为
+\[ E_0=\frac{1.5886}{0.88534}\left(\frac{e^2}{2a_B}\right)Z^{7/3}\left(\frac17-1\right). \]
+原书的托马斯–费米函数满足 $\Phi''(x)=\Phi(x)^{3/2}/x^{1/2}$、$\Phi(0)=1$、$\Phi(\infty)=0$，初始斜率为 $\Phi'(0)\simeq-1.5886$；$\Phi(x)=\varphi(r)/(Ze/r)$，$x=Z^{1/3}r/(0.88534a_B)$。
+\end{problem}
+\begin{problem}{8-21}
+原子中电子云的总能量 $E$ 可以写成 $E=K+V_{ne}+V_{ee}$，这里 $K$ 为电子动能，$V_{ne}$ 为电子和核之间的相互作用能，$V_{ee}$ 为电子之间的相互作用能。求证：根据中性原子的托马斯–费米模型则有：
+\[ K=-E,\qquad V_{ne}=\frac73E,\qquad V_{ee}=-\frac13E. \]
+因此，$V=V_{ne}+V_{ee}=2E$。请注意，这些结果都是与位力定理相一致的（参看习题 3.20，取 $n=-1$ 时）。
+\end{problem}
+
+\begin{problem}{8-22}
+针对谐振势阱中的费米气体，推导（8.4.3）式到（8.4.5）式。数值求解（8.4.4）式和（8.4.5）式，以重新生成图 8.9 和图 8.10 所示的理论曲线。
+
+原书引用的公式为
+\[ \epsilon_F=\hbar\omega_0(6N)^{1/3},\qquad
+\frac U{U_0}=4\left(\frac{T}{T_F}\right)^4\int_0^\infty\frac{x^3\,\mathrm dx}{e^xe^{-\beta\mu}+1},\quad
+3\left(\frac{T}{T_F}\right)^3\int_0^\infty\frac{x^2\,\mathrm dx}{e^xe^{-\beta\mu}+1}=1, \]
+其中 $T_F=\epsilon_F/k$、$U_0=\tfrac34N\epsilon_F$，$\omega_0$ 是三个方向的陷阱频率的几何平均值。
+\begin{center}
+\begin{minipage}{.47\linewidth}\centering\input{figures/chapter8/fig_8_9.tex}
+
+\small 图 8.9 标度化内能\end{minipage}\hfill
+\begin{minipage}{.47\linewidth}\centering\input{figures/chapter8/fig_8_10.tex}
+
+\small 图 8.10 每粒子能量\end{minipage}
+\end{center}
+实线为依照上式计算的理论曲线，虚线为经典极限；图 8.10 的散点根据原图近似描绘。
+\end{problem}

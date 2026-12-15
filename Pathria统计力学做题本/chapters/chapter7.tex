@@ -1,0 +1,245 @@
+\chapter{理想玻色系统}
+\section{课后习题}
+\begin{problem}{7-1}
+通过考虑占有数 $\langle n_\epsilon\rangle$ 的数量级，试证明：如果我们将求和（7.1.2）中有限的一些（$\epsilon\ne0$）项与（7.1.6）式中的（$\epsilon=0$）部分合并，或是将这些项包括到对 $\epsilon$ 的积分中，两种做法不会造成 7.1 节最终结果的差异。
+
+原书式（7.1.2）和（7.1.6）分别为
+\[ N=\sum_\epsilon\frac1{z^{-1}e^{\beta\epsilon}-1},\qquad
+\frac NV=\frac{2\pi}{h^3}(2m)^{3/2}\int_0^\infty\frac{\epsilon^{1/2}\,\mathrm d\epsilon}{z^{-1}e^{\beta\epsilon}-1}+\frac1V\frac z{1-z}. \]
+\end{problem}
+\begin{problem}{7-2}
+试从（7.1.7）和（7.1.8）式推导出位力展开式（7.1.13），并验证所引用的位力系数的数值。
+
+原书相关公式为
+\[ \frac P{kT}=\lambda^{-3}g_{5/2}(z),\qquad\frac1v=\lambda^{-3}g_{3/2}(z),\qquad
+\frac{Pv}{kT}=\sum_{l=1}^\infty a_l\left(\frac{\lambda^3}{v}\right)^{l-1}, \]
+其中 $v=V/N$、$g_\nu(z)=\sum_{l=1}^\infty z^l/l^\nu$，且
+\[ a_1=1,\quad a_2=-\frac1{4\sqrt2},\quad a_3=-\left(\frac2{9\sqrt3}-\frac18\right),\quad
+ a_4=-\left(\frac3{32}+\frac5{32\sqrt2}-\frac1{2\sqrt6}\right). \]
+\end{problem}
+\begin{problem}{7-3}
+比较（7.1.24）式和（7.1.26）式，并利用附录 D 中（D.9）式的头两项，试证明：当 $T$ 从上方趋近 $T_c$ 时，理想玻色气体的参量 $\alpha=-\ln z$ 可采用如下形式：
+\[ \alpha\simeq\frac1\pi\left(\frac{3\zeta(3/2)}4\right)^2\left(\frac{T-T_c}{T_c}\right)^2. \]
+原书式（7.1.24）、（7.1.26）以及所需展开为
+\[ T_c=\frac{h^2}{2\pi mk}\left[\frac{N}{V\zeta(3/2)}\right]^{2/3},\quad
+ g_{3/2}(z)=\lambda^3/v,\quad g_{3/2}(e^{-\alpha})=\zeta(3/2)-2\sqrt{\pi\alpha}+O(\alpha). \]
+\end{problem}
+\begin{problem}{7-4}
+试证明：对于理想玻色气体
+\[ \frac1z\left(\frac{\partial z}{\partial T}\right)_P=-\frac5{2T}\frac{g_{5/2}(z)}{g_{3/2}(z)}; \]
+将这个结果与（7.1.36）式进行比较。然后证明
+\[ \gamma\equiv\frac{C_P}{C_V}=\frac{(\partial z/\partial T)_P}{(\partial z/\partial T)_V}
+=\frac53\frac{g_{5/2}(z)g_{1/2}(z)}{[g_{3/2}(z)]^2}, \]
+它与（7.1.48b）一致；并检验当 $T$ 从上方趋近 $T_c$ 时，$\gamma$ 和 $C_P$ 两者都如 $(T-T_c)^{-1}$ 那样发散。
+
+原书式（7.1.36）：$\displaystyle z^{-1}(\partial z/\partial T)_V=-3g_{3/2}(z)/[2Tg_{1/2}(z)]$。
+\end{problem}
+\begin{problem}{7-5}
+(a) 试证明：理想玻色气体的等温压缩率 $\kappa_T$ 和绝热压缩率 $\kappa_S$ 均为
+\[ \kappa_T=\frac1{nkT}\frac{g_{1/2}(z)}{g_{3/2}(z)},\qquad
+\kappa_S=\frac3{5nkT}\frac{g_{3/2}(z)}{g_{5/2}(z)}, \]
+其中 $n=N/V$ 是气体中的粒子密度。注意到当 $z\to0$ 时，$\kappa_T$ 和 $\kappa_S$ 趋近于它们各自的经典值，即 $1/P$ 和 $1/\gamma P$。当 $z\to1$ 时它们的行为如何？
+
+(b) 利用热力学关系
+\[ C_P-C_V=T\left(\frac{\partial P}{\partial T}\right)_V\left(\frac{\partial V}{\partial T}\right)_P
+=TV\kappa_T\left(\frac{\partial P}{\partial T}\right)_V^2,\qquad C_P/C_V=\kappa_T/\kappa_S, \]
+试导出（7.1.48a）式和（7.1.48b）式。
+
+引用的结果为 $\displaystyle\gamma=1+\frac49\frac{C_V}{Nk}\frac{g_{1/2}(z)}{g_{3/2}(z)}=\frac53\frac{g_{5/2}(z)g_{1/2}(z)}{[g_{3/2}(z)]^2}$。
+\end{problem}
+\begin{problem}{7-6}
+试证明：对于理想玻色气体，比热 $C_V$ 对温度的导数由下式给出：
+\[ \frac1{Nk}\left(\frac{\partial C_V}{\partial T}\right)_V=
+\begin{cases}
+\displaystyle\frac1T\left[\frac{45}{8}\frac{g_{5/2}(z)}{g_{3/2}(z)}-\frac94\frac{g_{3/2}(z)}{g_{1/2}(z)}-\frac{27}{8}\frac{[g_{3/2}(z)]^2g_{-1/2}(z)}{[g_{1/2}(z)]^3}\right],&T>T_c,\\[1em]
+\displaystyle\frac{45}{8}\frac v{T\lambda^3}\zeta\!\left(\frac52\right),&T<T_c.
+\end{cases} \]
+利用这个结果和（D.9）式，验证（7.1.38）式。
+
+所需的（D.9）展开头两项为 $g_{3/2}(e^{-\alpha})=\zeta(3/2)-2\sqrt{\pi\alpha}+O(\alpha)$；原书式（7.1.38）为
+\[ \left(\frac{\partial C_V}{\partial T}\right)_{T=T_c-0}-\left(\frac{\partial C_V}{\partial T}\right)_{T=T_c+0}
+=\frac{27Nk}{16\pi T_c}[\zeta(3/2)]^2=3.665\frac{Nk}{T_c}. \]
+\end{problem}
+\begin{problem}{7-7}
+试估算理想玻色气体的 $(\partial^2P/\partial T^2)_v$、$(\partial^2\mu/\partial T^2)_v$ 和 $(\partial^2\mu/\partial T^2)_P$ 这些量，并检验你的结果符合热力学关系
+\[ C_V=VT\left(\frac{\partial^2P}{\partial T^2}\right)_v-NT\left(\frac{\partial^2\mu}{\partial T^2}\right)_v,\qquad
+C_P=-NT\left(\frac{\partial^2\mu}{\partial T^2}\right)_P. \]
+考查当 $T$ 从上方和下方趋近 $T_c$ 时这些量的行为特性。
+\end{problem}
+\begin{problem}{7-8}
+在流体中声速为 $\displaystyle w=\sqrt{(\partial P/\partial\rho)_S}$，其中 $\rho$ 是流体的质量密度。对于理想玻色气体，试证明
+\[ w^2=\frac{5kT}{3m}\frac{g_{5/2}(z)}{g_{3/2}(z)}=\frac59\langle u^2\rangle, \]
+其中 $\langle u^2\rangle$ 是气体中粒子的方均根速率。
+\end{problem}
+\begin{problem}{7-9}
+试证明：理想玻色气体
+\[ \langle u\rangle\left\langle\frac1u\right\rangle=\frac4\pi\frac{g_1(z)g_2(z)}{[g_{3/2}(z)]^2}, \]
+$u$ 是一个粒子的速度，请考查并诠释极限情形 $z\to0$ 和 $z\to1$，并与习题 6.6 做比较。
+
+习题 6.6：对于分子速率的任何分布律，$\langle u\rangle\langle1/u\rangle\geqslant1$；对于麦克斯韦分布，这个量为 $4/\pi$。
+\end{problem}
+\begin{problem}{7-10}
+考虑加速度为 $g$ 的均匀重力场中的理想玻色气体，试证明该气体发生玻色–爱因斯坦凝聚现象的 $T_c$ 为
+\[ T_c\simeq T_c^0\left[1+\frac8{9\zeta(3/2)}\left(\frac{\pi mgL}{kT_c^0}\right)^{1/2}\right], \]
+其中 $L$ 是容器的高度，并且 $mgL\ll kT_c^0$。同时试证明这里的凝聚伴有气体比热 $C_V$ 的不连续性
+\[ (\Delta C_V)_{T=T_c}\simeq-\frac9{8\pi}\zeta\!\left(\frac32\right)Nk\left(\frac{\pi mgL}{kT_c^0}\right)^{1/2}. \]
+参见 Eisenschitz (1958)。
+\end{problem}
+\begin{problem}{7-11}
+考虑由具有内部自由度分子组成的理想玻色气体。假定除了基态 $\epsilon_0=0$，只需要考虑内部谱的第一激发态 $\epsilon_1$，试确定气体的凝聚温度（它是 $\epsilon_1$ 的函数）。证明对于 $(\epsilon_1/kT_c^0)\gg1$，有
+\[ \frac{T_c}{T_c^0}\simeq1-\frac{2}{3\zeta(3/2)}e^{-\epsilon_1/kT_c^0}, \]
+而对于 $(\epsilon_1/kT_c^0)\ll1$，有
+\[ \frac{T_c}{T_c^0}\simeq\left(\frac12\right)^{2/3}\left[1+\frac{2^{4/3}}{3\zeta(3/2)}\left(\frac{\pi\epsilon_1}{kT_c^0}\right)^{1/2}\right]. \]
+［提示：为了得到最后结果，需要用到附录 D 中（D.9）式的头两项。］对所需情形，其展开为 $g_{3/2}(e^{-\alpha})=\zeta(3/2)-2\sqrt{\pi\alpha}+O(\alpha)$。
+\end{problem}
+\begin{problem}{7-12}
+考虑巨正则系综中的理想玻色气体，研究其总粒子数 $N$ 和总能量 $E$ 的涨落。特别讨论当气体变得高度简并时的情况。
+\end{problem}
+\begin{problem}{7-13}
+考虑二维中被囚禁在面积 $A$ 内的理想玻色气体。用 $z$、$T$ 和 $A$ 写出处于激发态的粒子数 $N_e$ 和处于基态的粒子数 $N_0$，并证明只有当 $T\to0\,\mathrm K$ 时系统才会发生玻色–爱因斯坦凝聚。
+
+改进你的讨论，试证明：如果固定面积 $A$ 和总粒子数 $N$，并且我们要求 $N_e$ 和 $N_0$ 都是 $N$ 量级，那么当
+\[ T\sim\frac{h^2}{mkl^2}\frac1{\ln N} \]
+时，可以达到凝聚。式中 $l\,[\sim\sqrt{A/N}]$ 是系统中粒子间的平均距离。当然，保持 $l$ 固定，如果 $A$ 和 $N\to\infty$，则 $T$ 期望值趋向于零。
+\end{problem}
+\begin{problem}{7-14}
+试考虑 $n$ 维玻色气体，它的单粒子能量谱 $\epsilon\propto p^s$，这里 $s$ 为某个正数。试讨论这个系统中玻色–爱因斯坦凝聚现象的发端，特别是该现象对 $n$ 和 $s$ 的依存关系，并研究这个系统的热力学特性的本质。试证明，在很一般的情形下，
+\[ P=\frac sn\frac UV,\qquad C_V(T\to\infty)=\frac nsNk,\qquad C_P(T\to\infty)=\left(\frac ns+1\right)Nk. \]
+\end{problem}
+
+\begin{problem}{7-15}
+当时间 $t=0$ 时，势能为 $V(x)=\tfrac12m\omega_0^2x^2$ 的一维量子谐振子的基态波函数是
+\[ \psi(x,0)=\frac1{\pi^{1/4}\sqrt a}\exp\left(-\frac{x^2}{2a^2}\right),\qquad a=\sqrt{\frac\hbar{m\omega_0}}. \]
+当 $t=0$ 时，突然移除谐振子势。试利用 $t=0$ 时波函数的动量表示和含时薛定谔方程，以确定时间 $t>0$ 时的空间波函数和密度；请与（7.2.11）式进行比较。
+
+原书式（7.2.11）给出的凝聚态密度为
+\[ n_0(\vec r,t)=\frac{N_0}{\pi^{3/2}}\prod_{\alpha=1}^3\left[\frac{1}{a_\alpha\sqrt{1+\omega_\alpha^2t^2}}\exp\left(\frac{-r_\alpha^2}{a_\alpha^2(1+\omega_\alpha^2t^2)}\right)\right],\quad a_\alpha=\sqrt{\frac\hbar{m\omega_\alpha}}. \]
+\end{problem}
+\begin{problem}{7-16}
+当时间 $t=0$ 时，三维谐振子势 $V(\vec r)=\tfrac12m\omega_0^2|\vec r|^2$ 中一组经典粒子在温度 $T$ 下处于平衡态。当 $t=0$ 时，突然移除谐振子势。利用 $t=0$ 时的动量分布以确定当 $t>0$ 时的空间密度。试证明这等价于（7.2.15）式的高温极限。
+
+原书式（7.2.15）为
+\[ n_{\mbox{\songti 激发}}(\vec r,t)=\frac1{\lambda^3}\sum_{j=1}^{\infty}\frac{e^{\beta\mu j}}{j^{3/2}}\prod_{\alpha=1}^3\left[\frac1{\sqrt{1+\omega_\alpha^2t^2}}\exp\left(\frac{-\beta jm\omega_\alpha^2r_\alpha^2}{2(1+\omega_\alpha^2t^2)}\right)\right]. \]
+\end{problem}
+\begin{problem}{7-17}
+如 7.1 节中所证，$n\lambda^3$ 是系统的量子特性的测度。试利用（7.2.11）式和（7.2.15）式，以确定 $T=T_c/2$ 时凝聚和非凝聚部分在谐振子势中心处的 $n\lambda^3$。
+
+原书引用的密度公式为
+\[ n_0(\vec r,t)=\frac{N_0}{\pi^{3/2}}\prod_{\alpha=1}^3\frac{\exp[-r_\alpha^2/(a_\alpha^2(1+\omega_\alpha^2t^2))]}{a_\alpha\sqrt{1+\omega_\alpha^2t^2}}, \]
+\[ n_{\mbox{\songti 激发}}(\vec r,t)=\frac1{\lambda^3}\sum_{j=1}^{\infty}\frac{e^{\beta\mu j}}{j^{3/2}}\prod_{\alpha=1}^3\frac{\exp[-\beta jm\omega_\alpha^2r_\alpha^2/(2(1+\omega_\alpha^2t^2))]}{\sqrt{1+\omega_\alpha^2t^2}},\quad a_\alpha=\sqrt{\frac\hbar{m\omega_\alpha}}. \]
+\end{problem}
+\begin{problem}{7-18}
+试证明（7.2.15）式中半经典空间密度的积分给出了未凝聚在基态的原子的正确计数。
+
+原书式（7.2.15）：
+\[ n_{\mbox{\songti 激发}}(\vec r,t)=\frac1{\lambda^3}\sum_{j=1}^{\infty}\frac{e^{\beta\mu j}}{j^{3/2}}\prod_{\alpha=1}^3\frac{\exp[-\beta jm\omega_\alpha^2r_\alpha^2/(2(1+\omega_\alpha^2t^2))]}{\sqrt{1+\omega_\alpha^2t^2}}. \]
+\end{problem}
+\begin{problem}{7-19}
+构建关于二维各向同性势阱中 $N$ 个玻色子的理论。它对应于这样一个势阱：其中由激发所致的 $z$ 方向上的能级间距比其他方向上的间距大得多。试确定这个系统的态密度 $a(\epsilon)$。在这个势阱中是否能形成玻色–爱因斯坦凝聚？如果可以，试找出临界温度（它是势阱频率和 $N$ 的函数）。要让系统出现二维凝聚行为，在第三方向上频率至少要多大？
+\end{problem}
+\begin{problem}{7-20}
+黑体辐射的（正则）配分函数可写为 $Q(V,T)=\prod_\omega Q_1(\omega,T)$，因此
+\[ \ln Q(V,T)=\sum_\omega\ln Q_1(\omega,T)\simeq\int_0^\infty\ln Q_1(\omega,T)g(\omega)\,\mathrm d\omega; \]
+这里 $Q_1(\omega,T)$ 是由（3.8.14）式给出的单个谐振子的配分函数，$g(\omega)$ 是由（7.3.2）式给出的态密度。利用这些信息，试估算系统的亥姆霍兹自由能，并推导其他热力学性质，例如压强 $P$、（热）能量密度 $U/V$。请把你的结果与 7.3 节从系统的 $q$ 势导出的结果进行比较。
+
+原书式：$Q_1(\omega,T)=\{2\sinh(\beta\hbar\omega/2)\}^{-1}$，$g(\omega)=V\omega^2/(\pi^2c^3)$。
+\end{problem}
+\begin{problem}{7-21}
+试证明在一个黑体辐射空腔中每个光子的平均能量差不多等于 $2.7kT$。
+\end{problem}
+\begin{problem}{7-22}
+考虑辐射场振动模式的频率 $\omega$ 对系统体积 $V$ 的依赖性后，试建立在压强 $P$ 和能量密度 $U/V$ 之间的关系式（7.3.17）。
+
+原书式（7.3.17）：$P=U/(3V)$。
+\end{problem}
+\begin{problem}{7-23}
+可以把太阳看成处于温度为 $5800\,\mathrm K$ 下的一个黑体。它的直径大约为 $1.4\times10^9\,\mathrm m$，而它与地球之间的距离大约为 $1.5\times10^{11}\,\mathrm m$。
+
+(a) 计算太阳光在地球表面的总辐射强度（以 $\mathrm{W/m^2}$ 为单位）。
+
+(b) 太阳对于光线垂直方向放置的完全吸收表面施加多少压力？
+
+(c) 如果面向太阳的卫星表面是一个理想吸收体和辐射体，那么它最终达到的平衡温度是多少？
+\end{problem}
+\begin{problem}{7-24}
+在 $2.725\,\mathrm K$ 宇宙微波背景下，试计算光子数密度、熵密度和能量密度。
+\end{problem}
+
+\begin{problem}{7-25}
+图 7.20 示出一个固体的 $C_V(T)$ 与 $T$ 的函数关系，其极限值 $C_V(\infty)$ 是由杜隆和珀替所给出的经典结果 $3Nk$。试证明图中的阴影面积，即
+\[ \int_0^\infty\{C_V(\infty)-C_V(T)\}\,\mathrm dT, \]
+精确地等于该固体的零点能量，并从物理上解释其结果。
+\begin{center}\input{figures/chapter7/fig_7_20.tex}
+
+\small 图 7.20\end{center}
+\end{problem}
+\begin{problem}{7-26}
+试证德拜固体的总零点能等于 $\frac98Nk\Theta_D$。［应注意，这意味着对于固体的每个振动方式，平均零点能为 $\frac38k\Theta_D$，即 $\overline\omega\simeq\frac34\omega_D$。］
+\end{problem}
+\begin{problem}{7-27}
+试证明，对于 $T\ll\Theta_D$ 情形，德拜固体的 $(C_P-C_V)$ 随 $T^7$ 而变化，因而比值 $(C_P/C_V)\simeq1$。
+\end{problem}
+\begin{problem}{7-28}
+试利用德拜温度 $\Theta_D$ 确定温度 $T$，在该温度下预期在德拜固体中会有一半振子处于受激态。
+\end{problem}
+\begin{problem}{7-29}
+试根据经验结果（7.4.28）式确定对于液 $^4\mathrm{He}$ 的参数 $\Theta_D$ 值。
+
+原书式（7.4.28）为 $c_V=(0.0204\pm0.0004)T^3\,\mathrm{J/(g\,K)}$，适用于 $0<T<0.6\,\mathrm K$。
+\end{problem}
+\begin{problem}{7-30}
+(a) 试把典型室温下中子的“平均热波长” $\lambda_T$ 与典型晶体中的“最小波长” $\lambda_{\min}$ 相比较。
+
+(b) 求证氯化钠晶体的频率 $\omega_D$ 与红外区内电磁波频率具有相同量级。
+\end{problem}
+\begin{problem}{7-31}
+在（7.4.16）式条件下（而不用（7.4.13）式条件）推导，求证：
+\[ C_V(T)=Nk\{D(x_{0,L})+2D(x_{0,T})\}, \]
+这里 $x_{0,L}=\hbar\omega_{D,L}/kT$ 和 $x_{0,T}=\hbar\omega_{D,T}/kT$。将这个结果与（7.4.17）式所给的结果进行比较，并计算后者所涉及的误差的性质和大小。
+
+原书公式为
+\[ \int_0^{\omega_D}V\left(\frac{\omega^2}{2\pi^2c_L^3}+\frac{\omega^2}{\pi^2c_T^3}\right)\mathrm d\omega=3N,\qquad
+\int_0^{\omega_{D,L}}\frac{V\omega^2}{2\pi^2c_L^3}\,\mathrm d\omega=N,\quad
+\int_0^{\omega_{D,T}}\frac{V\omega^2}{\pi^2c_T^3}\,\mathrm d\omega=2N, \]
+\[ C_V(T)=3NkD(x_0),\qquad D(x)=\frac3{x^3}\int_0^x\frac{t^4e^t}{(e^t-1)^2}\,\mathrm dt,\quad x_0=\frac{\hbar\omega_D}{kT}. \]
+\end{problem}
+\begin{problem}{7-32}
+用（刚度为 $K$）的全同弹簧把（质量为 $m$ 的）$n$ 个相同质量连结在一条直线上所组成的力学系统，其固有振动频率为：
+\[ \omega_r=2\sqrt{\frac Km}\sin\left(\frac rn\frac\pi2\right),\qquad r=1,2,\ldots,n-1. \]
+因此，可能期望由 $n$ 个相同原子所组成的线性分子具有的振动谱为：
+\[ \nu_r=\nu_c\sin\left(\frac rn\frac\pi2\right),\qquad r=1,2,\ldots,n-1. \]
+这里 $\nu_c$ 是该分子的特征振动频率。试求证由此可导出每个分子的振动比热在低温下按 $T^1$ 变化，而在高温下趋向于极限值 $(n-1)k$。
+\end{problem}
+\begin{problem}{7-33}
+假设固体中存在的波运动，其色散关系为 $\omega=Ak^s$（这里 $\omega$ 为角频率，$k$ 为波数），求证：在低温下对固体比热的相应贡献正比于 $T^{3/s}$。
+
+［请注意，当 $s=1$ 时相应于晶格中的弹性波，$s=2$ 情形适用于在铁磁系统中传播的自旋波。］
+\end{problem}
+\begin{problem}{7-34}
+假设元激发为声子（$\omega=Ak$），试证声子对 $n$ 维德拜系统的比热的贡献正比于 $T^n$。
+
+［应注意，元素硒和碲形成晶体，其原子链平行排列。在一定程度上，该系统的行为像一维的情形，因此在一定的温度范围内 $T^1$ 定律成立。然而，在很低温度下，则由 $T^3$ 定律来代替它。因为类似的原因，石墨在一定的温度范围内遵循 $T^2$ 定律。］
+\end{problem}
+\begin{problem}{7-35}
+当所有原子都在它们的平衡位置静止时，可以用符号 $\Phi_0(V)$ 来表示固体的最小势能，这里 $V$ 是固体的体积。类似地，可以用符号 $\omega_i(V)$ 来表示振动的简正频率 $\omega_i$（$i=1,2,\ldots,3N-6$）。试证明固体的压强为：
+\[ P=-\frac{\partial\Phi_0}{\partial V}+\gamma\frac UV, \]
+这里 $U$ 是固体的内能（由于原子振动而产生的），而 $\gamma$ 是格林艾森（Grüneisen）常数：
+\[ \gamma=-\frac{\partial\ln\omega}{\partial\ln V}\simeq\frac13. \]
+假设对于 $V\simeq V_0$，$\displaystyle\Phi_0(V)=\frac{(V-V_0)^2}{2\kappa_0V_0}$，这里 $\kappa_0$ 和 $V_0$ 都是常数，且 $\kappa_0C_VT\ll V_0$。求证热膨胀系数（在定压 $P\simeq0$ 下）为
+\[ \alpha\equiv\frac1V\left(\frac{\partial V}{\partial T}\right)_{N,P}=\frac{\gamma\kappa_0C_V}{V_0},\qquad C_P-C_V=\frac{\gamma^2\kappa_0C_V^2T}{V_0}. \]
+\end{problem}
+\begin{problem}{7-36}
+将气体动力学压强的一般公式（6.4.3），即 $P=\frac13n\langle pu\rangle$，应用于旋子气体，并验证该结果与一般玻尔兹曼关系 $P=nkT$ 是一致的。
+\end{problem}
+\begin{problem}{7-37}
+求证作整体运动的旋子气体的自由能 $A$ 为 $\displaystyle A(v)=A(0)\sinh x/x$，惯性密度 $\rho$ 为
+\[ \rho(v)=\rho(0)\frac{3(x\cosh x-\sinh x)}{x^3}, \]
+这里 $x=vp_0/kT$。
+\end{problem}
+\begin{problem}{7-38}
+对（7.6.17）式用分部积分法，试求证以 $\epsilon(p)$ 表示元激发的能量–动量关系时，元激发的有效质量为：
+\[ m_{\mbox{\songti 有效}}=\left\langle\frac1{3p^2}\left\{\frac{\mathrm d}{\mathrm dp}\left(p^4\frac{\mathrm dp}{\mathrm d\epsilon}\right)\right\}\right\rangle. \]
+试通过下列例子：（i）理想气体粒子；（ii）声子；（iii）旋子，验证上述结果的正确性。
+
+原书式（7.6.17）：$\displaystyle\rho_0=-\frac{4\pi}{3h^3}\int_0^\infty\frac{\mathrm dn(\epsilon)}{\mathrm d\epsilon}p^4\,\mathrm dp$。
+\end{problem}

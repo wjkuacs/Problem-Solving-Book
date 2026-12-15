@@ -1,0 +1,149 @@
+\chapter{相互作用系统的统计力学：量子化场方法}
+\section{课后习题}
+\begin{problem}{11-1}
+(a) 求证下式既适用于玻色子，也适用于费米子：
+\[ [\psi(\vec r_j),\hat H]=\left(-\frac{\hbar^2}{2m}\nabla_j^2+\int d^3r\,\psi^\dagger(\vec r)u(\vec r,\vec r_j)\psi(\vec r)\right)\psi(\vec r_j). \]
+其中哈密顿算符为
+\[\hat H=\int d^3r\,\psi^\dagger(\vec r)\left(-\frac{\hbar^2\nabla^2}{2m}\right)\psi(\vec r)+\frac12\iint d^3r\,d^3r'\,\psi^\dagger(\vec r)\psi^\dagger(\vec r')u(\vec r,\vec r')\psi(\vec r')\psi(\vec r).\]
+(b) 利用上述结果，证明方程
+\[\frac1{\sqrt{N!}}\langle0|\psi(\vec r_1)\cdots\psi(\vec r_N)\hat H|\Psi_{NE}\rangle=E\Psi_{NE}(\vec r_1,\ldots,\vec r_N)\]
+与相应的 $N$ 粒子薛定谔方程等价。
+\end{problem}
+\begin{problem}{11-2}
+由相互作用玻色子组成的气体系统的巨配分函数是
+\[\ln\mathcal Q=\frac{PV}{kT}=\frac V{\lambda^3}\left[g_{5/2}(z)-2g_{3/2}(z)^2\frac a\lambda+O\left(\frac{a^2}{\lambda^2}\right)\right].\]
+研究该表达式在 $z=1$ 附近的解析行为，并证明当逸度为临界值
+\[z_c=1+4\zeta(3/2)\frac a{\lambda_c}+O\left(\frac{a^2}{\lambda_c^2}\right)\]
+时系统呈现玻色--爱因斯坦凝聚；进一步证明临界压强为
+\[\frac{P_c}{kT_c}=\frac1{\lambda_c^3}\left[\zeta(5/2)+2\zeta(3/2)^2\frac a{\lambda_c}+O\left(\frac{a^2}{\lambda_c^2}\right)\right].\]
+\end{problem}
+\begin{problem}{11-3}
+试计算第 11.2 节所研究的非理想玻色气体在绝对零度附近的比热 $C_V$，并证明随着 $T\to0$，比热以类似能隙 $\Delta=4\pi an\hbar^2/m$ 的行为跃变为零。
+\end{problem}
+\begin{problem}{11-4}
+(a) 证明非理想玻色气体的比热在相变温度 $T_c$ 处的间断，精确到散射长度 $a$ 的一阶项，为
+\[(C_V)_{T=T_c-}-(C_V)_{T=T_c+}=Nk\frac{9a}{2\lambda_c}\zeta(3/2),\]
+而体积模量 $K$ 的间断为
+\[(K)_{T=T_c-}-(K)_{T=T_c+}=-\frac{4\pi a\hbar^2}{mv_c^2}.\]
+(b) 考查 $(\partial^2P/\partial T^2)_v$ 和 $(\partial^2\mu/\partial T^2)_v$ 的间断，证明所得结果符合
+\[C_V=VT\left(\frac{\partial^2P}{\partial T^2}\right)_v-NT\left(\frac{\partial^2\mu}{\partial T^2}\right)_v.\]
+\end{problem}
+\begin{problem}{11-5}
+补充导出下列各式的数学推导步骤。其中 $n=N/V$，$x=p(8\pi a\hbar^2n)^{-1/2}$。
+\[E_0=\frac{2\pi a\hbar^2N^2}{mV}\left[1+\left(\frac{128Na^3}{\pi V}\right)^{1/2}\!\int_0^\infty x^2\left(x\sqrt{x^2+2}-x^2-1+\frac1{2x^2}\right)dx\right],\]
+\[\frac{E_0}{N}=\frac{2\pi a\hbar^2n}{m}\left[1+\frac{128}{15\sqrt\pi}(na^3)^{1/2}\right],\]
+\[\sum_{p\ne0}\bar n_p\simeq N\left(\frac{32na^3}{\pi}\right)^{1/2}\int_0^\infty x^2\left(\frac{x^2+1}{x\sqrt{x^2+2}}-1\right)dx\simeq N\frac{8}{3\sqrt\pi}(na^3)^{1/2}.\]
+\end{problem}
+\begin{problem}{11-6}
+相互作用玻色气体的基态压强为
+\[P_0=\frac{\mu_0^2m}{8\pi a\hbar^2}\left[1-\frac{64}{15\pi}\frac{\mu_0^{1/2}m^{1/2}a}{\hbar}+\cdots\right],\]
+其中 $\mu_0$ 为基态化学势。由此有
+\[n=\frac{\mu_0m}{4\pi a\hbar^2}\left[1-\frac{16}{3\pi}\frac{\mu_0^{1/2}m^{1/2}a}{\hbar}+\cdots\right],\quad
+\frac{E_0}{V}=\frac{\mu_0^2m}{8\pi a\hbar^2}\left[1-\frac{32}{5\pi}\frac{\mu_0^{1/2}m^{1/2}a}{\hbar}+\cdots\right].\]
+消去 $\mu_0$，推导出
+\[\frac{E_0}{N}=\frac{2\pi a\hbar^2n}{m}\left[1+\frac{128}{15\sqrt\pi}\sqrt{na^3}\right],\quad
+P_0=\frac{2\pi a\hbar^2n^2}{m}\left[1+\frac{64}{5\sqrt\pi}\sqrt{na^3}\right].\]
+\end{problem}
+\begin{problem}{11-7}
+证明在相互作用玻色气体中，真实粒子和准粒子的平均占有数满足
+\[\bar n_p=\frac{\bar N_p+\alpha_p^2(\bar N_p+1)}{1-\alpha_p^2}\quad(p\ne0),\]
+其中
+\[\alpha_p=\frac{1}{mv^2}\left[\frac{p^2}{2m}+mv^2-\varepsilon(p)\right],\qquad
+\varepsilon(p)=\left(p^2v^2+\frac{p^4}{4m^2}\right)^{1/2}.\]
+注意基态结果对应 $\bar N_p=0$。
+\end{problem}
+\begin{problem}{11-8}
+对于液态 $^4\mathrm{He}$，高于基态的单个激发的激发能由以下量的最小值给出：
+\[\varepsilon=\frac{\int\Psi^*\left(-\frac{\hbar^2}{2m}\sum_i\nabla_i^2+V-E_0\right)\Psi\,d^{3N}r}{\int\Psi^*\Psi\,d^{3N}r}.\]
+其中 $E_0$ 为基态能量。费曼试探波函数取为 $\Psi=\Psi_0\sum_i f(\vec r_i)$。证明变分过程导出激发能 $\varepsilon(k)=\hbar^2k^2/[2mS(k)]$。
+
+提示：首先将 $\varepsilon$ 表示成
+\[\varepsilon=\frac{\hbar^2}{2m}\frac{\int|\nabla f(\vec r)|^2d^3r}{\iint f^*(\vec r_1)f(\vec r_2)g(\vec r_2-\vec r_1)d^3r_1d^3r_2},\]
+然后证明 $f(\vec r)$ 取平面波时 $\varepsilon$ 最小。
+\end{problem}
+\begin{problem}{11-9}
+证明对于足够大的动量 $\hbar k$（事实上，要大到能谱的斜率 $d\varepsilon/dk$ 比初始斜率 $\hbar c$ 更大），从能量角度而言液态 $^4\mathrm{He}$ 中更倾向产生双激发态而非单激发态，即存在波矢 $\vec k_1,\vec k_2$，使得 $\vec k_1+\vec k_2=\vec k$ 且 $\varepsilon(k_1)+\varepsilon(k_2)<\varepsilon(k)$。
+\end{problem}
+\begin{problem}{11-10}
+对量子涡旋方程
+\[f_s''+\frac1{\rho'}f_s'+\left(1-\frac{s^2}{\rho'^2}\right)f_s-f_s^3=0\]
+取 $s=1$，使用 Fetter 解析近似 $f_1(\rho')=\rho'/\sqrt{1+\rho'^2}$，计算单位环流量子化涡线每单位长度的能量，并与结果
+\[\frac{n^*h^2}{4\pi m}\ln(1.46R/l)\]
+比较。这里 $l=(8\pi an^*)^{-1/2}$，$R$ 为区域外半径。
+\end{problem}
+\begin{problem}{11-11}
+(a) 研究一对平行涡线（$s_1=+1$、$s_2=-1$，间距为 $d$）产生的速度场，推导并讨论流线的一般公式。
+
+(b) 对函数 $f(\rho'_1)$ 和 $f(\rho'_2)$ 使用 Fetter 近似 $f(\rho')=\rho'/\sqrt{1+\rho'^2}$，计算系统每单位长度的能量，并证明当 $d\to0$ 时其极限为 $11\pi\hbar^2n_0/(12m)$。由此推导超流临界速度 $v_c\simeq11\hbar/(24mR)$。
+\end{problem}
+\begin{problem}{11-12}
+推导函数
+\[F(z_0)=-\sum_{r,s,t=1}^{\infty}\frac{(-z_0)^{r+s+t}}{\sqrt{rst}(r+s)(r+t)}\]
+的渐近公式 $F(z_0)\sim 16(11-2\ln2)(\ln z_0)^{7/2}/(105\pi^{3/2})$。
+
+提示：将求和式中的系数写成
+\[\frac1{\sqrt{rst}(r+s)(r+t)}=\left(\frac2{\sqrt\pi}\right)^3\int_0^\infty e^{-X^2r-Y^2s-Z^2t-\xi(r+s)-\eta(r+t)}dX\,dY\,dZ\,d\xi\,d\eta.\]
+代入后对 $r,s,t$ 求和，可得
+\[F(z_0)=\frac8{\pi^{3/2}}\int_0^\infty\frac{dX\,dY\,dZ\,d\xi\,d\eta}{(z_0^{-1}e^{X^2+\xi+\eta}+1)(z_0^{-1}e^{Y^2+\xi}+1)(z_0^{-1}e^{Z^2+\eta}+1)}.\]
+在 $z_0\to\infty$ 时，主要贡献来自 $X^2+\xi+\eta<\ln z_0$、$Y^2+\xi<\ln z_0$ 和 $Z^2+\eta<\ln z_0$ 确定的区域；把积分化为 $\xi,\eta$ 的二重积分并完成计算。
+\end{problem}
+\begin{problem}{11-13}
+\small
+相互作用自旋 $1/2$ 费米气体的巨配分函数为
+\[\ln\mathcal Q=\frac V{\lambda^3}\left[2f_{5/2}(z)-\frac{2a}{\lambda}f_{3/2}(z)^2+\frac{4a^2}{\lambda^2}f_{1/2}(z)f_{3/2}(z)^2-\frac{8a^2}{\lambda^2}F(z)+\cdots\right],\]
+其中 $z$ 是真实系统的逸度。函数 $f_\nu(z)=\Gamma(\nu)^{-1}\int_0^\infty x^{\nu-1}/(z^{-1}e^x+1)\,dx$，$F(z)$ 定义见习题 11-12。利用
+\[E=kT^2\left(\frac{\partial\ln\mathcal Q}{\partial T}\right)_{z,V},\qquad N=\left(\frac{\partial\ln\mathcal Q}{\partial\ln z}\right)_{V,T}=\frac{2V}{\lambda^3}f_{3/2}(z_0),\]
+求出 $E,N$，并完成以下要求。
+
+(a) 消去 $z$，推导 $E=VkT\lambda^{-3}[3f_{5/2}(z_0)+2(a/\lambda)f_{3/2}(z_0)^2+8(a/\lambda)^2F(z_0)]$。
+
+(b) 求化学势 $\mu$ 的零温值，精确到 $(a/\lambda)^2$，并验证 $(E+PV)_{T=0}=N\mu_{T=0}$。
+
+(c) 证明低温比热和熵满足
+\[\frac{C_V}{Nk}\simeq\frac S{Nk}\simeq\frac{\pi^2}{2}\frac{kT}{\varepsilon_F}\left[1+\frac8{15\pi^2}(7\ln2-1)(k_Fa)^2+\cdots\right],\quad k_F=(3\pi^2n)^{1/3}.\]
+提示：令 $L=\ln z$，所需渐近式为
+\[\begin{aligned}
+f_{5/2}&=\frac8{15\sqrt\pi}L^{5/2}+\frac{\pi^{3/2}}3L^{1/2}+O(1),\quad
+f_{3/2}=\frac4{3\sqrt\pi}L^{3/2}+\frac{\pi^{3/2}}6L^{-1/2}+O(L^{-5/2}),\\
+f_{1/2}&=\frac2{\sqrt\pi}L^{1/2}-\frac{\pi^{3/2}}{12}L^{-3/2}+O(L^{-7/2}),\\
+F&=\frac{16(11-2\ln2)}{105\pi^{3/2}}L^{7/2}-\frac{2(2\ln2-1)}3\pi^{1/2}L^{3/2}+O(L^{5/4}).
+\end{aligned}\]
+\end{problem}
+\begin{problem}{11-14}
+相互作用自旋 $1/2$ 费米气体的能谱为
+\[\begin{aligned}
+\frac{\varepsilon(p)}{p_F^2/2m}&\simeq x^2+\frac4{3\pi}(k_Fa)+\frac4{15\pi^2}(k_Fa)^2\biggl[11+2x^4\ln\frac{x^2}{|x^2-1|}\\
+&\quad-10\left(x-\frac1x\right)\ln\left|\frac{x+1}{x-1}\right|-\frac{(2-x^2)^{5/2}}x\ln\left(\frac{1+x\sqrt{2-x^2}}{1-x\sqrt{2-x^2}}\right)\biggr],
+\end{aligned}\]
+其中 $x=p/p_F\le\sqrt2$，$k=p/\hbar$。证明对于接近 $k_F$ 的 $k$，能谱可化为
+\[\frac{\varepsilon(p)}{p_F^2/2m}\simeq x^2+\frac4{3\pi}(k_Fa)+\frac4{15\pi^2}(k_Fa)^2\left[11-2\ln2-4(7\ln2-1)\left(\frac{k}{k_F}-1\right)\right].\]
+利用 $v_F=(\partial\varepsilon/\partial p)_{p_F}=p_F/m^*$，检验结果
+\[\frac{m^*}{m}\simeq1+\frac8{15\pi^2}(7\ln2-1)(k_Fa)^2.\]
+\end{problem}
+\begin{problem}{11-15}
+费米系统处于基态时，其化学势等于费米能量：$\mu_{T=0}=\varepsilon(p_F)$。由上一题的能谱，
+\[\mu_{T=0}\simeq\frac{p_F^2}{2m}\left[1+\frac4{3\pi}(k_Fa)+\frac4{15\pi^2}(11-2\ln2)(k_Fa)^2\right].\]
+对该结果积分，重新导出系统的基态能量
+\[\frac{E_0}{N}=\frac35\frac{p_F^2}{2m}\left[1+\frac{10}{9\pi}k_Fa+\frac4{21\pi^2}(11-2\ln2)(k_Fa)^2\right].\]
+\end{problem}
+\begin{problem}{11-16}
+非理想费米气体在外磁场 $B$ 中的能级（保留到 $a$ 的一阶项）为
+\[E_n=\sum_{\vec p}(n^+_{\vec p}+n^-_{\vec p})\frac{p^2}{2m}+\frac{4\pi a\hbar^2}{mV}N^+N^- -\mu^*B(N^+-N^-).\]
+利用这一表达式，探究气体的磁性行为，特别是求出零场磁化率 $\chi(T)$。同时考查当 $a>0$ 时，相互作用项是否会引发自发磁化强度。
+\end{problem}
+\begin{problem}{11-17}
+Gross--Pitaevskii 方程与平均场能量为
+\[\left[-\frac{\hbar^2}{2m}\nabla^2+V(\vec r)+u_0|\Psi|^2\right]\Psi=\mu\Psi,\quad E[\Psi]=\int\left[\frac{\hbar^2}{2m}|\nabla\Psi|^2+V|\Psi|^2+\frac{u_0}{2}|\Psi|^4\right]d^3r,\]
+其中 $u_0=4\pi a\hbar^2/m$、$\int|\Psi|^2d^3r=N$。对频率为 $\omega_0$ 的各向同性谐振势阱，令 $a_{\mathrm{osc}}=\sqrt{\hbar/(m\omega_0)}$、$\vec s=\vec r/a_{\mathrm{osc}}$、$\psi=a_{\mathrm{osc}}^{3/2}\Psi/\sqrt N$，证明无量纲参量是 $Na/a_{\mathrm{osc}}$，并导出
+\[\left[-\frac12\nabla_s^2+\frac12s^2+\frac{4\pi Na}{a_{\mathrm{osc}}}|\psi|^2\right]\psi=\widetilde\mu\psi,\]
+\[\frac{E}{N\hbar\omega_0}=\int\left[\frac12|\nabla_s\psi|^2+\frac12s^2|\psi|^2+\frac{2\pi Na}{a_{\mathrm{osc}}}|\psi|^4\right]d^3s.\]
+\end{problem}
+\begin{problem}{11-18}
+求解均匀玻色气体的 Gross--Pitaevskii 方程并计算平均场能量，证明可得到 $E_0/N=2\pi a\hbar^2n/m$。方程和能量泛函见习题 11-17。
+\end{problem}
+\begin{problem}{11-19}
+考虑谐振势阱，求解散射长度 $a=0$ 情形的 Gross--Pitaevskii 方程（见习题 11-17），证明这种方法可以重新导出无相互作用玻色气体的基态性质。
+\end{problem}
+\begin{problem}{11-20}
+考虑频率为 $\omega_0$ 的各向同性谐振势阱，在 $Na/a_{\mathrm{osc}}\gg1$ 情形下，忽略动能项，求解 Gross--Pitaevskii 方程并计算平均场能量（见习题 11-17），重新导出 Thomas--Fermi 极限下的凝聚体密度、半径、化学势和基态能量。
+\end{problem}

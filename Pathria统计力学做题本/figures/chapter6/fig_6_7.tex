@@ -1,0 +1,10 @@
+\begin{tikzpicture}[x=0.8cm,y=1.2cm,>=stealth]
+\draw[->] (0,0)--(5.4,0);\node[below] at (5.5,-0.20) {$T/\Theta_r$};
+\draw[->] (0,0)--(0,2.1);\node[above] at (-0.15,2.12) {$C_V/(Nk)$};
+\foreach \x in {1,...,5} \draw (\x,0.04)--(\x,-0.04) node[below] {\x};
+\foreach \y in {0.5,1,1.5,2} \draw (0.04,\y)--(-0.04,\y) node[left] {\y};
+\draw[thick] (0,0) .. controls (0.7,0) and (0.85,0.1) .. (1,0.5) .. controls (1.25,1.2) and (1.65,1.55) .. (2,1.43) .. controls (2.8,1.16) and (3.7,1.01) .. (5,1);
+\draw[thick] (0,0) .. controls (1.1,0) and (1.5,0.06) .. (2.0,0.25) .. controls (2.8,0.65) and (3.8,0.98) .. (5,1);
+\draw[thick] (0,0) .. controls (0.9,0) and (1.25,0.16) .. (2,0.55) .. controls (2.9,0.85) and (3.8,1) .. (5,1);
+\node at (1.16,0.95) {1}; \node at (2.1,0.32) {2}; \node at (1.7,0.67) {3};
+\end{tikzpicture}

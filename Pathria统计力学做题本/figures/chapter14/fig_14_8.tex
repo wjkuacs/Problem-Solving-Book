@@ -1,0 +1,19 @@
+\begin{tikzpicture}[scale=.63,>=stealth]
+\begin{scope}
+\foreach \x in {0,...,6} {\draw (\x,0)--(\x,4);}\foreach \y in {0,...,4} {\draw (0,\y)--(6,\y);}
+\foreach \x in {0,...,6} {\foreach \y in {0,...,4} {\fill (\x,\y) circle (2pt);}}
+\node at (.5,4.35) {$J$};\node at (3,-.6) {(a)};
+\end{scope}
+\draw[->] (6.3,2)--(7,2);
+\begin{scope}[xshift=7.3cm]
+\foreach \x in {0,2,4,6} {\draw (\x,0)--(\x,4);}\foreach \y in {0,2,4} {\draw (0,\y)--(6,\y);}
+\foreach \x in {0,...,6} {\foreach \y in {0,...,4} {\ifodd\x\ifodd\y\else\node[inner sep=0pt] at (\x,\y) {$\scriptstyle\times$};\fi\else\ifodd\y\node[inner sep=0pt] at (\x,\y) {$\scriptstyle\times$};\else\fill (\x,\y) circle (2pt);\fi\fi}}
+\node at (.8,4.35) {$2J$};\node at (3,-.6) {(b)};
+\end{scope}
+\draw[->] (13.6,2)--(14.3,2);
+\begin{scope}[xshift=14.6cm]
+\foreach \x in {0,2,4,6} {\draw (\x,0)--(\x,4);}\foreach \y in {0,2,4} {\draw (0,\y)--(6,\y);}
+\foreach \x in {0,2,4,6} {\foreach \y in {0,2,4} {\fill (\x,\y) circle (2pt);}}
+\node at (.8,4.35) {$J'$};\node at (3,-.6) {(c)};
+\end{scope}
+\end{tikzpicture}

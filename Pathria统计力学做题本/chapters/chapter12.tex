@@ -1,0 +1,157 @@
+\chapter{相变：临界性、普适性和标度性}
+\section{课后习题}
+\begin{problem}{12-1}
+假设位力展开式
+\[\frac{Pv}{kT}=1-\sum_{j=1}^{\infty}\frac{j}{j+1}\,\beta_j(\lambda^3/v)^j\]
+中，只有 $j=1$ 和 $j=2$ 两项在临界区域需要考虑。确定临界点处 $\beta_1$ 与 $\beta_2$ 的关系，并证明 $kT_c/(P_cv_c)=3$。
+\end{problem}
+\begin{problem}{12-2}
+Dietrici 物态方程为 $P(v-b)=kT\exp[-a/(kTv)]$。用参数 $a,b$ 表示系统的临界常数 $P_c,v_c,T_c$，并证明 $kT_c/(P_cv_c)=e^2/2\simeq3.695$。进一步证明：
+
+(a) 第二位力系数 $B_2$ 与范德瓦尔斯方程得到的结果相同；
+
+(b) 当 $T\ge T_c$ 时，每个给定 $P$ 值对应唯一的 $v$；
+
+(c) 当 $T<T_c$ 时，某些 $P$ 值对应三个可能的 $v$ 值，临界体积 $v_c$ 介于其中最大值和最小值之间；
+
+(d) 由此得到的临界指数与范德瓦尔斯方程相同。
+\end{problem}
+\begin{problem}{12-3}
+非理想气体遵循修正的范德瓦尔斯物态方程
+\[(P+a/v^n)(v-b)=RT\qquad(n>1).\]
+考查临界常数 $P_c,v_c,T_c$ 及临界指数 $\beta,\gamma,\gamma',\delta$ 对 $n$ 的依赖关系。
+\end{problem}
+\begin{problem}{12-4}
+定义 $p=(1+L)/2$、$q=(1-L)/2$（$-1\le L\le1$），分别为从 $N$ 个自旋组成的晶格中随机选出的自旋向上、向下的概率。系统配分函数为
+\[Q(B,T)=\sum_Lg(L)e^{\beta N(\frac12qJL^2+\mu BL)},\quad g(L)=\frac{N!}{(Np)!(Nq)!}.\]
+这里在哈密顿量中采用了随机混合假设：
+\[N_{++}+N_{--}-N_{+-}=\tfrac12qN(p^2+q^2-2pq)=\tfrac12qNL^2.\]
+(a) 确定使求和项最大的 $L^*$，验证它满足 Weiss 方程 $L^*=\tanh[\beta(qJL^*+\mu B)]$。
+
+(b) 写出自由能和内能，证明熵为 $S=-Nk(p^*\ln p^*+q^*\ln q^*)$，其中 $p^*=p(L^*)$、$q^*=q(L^*)$。
+\end{problem}
+\begin{problem}{12-5}
+利用磁性系统与晶格气的对应关系，将习题 12-4 的结果用于晶格气，证明压强和每粒子体积为
+\[P=\mu B-\frac18q\varepsilon_0(1+\bar L^2)-\frac12kT\ln\left(\frac{1-\bar L^2}{4}\right),\qquad v^{-1}=\frac12(1+\bar L).\]
+验证临界常数 $T_c=q\varepsilon_0/(4k)$、$P_c=kT_c(\ln2-1/2)$、$v_c=2$，因此 $kT_c/(P_cv_c)=1/(\ln4-1)\simeq2.589$。
+\end{problem}
+\begin{problem}{12-6}
+考虑无限范围相互作用的伊辛模型，每个自旋与其他自旋相互作用的大小相同：
+\[H=-c\sum_{i<j}\sigma_i\sigma_j-\mu B\sum_i\sigma_i.\]
+用 $L=N^{-1}\sum_i\sigma_i$ 表示哈密顿量，证明在 $N\to\infty$、$c\to0$ 且 $J=Nc/q$ 固定的极限下，平均场理论对这个模型是严格的。
+\end{problem}
+\begin{problem}{12-7}
+用平均场近似研究铁磁体海森伯模型（最近邻相互作用 $H_{\mathrm{int}}=-2J\sum_{\langle i,j\rangle}\vec S_i\cdot\vec S_j$），表明相变与伊辛模型类似。特别证明相变温度与 Curie--Weiss 常数为
+\[T_c=\frac{qJ}{k}\frac{2s(s+1)}3,\qquad C=\frac{N(g\mu_B)^2}{Vk}\frac{s(s+1)}3.\]
+注意 $T_c/(CV)=2qJ/[N(g\mu_B)^2]$ 为分子场常数。
+\end{problem}
+\begin{problem}{12-8}
+在平均场近似下研究海森伯模型的自发磁化强度，并考查下列区域中 $L_0$ 对 $T$ 的依赖关系：(i) 临界温度附近 $1-T/T_c\ll1$；(ii) 足够低的温度 $T/T_c\ll1$。与伊辛模型的相应结果比较。
+
+在极低温下实验数据更符合布洛赫定律 $L_0=1-A(kT/J)^{3/2}$，其中简单立方晶格的 $A=0.1174$。
+\end{problem}
+\begin{problem}{12-9}
+反铁磁体的交换积分 $J<0$，近邻自旋倾向反平行。假设晶格可分为两套交错子格 $a,b$，同一子格的自旋倾向同向排列，而不同子格自旋方向相反。在平均场近似下，分别使用伊辛型及海森伯型相互作用，求晶格在高温下的顺磁磁化率。
+\end{problem}
+\begin{problem}{12-10}
+反铁磁体的 Néel 温度 $T_N$ 定义为低于该温度时子格 $a,b$ 分别具有非零自发磁化强度 $M_a,M_b$。确定习题 12-9 中模型的 $T_N$。
+\end{problem}
+\begin{problem}{12-11}
+设晶格中每个原子处于标记为 $\sigma$ 的内态，两近邻内态分别为 $\sigma',\sigma''$ 时相互作用能为 $u(\sigma',\sigma'')=u(\sigma'',\sigma')$。令 $f(\sigma)$ 为原子处于 $\sigma$ 态的概率，且与近邻态无关。相互作用能与熵为
+\[E=\tfrac12qN\sum_{\sigma',\sigma''}u(\sigma',\sigma'')f(\sigma')f(\sigma''),\qquad S/(Nk)=-\sum_\sigma f(\sigma)\ln f(\sigma).\]
+对自由能 $E-TS$ 求最小值，证明平衡值满足
+\[f(\sigma)=C\exp\left[-\frac q{kT}\sum_{\sigma'}u(\sigma,\sigma')f(\sigma')\right],\]
+其中 $C$ 为归一化常数。对于 $u(\sigma',\sigma'')=-J\sigma'\sigma''$ 且 $\sigma=\pm1$，证明该方程化为 Weiss 方程，此时 $f(\sigma)=\tfrac12(1+\bar L_0\sigma)$。
+\end{problem}
+\begin{problem}{12-12}
+二元合金中，$N=N_A+N_B$，相对浓度 $x_A=N_A/N\le1/2$、$x_B=N_B/N\ge1/2$。长程序 $X$ 满足
+\[\begin{array}{ll}
+[A/a]=\frac12Nx_A(1+X), &[A/b]=\frac12Nx_A(1-X),\\
+{}[B/a]=\frac12N(x_B-x_AX), &[B/b]=\frac12N(x_B+x_AX).
+\end{array}\]
+其中 $[A/a]$ 是占据子格 $a$ 的 $A$ 原子数，其余类似。用 Bragg--Williams 近似及 $S=k\ln W$，其中
+\[W=\frac{(N/2)!^2}{[A/a]![B/a]![A/b]![B/b]!},\]
+通过最小化自由能证明
+\[\frac{X}{x_B+x_AX^2}=\tanh\left(\frac{2qx_A\varepsilon}{kT}X\right),\quad\varepsilon=\tfrac12(\varepsilon_{11}+\varepsilon_{22})-\varepsilon_{12}>0.\]
+证明等浓度时 $X=\tanh(q\varepsilon X/(2kT))$，且相变温度为 $T_c=4x_A(1-x_A)T_c^0$，其中 $T_c^0=q\varepsilon/(2k)$。
+\end{problem}
+\begin{problem}{12-13}
+由 $N_A$ 个 $A$ 原子和 $N_B$ 个 $B$ 原子组成的二组分溶液随机分布在晶格 $N=N_A+N_B$ 个格点上。设近邻对 $AA,BB,AB$ 的能量分别为 $\varepsilon_{11},\varepsilon_{22},\varepsilon_{12}$。用 Bragg--Williams 近似写出自由能，计算化学势 $\mu_A,\mu_B$。证明若 $\varepsilon=\varepsilon_{11}+\varepsilon_{22}-2\varepsilon_{12}<0$，则低于 $T_c=q|\varepsilon|/(2k)$ 时溶液分离为相对浓度不同的两相。
+\end{problem}
+\begin{problem}{12-14}
+修改 Bragg--Williams 近似，引入短程序参量 $s$，使
+\[\bar N_{++}=\tfrac12qN\gamma\left(\frac{1+\bar L}{2}\right)^2(1+s),\quad
+\bar N_{--}=\tfrac12qN\gamma\left(\frac{1-\bar L}{2}\right)^2(1+s),\]
+\[\bar N_{+-}=qN\gamma\left(\frac{1+\bar L}{2}\right)\left(\frac{1-\bar L}{2}\right)(1-s).\]
+(a) 根据总近邻对数目为 $qN/2$ 确定 $\gamma$；(b) 证明临界温度为 $(1-s^2)qJ/k$；(c) 确定比热在 $T=T_c$ 处的奇异性质，与 Bragg--Williams、Bethe 近似结果比较。
+\end{problem}
+\begin{problem}{12-15}
+证明在 Bethe 近似下，伊辛晶格在 $T=T_c$ 处的熵为
+\[\frac{S_c}{Nk}=\ln2+\frac q2\ln\left(1-\frac1q\right)-\frac{q(q-2)}{4(q-1)}\ln\left(1-\frac2q\right).\]
+将结果与 Bragg--Williams 近似的临界熵 $S_c=Nk\ln2$ 比较。
+\end{problem}
+\begin{problem}{12-16}
+使用 Bethe 近似考查伊辛模型弱场磁化率 $\chi_0$ 的临界行为，并与 Bragg--Williams 近似的 Curie--Weiss 结果比较。
+\end{problem}
+\begin{problem}{12-17}
+如果函数 $f(x)$ 在区间 $(a,b)$ 内满足
+\[f(\lambda x_1+(1-\lambda)x_2)\ge\lambda f(x_1)+(1-\lambda)f(x_2),\]
+其中 $x_1,x_2\in(a,b)$、$0<\lambda<1$，则称它在该区间内上凸，即两点连线处于曲线下方。证明这也意味着曲线上任意一点的切线都在曲线上方，或者等价地，在二阶导数存在时有 $d^2f/dx^2\le0$。
+\end{problem}
+\begin{problem}{12-18}
+由流体热力学关系
+\[C_V=TV\left(\frac{\partial^2P}{\partial T^2}\right)_v-TN\left(\frac{\partial^2\mu}{\partial T^2}\right)_v,\]
+若 $C_V$ 在 $T_c$ 处奇异，则两个二阶导数中至少一个奇异。定义指数 $\Theta$：
+\[\left(\frac{\partial^2P}{\partial T^2}\right)_v\sim(T_c-T)^{-\Theta}\quad(T\lesssim T_c).\]
+证明 $\Theta\le\alpha'+\beta$ 以及 $\Theta\le(2+\alpha'\delta)/(\delta+1)$。
+\end{problem}
+\begin{problem}{12-19}
+(i) 用 Bragg--Williams 近似，(ii) 用 Bethe 近似，分别确定朗道自由能渐近式 $\psi_0\simeq q_0+r_1tm^2+s_0m^4$ 中的 $r_1,s_0$。利用这些数值，验证下面的朗道理论公式分别给出两种近似的正确结果：
+\[|m_0|\simeq\left(\frac{r_1}{2s_0}|t|\right)^{1/2},\quad\chi_+\simeq\frac1{2r_1t},\quad\chi_-\simeq\frac1{4r_1|t|},\quad h\simeq4s_0m^3,\quad\Delta C_h\simeq\frac{r_1^2}{2s_0}.\]
+\end{problem}
+\begin{problem}{12-20}
+考虑修正朗道自由能 $\psi_h(t,m)=-hm+q(t)+r(t)m^2+s(t)m^4+u(t)m^6$，其中 $u>0$。在零场下对 $m$ 最小化，考查平衡自发磁化强度 $m_0$ 随 $r,s$ 的变化，特别证明：
+
+(a) $r>0$ 且 $s>-\sqrt{3ur}$ 时，$m_0=0$ 是唯一实解；
+
+(b) $r>0$ 且 $-\sqrt{4ur}<s\le-\sqrt{3ur}$ 时，平衡值为 $m_0=0$；另有驻点 $m_0=\pm m_1$，其中 $m_1^2=(\sqrt{s^2-3ur}-s)/(3u)$；
+
+(c) $r>0$ 且 $s=-\sqrt{4ur}$ 时，$m_0=0$ 与 $m_0=\pm(r/u)^{1/4}$ 的极小值相等；
+
+(d) $r>0$ 且 $s<-\sqrt{4ur}$ 时，$m_0=\pm m_1$，存在一级相变；
+
+(e) $r=0,s<0$ 时，$m_0=\pm\sqrt{2|s|/(3u)}$；
+
+(f) $r<0$ 时 $m_0=\pm m_1$；$r\to0$ 且 $s>0$ 时 $m_1\to0$；
+
+(g) $r=0,s>0$ 时 $m_0=0$ 是唯一解。说明一级、二级相变线相交于三相临界点 $(r,s)=(0,0)$。
+\end{problem}
+\begin{problem}{12-21}
+在习题 12-20 中令 $s=0$，沿 $r$ 轴趋近临界点，设 $r\simeq r_1t$。证明三相临界点的临界指数为 $\alpha=1/2$、$\beta=1/4$、$\gamma=1$、$\delta=5$。
+\end{problem}
+\begin{problem}{12-22}
+考虑临界点附近的流体，其等温线如图所示。假定吉布斯自由能的奇异部分为
+\[G^{(s)}(T,P)\sim|t|^{2-\alpha}g(\pi/|t|^\Delta),\qquad\pi=(P-P_c)/P_c,\quad t=(T-T_c)/T_c.\]
+其中普适函数 $g$ 对 $t>0$ 与 $t<0$ 分别有分支 $g_+,g_-$；后者在某个随 $t$ 光滑变化的 $\pi$ 值处具有无穷大曲率，并满足 $\pi(0)=0$、$(\partial\pi/\partial t)_{t\to0}=\text{常数}$。
+
+(a) 确定 $t$ 从下方趋近零时液、汽密度 $\rho_l,\rho_g$ 如何接近；(b) 确定沿临界等温线趋近临界点时 $P-P_c$ 随 $\rho-\rho_c$ 如何变化；(c) 考查等温和绝热压缩率、$C_P,C_V$、体膨胀系数及汽化潜热的临界行为。
+\begin{center}\input{figures/chapter12/fig_12_3.tex}\end{center}
+\end{problem}
+\begin{problem}{12-23}
+某模型在临界点附近的物态方程为 $h\simeq am(t+bm^2)^\Theta$，其中 $1<\Theta<2$、$a,b>0$。确定临界指数 $\beta,\gamma,\delta$，并确认它们遵循标度关系 $\gamma=\beta(\delta-1)$。
+\end{problem}
+\begin{problem}{12-24}
+假设关联函数 $g(\vec r_i,\vec r_j)$ 仅为距离 $r=|\vec r_i-\vec r_j|$ 的函数。证明在 $r\ne0$ 时，Ornstein--Zernike 关联函数满足
+\[\frac{d^2g}{dr^2}+\frac{d-1}{r}\frac{dg}{dr}-\frac{g}{\xi^2}=0.\]
+确认渐近形式 $g(r)\sim\xi^{-(d-3)/2}r^{-(d-1)/2}e^{-r/\xi}$ 在 $r\gg\xi$ 范围满足该方程，而 $g(r)\sim r^{-(d-2)}$ 在 $r\ll\xi$、$d>2$ 范围满足该方程。
+\end{problem}
+\begin{problem}{12-25}
+考虑关联函数 $g(r;t,h)$，其中 $h>0$。假设 $t\ge0$ 时，$g(r)\sim e^{-r/\xi(t,h)}$ 乘以 $r$ 的某个幂次，且 $\xi(0,h)\sim h^{-\nu^c}$。证明 $\nu^c=\nu/\Delta$。随后假设磁化率 $\chi(0,h)\sim h^{-\gamma^c}$，证明 $\gamma^c=\gamma/\Delta=(\delta-1)/\delta$。
+\end{problem}
+\begin{problem}{12-26}
+液态 $^4\mathrm{He}$ 在 $T\simeq2.17\,\mathrm K$ 处发生超流相变。复序参量 $\Psi$ 与玻色凝聚密度 $\rho_0$ 的关系为 $\rho_0\sim|\Psi|^2\sim|t|^{2\beta}$（$t\lesssim0$）；超流密度 $\rho_s\sim|t|^\nu$。证明 $(\rho_0/\rho_s)\sim|t|^{\eta\nu}$。
+\end{problem}
+\begin{problem}{12-27}
+当 $T$ 从下方趋近 $T_c$ 时，液体表面张力 $\sigma$ 趋近零，定义 $\sigma\sim|t|^\mu$（$t\lesssim0$）。将 $\sigma$ 视为汽液分界面每单位面积的自由能，论证
+\[\mu=(d-1)\nu=\frac{(2-\alpha)(d-1)}d.\]
+\end{problem}

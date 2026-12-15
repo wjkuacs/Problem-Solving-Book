@@ -1,0 +1,157 @@
+\chapter{相互作用系统的统计力学：集团展开法}
+\section{课后习题}
+\begin{problem}{10-1}
+对于非理想气体人们有时采用萨瑟兰（Sutherland）势能：
+\[ u(r)=\begin{cases}+\infty,&r<D,\\-\epsilon(\sigma/r)^6,&r>D.\end{cases} \]
+利用这个势能，试确定经典气体的第二位力系数，并确定对气体定律的一级修正和对气体的各种热力学性质的一级修正。
+\end{problem}
+\begin{problem}{10-2}
+根据伦纳德–琼斯理论，如果假设分子间势具有形式：
+\[ u(r)=\frac A{r^m}-\frac B{r^n}, \]
+则能很好地解释大多数气体的物理行为，这里 $n$ 几乎等于 6，而 $m$ 在 11 和 13 之间。试确定伦纳德–琼斯气体的第二位力系数，并将结果与范德瓦尔斯气体的结果进行比较（请参看（10.3.8）式）。
+
+原书式（10.3.8）：$\displaystyle B_2=a_2\lambda^3\simeq\frac{2\pi r_0^3}{3}\left(1-\frac{u_0}{kT}\right)$。
+\end{problem}
+\begin{problem}{10-3}
+(a) 试证明，对于遵从范德瓦尔斯物态方程（10.3.11）式的气体，有
+\[ C_P-C_V=Nk\left\{1-\frac{2a}{kTv^3}(v-b)^2\right\}^{-1}. \]
+(b) 再求证，对于具有恒定比热 $C_V$ 的范德瓦尔斯气体，绝热过程的方程为
+\[ (v-b)T^{C_V/Nk}=\mbox{\songti 常数}. \]
+试将这个结果与（1.4.30）式进行比较。
+
+(c) 进一步证明，由于气体（向真空中）膨胀，体积从 $V_1$ 变到 $V_2$ 所引起的温度变化为
+\[ T_2-T_1=\frac{N^2a}{C_V}\left(\frac1{V_2}-\frac1{V_1}\right). \]
+
+原书范德瓦尔斯方程为 $(P+a/v^2)(v-b)=kT$，理想气体绝热关系（1.4.30）为 $PV^\gamma=\mbox{\songti 常数}$、$TV^{\gamma-1}=\mbox{\songti 常数}$。原书本题将范德瓦尔斯方程编号写为（10.3.11），但该版正文中相应方程实际编号为（10.3.9）。
+\end{problem}
+\begin{problem}{10-4}
+若气体的体胀系数 $\alpha$ 和等温体积弹性模量 $B$ 分别由经验公式给出为：
+\[ \alpha=\frac1T\left(1+\frac{3a'}{vT^2}\right),\qquad
+B=P\left(1+\frac{a'}{vT^2}\right)^{-1}, \]
+这里 $a'$ 是一个恒定参数。试证明，上述表达式彼此是相容的，并导出这种气体的物态方程。
+\end{problem}
+\begin{problem}{10-5}
+求证，气体的一级焦耳–汤姆孙（Joule–Thomson）系数的公式为：
+\[ \left(\frac{\partial T}{\partial p}\right)_H=\frac1{C_P}\left(T\frac{\partial(a_2\lambda^3)}{\partial T}-a_2\lambda^3\right), \]
+这里 $a_2(T)$ 是气体的第二位力系数，$H$ 是焓（请看（10.2.1）式）。并在粒子间具有相互作用
+\[ u(r)=\begin{cases}+\infty,&0<r<D,\\-u_0,&D<r<r_1,\\0,&r_1<r<\infty\end{cases} \]
+的气体中，试导出焦耳–汤姆孙系数的显式表达式和讨论系数对温度的依赖性。
+
+原书式（10.2.1）：$\displaystyle Pv/(kT)=\sum_{l=1}^\infty a_l(T)(\lambda^3/v)^{l-1}$，其中 $v=V/N$。
+\end{problem}
+\begin{problem}{10-6}
+假设氮气分子通过上题的势发生相互作用。利用下面所给的实验数据，试确定参数 $D$、$r_1$ 和 $u_0/k$ 的“最佳”经验值。
+\begin{center}
+\begin{tabular}{c|ccccc}
+$T/\mathrm K$ & 100 & 200 & 300 & 400 & 500 \\
+$a_2\lambda^3/(\mathrm{K/atm})$ & $-1.80$ & $-4.26\times10^{-1}$ & $-5.49\times10^{-2}$ & $+1.12\times10^{-1}$ & $+2.05\times10^{-1}$
+\end{tabular}
+\end{center}
+上题势函数为 $u(r)=+\infty$（$0<r<D$）、$-u_0$（$D<r<r_1$）、$0$（$r_1<r<\infty$）。
+\end{problem}
+\begin{problem}{10-7}
+试决定实际气体对理想气体的以下各种热力学量的最低阶修正：亥姆霍兹自由能、吉布斯自由能、熵、内能、焓和（定容及定压）比热。并讨论以习题 10.5 的势发生相互作用的分子气体中这些修正对温度的依赖性。
+
+习题 10.5 的势为 $u(r)=+\infty$（$0<r<D$）、$-u_0$（$D<r<r_1$）、$0$（$r_1<r<\infty$）。
+\end{problem}
+\begin{problem}{10-8}
+一个固体的分子以力 $F(r)=a(1/r)^5$ 相互吸引。今有每单位体积 $n$ 个分子所组成的两块半无限大固体，它们相距为 $d$，即固体充满 $x\leqslant0$ 或 $x\geqslant d$ 的整个空间。试计算在两块固体之间每单位表面积的吸引力。
+\end{problem}
+
+\begin{problem}{10-9}
+参考硬球气体相移 $\eta_l(k)$ 的公式（10.5.31），试证明对于 $kD\ll1$ 的情况，有
+\[ \eta_l(k)\simeq-\frac{(kD)^{2l+1}}{(2l+1)\{1\cdot3\cdots(2l-1)\}^2}. \]
+原书式（10.5.31）：$\displaystyle\eta_l(k)=\tan^{-1}\!\left[j_l(kD)/n_l(kD)\right]$，其中 $j_l$ 和 $n_l$ 分别为球贝塞尔函数和球诺依曼函数。
+\end{problem}
+\begin{problem}{10-10}
+今选择波函数 $\displaystyle u_p(\vec r)=V^{-1/2}e^{i\vec p\cdot\vec r/\hbar}$ 来描写一个自由粒子的运动，试写出对于一对无相互作用的玻色子或费米子的对称化波函数，并从第一性原理导出公式：
+\[ \langle1',2'|\widetilde U_2^{S/A}|1,2\rangle=\pm\langle2'|\widetilde W_1|1\rangle\langle1'|\widetilde W_1|2\rangle. \]
+\end{problem}
+\begin{problem}{10-11}
+对于具有自旋 $J$ 的粒子组成的气体，试求证
+\[ \bar b_2^S(J)=(J+1)(2J+1)\bar b_2^S(0)+J(2J+1)\bar b_2^A(0), \]
+和
+\[ \bar b_2^A(J)=J(2J+1)\bar b_2^S(0)+(J+1)(2J+1)\bar b_2^A(0). \]
+\end{problem}
+\begin{problem}{10-12}
+试证明：由“无自旋”粒子所组成的量子力学玻尔兹曼气体的系数 $\bar b_2$ 满足以下关系：
+\[ \bar b_2=\lim_{J\to\infty}\frac{\bar b_2^S(J)}{(2J+1)^2}
+=\lim_{J\to\infty}\frac{\bar b_2^A(J)}{(2J+1)^2}
+=\tfrac12[\bar b_2^S(0)+\bar b_2^A(0)]. \]
+利用（10.5.36）和（10.5.37）中的 Beth–Uhlenbeck 表达式求出 $\bar b_2$ 的值（到 $(D/\lambda)$ 的第 5 阶），并把你的结果与 $\bar b_2$ 的经典值，即 $-(2\pi/3)(D/\lambda)^3$ 进行比较。
+
+原书（10.5.36）和（10.5.37）给出硬球情形的相互作用修正：
+\[ \bar b_2-\bar b_2^{(0)}=-2\frac D\lambda-\frac{10\pi^2}{3}\left(\frac D\lambda\right)^5-\cdots\quad\mbox{\songti（玻色子）}, \]
+\[ \bar b_2-\bar b_2^{(0)}=-6\pi\left(\frac D\lambda\right)^3+18\pi^2\left(\frac D\lambda\right)^5-\cdots\quad\mbox{\songti（费米子）}. \]
+\end{problem}
+\begin{problem}{10-13}
+利用位力展开方法以确定 $d$ 维对关联函数 $g(r)$ 前几个非平庸阶的贡献。试证明对关联函数具有形式 $g(r)=e^{-\beta u(r)}y(r)$，其中 $u(r)$ 是对势，$y(r)$ 是 $r$ 的光滑函数。试证明：甚至对于硬球相互作用情形，$y(r)$ 及其前几个导数都是连续的。
+\end{problem}
+\begin{problem}{10-14}
+对于硬球这一特别情形，位力物态方程中的压强可通过计算接触对关联函数来确定。试将对关联函数写成 $g(r)=e^{-\beta u(r)}y(r)$，并在一、二、三维情形下推导硬球方程（10.7.12）。［提示：对于硬球，玻尔兹曼因子 $e^{-\beta u(r)}$ 是阶跃函数。］
+
+原书式（10.7.12）：
+\[ \frac{P_{\mbox{\songti 硬球}}}{nkT}=\begin{cases}
+1+\eta g(D^+),&\eta=nD,\quad d=1,\\
+1+2\eta g(D^+),&\eta=\pi nD^2/4,\quad d=2,\\
+1+4\eta g(D^+),&\eta=\pi nD^3/6,\quad d=3.
+\end{cases} \]
+\end{problem}
+\begin{problem}{10-15}
+利用对关联函数 $g(r)$ 和数密度 $n$，推导最近邻粒子距离的概率分布 $w(r)$。试证在三维下
+\[ w(r)=4\pi nr^2g(r)\exp\left(-\int_0^r4\pi ns^2g(s)\,\mathrm ds\right), \]
+以及对于理想气体，平均最近邻距离是
+\[ r_1=\int_0^\infty rw(r)\,\mathrm dr=\Gamma\!\left(\frac43\right)\left(\frac{4\pi n}3\right)^{-1/3}. \]
+\end{problem}
+
+\begin{problem}{10-16}
+考虑一无限广延的气体，它被一假想的薄片分成 $A$ 和 $B$ 两个区域，薄片贯穿整个系统。气体分子通过势能函数 $u(r)$ 相互作用。试证明：在薄片 $A$ 侧的所有分子所受的平均净力 $F$（由在 $B$ 侧的所有分子所施加）垂直于薄片的平面，其（每单位面积）大小为
+\[ \frac FA=-\frac{2\pi n^2}{3}\int_0^\infty\left(\frac{\mathrm du}{\mathrm dr}\right)g(r)\,\mathrm dr. \]
+\end{problem}
+\begin{problem}{10-17}
+试证明：对于无相互作用的玻色或费米气体，对关联函数 $g(r)$ 的表达式为
+\[ g(r)=1\pm\frac{g_s}{n^2h^6}\left|\int_{-\infty}^{\infty}\frac{e^{i\vec p\cdot\vec r/\hbar}\,\mathrm d^3p}{e^{(p^2/2m-\mu)/kT}\mp1}\right|^2, \]
+其中 $g_s=2s+1$ 是自旋多重性因子。注意这里上面的符号适用于玻色子，下面的符号适用于费米子。
+
+［提示：可利用第 11 章阐述的二次量子化方法来求解这个习题。于是粒子密度算符 $\hat n$ 便由如下求和给出：
+\[ \sum_{\alpha,\beta}a_\alpha^\dagger a_\beta u_\alpha^*(\vec r)u_\beta(\vec r), \]
+其对角项与系统中的平均粒子密度直接相关。非对角项给出密度涨落算符 $(\hat n-n)$ 等；参见（11.1.25）式。］
+\end{problem}
+\begin{problem}{10-18}
+试证明：在费米子的简并气体情形（$T\ll T_F$），对于 $r\gg\hbar/p_F$，关联函数 $g(r)$ 变成以下形式：
+\[ g(r)-1=-\frac{3(mkT)^2}{4p_F^3\hbar r^2}\left\{\sinh\left(\frac{\pi mkTr}{p_F\hbar}\right)\right\}^{-2}. \]
+注意到随着 $T\to0$，这个表达式趋于极限形式
+\[ g(r)-1=-\frac{3\hbar}{4\pi^2p_Fr^4}\propto\frac1{r^4}. \]
+\end{problem}
+\begin{problem}{10-19}
+(a) 对于稀薄气体，对关联函数 $g(r)$ 可近似写为 $g(r)\simeq\exp\{-u(r)/kT\}$。试证明在这个近似下，位力物态方程（10.7.11）式取如下形式：
+\[ \frac{PV}{NkT}\simeq1-2\pi n\int_0^\infty f(r)r^2\,\mathrm dr, \]
+其中 $f(r)=\exp\{-u(r)/kT\}-1$ 是迈耶函数（10.1.6）式。
+
+(b) 对于硬球气体情形这个结果将是什么形式？请把你的结果与习题 1.4 的结果进行比较。
+
+原书式（10.7.11）：$\displaystyle P=nkT\left(1-\frac{n}{2dkT}\int\frac{\mathrm du}{\mathrm dr}\,r\,g(r)\,\mathrm d^dr\right)$，其中 $d$ 为维数。
+\end{problem}
+\begin{problem}{10-20}
+试证明：对温度为 $T$ 的流体，其压强和亥姆霍兹自由能可通过对等温压缩率的倒数从选定的密度到理想气体参考态进行热力学积分而确定。
+\end{problem}
+\begin{problem}{10-21}
+试证明：对于变量 $u_j$ 的一般性高斯分布，该变量线性组合的指数的平均遵循以下关系：
+\[ \left\langle\exp\left(\sum_j a_ju_j\right)\right\rangle
+=\exp\left[\frac12\left\langle\left(\sum_j a_ju_j\right)^2\right\rangle\right]. \]
+\end{problem}
+\begin{problem}{10-22}
+试计算 Carnahan–Starling 物态方程（10.3.25）的等温压缩率和亥姆霍兹自由能，并证明亥姆霍兹自由能为
+\[ \frac{\beta A}{N}=\frac{\beta A_{\mbox{\songti 理想}}}{N}+\frac{\eta(4-3\eta)}{(1-\eta)^2}, \]
+其中 $A_{\mbox{\songti 理想}}$ 是在相同密度下经典单原子气体的亥姆霍兹自由能。
+
+原书的 Carnahan–Starling 方程为 $\displaystyle P/(nkT)=(1+\eta+\eta^2-\eta^3)/(1-\eta)^3$，$\eta=\pi nD^3/6$。
+\end{problem}
+\begin{problem}{10-23}
+二维硬碟系统的位力展开式用二维填充率 $\eta=\pi nD^2/4$ 来表示，会给出如下级数：
+\[ \begin{aligned}
+\frac P{nkT}={}&1+2\eta+3.128018\eta^2+4.257854\eta^3+5.33689664\eta^4+6.363026\eta^5\\
+&+7.352080\eta^6+8.318668\eta^7+9.27236\eta^8+10.2161\eta^9+\cdots.
+\end{aligned} \]
+参见 Malijevsky and Kolafa (2008)。给出一些密切近似于这个级数的简单解析函数 $f(\eta)$。
+\end{problem}

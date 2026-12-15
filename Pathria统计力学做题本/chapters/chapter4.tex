@@ -1,0 +1,118 @@
+\chapter{巨正则系综}
+\section{课后习题}
+\begin{problem}{4-1}
+试证明在巨正则系综中，一个系统的熵为：
+\[ S=-k\sum_{r,s}P_{r,s}\ln P_{r,s}, \]
+其中，$P_{r,s}$ 是由方程（4.1.9）所给定的。
+
+原书方程（4.1.9）及其参数定义：
+\[ P_{r,s}=\frac{\exp(-\alpha N_r-\beta E_s)}{\displaystyle\sum_{r,s}\exp(-\alpha N_r-\beta E_s)},\qquad
+\alpha=-\frac{\mu}{kT},\quad\beta=\frac1{kT}. \]
+\end{problem}
+\begin{problem}{4-2}
+试证明下面论述的正确性，并解释其结果的物理意义，即“在热力学极限情况下（当系统的广延特性变成无限大，而其强度特性保持不变），只要考虑以下求和
+\[ \sum_{N_r=0}^{\infty}z^{N_r}Q_{N_r}(V,T) \]
+中最大的项，就可以计算出系统的 $q$ 势。”
+
+原书对 $q$ 势的定义为 $q=\ln\mathcal Q=\ln\sum_{r,s}\exp(-\alpha N_r-\beta E_s)$，其中 $z=e^{-\alpha}$。
+\end{problem}
+\begin{problem}{4-3}
+已知在体积为 $V^{(0)}$ 的容器中包含 $N^{(0)}$ 个分子，假设各种分子的位置之间不存在任何关联，试计算在（位于容器任何地方）一个体积为 $V$ 的区域中精确地包含 $N$ 个分子的概率 $P(N,V)$。
+
+(a) 试证明 $\overline N=N^{(0)}p$ 和 $(\Delta N)_{\mbox{\songti 方均根}}=\{N^{(0)}p(1-p)\}^{1/2}$，其中 $p=V/V^{(0)}$。
+
+(b) 试证明，倘若 $N^{(0)}p$ 和 $N^{(0)}(1-p)$ 两者都是大数，则函数 $P(N,V)$ 将采取高斯型分布。
+
+(c) 最后，倘若 $p\ll1$ 和 $N\ll N^{(0)}$，试证明，分布函数 $P(N,V)$ 将采用泊松型分布：
+\[ P(N)=e^{-\overline N}\frac{\overline N^{N}}{N!}. \]
+\end{problem}
+
+\begin{problem}{4-4}
+在巨正则系综里一个系统精确地具有 $N$ 个粒子的概率由
+\[ p(N)=\frac{z^NQ_N(V,T)}{\mathcal{Q}(z,V,T)} \]
+所给出。试证明这个论述是正确的，并求证在经典理想气体的情况，在巨正则系综中诸成员之间的粒子数分布为泊松型分布。试从一般公式（4.5.3）和从泊松型分布分别算出此系统的 $(\Delta N)$ 的方均根值。
+
+原书公式（4.5.3）：
+\[ \overline{(\Delta N)^2}=\overline{N^2}-\overline N^{\,2}=kT\left(\frac{\partial\overline N}{\partial\mu}\right)_{T,V}. \]
+\end{problem}
+\begin{problem}{4-5}
+试证：巨正则系综中的系统，其熵的表达式（4.3.20）也可写作
+\[ S=k\left[\frac{\partial}{\partial T}(Tq)\right]_{\mu,V}. \]
+原书表达式（4.3.20）为
+\[ S=kT\left(\frac{\partial q}{\partial T}\right)_{z,V}-Nk\ln z+kq. \]
+\end{problem}
+\begin{problem}{4-6}
+定义等压配分函数：
+\[ Y_N(P,T)=\frac1{\lambda^3}\int_0^\infty Q_N(V,T)e^{-\beta PV}\,\mathrm dV. \]
+试证明：在热力学极限下吉布斯自由能（4.7.1）正比于 $\ln Y_N(P,T)$。试估算经典理想气体的等压配分函数，并证明 $PV=NkT$。
+
+式中 $\lambda^3$ 是热德布罗意波长的立方，该因子只是使配分函数无量纲化，在热力学极限下对吉布斯自由能并没有贡献。原书公式（4.7.1）为
+\[ G(N,P,T)=U-TS+PV=A+PV=\mu(P,T)N. \]
+\end{problem}
+\begin{problem}{4-7}
+考虑一个无相互作用的双原子分子所组成的经典系统，整个系统处于温度为 $T$、体积为 $V$ 的盒子内。单个分子的哈密顿函数由下式给出：
+\[ H(\vec r_1,\vec r_2,\vec p_1,\vec p_2)=\frac{1}{2m}(p_1^2+p_2^2)+\frac12K|\vec r_1-\vec r_2|^2, \]
+试研究这个系统的热力学特性，包括 $\langle r_{12}^2\rangle$ 对 $T$ 的依存关系。
+\end{problem}
+\begin{problem}{4-8}
+试确定“磁化”原子（具有 $J=\frac12$ 和 $g=2$）的一个汽相系统的巨正则配分函数，这些原子除了具有动能之外，还可以具有磁势能等于 $\mu_{\mathrm B}H$ 或 $-\mu_{\mathrm B}H$，视它们与外加磁场 $H$ 的取向而定。试推导该系统的磁化强度的表达式，并计算当磁场在恒定体积和恒定温度下从 $H$ 降为零时会释放出多少热量？
+\end{problem}
+\begin{problem}{4-9}
+通过建立系统的巨配分函数，试讨论固汽两相的平衡问题（参看 4.4 节）。
+\end{problem}
+\begin{problem}{4-10}
+在有 $N_0$ 个吸附中心的表面上，有 $N(\leqslant N_0)$ 个气体分子吸附在它上面，试证明吸附分子的化学势为：
+\[ \mu=kT\ln\frac{N}{(N_0-N)a(T)}, \]
+其中 $a(T)$ 为单个吸附分子的配分函数。试通过构造该系统的配分函数和巨配分函数来求解这个问题（忽略被吸附分子间的相互作用）。
+\end{problem}
+\begin{problem}{4-11}
+试讨论在一个单成分系统内汽相和吸附相之间的平衡状态。试证明在汽相中的压强由朗谬尔方程
+\[ P_g=\frac{\theta}{1-\theta}\times\mbox{\songti （某一温度函数）} \]
+给出，其中 $\theta$ 是在系统平衡时被吸附分子所占据的吸附位置的比例。
+\end{problem}
+\begin{problem}{4-12}
+试证明对于巨正则系综中的系统具有以下关系：
+\[ \overline{NE}-\overline N\,\overline E=\left(\frac{\partial U}{\partial\overline N}\right)_{T,V}\overline{(\Delta N)^2}. \]
+\end{problem}
+\begin{problem}{4-13}
+量 $J$ 定义为：
+\[ J=E-N\mu=TS-PV. \]
+试证明，对于巨正则系综中的系统，有以下结果：
+\[ \overline{(\Delta J)^2}=kT^2C_V+\left\{\left(\frac{\partial U}{\partial\overline N}\right)_{T,V}-\mu\right\}^{2}\overline{(\Delta N)^2}. \]
+\end{problem}
+\begin{problem}{4-14}
+假设水的汽化潜热 $L_v=2260\,\mathrm{kJ/kg}$ 与温度无关，另外液相的比体积与汽相的比体积 $v_{\mbox{\songti 汽}}=kT/P_\sigma(T)$ 相比可忽略不计，对克劳修斯–克拉珀龙方程（4.7.7）做积分，以求出共存压强与温度的函数关系。把你的结果与实验测得的水从三相点到 $200\,{}^\circ\mathrm C$ 的蒸气压做比较。$373\,\mathrm K$ 下的平衡蒸气压是 $101\,\mathrm{kPa}=1\,\mathrm{atm}$。
+
+原书方程（4.7.7）：
+\[ \frac{\mathrm dP_\sigma}{\mathrm dT}=\frac{s_B-s_A}{v_B-v_A}=\frac{\Delta s}{\Delta v}=\frac{L}{T\Delta v},\qquad L=T\Delta s. \]
+\end{problem}
+\begin{problem}{4-15}
+假设冰的升华潜热 $L_s=2833\,\mathrm{kJ/kg}$ 与温度无关，另外固相的比体积与汽相的比体积 $v_{\mbox{\songti 汽}}=kT/P_\sigma(T)$ 相比可忽略不计，对克劳修斯–克拉珀龙方程（4.7.7）做积分，以求出共存压强与温度的函数关系。把你的结果与实验测得的冰从 $T=0$ 到三相点的蒸气压做比较。在三相点的平衡蒸气压是 $612\,\mathrm{Pa}$。
+
+原书方程（4.7.7）为 $\mathrm dP_\sigma/\mathrm dT=\Delta s/\Delta v=L/(T\Delta v)$。
+\end{problem}
+\begin{problem}{4-16}
+试计算水在三相点 $T=273.16\,\mathrm K$ 附近的固液相变线的斜率，给定融化的潜热是 $80\,\mathrm{cal/g}$，水的密度为 $1.00\,\mathrm{g/cm^3}$，冰的密度为 $0.92\,\mathrm{g/cm^3}$。估算 $P=100\,\mathrm{atm}$ 时的融化温度。
+\end{problem}
+\begin{problem}{4-17}
+试证明克劳修斯–克拉珀龙方程（4.7.7）确保了材料的每一根共存线都在三相点处“触及”第三个相；例如，固汽共存线的斜率值处于固液共存线和汽液共存线的斜率值之间。
+
+原书方程（4.7.7）为 $\mathrm dP_\sigma/\mathrm dT=\Delta s/\Delta v=L/(T\Delta v)$。
+\end{problem}
+\begin{problem}{4-18}
+利用图 4.3 所示的 $P$–$T$ 相图示意图，试画出氦 4 的 $P$–$V$ 相图示意图。
+\begin{center}
+\input{figures/chapter4/fig_4_3.tex}
+
+\small 图 4.3 氦 4 的 $P$–$T$ 相图示意图
+\end{center}
+图中 $S$、$L$、$V$ 分别表示固相、液相和汽相；临界点为 $T_c=5.19\,\mathrm K$、$P_c=227\,\mathrm{kPa}$。固液共存线始于 $T=0\,\mathrm K$ 的 $P_s=2.5\,\mathrm{MPa}$，并不与汽液共存线相交；虚线表示正常液体和超流相之间的连续相变，其在汽液共存线上的温度为 $T_\lambda=2.18\,\mathrm K$。
+\end{problem}
+\begin{problem}{4-19}
+利用在共存线上不同的两个相的压强 $P(\mu,T)$ 相等这一事实，试推导共存化学势的斜率与温度之间的函数关系，它与克劳修斯–克拉珀龙方程（4.7.7）等价。
+
+原书方程（4.7.7）为 $\mathrm dP_\sigma/\mathrm dT=\Delta s/\Delta v=L/(T\Delta v)$。
+\end{problem}
+\begin{problem}{4-20}
+考虑到水的液相质量密度大于固相质量密度这一事实，试作出其 $P$–$T$ 与 $P$–$V$ 相图示意图。
+\end{problem}

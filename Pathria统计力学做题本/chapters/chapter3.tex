@@ -1,0 +1,282 @@
+\chapter{正则系综}
+\section{课后习题}
+\begin{problem}{3-1}
+(a) 试从方程（3.2.14）和（3.2.35）出发，推导出公式（3.2.36）。
+
+(b) 试从方程（3.2.37）和（3.2.38）出发，推导出公式（3.2.39）和（3.2.40）。
+
+原书引用的公式如下（带撇的求和遍及满足系综约束的分布集合；竖线表示所有 $\omega_r$ 取 1）：
+\[ \langle n_r\rangle=\left.\omega_r\frac\partial{\partial\omega_r}\ln\Gamma\right|_{\omega=1},\qquad
+\langle n_r^2\rangle=\frac{\sum_{\{n_r\}}'n_r^2W\{n_r\}}{\sum_{\{n_r\}}'W\{n_r\}}
+=\left.\frac1\Gamma\left(\omega_r\frac\partial{\partial\omega_r}\right)^2\Gamma\right|_{\omega=1}, \]
+\[ \langle(\Delta n_r)^2\rangle=\left.\left(\omega_r\frac\partial{\partial\omega_r}\right)^2\ln\Gamma\right|_{\omega=1}. \]
+记 $F=\sum_j\omega_je^{-\beta E_j}$、$G=\sum_j\omega_jE_je^{-\beta E_j}$，则（3.2.37）和（3.2.38）为
+\[ \frac{\langle(\Delta n_r)^2\rangle}{\mathcal N}=\left.\omega_r\frac\partial{\partial\omega_r}\left[\frac{\omega_re^{-\beta E_r}}F+\left(-\frac GF+U\right)\omega_r\frac{\partial\beta}{\partial\omega_r}\right]\right|_{\omega=1},\qquad
+U=\left.\frac GF\right|_{\omega=1}. \]
+结果（3.2.39）和（3.2.40）为
+\[ \left.\left(\frac{\partial\beta}{\partial\omega_r}\right)_U\right|_{\omega=1}=\frac{E_r-U}{\langle E^2\rangle-U^2}\frac{\langle n_r\rangle}{\mathcal N},\quad
+\frac{\langle(\Delta n_r)^2\rangle}{\mathcal N}=\frac{\langle n_r\rangle}{\mathcal N}\left[1-\frac{\langle n_r\rangle}{\mathcal N}-\frac{\langle n_r\rangle}{\mathcal N}\frac{(E_r-U)^2}{\langle(E-U)^2\rangle}\right]. \]
+\end{problem}
+\begin{problem}{3-2}
+参看方程（3.2.25），试证明 $g''(x_0)$ 等于 $\langle(E-U)^2\rangle\exp(2\beta)$。由此说明方程（3.2.28）物理上等价于方程（3.6.9）。
+
+原书中 $x_0=e^{-\beta}$、$f(z)=\sum_r\omega_rz^{E_r}$，且 $\omega_r=1$ 时 $U=\langle E\rangle$；引用的公式为
+\[ g''(x_0)\simeq\frac{f''(x_0)}{f(x_0)}-\frac{U^2-U}{x_0^2},\quad
+\frac1{\mathcal N}\ln\Gamma=\ln f(x_0)-U\ln x_0-\frac1{\mathcal N}\ln x_0-\frac1{2\mathcal N}\ln\{2\pi\mathcal N g''(x_0)\}, \]
+\[ -kT\ln Q_N(V,T)\equiv A\simeq(U-TS)-\tfrac12 kT\ln(2\pi kT^2C_V). \]
+\end{problem}
+\begin{problem}{3-3}
+利用 $(1/n!)$ 是函数 $\exp(x)$ 的幂级数展开式中 $x^n$ 的系数这一特点，试通过鞍点积分法推导出这个系数的渐近公式。并将所得结果与对于 $(n!)$ 的斯特林公式进行比较。
+\end{problem}
+\begin{problem}{3-4}
+试验证 $(k/\mathcal N)\ln\Gamma$ 等于系统的（平均）熵，其中
+\[ \Gamma(\mathcal N,U)=\sum_{\{n_r\}}'W\{n_r\}. \]
+试证明如果我们只取上述求和中最大的项，即相应于最概然分布集合的项 $W\{n_r^*\}$，则实质上我们求得了 $\ln\Gamma$ 的相同值。请把这个结果与方程（3.6.3）相比较。
+
+［令人惊奇吗？完全不用大惊小怪，请注意以下例子：对于所有的 $N$，对二项式系数 ${}^NC_r=N!/[r!(N-r)!]$ 求和给出 $\sum_{r=0}^N{}^NC_r=2^N$，因此 $\ln\{\sum_{r=0}^N{}^NC_r\}=N\ln2$。现在，求和中的最大项相应于 $r\simeq N/2$；对于大的 $N$，最大项的对数几乎等于 $\ln(N!)-2\ln((N/2)!)\simeq N\ln N-2\frac N2\ln\frac N2=N\ln2$。］
+
+原书式（3.6.3）为 $\langle(\Delta E)^2\rangle=kT^2C_V$。
+\end{problem}
+\begin{problem}{3-5}
+利用热力学系统的亥姆霍兹自由能 $A(N,V,T)$ 必然具有系统的广延性质这一特点，试证明：
+\[ N\left(\frac{\partial A}{\partial N}\right)_{V,T}+V\left(\frac{\partial A}{\partial V}\right)_{N,T}=A. \]
+［请注意，这个结果就是众所周知的关系：$N\mu=A+PV\,(\equiv G)$。］
+\end{problem}
+\begin{problem}{3-6}
+(a) 假设一个给定的统计系统的可及状态总数为 $\Omega$，试证明当所有的 $\Omega$ 态都是等概率地出现时，由方程（3.3.13）所给出的系统的熵具有最大值。
+
+(b) 另一方面，倘若有一个系综，诸系统分享系综的能量（具有平均能量为 $\overline E$），试证明：当 $P_r\propto\exp(-\beta E_r)$ 时（其中 $\beta$ 为由给定的 $\overline E$ 值所确定的一个常数），由与上述形式上相同的表达式所给出熵具有最大值。
+
+(c) 进一步，倘若我们有一个系综，组成该系综的诸系统不仅分享系综的能量（具有平均能量为 $\overline E$），而且分享系综的粒子（具有平均粒子数为 $\overline N$），试证明：当 $P_{r,s}\propto\exp(-\alpha N_r-\beta E_s)$ 时［$\alpha$ 和 $\beta$ 分别为由给定的 $\overline N$ 和 $\overline E$ 所确定的常数］，则由上述类似表达式所给出的熵具有最大值。
+
+原书式（3.3.13）：$S=-k\sum_rP_r\ln P_r$。
+\end{problem}
+\begin{problem}{3-7}
+试证明，在相当一般的情形下，
+\[ C_P-C_V=-k\frac{\left[\dfrac\partial{\partial T}\left\{T\left(\dfrac{\partial\ln Q}{\partial V}\right)_T\right\}\right]_V^2}{\left(\dfrac{\partial^2\ln Q}{\partial V^2}\right)_T}>0. \]
+并验证对于理想气体这个量就是 $Nk$。
+\end{problem}
+\begin{problem}{3-8}
+试证明，对于理想气体，
+\[ \frac S{Nk}=\ln\left(\frac{Q_1}{N}\right)+T\left(\frac{\partial\ln Q_1}{\partial T}\right)_P. \]
+\end{problem}
+\begin{problem}{3-9}
+倘若一个单原子分子理想气体绝热膨胀到其初始体积的两倍，那么最后的压强与初始压强的比值是多少呢？倘若在此过程中给系统加入一定的热量，那么最后的压强将比上述情况下的压强是高还是低呢？试通过推导出 $P_f/P_i$ 比率的有关公式来给出答案。
+\end{problem}
+\begin{problem}{3-10}
+(a) 抽出圆柱形汽缸中的活塞以增加氦气样品的体积，发现最后的压强 $P_f$ 等于初始压强 $P_i$ 乘以 $(V_i/V_f)^{1.2}$ 倍，其中 $V_i$ 和 $V_f$ 分别为初始体积和最后体积。假设乘积 $PV$ 总是等于 $\frac23 U$，试求该气体的（i）能量和（ii）熵在该过程中究竟是增加、保持常量，还是减少呢？
+
+(b) 如果过程是可逆的，那么当气体体积增大一倍时，外界对气体所作的功和气体所吸收的热量是多少？取 $P_i=1\,\mathrm{atm}$、$V_i=1\,\mathrm{m^3}$。
+\end{problem}
+\begin{problem}{3-11}
+对于按照 $PV^n=\mbox{\songti 常量}$ 的定律而变化的气体，当从体积 $V_1$ 压缩到体积 $V_2$ 时，试确定对气体所作的功和气体所吸收的热量。
+\end{problem}
+\begin{problem}{3-12}
+倘若一个经典系统的“自由体积” $\overline V$ 由下列方程定义：
+\[ \overline V^{\,N}=\int e^{[\overline U-U(q_i)]/kT}\prod_{i=1}^N\mathrm d^3q_i, \]
+其中，$\overline U$ 是系统的平均势能，$U(q_i)$ 是作为分子位形的函数的实际势能，试证明：
+\[ S=Nk\left[\ln\left\{\frac{\overline V}{N}\left(\frac{2\pi mkT}{h^2}\right)^{3/2}\right\}+\frac52\right]. \]
+在何种意义上才有理由把 $\overline V$ 量称为该系统的“自由体积”呢？试通过研究一种特殊情况，即研究硬球气体的情形来证实本题的回答。
+\end{problem}
+\begin{problem}{3-13}
+(a) 试计算温度为 $T$、体积为 $V$，并由 $N_1$ 个质量为 $m_1$ 的分子和 $N_2$ 个质量为 $m_2$ 的分子所组成的理想气体的配分函数和主要的热力学性质。假定一个给定类型的分子彼此是不可分辨的，而一种类型的分子与另一种类型的分子之间是可以分辨的。
+
+(b) 试把上述结果与由质量为 $m$ 的全部是同一类型的 $(N_1+N_2)$ 个分子所组成的理想气体的结果进行比较，这时 $m(N_1+N_2)=m_1N_1+m_2N_2$。
+\end{problem}
+
+\begin{problem}{3-14}
+考虑 $N$ 个质量为 $m$ 的经典粒子组成的系统，粒子在一个体积为 $V=L^3$ 的立方盒子中运动。粒子之间通过短程对势 $u(r_{ij})$ 进行相互作用，并且每个粒子都与每个器壁通过短程作用势 $u_{\mbox{\songti 壁}}(z)$ 相互作用，这里 $z$ 是粒子与壁的垂直距离。试写出这个模型的拉格朗日函数，并利用勒让德变换确定哈密顿函数 $H$。
+
+(a) 试证量 $P=-(\partial H/\partial V)=-(1/3L^2)(\partial H/\partial L)$ 明显等于瞬时压强——即每单位面积上对器壁施加的力。
+
+(b) 试通过盒子内部粒子的相对位置 $\vec r_i=L\vec s_i$ 来重构拉格朗日函数，其中所有变量 $\vec s_i$ 都处于一个单位立方体内。使用勒让德变换通过这组变量来确定哈密顿函数。
+
+(c) 使用哈密顿函数的第二形式重新计算压强，证明现在压强包括三项贡献：（1）一项正比于动能；（2）一项与粒子对之间的作用力有关；（3）一项与作用在器壁上的力有关。试证在热力学极限下，与其他两项相比第三项贡献可忽略不计。请阐释贡献 1 和贡献 2，并与位力物态方程（3.7.15）做比较。
+
+原书式（3.7.15）：$\displaystyle P/(nkT)=1+\langle\sum_{i<j}\vec F(\vec r_{ij})\cdot\vec r_{ij}\rangle/(NdkT)$，其中 $n=N/V$、$d$ 为空间维数。
+\end{problem}
+\begin{problem}{3-15}
+试证明，由能量与动量关系为 $\epsilon=pc$（其中 $c$ 为光速）的 $N$ 个单原子分子所组成的极端相对论性气体的配分函数为：
+\[ Q_N(V,T)=\frac1{N!}\left\{8\pi V\left(\frac{kT}{hc}\right)^3\right\}^{N}. \]
+试研究这个系统的热力学特性，特别是验证：$PV=\frac13 U$、$U/N=3kT$ 和 $\gamma=\frac43$。其次，利用逆公式（3.4.7），试推导出这个系统的态密度 $g(E)$ 的表达式。
+
+原书式（3.4.7）：$\displaystyle g(E)=\frac1{2\pi i}\int_{\beta'-i\infty}^{\beta'+i\infty}e^{\beta E}Q(\beta)\,\mathrm d\beta$，其中 $\beta'>0$。
+\end{problem}
+\begin{problem}{3-16}
+试考虑与前一习题相类似的系统，但它是由 $3N$ 个在一维空间中运动的粒子所组成的，试证明在此情况下配分函数为：
+\[ Q_{3N}(L,T)=\frac1{(3N)!}\left[2L\left(\frac{kT}{hc}\right)\right]^{3N}, \]
+这里 $L$ 为可资用空间的“长度”。试将这个系统的热力学特性和态密度与前一习题中的系统的相应结果进行比较。
+\end{problem}
+\begin{problem}{3-17}
+倘若我们取（3.5.3）式中的 $f(q,p)$ 等于 $U-H(q,p)$，则显然有 $\langle f\rangle=0$。从形式上看，这将意味着：
+\[ \int[U-H(q,p)]e^{-\beta H(q,p)}\,\mathrm d\omega=0. \]
+试从这个方程求出正则系综中系统的能量涨落表达式（3.6.3）。
+
+原书式（3.5.3）和（3.6.3）分别为
+\[ \langle f\rangle=\frac{\int f(q,p)e^{-\beta H(q,p)}\,\mathrm d\omega}{\int e^{-\beta H(q,p)}\,\mathrm d\omega},\qquad
+\langle(\Delta E)^2\rangle=kT^2C_V. \]
+\end{problem}
+\begin{problem}{3-18}
+试求证，对于正则系综中的一个系统而言，
+\[ \langle(\Delta E)^3\rangle=k^2\left\{T^4\left(\frac{\partial C_V}{\partial T}\right)_V+2T^3C_V\right\}; \]
+特别是，对于理想气体，
+\[ \left\langle\left(\frac{\Delta E}{U}\right)^2\right\rangle=\frac2{3N},\qquad
+\left\langle\left(\frac{\Delta E}{U}\right)^3\right\rangle=\frac8{9N^2}. \]
+\end{problem}
+\begin{problem}{3-19}
+考虑量 $\mathrm dG/\mathrm dt$ 的长时间平均行为，其中 $G=\sum_iq_ip_i$，求证：（3.7.5）式成立就意味着（3.7.6）式也成立，反之亦然。
+
+原书式（3.7.5）和（3.7.6）分别为
+\[ \left\langle\sum_i p_i\frac{\partial H}{\partial p_i}\right\rangle=\left\langle\sum_i p_i\dot q_i\right\rangle=3NkT,\qquad
+\left\langle\sum_i q_i\frac{\partial H}{\partial q_i}\right\rangle=-\left\langle\sum_i q_i\dot p_i\right\rangle=3NkT. \]
+\end{problem}
+\begin{problem}{3-20}
+假如一个统计系统中，粒子之间的势能 $u(r)$ 是粒子坐标的 $n$ 次齐次函数，试证这个系统的位力 $\mathcal V$ 为：
+\[ \mathcal V=-3PV-nU, \]
+因此，平均动能 $K$ 为
+\[ K=-\tfrac12\mathcal V=\tfrac12(3PV+nU)=\frac{3PV+nE}{n+2}; \]
+这里 $U$ 表示该系统的平均势能，而 $E=K+U$。请注意，这个结果不仅对经典系统成立，对量子系统也同样成立。
+\end{problem}
+\begin{problem}{3-21}
+(a) 试计算在经典力学和量子力学两种情况下，一维谐振子按时间平均的动能和势能，并证明求得的结果与上一题所确立的结果（取 $n=2$）一致。
+
+(b) 类似地，基于（i）玻尔–索末菲模型和（ii）薛定谔模型考虑氢原子（$n=-1$）情形。
+
+(c) 最后，考虑行星围绕太阳运动的两种情形：（i）沿圆轨道运动；（ii）沿椭圆轨道运动。
+\end{problem}
+\begin{problem}{3-22}
+设一非谐振子的回复力正比于位移的立方，试证其平均动能二倍于平均势能。
+\end{problem}
+\begin{problem}{3-23}
+从经典正则配分函数（3.5.5）推导位力物态方程（3.7.15）式。试证明在热力学极限下，是粒子之间的项而不是那些来源于粒子与器壁相互作用的项占支配地位。
+
+引用的公式为
+\[ Q_N=\frac1{N!h^{3N}}\int e^{-\beta H(q,p)}\,\mathrm d^{3N}q\,\mathrm d^{3N}p,\qquad
+\frac P{nkT}=1+\frac1{NdkT}\left\langle\sum_{i<j}\vec F(\vec r_{ij})\cdot\vec r_{ij}\right\rangle, \]
+其中 $n=N/V$、$d$ 为空间维数。
+\end{problem}
+\begin{problem}{3-24}
+试证明，在相对论情况下，能量均分定理化为：
+\[ \left\langle m_0u^2(1-u^2/c^2)^{-1/2}\right\rangle=3kT, \]
+其中 $m_0$ 是粒子的静止质量，$u$ 是粒子的速率。
+\end{problem}
+\begin{problem}{3-25}
+试提出一种分子运动论的论证方法，以证明 $\sum_i p_i\dot q_i$ 正好等于 $3PV$。并由此证明，当不考虑相对论性的情况时，$PV=NkT$。
+\end{problem}
+\begin{problem}{3-26}
+$s$ 维谐振子的能量本征值可写成：
+\[ \epsilon_j=(j+s/2)\hbar\omega,\qquad j=0,1,2,\ldots. \]
+试证明第 $j$ 个能级具有多重性为 $(j+s-1)!/[j!(s-1)!]$。试求 $N$ 个这样的振子组成的系统的配分函数和主要的热力学性质，并把所得结果与相应的 $sN$ 个一维振子系统的结果进行比较，特别要证明化学势 $\mu_s=s\mu_1$。
+\end{problem}
+
+\begin{problem}{3-27}
+对于由 $N$ 个量子力学谐振子组成的系统，利用逆公式（3.4.7）和配分函数（3.8.15）式，试求出 $\ln g(E)$ 的渐近表达式。并由此证明：
+\[ \frac S{Nk}=\left(\frac E{N\hbar\omega}+\frac12\right)\ln\left(\frac E{N\hbar\omega}+\frac12\right)-\left(\frac E{N\hbar\omega}-\frac12\right)\ln\left(\frac E{N\hbar\omega}-\frac12\right). \]
+［提示：利用达尔文–福勒方法。］
+
+原书公式：$\displaystyle g(E)=\frac1{2\pi i}\int_{\beta'-i\infty}^{\beta'+i\infty}e^{\beta E}Q(\beta)\,\mathrm d\beta$，$\displaystyle Q_N(\beta)=\left[2\sinh(\beta\hbar\omega/2)\right]^{-N}$。
+\end{problem}
+\begin{problem}{3-28}
+(a) 当具有总能量为 $E$ 的 $N$ 个振子组成的系统处于热平衡态时，试问其中一个给定的振子处在量子态 $n$ 的概率 $p_n$ 是多少？［提示：利用（3.8.25）式。］并验证，当 $N\gg1$、$R\gg n$ 时，$p_n\simeq(\bar n)^n/(\bar n+1)^{n+1}$，其中 $\bar n=R/N$。
+
+(b) 当具有总能量为 $E$ 的 $N$ 个单原子分子组成的理想气体系统处于热平衡态时，试求证一个给定的分子，其能量在 $\epsilon$ 附近所具有的概率正比于 $\exp(-\beta\epsilon)$，其中 $\beta=3N/2E$。［提示：利用（3.5.16）式并假设 $N\gg1$ 和 $E\gg\epsilon$。］
+
+原书式（3.8.25）给出 $R$ 个能量子分配给 $N$ 个振子的方式数：$\displaystyle (R+N-1)!/[R!(N-1)!]$，其中 $R=(E-\tfrac12N\hbar\omega)/(\hbar\omega)$；式（3.5.16）给出理想气体态密度 $\displaystyle g(E)=\frac{V^N(2\pi m)^{3N/2}}{N!h^{3N}\Gamma(3N/2)}E^{3N/2-1}$。
+\end{problem}
+\begin{problem}{3-29}
+一维经典非谐振子的势能可以写成：
+\[ V(q)=cq^2-gq^3-fq^4, \]
+这里 $c$、$g$ 和 $f$ 都是正的常数；当然可以假定 $g$ 和 $f$ 的数值是很小的。试证明非谐项对系统的热容量的一级贡献为
+\[ \frac32 k^2\left(\frac f{c^2}+\frac54\frac{g^2}{c^3}\right)T, \]
+而位置坐标 $q$ 的平均值求至相同量级为 $\displaystyle 3gkT/(4c^2)$。
+\end{problem}
+\begin{problem}{3-30}
+一个量子力学的一维非谐振子的能级可以近似表示为：
+\[ \epsilon_n=\left(n+\tfrac12\right)\hbar\omega-x\left(n+\tfrac12\right)^2\hbar\omega,\qquad n=0,1,2,\ldots. \]
+通常参数 $x\ll1$，表示非谐度。试证明，当取 $x$ 到一级和 $u\equiv\hbar\omega/kT$ 到第四级时，则 $N$ 个这样的振子组成的系统的比热为：
+\[ C=Nk\left[\left(1-\tfrac1{12}u^2+\tfrac1{240}u^4\right)+4x\left(\frac1u+\tfrac1{80}u^3\right)\right]. \]
+请注意，修正项随温度而增加。
+\end{problem}
+\begin{problem}{3-31}
+按照第 3.8 节的方法，试研究仅由两个本征值即 $0$ 和 $\epsilon$ 表征的 $N$ 个“费米振子”组成的系统的统计力学特性。
+\end{problem}
+\begin{problem}{3-32}
+已知给定物理系统可资用的量子态是：（i）一群具有共同能量值 $\epsilon_1$ 的 $g_1$ 个等概率的态；（ii）一群具有共同能量值 $\epsilon_2$ 的 $g_2$ 个等概率的态，$\epsilon_2>\epsilon_1$。试证明该系统的熵为
+\[ S=-k[p_1\ln(p_1/g_1)+p_2\ln(p_2/g_2)], \]
+这里 $p_1,p_2$ 分别为该系统处于第 1 群和第 2 群的状态中的概率，且 $p_1+p_2=1$。
+
+(a) 假定 $p_i$ 由正则分布给出，试证明
+\[ S=k\left[\ln g_1+\ln\{1+(g_2/g_1)e^{-x}\}+\frac{x}{1+(g_1/g_2)e^x}\right], \]
+这里 $x=(\epsilon_2-\epsilon_1)/kT$，且假定为正值。并将 $g_1=g_2=1$ 的特殊情形与前道习题的费米振子的结果进行比较。
+
+(b) 试根据由系统的配分函数推导出来的熵 $S$ 来验证上述表达式的正确性。
+
+(c) 试检验当 $T\to0$ 时，$S\to k\ln g_1$，并阐明这个结果的物理意义。
+\end{problem}
+
+\begin{problem}{3-33}
+硫酸钆盐服从朗之万的顺磁性理论，直至开氏温度大约几度左右，其分子磁矩为 $7.2\times10^{-23}\,\mathrm{A\,m^2}$。试求在场通量密度为 $2\,\mathrm{Wb/m^2}$ 的磁场中，温度为 $2\,\mathrm K$ 下该盐的磁饱和度。
+\end{problem}
+\begin{problem}{3-34}
+氧是一种服从朗之万的顺磁性理论的顺磁性气体，在 $293\,\mathrm K$ 和 $1\,\mathrm{atm}$ 下，其每单位体积的磁化率为 $1.80\times10^{-6}$ MKS 单位。试求氧的分子磁矩，并把结果与玻尔磁子（约等于 $9.27\times10^{-24}\,\mathrm{A\,m^2}$）进行比较。
+\end{problem}
+\begin{problem}{3-35}
+(a) 一个由 $N$ 个无相互作用的双原子分子（每个分子的电偶极矩为 $\mu$）所组成的气体系统，处在强度为 $E$ 的外电场中，分子的能量将由平动能、转动能，再加上在外场中的取向的势能所组成：
+\[ \epsilon=\frac{p^2}{2m}+\left\{\frac{p_\theta^2}{2I}+\frac{p_\varphi^2}{2I\sin^2\theta}\right\}-\mu E\cos\theta, \]
+这里 $I$ 是分子的转动惯量。试研究包括电极化强度和介电常量在内的系统的热力学性质。假设（i）系统是一个经典系统；（ii）$|\mu E|\ll kT$。
+
+(b) $\mathrm H_2\mathrm O$ 分子的电偶极矩为 $1.85\times10^{-18}$（静电单位）。试在上述理论的基础上计算在 $100\,{}^\circ\mathrm C$ 和 $1\,\mathrm{atm}$ 下蒸汽的介电常数。
+\end{problem}
+\begin{problem}{3-36}
+试考虑取向分别在 $(\theta,\varphi)$ 和 $(\theta',\varphi')$ 方向的一对电偶极子 $\mu$ 和 $\mu'$；假定它们的中心之间的距离 $R$ 是固定的。在此取向情况下，势能为：
+\[ -\frac{\mu\mu'}{R^3}\{2\cos\theta\cos\theta'-\sin\theta\sin\theta'\cos(\varphi-\varphi')\}. \]
+现在，考虑该电偶极子处在热平衡态下，它们的取向由正则分布所支配。试证明在高温下偶极子之间的平均作用力为
+\[ -2\frac{\mu\mu'}{kT}\frac{\widehat{\vec R}}{R^7}, \]
+$\widehat{\vec R}$ 是联心线方向的单位矢量。
+\end{problem}
+\begin{problem}{3-37}
+试计算磁偶极子系统的配分函数的高温近似值。求证在一般的情况下，居里常量为：
+\[ C_J=\frac{N_0g^2\mu_{\mathrm B}^2}{k}\overline{m^2}. \]
+并由此推导公式（3.9.26）。
+
+原书式（3.9.26）：$\displaystyle C_J=N_0g^2\mu_{\mathrm B}^2J(J+1)/(3k)=N_0\mu^2/(3k)$。
+\end{problem}
+\begin{problem}{3-38}
+用积分来代替（3.9.18）式中的求和，试求 $Q_1(\beta)$ 的值，并讨论由此得出的热力学量。试把这些结果与从朗之万理论所得出的结果进行比较。
+
+原书式（3.9.18）：$\displaystyle Q_1(\beta)=\sum_{m=-J}^{J}\exp(\beta g\mu_{\mathrm B}mH)$。
+\end{problem}
+\begin{problem}{3-39}
+设银蒸气原子或平行于外磁场方向排列，或是反平行排列，并且每一个原子都具有磁矩 $\mu_{\mathrm B}$（$g=2$，$J=\frac12$），试求在磁通量密度为 $0.1\,\mathrm{Wb/m^2}$ 的磁场中温度为 $1000\,\mathrm K$ 的银蒸气，平行于或反平行于磁场方向的原子各占的份额。
+\end{problem}
+\begin{problem}{3-40}
+(a) 试求证，对于任何可磁化物质，在恒定磁场 $H$ 和恒定平均磁化强度 $M$ 时的热容量之间的关系式为
+\[ C_H-C_M=-T\left(\frac{\partial H}{\partial T}\right)_M\left(\frac{\partial M}{\partial T}\right)_H. \]
+(b) 试求证，对于服从居里定律的顺磁性物质，$\displaystyle C_H-C_M=CH^2/T^2$，其中方程式右边的 $C$ 表示给定样品的居里常量。
+\end{problem}
+\begin{problem}{3-41}
+将由 $N$ 个自旋所组成并处于负温度（$E>0$）下的系统与一个由 $N'$ 个分子组成的理想气体温度计相接触。试问，它们相互处于平衡状态时的性质会是怎样的？它们的共同温度将会是正值还是负值？它将会以何种方式受到比率 $N'/N$ 的影响？
+\end{problem}
+\begin{problem}{3-42}
+在微正则系综下考虑 3.10 节研究过的 $N$ 个磁偶极子的系统。写出该系统能量为 $E$ 时可能的微观态的数目 $\Omega(N,E)$，计算 $S(N,E)$ 和 $T(N,E)$，并将你的结果与（3.10.8）式和（3.10.9）式进行比较。
+
+原书中每个磁偶极子能量为 $\pm\epsilon$，引用的公式是
+\[ \frac1T=\frac{k}{2\epsilon}\ln\frac{N\epsilon-U}{N\epsilon+U},\quad
+\frac S{Nk}=-\frac{N\epsilon+U}{2N\epsilon}\ln\frac{N\epsilon+U}{2N\epsilon}-\frac{N\epsilon-U}{2N\epsilon}\ln\frac{N\epsilon-U}{2N\epsilon}. \]
+\end{problem}
+\begin{problem}{3-43}
+考虑一个带电粒子（非偶极子）系统，它遵循经典力学和经典统计。试证明该系统的磁化率恒等于零（Bohr–van Leeuwen 定理）。
+
+［请注意，存在磁场 $\vec H=\vec\nabla\times\vec A$ 时，这个系统的哈密顿函数将是 $\vec p_j+(e_j/c)\vec A(\vec r_j)$ 的函数，而不仅是 $\vec p_j$ 的函数。我们必须证明系统的配分函数与外场无关。］
+\end{problem}
+\begin{problem}{3-44}
+熵 $S$ 的表达式（3.3.13）式等价给出了香农所定义的一条消息中所包含的信息 $I=-\sum_rP_r\ln P_r$（Shannon, 1949），其中 $P_r$ 表示消息 $r$ 的概率。
+
+(a) 求证：若所有消息的概率都是相同的，则信息量具有最大值。任何其他的概率分布都导致信息量减少。以英语为例，“e”比“z”更常用，所以 $P_e>P_z$，因此，在英语消息中每个字符的信息量是小于可能达到的最优值的（最优值基于英语文本中所用到的不同字符的数目）。
+
+(b) 文本中的信息量也受该文本中字符之间的关联所影响。例如，在英语中，跟在“q”后面的总是“u”，这样这对字符所包含的信息量就同单独的“q”一样。用 $r$ 标识的字符后面紧跟 $r'$ 字符的概率为 $P_{r,r'}=P_rP_{r'}G_{r,r'}$，其中 $G_{r,r'}$ 是字符对关联函数。若一对字符没有关联，则 $G_{r,r'}=1$。试证明若字符是无关联的，则双字符消息中所包含的信息量两倍于单字符消息的信息量，而关联（$G_{r,r'}\ne1$）会使得信息量减少。［提示：利用不等式 $\ln x\leqslant x-1$。］
+
+(c) 试编写一个计算机程序，通过确定单字符的概率 $P_r$ 和字符对的关联 $G_{r,r'}$，来确定文本中每个字符的信息量。计算机通常以每个字符占一个完整的字节的方式来存储信息。由于一个字节能存储 $256$ 个不同的消息，所以每字节所能够包含的信息量是 $\ln256=8\ln2\equiv8$ 比特。试证明你的文本文件中每个字符的信息量比 $8$ 比特要小得多，并解释为什么无损（不牺牲文件所包含的任何信息）减小计算机文件大小的文件压缩算法是可能的。
+
+原书式（3.3.13）：$S=-k\sum_rP_r\ln P_r$。
+\end{problem}

@@ -1,0 +1,9 @@
+\begin{tikzpicture}[x=0.65cm,y=2cm,>=stealth]
+\draw[->] (-4.5,0)--(4.8,0) node[right] {$x$};
+\draw[->] (-4.5,0)--(-4.5,1.25) node[left] {$(e^{x-\xi}+1)^{-1}$};
+\draw[domain=-4:4,samples=100,thick] plot (\x,{1/(exp(\x)+1)});
+\draw[dashed] (-4,1)--(-2,1)--(2,0)--(4,0);
+\draw[dotted] (0,0)--(0,1);
+\foreach \x/\label in {-4/$\xi-4$,-2/$\xi-2$,0/$\xi$,2/$\xi+2$,4/$\xi+4$} \draw (\x,0.02)--(\x,-0.02) node[below] {\label};
+\node[left] at (-4.5,0.5) {$0.5$}; \node[left] at (-4.5,1) {$1$};
+\end{tikzpicture}

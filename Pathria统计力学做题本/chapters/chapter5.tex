@@ -1,0 +1,48 @@
+\chapter{量子统计学的表述形式}
+\section{课后习题}
+\begin{problem}{5-1}
+试计算在取 $\sigma_x$ 为对角元的表象中一个电子自旋的密度矩阵 $\rho_{mn}$。其次，试证明由此表象所得到的 $\langle\sigma_z\rangle$ 值恰好与第 5.3 节得到的结果相同。
+
+提示：这里所需的表象，是第 5.3 节中使用过的那个表象借助于幺正算符
+\[ \hat U=\begin{pmatrix}1/\sqrt2&1/\sqrt2\\-1/\sqrt2&1/\sqrt2\end{pmatrix} \]
+实行转换而得到的。原书第 5.3 节中磁场沿 $z$ 轴，$\hat H=-\mu_{\mathrm B}B\hat\sigma_z$，并得到 $\langle\sigma_z\rangle=\tanh(\beta\mu_{\mathrm B}B)$。
+\end{problem}
+\begin{problem}{5-2}
+试求证
+\[ \langle q|e^{-\beta\hat H}|q'\rangle=\exp\left[-\beta\hat H\left(-i\hbar\frac{\partial}{\partial q},q\right)\right]\delta(q-q'), \]
+其中 $\hat H(-i\hbar\partial/\partial q,q)$ 是 $q$ 表象中系统的哈密顿算符，在 $q$ 表象中，它形式地作用于狄拉克 $\delta$ 函数 $\delta(q-q')$ 上。试以适宜的形式写出 $\delta$ 函数并利用这个结果到以下两种情形：（i）一个自由粒子和（ii）一个线性谐振子。
+\end{problem}
+\begin{problem}{5-3}
+对于下列情形：（i）一个自由粒子和（ii）一个线性谐振子，试推导在动量表象中的密度矩阵 $\rho$；并按照第 5.3 节的思路研究密度矩阵的主要性质。
+\end{problem}
+\begin{problem}{5-4}
+试用非对称波函数（5.4.3）式，去代换对称波函数（5.5.7）式，来研究一个自由粒子系统的密度矩阵与配分函数。并证明上述做法既得不出吉布斯修正因子 $(1/N!)$，也得不出粒子间的空间相关。
+
+原书式（5.4.3）和（5.5.7）分别为
+\[ \psi_E(q)=\prod_{i=1}^N u_{\epsilon_i}(q_i),\qquad
+\psi_K(1,\ldots,N)=(N!)^{-1/2}\sum_P\delta_P P\{u_{\vec k_1}(1)\cdots u_{\vec k_N}(N)\}. \]
+其中 $P$ 遍及所有排列，对玻色子 $\delta_P=1$，对费米子 $\delta_P=(-1)^{[P]}$。
+\end{problem}
+\begin{problem}{5-5}
+试证在一级近似的情况下，$N$ 个无相互作用的、不可分辨的粒子系统的配分函数为：
+\[ Q_N(V,T)=\frac{1}{N!\lambda^{3N}}Z_N(V,T), \]
+这里，
+\[ Z_N(V,T)=\int\exp\left\{-\beta\sum_{i<j}v_s(r_{ij})\right\}\mathrm d^{3N}r, \]
+$v_s(r)$ 为（5.5.28）式中的统计势。并由此求出该系统物态方程的一级修正。
+
+原书式（5.5.28）：
+\[ v_s(r)=-kT\ln\left[1\pm\exp\left(-\frac{2\pi r^2}{\lambda^2}\right)\right], \]
+上、下号分别对应玻色子和费米子。
+\end{problem}
+\begin{problem}{5-6}
+试求在标准压强与温度下氢、氦和氧的简并性判别式 $(n\lambda^3)$ 的值。对于使此值变成近于 $1$ 从而量子效应变得重要的相应温度范围作出估计。
+\end{problem}
+\begin{problem}{5-7}
+试证明，当平均热波长 $\lambda$ 比（i）粒子间平均距离 $(V/N)^{1/3}$ 和（ii）粒子间势的特征长度 $r_0$ 小得多时，$N$ 个相互作用粒子系统的量子力学配分函数趋于经典的形式：
+\[ Q_N(V,T)=\frac1{N!h^{3N}}\int e^{-\beta E(q,p)}(\mathrm d^{3N}q\,\mathrm d^{3N}p). \]
+\end{problem}
+\begin{problem}{5-8}
+试证明佩尔斯提出的下列定理：“倘若 $\hat H$ 是一给定物理系统的厄米哈密顿算符，$\{\varphi_n\}$ 是满足问题的对称要求和边界条件的任意正交化波函数集合，则系统的配分函数满足以下不等式：
+\[ Q(\beta)\geqslant\sum_n\exp\{-\beta\langle\varphi_n|\hat H|\varphi_n\rangle\}, \]
+当 $\{\varphi_n\}$ 是哈密顿算符本身的本征函数的一个完全正交归一化集合时，等式成立。”
+\end{problem}

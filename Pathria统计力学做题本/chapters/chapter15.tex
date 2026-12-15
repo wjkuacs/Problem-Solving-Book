@@ -1,0 +1,125 @@
+\chapter{涨落和非平衡统计力学}
+\section{课后习题}
+\begin{problem}{15-1}
+利用热力学涨落关系
+\[\Delta S=\frac{C_V}{T}\Delta T+\left(\frac{\partial P}{\partial T}\right)_V\Delta V,\quad
+\Delta P=\left(\frac{\partial P}{\partial T}\right)_V\Delta T-\frac{\Delta V}{\kappa_TV},\]
+\[\overline{(\Delta T)^2}=\frac{kT^2}{C_V},\quad\overline{(\Delta V)^2}=kT\kappa_TV,\quad\overline{\Delta T\Delta V}=0,\]
+导出：(a) $\overline{\Delta T\Delta S}=kT$；(b) $\overline{\Delta P\Delta V}=-kT$；(c) $\overline{\Delta S\Delta V}=kT(\partial V/\partial T)_P$；(d) $\overline{\Delta P\Delta T}=kT^2C_V^{-1}(\partial P/\partial T)_V$。注意 (a)、(b) 也可直接从 $p\propto\exp[-(\Delta T\Delta S-\Delta P\Delta V)/(2kT)]$ 得出。
+\end{problem}
+\begin{problem}{15-2}
+确立独立变量 $\Delta S,\Delta P$ 的涨落概率分布
+\[p\propto\exp\left[-\frac{(\Delta S)^2}{2kC_P}-\frac{V\kappa_S(\Delta P)^2}{2kT}\right],\]
+并导出 $\overline{(\Delta S)^2}=kC_P$、$\overline{(\Delta P)^2}=kT/(V\kappa_S)$ 及 $\overline{\Delta S\Delta P}=0$。证明遵循习题 15-1 的步骤也可得到这些结果。
+\end{problem}
+\begin{problem}{15-3}
+若选 $E,V$ 为独立变量，涨落分布的指数中出现正比于 $\Delta E\Delta V$ 的交叉项。证明
+\[\overline{\Delta E\Delta V}=kT\left[T\left(\frac{\partial V}{\partial T}\right)_P+P\left(\frac{\partial V}{\partial P}\right)_T\right],\]
+并验证
+\[\overline{(\Delta V)^2}=kT\kappa_TV,\qquad\overline{(\Delta E)^2}=kT^2C_V+kT\kappa_TV\left[T\left(\frac{\partial P}{\partial T}\right)_V-P\right]^2.\]
+提示：对于 $p(x,y)\propto e^{-(ax^2+2bxy+cy^2)/2}$，利用高斯积分的对数微分得到
+\[\begin{pmatrix}\langle x^2\rangle&\langle xy\rangle\\\langle xy\rangle&\langle y^2\rangle\end{pmatrix}=\frac1{ac-b^2}\begin{pmatrix}c&-b\\-b&a\end{pmatrix}.\]
+\end{problem}
+\begin{problem}{15-4}
+固定点 $A,B$ 间一条长为 $l$ 的弦受恒定张力 $F$。证明距 $A$ 为 $x$ 的点的涨落位移满足
+\[\overline{y(x)^2}=\frac{kT}{Fl}x(l-x),\qquad\overline{y(x_1)y(x_2)}=\frac{kT}{Fl}x_1(l-x_2)\quad(x_2\ge x_1).\]
+提示：计算涨落能量 $\Phi$，再由 $p\propto e^{-\Phi/(kT)}$ 计算平均值。
+\end{problem}
+\begin{problem}{15-5}
+标准温度和压强下，气体子系统的体积 $V_A$ 必须小到多少，其中粒子数 $N_A$ 的均方根偏差才达到其平均值的 $1\%$？
+\end{problem}
+\begin{problem}{15-6}
+Pospisil 观测到半径 $0.4\times10^{-4}\,\mathrm{cm}$ 的煤烟粒子在水与甘油混合液中的布朗运动，液体温度 $18.8^\circ\mathrm C$、黏度 $0.0278\,\mathrm P$。在 $10\,\mathrm s$ 内观测到 $\overline{x^2}=3.3\times10^{-8}\,\mathrm{cm}^2$。利用这些数据确定玻尔兹曼常数 $k$。
+\end{problem}
+\begin{problem}{15-7}
+布朗粒子的总力为 $\vec{\mathcal F}(t)=-M\vec v(t)/\tau+\vec F(t)$，其中 $\vec F$ 为涨落力。证明
+\[\langle\vec v(t)\cdot\vec F(t)\rangle=3kT/\tau,\quad\langle\vec v(t)\cdot\vec{\mathcal F}(t)\rangle=0,\]
+\[\langle\vec r(t)\cdot\vec{\mathcal F}(t)\rangle=-3kT,\quad\langle\vec r(t)\cdot\vec F(t)\rangle=0.\]
+\end{problem}
+\begin{problem}{15-8}
+朗之万方程积分后得到（$\vec r(0)=0$）
+\[\vec r(t)=\tau\vec v(0)(1-e^{-t/\tau})+\tau\int_0^t[1-e^{-(t-u)/\tau}]\vec A(u)\,du.\]
+平方后利用随机加速度自关联函数的短时近似，导出 $\langle r^2(t)\rangle$ 的一般公式：
+\[\langle r^2(t)\rangle=\tau^2v^2(0)(1-e^{-t/\tau})^2+\frac{6kT\tau}{M}\left[t-2\tau(1-e^{-t/\tau})+\frac\tau2(1-e^{-2t/\tau})\right].\]
+\end{problem}
+\begin{problem}{15-9}
+用圈转式电流计探测微弱电流时，须确保偏转不是悬挂系统布朗运动引起的突跳。若超过 $4\theta_{\mathrm{rms}}=4\sqrt{kT/c}$ 的偏转不可能由布朗运动引起，用电流计周期 $\tau$ 和临界阻尼电阻 $R_c$ 表示可可靠记录的电流下限。
+\end{problem}
+\begin{problem}{15-10}
+(a) 将速度分量 $v_x$ 的朗之万方程 $\dot v_x=-v_x/\tau+A_x(t)$ 在很短时间 $\delta t$ 内积分，证明
+\[\frac{\langle\delta v_x\rangle}{\delta t}=-\frac{v_x}{\tau},\qquad\frac{\langle(\delta v_x)^2\rangle}{\delta t}=\frac{2kT}{M\tau}.\]
+(b) 建立分布函数 $f(v_x,t)$ 的福克尔--普朗克方程，利用上述系数导出显式分布，并研究各种情形，特别是 $t\gg\tau$。
+\end{problem}
+\begin{problem}{15-11}
+将谐振子的朗之万理论推广到 $t=0$ 时具有初位置 $x(0)$ 和初速度 $v(0)$ 的情况，运动方程为
+\[\ddot x+\tau^{-1}\dot x+\omega_0^2x=A(t).\]
+推导 $\langle x^2(t)\rangle$ 和 $\langle v^2(t)\rangle$，证明 $\omega_0\to0$ 时回到自由布朗粒子结果，而 $M\to0$ 时得到过阻尼极限的相关结果。
+\end{problem}
+\begin{problem}{15-12}
+将福克尔--普朗克方程推广到粒子在三维中作布朗运动的情形，确定方程的通解并研究其重要特点。
+\end{problem}
+\begin{problem}{15-13}
+统计静态变量 $y(t)$ 的自关联函数为
+\[(a)\quad K(s)=K(0)e^{-\alpha^2s^2}\cos(2\pi f^*s),\qquad
+(b)\quad K(s)=K(0)e^{-\alpha|s|}\cos(2\pi f^*s),\quad\alpha>0.\]
+确定并讨论两种情形的功率谱 $w(f)$，研究 $\alpha\to0$、$f^*\to0$ 以及二者同时趋零的极限。
+\end{problem}
+\begin{problem}{15-14}
+如果统计静态变量的自关联函数为
+\[K(s)=K(0)\frac{\sin(as)}{as}\frac{\sin(bs)}{bs},\qquad a>b>0,\]
+证明其功率谱为
+\[w(f)=\begin{cases}
+\dfrac{2\pi}{a}K(0),&0<f\le\dfrac{a-b}{2\pi},\\[3pt]
+\dfrac{2\pi}{ab}K(0)\left(\dfrac{a+b}{2}-\pi f\right),&\dfrac{a-b}{2\pi}\le f\le\dfrac{a+b}{2\pi},\\[3pt]
+0,&f\ge\dfrac{a+b}{2\pi}.
+\end{cases}\]
+验证功率谱的归一化，并考查 $b\to0$ 极限。
+\end{problem}
+\begin{problem}{15-15}
+(a) 令 $Y(t)=\int_u^{u+t}y(u')\,du'$，其中 $y$ 是具有功率谱 $w(f)$ 的统计静态变量。证明
+\[\langle Y^2(t)\rangle=\frac1{2\pi^2}\int_0^\infty\frac{w(f)}{f^2}[1-\cos(2\pi ft)]\,df,\]
+\[w(f)=4\pi f\int_0^\infty\frac{d}{dt}\langle Y^2(t)\rangle\sin(2\pi ft)\,dt
+=2\int_0^\infty\frac{d^2}{dt^2}\langle Y^2(t)\rangle\cos(2\pi ft)\,dt.\]
+由此得 $K_y(s)=\tfrac12d^2\langle Y^2(s)\rangle/ds^2$。
+
+(b) 将上述分析应用于布朗粒子，取 $y$ 为速度、$Y$ 为位移。
+\end{problem}
+\begin{problem}{15-16}
+证明朗之万方程中速度 $\vec v(t)$ 与随机加速度 $\vec A(t)$ 的功率谱满足
+\[w_v(f)=w_A(f)\frac{\tau^2}{1+(2\pi f\tau)^2},\qquad w_A(f)=\frac{12kT}{M\tau},\]
+其中 $\tau$ 是弛豫时间。
+\end{problem}
+\begin{problem}{15-17}
+速度关联函数的一般表达式为
+\[K_v(s)=v^2(0)e^{-|s|/\tau}+\left[\frac{3kT}{M}-v^2(0)\right]\left[e^{-|s|/\tau}-e^{-(2t+s)/\tau}\right].\]
+(a) 在 $s>0$ 时验证它与 $K_v(s)=v^2(0)e^{-(2t+s)/\tau}+(3kT/M)e^{-s/\tau}(1-e^{-2t/\tau})$ 等价。
+
+(b) 令 $S=(u_1+u_2)/2$、$s=u_2-u_1$，将 $K_v$ 代入 $\langle r^2(t)\rangle=\int_0^tdu_1\int_0^tdu_2\,K_v(u_2-u_1)$，推导习题 15-8 的公式。
+\end{problem}
+\begin{problem}{15-18}
+确定谐振子势中布朗粒子的响应函数虚部 $\chi''_{xx}(\omega)$ 与功率谱 $S_{xx}(\omega)$，证明它们通过涨落--耗散定理的经典极限 $\chi''_{xx}(\omega)=\omega S_{xx}(\omega)/(2kT)$ 相联系。
+\end{problem}
+\begin{problem}{15-19}
+考虑 $H(t)=H_0-h(t)B$，$\rho(t)=\rho_{\rm eq}+\delta\rho(t)$、$\rho_{\rm eq}=e^{-\beta H_0}/\operatorname{Tr}e^{-\beta H_0}$。从线性化运动方程
+\[\frac{\partial\delta\rho}{\partial t}=\frac1{i\hbar}\{[H_0,\delta\rho]-h(t)[B,\rho_{\rm eq}]\}\]
+推导线性响应密度矩阵
+\[\delta\rho(t)=\frac{i}{\hbar}\int_{-\infty}^t h(t')e^{-iH_0(t-t')/\hbar}[B,\rho_{\rm eq}]e^{iH_0(t-t')/\hbar}\,dt'.\]
+\end{problem}
+\begin{problem}{15-20}
+令 $G_{AB}(t)=\langle\delta A(t)\delta B(0)\rangle_{\rm eq}$，证明 $G_{AB}(t)=G_{BA}(-t-i\beta\hbar)$，并利用迹的循环性推导涨落--耗散定理
+\[\chi''_{AB}(\omega)=\frac1{2\hbar}(1-e^{-\beta\hbar\omega})S_{AB}(\omega),\quad S_{AB}(\omega)=\int_{-\infty}^{\infty}G_{AB}(t)e^{i\omega t}\,dt.\]
+\end{problem}
+\begin{problem}{15-21}
+利用习题 15-20 的关系证明经典极限下 $\chi''_{AB}(t)$ 变成 $\langle\dot A(t)B(0)\rangle/(2kT)$，并由此导出 $\chi''_{AB}(\omega)=\omega S_{AB}(\omega)/(2kT)$。
+\end{problem}
+\begin{problem}{15-22}
+对于按扩散方程扩散的单粒子，确定动力学结构因子的自扩散项
+\[S_{\mathrm{self}}(\vec k,\omega)=\int_{-\infty}^{\infty}\left\langle e^{-i\vec k\cdot[\vec r(t)-\vec r(0)]}\right\rangle e^{i\omega t}\,dt.\]
+假设过程为高斯分布，满足 $\langle e^f\rangle=\exp(\langle f^2\rangle/2)$。
+\end{problem}
+\begin{problem}{15-23}
+使用波长 $\lambda=632.8\,\mathrm{nm}$ 的氦氖激光器，确定水中 $90^\circ$ 激光散射时布里渊峰的角频率 $\omega_k$。水的热扩散系数 $D_T=1.4\times10^{-7}\,\mathrm{m^2/s}$。确定瑞利峰宽度，并证明能够很好地区分布里渊峰和瑞利峰。
+\end{problem}
+\begin{problem}{15-24}
+描述波长 $\lambda=632.8\,\mathrm{nm}$ 氦氖激光的拉曼散射动力学结构因子。相关能级的能量为 $0.05\,\mathrm{eV}$，该态寿命为 $1\,\mathrm{ps}$。在室温下，斯托克斯与反斯托克斯散射是否关于 $\omega\to-\omega$ 对称？
+\end{problem}

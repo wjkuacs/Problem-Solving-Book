@@ -1,0 +1,11 @@
+\begin{tikzpicture}[x=6.2cm,y=5.6cm,>=stealth]
+\draw[->] (0,0)--(.58,0) node[right] {$K$};\draw[->] (0,0)--(0,.29) node[above] {$L$};
+\foreach \x in {.1,.2,.3,.4,.5} \draw (\x,0)--(\x,.007) node[below,font=\scriptsize] {$\x$};
+\foreach \y in {.1,.2} \draw (0,\y)--(.007,\y) node[left,font=\scriptsize] {$\y$};
+\draw[thick] (.333,.111)--(.398,0);\fill (.333,.111) circle (1.1pt);\node[above left,font=\scriptsize] at (.333,.111) {$(K^*,L^*)$};
+\draw[->] (.397,.008)..controls (.37,.09) and (.20,.06)..(.02,.002);
+\draw[->] (.396,.01)..controls (.375,.08) and (.32,.09)..(.26,.065);
+\draw[->] (.34,.115)..controls (.37,.13) and (.4,.145)..(.43,.16);
+\draw[->] (.41,.005)..controls (.43,.13) and (.48,.21)..(.57,.285);
+\node[below,font=\scriptsize] at (.4,-.03) {$K_c$};
+\end{tikzpicture}

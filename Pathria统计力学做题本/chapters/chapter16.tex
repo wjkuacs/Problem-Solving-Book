@@ -1,0 +1,45 @@
+\chapter{计算机模拟}
+\section{课后习题}
+\begin{problem}{16-1}
+编写代码测试均匀伪随机数生成器。若没有现成生成器，可基于 L'Ecuyer 方法编写。检验平均值 $\langle x\rangle=1/2$、方差 $\langle x^2\rangle-\langle x\rangle^2=1/12$ 和对关联 $\langle x_{i+k}x_i\rangle=1/4$（$k\ne0$）。在二维单位正方形上生成数字对的直方图，检验分布是否均匀。
+\end{problem}
+\begin{problem}{16-2}
+编写代码测试高斯伪随机数生成器。若没有现成生成器，可用 Box--Muller 算法。检验 $\langle x\rangle=0$、$\langle x^2\rangle=1$ 及 $\langle x_{i+k}x_i\rangle=0$（$k\ne0$）。生成数字对的二维直方图，检验其是否为高斯统计分布。
+\end{problem}
+\begin{problem}{16-3}
+定义一系列关联随机数 $s_k=as_{k-1}+(1-a)\sigma_k$，其中 $\sigma_k$ 是均值零、方差为 1 的无关联高斯伪随机数，$0<a<1$。证明该序列呈零均值高斯分布，求其以 $a$ 表示的方差。编写代码计算和绘制关联函数，并与严格结果比较。
+\end{problem}
+\begin{problem}{16-4}
+编写 $N$ 个直径为 $D$ 的硬球在周长为 $L$ 的一维环上运动的蒙特卡罗代码，使用周期性边界条件。计算对关联函数并与习题 13-28 中的严格结果比较。系统压强满足
+\[\frac P{nkT}=1+nDg(D^+).\]
+将所得压强与从严格位形配分函数 $Z_N=L(L-ND)^{N-1}/N!$ 求得的压强比较。
+\end{problem}
+\begin{problem}{16-5}
+编写 $N$ 个直径 $D$ 的硬球在二维 $L\times L$ 方盒中运动的蒙特卡罗代码，在两个方向都取周期性边界条件。计算对关联函数，使用 $P/(nkT)=1+2\eta g(D^+)$ 确定标度化压强，并与近似形式 $P/(nkT)=(1+\eta/8)/(1-\eta)^2$ 比较，其中 $\eta=\pi nD^2/4$。
+\end{problem}
+\begin{problem}{16-6}
+编写二维 $L\times L$ 方盒内 $N$ 个硬球的蒙特卡罗代码，并加入单体重力能 $\sum_i mgy_i$，即按概率 $e^{-\beta mg\Delta y}$ 接受其他允许位形。在上下两壁使用刚性壁边界条件，确定平均数密度随竖直位置的变化。
+\end{problem}
+\begin{problem}{16-7}
+编写二维 $L\times L$ 方盒中 $N$ 个 Lennard--Jones 粒子的分子动力学代码，在两个方向使用周期性边界条件。使用位力方程确定标度化压强；计算并绘制系统的对关联函数。粒子对势为
+\[u(r)=4\varepsilon\left[\left(\frac Dr\right)^{12}-\left(\frac Dr\right)^6\right].\]
+\end{problem}
+\begin{problem}{16-8}
+编写二维方盒内 $N$ 个 Lennard--Jones 粒子的分子动力学代码，能量中加入 $\sum_i mgy_i$。水平方向取周期性边界条件，上下壁使用 WCA 排斥势，即 Lennard--Jones 势在 $r/D<2^{1/6}$ 的排斥部分加上 $\varepsilon$ 的平移，外部取零。证明每粒子平均动能与其高度无关，而平均标度化密度 $nD^2$ 随竖直位置变化。
+\end{problem}
+\begin{problem}{16-9}
+编写蒙特卡罗代码，模拟长度为 $L$ 的周期晶格上的一维零场伊辛模型。计算内能、比热及关联函数 $G(n)=\langle s_{i+n}s_i\rangle$，并与热力学极限的严格结果比较：
+\[\frac UN=-J\tanh(\beta J),\quad\frac{C_V}{Nk}=(\beta J)^2\operatorname{sech}^2(\beta J),\quad G(n)=(\tanh\beta J)^n.\]
+\end{problem}
+\begin{problem}{16-10}
+编写蒙特卡罗代码，模拟零外场周期 $L\times L$ 晶格上的二维最近邻伊辛模型。计算内能和比热随温度的变化，并与二维伊辛模型的严格结果比较。
+\end{problem}
+\begin{problem}{16-11}
+编写蒙特卡罗代码，模拟零外场周期 $L\times L$ 晶格上的二维最近邻伊辛模型。在包含临界点的温度范围内计算能量分布 $P(E)$，并利用它计算内能和比热随温度的变化，与有限晶格严格结果比较。
+\end{problem}
+\begin{problem}{16-12}
+编写蒙特卡罗代码模拟一维 $XY$ 模型，计算内能、比热、等温磁化率和对关联函数，并与一维 $n$ 矢模型取 $n=2$ 的解析结果比较。
+\end{problem}
+\begin{problem}{16-13}
+编写蒙特卡罗代码模拟二维 $XY$ 模型，计算内能、比热、等温磁化率和对关联函数，并与教材第 13.7 节的理论结果比较。
+\end{problem}

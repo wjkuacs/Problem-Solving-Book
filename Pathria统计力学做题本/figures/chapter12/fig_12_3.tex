@@ -1,0 +1,14 @@
+\begin{tikzpicture}[scale=.95,>=stealth]
+\draw[->] (0,0)--(6.4,0) node[right] {$V$};
+\draw[->] (0,0)--(0,3.65) node[above] {$P$};
+\draw[thick] (.45,3.45) .. controls (.75,2.65) and (1.05,2.37) .. (1.95,2.27) .. controls (3.5,2.06) and (4.4,1.7) .. (5.85,1.38) node[right] {$T>T_c$};
+\draw[thick] (.36,3.15) .. controls (.65,1.7) and (1.2,1.8) .. (2.25,1.8) .. controls (3.25,1.8) and (4.7,1.15) .. (5.7,.98) node[right] {$T=T_c$};
+\draw[thick] (.38,2.85) .. controls (.64,1.2) and (.88,.6) .. (1.55,.95) .. controls (2.15,1.28) and (2.5,1.65) .. (3.05,1.28) .. controls (3.9,.7) and (4.7,.55) .. (5.65,.35) node[right] {$T<T_c$};
+\draw[thick] (.8,1.05)--(3.35,1.05);
+\draw[dashed] (.8,1.05) .. controls (1.1,1.55) and (1.7,1.8) .. (2.25,1.8) .. controls (2.8,1.8) and (3.2,1.45) .. (3.35,1.05);
+\fill (2.25,1.8) circle (1.2pt); \node[above right] at (2.25,1.8) {临界点};
+\draw[densely dotted] (2.25,0) node[below] {$V_c$} -- (2.25,1.8);
+\draw[densely dotted] (.8,0) node[below] {$V_l$} -- (.8,1.05);
+\draw[densely dotted] (3.35,0) node[below] {$V_g$} -- (3.35,1.05);
+\draw (0,1.8) node[left] {$P_c$} -- (.08,1.8); \draw (0,1.05) node[left] {$P(T)$} -- (.08,1.05);
+\end{tikzpicture}

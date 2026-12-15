@@ -1,0 +1,221 @@
+\chapter{简单气体理论}
+\section{课后习题}
+\begin{problem}{6-1}
+试证明处于热平衡态下的理想气体的熵在玻色子的情况下为：
+\[ S=k\sum_\epsilon\bigl[\langle n_\epsilon+1\rangle\ln\langle n_\epsilon+1\rangle-\langle n_\epsilon\rangle\ln\langle n_\epsilon\rangle\bigr], \]
+而在费米子的情况下为
+\[ S=k\sum_\epsilon\bigl[-\langle1-n_\epsilon\rangle\ln\langle1-n_\epsilon\rangle-\langle n_\epsilon\rangle\ln\langle n_\epsilon\rangle\bigr]. \]
+并验证这些结果与一般公式
+\[ S=-k\sum_\epsilon\left\{\sum_n p_\epsilon(n)\ln p_\epsilon(n)\right\} \]
+的一致性，其中 $p_\epsilon(n)$ 为在 $\epsilon$ 状态下精确地存在 $n$ 个粒子的概率。
+\end{problem}
+\begin{problem}{6-2}
+对于所有三种统计法，试从各自的概率 $p_\epsilon(n)$ 表达式推导量 $\langle n_\epsilon^2\rangle-\langle n_\epsilon\rangle^2$ 的有关表达式。进而证明，有相当一般的关系式：
+\[ \langle n_\epsilon^2\rangle-\langle n_\epsilon\rangle^2=kT\left(\frac{\partial\langle n_\epsilon\rangle}{\partial\mu}\right)_T; \]
+并将上述结果与巨正则系综里的系统的相应结果，即（4.5.3）式进行比较。
+
+原书中，记 $x=ze^{-\beta\epsilon}$，则三种统计的概率分别为
+\[ p_\epsilon(n)_{\rm BE}=(1-x)x^n,\quad p_\epsilon(n)_{\rm FD}=\frac{x^n}{1+x}\ (n=0,1),\quad p_\epsilon(n)_{\rm MB}=e^{-x}\frac{x^n}{n!}. \]
+原书式（4.5.3）为 $\overline{(\Delta N)^2}=kT(\partial\overline N/\partial\mu)_{T,V}$。
+\end{problem}
+\begin{problem}{6-3}
+参考 6.2 节并试证明，如果限定能级 $\epsilon$ 的占有数 $n_\epsilon$ 取值为 $0,1,\ldots,l$，则该能级的平均占有数为
+\[ \langle n_\epsilon\rangle=\frac1{z^{-1}e^{\beta\epsilon}-1}-\frac{l+1}{(z^{-1}e^{\beta\epsilon})^{l+1}-1}. \]
+验证当 $l=1$ 时会得到 $\langle n_\epsilon\rangle_{\rm F.D.}$，$l\to\infty$ 时则会得到 $\langle n_\epsilon\rangle_{\rm B.E.}$。
+
+原书中 $z=e^{\beta\mu}$，两种平均占有数分别为
+\[ \langle n_\epsilon\rangle_{\rm F.D.}=\frac1{z^{-1}e^{\beta\epsilon}+1},\qquad
+\langle n_\epsilon\rangle_{\rm B.E.}=\frac1{z^{-1}e^{\beta\epsilon}-1}. \]
+\end{problem}
+\begin{problem}{6-4}
+由粒子电荷 $e$ 和粒子数密度 $n(\vec r)$ 所表征的带电粒子系统的势能为：
+\[ U=\frac{e^2}{2}\int\frac{n(\vec r)n(\vec r\,')}{|\vec r-\vec r\,'|}\,\mathrm d\vec r\,\mathrm d\vec r\,'+e\int n(\vec r)\varphi_{\mbox{\songti 外}}(\vec r)\,\mathrm d\vec r, \]
+其中，$\varphi_{\mbox{\songti 外}}(\vec r)$ 是外场的电势。假设除了附加常数之外，系统的熵由下面公式给出：
+\[ S=-k\int n(\vec r)\ln n(\vec r)\,\mathrm d\vec r, \]
+参看公式（3.3.13）。试利用这些公式，推导系统的粒子数密度 $n(\vec r)$ 和总电势 $\varphi(\vec r)$ 所满足的平衡方程式，已知系统的总电势为：
+\[ \varphi_{\mbox{\songti 外}}(\vec r)+e\int\frac{n(\vec r\,')}{|\vec r-\vec r\,'|}\,\mathrm d\vec r\,'. \]
+原书式（3.3.13）为 $S=-k\sum_r P_r\ln P_r$。
+\end{problem}
+\begin{problem}{6-5}
+试证明在遵循麦克斯韦–玻尔兹曼分布的一个系统中，分子能量值 $\epsilon$ 的方均根偏差是分子能量平均值 $\bar\epsilon$ 的 $\sqrt{2/3}$ 倍。并将这个结果同正则系综中的理想气体系统的结果（习题 3.18）相比较。
+
+原书习题 3.18 中理想气体的结果为
+\[ \left\langle\left(\frac{\Delta E}{U}\right)^2\right\rangle=\frac{2}{3N},\qquad
+\left\langle\left(\frac{\Delta E}{U}\right)^3\right\rangle=\frac{8}{9N^2}. \]
+\end{problem}
+
+\begin{problem}{6-6}
+试证明对于分子速率的任何分布律，不等式
+\[ \langle u\rangle\left\langle\frac1u\right\rangle\geqslant1 \]
+必成立。并验证对于麦克斯韦分布这个量为 $4/\pi$。
+\end{problem}
+\begin{problem}{6-7}
+已知炉内包含处于高温 $T$ 之下的气体，通过炉上的小窗可以观测到气体分子所发射的谱线。由于分子运动的缘故，每条谱线都呈现多普勒增宽。试证明具有波长 $\lambda$ 的谱线的相对强度 $I(\lambda)$ 的变化符合下式关系：
+\[ I(\lambda)\propto\exp\left\{-\frac{mc^2(\lambda-\lambda_0)^2}{2\lambda_0^2 kT}\right\}, \]
+其中 $m$ 是分子质量，$c$ 为光速，而 $\lambda_0$ 是谱线的平均波长。
+\end{problem}
+\begin{problem}{6-8}
+质量为 $m$ 的 $N$ 个粒子所组成的经典理想气体封闭于一长度为 $L$ 的竖直圆筒内，圆筒置于（加速度为 $g$ 的）均匀引力场中，气体处于热平衡；最后令 $N$ 和 $L$ 都趋于无穷。试推导该气体的配分函数，并导出主要热力学性质的表达式。试解释为何该系统的比热大于自由空间中相应系统的比热。
+\end{problem}
+
+\begin{problem}{6-9}
+\small
+基于离心机的铀浓缩：天然铀由两种同位素组成，它们是 $^{238}\mathrm U$ 和 $^{235}\mathrm U$，所占百分比分别为 $99.27\%$ 和 $0.72\%$。如果将六氟化铀 $\mathrm{UF}_6$ 注入内半径为 $R$ 的快速旋转空心金属圆柱体内，气体在内半径处平衡压强达到最大值，轴心与内半径之间同位素的浓度差使得 $^{235}\mathrm U$ 的浓度有浓缩。
+
+(a) 试写出以角速度 $\omega$ 旋转的柱坐标系中质量为 $m$ 的粒子的拉格朗日函数 $\mathcal L(\{q_k,\dot q_k\})$，并利用勒让德变换
+\[ \mathcal H(\{q_k,p_k\})=\sum_k p_k\dot q_k-\mathcal L \]
+证明在该柱坐标系中单粒子哈密顿函数 $\mathcal H$ 为
+\[ \mathcal H(r,\theta,z,p_r,p_\theta,p_z)=\frac{p_r^2}{2m}+\frac{(p_\theta-mr^2\omega)^2}{2mr^2}+\frac{p_z^2}{2m}-\frac{mr^2\omega^2}{2}. \]
+由于分子的内部自由度不影响密度（密度是位置的函数），因此可以忽略分子内部自由度。试证明：通过在直角坐标系和柱坐标系之间构造相空间积分的雅可比变换，可以把单粒子配分函数写作
+\[ Q_1(V,T)=\frac1{h^3}\int_{-\infty}^{\infty}\!\mathrm dp_r\int_{-\infty}^{\infty}\!\mathrm dp_\theta\int_{-\infty}^{\infty}\!\mathrm dp_z\int_0^R\!\mathrm dr\int_0^{2\pi}\!\mathrm d\theta\int_0^H\!\mathrm dz\,e^{-\beta\mathcal H}. \]
+估算封闭形式的配分函数 $Q_1$，并确定这个系统的亥姆霍兹自由能。
+
+(b) 试确定旋转圆柱体中 $N$ 个气体分子的数密度 $n(r)$ 与距轴心距离 $r$ 之间的函数关系。求证在 $\omega\to0$ 极限下，密度变成均匀的，其值为 $n=N/\pi R^2H$。试找出圆柱体内半径 $R$ 处的压强与圆柱体轴心上的压强之比，它是 $\omega$ 和 $R$ 的函数。
+
+(c) 当 $\omega R=500\,\mathrm{m/s}$ 时，试估算室温下两种不同同位素的六氟化铀 $\mathrm{UF}_6$ 气体的压强比。证明 $^{238}\mathrm U$ 的压强比比 $^{235}\mathrm U$ 的压强比大约大 $20\%$，因此，在轴心附近萃取的气体具有更高的 $^{235}\mathrm U$ 浓度。我们可以利用一系列离心机来提高 $^{235}\mathrm U$ 浓度，以生产出发电反应堆或核武器所用的裂变级铀。这一技术毫无疑问是核扩散可能性的主要关注点。
+\end{problem}
+\begin{problem}{6-10}
+(a) 试证明：如果温度是均匀的话，均匀重力场中经典气体的压强按照气压公式
+\[ P(z)=P(0)\exp\{-mgz/kT\} \]
+随高度而降低，其中各种符号具有它们通常的含义。
+
+(b) 试导出绝热大气的相应公式，即保持恒定的是 $(PV^\gamma)$，而不是 $(PV)$，并讨论在这样的大气下密度和温度随高度的变化。
+\end{problem}
+\begin{problem}{6-11}
+(a) 相对论性玻尔兹曼气体中粒子的能量动量关系是 $\epsilon=c(p^2+m_0^2c^2)^{1/2}$，试证明其动量分布由下式给出：
+\[ f(p)\,\mathrm dp=C e^{-\beta c(p^2+m_0^2c^2)^{1/2}}p^2\,\mathrm dp,\qquad
+C=\frac{\beta}{m_0^2cK_2(\beta m_0c^2)}, \]
+这里 $K_\nu(z)$ 是变型贝塞尔函数。
+
+(b) 检验在非相对论极限 $(kT\ll m_0c^2)$ 下，动量分布回到麦克斯韦分布：
+\[ f(p)\,\mathrm dp=\left(\frac{\beta}{2\pi m_0}\right)^{3/2}e^{-\beta p^2/2m_0}(4\pi p^2\,\mathrm dp), \]
+而在极端相对论极限 $(kT\gg m_0c^2)$ 下，我们求得
+\[ f(p)\,\mathrm dp=\frac{(\beta c)^3}{8\pi}e^{-\beta pc}(4\pi p^2\,\mathrm dp). \]
+(c) 验证下式普遍成立：$\langle pu\rangle=3kT$。
+\end{problem}
+\begin{problem}{6-12}
+(a) 考虑由后退壁反射的气体分子所经受的平动能量的损失，试推导对于非相对论性理想气体准静态绝热膨胀的著名方程式
+\[ PV^\gamma=\mbox{\songti 常数}, \]
+这里，$\gamma=(3a+2)/3a$，$a$ 为气体的总能与平动能之比。
+
+(b) 试证明，在极端相对论性气体的情况下，$\gamma=(3a+1)/3a$。
+\end{problem}
+\begin{problem}{6-13}
+(a) 试确定气体分子在单位时间内对单位面积器壁的碰撞数，已知气体分子入射角处于 $\theta$ 到 $\theta+\mathrm d\theta$ 之间。
+
+(b) 试确定气体分子在单位时间内对单位面积器壁的碰撞数，已知气体分子的速度处于 $u$ 和 $u+\mathrm du$ 之间。
+
+(c) 如果具有平动能大于 $10^{-19}\,\mathrm J$ 的分子 $AB$ 打到一个固态催化剂表面上，则分子 $AB$ 发生离解。试证明：当气体从 $300\,\mathrm K$ 升高到 $310\,\mathrm K$ 时，离解反应 $AB\to A+B$ 的速率增大一倍多。
+\end{problem}
+\begin{problem}{6-14}
+考虑体积为 $V$ 的容器内的麦克斯韦气体，其分子通过壁上面积为 $a$ 的开孔泻流。
+
+(a) 试证当容器内部分子的平均动能是 $\frac32 kT$ 时，泻流分子的平均动能是 $2kT$，$T$ 是准静态平衡温度。
+
+(b) 假设泻流过程非常缓慢，因此容器内部气体总是处于准静态平衡状态，试确定气体密度、温度和压强随时间变化的方式。
+\end{problem}
+\begin{problem}{6-15}
+处在 $30000\,\mathrm m$ 高度的一个聚乙烯气球用压强为 $10^{-2}\,\mathrm{atm}$ 和温度为 $300\,\mathrm K$ 的氦气充满。球的直径为 $10\,\mathrm m$，表面有许多直径为 $10^{-5}\,\mathrm m$ 的针孔。如果在 $1\,\mathrm h$ 内有 $1\%$ 的气体漏出去，则气球表面每 $\mathrm m^2$ 有多少个针孔？
+\end{problem}
+\begin{problem}{6-16}
+考虑两种玻尔兹曼气体 $A$ 和 $B$，它们的压强分别为 $P_A$ 和 $P_B$，温度分别为 $T_A$ 和 $T_B$，并处在空间的两个区域中，通过隔壁上狭缝保持两个区域之间的相连通（参看图 6.8）。
+\begin{center}
+\input{figures/chapter6/fig_6_8.tex}
+
+\small 图 6.8 发生双向泻流的气体 $A$ 和 $B$ 的分子
+\end{center}
+试证明建立动力学平衡的两类分子的相互泻流满足条件：
+\[ P_A/P_B=(m_AT_A/m_BT_B)^{1/2}, \]
+而不是条件 $P_A=P_B$（要是在流体动力学流动下建立平衡的话，这个条件本来是会满足的）。
+\end{problem}
+\begin{problem}{6-17}
+具有初始温度为 $T$ 的一个小球被置于温度为 $T_0$ 的玻尔兹曼理想气体中，假设入射到球上的分子首先被吸收，然后以球的温度发射出去，试确定球的温度随时间的变化。
+
+［请注意，球的半径可以假设为远比分子的平均自由程小得多。］
+\end{problem}
+\begin{problem}{6-18}
+试证明在麦克斯韦气体中两个分子的相对速率的平均值是一个分子对于器壁的平均速率的 $\sqrt2$ 倍。
+
+［请注意，在更普遍的条件下，对于方均根速率（不是平均速率）也有类似的结果。］
+\end{problem}
+\begin{problem}{6-19}
+从麦克斯韦气体中随机地取出总能量在 $E$ 和 $E+\mathrm dE$ 之间的两个分子的概率是多少？试证明：$\langle E\rangle=3kT$。
+\end{problem}
+
+\begin{problem}{6-20}
+已知在氦原子最低电子态 $^1S_0$ 和第一激发态 $^3S_1$ 之间的能量差为 $159843\,\mathrm{cm}^{-1}$。试计算在 $6000\,\mathrm K$ 温度下氦气中受激原子所占的相对分数。
+\end{problem}
+\begin{problem}{6-21}
+对于反应：$\mathrm H_2+\mathrm D_2\rightleftharpoons2\mathrm{HD}$，在温度高到足以对转动取经典近似的条件下，试推导出平衡常数 $K(T)$ 的表达式。并求证 $K(\infty)=4$。
+\end{problem}
+\begin{problem}{6-22}
+借助欧拉–麦克劳林公式（6.5.19），试推导按公式（6.5.29）和（6.5.30）所定义的 $r_{\mbox{\songti 偶}}$ 和 $r_{\mbox{\songti 奇}}$ 的高温展开式；并求出按公式（6.5.39）所定义的 $C_{\mbox{\songti 偶}}$ 和 $C_{\mbox{\songti 奇}}$ 的相应展开式，并将这些结果的数学趋向与图 6.7 中相应曲线的特性进行比较。也研究两个比热的低温行为，再次将结果与前述曲线的有关部分进行比较。
+
+原书引用的公式为
+\[ \sum_{n=0}^\infty f(n)=\int_0^\infty f(x)\,\mathrm dx+\tfrac12 f(0)-\tfrac1{12}f'(0)+\tfrac1{720}f^{(3)}(0)-\tfrac1{30240}f^{(5)}(0)+\cdots, \]
+\[ r_{\mbox{\songti 偶}}=\sum_{l=0,2,\ldots}(2l+1)e^{-l(l+1)\Theta_r/T},\quad
+r_{\mbox{\songti 奇}}=\sum_{l=1,3,\ldots}(2l+1)e^{-l(l+1)\Theta_r/T}, \]
+\[ C_{\mbox{\songti 偶／奇}}=Nk\frac{\partial}{\partial T}\left\{T^2\frac{\partial}{\partial T}\ln r_{\mbox{\songti 偶／奇}}\right\}. \]
+\begin{center}\input{figures/chapter6/fig_6_7.tex}
+
+\small 图 6.7 仲氢、正氢及其 $1:3$ 混合物的理论比热（依据原图示意重绘）\end{center}
+曲线 1、2 分别表示 $C_{\mbox{\songti 偶}}$、$C_{\mbox{\songti 奇}}$，曲线 3 为 $1:3$ 的加权平均。
+\end{problem}
+\begin{problem}{6-23}
+一个氢分子的原子间的势能由半经验莫尔斯势
+\[ V(r)=V_0\{e^{-2(r-r_0)/a}-2e^{-(r-r_0)/a}\} \]
+给出，这里 $V_0=7\times10^{-12}\,\mathrm{erg}$、$r_0=8\times10^{-9}\,\mathrm{cm}$ 和 $a=5\times10^{-9}\,\mathrm{cm}$。试计算转动能量量子和振动能量量子，并估算分子的转动模式和振动模式开始对氢气的比热产生贡献时的温度。
+\end{problem}
+\begin{problem}{6-24}
+试证明：由于转动的结果，双原子分子的核间距离平衡值的相对变化量为：
+\[ \frac{\Delta r_0}{r_0}\simeq\left(\frac{\hbar}{\mu r_0^2\omega}\right)^2J(J+1)=4\left(\frac{\Theta_r}{\Theta_v}\right)^2J(J+1), \]
+这里，$\omega$ 为分子振动态的角频率。并估算在典型情况中这个分数的数值。
+\end{problem}
+\begin{problem}{6-25}
+一个氧原子的基态具有以下精细结构的三重态：
+\[ \epsilon_{J=2}=\epsilon_{J=1}-158.5\,\mathrm{cm}^{-1}=\epsilon_{J=0}-226.5\,\mathrm{cm}^{-1}. \]
+试计算在原子氧的样品中在 $300\,\mathrm K$ 温度时占据不同的 $J$ 能级的原子的相对分数。
+\end{problem}
+\begin{problem}{6-26}
+试计算在 $5000\,\mathrm K$ 温度下 $\mathrm O_2$ 分子的第一受激电子态，即具有 $g_e=2$ 的 $^1\Delta$ 氧气的亥姆霍兹自由能和比热的贡献。$^1\Delta$ 态与基态（即具有 $g_e=3$ 的 $^3\Sigma$）的能量差为 $7824\,\mathrm{cm}^{-1}$。如果 $\mathrm O_2$ 分子的参量 $\Theta_r$ 和 $\Theta_v$ 在两种电子态中有不同值的话，那么它们会以什么方式影响这些结果呢？
+\end{problem}
+\begin{problem}{6-27}
+具有三个自由度的转子的转动能可以写成
+\[ \epsilon_{\mbox{\songti 转动}}=\frac{M_\xi^2}{2I_1}+\frac{M_\eta^2}{2I_2}+\frac{M_\zeta^2}{2I_3}, \]
+这里，$(\xi,\eta,\zeta)$ 是转动参考系中的坐标，其转轴与转子的主轴重合，而 $(M_\xi,M_\eta,M_\zeta)$ 是相应的角动量。试在转子的相空间中完成积分，并在经典近似下推导配分函数 $j^C_{\mbox{\songti 转动}}(T)$ 的表达式（6.5.41）。
+
+原书式（6.5.41）为
+\[ j^C_{\mbox{\songti 转动}}(T)=\pi^{1/2}\left(\frac{2I_1kT}{\hbar^2}\right)^{1/2}\left(\frac{2I_2kT}{\hbar^2}\right)^{1/2}\left(\frac{2I_3kT}{\hbar^2}\right)^{1/2}. \]
+\end{problem}
+\begin{problem}{6-28}
+试确定在标准温度和压强下，二氧化碳气体的平动、转动和振动对摩尔熵和摩尔比热的贡献。采用理想气体的公式并利用以下数据：分子量 $M=44.01$；$\mathrm{CO}_2$ 分子的转动惯量 $I=71.67\times10^{-40}\,\mathrm{g\,cm^2}$；不同振动方式的波数 $\bar\nu_1=\bar\nu_2=667.3\,\mathrm{cm}^{-1}$、$\bar\nu_3=1383.3\,\mathrm{cm}^{-1}$ 和 $\bar\nu_4=2439.3\,\mathrm{cm}^{-1}$。
+\end{problem}
+\begin{problem}{6-29}
+试确定在 $300\,\mathrm K$ 温度下氨的摩尔比热。采用理想气体的公式，并应用以下的数据：主转动惯量 $I_1=4.44\times10^{-40}\,\mathrm{g\,cm^2}$ 和 $I_2=I_3=2.816\times10^{-40}\,\mathrm{g\,cm^2}$；不同振动方式的波数 $\bar\nu_1=\bar\nu_2=3336\,\mathrm{cm}^{-1}$、$\bar\nu_3=\bar\nu_4=950\,\mathrm{cm}^{-1}$、$\bar\nu_5=3414\,\mathrm{cm}^{-1}$ 和 $\bar\nu_6=1627\,\mathrm{cm}^{-1}$。
+\end{problem}
+\begin{problem}{6-30}
+试从平衡条件（6.6.3）推导平衡浓度方程（6.6.6）。
+
+对反应 $\nu_A A+\nu_B B\rightleftharpoons\nu_X X+\nu_Y Y$，原书式（6.6.3）和（6.6.6）为
+\[ \nu_A\mu_A+\nu_B\mu_B=\nu_X\mu_X+\nu_Y\mu_Y,\qquad
+\frac{[X]^{\nu_X}[Y]^{\nu_Y}}{[A]^{\nu_A}[B]^{\nu_B}}=K(T)=\exp(-\beta\Delta\mu^{(0)}), \]
+其中 $[A]=n_A/n_0$ 等，$\Delta\mu^{(0)}=\nu_X\mu_X^{(0)}+\nu_Y\mu_Y^{(0)}-\nu_A\mu_A^{(0)}-\nu_B\mu_B^{(0)}$。
+\end{problem}
+\begin{problem}{6-31}
+利用下列数值确定 $2\mathrm{CO}+\mathrm O_2\rightleftharpoons2\mathrm{CO}_2$ 反应的平衡常数。当燃烧温度 $T=1500\,\mathrm K$ 时：$\beta\mu^{(0)}_{\mathrm{CO}_2}=-60.95$、$\beta\mu^{(0)}_{\mathrm{CO}}=-35.18$，以及 $\beta\mu^{(0)}_{\mathrm O_2}=-27.08$。利用这个数据计算 $[\mathrm O_2]=0.01$ 情形下的 $[\mathrm{CO}]/[\mathrm{CO}_2]$ 分数。对于 $T=600\,\mathrm K$ 的催化式排气净化器温度也做这样的计算，这里 $\beta\mu^{(0)}_{\mathrm{CO}_2}=-103.45$、$\beta\mu^{(0)}_{\mathrm{CO}}=-45.38$，以及 $\beta\mu^{(0)}_{\mathrm O_2}=-23.49$。
+\end{problem}
+\begin{problem}{6-32}
+通过基态能量变化 $\Delta\epsilon_0=2\epsilon_{\mathrm{NO}}-\epsilon_{\mathrm N_2}-\epsilon_{\mathrm O_2}$ 以及双原子分子的振动和转动配分函数（利用 6.5 节的结果），将 $\mathrm N_2+\mathrm O_2\rightleftharpoons2\mathrm{NO}$ 反应的平衡常数 $K(T)$ 表达出来。在一定的温度下，转动模是经典激发的，而振动模则被抑制，试预测这一温度范围；在更高的温度下，转动模和振动模都是经典激发的。
+\end{problem}
+\begin{problem}{6-33}
+假设在燃烧温度下平衡常数 $K(T)\gg1$，分析如下燃烧反应
+\[ \mathrm{CH}_4+2\mathrm O_2\rightleftharpoons\mathrm{CO}_2+2\mathrm H_2\mathrm O. \]
+试证明：在化学计量点或略小于化学计量点处进行燃烧（这样甲烷就有足够的氧气氧化），废气中 $\mathrm{CH}_4$ 含量会很低。确定 $\mathrm{CH}_4$ 的平衡量，用初始时 $\mathrm O_2$ 的余量将之表示出来。并根据数据 $\beta\mu^{(0)}_{\mathrm{CO}_2}=-60.95$、$\beta\mu^{(0)}_{\mathrm O_2}=-27.08$、$\beta\mu^{(0)}_{\mathrm{CH}_4}=-31.95$ 和 $\beta\mu^{(0)}_{\mathrm H_2\mathrm O}=-44.62$ 来确定 $T=1500\,\mathrm K$ 时的平衡常数。
+\end{problem}
+\begin{problem}{6-34}
+试确定以下反应中气体钠中的平衡电离分数：
+\[ \mathrm{Na}\rightleftharpoons\mathrm{Na}^++e^-. \]
+将所有三种反应物均视为理想经典单原子气体。钠的电离能是 $5.139\,\mathrm{eV}$，$\mathrm{Na}^+$ 自旋为零，电中性钠和自由 $e^-$ 两者自旋均为 $1/2$。试推导电中性等离子体的电离分数 $[\mathrm{Na}^+]/([\mathrm{Na}]+[\mathrm{Na}^+])$ 的萨哈方程，在总密度固定的情况下，它是温度的函数。选定一些总密度，绘制电离分数与温度的函数关系图。
+
+［注意到在 9.8 节中，我们将要涉及早期宇宙的复合时代中电离氢的分数与温度之间的函数关系，本题的计算与之非常相似。］
+\end{problem}
