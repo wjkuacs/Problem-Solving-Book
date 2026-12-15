@@ -1,22 +1,11 @@
 # 做题本构建工作流（Agent 执行手册）
 
-## 0.0 PDF 原有文字层：优先使用 PyMuPDF
-
-用户要求优先使用本机 PyMuPDF 处理 PDF：先用 `pymupdf.open` 读取书签与页数，提取原有文字层并渲染原页核对。可用入口：
-
-```powershell
-python scripts/pymupdf_extract/extract_text.py `
-  --pdf 'D:\Work\Problem-Solving-Book\书名做题本\原书.pdf' `
-  --pages '104-111,130' `
-  --output 'D:\Work\Problem-Solving-Book\书名做题本\md\pymupdf_text_layer_batch1'
-```
-
-页码从 1 开始，提取结果按页保存为未校对的 Markdown，并记录 PDF SHA-256、页码、PyMuPDF 版本、提取参数和空页情况；同参数成功产物可复用，参数冲突或缺失元数据时不要覆盖已有内容。`get_text` 仅提取 PDF **已有文字层**，不是图片 OCR：PDF 是扫描件或文字层错漏时，依 §0.1、§0.2 使用可用 OCR；即便文字层非空，也必须对照 PyMuPDF 渲染的原图核对题号、公式、段落、跨页及引用图。不得将无法核实的公式当作正确结果。各页扫描图可按原流程保存在做题本的 `ocr/`，临时视觉核对图可放 `_work/`。
+> **PDF / 图片识别优先级**：处理 PDF 或图片时**优先使用本机 Xiaomi-OCR-0（§0.1）**；仅当 Xiaomi-OCR-0 不可用（服务无法访问、依赖缺失、GPU 或上下文预检失败等）时，才切换到 **PyMuPDF 原有文字层提取 + Windows 内置 OCR 备用方案（§0.2）**。
 
 <!-- BEGIN XIAOMI_OCR_GPU_POLICY -->
-## 0.1 Xiaomi-OCR-0 强制运行入口（每次 Agent 运行必读）
+## 0.1 Xiaomi-OCR-0 强制运行入口（默认首选，每次 Agent 运行必读）
 
-本节是本仓库 Xiaomi-OCR-0 的执行规则；与本文其他位置的旧启动方式、OCR 两并发建议冲突时，以本节为准。每次 Agent 进入仓库都必须读取本节。方式 B 优先尝试 Xiaomi-OCR-0 并执行以下流程；不可用时按 §0.2 使用备用工具。有可靠文本层或现成 Markdown 的任务仍直接提取，无需为了使用 GPU 而额外 OCR。
+本节是本仓库 Xiaomi-OCR-0 的执行规则；与本文其他位置的旧启动方式、OCR 两并发建议冲突时，以本节为准。每次 Agent 进入仓库都必须读取本节。方式 B 及所有 PDF/图片识别任务**优先使用 Xiaomi-OCR-0** 并执行以下流程；仅在 Xiaomi-OCR-0 不可用时，才按 §0.2 切换到 PyMuPDF 与 Windows OCR 备用方案。已有现成可靠 `md/`（方式 A）的任务直接提取，无需为了使用 GPU 而额外 OCR。
 
 ### 固定入口与分工
 
@@ -52,9 +41,24 @@ python scripts/pymupdf_extract/extract_text.py `
 运行规则写入 AGENTS.md 后约束遵守本文件的 Agent；它不能替代运行时检查，也不能保证不读取本文件的外部工具会自动使用此流程。
 <!-- END XIAOMI_OCR_GPU_POLICY -->
 
-## 0.2 Xiaomi-OCR-0 不可用时：Windows 内置 OCR 备用方案
+## 0.2 Xiaomi-OCR-0 不可用时：PyMuPDF 与 Windows 内置 OCR 备用方案
 
-用户已授权：Xiaomi-OCR-0 因服务无法访问、依赖缺失、GPU 或上下文预检失败等原因不可用时，记录故障并直接使用本节备用方案继续，不必再询问。此备用方案是独立的 Windows 系统识别器，不依赖 Ollama；实际处理器类型未测定，并非将 Xiaomi-OCR-0 降级到 CPU；不得把它标成 Xiaomi-OCR-0 或声称通过 GPU 检查。也不得通过规避环境权限限制来访问回环服务。
+用户已授权：仅当 Xiaomi-OCR-0 因服务无法访问、依赖缺失、GPU 或上下文预检失败等原因**不可用**时，记录故障并切换到本节备用方案继续，不必再询问。此备用方案先尝试用 PyMuPDF 提取 PDF 已有文字层，再对扫描页或文字层错漏页使用独立的 Windows 系统识别器；不依赖 Ollama，实际处理器类型未测定，并非将 Xiaomi-OCR-0 降级到 CPU；不得把它标成 Xiaomi-OCR-0 或声称通过 GPU 检查。也不得通过规避环境权限限制来访问回环服务。
+
+### 备用一：PyMuPDF 提取 PDF 原有文字层
+
+若 PDF 含有原有文字层，可先用 `pymupdf.open` 读取书签与页数，提取原有文字层并渲染原页核对：
+
+```powershell
+python scripts/pymupdf_extract/extract_text.py `
+  --pdf 'D:\Work\Problem-Solving-Book\书名做题本\原书.pdf' `
+  --pages '104-111,130' `
+  --output 'D:\Work\Problem-Solving-Book\书名做题本\md\pymupdf_text_layer_batch1'
+```
+
+页码从 1 开始，提取结果按页保存为未校对的 Markdown，并记录 PDF SHA-256、页码、PyMuPDF 版本、提取参数和空页情况；同参数成功产物可复用，参数冲突或缺失元数据时不要覆盖已有内容。`get_text` 仅提取 PDF **已有文字层**，不是图片 OCR：PDF 是扫描件或文字层错漏时，使用下方 Windows OCR；即便文字层非空，也必须对照 PyMuPDF 渲染的原图核对题号、公式、段落、跨页及引用图。不得将无法核实的公式当作正确结果。各页扫描图可按原流程保存在做题本的 `ocr/`，临时视觉核对图可放 `_work/`。
+
+### 备用二：Windows 内置 OCR 识别扫描页
 
 - **唯一备用入口**：`python scripts/windows_ocr/ocr_pdf.py --pdf <原书.pdf> --pages <页码> --output <做题本>/ocr/<批次>`。它使用 Windows PowerShell 5.1、Windows.Media.Ocr 和系统已安装的简体中文 OCR 语言包（`zh-Hans-CN`），以 PyMuPDF 渲染页面；不需要本地网络服务或新下载模型。支持 PDF 和单张图片：PDF 使用 `--pdf` 和 `--pages`，页码从 1 开始，可使用 `104-111,130` 的格式；图片使用 `--image <图片路径>` 并省略 `--pages`，按原图分辨率识别。运行前确认依赖和语言包，失败时记录具体错误。
 - **产物和缓存**：每页（或单张图片）在做题本 `ocr/` 中保存 PNG、原始识别文本及词框 JSON、中文文本 `.md`；JSON 含原书 SHA-256、页码、语言、缩放比例、执行时间和状态。匹配的成功项才可复用，参数不同时必须使用新目录。失败、空结果、缺失元数据或缺失成功产物均不得标记成功或覆盖已校对文件。PDF 默认缩放倍数为 2；根据页面情况使用 `--scale` 调整，优先对单页试跑。
@@ -121,9 +125,9 @@ python scripts/windows_ocr/ocr_pdf.py `
   - MinerU 常把图片与图注排到题号之前或解答区内，需结合图注编号与上下文正确归属。
 
 ### 方式 B：使用 OCR 从图片或 PDF 读取
-适用于无现成 Markdown、原书为纯扫描 PDF、OCR 质量差、或用户直接提供题目图片/PDF 截图的场景（优先使用本地 Xiaomi-OCR-0；不可用时按 §0.2 使用 Windows OCR 备用方案）：
+适用于无现成 Markdown、原书为纯扫描 PDF、OCR 质量差、或用户直接提供题目图片/PDF 截图的场景（**优先使用本地 Xiaomi-OCR-0（§0.1）**；仅在 Xiaomi-OCR-0 不可用时，才按 §0.2 切换至 PyMuPDF 原有文字层提取 + Windows OCR 备用方案）：
 
-- **文本层预检与分层提取**：先用 `PyMuPDF`（`fitz`）抽查若干正文页，判断 PDF 是否具备可靠文本层；有可靠文本层直接提取，仅扫描页或公式识别不可靠的区域走 OCR，避免无谓识别。
+- **目录定位与预检**：先用 `PyMuPDF`（`fitz`）读取目录（`doc.get_toc()`）与页数；若 Xiaomi-OCR-0 可用，直接通过 §0.1 统一入口识别目录页或题目页；仅在 Xiaomi-OCR-0 不可用时，才按 §0.2 改用 PyMuPDF 提取原有文字层并配合 Windows OCR 兜底。
 - **定位清单与区域裁剪（先定位，再 OCR）**：
   - **缩略图筛查 + 局部图核对**：用 `fitz` 读取目录（`doc.get_toc()`）并渲染 PNG 至 `_work/<task>/pages/`，用 `Pillow` 拼成 `4×3` 网格缩略图快速标出候选页；正式题干与题图核对使用清晰局部截图，避免缩略图导致误识别。
   - **题目定位清单**：先建立并核对清单 `题号 → PDF页码 → 题干区域 → 是否跨页 → 引用图号 → 核验状态`，再执行裁剪与 OCR（章末习题通常连续排布，适合批量提取；正文例题零散，适合逐章定位），防止仅靠关键词裁剪漏掉跨页题或模糊标题。
