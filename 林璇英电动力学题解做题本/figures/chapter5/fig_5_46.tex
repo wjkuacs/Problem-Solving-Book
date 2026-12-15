@@ -1,0 +1,32 @@
+\begin{tikzpicture}[scale=0.9]
+  % Left: Fig 5.46(1) rotating magnetized conducting sphere
+  \begin{scope}
+    \draw[thick] (0,0) circle (1.15);
+    \draw[dashed] (0,-1.35) -- (0,2.3);
+    \draw[->] (0,2.1) -- (0,2.4) node[left] {$z$};
+    \draw[->] (0.2,1.9) arc (20:320:0.2 and 0.07) node[right=2pt] {\small $\Omega$};
+    \draw[vec] (0,1.25) -- (0,1.65) node[right] {$\vec{e}_z$};
+    \fill (0,0) circle (1.2pt) node[below right] {$O$};
+    \draw[->] (0,0) -- (215:1.15) node[midway,above left=-2pt] {$R$};
+    \draw[vec] (0,0) -- (45:0.75) node[midway,below right=-2pt] {$\vec{r}$};
+    \draw (0.53,0.45) -- (0.53,0.65);
+    \draw[<->] (0,0.55) -- (0.53,0.55) node[midway,above=-1pt] {\small $r_\perp$};
+    \node[below=6pt] at (0,-1.4) {\small 图 5.46(1)};
+  \end{scope}
+  % Right: Fig 5.46(2) voltmeter connected to pole A and equator B
+  \begin{scope}[xshift=4.8cm]
+    \draw[thick] (0,0) circle (1.15);
+    \draw[dashed] (0,-1.35) -- (0,2.3);
+    \draw[->] (0,2.1) -- (0,2.4) node[left] {$z$};
+    \draw[->] (0.2,1.9) arc (20:320:0.2 and 0.07) node[right=2pt] {\small $\Omega$};
+    \fill (0,0) circle (1.2pt) node[below right] {$O$};
+    \node[above left] at (0,1.15) {\small $A$};
+    \node[above right] at (1.15,0) {\small $B$};
+    % Voltmeter V
+    \draw[->] (1.6,1.2) -- (0.05,1.15);
+    \draw (1.6,1.2) -- (1.6,0.22);
+    \draw (1.6,0) circle (0.22) node {\small V};
+    \draw[->] (1.38,0) -- (1.15,0);
+    \node[below=6pt] at (0,-1.4) {\small 图 5.46(2)};
+  \end{scope}
+\end{tikzpicture}

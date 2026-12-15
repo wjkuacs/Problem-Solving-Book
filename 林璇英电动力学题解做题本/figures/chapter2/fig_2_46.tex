@@ -1,0 +1,17 @@
+\begin{tikzpicture}[scale=0.95]
+  % Conical pit with half-angle alpha
+  \draw[dashed] (0,0) -- (0,2.9);
+  \draw[thick] (0,0) -- (112:2.7);
+  \draw[thick] (0,0) -- (68:2.7);
+  \foreach \r in {0.3,0.5,...,2.5} {
+    \draw (112:\r) -- ++(160:0.18);
+    \draw (68:\r) -- ++(20:0.18);
+  }
+  \node[below] at (0,0) {$O$};
+  \draw[->] (0,0) -- (78:2.1) node[midway,right=-1pt] {$r$} node[above] {$P(r,\theta)$};
+  \draw (0,1.2) arc (90:112:1.2) node[midway,above] {\small $\alpha$};
+  \draw (0,0.85) arc (90:78:0.85) node[midway,above] {\small $\theta$};
+  \node[left] at (-0.85,1.2) {\small $\varphi_c=0$};
+  \node[right] at (0.85,1.2) {\small $\varphi_c=0$};
+  \node[below=6pt] at (0,-0.25) {\small 图 2.46(1)};
+\end{tikzpicture}

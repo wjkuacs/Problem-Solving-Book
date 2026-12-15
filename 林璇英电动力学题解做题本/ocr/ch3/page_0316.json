@@ -1,0 +1,519 @@
+{
+  "mode": "region",
+  "regions": 38,
+  "markdown": "式中C是比例常数.因为\n\n$$\n\\frac {n _ {i} ^ {2}}{\\left(u ^ {\\prime 2} - u _ {i} ^ {2}\\right) \\left(u ^ {\\prime \\prime 2} - u _ {i} ^ {2}\\right)} = \\frac {1}{u ^ {\\prime \\prime 2} - u ^ {\\prime 2}} \\Big (\\frac {n _ {i} ^ {2}}{u ^ {\\prime 2} - u _ {i} ^ {2}} - \\frac {n _ {i} ^ {2}}{u ^ {\\prime \\prime 2} - u _ {i} ^ {2}} \\Big), \\qquad i = 1, 2, 3 \\tag{3.11.17}\n$$\n\n故(3.11.16)式可化为\n\n$$\n\\begin{array}{r l} \\boldsymbol {D} ^ {\\prime} \\cdot \\boldsymbol {D} ^ {\\prime \\prime} = & C \\left[ \\frac {1}{u ^ {\\prime \\prime 2} - v ^ {\\prime 2}} \\left(\\frac {n _ {i} ^ {2}}{v ^ {\\prime 2} - v _ {1} ^ {2}} + \\frac {n _ {2} ^ {2}}{v ^ {\\prime 2} - v _ {2} ^ {2}} + \\frac {n _ {3} ^ {2}}{v ^ {\\prime 2} - v _ {3} ^ {2}}\\right) \\right. \\\\ & \\left. - \\frac {1}{u ^ {\\prime \\prime 2} - v ^ {\\prime 2}} \\left(\\frac {n _ {1} ^ {2}}{v ^ {\\prime 2} - v _ {1} ^ {2}} + \\frac {n _ {2} ^ {2}}{v ^ {\\prime \\prime 2} - v _ {2} ^ {2}} + \\frac {n _ {3} ^ {2}}{v ^ {\\prime \\prime 2} - v _ {3} ^ {2}}\\right) \\right] \\end{array} \\tag{3.11.18}\n$$\n\n因为 \\(v'\\) 和 \\(v''\\) 都满足(3.11.12)式，故得\n\n$$\n\\boldsymbol {D} ^ {\\prime} \\cdot \\boldsymbol {D} ^ {\\prime \\prime} = 0 \\tag{3.11.19}\n$$\n\n即 \\(D^{\\prime} \\perp D^{\\prime \\prime}\\).\n\n3. 12 试证明：(1)单色电磁波与介质进入另一种点频率质的两种各介质的交界面射线点，交和折射射线，射线和折射线四者是同一平面的，而就是入射\n\n【证】（1）设入射波、反射波和折射波的电场强度分别为\n\n$$\n\\text {入射波} \\quad E _ {\\mathrm{i}} = E _ {1 0} \\mathrm{e} ^ {\\mathrm{i} (k _ {1} \\cdot r - \\omega_ {1} t)} \\tag{3.12.1}\n$$\n\n$$\n\\text {反射波} \\quad E _ {\\mathrm{r}} = E _ {1 0} ^ {\\prime} \\mathrm{e} ^ {\\mathrm{i} (k _ {1} ^ {\\prime} \\cdot r - \\omega_ {1} ^ {\\prime} t)} \\tag{3.12.2}\n$$\n\n$$\n\\text {折射波} \\quad E _ {t} = E _ {2 0} e ^ {i (k _ {2} \\cdot r - \\omega_ {2} t)} \\tag{3.12.3}\n$$\n\n设 \\(n_{12}\\) 为交界面法线方向上的单位矢量，从介质 1 指向介质 2；\\(\\varepsilon_{1}\\) 和 \\(\\varepsilon_{2}\\) 分别为介质 1 和 2 的电容率，则由边值关系得\n\n$$\n\\boldsymbol {n} _ {1 2} \\cdot (\\boldsymbol {D} _ {2} - \\boldsymbol {D} _ {1}) = \\boldsymbol {n} _ {1 2} \\cdot (\\varepsilon_ {2} \\boldsymbol {E} _ {2} - \\varepsilon_ {1} \\boldsymbol {E} _ {1}) = 0 \\tag{3.12.4}\n$$\n\n因\n\n$$\n\\boldsymbol {E} _ {1} = \\boldsymbol {E} _ {\\mathrm{i}} + \\boldsymbol {E} _ {\\mathrm{r}} \\tag{3.12.5}\n$$\n\n$$\nE _ {2} = E _ {\\mathrm{t}} \\tag{3,12,6}\n$$\n\n故由以上三式得\n\n$$\n\\varepsilon_ {2} \\boldsymbol {n} _ {1 2} \\cdot \\boldsymbol {E} _ {\\mathrm{t}} = \\varepsilon_ {1} \\boldsymbol {n} _ {1 2} \\cdot (\\boldsymbol {E} _ {\\mathrm{i}} + \\boldsymbol {E} _ {\\mathrm{r}}) \\tag{3.12.7}\n$$\n\n将(3.12.1)至(3.12.3)式代入上式便得\n\n$$\n\\varepsilon_ {2} \\boldsymbol {n} _ {1 2} \\cdot \\boldsymbol {E} _ {2 0} \\mathrm{e} ^ {\\mathrm{i} k _ {2} \\cdot r} = \\varepsilon_ {1} \\boldsymbol {n} _ {1 2} \\cdot \\left[ \\boldsymbol {E} _ {1 0} ^ {\\prime} \\mathrm{e} ^ {\\mathrm{i} k _ {1} ^ {\\prime} \\cdot r} \\mathrm{e} ^ {\\mathrm{i} (\\omega_ {2} - \\omega_ {1} ^ {\\prime}) t} + \\boldsymbol {E} _ {1 0} \\mathrm{e} ^ {\\mathrm{i} k _ {1} \\cdot r} \\mathrm{e} ^ {\\mathrm{i} (\\omega_ {2} - \\omega_ {1}) t} \\right] \\tag{3.12.8}\n$$\n\n式(3.12.8)右边是时间 \\(t\\) 的两个指数函数之和，而左边却与 \\(t\\) 无关；由于 \\(t\\) 是独立变量，故要上式成立，右边也必须与 \\(t\\) 无关。唯一的可能就是\n\n$$\n\\omega_ {2} = \\omega_ {1} ^ {\\prime} = \\omega \\tag{3.12.9}\n$$\n\n这个结果表明：折射波的频率等于入射波的频率，即电磁波从一个介质进入另一个介质时频率不变。",
+  "region_results": [
+    {
+      "bbox": [
+        129,
+        72,
+        168,
+        85
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 452,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        449,
+        71,
+        578,
+        87
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 250,
+      "chars": 6
+    },
+    {
+      "bbox": [
+        93,
+        109,
+        354,
+        128
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 11
+    },
+    {
+      "bbox": [
+        147,
+        136,
+        878,
+        175
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 2125,
+      "chars": 322
+    },
+    {
+      "bbox": [
+        821,
+        182,
+        927,
+        200
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 311,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        93,
+        207,
+        329,
+        226
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 360,
+      "chars": 14
+    },
+    {
+      "bbox": [
+        223,
+        233,
+        803,
+        316
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 3780,
+      "chars": 616
+    },
+    {
+      "bbox": [
+        822,
+        289,
+        927,
+        306
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 327,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        92,
+        324,
+        487,
+        343
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 516,
+      "chars": 36
+    },
+    {
+      "bbox": [
+        447,
+        349,
+        580,
+        368
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 547,
+      "chars": 74
+    },
+    {
+      "bbox": [
+        822,
+        351,
+        927,
+        369
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 311,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        96,
+        375,
+        208,
+        395
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 438,
+      "chars": 41
+    },
+    {
+      "bbox": [
+        94,
+        402,
+        931,
+        470
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 842,
+      "chars": 71
+    },
+    {
+      "bbox": [
+        139,
+        474,
+        720,
+        493
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 422,
+      "chars": 26
+    },
+    {
+      "bbox": [
+        331,
+        498,
+        694,
+        519
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 827,
+      "chars": 110
+    },
+    {
+      "bbox": [
+        835,
+        499,
+        929,
+        517
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        332,
+        522,
+        696,
+        543
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1016,
+      "chars": 143
+    },
+    {
+      "bbox": [
+        836,
+        525,
+        927,
+        541
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 280,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        332,
+        548,
+        694,
+        568
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 735,
+      "chars": 83
+    },
+    {
+      "bbox": [
+        835,
+        549,
+        929,
+        566
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 295,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        95,
+        573,
+        933,
+        616
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1032,
+      "chars": 107
+    },
+    {
+      "bbox": [
+        290,
+        624,
+        738,
+        644
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1311,
+      "chars": 199
+    },
+    {
+      "bbox": [
+        835,
+        624,
+        929,
+        642
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 280,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        96,
+        642,
+        129,
+        660
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 219,
+      "chars": 1
+    },
+    {
+      "bbox": [
+        444,
+        662,
+        583,
+        681
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 641,
+      "chars": 91
+    },
+    {
+      "bbox": [
+        836,
+        663,
+        929,
+        680
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        445,
+        688,
+        532,
+        706
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 389,
+      "chars": 30
+    },
+    {
+      "bbox": [
+        836,
+        688,
+        929,
+        705
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        96,
+        713,
+        270,
+        732
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 250,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        359,
+        741,
+        667,
+        759
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1188,
+      "chars": 196
+    },
+    {
+      "bbox": [
+        836,
+        742,
+        929,
+        758
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        94,
+        766,
+        508,
+        785
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 514,
+      "chars": 25
+    },
+    {
+      "bbox": [
+        202,
+        793,
+        826,
+        813
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 2688,
+      "chars": 459
+    },
+    {
+      "bbox": [
+        837,
+        794,
+        929,
+        812
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 311,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        95,
+        820,
+        934,
+        864
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 905,
+      "chars": 91
+    },
+    {
+      "bbox": [
+        446,
+        869,
+        620,
+        889
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 469,
+      "chars": 49
+    },
+    {
+      "bbox": [
+        836,
+        871,
+        930,
+        887
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 280,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        95,
+        893,
+        934,
+        937
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 485,
+      "chars": 44
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3932,
+    "completion_tokens": 1584,
+    "total_tokens": 5516
+  },
+  "layout_ms": 2891,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "3ba63c6d6832191223cba319be9a01599f27a7ccb96a208f82359e99ac24a969",
+  "schema": 1,
+  "cache_key": "de10e573cc7fc721ccce63bda6fe760a3b992e4c85d2d5deecdb31a5fac34344",
+  "pdf_page": 316,
+  "source": "D:\\Work\\Problem-Solving-Book\\林璇英电动力学题解做题本\\电动力学题解-第三版-林璇英.pdf",
+  "render_seconds": 0.062,
+  "ocr_seconds": 29.281
+}

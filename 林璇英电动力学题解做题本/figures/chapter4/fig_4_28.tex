@@ -1,0 +1,16 @@
+\begin{tikzpicture}[scale=0.95]
+  % Two identical current elements on z-axis separated by d
+  \draw[axis] (0,-0.3) -- (0,2.7) node[left] {$z$};
+  \node[below right] at (0,0) {$O$};
+  \draw[ultra thick] (0,-0.15) -- (0,0.25) node[left=2pt,pos=0.3] {\small $1$};
+  \draw[ultra thick] (0,1.15) -- (0,1.55) node[left=2pt,pos=0.7] {\small $2$};
+  \draw[<->] (-0.35,0.05) -- (-0.35,1.35) node[midway,fill=white,inner sep=1pt] {$d$};
+  \draw (-0.5,1.35) -- (0,1.35);
+  \draw (-0.5,0.05) -- (0,0.05);
+  \coordinate (P) at (2.4,2.3);
+  \fill (P) circle (1.3pt) node[above] {$P$};
+  \draw[vec] (0,0.05) -- (P) node[midway,below right] {$\vec{r}$};
+  \draw (0,1.35) -- (P) node[midway,above left] {$r_2$};
+  \draw (0,0.45) arc (90:43:0.45) node[midway,above] {\small $\theta$};
+  \node[below=6pt] at (0.8,-0.35) {\small 图 4.28};
+\end{tikzpicture}

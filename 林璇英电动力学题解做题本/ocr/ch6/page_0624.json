@@ -1,0 +1,454 @@
+{
+  "mode": "region",
+  "regions": 33,
+  "markdown": "这是一个 \\(n\\) 阶贝塞耳方程，它的解中能代表从圆柱面向外传播的波的是第一类汉克耳函数\n\n$$\nR (r) = \\mathrm{H} _ {n} ^ {(1)} (k r) \\tag{6.18.13}\n$$\n\n\\(H_{n}^{(1)}(x)\\) 也叫做第三类贝塞耳函数，当 \\(x \\to \\infty\\) 时，\\(H_{n}^{(1)}(x) \\to e^{ix}\\)，故 \\(R(r)e^{-i\\omega t} \\to e^{i(kr-\\omega t)}\\)，代表从圆柱面向外传播的散射波，于是得(6.18.7)式的散射波的解为\n\n$$\nE _ {s} = \\sum_ {n = 0} ^ {\\infty} (A _ {n} \\cos n \\phi + B _ {n} \\sin n \\phi) H _ {n} ^ {(1)} (k r) \\tag{6.18.14}\n$$\n\n下面由边界条件定系数 \\(A_{n}\\) 和 \\(B_{n}\\). 因为圆柱是理想导体，故有\n\n$$\nE _ {\\mathrm{i}} + E _ {\\mathrm{s}} = 0, \\quad \\text {当} r = a \\text {时} \\tag{6.18.15}\n$$\n\n所以\n\n$$\nE _ {\\mathrm{s}} ^ {\\mathrm{s}} | _ {r = a} = - E _ {\\mathrm{i}} | _ {r = a} = - E _ {0} \\mathrm{e} ^ {\\mathrm{i} k a \\cos \\phi} \\tag{6.18.16}\n$$\n\n由公式[参见郭敦仁，《数学物理方法》(人民教育出版社，1978)，295页]\n\n$$\n\\mathrm{e} ^ {\\mathrm{i} k r \\cos \\phi} = \\mathrm{J} _ {0} (k r) + 2 \\sum_ {n = 1} ^ {\\infty} \\mathrm{i} ^ {n} \\mathrm{J} _ {n} (k r) \\cos n \\phi \\tag{6, 18, 17}\n$$\n\n得\n\n$$\nE _ {s} \\mid_ {r = a} = - E _ {0} \\mathrm{e} ^ {\\mathrm{i} k a \\cos \\phi} = - E _ {0} \\mathrm{J} _ {0} (k a) - 2 E _ {0} \\sum_ {n = 1} ^ {\\infty} \\mathrm{i} ^ {n} \\mathrm{J} _ {n} (k a) \\cos n \\phi \\tag{6.18.18}\n$$\n\n式中 \\(J_{n}(x)\\) 是 n 阶贝塞耳函数. 比较 (6.18.14) 和 (6.18.18) 两式中 \\(\\cos n\\phi\\) 和 \\(\\sin n\\phi\\) 的系数, 便得\n\n$$\nA _ {0} = - \\frac {E _ {0} \\mathrm{J} _ {0} (k a)}{\\mathrm{H} _ {0} ^ {(1)} (k a)}, A _ {n} = - \\frac {2 \\mathrm{i} ^ {n} E _ {0} \\mathrm{J} _ {n} (k a)}{\\mathrm{H} _ {n} ^ {(1)} (k a)}, n \\geqslant 1 \\tag{6.18.19}\n$$\n\n$$\nB _ {n} = 0 \\tag{6.18.20}\n$$\n\n代入(6.18.14)式得\n\n$$\nE _ {\\mathrm{s}} = - \\left[ \\frac {E _ {0} \\mathrm{J} _ {0} (k a)}{\\mathrm{H} _ {0} ^ {(1)} (k a)} \\mathrm{H} _ {0} ^ {(1)} (k r) + 2 E _ {0} \\sum_ {n = 1} ^ {\\infty} i ^ {n} \\frac {\\mathrm{J} _ {n} (k a)}{\\mathrm{H} _ {n} ^ {(1)} (k a)} \\mathrm{H} _ {n} ^ {(1)} (k r) \\cos n \\phi \\right] \\tag{6.18.21}\n$$\n\n最后得被理想导体圆柱面散射的电磁波的电场强度为\n\n$$\n\\begin{array}{l} \\boldsymbol {E} _ {\\mathrm{s}} = - \\left[ \\frac {\\mathrm{J} _ {0} (k a)}{\\mathrm{H} _ {0} ^ {(1)} (k a)} \\mathrm{H} _ {0} ^ {(1)} (k r) + 2 \\sum_ {n = 1} ^ {\\infty} \\mathrm{i} ^ {n} \\frac {\\mathrm{J} _ {n} (k a)}{\\mathrm{H} _ {n} ^ {(1)} (k a)} \\mathrm{H} _ {n} ^ {(1)} (k r) \\cos n \\phi \\right] E _ {0} \\mathrm{e} ^ {- \\mathrm{i} \\omega t} \\boldsymbol {e} _ {z} \\\\ = \\left[ \\frac {\\mathrm{J} _ {0} (k a)}{\\mathrm{H} _ {0} ^ {(1)} (k a)} \\mathrm{H} _ {0} ^ {(1)} (k r) + 2 \\sum_ {n = 1} ^ {\\infty} \\mathrm{i} ^ {n} \\frac {\\mathrm{J} _ {n} (k a)}{\\mathrm{H} _ {n} ^ {(1)} (k a)} \\mathrm{H} _ {n} ^ {(1)} (k r) \\cos n \\phi \\right] E _ {0} \\mathrm{e} ^ {- \\mathrm{i} (\\omega t - \\pi)} \\boldsymbol {e} _ {z} \\end{array} \\tag{6, 18, 22}\n$$\n\n6. 19 能量为 \\(1.00\\,\\text{MeV}\\) 的 \\(\\gamma\\) 射线光子被静止的电子散射，已知电子的静质量为 \\(m_0 = 9.11 \\times 10^{-31}\\,\\text{kg}\\)，散射角为 \\(\\phi\\)，如图 6.19 所示。试求：(1) 散射光子的波长 \\(\\lambda'\\)；(2) 散射过程中电子获得能量的最小值 \\(E_{\\min}\\) 和最大\n\n图6.19",
+  "region_results": [
+    {
+      "bbox": [
+        101,
+        68,
+        138,
+        81
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 500,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        421,
+        66,
+        549,
+        83
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 265,
+      "chars": 6
+    },
+    {
+      "bbox": [
+        62,
+        106,
+        901,
+        148
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 594,
+      "chars": 45
+    },
+    {
+      "bbox": [
+        389,
+        153,
+        576,
+        172
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 484,
+      "chars": 42
+    },
+    {
+      "bbox": [
+        793,
+        154,
+        900,
+        171
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 296,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        64,
+        177,
+        902,
+        221
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1436,
+      "chars": 164
+    },
+    {
+      "bbox": [
+        272,
+        227,
+        693,
+        266
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 922,
+      "chars": 104
+    },
+    {
+      "bbox": [
+        793,
+        238,
+        900,
+        256
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 265,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        112,
+        269,
+        736,
+        289
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 515,
+      "chars": 46
+    },
+    {
+      "bbox": [
+        324,
+        293,
+        644,
+        312
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 609,
+      "chars": 76
+    },
+    {
+      "bbox": [
+        794,
+        294,
+        900,
+        311
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 296,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        64,
+        316,
+        121,
+        335
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 203,
+      "chars": 2
+    },
+    {
+      "bbox": [
+        317,
+        339,
+        652,
+        360
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 907,
+      "chars": 132
+    },
+    {
+      "bbox": [
+        794,
+        342,
+        900,
+        359
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 280,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        65,
+        364,
+        791,
+        384
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 500,
+      "chars": 38
+    },
+    {
+      "bbox": [
+        291,
+        391,
+        678,
+        431
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1125,
+      "chars": 149
+    },
+    {
+      "bbox": [
+        794,
+        401,
+        900,
+        419
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 327,
+      "chars": 11
+    },
+    {
+      "bbox": [
+        64,
+        432,
+        97,
+        450
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 219,
+      "chars": 1
+    },
+    {
+      "bbox": [
+        136,
+        459,
+        744,
+        497
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1469,
+      "chars": 201
+    },
+    {
+      "bbox": [
+        788,
+        469,
+        894,
+        487
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 296,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        63,
+        500,
+        904,
+        543
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1032,
+      "chars": 96
+    },
+    {
+      "bbox": [
+        224,
+        547,
+        745,
+        585
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1467,
+      "chars": 204
+    },
+    {
+      "bbox": [
+        794,
+        557,
+        900,
+        575
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 296,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        227,
+        591,
+        311,
+        609
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 344,
+      "chars": 15
+    },
+    {
+      "bbox": [
+        794,
+        592,
+        901,
+        609
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        65,
+        614,
+        277,
+        632
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 375,
+      "chars": 13
+    },
+    {
+      "bbox": [
+        149,
+        638,
+        819,
+        677
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1983,
+      "chars": 292
+    },
+    {
+      "bbox": [
+        795,
+        684,
+        901,
+        702
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        66,
+        707,
+        621,
+        726
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 390,
+      "chars": 23
+    },
+    {
+      "bbox": [
+        64,
+        731,
+        773,
+        817
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 4500,
+      "chars": 736
+    },
+    {
+      "bbox": [
+        803,
+        789,
+        903,
+        807
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 359,
+      "chars": 11
+    },
+    {
+      "bbox": [
+        455,
+        822,
+        907,
+        935
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1640,
+      "chars": 198
+    },
+    {
+      "bbox": [
+        221,
+        916,
+        294,
+        932
+      ],
+      "label": "figure_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 250,
+      "chars": 5
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3309,
+    "completion_tokens": 1535,
+    "total_tokens": 4844
+  },
+  "layout_ms": 2936,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "3ba63c6d6832191223cba319be9a01599f27a7ccb96a208f82359e99ac24a969",
+  "schema": 1,
+  "cache_key": "de10e573cc7fc721ccce63bda6fe760a3b992e4c85d2d5deecdb31a5fac34344",
+  "pdf_page": 624,
+  "source": "D:\\Work\\Problem-Solving-Book\\林璇英电动力学题解做题本\\电动力学题解-第三版-林璇英.pdf",
+  "render_seconds": 0.063,
+  "ocr_seconds": 27.813
+}

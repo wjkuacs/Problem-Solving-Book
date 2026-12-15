@@ -1,0 +1,25 @@
+\begin{tikzpicture}[scale=0.95]
+  % Left: m rotating around z-axis
+  \begin{scope}
+    \draw[axis] (0,-0.4) -- (0,2.5) node[left] {$z$};
+    \draw[axis] (0,0) -- (2.0,0) node[right] {$y$};
+    \draw[axis] (0,0) -- (-1.1,-0.85) node[below left] {$x$};
+    \node[above left] at (0,0) {$O$};
+    \draw[vec] (0,0) -- (0.65,1.5) node[right,pos=0.6] {$\vec{m}$};
+    \draw[dashed] (0,1.5) ellipse (0.65 and 0.2);
+    \draw[->] (0.7,1.65) arc (0:160:0.45 and 0.15) node[above] {\small $\omega$};
+    \draw (0,0.55) arc (90:67:0.55) node[midway,above] {\small $\alpha$};
+    \node[below] at (0.2,-0.95) {\small 图 4.19(1)};
+  \end{scope}
+  % Right: m rotating around x-axis
+  \begin{scope}[xshift=4.8cm]
+    \draw[axis] (0,-0.4) -- (0,2.5) node[left] {$z$};
+    \draw[axis] (0,0) -- (2.0,0) node[right] {$y$};
+    \draw[axis] (0,0) -- (-1.3,-1.0) node[below left] {$x$};
+    \node[below right] at (0,0) {$O$};
+    \draw[vec] (0,0) -- (-0.95,-0.35) node[above left] {$\vec{m}$};
+    \draw[dashed,rotate around={38:(-0.9,-0.7)}] (-0.9,-0.7) ellipse (0.22 and 0.52);
+    \draw (-0.42,-0.32) arc (-142:-160:0.55) node[left] {\small $\alpha$};
+    \node[below] at (0.2,-0.95) {\small 图 4.19(2)};
+  \end{scope}
+\end{tikzpicture}

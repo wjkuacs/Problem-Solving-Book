@@ -1,0 +1,506 @@
+{
+  "mode": "region",
+  "regions": 37,
+  "markdown": "$$\n\\nabla^ {\\prime} \\cdot \\left(\\nabla^ {\\prime} \\frac {1}{| r - r ^ {\\prime} |}\\right) = \\nabla^ {\\prime 2} \\frac {1}{| r - r ^ {\\prime} |} = \\nabla^ {2} \\frac {1}{| r - r ^ {\\prime} |} = - 4 \\pi \\delta (r - r ^ {\\prime}) \\tag{1.69.13}\n$$\n\n得\n\n$$\n\\oint_ {L} \\oint_ {L ^ {\\prime}} \\mathrm{d} l ^ {\\prime} \\times \\left(\\nabla^ {\\prime} \\frac {1}{| \\boldsymbol {r} - \\boldsymbol {r} ^ {\\prime} |}\\right) \\cdot \\mathrm{d} l = 4 \\pi \\oint_ {L} \\iint_ {S ^ {\\prime}} \\delta (\\boldsymbol {r} - \\boldsymbol {r} ^ {\\prime}) \\mathrm{d} S ^ {\\prime} \\cdot \\mathrm{d} l \\tag{1.69.14}\n$$\n\n当 \\(L\\) 套住 \\(L'\\) 时，\\(L\\) 必定要穿过以 \\(L'\\) 为边界的曲面 \\(S'\\)，也就是积分要经过 \\(\\boldsymbol{r} = \\boldsymbol{r}'\\) 的点，故\n\n$$\n\\oint_ {L} \\iint_ {S ^ {\\prime}} \\delta (\\boldsymbol {r} - \\boldsymbol {r} ^ {\\prime}) \\mathrm{d} S ^ {\\prime} \\cdot \\mathrm{d} l = 1 \\tag{1.69.15}\n$$\n\n当 \\(L\\) 不套住 \\(L'\\) 时，可以选择这样的 \\(S'\\)，使 \\(L\\) 不穿过 \\(S'\\)，这时积分就不经过 \\(r = r'\\) 的点，故 \\(\\delta(r - r') = 0\\)，结果积分为零，即\n\n$$\n\\oint_ {L} \\iint_ {S ^ {\\prime}} \\delta (\\boldsymbol {r} - \\boldsymbol {r} ^ {\\prime}) \\mathrm{d} S ^ {\\prime} \\cdot \\mathrm{d} I = 0 \\tag{1.69.16}\n$$\n\n将(1.69.15)、(1.69.16)两式代入(1.69.14)式，再代入(1.69.4)式，最后代入(1.69.2)式，便得题给的公式。\n\n1. 70 试证明下列两公式：\n\n(1) \n\n$$\n\\oint_ {L} \\mathrm{d} l \\times f = \\int_ {S} (\\mathrm{d} S \\times \\nabla) \\times f\n$$\n\n(2) \n\n$$\n2) \\oint_ {S} \\mathrm{d} l \\times f = \\int_ {S} \\nabla (f \\cdot \\mathrm{d} S) - \\int_ {S} \\mathrm{d} S (\\nabla \\cdot f)\n$$\n\n【证】（1）先证明第一个公式. 为简便，使用笛卡儿坐标系，坐标为 \\(x_{1}, x_{2}, x_{3}\\)，基矢为 \\(e_{1}, e_{2}, e_{3}\\). 由斯托克斯公式[见本书末《数学附录》（I.29）式）\n\n$$\n\\oint_ {L} f \\cdot \\mathrm{d} l = \\int_ {S} (\\nabla \\times f) \\cdot \\mathrm{d} S \\tag{1.70.1}\n$$\n\n令\n\n$$\nf = f _ {2} e _ {1} \\tag{1.70.2}\n$$\n\n便得(1.70.1)式左边为\n\n$$\n\\left(f _ {2} \\boldsymbol {e} _ {1}\\right) \\cdot \\mathrm{d} \\boldsymbol {l} = \\oint_ {L} f _ {2} \\mathrm{d} \\boldsymbol {l} _ {1} \\tag{1,70,3}\n$$\n\n右边为\n\n$$\n\\begin{array}{r l} \\int_ {S} (\\nabla \\times f) \\cdot \\mathrm{d} S & = \\int_ {S} \\left(\\frac {\\partial f _ {2}}{\\partial x _ {3}} e _ {2} - \\frac {\\partial f _ {2}}{\\partial x _ {2}} e _ {3}\\right) \\cdot \\mathrm{d} S = \\int_ {S} \\left(\\frac {\\partial f _ {2}}{\\partial x} \\mathrm{d} S _ {2} - \\frac {\\partial f _ {2}}{\\partial x _ {2}} \\mathrm{d} S _ {3}\\right) \\\\ & = \\int_ {S} \\left(\\mathrm{d} S _ {2} \\frac {\\partial}{\\partial x _ {3}} - \\mathrm{d} S _ {3} \\frac {\\partial}{\\partial x _ {2}}\\right) f _ {2} = \\int_ {S} (\\mathrm{d} S \\times \\nabla) _ {1} \\int_ {2} \\end{array} \\tag{1.70.4}\n$$\n\n式中 \\((\\mathrm{d}S\\times \\nabla)_1\\) 代表 \\(\\mathrm{d}S\\times \\nabla\\) 的第一个分量.于是得\n\n$$\n\\oint_ {L} f _ {2} \\mathrm{d} l _ {1} = \\int_ {S} (\\mathrm{d} \\boldsymbol {S} \\times \\nabla) _ {1} f _ {2} \\tag{1.70.5}\n$$\n\n令\n\n$$\nf = f _ {1} e _ {2} \\tag{1.70.6}\n$$",
+  "region_results": [
+    {
+      "bbox": [
+        138,
+        70,
+        176,
+        84
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 484,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        458,
+        69,
+        583,
+        84
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 327,
+      "chars": 6
+    },
+    {
+      "bbox": [
+        215,
+        108,
+        821,
+        147
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1625,
+      "chars": 223
+    },
+    {
+      "bbox": [
+        826,
+        119,
+        932,
+        137
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 390,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        102,
+        153,
+        135,
+        171
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 1
+    },
+    {
+      "bbox": [
+        216,
+        176,
+        815,
+        214
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1984,
+      "chars": 314
+    },
+    {
+      "bbox": [
+        826,
+        187,
+        933,
+        205
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 390,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        101,
+        219,
+        934,
+        263
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1031,
+      "chars": 104
+    },
+    {
+      "bbox": [
+        374,
+        266,
+        656,
+        299
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1046,
+      "chars": 137
+    },
+    {
+      "bbox": [
+        827,
+        274,
+        933,
+        292
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 390,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        103,
+        303,
+        934,
+        347
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1094,
+      "chars": 111
+    },
+    {
+      "bbox": [
+        374,
+        350,
+        660,
+        384
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1030,
+      "chars": 137
+    },
+    {
+      "bbox": [
+        829,
+        358,
+        934,
+        376
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 391,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        101,
+        388,
+        937,
+        432
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1093,
+      "chars": 70
+    },
+    {
+      "bbox": [
+        150,
+        435,
+        430,
+        453
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 437,
+      "chars": 15
+    },
+    {
+      "bbox": [
+        153,
+        464,
+        193,
+        485
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 327,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        188,
+        458,
+        491,
+        492
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 829,
+      "chars": 86
+    },
+    {
+      "bbox": [
+        153,
+        504,
+        192,
+        524
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 312,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        170,
+        497,
+        602,
+        531
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1077,
+      "chars": 123
+    },
+    {
+      "bbox": [
+        104,
+        535,
+        934,
+        576
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1280,
+      "chars": 112
+    },
+    {
+      "bbox": [
+        380,
+        581,
+        661,
+        615
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 829,
+      "chars": 84
+    },
+    {
+      "bbox": [
+        841,
+        589,
+        935,
+        605
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 359,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        104,
+        619,
+        137,
+        637
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 296,
+      "chars": 1
+    },
+    {
+      "bbox": [
+        478,
+        642,
+        564,
+        661
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 453,
+      "chars": 23
+    },
+    {
+      "bbox": [
+        841,
+        643,
+        934,
+        660
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 405,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        105,
+        665,
+        350,
+        684
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 437,
+      "chars": 14
+    },
+    {
+      "bbox": [
+        408,
+        689,
+        635,
+        722
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1092,
+      "chars": 133
+    },
+    {
+      "bbox": [
+        843,
+        696,
+        935,
+        713
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 422,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        104,
+        726,
+        184,
+        744
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 327,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        150,
+        749,
+        843,
+        826
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 3750,
+      "chars": 581
+    },
+    {
+      "bbox": [
+        844,
+        800,
+        936,
+        817
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 422,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        104,
+        831,
+        612,
+        850
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 844,
+      "chars": 78
+    },
+    {
+      "bbox": [
+        381,
+        855,
+        661,
+        890
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1062,
+      "chars": 110
+    },
+    {
+      "bbox": [
+        843,
+        863,
+        936,
+        880
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 405,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        153,
+        893,
+        184,
+        910
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 1
+    },
+    {
+      "bbox": [
+        479,
+        916,
+        567,
+        935
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 467,
+      "chars": 23
+    },
+    {
+      "bbox": [
+        844,
+        916,
+        936,
+        933
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 391,
+      "chars": 8
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3779,
+    "completion_tokens": 1367,
+    "total_tokens": 5146
+  },
+  "layout_ms": 3952,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "3ba63c6d6832191223cba319be9a01599f27a7ccb96a208f82359e99ac24a969",
+  "schema": 1,
+  "cache_key": "de10e573cc7fc721ccce63bda6fe760a3b992e4c85d2d5deecdb31a5fac34344",
+  "pdf_page": 120,
+  "source": "D:\\Work\\Problem-Solving-Book\\林璇英电动力学题解做题本\\电动力学题解-第三版-林璇英.pdf",
+  "render_seconds": 0.062,
+  "ocr_seconds": 32.109
+}

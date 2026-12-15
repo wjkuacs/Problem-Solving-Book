@@ -1,0 +1,337 @@
+{
+  "mode": "region",
+  "regions": 24,
+  "markdown": "(3) q所受的库仑力等于它的像电荷q对它的作用力，即\n\n$$\nF = \\frac {q q ^ {\\prime}}{4 \\pi \\varepsilon_ {1} (2 a) ^ {2}} e _ {z} = \\frac {(\\varepsilon_ {1} - \\varepsilon_ {2}) q ^ {2}}{1 6 \\pi \\varepsilon_ {1} (\\varepsilon_ {1} + \\varepsilon_ {2}) a ^ {2}} e _ {z} \\tag{2.59.16}\n$$\n\n【讨论】上述结果表明，当 \\(\\varepsilon_{1} > \\varepsilon_{2}\\) 时，\\(q^{\\prime}\\) 与 \\(q\\) 同号，\\(q\\) 受的是排斥力；当 \\(\\varepsilon_{1} < \\varepsilon_{2}\\) 时，\\(q^{\\prime}\\) 与 \\(q\\) 异号，\\(q\\) 受的是吸引力。\n\n2. 60 考虑 \\(z \\geqslant 0\\) 的半圆形的电势 \\(G(r, \\phi)\\) 带的条件是 \\(z = 0\\) 平面边界条件满足边界条件 \\((r, \\phi)\\) 边界界函数 \\(G(r, r)\\) 如果对 \\(z\\) 在 \\(r\\) 的电势 \\(G(r, \\phi)\\) 在下以在原点 \\(r = 0, a\\) 为半径的圆，\\(\\phi = U\\)，而在 \\(r\\) 的平分 \\(\\varphi = 0\\)，试求 \\(G(r, \\phi)\\) 的上电势 \\(\\varphi\\) 的分表达式；(5) 证明在 \\(z\\) 轴上的电势为 \\(\\varphi = U \\left(1 - \\frac{r}{\\sqrt{a^2 + z^2}}\\right)\\)，证明在 \\(r = z^2 \\geqslant a\\) 处，\\(\\varphi\\) 可以取 \\((r + z)^{-1}\\) 的极限几项\n\n$$\n\\varphi = \\frac {U a ^ {2}}{2} \\frac {z}{(r ^ {2} + z ^ {2}) ^ {3 / 2}} \\left[ 1 - \\frac {3 a ^ {2}}{4 (r ^ {2} + z ^ {2})} + \\frac {5 a ^ {2} (3 r ^ {2} + a ^ {2})}{8 (r ^ {2} + z ^ {2}) ^ {2}} - \\dots \\right]\n$$\n\n(5) 验证前面的(3)和(4)在它们共同有效的区域内，彼此是一致的。\n\n【解】（1）在简卡儿坐标系里，上半空间的格林函数为\n\n$$\nG (\\boldsymbol {r}, \\boldsymbol {r} ^ {\\prime}) = \\frac {1}{4 \\pi \\epsilon_ {0}} \\left[ \\frac {1}{\\sqrt {(x - x ^ {\\prime}) ^ {2} + (y - y ^ {\\prime}) ^ {2} + (z - z ^ {\\prime}) ^ {2}}} - \\frac {1}{\\sqrt {(x - x ^ {\\prime}) ^ {2} + (y - y ^ {\\prime}) ^ {2} + (z + z ^ {\\prime}) ^ {2}}} \\right] \\tag{2.60.1}\n$$\n\n由笛卡儿坐标系到柱坐标系的变换式得\n\n$$\n\\begin{array}{r l} & (x - x ^ {\\prime}) ^ {2} + (y - y ^ {\\prime}) ^ {2} + (z \\pm z ^ {\\prime}) ^ {2} \\\\ & = (r \\cos \\phi - r ^ {\\prime} \\cos \\phi^ {\\prime}) ^ {2} + (r \\sin \\phi - r ^ {\\prime} \\sin \\phi^ {\\prime}) ^ {2} + (z \\pm z ^ {\\prime}) ^ {2} \\\\ & = r ^ {2} + r ^ {\\prime 2} - 2 r r ^ {\\prime} \\cos (\\phi - \\phi^ {\\prime}) + (z \\pm z ^ {\\prime}) ^ {2} \\end{array} \\tag{2.60.2}\n$$\n\n将(2.60.2)式代入(2.60.1)式，便得所要求的格林函数为\n\n$$\n\\begin{array}{l} G (\\boldsymbol {r}, \\boldsymbol {r} ^ {\\prime}) = \\frac {1}{4 \\pi \\varepsilon_ {0}} \\left[ \\frac {1}{\\sqrt {r ^ {2} + r ^ {\\prime 2} - 2 r r ^ {\\prime} \\cos (\\phi - \\phi^ {\\prime}) + (z - z ^ {\\prime}) ^ {2}}} \\right. \\\\ \\left. \\frac {1}{\\sqrt {r ^ {2} + r ^ {\\prime 2} - 2 r r ^ {\\prime} \\cos (\\phi - \\phi^ {\\prime}) + (z + z ^ {\\prime}) ^ {2}}} \\right] \\end{array} \\tag{2.60.3}\n$$\n\n(2) 题给出了电势 \\(\\varphi\\) 在边界上的值，这时由格林函数(2.60.3)式，得所求的电势 \\(\\varphi\\) 的积分表达式为\n\n$$\n\\varphi = \\int_ {V} \\rho (\\boldsymbol {r} ^ {\\prime}) G (\\boldsymbol {r}, \\boldsymbol {r} ^ {\\prime}) \\mathrm{d} V ^ {\\prime} - \\varepsilon_ {0} \\oint_ {S} \\varphi (\\boldsymbol {r} ^ {\\prime}) \\frac {\\partial G}{\\partial n} \\mathrm{d} S ^ {\\prime} \\tag{2.60.4}\n$$\n\n因 \\(\\rho (\\pmb {r}^{\\prime}) = 0\\) 和在无穷远处 \\(\\varphi = 0\\) ，故得\n\n$$\n\\varphi = - \\varepsilon_ {0} \\oint_ {S} \\varphi (\\boldsymbol {r} ^ {\\prime}) \\frac {\\partial G}{\\partial n ^ {\\prime}} \\mathrm{d} S ^ {\\prime} = \\varepsilon_ {0} \\int_ {S} \\left. \\frac {\\partial G}{\\partial z ^ {\\prime}} \\right| _ {z ^ {\\prime} = 0} \\mathrm{d} S ^ {\\prime} = \\varepsilon_ {0} \\int_ {0} ^ {a} \\int_ {0} ^ {2 \\pi} \\left. \\frac {\\partial G}{\\partial z ^ {\\prime}} \\right| _ {z ^ {\\prime} = 0} r ^ {\\prime} \\mathrm{d} r ^ {\\prime} \\mathrm{d} \\phi^ {\\prime} \\tag{2.60.5}\n$$",
+  "region_results": [
+    {
+      "bbox": [
+        373,
+        64,
+        604,
+        81
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 484,
+      "chars": 11
+    },
+    {
+      "bbox": [
+        834,
+        65,
+        870,
+        79
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 202,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        118,
+        104,
+        698,
+        124
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 437,
+      "chars": 27
+    },
+    {
+      "bbox": [
+        282,
+        127,
+        693,
+        168
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1452,
+      "chars": 210
+    },
+    {
+      "bbox": [
+        797,
+        138,
+        904,
+        155
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        69,
+        170,
+        907,
+        214
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1375,
+      "chars": 173
+    },
+    {
+      "bbox": [
+        69,
+        218,
+        911,
+        375
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 3187,
+      "chars": 406
+    },
+    {
+      "bbox": [
+        175,
+        375,
+        805,
+        412
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1656,
+      "chars": 214
+    },
+    {
+      "bbox": [
+        74,
+        417,
+        759,
+        436
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 500,
+      "chars": 35
+    },
+    {
+      "bbox": [
+        118,
+        440,
+        682,
+        459
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 421,
+      "chars": 25
+    },
+    {
+      "bbox": [
+        212,
+        464,
+        769,
+        548
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1812,
+      "chars": 297
+    },
+    {
+      "bbox": [
+        813,
+        519,
+        908,
+        537
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        74,
+        553,
+        484,
+        572
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 375,
+      "chars": 17
+    },
+    {
+      "bbox": [
+        207,
+        574,
+        776,
+        642
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 2312,
+      "chars": 374
+    },
+    {
+      "bbox": [
+        815,
+        624,
+        908,
+        641
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 327,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        74,
+        646,
+        665,
+        666
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 562,
+      "chars": 33
+    },
+    {
+      "bbox": [
+        184,
+        671,
+        798,
+        755
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 2219,
+      "chars": 387
+    },
+    {
+      "bbox": [
+        816,
+        726,
+        909,
+        743
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        76,
+        759,
+        913,
+        803
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 780,
+      "chars": 73
+    },
+    {
+      "bbox": [
+        267,
+        805,
+        721,
+        840
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1344,
+      "chars": 251
+    },
+    {
+      "bbox": [
+        816,
+        813,
+        909,
+        831
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 280,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        76,
+        845,
+        488,
+        866
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 625,
+      "chars": 61
+    },
+    {
+      "bbox": [
+        137,
+        868,
+        851,
+        905
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 2577,
+      "chars": 473
+    },
+    {
+      "bbox": [
+        817,
+        912,
+        911,
+        930
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 8
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2531,
+    "completion_tokens": 1595,
+    "total_tokens": 4126
+  },
+  "layout_ms": 2952,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "3ba63c6d6832191223cba319be9a01599f27a7ccb96a208f82359e99ac24a969",
+  "schema": 1,
+  "cache_key": "de10e573cc7fc721ccce63bda6fe760a3b992e4c85d2d5deecdb31a5fac34344",
+  "pdf_page": 255,
+  "source": "D:\\Work\\Problem-Solving-Book\\林璇英电动力学题解做题本\\电动力学题解-第三版-林璇英.pdf",
+  "render_seconds": 0.094,
+  "ocr_seconds": 27.172
+}

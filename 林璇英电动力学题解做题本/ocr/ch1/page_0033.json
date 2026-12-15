@@ -1,0 +1,285 @@
+{
+  "mode": "region",
+  "regions": 20,
+  "markdown": "$$\n\\begin{array}{l} = \\int_ {V} \\frac {\\partial \\rho (\\boldsymbol {r} ^ {\\prime} , t)}{\\partial t} \\boldsymbol {r} ^ {\\prime} \\mathrm{d} V ^ {\\prime} = \\int_ {V} [ - \\nabla^ {\\prime} \\cdot j ] \\boldsymbol {r} ^ {\\prime} \\mathrm{d} V ^ {\\prime} \\\\ = - \\int_ {V} (\\nabla^ {\\prime} \\cdot j) x ^ {\\prime} \\mathrm{d} V ^ {\\prime} e _ {x} - \\int_ {V} (\\nabla^ {\\prime} \\cdot j) y ^ {\\prime} \\mathrm{d} V ^ {\\prime} e _ {y} \\\\ - \\int_ {V} (\\nabla^ {\\prime} \\cdot j) z ^ {\\prime} \\mathrm{d} V ^ {\\prime} e _ {z} \\end{array}\n$$\n\n第一项\n\n$$\n\\begin{array}{r l} \\int_ {V} (\\nabla^ {\\prime} \\cdot j) x ^ {\\prime} \\mathrm{d} V ^ {\\prime} & = \\int_ {V} x ^ {\\prime} (\\nabla^ {\\prime} \\cdot j) \\mathrm{d} V ^ {\\prime} \\\\ & = \\int_ {V} [ \\nabla^ {\\prime} \\cdot (x ^ {\\prime} j) - (\\nabla^ {\\prime} x ^ {\\prime}) \\cdot j ] \\mathrm{d} V ^ {\\prime} \\\\ & = \\int_ {V} x ^ {\\prime} j \\cdot \\mathrm{d} S ^ {\\prime} - \\int_ {V} j _ {x} \\mathrm{d} V ^ {\\prime} \\end{array}\n$$\n\n上式中封闭曲面 \\(S\\) 为电荷系统的边界，电流不能流出这边界，故 \\(\\oint_{S} x' j \\cdot dS' = 0.\\) 因此\n\n$$\n\\int_ {V} \\left(\\nabla^ {\\prime} \\cdot j\\right) x ^ {\\prime} d V ^ {\\prime} = - \\int_ {V} j _ {x} d V ^ {\\prime}\n$$\n\n对第二、三项同样可得\n\n$$\n\\int_ {V} (\\nabla^ {\\prime} \\cdot j) y ^ {\\prime} \\mathrm{d} V ^ {\\prime} = - \\int_ {V} j _ {y} \\mathrm{d} V ^ {\\prime}, \\quad \\int_ {V} (\\nabla^ {\\prime} \\cdot j) z ^ {\\prime} \\mathrm{d} V ^ {\\prime} = - \\int_ {V} j _ {z} \\mathrm{d} V ^ {\\prime}\n$$\n\n于是\n\n$$\n- \\int_ {V} [ \\nabla^ {\\prime} \\cdot j ] r ^ {\\prime} \\mathrm{d} V ^ {\\prime} = \\int_ {V} j \\mathrm{d} V ^ {\\prime}\n$$\n\n所以\n\n$$\n\\frac {\\mathrm{d} \\boldsymbol {p}}{\\mathrm{d} t} = \\int_ {V ^ {\\prime}} j (\\boldsymbol {r} ^ {\\prime}, t) \\mathrm{d} V ^ {\\prime}\n$$\n\n1. 14 设 \\(m\\) 是一常矢量，\\(r\\) 是坐标原点到场点的位矢. 试证明：除 \\(r=0\\) 点以外，矢量 \\(A=\\frac{m \\times r}{r^{3}}\\) 的旋度等于标量 \\(\\varphi=\\frac{m \\cdot r}{r^{3}}\\) 的负梯度，即\n\n$$\n\\nabla \\times \\mathbf {A} = - \\nabla \\varphi\n$$\n\n【证】因\n\n$$\n\\nabla \\frac {1}{r} = - \\frac {r}{r ^ {3}} \\tag{1.14.1}\n$$\n\n故\n\n$$\n\\begin{array}{r l} \\nabla \\times \\mathbf {A} & = \\nabla \\times \\left(\\frac {\\boldsymbol {m} \\times \\boldsymbol {r}}{r ^ {3}}\\right) = - \\nabla \\times \\left[ \\boldsymbol {m} \\times \\left(\\nabla \\frac {1}{r}\\right) \\right] \\\\ & = \\nabla \\times \\left[ \\left(\\nabla \\frac {1}{r}\\right) \\times \\overline {{\\boldsymbol {m}}} \\right] \\end{array}\n$$",
+  "region_results": [
+    {
+      "bbox": [
+        369,
+        62,
+        640,
+        79
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 625,
+      "chars": 13
+    },
+    {
+      "bbox": [
+        858,
+        64,
+        888,
+        78
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 312,
+      "chars": 2
+    },
+    {
+      "bbox": [
+        267,
+        101,
+        739,
+        223
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 3265,
+      "chars": 516
+    },
+    {
+      "bbox": [
+        88,
+        227,
+        167,
+        247
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 312,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        231,
+        248,
+        779,
+        367
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 2827,
+      "chars": 419
+    },
+    {
+      "bbox": [
+        88,
+        374,
+        918,
+        432
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 797,
+      "chars": 71
+    },
+    {
+      "bbox": [
+        348,
+        433,
+        665,
+        470
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 984,
+      "chars": 116
+    },
+    {
+      "bbox": [
+        90,
+        474,
+        322,
+        493
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 358,
+      "chars": 10
+    },
+    {
+      "bbox": [
+        168,
+        495,
+        847,
+        535
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1829,
+      "chars": 250
+    },
+    {
+      "bbox": [
+        90,
+        538,
+        147,
+        558
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 295,
+      "chars": 2
+    },
+    {
+      "bbox": [
+        375,
+        559,
+        676,
+        597
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 984,
+      "chars": 119
+    },
+    {
+      "bbox": [
+        91,
+        601,
+        147,
+        621
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 2
+    },
+    {
+      "bbox": [
+        405,
+        624,
+        613,
+        662
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 984,
+      "chars": 133
+    },
+    {
+      "bbox": [
+        91,
+        669,
+        929,
+        727
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1437,
+      "chars": 141
+    },
+    {
+      "bbox": [
+        434,
+        734,
+        590,
+        755
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 577,
+      "chars": 48
+    },
+    {
+      "bbox": [
+        138,
+        758,
+        243,
+        778
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 327,
+      "chars": 4
+    },
+    {
+      "bbox": [
+        445,
+        783,
+        576,
+        817
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 594,
+      "chars": 46
+    },
+    {
+      "bbox": [
+        831,
+        789,
+        926,
+        808
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 375,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        93,
+        824,
+        126,
+        843
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 280,
+      "chars": 1
+    },
+    {
+      "bbox": [
+        274,
+        848,
+        749,
+        929
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 2094,
+      "chars": 342
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2005,
+    "completion_tokens": 1064,
+    "total_tokens": 3069
+  },
+  "layout_ms": 3859,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "3ba63c6d6832191223cba319be9a01599f27a7ccb96a208f82359e99ac24a969",
+  "schema": 1,
+  "cache_key": "de10e573cc7fc721ccce63bda6fe760a3b992e4c85d2d5deecdb31a5fac34344",
+  "pdf_page": 33,
+  "source": "D:\\Work\\Problem-Solving-Book\\林璇英电动力学题解做题本\\电动力学题解-第三版-林璇英.pdf",
+  "render_seconds": 0.047,
+  "ocr_seconds": 23.532
+}

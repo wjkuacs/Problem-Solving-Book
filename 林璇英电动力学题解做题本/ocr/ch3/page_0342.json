@@ -1,0 +1,467 @@
+{
+  "mode": "region",
+  "regions": 34,
+  "markdown": "3. 24 角频率为 \\(\\omega\\) 的单角面电磁波是气入射到导电的平面上，质为 \\(\\delta\\)，已知波为介质的电容率 \\(\\varepsilon\\)，导率为 \\(\\varepsilon\\)，电磁波为导电介质时求强度的振幅场 \\(E\\)，试求折波的波场强度，并试求谢波的良值。(2)试求这波对良导体的强度 \\(\\delta\\)（导 \\(E\\) 处为强度 \\(E_0 / e\\) 处的距离），试铜的 \\(\\sigma = 7 \\times 10^{-8} \\, \\text{Hz}\\)，\\(\\mu = 4 \\times 10^{-7} \\, \\text{Hz}\\)，试 \\(\\varepsilon = 10^5 \\, \\text{Hz}\\)，\\(0.1 \\, \\text{Hz}\\)，\\(3 \\times 10^{14} \\, \\text{Hz}\\)，\\(10^{14} \\, \\text{Hz}\\)\n\n【解】（1）在导电介质内，单色平面电磁波的电磁场可写作\n\n$$\nE (r, t) = E (r) \\mathrm{e} ^ {- \\mathrm{i} \\omega t}, \\quad H (r, t) = H (r) \\mathrm{e} ^ {- \\mathrm{i} \\omega t} \\tag{3.24.1}\n$$\n\n$$\nD (r, t) = \\varepsilon E (r, t), \\quad B (r, t) = \\mu H (r, t) \\tag{3.24.2}\n$$\n\n将以上两式代入麦克斯韦方程得\n\n$$\n\\nabla \\times \\boldsymbol {E} = - \\frac {\\partial \\boldsymbol {B}}{\\partial t} = i \\omega \\mu \\boldsymbol {H} \\tag{3.24.3}\n$$\n\n$$\n\\nabla \\times \\boldsymbol {H} = \\boldsymbol {j} + \\frac {\\partial \\boldsymbol {D}}{\\partial t} = (\\sigma - \\mathrm{i} \\omega \\varepsilon) \\boldsymbol {E} \\tag{3.24.4}\n$$\n\n由矢量分析公式有\n\n$$\n\\begin{array}{r l} \\nabla \\times (\\nabla \\times \\boldsymbol {E}) & = \\nabla (\\nabla \\cdot \\boldsymbol {E}) - \\nabla^ {2} \\boldsymbol {E} \\\\ & = \\frac {1}{\\varepsilon} \\nabla (\\nabla \\cdot \\boldsymbol {D}) - \\nabla^ {2} \\boldsymbol {E} = - \\nabla^ {2} \\boldsymbol {E} \\end{array} \\tag{3.24.5}\n$$\n\n由(3.24.3)、(3.24.4)两式得\n\n$$\n\\begin{array}{r l} \\nabla \\times (\\nabla \\times \\boldsymbol {E}) & = \\mathrm{i} \\omega \\mu \\nabla \\times \\boldsymbol {H} = \\mathrm{i} \\omega \\mu (\\sigma - \\mathrm{i} \\omega \\varepsilon) \\boldsymbol {E} \\\\ & = \\omega^ {2} \\varepsilon \\mu \\left(1 + \\mathrm{i} \\frac {\\sigma}{\\omega \\varepsilon}\\right) \\boldsymbol {E} \\end{array} \\tag{3.24.6}\n$$\n\n由(3.24.5)、(3.24.6)两式得\n\n$$\n\\nabla^ {2} \\boldsymbol {E} + k ^ {\\prime 2} \\boldsymbol {E} = 0 \\tag{3.24.7}\n$$\n\n式中\n\n$$\nk ^ {\\prime} = \\sqrt {\\omega^ {2} \\varepsilon \\mu \\left(1 + \\mathrm{i} \\frac {\\sigma}{\\omega \\varepsilon}\\right)} \\tag{3.24.8}\n$$\n\n是电磁波在导电介质里的传播常数.(3.24.7)式是导电介质内的亥姆霍兹方程,它的平面波的解为\n\n$$\n\\boldsymbol {E} (\\boldsymbol {r}, t) = \\boldsymbol {E} _ {0} \\mathrm{e} ^ {\\mathrm{i} (k ^ {\\prime} \\cdot r - \\omega t)} \\tag{3.24.9}\n$$\n\n式中\n\n$$\nk ^ {\\prime} = \\beta + i \\alpha \\tag{3.24.10}\n$$\n\n是传播矢量，其值为 \\(|k^{\\prime}| = k^{\\prime}\\) 。于是得导电介质内折射波的电场强度为\n\n$$\nE (r, t) = E _ {0} \\mathrm{e} ^ {- q \\cdot r} \\mathrm{e} ^ {i (\\vec {p} \\cdot r - \\omega t)} \\tag{3.24.11}\n$$",
+  "region_results": [
+    {
+      "bbox": [
+        130,
+        71,
+        167,
+        85
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 452,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        450,
+        69,
+        577,
+        86
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 250,
+      "chars": 6
+    },
+    {
+      "bbox": [
+        90,
+        110,
+        929,
+        247
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 3125,
+      "chars": 405
+    },
+    {
+      "bbox": [
+        139,
+        252,
+        744,
+        270
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 436,
+      "chars": 27
+    },
+    {
+      "bbox": [
+        277,
+        276,
+        747,
+        294
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 891,
+      "chars": 118
+    },
+    {
+      "bbox": [
+        833,
+        276,
+        926,
+        293
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 311,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        277,
+        299,
+        736,
+        319
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 625,
+      "chars": 66
+    },
+    {
+      "bbox": [
+        834,
+        300,
+        925,
+        317
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        93,
+        323,
+        434,
+        342
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 14
+    },
+    {
+      "bbox": [
+        352,
+        348,
+        593,
+        382
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 719,
+      "chars": 113
+    },
+    {
+      "bbox": [
+        834,
+        356,
+        925,
+        372
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 311,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        350,
+        389,
+        677,
+        423
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 875,
+      "chars": 157
+    },
+    {
+      "bbox": [
+        834,
+        397,
+        926,
+        413
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        96,
+        430,
+        292,
+        448
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 266,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        275,
+        453,
+        755,
+        512
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1733,
+      "chars": 282
+    },
+    {
+      "bbox": [
+        835,
+        486,
+        926,
+        503
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        96,
+        519,
+        400,
+        536
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 422,
+      "chars": 21
+    },
+    {
+      "bbox": [
+        288,
+        541,
+        741,
+        597
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1733,
+      "chars": 331
+    },
+    {
+      "bbox": [
+        835,
+        576,
+        926,
+        592
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        95,
+        608,
+        400,
+        626
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 438,
+      "chars": 21
+    },
+    {
+      "bbox": [
+        424,
+        630,
+        604,
+        648
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 592,
+      "chars": 68
+    },
+    {
+      "bbox": [
+        835,
+        632,
+        927,
+        648
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 282,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        95,
+        654,
+        150,
+        672
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 217,
+      "chars": 2
+    },
+    {
+      "bbox": [
+        391,
+        682,
+        632,
+        718
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 782,
+      "chars": 117
+    },
+    {
+      "bbox": [
+        835,
+        692,
+        927,
+        708
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 311,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        95,
+        724,
+        932,
+        766
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 594,
+      "chars": 47
+    },
+    {
+      "bbox": [
+        405,
+        770,
+        620,
+        790
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 797,
+      "chars": 124
+    },
+    {
+      "bbox": [
+        835,
+        772,
+        927,
+        789
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        95,
+        795,
+        151,
+        812
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 202,
+      "chars": 2
+    },
+    {
+      "bbox": [
+        451,
+        819,
+        579,
+        838
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 375,
+      "chars": 35
+    },
+    {
+      "bbox": [
+        824,
+        820,
+        927,
+        836
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 311,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        95,
+        843,
+        807,
+        862
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 610,
+      "chars": 58
+    },
+    {
+      "bbox": [
+        388,
+        866,
+        639,
+        885
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 750,
+      "chars": 96
+    },
+    {
+      "bbox": [
+        824,
+        868,
+        929,
+        884
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 280,
+      "chars": 9
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3505,
+    "completion_tokens": 1153,
+    "total_tokens": 4658
+  },
+  "layout_ms": 2891,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "3ba63c6d6832191223cba319be9a01599f27a7ccb96a208f82359e99ac24a969",
+  "schema": 1,
+  "cache_key": "de10e573cc7fc721ccce63bda6fe760a3b992e4c85d2d5deecdb31a5fac34344",
+  "pdf_page": 342,
+  "source": "D:\\Work\\Problem-Solving-Book\\林璇英电动力学题解做题本\\电动力学题解-第三版-林璇英.pdf",
+  "render_seconds": 0.062,
+  "ocr_seconds": 23.484
+}

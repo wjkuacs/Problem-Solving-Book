@@ -1,0 +1,14 @@
+\begin{tikzpicture}[scale=0.95]
+  % Cylinder cross-section with arc at potential phi1, rest at 0
+  \draw[thick] (0,0) circle (1.25);
+  \fill (0,0) circle (1.2pt) node[below left] {$\varphi_c$};
+  \draw[dashed] (0,0) -- (20:1.25);
+  \draw[dashed] (0,0) -- (80:1.25);
+  \draw (20:0.45) arc (20:80:0.45);
+  \node at (50:0.68) {\small $\frac{2\pi}{n}$};
+  \draw[<-] (20:1.3) -- (20:1.7) node[right] {\small $\phi_1$};
+  \draw[<-] (80:1.3) -- (80:1.7) node[above] {\small $\phi_2=\phi_1+\frac{2\pi}{n}$};
+  \node[above right] at (50:1.22) {\small $\varphi=\varphi_1$};
+  \node[below left] at (-135:1.22) {\small $\varphi=0$};
+  \node[below=6pt] at (0,-1.35) {\small 图 2.31};
+\end{tikzpicture}

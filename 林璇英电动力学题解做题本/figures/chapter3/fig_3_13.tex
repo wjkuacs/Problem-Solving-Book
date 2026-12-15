@@ -1,0 +1,25 @@
+\begin{tikzpicture}[scale=0.95]
+  % Normal incidence from z<0 (eps1,mu1) to z>0 (eps2,mu2)
+  \draw[axis] (0,-0.4) -- (0,2.8) node[left] {$x$};
+  \draw[axis] (-1.4,0) -- (1.6,0) node[right] {$z$};
+  \node[below left] at (0,0) {$O$};
+  \node at (-0.8,-0.4) {$\varepsilon_1,\mu_1$};
+  \node at (0.8,-0.4) {$\varepsilon_2,\mu_2$};
+  % Incident wave
+  \draw[vec] (-0.35,1.2) -- (-0.35,2.2) node[midway,left] {$\vec{E}_i$};
+  \draw (-0.35,1.4) circle (0.09) node[left=3pt] {$\vec{H}_i$};
+  \fill (-0.35,1.4) circle (0.03);
+  \draw[vec] (-0.85,1.5) -- (-0.25,1.5) node[above=4pt,pos=0.3] {$\vec{k}_i$};
+  % Reflected wave
+  \draw[vec] (-0.15,1.4) -- (-0.15,0.65) node[right] {$\vec{E}_r$};
+  \draw (-0.15,0.85) circle (0.09) node[right=3pt] {$\vec{H}_r$};
+  \draw (-0.21,0.79) -- (-0.09,0.91);
+  \draw (-0.21,0.91) -- (-0.09,0.79);
+  \draw[vec] (-0.3,0.95) -- (-0.95,0.95) node[left] {$\vec{k}_r$};
+  % Transmitted wave
+  \draw[vec] (0.3,1.2) -- (0.3,2.2) node[midway,right] {$\vec{E}_t$};
+  \draw (0.3,1.4) circle (0.09) node[right=3pt] {$\vec{H}_t$};
+  \fill (0.3,1.4) circle (0.03);
+  \draw[vec] (0.2,1.55) -- (0.95,1.55) node[right] {$\vec{k}_t$};
+  \node[below=6pt] at (0,-0.6) {\small 图 3.13};
+\end{tikzpicture}

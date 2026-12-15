@@ -1,0 +1,428 @@
+{
+  "mode": "region",
+  "regions": 31,
+  "markdown": "由公式\n\n$$\n\\frac {a + \\mathrm{i} b}{c + \\mathrm{i} d} = \\frac {a c + b d + \\mathrm{i} (b c - a d)}{c ^ {2} + d ^ {2}} \\tag{3.30.24}\n$$\n\n得\n\n$$\n\\begin{array}{l} \\delta_ {\\parallel} = \\arctan \\frac {(2 n \\kappa \\cos \\theta - B) [ (n ^ {2} - \\kappa^ {2}) \\cos \\theta + A ] - [ (n ^ {2} - \\kappa^ {2}) \\cos \\theta - A ] (2 n \\kappa \\cos \\theta + B)}{[ (n ^ {2} - \\kappa^ {2}) \\cos \\theta - A ] [ (n ^ {2} - \\kappa^ {2}) \\cos \\theta + A ] + B} \\\\ = \\arctan \\frac {2 [ 2 n \\kappa A - (n ^ {2} - \\kappa^ {2}) B ] \\cos \\theta}{(n ^ {2} + \\kappa^ {2}) ^ {2} \\cos^ {2} \\theta - A ^ {2} - B ^ {2}} \\end{array}\n$$\n\n【讨论】超前或落后的问题.由于我们在(3.30.9)、(3.30.10)两式中,取相角的形式为\n\n$$\n\\varphi = k \\cdot r - \\omega t\n$$\n\n$$\n\\pmb {E} _ {\\mathrm{r} \\perp} = - \\frac {\\sin (\\theta - \\theta^ {\\prime})}{\\sin (\\theta + \\theta^ {\\prime})} \\pmb {E} _ {\\mathrm{i} \\perp} = \\rho_ {\\perp} \\mathrm{e} ^ {\\mathrm{i} \\delta_ {\\perp}} \\pmb {E} _ {\\mathrm{i} \\perp} \\tag{3.30.26}\n$$\n\n故 \\(E_{\\perp}\\) 的相角为\n\n$$\n\\varphi_ {r \\perp} = k _ {\\mathrm{r}} \\cdot r - \\omega t + \\delta_ {\\perp} = k _ {\\mathrm{r}} \\cdot r - \\omega \\left(t - \\frac {\\delta_ {\\perp}}{\\omega}\\right) \\tag{3.30.28}\n$$\n\n这表明 \\(\\varphi_{r\\perp}\\) 要过一段时间 \\(\\delta_{\\perp}/\\omega\\)，才等于 \\(t\\) 时刻的 \\(\\varphi_{i\\perp}\\)，所以 \\(E_{r\\perp}\\) 在相位上比 \\(E_{i\\perp}\\) 落后 \\(\\delta_{\\perp}\\). 同样，\\(E_{r\\parallel}\\) 在相位上比 \\(E_{i\\parallel}\\) 落后 \\(\\delta_{\\parallel}\\).\n\n由于 \\(\\delta_{\\perp}\\) 与 \\(\\delta_{\\parallel}\\) 不相等，故线偏振光经金属表面反射后，由 \\(E_{\\tau\\perp}\\) 和 \\(E_{\\tau\\parallel}\\) 合成的反射光一般就不是线偏振光，而是椭圆偏振光。\n\n3. 31 一无限长直圆柱柱载载有流电流 \\( I = I_{0} e^{-i\\omega t} \\)，有导线截截导率 \\( R \\)，电容导率 \\( \\mu \\)，磁导率 \\( \\mu_{0} \\) 的电率 \\( \\sigma \\)，电流的轴方向流动导线内的位移电荷略去不计分布电荷在导线横截面上的分布（趋肤效应）。\n\n【解】本题只需求导线内的电场强度E，便可由欧姆定律\n\n$$\nj = \\sigma E \\tag{3.31.1}\n$$\n\n求出电流密度 \\(j\\) 来.由于电流轴线方向流动，故 \\(E\\) 的矢量 \\(I\\) 沿轴线方向的矢量 \\(I = I_0 e^{-j\\omega t}\\) 放 \\(E\\) 的大小可取 \\(e^{-j\\omega t}E e^{-j\\omega t}\\)，\\(j\\) 和 \\(D\\)、\\(H\\)、\\(B\\) 等的大小可分别写作 \\(je^{-j\\omega t}D\\)、\\(e^{-j\\omega t}He^{-j\\omega t}Be^{-j\\omega t}\\)，这即麦克斯韦方程为\n\n$$\n\\nabla \\times \\boldsymbol {E} = - \\mu_ {0} \\frac {\\partial \\boldsymbol {H}}{\\partial t} = \\mathrm{i} \\omega \\mu_ {0} \\boldsymbol {H} \\tag{3.31.2}\n$$\n\n$$\n\\nabla \\times \\boldsymbol {H} = j \\quad \\left(\\text {略去了位移电流} \\frac {\\partial \\boldsymbol {D}}{\\partial t}\\right) \\tag{3.31.3}\n$$\n\n$$\n\\nabla \\cdot D = \\varepsilon_ {0} \\nabla \\cdot E = 0 \\tag{3.31.4}\n$$\n\n由矢量分析公式\n\n$$\n\\nabla \\times (\\nabla \\times \\boldsymbol {A}) = \\nabla (\\nabla \\cdot \\boldsymbol {A}) - \\nabla^ {2} \\boldsymbol {A} \\tag{3.31.5}\n$$",
+  "region_results": [
+    {
+      "bbox": [
+        368,
+        64,
+        577,
+        81
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 483,
+      "chars": 10
+    },
+    {
+      "bbox": [
+        817,
+        66,
+        854,
+        79
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 233,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        55,
+        104,
+        132,
+        123
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 219,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        309,
+        130,
+        630,
+        165
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 875,
+      "chars": 110
+    },
+    {
+      "bbox": [
+        781,
+        138,
+        887,
+        155
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 280,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        54,
+        174,
+        84,
+        192
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 188,
+      "chars": 1
+    },
+    {
+      "bbox": [
+        56,
+        199,
+        886,
+        285
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 2875,
+      "chars": 459
+    },
+    {
+      "bbox": [
+        55,
+        292,
+        891,
+        336
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 608,
+      "chars": 47
+    },
+    {
+      "bbox": [
+        306,
+        344,
+        475,
+        362
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 375,
+      "chars": 34
+    },
+    {
+      "bbox": [
+        280,
+        367,
+        660,
+        401
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1438,
+      "chars": 230
+    },
+    {
+      "bbox": [
+        782,
+        343,
+        888,
+        360
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 280,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        783,
+        375,
+        888,
+        391
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 327,
+      "chars": 11
+    },
+    {
+      "bbox": [
+        55,
+        410,
+        222,
+        429
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 360,
+      "chars": 20
+    },
+    {
+      "bbox": [
+        239,
+        438,
+        705,
+        473
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1030,
+      "chars": 163
+    },
+    {
+      "bbox": [
+        783,
+        446,
+        888,
+        464
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        54,
+        484,
+        890,
+        528
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1577,
+      "chars": 228
+    },
+    {
+      "bbox": [
+        55,
+        532,
+        892,
+        576
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1108,
+      "chars": 133
+    },
+    {
+      "bbox": [
+        54,
+        580,
+        893,
+        648
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1375,
+      "chars": 159
+    },
+    {
+      "bbox": [
+        102,
+        652,
+        692,
+        671
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 391,
+      "chars": 25
+    },
+    {
+      "bbox": [
+        433,
+        678,
+        515,
+        696
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 264,
+      "chars": 16
+    },
+    {
+      "bbox": [
+        796,
+        678,
+        890,
+        694
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 329,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        54,
+        703,
+        894,
+        771
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1842,
+      "chars": 244
+    },
+    {
+      "bbox": [
+        283,
+        778,
+        566,
+        813
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 844,
+      "chars": 136
+    },
+    {
+      "bbox": [
+        797,
+        785,
+        890,
+        803
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        281,
+        819,
+        667,
+        853
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 733,
+      "chars": 117
+    },
+    {
+      "bbox": [
+        797,
+        827,
+        890,
+        845
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        290,
+        860,
+        508,
+        878
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 530,
+      "chars": 56
+    },
+    {
+      "bbox": [
+        797,
+        860,
+        891,
+        877
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        60,
+        886,
+        232,
+        905
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 250,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        300,
+        911,
+        654,
+        930
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 844,
+      "chars": 119
+    },
+    {
+      "bbox": [
+        798,
+        912,
+        892,
+        929
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 8
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3117,
+    "completion_tokens": 1262,
+    "total_tokens": 4379
+  },
+  "layout_ms": 2907,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "3ba63c6d6832191223cba319be9a01599f27a7ccb96a208f82359e99ac24a969",
+  "schema": 1,
+  "cache_key": "de10e573cc7fc721ccce63bda6fe760a3b992e4c85d2d5deecdb31a5fac34344",
+  "pdf_page": 355,
+  "source": "D:\\Work\\Problem-Solving-Book\\林璇英电动力学题解做题本\\电动力学题解-第三版-林璇英.pdf",
+  "render_seconds": 0.063,
+  "ocr_seconds": 24.172
+}

@@ -1,0 +1,23 @@
+\begin{tikzpicture}[scale=0.95]
+  % Parallel plates
+  \draw[thick] (0,0) -- (0,3.2);
+  \draw[thick] (2.8,0) -- (2.8,3.2);
+  \foreach \y in {0.35, 1.05, 2.25, 2.95} {
+    \node[right] at (0,\y) {$-$};
+    \node[left] at (2.8,\y) {$+$};
+  }
+  % Electric field E pointing left
+  \draw[vec] (2.2,2.6) -- (0.6,2.6) node[midway,above] {$\vec{E}$};
+  \draw[vec] (2.2,0.55) -- (0.6,0.55) node[midway,above] {$\vec{E}$};
+  % Magnetic field B out of page
+  \foreach \y in {1.15, 2.0} {
+    \draw (1.4,\y) circle (0.10);
+    \fill (1.4,\y) circle (0.03);
+    \node[right=4pt] at (1.4,\y) {$\vec{B}$};
+  }
+  % Electron leaving negative plate
+  \draw (0.15,1.6) circle (0.10) node[above=2pt] {$e$} node[below=3pt] {$m$};
+  \node at (0.15,1.6) {\tiny $-$};
+  \draw[->] (0.25,1.6) -- (0.9,1.6);
+  \node[below=6pt] at (1.4,0) {\small 图 1.43(1)};
+\end{tikzpicture}

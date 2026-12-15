@@ -1,0 +1,11 @@
+\begin{tikzpicture}[scale=0.95]
+  \draw[axis] (0,0) -- (0,2.1) node[left] {$z$};
+  \draw[axis] (0,0) -- (2.2,0) node[right] {$y$};
+  \draw[axis] (0,0) -- (-1.2,-0.95) node[below left] {$x$};
+  \node[above left] at (0,0) {$O$};
+  \draw[thick,postaction={decorate},decoration={markings,mark=at position 0.85 with {\arrow{>}}}] (0,0) ellipse (1.1 and 0.38);
+  \node[below] at (0.75,-0.38) {\small $I=I_0\mathrm{e}^{-\mathrm{i}\omega t'}$};
+  \draw[->] (0,0) -- (1.1,1.6);
+  \draw (0,0.5) arc (90:55:0.5) node[midway,above] {\small $\theta$};
+  \node[below=8pt] at (0.2,-0.95) {\small 图 4.17};
+\end{tikzpicture}

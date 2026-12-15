@@ -1,0 +1,363 @@
+{
+  "mode": "region",
+  "regions": 26,
+  "markdown": "$$\n\\boldsymbol {B} (\\boldsymbol {r}, t) = \\frac {\\mu_ {0} I _ {0} \\omega^ {2} a ^ {2}}{4 c ^ {2}} \\frac {\\mathrm{e} ^ {\\mathrm{i} (k r - \\omega t + \\phi)}}{r} (\\cos \\theta \\boldsymbol {e} _ {\\theta} + \\mathrm{i} \\boldsymbol {e} _ {\\phi}) \\tag{4.20.1}\n$$\n\n$$\n\\boldsymbol {E} (\\boldsymbol {r}, t) = \\frac {I _ {0} \\omega^ {2} a ^ {2}}{4 \\varepsilon_ {0} c ^ {3}} \\frac {\\mathrm{e} ^ {\\mathrm{i} (k r - \\omega t + \\phi)}}{r} (\\mathrm{i} \\boldsymbol {e} _ {\\theta} - \\cos \\theta \\boldsymbol {e} _ {\\phi}) \\tag{4.20.2}\n$$\n\n(2) 平均能流密度\n\n$$\n\\bar {\\mathbf {S}} = \\frac {I _ {0} ^ {2} \\omega_ {0} ^ {4} a ^ {4}}{3 2 \\varepsilon_ {0} c ^ {5}} \\frac {1 + \\cos^ {2} \\theta}{r ^ {2}} e _ {r} \\tag{4.20.3}\n$$\n\n(3) 辐射总功率.本题的第三问由(4.20.3)式得\n\n$$\n\\begin{array}{l} P = \\oint_ {\\mathcal {S}} \\bar {S} \\cdot \\mathrm{d} \\mathbf {J} \\\\ = \\frac {I _ {0} ^ {2} \\omega^ {4} a ^ {4}}{3 2 \\varepsilon_ {0} c ^ {5}} \\int_ {0} ^ {\\pi} \\int_ {0} ^ {2 \\pi} \\frac {1 + \\cos^ {2} \\theta}{r ^ {2}} \\cdot r ^ {2} \\sin \\theta \\mathrm{d} \\theta \\mathrm{d} \\phi \\\\ = \\frac {\\pi I _ {0} ^ {2} \\omega^ {4} a ^ {4}}{6 \\varepsilon_ {0} c ^ {5}} \\end{array} \\tag{4.20.4}\n$$\n\n4. 21 长为 \\(l\\) 的一段线上有电流流，以它为起点，它的中点为 \\(O\\) 的点，取球为坐标如图 4.21 证明：这电流流在磁场的磁度为\n\n$$\n\\boldsymbol {B} = - \\frac {\\partial A}{\\partial r} \\sin \\theta \\boldsymbol {e} _ {\\phi}\n$$\n\n式中 \\(A\\) 是场点的矢势的大小.\n\n【证】场点 \\(r\\) 处的矢势为\n\n图4.21\n\n$$\n\\begin{array}{r l} A (\\boldsymbol {r}, t) & = \\frac {\\mu_ {0}}{4 \\pi} \\int_ {- l / 2} ^ {l / 2} \\frac {(I _ {0} \\mathrm{e} ^ {- i \\omega t} \\boldsymbol {e} _ {z}) \\mathrm{d} z}{| \\boldsymbol {r} - z \\boldsymbol {e} _ {z} |} = \\frac {\\mu_ {0} I _ {0}}{4 \\pi} \\int_ {- l / 2} ^ {l / 2} \\frac {\\mathrm{e} ^ {- i \\omega t + i k | \\boldsymbol {r} - z \\boldsymbol {e} _ {z} |}}{| \\boldsymbol {r} - z \\boldsymbol {e} _ {z} |} \\mathrm{d} z \\boldsymbol {e} _ {z} \\\\ & = \\frac {\\mu_ {0} I _ {0} \\mathrm{e} ^ {- i \\omega t}}{4 \\pi} \\int_ {- l / 2} ^ {l / 2} \\frac {\\mathrm{e} ^ {i k | \\boldsymbol {r} - z \\boldsymbol {e} _ {z} |}}{| \\boldsymbol {r} - z \\boldsymbol {e} _ {z} |} \\mathrm{d} z \\boldsymbol {e} _ {z} \\end{array} \\tag {4.21.1}\n$$\n\n令\n\n$$\nA = \\frac {\\mu_ {0} I _ {0} \\mathrm{e} ^ {- \\mathrm{i} \\omega t}}{4 \\pi} \\int_ {- l / 2} ^ {l / 2} \\frac {\\mathrm{e} ^ {\\mathrm{i} k | r - z e _ {z} |}}{| r - z e _ {z} |} \\mathrm{d} z \\tag{4.21.2}\n$$\n\n因轴对称性，A 仅是 r 和 \\(\\theta\\) 的函数，而与方位角 \\(\\phi\\) 无关。于是得\n\n$$\nA (\\boldsymbol {r}, t) = A \\boldsymbol {e} _ {z} = A (\\cos \\theta \\boldsymbol {e} _ {r} - \\sin \\theta \\boldsymbol {e} _ {\\theta}) \\tag{4.21.3}\n$$\n\n辐射场的磁感强度为\n\n$$\n\\begin{array}{l} \\boldsymbol {B} (\\boldsymbol {r}, t) = \\nabla \\times \\boldsymbol {A} (\\boldsymbol {r}, t) \\\\ = \\frac {1}{r ^ {2} \\sin \\theta} \\left[ \\frac {\\partial}{\\partial \\theta} (r \\sin \\theta A _ {\\theta}) - \\frac {\\partial}{\\partial \\phi} (r A _ {\\theta}) \\right] \\boldsymbol {e} _ {r} \\\\ + \\frac {1}{r \\sin \\theta} \\left[ \\frac {\\partial A _ {r}}{\\partial \\phi} - \\frac {\\partial}{\\partial r} (r \\sin \\theta A _ {, r}) \\right] \\boldsymbol {e} _ {\\theta} + \\frac {1}{r} \\left[ \\frac {\\partial}{\\partial r} (r A _ {\\theta}) - \\frac {\\partial A _ {r}}{\\partial \\theta} \\right] \\boldsymbol {e} _ {\\theta} \\end{array}\n$$",
+  "region_results": [
+    {
+      "bbox": [
+        376,
+        66,
+        587,
+        82
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 500,
+      "chars": 10
+    },
+    {
+      "bbox": [
+        826,
+        67,
+        863,
+        82
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 250,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        261,
+        106,
+        696,
+        144
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1438,
+      "chars": 238
+    },
+    {
+      "bbox": [
+        802,
+        117,
+        896,
+        134
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 311,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        269,
+        151,
+        688,
+        188
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1469,
+      "chars": 246
+    },
+    {
+      "bbox": [
+        802,
+        161,
+        896,
+        178
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 313,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        111,
+        194,
+        303,
+        212
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 280,
+      "chars": 10
+    },
+    {
+      "bbox": [
+        355,
+        218,
+        603,
+        254
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1125,
+      "chars": 148
+    },
+    {
+      "bbox": [
+        803,
+        227,
+        896,
+        244
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        111,
+        260,
+        602,
+        279
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 483,
+      "chars": 27
+    },
+    {
+      "bbox": [
+        277,
+        286,
+        687,
+        404
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 2500,
+      "chars": 388
+    },
+    {
+      "bbox": [
+        803,
+        378,
+        897,
+        396
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        62,
+        412,
+        662,
+        478
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 890,
+      "chars": 73
+    },
+    {
+      "bbox": [
+        275,
+        484,
+        447,
+        518
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 625,
+      "chars": 91
+    },
+    {
+      "bbox": [
+        63,
+        524,
+        367,
+        543
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 328,
+      "chars": 19
+    },
+    {
+      "bbox": [
+        110,
+        547,
+        378,
+        566
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 389,
+      "chars": 17
+    },
+    {
+      "bbox": [
+        753,
+        604,
+        824,
+        620
+      ],
+      "label": "figure_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 266,
+      "chars": 5
+    },
+    {
+      "bbox": [
+        64,
+        571,
+        661,
+        656
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 4469,
+      "chars": 731
+    },
+    {
+      "bbox": [
+        64,
+        686,
+        96,
+        704
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 202,
+      "chars": 1
+    },
+    {
+      "bbox": [
+        316,
+        711,
+        648,
+        750
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1328,
+      "chars": 188
+    },
+    {
+      "bbox": [
+        805,
+        721,
+        898,
+        739
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 296,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        64,
+        756,
+        697,
+        775
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 561,
+      "chars": 51
+    },
+    {
+      "bbox": [
+        290,
+        781,
+        670,
+        799
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 828,
+      "chars": 133
+    },
+    {
+      "bbox": [
+        805,
+        780,
+        900,
+        798
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 282,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        111,
+        804,
+        333,
+        823
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 264,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        141,
+        828,
+        824,
+        932
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 3125,
+      "chars": 625
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2599,
+    "completion_tokens": 1492,
+    "total_tokens": 4091
+  },
+  "layout_ms": 2907,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "3ba63c6d6832191223cba319be9a01599f27a7ccb96a208f82359e99ac24a969",
+  "schema": 1,
+  "cache_key": "de10e573cc7fc721ccce63bda6fe760a3b992e4c85d2d5deecdb31a5fac34344",
+  "pdf_page": 447,
+  "source": "D:\\Work\\Problem-Solving-Book\\林璇英电动力学题解做题本\\电动力学题解-第三版-林璇英.pdf",
+  "render_seconds": 0.047,
+  "ocr_seconds": 26.14
+}

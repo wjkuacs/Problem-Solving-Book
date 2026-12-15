@@ -1,0 +1,16 @@
+\begin{tikzpicture}[scale=0.95]
+  % Line charge of length 2l along x-axis
+  \draw[axis] (-1.6,0) -- (2.4,0) node[right] {$x$};
+  \draw[axis] (0,0) -- (0,2.5) node[left] {$y$};
+  \draw[axis] (0,0) -- (-1.4,-1.1) node[below left] {$z$};
+  \node[above left] at (0,0) {$O$};
+  \draw[ultra thick] (-1.1,0) -- (1.1,0);
+  \draw (-1.1,0) -- (-1.1,-0.45);
+  \draw (0,0) -- (0,-0.45);
+  \draw (1.1,0) -- (1.1,-0.45);
+  \draw[<->] (-1.1,-0.32) -- (0,-0.32) node[midway,fill=white,inner sep=1pt] {$l$};
+  \draw[<->] (0,-0.32) -- (1.1,-0.32) node[midway,fill=white,inner sep=1pt] {$l$};
+  \fill (1.4,1.9) circle (1.4pt) node[above] {$P(x,y,z)$};
+  \draw[dashed] (1.4,1.9) -- (1.4,-0.35) -- (0,0);
+  \node[below=8pt] at (0.3,-1.0) {\small 图 1.55};
+\end{tikzpicture}

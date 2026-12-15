@@ -1,0 +1,441 @@
+{
+  "mode": "region",
+  "regions": 32,
+  "markdown": "2. 19 在电容率为 \\(\\varepsilon\\) 的无限大均匀介质内，有一个半径为 \\(R\\) 的球形空腔和一个外加的均匀电场 \\(E_{0}\\). 试求空腔内外的电场强度.\n\n【解】根据对称性，以球心 \\(O\\) 为原点，\\(E_{0}\\) 方向为极轴，取球坐标系如图2.19所示。因无自由电荷，故电势 \\(\\varphi\\) 满足拉普拉斯方程\n\n图2.19\n\n$$\n\\nabla^ {2} \\varphi = 0 \\tag{2.19.1}\n$$\n\n由于对称性，\\(\\varphi\\) 与方位角 \\(\\phi\\) 无关；又由于 \\(\\varphi\\) 在极轴上（包括 \\(\\theta=0\\) 和 \\(\\theta=\\pi\\)）为有限值，故上式的解为\n\n$$\n\\varphi (r, \\theta) = \\sum_ {n = 0} ^ {\\infty} \\left(a _ {n} r ^ {n} + \\frac {b _ {n}}{r ^ {n + 1}}\\right) P _ {n} (\\cos \\theta) \\tag{2.19.2}\n$$\n\n下面由边界条件定系数. 空腔内的电势 \\(\\varphi_{i}\\) 当 \\(r \\to 0\\) 时为有限值, 故\n\n$$\n\\varphi_ {i} (r, \\theta) = \\sum_ {n = 0} ^ {\\infty} a _ {n} r ^ {n} \\mathrm{P} _ {n} (\\cos \\theta), \\quad r \\leqslant R \\tag{2.19.3}\n$$\n\n介质中的电势 \\(\\varphi_0\\) 当 \\(r\\to \\infty\\) 时趋于均匀电场 \\(E_0\\) 的电势，故\n\n$$\n\\varphi_ {0} (r, \\theta) = - E _ {0} r \\cos \\theta + \\sum_ {n = 0} ^ {\\infty} \\frac {b _ {n}}{r ^ {n + 1}} \\mathrm{P} _ {n} (\\cos \\theta), \\quad r \\geqslant R \\tag{2.19.4}\n$$\n\n在球面上 \\(r = R\\) 处的边值关系为\n\n$$\n\\varphi_ {i} (R, \\theta) = \\varphi_ {0} (R, \\theta) \\tag{2.19.5}\n$$\n\n$$\n\\varepsilon_ {0} \\frac {\\partial \\varphi_ {\\mathrm{i}}}{\\partial r} \\bigg | _ {R} = \\varepsilon \\frac {\\partial \\varphi_ {0}}{\\partial r} \\bigg | _ {R} \\tag{2.19.6}\n$$\n\n把(2.19.3)和(2.19.4)两式分别代入以上两式，比较 \\( P_{n}(\\cos\\theta) \\) 的系数，便得， \\( a_{n}=0,b_{n}=0 \\) ，当 \\( n\\neq1 \\) 时\n\n$$\na _ {1} = - \\frac {3 \\varepsilon}{2 \\varepsilon + \\varepsilon_ {0}} E _ {0} \\tag{2.19.7}\n$$\n\n$$\nb _ {1} = - \\frac {\\varepsilon - \\varepsilon_ {0}}{2 \\varepsilon + \\varepsilon_ {0}} R ^ {3} E _ {0} \\tag{2.19.8}\n$$\n\n于是得空腔内外的电势分别为\n\n$$\n\\varphi_ {i} (r, \\theta) = - \\frac {3 \\varepsilon}{2 \\varepsilon + \\varepsilon_ {0}} E _ {0} r \\cos \\theta , \\quad r \\leqslant R \\tag{2.19.9}\n$$\n\n$$\n\\varphi_ {0} (r, \\theta) = - E _ {0} r \\cos \\theta - \\frac {\\varepsilon - \\varepsilon_ {0}}{2 \\varepsilon + \\varepsilon_ {0}} \\frac {R ^ {3}}{r ^ {2}} E _ {0} \\cos \\theta , \\quad r \\geqslant R \\tag{2, 19, 10}\n$$\n\n最后得空腔内的电场强度为",
+  "region_results": [
+    {
+      "bbox": [
+        376,
+        63,
+        605,
+        79
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 483,
+      "chars": 11
+    },
+    {
+      "bbox": [
+        833,
+        64,
+        872,
+        78
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 235,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        70,
+        102,
+        634,
+        172
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 889,
+      "chars": 90
+    },
+    {
+      "bbox": [
+        73,
+        176,
+        635,
+        247
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 937,
+      "chars": 84
+    },
+    {
+      "bbox": [
+        743,
+        218,
+        815,
+        234
+      ],
+      "label": "figure_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 265,
+      "chars": 5
+    },
+    {
+      "bbox": [
+        440,
+        251,
+        543,
+        271
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 359,
+      "chars": 27
+    },
+    {
+      "bbox": [
+        811,
+        252,
+        906,
+        269
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        75,
+        276,
+        907,
+        320
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 906,
+      "chars": 100
+    },
+    {
+      "bbox": [
+        302,
+        325,
+        677,
+        364
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1077,
+      "chars": 132
+    },
+    {
+      "bbox": [
+        811,
+        335,
+        905,
+        353
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        123,
+        370,
+        784,
+        389
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 625,
+      "chars": 57
+    },
+    {
+      "bbox": [
+        289,
+        397,
+        696,
+        435
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 983,
+      "chars": 123
+    },
+    {
+      "bbox": [
+        812,
+        407,
+        906,
+        424
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        75,
+        440,
+        659,
+        459
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 656,
+      "chars": 60
+    },
+    {
+      "bbox": [
+        222,
+        467,
+        762,
+        505
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1265,
+      "chars": 162
+    },
+    {
+      "bbox": [
+        813,
+        477,
+        906,
+        494
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 312,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        75,
+        511,
+        405,
+        529
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 405,
+      "chars": 22
+    },
+    {
+      "bbox": [
+        389,
+        535,
+        595,
+        556
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 594,
+      "chars": 55
+    },
+    {
+      "bbox": [
+        813,
+        535,
+        906,
+        553
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 312,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        393,
+        561,
+        589,
+        600
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 968,
+      "chars": 155
+    },
+    {
+      "bbox": [
+        813,
+        570,
+        906,
+        587
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 312,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        75,
+        606,
+        909,
+        649
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1110,
+      "chars": 103
+    },
+    {
+      "bbox": [
+        401,
+        656,
+        583,
+        692
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 639,
+      "chars": 79
+    },
+    {
+      "bbox": [
+        813,
+        663,
+        908,
+        681
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 312,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        391,
+        701,
+        594,
+        735
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 781,
+      "chars": 104
+    },
+    {
+      "bbox": [
+        816,
+        706,
+        907,
+        723
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 312,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        76,
+        740,
+        392,
+        759
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 327,
+      "chars": 13
+    },
+    {
+      "bbox": [
+        290,
+        767,
+        698,
+        801
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 937,
+      "chars": 132
+    },
+    {
+      "bbox": [
+        815,
+        773,
+        908,
+        790
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        223,
+        810,
+        766,
+        843
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1296,
+      "chars": 196
+    },
+    {
+      "bbox": [
+        804,
+        816,
+        908,
+        834
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 328,
+      "chars": 11
+    },
+    {
+      "bbox": [
+        124,
+        851,
+        417,
+        870
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 312,
+      "chars": 12
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3248,
+    "completion_tokens": 1040,
+    "total_tokens": 4288
+  },
+  "layout_ms": 3016,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "3ba63c6d6832191223cba319be9a01599f27a7ccb96a208f82359e99ac24a969",
+  "schema": 1,
+  "cache_key": "de10e573cc7fc721ccce63bda6fe760a3b992e4c85d2d5deecdb31a5fac34344",
+  "pdf_page": 159,
+  "source": "D:\\Work\\Problem-Solving-Book\\林璇英电动力学题解做题本\\电动力学题解-第三版-林璇英.pdf",
+  "render_seconds": 0.062,
+  "ocr_seconds": 22.234
+}

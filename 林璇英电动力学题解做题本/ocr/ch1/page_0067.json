@@ -1,0 +1,389 @@
+{
+  "mode": "region",
+  "regions": 28,
+  "markdown": "$$\n\\nabla \\cdot \\delta j = 0 \\tag{1.33.11}\n$$\n\n于是(1.33.4)式右边最后一项的积分为\n\n$$\n\\begin{array}{r l} \\int_ {V} \\rho j \\cdot \\delta j \\mathrm{d} V & = - \\int_ {V} \\nabla \\varphi \\cdot \\delta j \\mathrm{d} V = - \\int_ {V} \\nabla \\cdot (\\varphi \\delta j) \\mathrm{d} V \\\\ & = - \\oint_ {S} \\varphi \\delta j \\cdot \\mathrm{d} S = 0 \\end{array} \\tag{1.33.12}\n$$\n\n上式最后的面积分为零，是因为 \\(S\\) 是整个载流导体的表面，在恒定电流的情况下，电流不能流出或流入导体的表面，故在导体表面上，处处有 \\(\\delta j \\cdot \\mathrm{d}S = 0\\)。\n\n将(1.33.12)式代入(1.33.4)式得\n\n$$\nP ^ {\\prime} = \\int_ {V} \\rho j ^ {2} \\mathrm{d} V + \\int_ {V} \\rho (\\delta j) ^ {2} \\mathrm{d} V = P + \\int_ {V} \\rho (\\delta j) ^ {2} \\mathrm{d} V \\tag{1.33.13}\n$$\n\n由于电阻率 \\(\\rho > 0, (\\delta j)^2 \\geqslant 0\\)，故\n\n$$\n\\int_ {V} \\rho (\\delta j) ^ {2} \\mathrm{d} V \\geqslant 0 \\tag{1.33.14}\n$$\n\n所以\n\n$$\nP ^ {\\prime} \\geqslant P \\tag{1.33.15}\n$$\n\n其中等号仅用于 \\(\\delta j = 0\\) 时.\n\n这就证明了，在恒定电流的情况下，导体内的电流分布遵守欧姆定律时，所产生的热量为最小。\n\n1. 34 将一个不带电的导体引入到一组固定的带电导体的电场中，电场的能量将减少。试证明上述论断。\n\n【证】设原来的电场强为E，电场强为V的空间为V，电场的能量为W，强为E带电的导率为n，电场强为E电场的所占据W，则为V电场的能量为W'，则电场强差为\n\n$$\n\\begin{array}{r l} W - W ^ {\\prime} & = \\frac {1}{2} \\int_ {V} \\varepsilon E ^ {2} \\mathrm{d} V - \\frac {1}{2} \\int_ {V ^ {\\prime}} \\varepsilon E ^ {\\prime 2} \\mathrm{d} V \\\\ & = \\frac {1}{2} \\int_ {V - V ^ {\\prime}} \\varepsilon E ^ {2} \\mathrm{d} V + \\frac {1}{2} \\int_ {V ^ {\\prime}} \\varepsilon (E ^ {2} - E ^ {\\prime 2}) \\mathrm{d} V \\\\ & = \\frac {1}{2} \\int_ {V - V ^ {\\prime}} \\varepsilon E ^ {2} \\mathrm{d} V + \\frac {1}{2} \\int_ {V ^ {\\prime}} \\varepsilon (E - E ^ {\\prime}) ^ {2} \\mathrm{d} V - \\\\ & \\int_ {V ^ {\\prime}} \\varepsilon E ^ {\\prime} \\cdot (E ^ {\\prime} - E) \\mathrm{d} V \\end{array} \\tag{1.34.1}\n$$\n\n因为是静电场，故\n\n$$\n\\boldsymbol {E} = - \\nabla \\varphi , \\quad \\boldsymbol {E} ^ {\\prime} = - \\nabla \\varphi^ {\\prime} \\tag{1.34.2}\n$$\n\n于是(1.34.1)式最后一项的积分可化为\n\n$$\n\\begin{array}{r l} \\int_ {V} \\varepsilon E ^ {\\prime} \\cdot (E ^ {\\prime} - E) \\mathrm{d} V & = \\int_ {V} \\varepsilon \\nabla \\varphi^ {\\prime} \\cdot (E - E ^ {\\prime}) \\mathrm{d} V = \\int_ {V} \\nabla \\varphi^ {\\prime} \\cdot (D - D ^ {\\prime}) \\mathrm{d} V \\\\ & = \\int_ {V} \\nabla \\cdot [ \\varphi^ {\\prime} (D - D ^ {\\prime}) ] \\mathrm{d} V \\end{array}\n$$",
+  "region_results": [
+    {
+      "bbox": [
+        363,
+        62,
+        633,
+        78
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 547,
+      "chars": 13
+    },
+    {
+      "bbox": [
+        851,
+        64,
+        880,
+        77
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 312,
+      "chars": 2
+    },
+    {
+      "bbox": [
+        439,
+        102,
+        559,
+        119
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 500,
+      "chars": 29
+    },
+    {
+      "bbox": [
+        805,
+        102,
+        911,
+        120
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 406,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        79,
+        125,
+        490,
+        143
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 515,
+      "chars": 21
+    },
+    {
+      "bbox": [
+        239,
+        147,
+        753,
+        220
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1781,
+      "chars": 257
+    },
+    {
+      "bbox": [
+        806,
+        196,
+        911,
+        213
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 390,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        80,
+        226,
+        912,
+        268
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1045,
+      "chars": 104
+    },
+    {
+      "bbox": [
+        126,
+        272,
+        479,
+        290
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 547,
+      "chars": 23
+    },
+    {
+      "bbox": [
+        240,
+        294,
+        759,
+        329
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1234,
+      "chars": 152
+    },
+    {
+      "bbox": [
+        806,
+        303,
+        911,
+        321
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 375,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        81,
+        333,
+        396,
+        353
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 625,
+      "chars": 46
+    },
+    {
+      "bbox": [
+        406,
+        357,
+        589,
+        391
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 672,
+      "chars": 60
+    },
+    {
+      "bbox": [
+        806,
+        365,
+        911,
+        382
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 390,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        80,
+        395,
+        136,
+        413
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 280,
+      "chars": 2
+    },
+    {
+      "bbox": [
+        454,
+        416,
+        543,
+        436
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 438,
+      "chars": 28
+    },
+    {
+      "bbox": [
+        806,
+        418,
+        911,
+        436
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 421,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        80,
+        440,
+        353,
+        459
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 515,
+      "chars": 27
+    },
+    {
+      "bbox": [
+        79,
+        464,
+        917,
+        505
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 594,
+      "chars": 42
+    },
+    {
+      "bbox": [
+        80,
+        510,
+        916,
+        552
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 797,
+      "chars": 49
+    },
+    {
+      "bbox": [
+        80,
+        555,
+        916,
+        621
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1108,
+      "chars": 74
+    },
+    {
+      "bbox": [
+        248,
+        624,
+        750,
+        779
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 4079,
+      "chars": 608
+    },
+    {
+      "bbox": [
+        819,
+        754,
+        912,
+        771
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 390,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        82,
+        784,
+        266,
+        802
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 359,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        359,
+        807,
+        639,
+        827
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 827,
+      "chars": 102
+    },
+    {
+      "bbox": [
+        819,
+        808,
+        912,
+        825
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 422,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        81,
+        830,
+        492,
+        848
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 515,
+      "chars": 21
+    },
+    {
+      "bbox": [
+        139,
+        854,
+        856,
+        926
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 2312,
+      "chars": 355
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2892,
+    "completion_tokens": 1099,
+    "total_tokens": 3991
+  },
+  "layout_ms": 3796,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "3ba63c6d6832191223cba319be9a01599f27a7ccb96a208f82359e99ac24a969",
+  "schema": 1,
+  "cache_key": "de10e573cc7fc721ccce63bda6fe760a3b992e4c85d2d5deecdb31a5fac34344",
+  "pdf_page": 67,
+  "source": "D:\\Work\\Problem-Solving-Book\\林璇英电动力学题解做题本\\电动力学题解-第三版-林璇英.pdf",
+  "render_seconds": 0.078,
+  "ocr_seconds": 26.36
+}

@@ -1,0 +1,20 @@
+\begin{tikzpicture}[scale=0.95]
+  % Rectangular box a x b x c
+  \draw[axis] (0,0) -- (0,2.8) node[left] {$z$};
+  \draw[axis] (0,0) -- (3.2,0) node[right] {$y$};
+  \draw[axis] (0,0) -- (-1.3,-1.1) node[below left] {$x$};
+  \node[below right] at (0,0) {$O$};
+  % Box vertices: (0,0,0), b along y (2.4), c along z (1.4), a along x (-0.75,-0.64)
+  \draw[thick] (0,1.4) -- (2.4,1.4) -- (2.4,0);
+  \draw[thick] (-0.75,0.76) -- (1.65,0.76) -- (1.65,-0.64) -- (-0.75,-0.64) -- cycle;
+  \draw[thick] (0,1.4) -- (-0.75,0.76);
+  \draw[thick] (2.4,1.4) -- (1.65,0.76);
+  \draw[thick] (2.4,0) -- (1.65,-0.64);
+  \draw[dashed] (0,0) -- (-0.75,-0.64);
+  \node at (0.85,1.08) {$\varphi_0$};
+  % Dimensions a, b, c
+  \draw[<->] (-0.95,0.76) -- (-0.2,1.4) node[midway,above left=-1pt] {$a$};
+  \draw[<->] (-0.75,-0.9) -- (1.65,-0.9) node[midway,fill=white,inner sep=1pt] {$b$};
+  \draw[<->] (2.7,0) -- (2.7,1.4) node[midway,fill=white,inner sep=1pt] {$c$};
+  \node[below=8pt] at (0.6,-1.0) {\small 图 2.11};
+\end{tikzpicture}

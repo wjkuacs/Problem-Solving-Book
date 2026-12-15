@@ -1,0 +1,18 @@
+\begin{tikzpicture}[scale=0.95]
+  % Rotating dipole p in x-y plane around z-axis
+  \draw[axis] (0,0) -- (0,2.7) node[left] {$z$};
+  \draw[axis] (0,0) -- (2.6,0) node[right] {$y$};
+  \draw[axis] (0,0) -- (-1.4,-1.1) node[below left] {$x$};
+  \node[left] at (0,0.05) {$O$};
+  \draw (0,0) ellipse (1.15 and 0.42);
+  \draw[vec] (0.35,-0.25) -- (-0.35,0.25) node[pos=0.2,below] {$\vec{p}$};
+  \draw (-0.35,0.25) circle (0.10);
+  \node at (-0.35,0.25) {\tiny $-$};
+  \draw (0.35,-0.25) circle (0.10);
+  \node at (0.35,-0.25) {\tiny $+$};
+  \draw[dashed] (0,0) -- (0.85,-0.65);
+  \draw (-0.35,-0.27) arc (-141:-37:0.45) node[midway,below=4pt] {\small $\omega t'$};
+  \draw[vec] (0,0) -- (2.0,2.3) node[midway,below right] {$\vec{r}$} node[above] {$P(r,\theta,\phi)$};
+  \draw (0,0.6) arc (90:49:0.6) node[midway,above] {\small $\theta$};
+  \node[below=8pt] at (0.4,-1.1) {\small 图 4.9};
+\end{tikzpicture}

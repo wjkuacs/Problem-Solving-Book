@@ -1,0 +1,389 @@
+{
+  "mode": "region",
+  "regions": 28,
+  "markdown": "$$\n\\varphi (\\boldsymbol {r}, t) = \\frac {1}{4 \\pi \\varepsilon_ {0}} \\int_ {V ^ {\\prime}} \\frac {\\rho (\\boldsymbol {r} ^ {\\prime} , t ^ {\\prime}) \\mathrm{d} V ^ {\\prime}}{| \\boldsymbol {r} - \\boldsymbol {r} ^ {\\prime} |}\n$$\n\n满足洛伦兹条件\n\n$$\n\\nabla \\cdot \\mathbf {A} + \\frac {1}{c ^ {2}} \\frac {\\partial \\varphi}{\\partial t} = 0\n$$\n\n【解】在 \\(A\\) 和 \\(\\varphi\\) 的推迟势中，\\(r\\) 是场点的位矢，\\(r'\\) 是源点的位矢，\\(t'\\) 与 \\(t\\) 之间的关系为\n\n$$\nt ^ {\\prime} = t - \\left| r - r ^ {\\prime} \\right| / c \\tag{4.3.1}\n$$\n\n因为在空间的一个固定点，有 \\(\\frac{\\partial}{\\partial t} = \\frac{\\partial}{\\partial t}\\)，故\n\n$$\n\\frac {\\partial \\varphi}{\\partial t} = \\frac {1}{4 \\pi \\varepsilon_ {0}} \\int_ {V ^ {\\prime}} \\frac {1}{| \\boldsymbol {r} - \\boldsymbol {r} ^ {\\prime} |} \\frac {\\partial}{\\partial t ^ {\\prime}} \\rho (\\boldsymbol {r} ^ {\\prime}, t ^ {\\prime}) \\mathrm{d} V ^ {\\prime} \\tag{4.3.2}\n$$\n\n而\n\n$$\n\\begin{array}{l} \\nabla \\cdot \\mathbf {A} = \\frac {\\mu_ {0}}{4 \\pi} \\int_ {V ^ {\\prime}} \\nabla \\cdot \\left[ \\frac {j (r ^ {\\prime} , t ^ {\\prime})}{| r - r ^ {\\prime} |} \\right] \\mathrm{d} V ^ {\\prime} \\\\ = \\frac {\\mu_ {0}}{4 \\pi} \\int_ {V ^ {\\prime}} j \\cdot \\left(\\nabla \\frac {1}{| r - r ^ {\\prime} |}\\right) \\mathrm{d} V ^ {\\prime} + \\frac {\\mu_ {0}}{4 \\pi} \\int_ {V ^ {\\prime}} \\frac {1}{| r - r ^ {\\prime} |} \\nabla \\cdot j \\mathrm{d} V ^ {\\prime} \\end{array} \\tag{4.3.3}\n$$\n\n当算符 \\(\\nabla\\) 作用于 \\(|r - r^{\\prime}|\\) 的 \\(n\\) 次幂时，可写成\n\n$$\n\\nabla \\mid r - r ^ {\\prime} \\mid^ {n} = - \\nabla^ {\\prime} \\mid r - r ^ {\\prime} \\mid^ {n} \\tag{4.3.4}\n$$\n\n其中 \\(\\nabla^{\\prime}\\) 只作用于 \\(r^{\\prime}\\). 因为 \\(j(r^{\\prime}, t^{\\prime})\\) 中的变量 \\(t^{\\prime} = t - |r - r^{\\prime}| / c\\), 其中含有 \\(r\\), 故\n\n$$\n\\begin{array}{r l} \\nabla \\cdot j & = \\frac {\\partial j}{\\partial t ^ {\\prime}} \\cdot (\\nabla t ^ {\\prime}) = - \\frac {1}{c} \\frac {\\partial j}{\\partial t ^ {\\prime}} \\cdot (\\nabla | r - r ^ {\\prime} |) \\\\ & = \\frac {1}{c} \\frac {\\partial j}{\\partial t ^ {\\prime}} \\cdot (\\nabla^ {\\prime} | r - r ^ {\\prime} |) \\end{array} \\tag{4.3.5}\n$$\n\n另一方面，有\n\n$$\n\\nabla^ {\\prime} \\cdot \\boldsymbol {j} = (\\nabla^ {\\prime} \\cdot \\boldsymbol {j}) _ {t ^ {\\prime} = \\mathrm{const}} - \\frac {1}{c} \\frac {\\partial \\boldsymbol {j}}{\\partial t ^ {\\prime}} \\cdot (\\nabla^ {\\prime} | \\boldsymbol {r} - \\boldsymbol {r} ^ {\\prime} |) \\tag{4.3.6}\n$$\n\n对比以上两式得\n\n$$\n\\nabla \\cdot j = (\\nabla^ {\\prime} \\cdot j) _ {t ^ {\\prime} = \\mathrm{const}} - \\nabla^ {\\prime} \\cdot j \\tag{4.3.7}\n$$\n\n将此式代入(4.3.3)式得\n\n$$\n\\begin{array}{l} \\nabla \\cdot \\boldsymbol {A} = \\frac {\\mu_ {0}}{4 \\pi} \\int_ {V ^ {\\prime}} \\boldsymbol {j} \\cdot \\left(\\nabla \\frac {1}{| \\boldsymbol {r} - \\boldsymbol {r} ^ {\\prime} |}\\right) \\mathrm{d} V ^ {\\prime} \\\\ + \\frac {\\mu_ {0}}{4 \\pi} \\int_ {V ^ {\\prime}} \\frac {1}{| \\boldsymbol {r} - \\boldsymbol {r} ^ {\\prime} |} [ (\\nabla^ {\\prime} \\cdot \\boldsymbol {j}) _ {t = \\text {const}} - \\nabla^ {\\prime} \\cdot \\boldsymbol {j} ] \\mathrm{d} V ^ {\\prime} \\\\ = - \\frac {\\mu_ {0}}{4 \\pi} \\int_ {V ^ {\\prime}} \\boldsymbol {j} \\cdot \\left(\\nabla^ {\\prime} \\frac {1}{| \\boldsymbol {r} - \\boldsymbol {r} ^ {\\prime} |}\\right) \\mathrm{d} V ^ {\\prime} \\end{array}\n$$",
+  "region_results": [
+    {
+      "bbox": [
+        358,
+        66,
+        568,
+        82
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 500,
+      "chars": 10
+    },
+    {
+      "bbox": [
+        808,
+        67,
+        846,
+        80
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 234,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        304,
+        104,
+        619,
+        145
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1328,
+      "chars": 220
+    },
+    {
+      "bbox": [
+        45,
+        151,
+        218,
+        170
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 265,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        362,
+        176,
+        565,
+        213
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 717,
+      "chars": 90
+    },
+    {
+      "bbox": [
+        46,
+        220,
+        883,
+        263
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 891,
+      "chars": 79
+    },
+    {
+      "bbox": [
+        355,
+        266,
+        573,
+        287
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 515,
+      "chars": 58
+    },
+    {
+      "bbox": [
+        797,
+        268,
+        881,
+        286
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 280,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        46,
+        295,
+        465,
+        327
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 578,
+      "chars": 77
+    },
+    {
+      "bbox": [
+        260,
+        335,
+        668,
+        374
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1515,
+      "chars": 269
+    },
+    {
+      "bbox": [
+        798,
+        344,
+        881,
+        362
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 280,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        48,
+        382,
+        79,
+        399
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 219,
+      "chars": 1
+    },
+    {
+      "bbox": [
+        139,
+        403,
+        792,
+        489
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 2921,
+      "chars": 470
+    },
+    {
+      "bbox": [
+        801,
+        460,
+        882,
+        478
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 282,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        96,
+        496,
+        547,
+        515
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 639,
+      "chars": 55
+    },
+    {
+      "bbox": [
+        303,
+        518,
+        630,
+        538
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 782,
+      "chars": 95
+    },
+    {
+      "bbox": [
+        801,
+        521,
+        883,
+        537
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 296,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        45,
+        543,
+        830,
+        564
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1078,
+      "chars": 138
+    },
+    {
+      "bbox": [
+        226,
+        569,
+        705,
+        651
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1859,
+      "chars": 326
+    },
+    {
+      "bbox": [
+        802,
+        623,
+        883,
+        640
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 296,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        96,
+        659,
+        235,
+        678
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 234,
+      "chars": 6
+    },
+    {
+      "bbox": [
+        207,
+        683,
+        729,
+        719
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1500,
+      "chars": 264
+    },
+    {
+      "bbox": [
+        802,
+        693,
+        884,
+        710
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 280,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        49,
+        728,
+        224,
+        747
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 282,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        301,
+        750,
+        637,
+        771
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 827,
+      "chars": 108
+    },
+    {
+      "bbox": [
+        803,
+        752,
+        886,
+        769
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 280,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        48,
+        776,
+        308,
+        795
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 359,
+      "chars": 14
+    },
+    {
+      "bbox": [
+        186,
+        802,
+        754,
+        930
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 3828,
+      "chars": 664
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2840,
+    "completion_tokens": 1379,
+    "total_tokens": 4219
+  },
+  "layout_ms": 8765,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "3ba63c6d6832191223cba319be9a01599f27a7ccb96a208f82359e99ac24a969",
+  "schema": 1,
+  "cache_key": "de10e573cc7fc721ccce63bda6fe760a3b992e4c85d2d5deecdb31a5fac34344",
+  "pdf_page": 409,
+  "source": "D:\\Work\\Problem-Solving-Book\\林璇英电动力学题解做题本\\电动力学题解-第三版-林璇英.pdf",
+  "render_seconds": 0.063,
+  "ocr_seconds": 32.047
+}

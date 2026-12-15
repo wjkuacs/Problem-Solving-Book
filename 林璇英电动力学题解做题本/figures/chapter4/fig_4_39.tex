@@ -1,0 +1,20 @@
+\begin{tikzpicture}[scale=0.95]
+  % Two equal charges q orbiting around z-axis at radius a
+  \draw[axis] (0,0) -- (0,2.5) node[left] {$z$};
+  \draw[axis] (0,0) -- (2.3,0) node[right] {$y$};
+  \draw[axis] (0,0) -- (-1.3,-1.05) node[below left] {$x$};
+  \node[below left] at (0,0) {$O$};
+  \draw[thick] (0,0) ellipse (1.1 and 0.40);
+  \draw (-0.45,0.36) -- (0.45,-0.36);
+  \node[above right=-2pt] at (-0.25,0.18) {\small $a$};
+  \node[above right=-2pt] at (0.15,-0.15) {\small $a$};
+  \draw (-0.45,0.36) circle (0.09) node[above=2pt] {$q_2$};
+  \node at (-0.45,0.36) {\tiny $+$};
+  \draw (0.45,-0.36) circle (0.09) node[below right=1pt] {$q_1$};
+  \node at (0.45,-0.36) {\tiny $+$};
+  \draw[->] (0.75,-0.3) arc (-25:10:0.8 and 0.3) node[right] {\small $\omega$};
+  \draw (-0.3,-0.24) arc (-141:-39:0.38) node[midway,below=3pt] {\small $\omega t'$};
+  \draw[vec] (0,0) -- (1.8,2.1) node[midway,below right] {$\vec{r}$} node[above] {$P$};
+  \draw (0,0.6) arc (90:49:0.6) node[midway,above] {\small $\theta$};
+  \node[below=8pt] at (0.3,-1.05) {\small 图 4.39};
+\end{tikzpicture}

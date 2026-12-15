@@ -1,0 +1,363 @@
+{
+  "mode": "region",
+  "regions": 26,
+  "markdown": "在球坐标系里，长度元分别为 \\(dr\\)、\\(r\\,dg\\)、\\(r\\sin\\theta\\,d\\theta\\)，故 \\(\\theta\\) 的 \\(\\delta\\) 函数应为 \\(\\delta\\left(\\theta-\\frac{\\pi}{2}\\right)\\)，而不是 \\(\\delta\\left(\\theta-\\frac{\\pi}{2}\\right)\\)。或者，由 \\(\\delta\\) 函数的公式\n\n$$\n\\delta (a x) = \\frac {1}{| a |} \\delta (x) \\tag{1.11.17}\n$$\n\n得\n\n$$\n\\delta \\left[ r (\\theta - \\frac {\\pi}{2}) \\right] = \\frac {1}{r} \\delta \\left(\\theta - \\frac {\\pi}{2}\\right) \\tag{1, 11, 18}\n$$\n\n1. 12 一电偶极矩为 \\(p\\) 的偶极子位于 \\(r_0\\) 处。利用狄拉证明导数的导数有一个证明证明：对该算一个电偶极外电场的电势势来外电场中电势能来说，该可以子的有 \\(\\frac{1}{2} \\cdot \\nabla \\left( r \\right) = -p \\cdot \\nabla \\left( r - r_0 \\right)\\)。\n\n【证】 \\( r_{0} \\)  处的电偶极矩 p 在  \\( r' \\)  处产生的电势为[参看图 1.12(1)]\n\n$$\n\\varphi (\\boldsymbol {r} ^ {\\prime}) = \\frac {1}{4 \\pi \\varepsilon_ {0}} \\frac {\\boldsymbol {p} \\cdot (\\boldsymbol {r} ^ {\\prime} - \\boldsymbol {r} _ {0})}{| \\boldsymbol {r} ^ {\\prime} - \\boldsymbol {r} _ {0} | ^ {3}}\n$$\n\n图1.12(1)\n\n图1.12(2)\n\n体积 \\(V\\) 内的电荷[电荷量密度为 \\(\\rho (\\pmb {r})]\\) 在 \\(\\pmb{r}^{\\prime}\\) 处产生的电势为[参看图1.12(2)]\n\n$$\n\\varphi (\\boldsymbol {r} ^ {\\prime}) = \\frac {1}{4 \\pi \\varepsilon_ {0}} \\int_ {V} ^ {r} \\frac {\\rho (\\boldsymbol {r}) \\mathrm{d} V}{| \\boldsymbol {r} ^ {\\prime} - \\boldsymbol {r} |} \\tag{1, 12, 2}\n$$\n\n狄拉克 \\(\\delta\\) 函数的导数的性质为\n\n$$\n\\int_ {V} f (\\boldsymbol {r}) \\nabla \\delta (\\boldsymbol {r} - \\boldsymbol {r} ^ {\\prime}) \\mathrm{d} V = - [ \\nabla f (\\boldsymbol {r}) ] _ {r = r ^ {\\prime}}, \\quad \\boldsymbol {r} ^ {\\prime} \\in V \\tag{1.12.3}\n$$\n\n电偶极矩为 \\(p\\) 的电偶极子位为 \\(r_0\\) ，设它的电荷量密度为\n\n$$\n\\rho_ {\\mathrm{eff}} (\\boldsymbol {r}) = - \\boldsymbol {p} \\cdot \\nabla \\delta (\\boldsymbol {r} - \\boldsymbol {r} _ {0}) \\tag{1, 12, 4}\n$$\n\n先用 \\(\\rho_{\\mathrm{eff}}(r)\\) 计算 \\(p\\) 产生的电势. 将 \\(\\rho_{\\mathrm{eff}}(r)\\) 代入(1.12.2)式, 并利用(1.12.3)式得: \\(\\rho_{\\mathrm{eff}}(r)\\) 在 \\(r'\\) 处产生的电势为\n\n$$\n\\begin{array}{l} \\varphi_ {\\mathrm {e f f}} \\left(r ^ {\\prime}\\right) = \\frac {1}{4 \\pi \\varepsilon_ {0}} \\int_ {V} \\frac {\\rho_ {\\mathrm {e f f}} (\\boldsymbol {r}) \\mathrm {d} V}{| \\boldsymbol {r} ^ {\\prime} - \\boldsymbol {r} |} = \\frac {1}{4 \\pi \\varepsilon_ {0}} \\int_ {V} \\frac {- \\boldsymbol {r} \\cdot \\nabla \\left(\\boldsymbol {r} - \\boldsymbol {r} _ {0}\\right) \\mathrm {d} V}{| \\boldsymbol {r} - \\boldsymbol {r} _ {0} |} \\\\ = - \\frac {1}{4 \\pi \\varepsilon_ {0}} \\boldsymbol {p} \\cdot \\int_ {V} \\frac {\\nabla \\cdot \\left(\\boldsymbol {r} - \\boldsymbol {r} _ {0}\\right) \\mathrm {d} V}{| \\boldsymbol {r} - \\boldsymbol {r} |} = - \\frac {1}{4 \\pi \\varepsilon_ {0}} \\boldsymbol {p} \\cdot \\left[ - \\nabla \\cdot \\frac {1}{| \\boldsymbol {r} ^ {\\prime} - \\boldsymbol {r} |} \\cdot \\right] _ {r = r _ {0}} \\\\ = \\frac {1}{4 \\pi \\varepsilon_ {0}} \\boldsymbol {p} \\cdot \\left[ \\nabla \\frac {1}{| \\boldsymbol {r} ^ {\\prime} - \\boldsymbol {r} |} \\right] _ {r = r _ {0}} = \\frac {1}{4 \\pi \\varepsilon_ {0}} \\boldsymbol {p} \\cdot \\left[ \\frac {1}{| \\boldsymbol {r} ^ {\\prime} - \\boldsymbol {r} | ^ {3}} \\right] _ {r = r _ {0}} \\\\ = \\frac {1}{4 \\pi \\varepsilon_ {0}} \\frac {\\boldsymbol {p} \\cdot \\left(\\boldsymbol {r} ^ {\\prime} - \\boldsymbol {r} _ {0}\\right)}{| \\boldsymbol {r} ^ {\\prime} - \\boldsymbol {r} _ {0} | ^ {3}} \\tag {1.} \\\\ \\end{array} \\tag{1.12.5}\n$$",
+  "region_results": [
+    {
+      "bbox": [
+        370,
+        60,
+        641,
+        78
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 577,
+      "chars": 13
+    },
+    {
+      "bbox": [
+        859,
+        62,
+        889,
+        76
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 344,
+      "chars": 2
+    },
+    {
+      "bbox": [
+        87,
+        103,
+        924,
+        194
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1547,
+      "chars": 200
+    },
+    {
+      "bbox": [
+        403,
+        202,
+        607,
+        237
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 625,
+      "chars": 46
+    },
+    {
+      "bbox": [
+        813,
+        209,
+        920,
+        227
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 436,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        89,
+        243,
+        121,
+        261
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 344,
+      "chars": 1
+    },
+    {
+      "bbox": [
+        355,
+        267,
+        654,
+        302
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 937,
+      "chars": 112
+    },
+    {
+      "bbox": [
+        815,
+        275,
+        920,
+        293
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 452,
+      "chars": 11
+    },
+    {
+      "bbox": [
+        90,
+        308,
+        923,
+        375
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1703,
+      "chars": 175
+    },
+    {
+      "bbox": [
+        88,
+        379,
+        510,
+        423
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 875,
+      "chars": 59
+    },
+    {
+      "bbox": [
+        158,
+        427,
+        437,
+        467
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1468,
+      "chars": 221
+    },
+    {
+      "bbox": [
+        574,
+        493,
+        675,
+        510
+      ],
+      "label": "figure_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 390,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        410,
+        474,
+        507,
+        491
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 391,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        772,
+        493,
+        872,
+        510
+      ],
+      "label": "figure_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 405,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        88,
+        497,
+        509,
+        540
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 984,
+      "chars": 84
+    },
+    {
+      "bbox": [
+        372,
+        545,
+        639,
+        584
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1312,
+      "chars": 186
+    },
+    {
+      "bbox": [
+        827,
+        555,
+        921,
+        572
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 405,
+      "chars": 10
+    },
+    {
+      "bbox": [
+        136,
+        590,
+        452,
+        608
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 422,
+      "chars": 24
+    },
+    {
+      "bbox": [
+        243,
+        616,
+        772,
+        647
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1375,
+      "chars": 203
+    },
+    {
+      "bbox": [
+        827,
+        621,
+        921,
+        639
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 405,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        137,
+        652,
+        705,
+        672
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 625,
+      "chars": 38
+    },
+    {
+      "bbox": [
+        372,
+        676,
+        640,
+        696
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 938,
+      "chars": 124
+    },
+    {
+      "bbox": [
+        827,
+        676,
+        921,
+        693
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 421,
+      "chars": 10
+    },
+    {
+      "bbox": [
+        90,
+        699,
+        924,
+        743
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1453,
+      "chars": 146
+    },
+    {
+      "bbox": [
+        146,
+        746,
+        865,
+        926
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 7796,
+      "chars": 1336
+    },
+    {
+      "bbox": [
+        829,
+        897,
+        922,
+        915
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 390,
+      "chars": 8
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2713,
+    "completion_tokens": 1485,
+    "total_tokens": 4198
+  },
+  "layout_ms": 4000,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "3ba63c6d6832191223cba319be9a01599f27a7ccb96a208f82359e99ac24a969",
+  "schema": 1,
+  "cache_key": "de10e573cc7fc721ccce63bda6fe760a3b992e4c85d2d5deecdb31a5fac34344",
+  "pdf_page": 31,
+  "source": "D:\\Work\\Problem-Solving-Book\\林璇英电动力学题解做题本\\电动力学题解-第三版-林璇英.pdf",
+  "render_seconds": 0.063,
+  "ocr_seconds": 31.125
+}

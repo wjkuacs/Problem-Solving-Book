@@ -1,0 +1,15 @@
+\begin{tikzpicture}[scale=0.95]
+  % Circular current loop of radius a in x-y plane
+  \draw[axis] (0,0) -- (0,2.5) node[left] {$z$};
+  \draw[axis] (0,0) -- (2.4,0) node[right] {$y$};
+  \draw[axis] (0,0) -- (-1.3,-1.05) node[below left] {$x$};
+  \node[above left] at (0,0) {$O$};
+  \draw[thick] (0,0) ellipse (1.15 and 0.42);
+  \draw[->] (0,0) -- (-25:0.9) node[midway,above right=-2pt] {\small $a$};
+  \node[below right] at (0.2,-0.4) {\small $I\mathrm{d}l$};
+  \coordinate (P) at (1.5,2.2);
+  \draw[vec] (0,0) -- (P) node[midway,above left=-1pt] {$\vec{r}$} node[above] {$P$};
+  \draw (0.55,-0.36) -- (P) node[midway,right] {$r_i$};
+  \draw (0,0.6) arc (90:56:0.6) node[midway,above] {\small $\theta$};
+  \node[below=8pt] at (0.3,-1.05) {\small 图 4.15};
+\end{tikzpicture}

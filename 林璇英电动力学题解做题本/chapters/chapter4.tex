@@ -1,0 +1,383 @@
+\bookchapter{4}{电磁波的辐射}
+
+\begin{problem}{题 4.1}{第 4 章}
+在洛伦兹规范下，矢势 \(A(r,t)\) 满足非齐次波动方程
+
+\[
+\nabla^ {2} \mathbf {A} - \frac {1}{c ^ {2}} \frac {\partial^ {2} \mathbf {A}}{\partial t ^ {2}} = - \mu_ {0} j
+\]
+
+式中 \(j\) 是电流密度。在无界空间里，这个方程的格林函数 \(G(r,t;r',t')\) 满足下列方程：
+
+\[
+\nabla^ {2} G (\boldsymbol {r}, t; \boldsymbol {r} ^ {\prime}, t ^ {\prime}) - \frac {1}{c ^ {2}} \frac {\partial^ {2} G (\boldsymbol {r} , t ; \boldsymbol {r} ^ {\prime} , t ^ {\prime})}{\partial t ^ {2}} = - \mu_ {0} \delta (\boldsymbol {r} - \boldsymbol {r} ^ {\prime}) \delta (t - t ^ {\prime})
+\]
+
+(1) 试求 \(G(\vec{r}, t; \vec{r}^{\prime}, t^{\prime})\) 的具体形式；(2) 试用 \(G(\vec{r}, t; \vec{r}^{\prime}, t^{\prime})\) 的具体形式，写出 (a) 式的解，即 \(\vec{A}(\vec{r}, t)\) 的积分表达式，并说明其物理意义.
+\end{problem}
+
+\begin{problem}{题 4.2}{第 4 章}
+\(\Psi(r,t)\) 满足下列非齐次波动方程
+
+\[
+\left(\nabla^ {2} - \frac {1}{c ^ {2}} \frac {\partial^ {2}}{\partial t ^ {2}}\right) \Psi (\boldsymbol {r}, t) = - 4 \pi f (\boldsymbol {r}, t)
+\]
+
+我们引入自由空间的格林函数 \(G(r,t;r',t')\)，它是方程
+
+\[
+\left(\nabla^ {2} - \frac {1}{c ^ {2}} \frac {\partial^ {2}}{\partial t ^ {2}}\right) G (\boldsymbol {r}, t; \boldsymbol {r} ^ {\prime}, t ^ {\prime}) = - 4 \pi \delta (\boldsymbol {r} - \boldsymbol {r} ^ {\prime}) \delta (t - t ^ {\prime})
+\]
+
+的推迟解.
+
+(a) 若 \(f(r,t)\) 是 \(\Psi(r,t)\) 的唯一源，试给出用 \(G\) 和 \(f\) 表示的解 \(\Psi(r,t)\).
+
+(b) 试叙述三个不变性，它们限制 G 的允许形式；并给出这些不变性所允许的最普遍的形式.
+
+(c) G的量纲是什么？
+
+(d) 试求 \(G_{\infty}\)，即 \(c \to \infty\) 的格林函数.
+
+(e) 令
+
+\[
+f (\boldsymbol {r}, t) = \delta (t - t _ {0}) F (\boldsymbol {r})
+\]
+
+式中 \(F(r)\) 在以原点为心、半径为 \(R\) 的球 \(r \in [0, r]\) 的所有点均具有面积出 \(c\) 的圆面积有限时，\(R(r, t)\) 的纲要图，对 \(-r\) 的现点点 \(r\) 的函数 \(\Psi(r, t)\) 出适当值 \(t\)。
+
+(f) \(\Psi(r,t)\) 由在所有点 \(r'\) 靠近 \(f\) 的值 \(t'\) 对于 \(c \to \infty\) 来说，对于所有 \(t'\)，\(t'\) 有意义的时间 \(t' = t - t\)；对于 \(c\) 为正的时间，对于一点 \(r'\) 有意义的时间 \(t'\) 是 \(t\)，而是比 \(t\) 与点的时间 \(t'\)，所需的值为光从 \(r'\) 传递到 \(r\) 所需的时间。知道了 \(G_{\infty}\)，人们
+就能够猜出 G 应当是什么样. 请这样作. [本题系中国赴美物理研究生考试(CUS-PEA)1986 年试题.]
+\end{problem}
+
+\begin{problem}{题 4.3}{第 4 章}
+试利用电荷守恒定律验证 \(A\) 和 \(\varphi\) 的推迟势
+
+\[
+A (r, t) := \frac {\mu_ {0}}{4 \pi} \int_ {V ^ {\prime}} \frac {j (r ^ {\prime} , t ^ {\prime}) \mathrm{d} V ^ {\prime}}{| r - r ^ {\prime} |}
+\]
+
+\[
+\varphi (\boldsymbol {r}, t) = \frac {1}{4 \pi \varepsilon_ {0}} \int_ {V ^ {\prime}} \frac {\rho (\boldsymbol {r} ^ {\prime} , t ^ {\prime}) \mathrm{d} V ^ {\prime}}{| \boldsymbol {r} - \boldsymbol {r} ^ {\prime} |}
+\]
+
+满足洛伦兹条件
+
+\[
+\nabla \cdot \mathbf {A} + \frac {1}{c ^ {2}} \frac {\partial \varphi}{\partial t} = 0
+\]
+\end{problem}
+
+\begin{problem}{题 4.4}{第 4 章}
+试证明推迟势 \(\varphi(r,t)=\frac{1}{4\pi\varepsilon_{0}}\int_{V}\frac{\rho(r,t-\frac{|r-r'|}{c})}{r}dV'\) 满足非齐次波动方程：\(\nabla^{2}\varphi-\frac{1}{c^{2}}\frac{\partial^{2}\varphi}{\partial t^{2}}==-\frac{\rho}{\varepsilon_{0}}\)
+\end{problem}
+
+\begin{problem}{题 4.5}{第 4 章}
+试由关系式 \(t' = t - \frac{|r - r'|}{c}\)，\(v = \frac{v'}{\mathrm{d}t}\)，\(n = \frac{r - r'}{|r - r'|}\)，证明：(1) \(\frac{\partial v'}{\partial t} = \frac{c}{c - n}\)；(2) \(\nabla t' = -\frac{n}{c - n} \cdot v\)
+\end{problem}
+
+\begin{problem}{题 4.6}{第 4 章}
+一电偶极子的电偶极矩 \(p\) 随时间 \(t\) 做简谐振动，即 \(p = p_0 \cos \omega t\)，式中 \(p_0\) 为常矢量。以 \(p\) 所在处为原点 \(O\)，取球坐标系如图 4.6 所示。(1) 试由 \(p\) 的推迟式求远区（即 \(r \gg \lambda = 2\pi/c\) 处）的矢势 \(A\)；(2) 由 \(A\) 求辐射场；(3) 求辐射的平均能流密度和总功率。
+
+\begin{center}
+\input{figures/chapter4/fig_4_6.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{题 4.7}{第 4 章}
+一电偶极子位于球坐标系的原点 O，它的电偶极矩为 \(p = p_{0} \cos \omega t e_{x}\)，如
+
+原点 \(O\)，它的电偶极矩为 \(p = p_0 \cos \omega t e_x\)，如图 4.7 所示. 试求它在 \(r \gg \lambda = 2\pi c / \omega\) 处的 \(P(r, \theta, \phi)\) 点产生的辐射场的 (1) 矢势；(2) 磁场强度和电场强度；(3) 能流密度以及辐射总功率.
+
+\begin{center}
+\input{figures/chapter4/fig_4_7.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{题 4.8}{第 4 章}
+如图 4.8 所示，一振动电偶极子位于 \(r'\) 处，它的电偶极矩为 \(p = p_0 \mathrm{e}^{-\omega t'}\)，\(p_0\) 是一常矢量。已知 \(r' \ll r\)，即对于 \(r\) 处的 \(P(r, \theta, \phi)\) 点来说，\(p\) 在原点 \(O\) 附近。试求这电偶极子在 \(r \gg \lambda = \frac{2\pi c}{\omega}\) 处的 \(P(r, \theta, \phi)\) 点所产生的矢势、电磁场和平均能流密度。
+
+\begin{center}
+\input{figures/chapter4/fig_4_8.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{题 4.9}{第 4 章}
+一电偶极子位于坐标原点 O，并处于 x-y 平面内，其电偶极矩的大小为 \(p_{0}\)；当它以匀角速度 \(\omega\) 绕 z 轴旋转（如图 4.9 所示）时，求它在 \(r \gg \lambda = \frac{2\pi c}{\omega}\) 处的任一点 \(P(r, \theta, \phi)\) 所产生的辐射场、平均能流密度和辐射总功率.
+
+\begin{center}
+\input{figures/chapter4/fig_4_9.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{题 4.10}{第 4 章}
+一个线性电四极子，电荷分布如图 4.10(1) 所示，其中 2q 位于原点 O，两个 -q 分别位于 z 轴上的 z = a 和 z = -a 处。由于连接电荷之间的导线上有频率为  $\omega$ 的交流电，使得所有电荷量都随时间作  $e^{-i\omega t}$ 的变化，即  $q = q_0 e^{-i\omega t}$。设  $\omega a \ll c$（真空中光速），试求这线性电四极子辐射场的矢势、电磁场和平均能流密度以及辐射总功率。
+
+\begin{center}
+\input{figures/chapter4/fig_4_10.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{题 4.11}{第 4 章}
+在 \(x-y\) 平面内对 \(q_{1}, q_{2}\) 分布着正电荷，形成一个乐电四极子负电荷。如图所示，由正负电荷之间的线线上有频率为 \(\omega\) 的交流电流，使得每个电荷量都相同如下变化：\(q_{1} = q_{2} e^{-i\omega t}\)，\(q_{1} = q_{2} e^{-i\omega t}\)。设 \(\omega a\) 和 \(\omega b\) 比 \(c\)（真空）差很多，试算电四极子发出的辐射场的矢势 \(A\)、磁感强度 \(B\) 和电场强度 \(E\) 以及平均能密度 \(\overline{S}\) 和辐射的总功率 \(P\)。
+
+\begin{center}
+\input{figures/chapter4/fig_4_11.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{题 4.12}{第 4 章}
+一电偶极矩为 \(p_{0}e^{-i\omega t}\) 的振度电偶极子，到一天然理想导体的距离为 \(\frac{a}{2}\)，\(p_{0}\) 平行于导体平面，设 \(a \ll \lambda\)，试求距离远于 \(a\) 处的辐射场和电流密度。
+\end{problem}
+
+\begin{problem}{题 4.13}{第 4 章}
+一平面电四极子由四个点电荷分布在边长为 \(a\) 的正方形的四个角上构成，两个对角的电荷量都是 \(q\)，另两个对角的电荷量都是一 \(q\)；这正方形以匀角速度 \(\omega\) 绕通过正方形中心并与正方形平面垂直的轴旋转，如图 4.13 所示。试求这个系统的
+
+(1) 电四极矩；(2)辐射场；(3)辐射的角分布；(4)辐射总功率；(5)辐射的角频率。在计算辐射时，取长波近似（即 \(\lambda=2\pi c/\omega \gg a\)）。
+
+\begin{center}
+\input{figures/chapter4/fig_4_13.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{题 4.14}{第 4 章}
+一长为 \(2a\) 的绝缘极 \(p_{1}\) 两端分为 \(p_{1}\) 和 \(p_{2}\) 的电压 \(p_{1}\) 与 \(p_{2}\) 的电压 \(p_{1}\) 与 \(p_{2}\) 平行，如图 4.14(1) 所示。已知 \(p_{1}\) 与 \(p_{2}\) 大小相等，即 \(|p_{1}| = |p_{2}| = p\)。当这个系统的角速度 \(\omega\) 绕着点 \(O\) 的轴（轴与杆平行）与 \(p_{1}\) 和 \(p_{2}\) 在平面内作 \(p_{1}\) 时，试求这个系统的 \(P_{1}\) 电压和 \(Q_{1}\) 辐射总功率 \(P\)。
+
+\begin{center}
+\input{figures/chapter4/fig_4_14.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{题 4.15}{第 4 章}
+如图 4.15 所示，在 \(x-y\) 平面内，有一半径为 \(a\) 的导线圆环，其上载有均匀电流 \(I = I_0 e^{-\omega t'}\)。\(P\) 点是距圆环中心 \(O\) 为 \(r\) 的场点。试求这圆环电流在 \(r \gg \lambda = \frac{2\pi c}{\omega} \gg a\) 处的 \(P\) 点产生的推迟势。
+
+\begin{center}
+\input{figures/chapter4/fig_4_15.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{题 4.16}{第 4 章}
+一半径为 \(a\) 的圆环形天线，其上电流强度为 \(I = I_0 \mathrm{e}^{-\omega t'}\)，式中 \(I_0\) 为常量。已知 \(\frac{2\pi c}{\omega} \gg a\)，试求远处（即 \(r \gg \lambda\) 处）辐射场的 \(E\) 和 \(H\)，并由此求辐射的角分布（单位立体角的辐射功率）和总功率。
+\end{problem}
+
+\begin{problem}{题 4.17}{第 4 章}
+半径为一米的圆以水平放置，在圆中载有电荷 \(I_0 e^{-i\omega t}\)，\(00 = 1\) 的角频率上，\(00 \times 10^7\) Hz 的线圈中心沿一方向的球面上，放置接收器，以测量中心O为距离的线圈平面为 \(\theta = \pi/2\)，取坐标系如图4-17。试问：(1) 接收器应放在什么位置上，才(2) 在 \(\theta = 45^\circ\) 的方位上，接收器接收到的电磁辐射强
+
+能接收到最强的电磁辐射？度有多大？
+
+\begin{center}
+\input{figures/chapter4/fig_4_17.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{题 4.18}{第 4 章}
+一均匀磁化的永磁球，半径为 \(a\)，磁化强度为 \(M\)。当它以恒定角速度 \(\omega\) 绕通过球心并垂直于 \(M\) 的轴旋转时，设 \(\omega a \ll c\)（真空中光
+
+通过球心并垂直于 \(M\) 的轴旋转时，设 \(\omega a \ll c\)（真空中光速）. 以球心为原点，转轴为极轴，取球坐标系，试求它的辐射场和平均能流密度.
+\end{problem}
+
+\begin{problem}{题 4.19}{第 4 章}
+一磁矩为 \(m\) 的磁辐射子位于 \(x\) 系的原点，试出两种情角分布的磁场。\(x\) 的角分布（单点和立体）和辐射功率和辐射总功率。（以 \(m\) 以角速度 \(\omega\) 的轴旋转，如图持与 \(z\) 轴的夹角 \(\alpha\) 不变[图 4.19(1)和(2)]\(m\) 以角速度 \(\omega\) 绕 \(x\) 轴旋转，同时保持与 \(x\) 轴的角度 \(\alpha\) 不变[图 4.19(2)]。
+
+m绕z轴旋转
+
+m绕x轴旋转
+
+\begin{center}
+\input{figures/chapter4/fig_4_19.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{题 4.20}{第 4 章}
+用细导线作成半圆形导线中载有速度 \(v\) 流 \(I_{0}\) 为一个固定速度 \(\omega\) 的一个固定的中光速时，在 \(t=0\) 时，试求：(1)电磁场总密度；(2)射总功率。
+\end{problem}
+
+\begin{problem}{题 4.21}{第 4 章}
+长为 \(l\) 的一段线上有电流流，以它为起点，它的中点为 \(O\) 的点，取球为坐标如图 4.21 证明：这电流流在磁场的磁度为
+
+\[
+\boldsymbol {B} = - \frac {\partial A}{\partial r} \sin \theta \boldsymbol {e} _ {\phi}
+\]
+
+式中 \(A\) 是场点的矢势的大小.
+
+\begin{center}
+\input{figures/chapter4/fig_4_21.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{题 4.22}{第 4 章}
+一电偶极型天极通 $l$，所射为 $I=I_0\sin\omega t$，试求 $\omega \ll c$ 的辐度，试求 $l$ 的(1)辐射场的 $R$ 和 $E$；(2)平均辐射度 $S$；(3)辐射总功率 $P$，和电阻 $R$，以及 $l=10.0m, I_e=35.0A, f=1.0MHz$ 时 $P$ 和 $R$ 的值。
+\end{problem}
+
+\begin{problem}{题 4.23}{第 4 章}
+一电偶极子型天线长 1.0m，电流的振幅为 5.0A，频率为 1.0MHz。设电流在这天线上是均匀分布的，试求：(1) 它的电偶极矩的振幅；(2) 在它的赤道面两边夹角为  \( \pm45^{\circ} \)  范围内(如图 4.23 所示)的辐射功率占总功率的百分比。
+
+\begin{center}
+\input{figures/chapter4/fig_4_23.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{题 4.24}{第 4 章}
+一天线长为 l，由中心 O 馈电；以 O 为原点，沿天线取 z 轴，如图 4.24 所示。天线上电流的分布为
+
+\[
+I = I _ {0} \left(1 - 2 \frac {| z |}{l}\right) \cos \omega t
+\]
+
+已知 \(l \ll \lambda = \frac{2\pi c}{\omega}\)，试求这天线的辐射总功率 \(P\) 和辐射电阻 \(R_{r}\).
+
+的推迟势为
+
+\begin{center}
+\input{figures/chapter4/fig_4_24.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{题 4.25}{第 4 章}
+半波天线的长度为 \(l=\frac{\lambda}{2}\)，由中心 O 馈电；以 O 为原点，沿天线取 z 轴，如图 4.25 所示。天线上电流的分布为 \(I=I_{0}\cos kz\cos\omega t,|z|\leqslant\frac{\lambda}{4}\)。试求它的：（1）辐射场的矢势和电磁场以及平均能流密度；（2）辐射总功率和辐射电阻。
+
+\begin{center}
+\input{figures/chapter4/fig_4_25.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{题 4.26}{第 4 章}
+整数倍半波天线的长度为 \(l=\frac{1}{2}m\lambda\)，m 为整数，由中心 O 馈电；以 O 为原点，沿天线取 z 轴，天线上电流的分布为
+
+\[
+I = I _ {0} \sin \left(\frac {1}{2} k l - k | z |\right) \cos \omega t
+\]
+
+试求它的辐射场的平均能流密度、辐射总功率和辐射电阻。
+\end{problem}
+
+\begin{problem}{题 4.27}{第 4 章}
+一天线的长度为 \(l=\frac{1}{2}m\lambda\)，\(\lambda\) 为波长，\(m\) 为偶数。这天线由中心馈电，以中心为原点，沿天线取 \(z\) 轴，天线上的电流分布为
+
+\[
+I = I _ {0} \sin k \left(\frac {l}{2} - z\right) \mathrm{e} ^ {- \mathrm{i} \omega t ^ {\prime}}, \quad z \leqslant l / 2
+\]
+
+试求它的：（1）辐射场；（2）辐射功率的角分布.
+\end{problem}
+
+\begin{problem}{题 4.28}{第 4 章}
+如图 4.28，在 \(r \gg d\) 有两个对称轴排列的棱柱的流元 \(Il\) 其间生成的组 \(d\) 具有，其间隔为 \(d \ll a\)。试求在 \(r \gg d\) 所产生的辐
+
+\begin{center}
+\input{figures/chapter4/fig_4_28.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{题 4.29}{第 4 章}
+真空中一无限大的平面上均匀分布着随时间变化的面电流，面电流密度为 \(K(t)\)。（1）试求这面电流产生的电磁场；（2）若 \(K(t)=K_{0}\cos\omega t\)，则结果如何？
+\end{problem}
+
+\begin{problem}{题 4.30}{第 4 章}
+一无限大平面上分布着均匀的面电流，面电流密度与时间 t 的关系为
+
+\[
+K (t) = K _ {0} [ \cos (\omega + \Delta \omega) t + \cos (\omega - \Delta \omega) t ]
+\]
+
+式中 \(K_{0}\)、\(\omega\) 和 \(\Delta\omega\) 都是常数，且 \(\Delta\omega \ll \omega\)。在电流两边，充满质存在的、无损性的能量性质；在磁场中，不同频率的磁波的传播速度相同的。这面电流产生的电磁波的存在，与速度 \(v_{g}\) 的关系。度 \(v_{g}\)；(2) \(v_{g}\) 与 \(v_{p}\) 的关系。
+\end{problem}
+
+\begin{problem}{题 4.31}{第 4 章}
+带有电荷量 \(q\) 的粒子 \(t'\) 时刻在 \(r'\) 处，以速度 \(v\) 和加速度 \(a\) 运动；由于有
+加速度，它向外发出辐射，辐射场的电场强度和磁场强度分别为
+
+\[
+E = \frac {q}{4 \pi \varepsilon_ {0} c ^ {2}} \frac {n \times \left[ \left(n - \frac {v}{c}\right) \times a \right]}{\left(1 - \frac {v \cdot n}{c}\right) ^ {3} | r - r ^ {\prime} |}, \quad H = \sqrt {\frac {\varepsilon_ {0}}{l _ {0}}} n \times E
+\]
+
+式中 \(r\) 是场点的位矢，\(n\) 是从 \(r'\) 到 \(r\) 方向上的单位矢量，\(n = (r - r') / |r - r'|\)。试证明：\(t'\) 时刻 \(q\) 在单位立体角内向外辐射的功率（辐射的角分布）为
+
+\[
+\frac {\mathrm{d} P (t ^ {\prime})}{\mathrm{d} \Omega} = \frac {q ^ {2}}{1 6 \pi^ {2} \varepsilon_ {0} c ^ {3}} \frac {\left\{\boldsymbol {n} \times \left[ \left(\boldsymbol {n} - \frac {\boldsymbol {v}}{c}\right) \times \boldsymbol {a} \right] \right\} ^ {2}}{\left(1 - \frac {\boldsymbol {v} \cdot \boldsymbol {n}}{c}\right) ^ {5}}
+\]
+\end{problem}
+
+\begin{problem}{题 4.32}{第 4 章}
+带有电荷量 \(q\) 的粒子沿 \(z\) 轴做简谐振动，其坐标为 \(z(t') = a \cos \omega t'\)
+
+(1) 试证明：单位立体角内的瞬时辐射功率为
+
+\[
+\frac {\mathrm{d} P (t ^ {\prime})}{\mathrm{d} \Omega} = \frac {q ^ {2} \omega^ {4} a ^ {2}}{1 6 \pi^ {2} \varepsilon_ {0} c ^ {3}} \frac {\sin^ {2} \theta \cos^ {2} \omega t ^ {\prime}}{\left(1 + \frac {\omega a}{c} \cos \theta \sin \omega t ^ {\prime}\right) ^ {5}}
+\]
+
+式中 \(\theta\) 为辐射方向与 \(z\) 轴的夹角.
+
+(2) 试证明：单位立体角内对时间平均的辐射功率为
+
+\[
+\frac {\mathrm{d} P}{\mathrm{d} \Omega} = \frac {q ^ {2} \omega^ {4} a ^ {2}}{1 2 8 \pi^ {2} \varepsilon_ {0} c ^ {3}} \frac {\left(4 + \frac {\omega^ {2} a ^ {2}}{c ^ {2}} \cos^ {2} \theta\right) \sin^ {2} \theta}{\left(1 - \frac {\omega^ {2} a ^ {2}}{c ^ {2}} \cos^ {2} \theta\right) ^ {7 / 2}}
+\]
+
+(3) 非相论情况和相对论情况的 \(\frac{\mathrm{d}P}{\mathrm{d}\Omega}\) 各如何？
+\end{problem}
+
+\begin{problem}{题 4.33}{第 4 章}
+带有电荷量 \(q\) 的粒子 \(t'\) 时刻位于 \(r'\) 处，以速度 \(v\) 和加速度 \(a\) 运动，它在 \(n\) (单位矢量) 方向上单位立体角内向外辐射的功率为
+
+\[
+\frac {\mathrm{d} P (t ^ {\prime})}{\mathrm{d} \Omega} = \frac {q ^ {2}}{1 6 \pi^ {2} \varepsilon_ {0} c ^ {3}} \frac {\left\{\boldsymbol {n} \times \left[ \left(\boldsymbol {n} - \frac {\boldsymbol {v}}{c}\right) \times \boldsymbol {a} \right] \right\} ^ {2}}{\left(1 - \frac {\boldsymbol {v} \cdot \boldsymbol {n}}{c}\right) ^ {5}}
+\]
+
+试由此导出：这粒子的辐射总功率为
+
+\[
+P (t ^ {\prime}) = \frac {q ^ {2}}{6 \pi \varepsilon_ {0} c ^ {3}} \frac {a ^ {2} - \left(\frac {\boldsymbol {v} \times \boldsymbol {a}}{c}\right) ^ {2}}{\left(1 - \frac {v ^ {2}}{c ^ {2}}\right) ^ {3}}
+\]
+\end{problem}
+
+\begin{problem}{题 4.34}{第 4 章}
+设辐射源的辐射强度为 \(P\) (瓦/米)，辐射源的距离场中一点到点 \(r\)，距离为 \(r\) (单位为米)，\(E\) (单场强度/米)，其值为 \(E\) (瓦/米)。试证明：(1) 若辐射源是振动的偶极极 \(p\)，则 \(E=6.7\sqrt{P}\sin\theta/r\)，式中 \(\theta\) 是 \(r\) 与 \(p\) 的夹角；(2) 若辐射源是半波天线，则 \(E=7.0\sqrt{P}\cos\left(\frac{\pi}{2}\cos\theta\right)/r\sin\theta\)，式中 \(\theta\) 是 \(r\) 与天线的夹角。
+\end{problem}
+
+\begin{problem}{题 4.35}{第 4 章}
+带有电荷量 \(q\) 的 \(\frac{d v}{dt}\) 时刻位于 \(r'\) 处，速度为 \(v = \frac{d v}{d t'}\)，如速度 \(a = \frac{d v}{dt'^2}\) 在非相对论的情况下（即它的速率 \(v \ll c\)），它在 \(t > t'\) 时刻的 \(r\) 处所产生的辐射其电场强度
+
+\[
+E _ {a} = \frac {q}{4 \pi \varepsilon_ {0} c ^ {2}} \frac {\left(\boldsymbol {r} - \boldsymbol {r} ^ {\prime}\right) \times \left[ \left(\boldsymbol {r} - \boldsymbol {r} ^ {\prime}\right) \times \boldsymbol {a} \right]}{\left| \boldsymbol {r} - \boldsymbol {r} ^ {\prime} \right| ^ {3}}
+\]
+
+试证明，对于离 \(q\) 较远的地方（即略去 \(\frac{1}{|r - r'|^2}\) 项），\(E_{a}\) 可写作
+
+\[
+\boldsymbol {E} _ {a} = \frac {q}{4 \pi \varepsilon_ {0} c ^ {2}} \frac {\mathrm{d} ^ {2} \boldsymbol {n}}{\mathrm{d} t ^ {2}}
+\]
+
+式中， \( n=\frac{r-r^{\prime}}{|r-r^{\prime}|} \)  为从  \( r^{\prime} \)  到 r 方向上的单位矢量.
+\end{problem}
+
+\begin{problem}{题 4.36}{第 4 章}
+电荷量为 \(q\) 的粒子沿直线运动，在区间间隔 \(\tau\) 内，从速度 \(v_{0}\) 接远的距离为 \(d\)，该粒子发出辐射为为零。在这段时间里，这粒子以常量 \(v_{0}\) 发出的辐射角分的角分粒子发出静止的时间，这粒子发出辐射的时间。
+\end{problem}
+
+\begin{problem}{题 4.37}{第 4 章}
+一电荷量为 \(q\) 的粒子沿 \(z\) 轴做简谐振动，其坐标为 \(z = a \cos \omega t\). 设它的速率 \(v \ll c\) (真空中光速)，试求它的辐射场和平均能流密度以及辐射总功率.
+\end{problem}
+
+\begin{problem}{题 4.38}{第 4 章}
+一电荷量为 \(q\) 的粒子做匀速圆周运动，角速度为 \(\omega\)，圆的半径为 \(a\)，\(\omega a \ll c\)（真空中光速）。以圆心 \(O\) 为原点，圆所在的平面为 \(x-y\) 平面，取坐标系如图 4.38(1)。(1) 试求 \(q\) 的这种运动所产生的辐射场和辐射总功率；(2) 说明辐射波的偏振状态。
+
+\begin{center}
+\input{figures/chapter4/fig_4_38.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{题 4.39}{第 4 章}
+电荷量都是 \(q\) 的每个点电荷运动为 \(2a\)，都环做匀匀之间连动（图 4.39）做匀匀运动（图 4.39）长度都是 \(a\)，（真空中）试计算该系统对原粒的在 \(r\) 极矩和 \(r\) 极矩以及磁 \(r\) 试求 \(r\) 和 \(r\) \(\gg a\) 处的场和辐射总 \(r\) 如果 \(r\) 任何 \(r\) 电荷 \(r\) 有何变化？
+
+\begin{center}
+\input{figures/chapter4/fig_4_39.tex}
+\end{center}
+\end{problem}
+
+\begin{problem}{题 4.40}{第 4 章}
+两个带电粒子的q₁和q₂电荷量分别为m₁、q₁和m₂、q₂，由于q₁和q₂是偶，它们之间的运动力是吸引力。在这力的作用下，它们互相环绕的运动速度等于真空中的光速。某一时刻，在质心坐标系，它们的轨道都相同的。试求这个运动系统的电荷量，计算总功。
+\end{problem}

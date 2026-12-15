@@ -1,0 +1,454 @@
+{
+  "mode": "region",
+  "regions": 33,
+  "markdown": "磁感强度 B 与 A 的关系为\n\n$$\n\\boldsymbol {B} = \\nabla \\times \\boldsymbol {A} \\tag{1.67.3}\n$$\n\n由静磁场的麦克斯韦方程\n\n$$\n\\nabla \\times \\boldsymbol {H} = j \\tag{1.67.4}\n$$\n\n和矢量分析公式\n\n$$\n\\nabla \\cdot (f \\times g) = (\\nabla \\times f) \\cdot g - f \\cdot (\\nabla \\times g) \\tag{1,67,5}\n$$\n\n得\n\n$$\n\\begin{array}{r l} \\boldsymbol {H} \\cdot \\boldsymbol {B} & = \\boldsymbol {H} \\cdot (\\nabla \\times \\boldsymbol {A}) = (\\nabla \\times \\boldsymbol {H}) \\cdot \\boldsymbol {A} - \\nabla \\cdot (\\boldsymbol {H} \\times \\boldsymbol {A}) \\\\ & = \\boldsymbol {j} \\cdot \\boldsymbol {A} - \\nabla \\cdot (\\boldsymbol {H} \\times \\boldsymbol {A}) \\end{array} \\tag{1,67,6}\n$$\n\n代入(1.67.1)式得\n\n$$\nW _ {\\mathrm{m}} = \\frac {1}{2} \\int j \\cdot A \\mathrm{d} V - \\frac {1}{2} \\int \\nabla \\cdot (H \\times A) \\mathrm{d} V \\tag{1, 67, 7}\n$$\n\n因为 \\(j\\) 分布在有限区域内，故离 \\(j\\) 很远处，\\(|H| \\sim 1/r^2\\)，\\(|A| \\sim 1/r\\)，所以(1.67.7)式的第二个积分为\n\n$$\n\\int \\nabla \\cdot (\\boldsymbol {H} \\times \\boldsymbol {A}) \\mathrm{d} V = \\oint (\\boldsymbol {H} \\times \\boldsymbol {A}) \\cdot \\mathrm{d} S \\approx \\frac {1}{r ^ {2}} \\cdot \\frac {1}{r} \\cdot r ^ {2} = \\frac {1}{r} \\rightarrow 0, \\text {当} r \\rightarrow \\infty \\tag{1.67.8}\n$$\n\n将(1.67.2)式和(1.67.8)式代入(1.67.7)式即得\n\n$$\nW _ {\\mathrm{m}} = \\frac {1}{2} \\int j (\\boldsymbol {r}) \\cdot \\boldsymbol {A} (\\boldsymbol {r}) \\mathrm{d} V = \\frac {\\mu_ {0}}{8 \\pi} \\int_ {V} \\int_ {V} \\frac {j (\\boldsymbol {r}) \\cdot j \\left(\\boldsymbol {r} ^ {\\prime}\\right)}{\\left| \\boldsymbol {r} - \\boldsymbol {r} ^ {\\prime} \\right|} \\mathrm{d} V \\mathrm{d} V ^ {\\prime} \\tag{1.67.9}\n$$\n\n(2) 如果电流系统是一些分立的载流回路，则电流元 \\(jdV \\rightarrow IdI\\)，这时(1.67.9)式化为\n\n$$\n\\begin{array}{l} W _ {\\mathrm{m}} = \\frac {\\mu_ {0}}{8 \\pi} \\sum_ {i = 1} ^ {n} \\sum_ {j = 1} ^ {n} \\oint_ {i} \\oint_ {l _ {j}} \\frac {(I _ {i} \\mathrm{d} I _ {i}) \\cdot (I _ {j} \\mathrm{d} I _ {j})}{| \\boldsymbol {r} _ {i} - \\boldsymbol {r} _ {j} |} \\\\ = \\frac {\\mu_ {0}}{8 \\pi} \\sum_ {i = 1} ^ {n} \\sum_ {j = 1} ^ {n} \\oint_ {l _ {i}} \\oint_ {l _ {j}} \\frac {\\mathrm{d} I _ {i} \\cdot \\mathrm{d} I _ {j}}{| \\boldsymbol {r} _ {i} - \\boldsymbol {r} _ {j} |} I _ {i} I _ {j} \\\\ = \\frac {1}{2} \\sum_ {i = 1} ^ {n} L _ {i} I _ {i} ^ {2} + \\sum_ {i = 1} ^ {n} \\sum_ {j = 1} ^ {n} M _ {i j} I _ {i} I _ {j} (1 - \\delta_ {i j}) \\end{array} \\tag{1.67.10}\n$$\n\n式中\n\n$$\nL _ {i} = \\frac {\\mu_ {0}}{4 \\pi} \\oint_ {l _ {i}} \\oint_ {l _ {i}} \\frac {\\mathrm{d} l _ {i} \\cdot \\mathrm{d} l _ {i} ^ {\\prime}}{| r _ {i} - r _ {i} ^ {\\prime} |} \\tag{1.67.11}\n$$\n\n$$\nM _ {i j} = \\frac {\\mu_ {0}}{4 \\pi} \\oint_ {l _ {i}} \\oint_ {l _ {j}} \\frac {\\mathrm{d} l _ {i} \\cdot \\mathrm{d} l _ {j}}{| \\boldsymbol {r} _ {i} - \\boldsymbol {r} _ {j} |} \\tag{1.67.12}\n$$\n\n1. 68 设一静磁场完全是由永久磁化强度 \\(M(r)\\) 的定域分布产生的.\n\n(1) 给出相应的麦克斯韦方程组所采取的形式，进一步给出为使问题可解所必须的本构关系，即场与 M 之间的关系.",
+  "region_results": [
+    {
+      "bbox": [
+        137,
+        72,
+        166,
+        85
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 562,
+      "chars": 2
+    },
+    {
+      "bbox": [
+        458,
+        70,
+        583,
+        86
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 342,
+      "chars": 6
+    },
+    {
+      "bbox": [
+        103,
+        109,
+        378,
+        128
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 407,
+      "chars": 15
+    },
+    {
+      "bbox": [
+        459,
+        133,
+        580,
+        150
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 577,
+      "chars": 51
+    },
+    {
+      "bbox": [
+        838,
+        133,
+        932,
+        150
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 390,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        104,
+        157,
+        372,
+        176
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 391,
+      "chars": 11
+    },
+    {
+      "bbox": [
+        460,
+        180,
+        579,
+        199
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 515,
+      "chars": 37
+    },
+    {
+      "bbox": [
+        839,
+        180,
+        932,
+        198
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 420,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        104,
+        204,
+        278,
+        223
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 359,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        304,
+        228,
+        735,
+        247
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 828,
+      "chars": 85
+    },
+    {
+      "bbox": [
+        840,
+        228,
+        933,
+        244
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 405,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        104,
+        252,
+        136,
+        270
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 312,
+      "chars": 1
+    },
+    {
+      "bbox": [
+        248,
+        274,
+        792,
+        317
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1984,
+      "chars": 343
+    },
+    {
+      "bbox": [
+        840,
+        298,
+        934,
+        315
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 390,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        104,
+        322,
+        302,
+        342
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 406,
+      "chars": 12
+    },
+    {
+      "bbox": [
+        309,
+        345,
+        734,
+        380
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1000,
+      "chars": 122
+    },
+    {
+      "bbox": [
+        841,
+        353,
+        934,
+        370
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 405,
+      "chars": 10
+    },
+    {
+      "bbox": [
+        105,
+        385,
+        935,
+        429
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1000,
+      "chars": 85
+    },
+    {
+      "bbox": [
+        139,
+        434,
+        874,
+        468
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1655,
+      "chars": 264
+    },
+    {
+      "bbox": [
+        843,
+        475,
+        935,
+        492
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 359,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        105,
+        499,
+        611,
+        519
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 687,
+      "chars": 33
+    },
+    {
+      "bbox": [
+        238,
+        523,
+        807,
+        561
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 2047,
+      "chars": 333
+    },
+    {
+      "bbox": [
+        843,
+        532,
+        935,
+        549
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 422,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        105,
+        567,
+        938,
+        611
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 797,
+      "chars": 63
+    },
+    {
+      "bbox": [
+        307,
+        614,
+        741,
+        752
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 5000,
+      "chars": 636
+    },
+    {
+      "bbox": [
+        833,
+        721,
+        937,
+        739
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 405,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        108,
+        755,
+        164,
+        774
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 2
+    },
+    {
+      "bbox": [
+        397,
+        779,
+        651,
+        819
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1375,
+      "chars": 168
+    },
+    {
+      "bbox": [
+        835,
+        789,
+        938,
+        806
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 390,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        394,
+        825,
+        656,
+        866
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1452,
+      "chars": 176
+    },
+    {
+      "bbox": [
+        835,
+        834,
+        938,
+        852
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 406,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        156,
+        869,
+        846,
+        888
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 655,
+      "chars": 40
+    },
+    {
+      "bbox": [
+        110,
+        893,
+        943,
+        937
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 734,
+      "chars": 55
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3337,
+    "completion_tokens": 1373,
+    "total_tokens": 4710
+  },
+  "layout_ms": 3922,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "3ba63c6d6832191223cba319be9a01599f27a7ccb96a208f82359e99ac24a969",
+  "schema": 1,
+  "cache_key": "de10e573cc7fc721ccce63bda6fe760a3b992e4c85d2d5deecdb31a5fac34344",
+  "pdf_page": 116,
+  "source": "D:\\Work\\Problem-Solving-Book\\林璇英电动力学题解做题本\\电动力学题解-第三版-林璇英.pdf",
+  "render_seconds": 0.078,
+  "ocr_seconds": 31.422
+}

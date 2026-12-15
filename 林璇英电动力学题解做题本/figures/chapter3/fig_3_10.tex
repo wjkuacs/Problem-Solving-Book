@@ -1,0 +1,17 @@
+\begin{tikzpicture}[scale=0.95]
+  % Fresnel ellipsoid intersected by plane perpendicular to ray s
+  \draw[thick] (0,0) ellipse (0.75 and 1.35);
+  % Cutting plane
+  \draw[thick,fill=white,fill opacity=0.75] (-1.5,0.6) -- (0.3,1.2) -- (1.5,-0.6) -- (-0.3,-1.2) -- cycle;
+  % Intersection ellipse
+  \draw[thick,rotate around={-22:(0,0)}] (0,0) ellipse (0.65 and 0.40);
+  % Major/minor axes E' and E''
+  \draw[dashed,rotate around={-22:(0,0)}] (-0.65,0) -- (0.65,0);
+  \draw[dashed,rotate around={-22:(0,0)}] (0,-0.40) -- (0,0.40);
+  \node[font=\small] at (-0.28,-0.02) {$E'$};
+  \node[font=\small] at (0.25,-0.25) {$E''$};
+  % Ray direction s perpendicular to plane
+  \draw[dashed] (0,0) -- (0.35,0.85);
+  \draw[vec] (0.35,0.85) -- (0.75,1.8) node[left] {$\vec{s}$};
+  \node[below=6pt] at (0,-1.4) {\small 图 3.10};
+\end{tikzpicture}

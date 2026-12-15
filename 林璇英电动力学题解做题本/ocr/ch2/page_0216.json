@@ -1,0 +1,493 @@
+{
+  "mode": "region",
+  "regions": 36,
+  "markdown": "为了得出满足边界条件\\((z=l\\)时，\\(\\varphi=U)\\)的解，把(2.42.13)式叠加起来\n\n$$\n\\varphi (r, z) = \\sum_ {n = 1} ^ {\\infty} \\varphi_ {n} (r, z) = \\sum_ {n = 1} ^ {\\infty} C _ {n} \\mathrm{J} _ {0} \\left(\\frac {x _ {n}}{a} r\\right) \\sinh \\left(\\frac {x _ {n}}{a} z\\right) \\tag{2, 42, 14}\n$$\n\n下面由边界条件\n\n$$\nU = \\sum_ {n = 1} ^ {\\infty} C _ {n} \\mathrm{J} _ {0} \\left(\\frac {x _ {n}}{a} r\\right) \\sinh \\left(\\frac {x _ {n}}{a} l\\right) \\tag{2.42.15}\n$$\n\n定系数 \\(C_{n}\\). 由正交归一关系\n\n$$\n\\int_ {0} ^ {a} \\mathrm{J} _ {0} (k _ {n} r) \\mathrm{J} _ {0} (k _ {n ^ {\\prime}} r) r \\mathrm{d} r = \\frac {a ^ {2}}{2} \\mathrm{J} _ {1} ^ {2} (x _ {n}) \\delta_ {n n ^ {\\prime}} \\tag{2.42.16}\n$$\n\n将(2.42.15)式两边都乘以 \\( J_{0}(k_{n}r)rdr \\) ，然后对 r 从 0 到 a 积分，左边为\n\n$$\n\\int_ {0} ^ {a} U J _ {0} (k _ {n} r) r \\mathrm{d} r = U \\frac {a}{k _ {n}} J _ {1} (k _ {n} a) = U \\frac {a ^ {2}}{x _ {n}} J _ {1} (x _ {n}) \\tag{2.42.17}\n$$\n\n右边为\n\n$$\n\\sum_ {n = 1} ^ {\\infty} C _ {n} \\sinh \\left(\\frac {x _ {n}}{a} l\\right) \\frac {a ^ {2}}{2} \\mathrm{J} _ {1} ^ {2} (x _ {n}) \\delta_ {n n ^ {\\prime}} = \\frac {a ^ {2}}{2} C _ {n} \\sinh \\left(\\frac {x _ {n}}{a} l\\right) \\mathrm{J} _ {1} ^ {2} (x _ {n}) \\tag{2.42.18}\n$$\n\n由(2.42.17)、(2.42.18)两式得\n\n$$\nC _ {n} = \\frac {2 U}{x _ {n}} \\frac {1}{\\mathrm{I} _ {1} (x _ {n}) \\sinh \\left(\\frac {x _ {n}}{a} l\\right)} \\tag{2.42.19}\n$$\n\n将(2.42.19)式代入(2.42.14)式，使得所求的电势为\n\n$$\n\\varphi (r, z) = \\sum_ {n = 1} ^ {\\infty} \\frac {2 U}{x _ {n}} \\frac {\\mathrm{J} _ {0} \\left(\\frac {x _ {n}}{a} r\\right) \\sinh \\left(\\frac {x _ {n}}{a} z\\right)}{\\mathrm{J} _ {1} \\left(x _ {n}\\right) \\sinh \\left(\\frac {x _ {n}}{a} l\\right)} \\tag{2.42.20}\n$$\n\n2. 43 一圆筒内是真空柱为 \\(l\\)，横截面为 \\(r\\)，直径为 \\(a\\)。已知筒侧面和顶势为 \\(U\\)，筒底为零，侧势为 \\(U\\)。以底取柱为原点，求筒内任一 \\((r, \\phi, z)\\) 的\n\n【解】由于筒内无自由电荷，故筒内的电势 \\(\\varphi\\) 满足拉普拉斯方程；因为轴对称性，\\(\\varphi\\) 应与方位角 \\(\\phi\\) 无关。于是得\n\n$$\n\\nabla^ {2} \\varphi = \\frac {1}{r} \\frac {\\partial}{\\partial r} \\left(r \\frac {\\partial \\varphi}{\\partial r}\\right) + \\frac {\\partial^ {2} \\varphi}{\\partial z ^ {2}} = 0 \\tag{2.43.1}\n$$\n\n用分离变数法求解.令\n\n$$\n\\varphi = R (r) Z (z) \\tag{2,43,2}\n$$\n\n代入(2.43.1)式并除以 \\(\\varphi\\) ，即得\n\n$$\n\\frac {1}{r R} \\frac {\\mathrm{d}}{\\mathrm{d} r} \\left(r \\frac {\\mathrm{d} R}{\\mathrm{d} r}\\right) + \\frac {1}{Z} \\frac {\\mathrm{d} ^ {2} Z}{\\mathrm{d} z ^ {2}} = 0 \\tag{2.43.3}\n$$\n\n根据边界条件，令\n\n$$\n\\frac {1}{Z} \\frac {\\mathrm{d} ^ {2} Z}{\\mathrm{d} z ^ {2}} = - k ^ {2} (\\text {常数}) \\tag{2.43.4}\n$$",
+  "region_results": [
+    {
+      "bbox": [
+        140,
+        70,
+        178,
+        84
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 280,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        461,
+        69,
+        587,
+        85
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 250,
+      "chars": 6
+    },
+    {
+      "bbox": [
+        151,
+        108,
+        865,
+        127
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 640,
+      "chars": 52
+    },
+    {
+      "bbox": [
+        264,
+        133,
+        778,
+        171
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1437,
+      "chars": 191
+    },
+    {
+      "bbox": [
+        831,
+        141,
+        935,
+        159
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 344,
+      "chars": 11
+    },
+    {
+      "bbox": [
+        154,
+        174,
+        327,
+        192
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 250,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        367,
+        197,
+        675,
+        235
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1000,
+      "chars": 131
+    },
+    {
+      "bbox": [
+        831,
+        206,
+        935,
+        223
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 312,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        105,
+        239,
+        393,
+        257
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 375,
+      "chars": 22
+    },
+    {
+      "bbox": [
+        337,
+        261,
+        708,
+        295
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1375,
+      "chars": 182
+    },
+    {
+      "bbox": [
+        831,
+        269,
+        936,
+        286
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 296,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        105,
+        301,
+        829,
+        320
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 734,
+      "chars": 61
+    },
+    {
+      "bbox": [
+        291,
+        325,
+        754,
+        360
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1219,
+      "chars": 146
+    },
+    {
+      "bbox": [
+        832,
+        332,
+        936,
+        349
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 312,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        106,
+        359,
+        186,
+        377
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 233,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        252,
+        377,
+        796,
+        415
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1828,
+      "chars": 255
+    },
+    {
+      "bbox": [
+        833,
+        386,
+        936,
+        403
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 312,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        108,
+        420,
+        436,
+        438
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 468,
+      "chars": 23
+    },
+    {
+      "bbox": [
+        386,
+        442,
+        662,
+        494
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 890,
+      "chars": 112
+    },
+    {
+      "bbox": [
+        833,
+        451,
+        937,
+        467
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 313,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        106,
+        501,
+        649,
+        520
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 561,
+      "chars": 32
+    },
+    {
+      "bbox": [
+        333,
+        527,
+        716,
+        594
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1672,
+      "chars": 244
+    },
+    {
+      "bbox": [
+        833,
+        551,
+        938,
+        567
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 312,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        108,
+        602,
+        943,
+        668
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1172,
+      "chars": 106
+    },
+    {
+      "bbox": [
+        108,
+        671,
+        944,
+        716
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 812,
+      "chars": 81
+    },
+    {
+      "bbox": [
+        365,
+        719,
+        691,
+        758
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1047,
+      "chars": 173
+    },
+    {
+      "bbox": [
+        847,
+        728,
+        939,
+        746
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 280,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        158,
+        764,
+        391,
+        782
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 312,
+      "chars": 10
+    },
+    {
+      "bbox": [
+        449,
+        788,
+        604,
+        807
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 375,
+      "chars": 25
+    },
+    {
+      "bbox": [
+        847,
+        788,
+        940,
+        804
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        110,
+        811,
+        435,
+        830
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 437,
+      "chars": 30
+    },
+    {
+      "bbox": [
+        388,
+        834,
+        669,
+        870
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1172,
+      "chars": 167
+    },
+    {
+      "bbox": [
+        848,
+        843,
+        940,
+        860
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 280,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        159,
+        875,
+        344,
+        894
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        405,
+        898,
+        650,
+        934
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 750,
+      "chars": 88
+    },
+    {
+      "bbox": [
+        849,
+        907,
+        941,
+        923
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 296,
+      "chars": 8
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3590,
+    "completion_tokens": 1332,
+    "total_tokens": 4922
+  },
+  "layout_ms": 3484,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "3ba63c6d6832191223cba319be9a01599f27a7ccb96a208f82359e99ac24a969",
+  "schema": 1,
+  "cache_key": "de10e573cc7fc721ccce63bda6fe760a3b992e4c85d2d5deecdb31a5fac34344",
+  "pdf_page": 216,
+  "source": "D:\\Work\\Problem-Solving-Book\\林璇英电动力学题解做题本\\电动力学题解-第三版-林璇英.pdf",
+  "render_seconds": 0.078,
+  "ocr_seconds": 26.578
+}

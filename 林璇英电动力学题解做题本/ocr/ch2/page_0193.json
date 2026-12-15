@@ -1,0 +1,350 @@
+{
+  "mode": "region",
+  "regions": 25,
+  "markdown": "能写成式(1)那样的形式的。所以，这时用式(1)由对比系数的方法就不能得出正确的结果。\n\n2. 31 一无穷长圆柱面的中轴线弧角为 \\(\\frac{2\\pi}{n}\\) 的一片上电势为 \\(\\varphi_{1}\\)，而其全部分的电势为 \\(\\varphi_{0}\\)，横截面如图 2.31 所示，圆柱面内外都是真空，试求圆柱轴线上的电势。\n\n【解】以轴线上任一点 \\(O\\) 为原点，轴线为 \\(z\\) 轴，取柱坐标系。由于对称性，电势 \\(\\varphi\\) 只是 \\(r\\) 和 \\(\\phi\\) 的函数，而与 \\(z\\) 无关。在圆柱面内，\\(\\varphi\\) 满足拉普拉斯方程\n\n$$\n\\nabla^ {2} \\varphi = \\frac {1}{r} \\frac {\\partial}{\\partial r} \\left(r \\frac {\\partial \\varphi}{\\partial r}\\right) + \\frac {1}{r ^ {2}} \\frac {\\partial^ {2} \\varphi}{\\partial \\phi^ {2}} = 0\n$$\n\n图2.31\n\n\\(\\varphi\\) 应满足单值条件 \\(\\varphi(r, \\phi + 2\\pi) = \\varphi(r, \\phi)\\)，并且在轴线上为有限值。满足这些条件的(2.31.1)式的通解为\n\n$$\n\\begin{array}{l} \\varphi (r, \\phi) = \\sum_ {n = 0} ^ {\\infty} r ^ {n} \\left(A _ {n} \\cos n \\phi + B _ {n} \\sin n \\phi\\right) \\\\ = A _ {0} + \\sum_ {n = 1} ^ {\\infty} r ^ {n} \\left(A _ {n} \\cos n \\phi + B _ {n} \\sin n \\phi\\right) \\\\ \\end{array} \\tag{2.31.2}\n$$\n\n设圆柱面的半径为 \\(r\\)，则 \\(\\varphi(r, \\phi)\\) 应满足下列边界条件：\n\n$$\n\\varphi (R, \\phi) = \\varphi_ {1}, \\quad \\text {当} \\phi_ {1} \\leqslant \\phi \\leqslant \\phi_ {2} \\left(= \\phi_ {1} + \\frac {2 \\pi}{n}\\right) \\tag{2.31.3}\n$$\n\n$$\n\\varphi (R, \\phi) = 0, \\quad \\text {当} 0 \\leqslant \\phi <  \\phi_ {1} \\text {和} \\phi_ {2} <  \\phi \\leqslant 2 \\pi \\tag{2.31.4}\n$$\n\n轴线上的电势 \\(\\varphi_{c}\\) 由(2.31.2)式为\n\n$$\n\\varphi_ {\\mathrm{c}} = \\varphi (0, \\phi) = A _ {0} \\tag{2.31.5}\n$$\n\n当 \\(r \\to R\\) 时，\\(\\varphi(r, \\phi)\\) 的值为\n\n$$\n\\varphi (R, \\phi) = A _ {0} + \\sum_ {n = 1} ^ {\\infty} R ^ {n} (A _ {n} \\cos n \\phi + B _ {n} \\sin n \\phi) \\tag{2.31.6}\n$$\n\n将此式对 \\(\\phi\\) 积分便得\n\n$$\n\\begin{array}{l} \\int_ {0} ^ {2 \\pi} A _ {0} \\mathrm{d} \\phi = 2 \\pi A _ {0} \\\\ = \\int_ {0} ^ {2 \\pi} \\varphi (R, \\phi) \\mathrm{d} \\phi - \\sum_ {n = 1} ^ {\\infty} R ^ {n} \\left(A _ {n} \\int_ {0} ^ {2 \\pi} \\cos n \\phi \\mathrm{d} \\phi + B _ {n} \\int_ {0} ^ {2 \\pi} \\sin n \\phi \\mathrm{d} \\phi\\right) \\\\ = \\int_ {0} ^ {2 \\pi} \\varphi (R, \\phi) \\mathrm{d} \\phi = \\int_ {\\phi_ {1}} ^ {\\phi_ {2}} \\varphi (R, \\phi) \\mathrm{d} \\phi \\\\ = \\varphi_ {1} \\int_ {\\phi_ {1}} ^ {\\phi_ {2}} \\mathrm{d} \\varphi = \\varphi_ {1} \\cdot \\frac {2 \\pi}{n} \\end{array} \\tag{2.31.7}\n$$",
+  "region_results": [
+    {
+      "bbox": [
+        370,
+        64,
+        600,
+        81
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 515,
+      "chars": 11
+    },
+    {
+      "bbox": [
+        829,
+        65,
+        868,
+        80
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 203,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        65,
+        104,
+        903,
+        147
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 530,
+      "chars": 43
+    },
+    {
+      "bbox": [
+        66,
+        154,
+        604,
+        259
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1187,
+      "chars": 125
+    },
+    {
+      "bbox": [
+        65,
+        264,
+        604,
+        332
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1141,
+      "chars": 122
+    },
+    {
+      "bbox": [
+        160,
+        337,
+        516,
+        376
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1233,
+      "chars": 194
+    },
+    {
+      "bbox": [
+        725,
+        355,
+        797,
+        371
+      ],
+      "label": "figure_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 250,
+      "chars": 5
+    },
+    {
+      "bbox": [
+        507,
+        382,
+        604,
+        400
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        68,
+        406,
+        904,
+        449
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 860,
+      "chars": 98
+    },
+    {
+      "bbox": [
+        264,
+        454,
+        708,
+        539
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1717,
+      "chars": 246
+    },
+    {
+      "bbox": [
+        808,
+        513,
+        903,
+        529
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 266,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        118,
+        543,
+        674,
+        562
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 546,
+      "chars": 48
+    },
+    {
+      "bbox": [
+        234,
+        567,
+        739,
+        600
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1125,
+      "chars": 142
+    },
+    {
+      "bbox": [
+        809,
+        575,
+        902,
+        592
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        230,
+        605,
+        747,
+        627
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 968,
+      "chars": 116
+    },
+    {
+      "bbox": [
+        809,
+        606,
+        903,
+        623
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 296,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        118,
+        627,
+        466,
+        648
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 500,
+      "chars": 34
+    },
+    {
+      "bbox": [
+        387,
+        650,
+        588,
+        671
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 547,
+      "chars": 55
+    },
+    {
+      "bbox": [
+        810,
+        650,
+        903,
+        667
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 312,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        120,
+        673,
+        393,
+        691
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 500,
+      "chars": 40
+    },
+    {
+      "bbox": [
+        256,
+        699,
+        719,
+        736
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 937,
+      "chars": 110
+    },
+    {
+      "bbox": [
+        810,
+        708,
+        904,
+        725
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        72,
+        739,
+        293,
+        758
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 343,
+      "chars": 18
+    },
+    {
+      "bbox": [
+        148,
+        759,
+        824,
+        930
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 3750,
+      "chars": 547
+    },
+    {
+      "bbox": [
+        811,
+        902,
+        906,
+        921
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 327,
+      "chars": 8
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2561,
+    "completion_tokens": 1126,
+    "total_tokens": 3687
+  },
+  "layout_ms": 3671,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "3ba63c6d6832191223cba319be9a01599f27a7ccb96a208f82359e99ac24a969",
+  "schema": 1,
+  "cache_key": "de10e573cc7fc721ccce63bda6fe760a3b992e4c85d2d5deecdb31a5fac34344",
+  "pdf_page": 193,
+  "source": "D:\\Work\\Problem-Solving-Book\\林璇英电动力学题解做题本\\电动力学题解-第三版-林璇英.pdf",
+  "render_seconds": 0.062,
+  "ocr_seconds": 22.765
+}

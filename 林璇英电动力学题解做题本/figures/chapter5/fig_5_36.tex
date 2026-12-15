@@ -1,0 +1,11 @@
+\begin{tikzpicture}[scale=0.95]
+  % Stellar aberration: Earth moving at v, true vs apparent starlight direction
+  \draw[->] (0,0) -- (1.8,0) node[right] {$v$};
+  \fill (0,0) circle (1.5pt) node[above left] {\small 地球};
+  \draw[dashed,<-] (0,0) -- (0,2.2) node[midway,left] {\small 星光真方向};
+  \draw[<-] (0,0) -- (0.45,2.2) node[midway,right] {\small 星光视方向};
+  \draw[dotted,thick] (0,0) -- (-0.12,-0.55);
+  \draw (0,1.5) arc (90:78:1.5) node[above right=-1pt] {\small $\alpha$};
+  \draw (0.35,0) arc (0:78:0.35) node[below right=1pt] {\small $\theta'$};
+  \node[below=6pt] at (0.5,-0.6) {\small 图 5.36};
+\end{tikzpicture}

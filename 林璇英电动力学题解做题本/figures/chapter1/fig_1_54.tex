@@ -1,0 +1,19 @@
+\begin{tikzpicture}[scale=0.95]
+  % Dipole p on z-axis at height a, perpendicular to z-axis in y-z plane
+  \draw[axis] (0,0) -- (0,3.1) node[left] {$z$};
+  \draw[axis] (0,0) -- (2.9,0) node[right] {$y$};
+  \draw[axis] (0,0) -- (-1.4,-1.1) node[below left] {$x$};
+  \node[below] at (0,-0.05) {$O$};
+  % Height a
+  \draw[vec] (0,1.65) -- (0.5,1.65) node[below] {$\vec{p}$};
+  \draw[<->] (-0.35,0) -- (-0.35,1.65) node[midway,fill=white,inner sep=1pt] {$a$};
+  \draw (-0.5,1.65) -- (0,1.65);
+  % Point P(r,theta,phi)
+  \draw[vec] (0,0) -- (2.3,2.5) node[midway,below right] {$\vec{r}$} node[above] {$P(r,\theta,\phi)$};
+  \draw[vec] (0,1.65) -- (2.3,2.5) node[midway,above left] {$\vec{r}'$};
+  \draw[dashed] (2.3,2.5) -- (2.3,-0.6) -- (0,0);
+  \draw (0,0.7) arc (90:47:0.7) node[midway,above] {\small $\theta$};
+  \draw (0,2.15) arc (90:20:0.5) node[midway,above] {\small $\theta'$};
+  \draw (-0.42,-0.34) arc (-141:-15:0.55) node[midway,below] {\small $\phi$};
+  \node[below=8pt] at (0.6,-1.1) {\small 图 1.54(1)};
+\end{tikzpicture}

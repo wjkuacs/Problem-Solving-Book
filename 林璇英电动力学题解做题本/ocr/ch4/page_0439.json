@@ -1,0 +1,363 @@
+{
+  "mode": "region",
+  "regions": 26,
+  "markdown": "$$\n= \\frac {\\omega^ {6} p ^ {2} a ^ {2}}{3 2 \\pi^ {2} \\varepsilon_ {0} c ^ {5} r ^ {2}} (1 - 3 \\cos^ {2} \\theta + 4 \\cos^ {4} \\theta) e _ {r} \\tag{4.14.20}\n$$\n\n辐射总功率为\n\n$$\n\\begin{array}{l} P = \\oint_ {\\Sigma} \\bar {S} \\cdot \\mathrm{d} \\boldsymbol {L} \\\\ = \\frac {\\omega^ {6} p ^ {2} a ^ {2}}{3 2 \\pi^ {2} \\varepsilon_ {0} c ^ {5}} \\int_ {0} ^ {\\pi} (1 - 3 \\cos^ {2} \\theta + 4 \\cos^ {4} \\theta) \\cdot 2 \\pi \\sin \\theta \\mathrm{d} \\theta = \\frac {\\omega^ {6} p ^ {2} a ^ {2}}{1 0 \\pi \\varepsilon_ {0} c ^ {5}} \\end{array} \\tag{4, 14, 21}\n$$\n\n4. 15 如图 4.15 所示，在 \\(x-y\\) 平面内，有一半径为 \\(a\\) 的导线圆环，其上载有均匀电流 \\(I = I_0 e^{-\\omega t'}\\)。\\(P\\) 点是距圆环中心 \\(O\\) 为 \\(r\\) 的场点。试求这圆环电流在 \\(r \\gg \\lambda = \\frac{2\\pi c}{\\omega} \\gg a\\) 处的 \\(P\\) 点产生的推迟势。\n\n【解】以圆环中心O为原点，圆环轴线为极轴，取球坐标系。所求的推迟势为\n\n图4.15\n\n$$\n\\begin{array}{r l} A (r, t) & = \\frac {\\mu_ {0}}{4 \\pi} \\oint_ {L} \\frac {I _ {0} e ^ {- i \\omega t ^ {\\prime}}}{r _ {i}} d l \\\\ & = \\frac {\\mu_ {0} I _ {0}}{4 \\pi} \\oint_ {L} \\frac {e ^ {- i \\omega \\left(\\frac {r - r _ {i}}{c}\\right)}}{r _ {i}} d l = \\frac {\\mu_ {0} I _ {0} e ^ {- i \\omega}}{4 \\pi} \\oint_ {L} \\frac {e ^ {i \\omega r _ {i}}}{r _ {i}} d l \\end{array} \\tag{4.15.1}\n$$\n\n因 \\(r \\gg \\lambda \\gg a\\)，故 \\(k(r_i - r) \\approx ka \\ll 1\\)。于是被积函数中的 \\(e^{ikr_i}\\) 可展开为\n\n$$\n\\mathrm{e} ^ {\\mathrm{i} k r _ {i}} = \\mathrm{e} ^ {\\mathrm{i} k r} \\mathrm{e} ^ {\\mathrm{i} k (r _ {i} - r)} \\approx \\mathrm{e} ^ {\\mathrm{i} k r} [ 1 + \\mathrm{i} k (r _ {i} - r) ] \\tag{4.15.2}\n$$\n\n积分便为\n\n$$\n\\oint_ {L} \\frac {\\mathrm{e} ^ {\\mathrm{i} b r _ {i}}}{r _ {i}} \\mathrm{d} l = \\mathrm{e} ^ {\\mathrm{i} b r} \\oint_ {L} \\left(\\mathrm{i} k + \\frac {1 - \\mathrm{i} k r}{r _ {i}}\\right) \\mathrm{d} l = \\mathrm{e} ^ {\\mathrm{i} b r} (1 - \\mathrm{i} k r) \\oint_ {L} \\frac {\\mathrm{d} l}{r _ {i}} \\tag{4.15.3}\n$$\n\n所以\n\n$$\n\\boldsymbol {A} (\\boldsymbol {r}, t) = \\mathrm{e} ^ {\\mathrm{i} (k r - \\omega t)} (1 - \\mathrm{i} k r) \\left(\\frac {\\mu_ {0} I _ {0}}{4 \\pi} \\oint_ {L} \\frac {\\mathrm{d} I}{r _ {i}}\\right) \\tag{4.15.4}\n$$\n\n方括号内的积分正是在恒定电流的情况下，半径为 \\(a\\) 的载有电流 \\(I_{0}\\) 的圆环所产生的矢势. 其远场为[参见第一章 1.60 题的(1.60.1)式和(1.60.11)式]\n\n$$\n\\frac {\\mu_ {0} I _ {0}}{4 \\pi} \\oint_ {L} \\frac {\\mathrm{d} l}{r _ {l}} = \\frac {\\mu_ {0} I _ {0} \\pi a ^ {2}}{4 \\pi} \\frac {\\sin \\theta}{r ^ {2}} e _ {\\phi} \\tag{4.15.5}\n$$\n\n代入(4.15.4)式得\n\n$$\n\\mathbf {A} (\\boldsymbol {r}, t) = \\mathrm{e} ^ {\\mathrm{i} (k r - \\omega t)} (1 - \\mathrm{i} k r) \\frac {\\mu_ {0} I _ {0} \\pi a ^ {2}}{4 \\pi} \\frac {\\sin \\theta}{r ^ {2}} \\boldsymbol {e} _ {\\phi}\n$$",
+  "region_results": [
+    {
+      "bbox": [
+        377,
+        64,
+        586,
+        80
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 514,
+      "chars": 10
+    },
+    {
+      "bbox": [
+        826,
+        66,
+        862,
+        79
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 235,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        294,
+        102,
+        667,
+        143
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1186,
+      "chars": 142
+    },
+    {
+      "bbox": [
+        789,
+        114,
+        895,
+        131
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 280,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        62,
+        149,
+        211,
+        168
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 250,
+      "chars": 6
+    },
+    {
+      "bbox": [
+        133,
+        175,
+        741,
+        252
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 2282,
+      "chars": 352
+    },
+    {
+      "bbox": [
+        790,
+        223,
+        896,
+        241
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 311,
+      "chars": 11
+    },
+    {
+      "bbox": [
+        62,
+        259,
+        449,
+        414
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1577,
+      "chars": 191
+    },
+    {
+      "bbox": [
+        62,
+        418,
+        449,
+        485
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 563,
+      "chars": 34
+    },
+    {
+      "bbox": [
+        647,
+        487,
+        720,
+        504
+      ],
+      "label": "figure_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 265,
+      "chars": 5
+    },
+    {
+      "bbox": [
+        124,
+        492,
+        637,
+        581
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 2359,
+      "chars": 371
+    },
+    {
+      "bbox": [
+        804,
+        551,
+        897,
+        569
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 311,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        64,
+        587,
+        729,
+        605
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 735,
+      "chars": 87
+    },
+    {
+      "bbox": [
+        291,
+        610,
+        674,
+        630
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1233,
+      "chars": 186
+    },
+    {
+      "bbox": [
+        804,
+        611,
+        897,
+        628
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 313,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        64,
+        635,
+        165,
+        654
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 250,
+      "chars": 4
+    },
+    {
+      "bbox": [
+        201,
+        658,
+        760,
+        696
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1811,
+      "chars": 294
+    },
+    {
+      "bbox": [
+        805,
+        668,
+        897,
+        686
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        64,
+        702,
+        119,
+        720
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 233,
+      "chars": 2
+    },
+    {
+      "bbox": [
+        279,
+        727,
+        682,
+        765
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1250,
+      "chars": 192
+    },
+    {
+      "bbox": [
+        805,
+        736,
+        898,
+        754
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        64,
+        771,
+        902,
+        815
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1046,
+      "chars": 95
+    },
+    {
+      "bbox": [
+        336,
+        819,
+        627,
+        859
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1219,
+      "chars": 162
+    },
+    {
+      "bbox": [
+        805,
+        829,
+        900,
+        848
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 280,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        64,
+        865,
+        262,
+        884
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 328,
+      "chars": 12
+    },
+    {
+      "bbox": [
+        270,
+        890,
+        693,
+        929
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1265,
+      "chars": 200
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2612,
+    "completion_tokens": 1301,
+    "total_tokens": 3913
+  },
+  "layout_ms": 2860,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "3ba63c6d6832191223cba319be9a01599f27a7ccb96a208f82359e99ac24a969",
+  "schema": 1,
+  "cache_key": "de10e573cc7fc721ccce63bda6fe760a3b992e4c85d2d5deecdb31a5fac34344",
+  "pdf_page": 439,
+  "source": "D:\\Work\\Problem-Solving-Book\\林璇英电动力学题解做题本\\电动力学题解-第三版-林璇英.pdf",
+  "render_seconds": 0.047,
+  "ocr_seconds": 23.671
+}

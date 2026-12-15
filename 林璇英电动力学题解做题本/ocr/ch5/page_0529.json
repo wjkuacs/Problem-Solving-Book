@@ -1,0 +1,259 @@
+{
+  "mode": "region",
+  "regions": 18,
+  "markdown": "$$\n\\frac {\\partial f}{\\partial y ^ {\\prime}} = \\frac {\\partial f}{\\partial y} \\frac {\\partial y}{\\partial y ^ {\\prime}} = \\frac {\\partial f}{\\partial y}, \\quad \\frac {\\partial f}{\\partial z ^ {\\prime}} = \\frac {\\partial f}{\\partial z} \\frac {\\partial z}{\\partial z ^ {\\prime}} = \\frac {\\partial f}{\\partial z} \\tag{5.30.11}\n$$\n\n$$\n\\frac {\\partial f}{\\partial t ^ {\\prime}} = \\frac {\\partial f}{\\partial t} \\frac {\\partial t}{\\partial t ^ {\\prime}} + \\frac {\\partial f}{\\partial x} \\frac {\\partial x}{\\partial t ^ {\\prime}} = \\gamma \\frac {\\partial f}{\\partial t} + \\gamma v \\frac {\\partial f}{\\partial x} \\tag{5.30.12}\n$$\n\n$$\n\\begin{array}{l} \\frac {\\partial^ {2} f}{\\partial x ^ {2}} = \\frac {\\partial}{\\partial x ^ {\\prime}} \\left(\\gamma \\frac {\\partial f}{\\partial x} + \\gamma \\frac {v}{c ^ {2}} \\frac {\\partial^ {2} f}{\\partial x ^ {2}} + \\gamma \\frac {\\partial^ {2} f}{\\partial x ^ {2}} + \\gamma \\frac {\\partial^ {2} f}{\\partial t \\partial x} \\frac {\\partial t}{\\partial x ^ {2}} \\right. \\\\ + \\gamma \\frac {v}{c ^ {2}} \\frac {\\partial^ {2} f}{\\partial x \\partial t} + \\gamma \\frac {v}{c ^ {2}} \\frac {\\partial^ {2} f}{\\partial t ^ {2}} \\\\ = \\gamma^ {2} \\frac {\\partial^ {2} f}{\\partial x ^ {2}} + \\gamma^ {2} \\frac {v}{c ^ {2}} \\frac {\\partial^ {2} f}{\\partial x \\partial t} + \\gamma^ {2} \\frac {v}{c ^ {2}} \\frac {\\partial^ {2} f}{\\partial x \\partial t} + \\gamma^ {2} \\frac {v}{c ^ {4}} \\frac {\\partial^ {2} f}{\\partial t ^ {2}} \\\\ = \\gamma^ {2} \\left(\\frac {\\partial^ {2}}{\\partial x ^ {2}} + 2 \\frac {v}{c ^ {2}} \\frac {\\partial^ {2}}{\\partial x \\partial t} + \\frac {v ^ {2}}{c ^ {4}} \\frac {\\partial^ {2}}{\\partial t ^ {2}}\\right) f \\\\ \\end{array} \\tag{5.30.13}\n$$\n\n$$\n\\frac {\\partial^ {2} f}{\\partial y ^ {\\prime 2}} = \\frac {\\partial^ {2} f}{\\partial y ^ {2}} \\frac {\\partial y}{\\partial y ^ {\\prime}} = \\frac {\\partial^ {2} f}{\\partial y ^ {2}}, \\quad \\frac {\\partial^ {2} f}{\\partial z ^ {\\prime 2}} = \\frac {\\partial^ {2} f}{\\partial z ^ {2}} \\frac {\\partial z}{\\partial z ^ {\\prime}} = \\frac {\\partial^ {2} f}{\\partial z ^ {2}} \\tag{5.30.14}\n$$\n\n$$\n\\begin{array}{l} \\frac {\\partial^ {2} f}{\\partial t ^ {2}} = \\frac {\\partial}{\\partial t ^ {\\prime}} \\left(\\gamma \\frac {\\partial f}{\\partial t} + \\gamma v \\frac {\\partial f}{\\partial x}\\right) = \\gamma^ {2} \\frac {\\partial^ {2} f}{\\partial t ^ {2}} \\frac {\\partial}{\\partial t} + \\gamma v \\frac {\\partial f}{\\partial x \\partial t} \\frac {\\partial x}{\\partial t} + \\gamma v \\frac {\\partial^ {2} f}{\\partial x \\partial x} \\frac {\\partial}{\\partial t ^ {\\prime}} + \\gamma v \\frac {\\partial^ {2} f}{\\partial x \\partial x} \\frac {\\partial}{\\partial t ^ {\\prime}} \\\\ = \\gamma^ {2} \\frac {\\partial^ {2} f}{\\partial t ^ {2}} + \\gamma^ {2} v \\frac {\\partial^ {2} f}{\\partial x \\partial t} + \\gamma^ {2} v \\frac {\\partial^ {2} f}{\\partial x ^ {2}} \\\\ = \\gamma^ {2} \\left(\\frac {\\partial^ {2}}{\\partial t ^ {2}} + 2 v \\frac {\\partial^ {2}}{\\partial x \\partial t} + v ^ {2} \\frac {\\partial^ {2}}{\\partial x}\\right) f \\end{array} \\tag {5.30.15}\n$$\n\n于是得\n\n$$\n\\begin{array}{r l} \\frac {\\partial}{\\partial x _ {\\mu}} \\frac {\\partial}{\\partial x _ {\\mu} ^ {\\prime}} & = \\frac {\\partial^ {2}}{\\partial x ^ {\\prime 2}} + \\frac {\\partial^ {2}}{\\partial y ^ {\\prime 2}} + \\frac {\\partial^ {2}}{\\partial z ^ {\\prime 2}} - \\frac {1}{c ^ {2}} \\frac {\\partial^ {2}}{\\partial t ^ {\\prime 2}} \\\\ & = \\gamma^ {2} \\frac {\\partial^ {2}}{\\partial x ^ {2}} + 2 \\gamma^ {2} \\frac {v}{c ^ {2}} \\frac {\\partial^ {2}}{\\partial x \\partial t} + \\gamma^ {2} \\frac {v ^ {2}}{c ^ {4}} \\frac {\\partial^ {2}}{\\partial t ^ {2}} + \\frac {\\partial^ {2}}{\\partial y ^ {2}} + \\frac {\\partial^ {2}}{\\partial z ^ {2}} \\\\ & - \\frac {1}{c ^ {2}} \\gamma^ {2} \\left(\\frac {\\partial^ {2}}{\\partial t ^ {2}} + 2 v \\frac {\\partial^ {2}}{\\partial x \\partial t} + v ^ {2} \\frac {\\partial^ {2}}{\\partial x ^ {2}}\\right) \\\\ & = \\gamma^ {2} \\left(1 - \\frac {v ^ {2}}{c ^ {2}}\\right) \\frac {\\partial^ {2}}{\\partial x ^ {2}} + \\frac {\\partial^ {2}}{\\partial y ^ {2}} + \\frac {\\partial^ {2}}{\\partial z ^ {2}} - \\frac {1}{c ^ {2}} \\gamma^ {2} \\left(1 - \\frac {v ^ {2}}{c ^ {2}}\\right) \\frac {\\partial^ {2}}{\\partial t ^ {2}} \\\\ & = \\frac {\\partial^ {2}}{\\partial x ^ {2}} + \\frac {\\partial^ {2}}{\\partial y ^ {2}} + \\frac {\\partial^ {2}}{\\partial z ^ {2}} - \\frac {1}{c ^ {2}} \\frac {\\partial^ {2}}{\\partial t ^ {2}} = \\frac {\\partial}{\\partial x _ {\\mu}} \\frac {\\partial}{\\partial x _ {\\mu}} \\end{array} \\tag{5.30.16}\n$$\n\n5. 31 试证明：波动方程 \\(\\nabla^2\\varphi - \\frac{1}{c^2}\\frac{\\partial^2\\varphi}{\\partial t^2} = 0\\) 是洛伦兹不变式.\n\n【证】用四维形式，波动方程可写作\n\n$$\n\\nabla^ {2} \\varphi - \\frac {1}{c ^ {2}} \\frac {\\partial^ {2} \\varphi}{\\partial x ^ {2}} = \\frac {\\partial}{\\partial x _ {\\mu}} \\frac {\\partial}{\\partial x _ {\\mu}} \\varphi = 0 \\tag{5.31.1}\n$$",
+  "region_results": [
+    {
+      "bbox": [
+        404,
+        64,
+        593,
+        80
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 547,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        845,
+        66,
+        881,
+        79
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 217,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        217,
+        103,
+        706,
+        144
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1390,
+      "chars": 310
+    },
+    {
+      "bbox": [
+        808,
+        114,
+        915,
+        131
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 313,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        219,
+        150,
+        637,
+        190
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1280,
+      "chars": 277
+    },
+    {
+      "bbox": [
+        809,
+        159,
+        915,
+        177
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 311,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        210,
+        196,
+        786,
+        371
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 5282,
+      "chars": 1034
+    },
+    {
+      "bbox": [
+        810,
+        345,
+        916,
+        361
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 296,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        84,
+        378,
+        627,
+        421
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1921,
+      "chars": 368
+    },
+    {
+      "bbox": [
+        811,
+        390,
+        917,
+        406
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        91,
+        425,
+        919,
+        554
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 4421,
+      "chars": 936
+    },
+    {
+      "bbox": [
+        84,
+        569,
+        162,
+        587
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 203,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        194,
+        598,
+        811,
+        811
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 7030,
+      "chars": 1398
+    },
+    {
+      "bbox": [
+        815,
+        781,
+        920,
+        798
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 313,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        131,
+        819,
+        734,
+        856
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 921,
+      "chars": 101
+    },
+    {
+      "bbox": [
+        132,
+        864,
+        510,
+        883
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 328,
+      "chars": 16
+    },
+    {
+      "bbox": [
+        339,
+        891,
+        672,
+        930
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1094,
+      "chars": 180
+    },
+    {
+      "bbox": [
+        827,
+        900,
+        921,
+        917
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 280,
+      "chars": 8
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1997,
+    "completion_tokens": 1892,
+    "total_tokens": 3889
+  },
+  "layout_ms": 2952,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "3ba63c6d6832191223cba319be9a01599f27a7ccb96a208f82359e99ac24a969",
+  "schema": 1,
+  "cache_key": "de10e573cc7fc721ccce63bda6fe760a3b992e4c85d2d5deecdb31a5fac34344",
+  "pdf_page": 529,
+  "source": "D:\\Work\\Problem-Solving-Book\\林璇英电动力学题解做题本\\电动力学题解-第三版-林璇英.pdf",
+  "render_seconds": 0.046,
+  "ocr_seconds": 29.5
+}

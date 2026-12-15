@@ -1,0 +1,415 @@
+{
+  "mode": "region",
+  "regions": 30,
+  "markdown": "由于 \\(\\frac{\\partial}{\\partial x_{\\mu}}\\frac{\\partial}{\\partial x_{\\mu}}\\) 是洛伦兹不变算符(证明见前面5.30题)，即\n\n$$\n\\frac {\\partial}{\\partial x _ {\\mu} ^ {\\prime}} \\frac {\\partial}{\\partial x _ {\\mu} ^ {\\prime}} = \\frac {\\partial}{\\partial x _ {\\mu}} \\frac {\\partial}{\\partial x _ {\\mu}} \\tag{5.31.2}\n$$\n\n故得\n\n$$\n\\begin{array}{r l} \\nabla^ {2} \\varphi - \\frac {1}{c ^ {2}} \\frac {\\partial^ {2} \\varphi}{\\partial t ^ {2}} & = \\frac {\\partial}{\\partial x _ {\\mu}} \\frac {\\partial}{\\partial x _ {\\mu}} \\varphi = \\frac {\\partial}{\\partial x _ {\\mu}} \\frac {\\partial}{\\partial x _ {\\mu} ^ {\\prime}} \\varphi \\\\ & = \\nabla^ {\\prime 2} \\varphi - \\frac {1}{c ^ {2}} \\frac {\\partial^ {2} \\varphi}{\\partial t ^ {\\prime 2}} = 0 \\end{array} \\tag{5.31.3}\n$$\n\n【别证】用前面5.30题别证方法，用具体的洛伦兹变换，令 \\(f=\\varphi\\)，即可得出\n\n$$\n\\nabla^ {2} \\varphi - \\frac {1}{c ^ {2}} \\frac {\\partial^ {2} \\varphi}{\\partial t ^ {2}} = \\nabla^ {\\prime 2} \\varphi - \\frac {1}{c ^ {2}} \\frac {\\partial^ {2} \\varphi}{\\partial t ^ {\\prime 2}} = 0 \\tag{5.31.4}\n$$\n\n5. 32 试证明：(1) 两个矢量的洛伦兹不变量 \\(\\sigma\\) 的标量 \\(\\varphi\\) 的维梯度 \\(\\left(\\frac{\\partial \\varphi}{\\partial x_1}, \\frac{\\partial \\varphi}{\\partial x_2}, \\frac{\\partial \\varphi}{\\partial x_3}, \\frac{\\partial \\varphi}{\\partial x_4}\\right)\\) 是四维矢量；(2) 四维矢量的散度 \\(\\frac{\\partial V_{\\mu}}{\\partial x_{\\mu}}\\) 是洛伦兹不变量.\n\n【证】(1)两个四维矢量的标积为 \\(A_{\\mu}B_{\\nu}\\)，在洛伦兹变换 \\(x_{\\mu}^{\\prime}=\\alpha_{\\mu\\nu}x_{\\nu}\\) 下，有\n\n$$\nA _ {\\mu} ^ {\\prime} B _ {\\mu} ^ {\\prime} = a _ {\\mu \\alpha} A _ {\\alpha} a _ {\\mu \\beta} B _ {\\beta} = a _ {\\mu \\alpha} a _ {\\mu \\beta} A _ {\\alpha} B _ {\\beta} \\tag{5.32.1}\n$$\n\n由前面5.27题\n\n$$\na _ {\\mu \\alpha} a _ {\\mu \\beta} = \\delta_ {\\alpha \\beta}\n$$\n\n所以\n\n$$\nA _ {\\mu} ^ {\\prime} B _ {\\mu} ^ {\\prime} = \\delta_ {\\alpha \\beta} A _ {\\alpha} B _ {\\beta} = A _ {\\alpha} B _ {\\alpha} = A _ {\\mu} B _ {\\mu} \\tag{5.32.2}\n$$\n\n(2) 标量 \\(\\varphi\\) 的四维梯度的变换式为\n\n$$\n\\frac {\\partial \\varphi}{\\partial x _ {\\mu} ^ {\\prime}} = \\frac {\\partial \\varphi}{\\partial x _ {\\nu}} \\frac {\\partial x _ {\\nu}}{\\partial x _ {\\mu} ^ {\\prime}} = \\frac {\\partial \\varphi}{\\partial x _ {\\nu}} a _ {\\mu \\nu} = a _ {\\mu \\nu} \\frac {\\partial \\varphi}{\\partial x _ {\\nu}} \\tag{5.32.3}\n$$\n\n可见它遵守四维矢量的变换规律，所以它是四维矢量.\n\n(3) 四维矢量的散度为 \\(\\frac{\\partial V}{\\partial x_{u}}\\)，它的变换式为\n\n$$\n\\begin{array}{l} \\frac {\\partial V _ {\\mu} ^ {\\prime}}{\\partial x _ {\\mu} ^ {\\prime}} = \\frac {\\partial (a _ {\\mu \\alpha} V _ {\\alpha})}{\\partial x _ {\\beta}} \\frac {\\partial x _ {\\beta}}{\\partial x _ {\\alpha} ^ {\\prime}} = a _ {\\mu \\alpha} \\frac {\\partial x _ {\\beta}}{\\partial x _ {\\mu} ^ {\\prime}} \\frac {\\partial (a _ {\\beta} x _ {\\mu} ^ {\\prime})}{\\partial x _ {\\alpha} ^ {\\prime}} \\\\ = a _ {\\mu \\alpha} a _ {\\mu} \\frac {\\partial V _ {\\alpha}}{\\partial x _ {\\beta}} \\frac {\\partial x _ {\\alpha} ^ {\\prime}}{\\partial x _ {\\mu} ^ {\\prime}} = a _ {\\mu \\alpha} V _ {\\beta} \\frac {\\partial V _ {\\alpha}}{\\partial x _ {\\beta}} \\delta_ {\\mu \\nu} = a _ {\\mu \\alpha} a _ {\\mu \\beta} \\frac {\\partial V _ {\\alpha}}{\\partial x _ {\\beta}} \\\\ = \\delta_ {\\beta \\beta} \\frac {\\partial V _ {\\alpha}}{\\partial x _ {\\beta}} = \\frac {\\partial V _ {\\alpha}}{\\partial x _ {\\alpha}} = \\frac {\\partial V _ {\\mu}}{\\partial x _ {\\mu}} \\end{array} \\tag{5.32.4}\n$$\n\n所以它是洛伦兹不变量.\n\n5. 33 试证明洛伦兹条件 \\(\\nabla \\cdot A + \\frac{1}{c^2} \\frac{\\partial \\varphi}{\\partial t}\\) 在任何惯性系都成立.\n\n【证】矢势 A 和标势 \\(\\varphi\\) 构成四维矢量 \\(\\left(A, \\frac{1}{c}\\varphi\\right)\\)，它的散度为",
+  "region_results": [
+    {
+      "bbox": [
+        116,
+        69,
+        154,
+        83
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 421,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        437,
+        68,
+        565,
+        85
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 266,
+      "chars": 6
+    },
+    {
+      "bbox": [
+        80,
+        109,
+        664,
+        145
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 780,
+      "chars": 96
+    },
+    {
+      "bbox": [
+        336,
+        150,
+        566,
+        188
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 905,
+      "chars": 175
+    },
+    {
+      "bbox": [
+        819,
+        158,
+        913,
+        175
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 296,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        80,
+        184,
+        137,
+        203
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 219,
+      "chars": 2
+    },
+    {
+      "bbox": [
+        296,
+        205,
+        723,
+        286
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 2203,
+      "chars": 418
+    },
+    {
+      "bbox": [
+        813,
+        258,
+        908,
+        277
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 265,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        126,
+        293,
+        902,
+        313
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 609,
+      "chars": 47
+    },
+    {
+      "bbox": [
+        306,
+        317,
+        694,
+        357
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1344,
+      "chars": 201
+    },
+    {
+      "bbox": [
+        820,
+        328,
+        913,
+        346
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 280,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        80,
+        362,
+        917,
+        428
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1890,
+      "chars": 302
+    },
+    {
+      "bbox": [
+        125,
+        431,
+        848,
+        451
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 905,
+      "chars": 90
+    },
+    {
+      "bbox": [
+        324,
+        454,
+        676,
+        476
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 984,
+      "chars": 165
+    },
+    {
+      "bbox": [
+        820,
+        455,
+        915,
+        473
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 313,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        81,
+        477,
+        245,
+        497
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 280,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        326,
+        504,
+        449,
+        523
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 515,
+      "chars": 61
+    },
+    {
+      "bbox": [
+        81,
+        518,
+        137,
+        538
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 203,
+      "chars": 2
+    },
+    {
+      "bbox": [
+        820,
+        503,
+        913,
+        520
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 311,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        324,
+        534,
+        673,
+        557
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 907,
+      "chars": 145
+    },
+    {
+      "bbox": [
+        130,
+        559,
+        491,
+        579
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 421,
+      "chars": 29
+    },
+    {
+      "bbox": [
+        305,
+        584,
+        694,
+        624
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1467,
+      "chars": 286
+    },
+    {
+      "bbox": [
+        821,
+        594,
+        915,
+        611
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        80,
+        627,
+        630,
+        647
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 359,
+      "chars": 24
+    },
+    {
+      "bbox": [
+        131,
+        654,
+        567,
+        687
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 515,
+      "chars": 57
+    },
+    {
+      "bbox": [
+        226,
+        691,
+        773,
+        824
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 4140,
+      "chars": 929
+    },
+    {
+      "bbox": [
+        821,
+        795,
+        916,
+        813
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        81,
+        829,
+        334,
+        848
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 280,
+      "chars": 11
+    },
+    {
+      "bbox": [
+        125,
+        857,
+        753,
+        896
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 780,
+      "chars": 96
+    },
+    {
+      "bbox": [
+        125,
+        903,
+        745,
+        930
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 719,
+      "chars": 75
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3057,
+    "completion_tokens": 1445,
+    "total_tokens": 4502
+  },
+  "layout_ms": 2967,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "3ba63c6d6832191223cba319be9a01599f27a7ccb96a208f82359e99ac24a969",
+  "schema": 1,
+  "cache_key": "de10e573cc7fc721ccce63bda6fe760a3b992e4c85d2d5deecdb31a5fac34344",
+  "pdf_page": 530,
+  "source": "D:\\Work\\Problem-Solving-Book\\林璇英电动力学题解做题本\\电动力学题解-第三版-林璇英.pdf",
+  "render_seconds": 0.047,
+  "ocr_seconds": 26.25
+}

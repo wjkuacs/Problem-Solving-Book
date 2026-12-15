@@ -1,0 +1,15 @@
+\begin{tikzpicture}[scale=0.95]
+  % Conducting spherical shell R1, R2 with dipole p at center in E_0
+  \draw[thick,wall] (0,0) circle (1.35);
+  \filldraw[fill=white,thick] (0,0) circle (0.95);
+  \fill (0,0) circle (1.2pt) node[below left] {$O$};
+  \draw[dashed] (-1.55,0) -- (1.55,0);
+  \draw[->] (0,0) -- (140:0.95) node[midway,above right=-2pt] {\small $R_1$};
+  \draw[->] (0,0) -- (175:1.35) node[pos=0.55,below=-1pt] {\small $R_2$};
+  \draw[vec] (0,0) -- (45:0.75) node[above] {$\vec{p}$};
+  \draw (0.35,0) arc (0:45:0.35) node[midway,right=-1pt] {\small $\alpha$};
+  % External field E_0
+  \draw[vec] (-1.8,1.25) -- (1.8,1.25) node[right] {$\vec{E}_0$};
+  \draw[vec] (-1.8,-1.25) -- (1.8,-1.25) node[right] {$\vec{E}_0$};
+  \node[below=6pt] at (0,-1.45) {\small 图 2.20};
+\end{tikzpicture}

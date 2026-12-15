@@ -1,0 +1,11 @@
+\begin{tikzpicture}[scale=0.95]
+  % Circularly polarized wave incident from vacuum on plasma with B along propagation
+  \draw[thick] (-1.8,0) -- (1.8,0);
+  \foreach \x/\y in {-1.4/0.3, -1.1/0.7, -0.7/0.4, -0.4/0.9, 0.2/0.5, 0.6/0.8, 1.1/0.3, 1.4/0.7, -0.9/1.0, 0.9/1.0, 0.0/0.25, -0.2/0.6} {
+    \fill (\x,\y) circle (0.8pt);
+  }
+  \draw[vec] (0,0.15) -- (0,0.95) node[above] {$\vec{B}$};
+  \draw[->] (-0.3,-0.9) -- (-0.3,0) node[midway,left,align=center] {\small 入\\[-2pt]\small 射\\[-2pt]\small 波};
+  \draw[->] (0.3,0) -- (0.3,-0.9) node[midway,right,align=center] {\small 反\\[-2pt]\small 射\\[-2pt]\small 波};
+  \node[below=6pt] at (0,-1.0) {\small 图 6.9};
+\end{tikzpicture}

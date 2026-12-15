@@ -1,0 +1,19 @@
+\begin{tikzpicture}[scale=0.95]
+  % Conducting spherical shell in uniform field E_0
+  \draw[thick] (0,0) circle (1.2);
+  \draw[dashed] (-1.5,0) -- (1.5,0);
+  \draw[dashed] (0,-1.45) -- (0,1.45);
+  \fill (0,0) circle (1.2pt) node[below left] {$O$};
+  \draw[->] (0,0) -- (50:1.2) node[midway,above left=-2pt] {$R$};
+  \draw (0.4,0) arc (0:50:0.4) node[midway,right=-1pt] {\small $\theta$};
+  % Induced charges
+  \foreach \ang in {-40,-20,0,20,40} {
+    \node at (\ang:1.03) {\tiny $+$};
+  }
+  \foreach \ang in {140,160,180,200,220} {
+    \node at (\ang:1.03) {\tiny $-$};
+  }
+  \node[above right] at (45:1.2) {\small $\sigma(\theta)$};
+  \draw[vec] (1.6,0) -- (2.3,0) node[above] {$\vec{E}_0$};
+  \node[below=6pt] at (0,-1.45) {\small 图 2.14};
+\end{tikzpicture}

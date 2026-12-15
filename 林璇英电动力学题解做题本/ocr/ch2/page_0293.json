@@ -1,0 +1,532 @@
+{
+  "mode": "region",
+  "regions": 39,
+  "markdown": "这是二阶欧拉方程，其解为\n\n$$\nR = C _ {m} r ^ {m} + D _ {m} r ^ {- m} \\tag{2.78.7}\n$$\n\n于是得(2.78.1)式的通解为\n\n$$\n\\varphi_ {\\mathrm{m}} = C _ {0} \\ln r + D _ {0} + \\sum_ {m = 1} ^ {\\infty} (C _ {m} r ^ {m} + D _ {m} r ^ {- m}) (A _ {m} \\cos m \\phi + B _ {m} \\sin m \\phi) \\tag{2.78.8}\n$$\n\n在柱内， \\(r\\to 0\\) 时， \\(\\varphi_{\\mathrm{m}}\\) 有限，故可写作\n\n$$\n\\varphi_ {\\mathrm{ml}} = D _ {0} + \\sum_ {m = 1} ^ {\\infty} r ^ {m} (A _ {m} \\cos m \\phi + B _ {m} \\sin m \\phi), \\quad r \\leqslant a \\tag{2.78.9}\n$$\n\n在柱外， \\(r\\to \\infty\\) 时， \\(\\varphi_{\\mathrm{m}}\\rightarrow 0\\) ，故\n\n$$\n\\varphi_ {m 2} = \\sum_ {m = 1} ^ {\\infty} r ^ {- m} (A _ {m} ^ {\\prime} \\cos m \\varphi + B _ {m} ^ {\\prime} \\sin m \\varphi), \\quad r \\geqslant a \\tag{2.78.10}\n$$\n\n\\(r=a\\) 时，\\(\\varphi_{m1}=\\varphi_{m2}\\)，故得\n\n$$\nA _ {m} ^ {\\prime} = a ^ {2 m} A _ {m}, \\quad B _ {m} ^ {\\prime} = a ^ {2 m} B _ {m} \\tag{2.78.11}\n$$\n\n\\(r=a\\) 时，\\(B\\) 的法向分量连续，\\(B_{1n}=B_{2n}\\)，故得\n\n$$\n- \\frac {\\partial \\varphi_ {\\mathrm{ml}}}{\\partial r} \\Big | _ {r = a} + M _ {0} \\cos \\phi = - \\frac {\\partial \\varphi_ {\\mathrm{m2}}}{\\partial r} \\Big | _ {r = a}\n$$\n\n将(2.78.9)和(2.78.10)式代入上式，然后比较 \\(\\cos m\\phi\\) 和 \\(\\sin m\\phi\\) 的系数，便得\n\n$$\nA _ {m} ^ {\\prime} = - a ^ {2 m} A _ {m}, \\quad B _ {m} ^ {\\prime} = - a ^ {2 m} B _ {m}, \\quad m \\neq 1 \\tag{2.78.12}\n$$\n\n$$\n- A _ {1} + M _ {0} = \\frac {1}{a ^ {2}} A _ {1} ^ {\\prime}, - B _ {1} = \\frac {1}{a ^ {2}} B _ {1} ^ {\\prime} \\tag{2.78.13}\n$$\n\n由(2.78.11)、(2.78.12)和(2.78.13)解得\n\n$$\nA _ {m} = 0, \\quad A _ {m} ^ {\\prime} = 0, \\quad B _ {m} = 0, \\quad B _ {m} ^ {\\prime} = 0, \\quad m \\neq 1 \\tag{2.78.14}\n$$\n\n$$\nA _ {1} = \\frac {1}{2} M _ {0}, A _ {1} ^ {\\prime} = \\frac {1}{2} a ^ {2} M _ {0}, B _ {1} = 0, B _ {1} ^ {\\prime} = 0 \\tag{2.78.15}\n$$\n\n于是得所求的磁标势为\n\n$$\n\\varphi_ {\\mathrm{ml}} = \\frac {1}{2} M _ {0} r \\cos \\phi , \\quad r \\leqslant a \\tag{2.78.16}\n$$\n\n$$\n\\varphi_ {\\mathrm{m2}} = \\frac {1}{2} \\frac {a ^ {2}}{r} M _ {0} \\cos \\phi , \\quad r \\geqslant a \\tag{2.78.17}\n$$\n\n最后得出所求的磁场强度为\n\n$$\n\\pmb {H} _ {1} = - \\nabla \\varphi_ {\\mathrm{ml}} = - \\frac {1}{2} M _ {0} \\nabla (r \\cos \\phi) = - \\frac {1}{2} \\pmb {M} _ {0}, \\qquad r <  a \\tag{2.78.18}\n$$\n\n$$\n\\begin{array}{l} \\boldsymbol {H} _ {2} = - \\nabla \\varphi_ {\\mathrm{m} 2} = - \\frac {1}{2} M _ {0} a ^ {2} \\nabla \\left(\\frac {\\cos \\phi}{r}\\right) \\\\ = \\frac {1}{2} M _ {0} \\left(\\frac {a}{r}\\right) ^ {2} (\\cos \\phi \\boldsymbol {e} _ {r} + \\sin \\phi \\boldsymbol {e} _ {\\phi}), \\quad r > a \\end{array} \\tag{2.78.19}\n$$",
+  "region_results": [
+    {
+      "bbox": [
+        377,
+        64,
+        607,
+        80
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 516,
+      "chars": 11
+    },
+    {
+      "bbox": [
+        837,
+        65,
+        875,
+        79
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 219,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        59,
+        103,
+        353,
+        122
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 327,
+      "chars": 12
+    },
+    {
+      "bbox": [
+        388,
+        127,
+        595,
+        146
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 469,
+      "chars": 43
+    },
+    {
+      "bbox": [
+        813,
+        127,
+        908,
+        145
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 280,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        74,
+        151,
+        366,
+        170
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 375,
+      "chars": 16
+    },
+    {
+      "bbox": [
+        161,
+        177,
+        820,
+        218
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1233,
+      "chars": 160
+    },
+    {
+      "bbox": [
+        815,
+        223,
+        909,
+        241
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 266,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        120,
+        247,
+        502,
+        266
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 561,
+      "chars": 51
+    },
+    {
+      "bbox": [
+        216,
+        275,
+        772,
+        312
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1032,
+      "chars": 136
+    },
+    {
+      "bbox": [
+        816,
+        283,
+        909,
+        300
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 311,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        75,
+        316,
+        370,
+        335
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 594,
+      "chars": 64
+    },
+    {
+      "bbox": [
+        238,
+        343,
+        750,
+        381
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1047,
+      "chars": 148
+    },
+    {
+      "bbox": [
+        805,
+        351,
+        909,
+        368
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        75,
+        385,
+        327,
+        403
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 514,
+      "chars": 42
+    },
+    {
+      "bbox": [
+        335,
+        406,
+        652,
+        426
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 782,
+      "chars": 88
+    },
+    {
+      "bbox": [
+        805,
+        406,
+        910,
+        424
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 295,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        75,
+        432,
+        521,
+        449
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 563,
+      "chars": 44
+    },
+    {
+      "bbox": [
+        309,
+        457,
+        681,
+        495
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1030,
+      "chars": 167
+    },
+    {
+      "bbox": [
+        76,
+        501,
+        862,
+        521
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 827,
+      "chars": 68
+    },
+    {
+      "bbox": [
+        280,
+        524,
+        710,
+        545
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 860,
+      "chars": 108
+    },
+    {
+      "bbox": [
+        806,
+        525,
+        911,
+        542
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 280,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        298,
+        551,
+        689,
+        585
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 936,
+      "chars": 114
+    },
+    {
+      "bbox": [
+        806,
+        557,
+        910,
+        574
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        78,
+        591,
+        512,
+        610
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 577,
+      "chars": 32
+    },
+    {
+      "bbox": [
+        235,
+        614,
+        755,
+        634
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 922,
+      "chars": 110
+    },
+    {
+      "bbox": [
+        807,
+        614,
+        912,
+        631
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        239,
+        640,
+        753,
+        672
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1047,
+      "chars": 122
+    },
+    {
+      "bbox": [
+        808,
+        646,
+        912,
+        662
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 313,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        78,
+        680,
+        323,
+        698
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 311,
+      "chars": 10
+    },
+    {
+      "bbox": [
+        343,
+        705,
+        652,
+        738
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 655,
+      "chars": 83
+    },
+    {
+      "bbox": [
+        808,
+        710,
+        912,
+        728
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 313,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        335,
+        746,
+        661,
+        779
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 827,
+      "chars": 100
+    },
+    {
+      "bbox": [
+        808,
+        752,
+        913,
+        769
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        79,
+        786,
+        372,
+        805
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 280,
+      "chars": 12
+    },
+    {
+      "bbox": [
+        209,
+        811,
+        787,
+        845
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1108,
+      "chars": 145
+    },
+    {
+      "bbox": [
+        808,
+        818,
+        913,
+        835
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 282,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        210,
+        854,
+        698,
+        928
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1905,
+      "chars": 305
+    },
+    {
+      "bbox": [
+        809,
+        901,
+        915,
+        919
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 9
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3935,
+    "completion_tokens": 1330,
+    "total_tokens": 5265
+  },
+  "layout_ms": 2889,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "3ba63c6d6832191223cba319be9a01599f27a7ccb96a208f82359e99ac24a969",
+  "schema": 1,
+  "cache_key": "de10e573cc7fc721ccce63bda6fe760a3b992e4c85d2d5deecdb31a5fac34344",
+  "pdf_page": 293,
+  "source": "D:\\Work\\Problem-Solving-Book\\林璇英电动力学题解做题本\\电动力学题解-第三版-林璇英.pdf",
+  "render_seconds": 0.063,
+  "ocr_seconds": 26.344
+}

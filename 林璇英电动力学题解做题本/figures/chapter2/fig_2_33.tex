@@ -1,0 +1,15 @@
+\begin{tikzpicture}[scale=0.95]
+  % Conducting cylinder radius a in uniform field E_0 along x
+  \draw[thick] (0,0) circle (1.05);
+  \foreach \ang in {15,35,...,345} {
+    \draw (\ang:1.05) -- ++(\ang+120:0.12);
+  }
+  \draw[axis] (-1.4,0) -- (2.2,0) node[right] {$x(\vec{E}_0)$};
+  \draw[axis] (0,-1.35) -- (0,1.75) node[left] {$y$};
+  \node[below left] at (0,0) {$O$};
+  \draw[->] (0,0) -- (150:1.05) node[midway,above] {$a$};
+  \draw[->] (0,0) -- (35:2.0) node[midway,above] {$r$} node[above right] {$P$};
+  \draw (0.4,0) arc (0:35:0.4) node[midway,right=-1pt] {\small $\phi$};
+  \node at (0,-0.55) {$\varphi_c=0$};
+  \node[below=6pt] at (0,-1.4) {\small 图 2.33};
+\end{tikzpicture}

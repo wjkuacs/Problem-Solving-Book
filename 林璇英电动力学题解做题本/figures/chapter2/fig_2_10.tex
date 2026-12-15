@@ -1,0 +1,20 @@
+\begin{tikzpicture}[scale=0.95]
+  \draw[axis] (-1.6,0) -- (2.2,0) node[right] {$x$};
+  \draw[axis] (0,-0.2) -- (0,2.5) node[left] {$y$};
+  \node[below left] at (0,0) {$O$};
+  % Plates at y=0 and y=a
+  \draw[thick] (-1.5,0) -- (1.8,0);
+  \draw[thick] (-1.5,1.6) -- (1.8,1.6);
+  % Hatching
+  \foreach \x in {-1.4,-1.2,...,1.6} {
+    \draw (\x,0) -- (\x-0.12,-0.15);
+    \draw (\x,1.6) -- (\x+0.12,1.75);
+  }
+  \node[below] at (0.9,-0.15) {$\varphi=0$};
+  \node[above] at (0.9,1.75) {$\varphi=0$};
+  % Line charge lambda at (0, b)
+  \fill (0,0.85) circle (1.8pt) node[right=2pt] {$\lambda$};
+  \draw[<->] (-0.35,0) -- (-0.35,0.85) node[midway,fill=white,inner sep=1pt] {$b$};
+  \draw[<->] (-1.1,0) -- (-1.1,1.6) node[midway,fill=white,inner sep=1pt] {$a$};
+  \node[below=6pt] at (0,-0.45) {\small 图 2.10};
+\end{tikzpicture}

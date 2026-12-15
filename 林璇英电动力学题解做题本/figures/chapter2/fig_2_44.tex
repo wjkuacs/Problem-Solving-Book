@@ -1,0 +1,18 @@
+\begin{tikzpicture}[scale=0.95]
+  % Wedge between two conducting planes AO and BO at angle alpha
+  \draw[thick] (0,0) -- (2.8,0) node[right] {$B$};
+  \draw[thick] (0,0) -- (38:2.8) node[above right] {$A$};
+  \foreach \x in {0.2,0.4,...,2.6} {
+    \draw (\x,0) -- (\x-0.12,-0.15);
+  }
+  \foreach \r in {0.25,0.45,...,2.65} {
+    \draw (38:\r) -- ++(68:0.15);
+  }
+  \node[below left] at (0,0) {$O$};
+  \draw[->] (0,0) -- (16:2.0) node[midway,above] {$r$} node[right] {$P(r,\phi)$};
+  \draw (0.75,0) arc (0:38:0.75) node[midway,right=-1pt] {\small $\alpha$};
+  \draw (1.15,0) arc (0:16:1.15) node[midway,right] {\small $\phi$};
+  \node[above left] at (38:1.5) {$\varphi_c$};
+  \node[below=4pt] at (1.4,-0.15) {$\varphi_c$};
+  \node[below=14pt] at (1.4,-0.25) {\small 图 2.44};
+\end{tikzpicture}

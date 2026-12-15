@@ -1,0 +1,17 @@
+\begin{tikzpicture}[scale=0.95]
+  % Conducting spherical shell R1, R2 with q1 inside at distance a, q2 outside at distance b
+  \draw[thick,wall] (0,0) circle (1.35);
+  \filldraw[fill=white,thick] (0,0) circle (0.95);
+  \fill (0,0) circle (1.2pt) node[above left=-1pt] {$O$};
+  \draw[->] (0,0) -- (165:0.95) node[midway,below=-1pt] {\small $R_1$};
+  \draw[->] (0,0) -- (125:1.35) node[pos=0.6,above right=-2pt] {\small $R_2$};
+  % q1 inside at distance a downward
+  \draw[->] (0,0) -- (0,-0.65);
+  \fill (0,-0.65) circle (1.6pt) node[below] {$q_1$};
+  \node[left] at (0,-0.32) {\small $a$};
+  % q2 outside at distance b to the right
+  \draw (0,0) -- (2.25,0);
+  \fill (2.25,0) circle (1.6pt) node[below] {$q_2$};
+  \node[above] at (1.75,0) {\small $b$};
+  \node[below=6pt] at (0.3,-1.4) {\small 图 2.57(1)};
+\end{tikzpicture}

@@ -1,0 +1,18 @@
+\begin{tikzpicture}[scale=0.95]
+  % Line charge lambda(z) on z-axis from -l to l, point P(r,theta)
+  \draw[axis] (0,-1.2) -- (0,2.2) node[left] {$z$};
+  \draw[ultra thick] (0,-0.8) -- (0,0.8);
+  \fill (0,0) circle (1.2pt) node[below right] {$O$};
+  \draw (-0.4,0.8) -- (0,0.8);
+  \draw (-0.4,0) -- (0,0);
+  \draw (-0.4,-0.8) -- (0,-0.8);
+  \draw[<->] (-0.28,0) -- (-0.28,0.8) node[midway,fill=white,inner sep=1pt] {$l$};
+  \draw[<->] (-0.28,-0.8) -- (-0.28,0) node[midway,fill=white,inner sep=1pt] {$l$};
+  % Point P(r,theta) and element z'
+  \coordinate (P) at (2.2,1.6);
+  \fill (P) circle (1.4pt) node[above] {$P(r,\theta)$};
+  \draw[->] (0,0) -- (P) node[midway,below right] {$r$};
+  \draw (0,0.5) node[left=-1pt] {\small $z'$} -- (P);
+  \draw (0,0.35) arc (90:36:0.35) node[midway,above right=-2pt] {\small $\theta$};
+  \node[below=6pt] at (0.5,-1.25) {\small 图 2.63};
+\end{tikzpicture}

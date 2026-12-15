@@ -1,0 +1,389 @@
+{
+  "mode": "region",
+  "regions": 28,
+  "markdown": "将(2.10.26)和(2.10.27)两式代入(2.10.18)式得\n\n$$\n\\sum_ {n = 1} ^ {\\infty} \\frac {2 n \\pi}{a} C _ {n} \\mathrm{e} ^ {- \\frac {n \\pi}{a} | x |} \\sin \\left(\\frac {n \\pi}{a} y\\right) \\delta (x) = \\frac {\\lambda}{\\varepsilon_ {0}} \\delta (x) \\delta (y - b) \\tag{2, 10, 28}\n$$\n\n因\n\n$$\n\\int_ {- \\infty} ^ {\\infty} e ^ {- \\frac {\\pi x}{a} | x |} \\delta (x) d x = 1 \\tag{2.10.29}\n$$\n\n故将(2.10.28)式两边对 \\(x\\) 积分即得\n\n$$\n\\sum_ {n = 1} ^ {\\infty} \\frac {2 n \\pi}{a} C _ {n} \\sin \\left(\\frac {n \\pi}{a} y\\right) = \\frac {\\lambda}{\\varepsilon_ {0}} \\delta (y - b) \\tag{2.10.30}\n$$\n\n两边乘以 \\(\\sin\\left(\\frac{m\\pi}{a}y\\right)\\) 后对 \\(y\\) 积分，即\n\n$$\n\\begin{array}{r l} \\sum_ {n = 1} ^ {\\infty} \\frac {2 n \\pi}{a} C _ {\\pi} \\int_ {0} ^ {a} \\sin \\left(\\frac {m \\pi}{a} y\\right) \\sin \\left(\\frac {n \\pi}{a} y\\right) \\mathrm{d} y & = \\frac {\\lambda}{\\varepsilon_ {0}} \\int_ {0} ^ {a} \\sin \\left(\\frac {m \\pi}{a} y\\right) \\delta (y - b) \\mathrm{d} y \\\\ & = \\frac {\\lambda}{\\varepsilon_ {0}} \\sin \\left(\\frac {m \\pi}{a} b\\right) \\end{array} \\tag{2.10.31}\n$$\n\n式中\n\n$$\n\\begin{array}{l} \\int_ {0} ^ {a} \\sin \\left(\\frac {m \\pi}{a} y\\right) \\sin \\left(\\frac {n \\pi}{a} y\\right) \\mathrm{d} y = \\left[ \\frac {\\sin \\frac {(m - n) \\pi}{a} y}{\\frac {2 (m - n) \\pi}{a}} - \\frac {\\sin \\frac {(m + n) \\pi}{a} y}{\\frac {2 (m + n) \\pi}{a}} \\right] _ {y = 0} ^ {y = a} \\\\ = \\frac {a}{2} \\delta_ {m n} \\end{array} \\tag{2.10.32}\n$$\n\n于是得\n\n$$\nC _ {n} = \\frac {\\lambda}{\\pi \\varepsilon_ {0}} \\frac {1}{n} \\sin \\left(\\frac {n \\pi}{a} b\\right) \\tag{2.10.33}\n$$\n\n代入(2.10.20)式即得所求的电势为\n\n$$\n\\varphi = \\frac {\\lambda}{\\pi \\varepsilon_ {0}} \\sum_ {n = 1} ^ {\\infty} \\frac {1}{n} \\sin \\left(\\frac {n \\pi}{a} b\\right) \\mathrm{e} ^ {- \\frac {n \\pi}{a} | x |} \\sin \\left(\\frac {n \\pi}{a} y\\right)\n$$\n\n2. 11 一长方形盒，里面空间长为 \\(a\\)，宽为 \\(b\\)，厚为 \\(c\\)。上盖电势为 \\(\\varphi_{0}\\)，其他各面电势都是零，如图 2.11 所示。试求盒内电势 \\(\\varphi\\)。\n\n【解】由几何形状可知，本题用笛卡儿坐标系求解最方便。取笛卡儿坐标系如图2.11，盒内电势 \\(\\varphi\\) 满足拉普拉斯方程\n\n$$\n\\nabla^ {2} \\varphi = \\frac {\\partial^ {2} \\varphi}{\\partial x ^ {2}} + \\frac {\\partial^ {2} \\varphi}{\\partial y ^ {2}} + \\frac {\\partial^ {2} \\varphi}{\\partial z ^ {2}} = 0 \\tag{2.11.1}\n$$\n\n图2.11",
+  "region_results": [
+    {
+      "bbox": [
+        367,
+        65,
+        596,
+        81
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 546,
+      "chars": 11
+    },
+    {
+      "bbox": [
+        826,
+        67,
+        863,
+        80
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 250,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        63,
+        105,
+        581,
+        124
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 610,
+      "chars": 35
+    },
+    {
+      "bbox": [
+        224,
+        129,
+        737,
+        167
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1406,
+      "chars": 205
+    },
+    {
+      "bbox": [
+        790,
+        137,
+        896,
+        155
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 327,
+      "chars": 11
+    },
+    {
+      "bbox": [
+        66,
+        172,
+        97,
+        189
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 218,
+      "chars": 1
+    },
+    {
+      "bbox": [
+        367,
+        195,
+        596,
+        228
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 703,
+      "chars": 81
+    },
+    {
+      "bbox": [
+        791,
+        202,
+        896,
+        220
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 327,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        65,
+        235,
+        443,
+        254
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 484,
+      "chars": 26
+    },
+    {
+      "bbox": [
+        309,
+        259,
+        656,
+        296
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1046,
+      "chars": 143
+    },
+    {
+      "bbox": [
+        792,
+        267,
+        896,
+        284
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 312,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        66,
+        307,
+        434,
+        331
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 578,
+      "chars": 55
+    },
+    {
+      "bbox": [
+        160,
+        341,
+        810,
+        423
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 2421,
+      "chars": 388
+    },
+    {
+      "bbox": [
+        793,
+        395,
+        898,
+        413
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 312,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        66,
+        429,
+        122,
+        448
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 235,
+      "chars": 2
+    },
+    {
+      "bbox": [
+        149,
+        453,
+        819,
+        564
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 2202,
+      "chars": 334
+    },
+    {
+      "bbox": [
+        795,
+        537,
+        900,
+        554
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 312,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        69,
+        572,
+        147,
+        590
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 235,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        374,
+        597,
+        597,
+        631
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 781,
+      "chars": 101
+    },
+    {
+      "bbox": [
+        795,
+        604,
+        901,
+        621
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 312,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        68,
+        637,
+        444,
+        656
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 421,
+      "chars": 20
+    },
+    {
+      "bbox": [
+        281,
+        661,
+        688,
+        697
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1375,
+      "chars": 203
+    },
+    {
+      "bbox": [
+        69,
+        703,
+        498,
+        794
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1062,
+      "chars": 105
+    },
+    {
+      "bbox": [
+        796,
+        670,
+        902,
+        686
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 328,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        70,
+        797,
+        501,
+        865
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 750,
+      "chars": 65
+    },
+    {
+      "bbox": [
+        131,
+        868,
+        441,
+        909
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1140,
+      "chars": 177
+    },
+    {
+      "bbox": [
+        404,
+        914,
+        498,
+        932
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 312,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        665,
+        899,
+        737,
+        916
+      ],
+      "label": "figure_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 265,
+      "chars": 5
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2754,
+    "completion_tokens": 1115,
+    "total_tokens": 3869
+  },
+  "layout_ms": 2921,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "3ba63c6d6832191223cba319be9a01599f27a7ccb96a208f82359e99ac24a969",
+  "schema": 1,
+  "cache_key": "de10e573cc7fc721ccce63bda6fe760a3b992e4c85d2d5deecdb31a5fac34344",
+  "pdf_page": 141,
+  "source": "D:\\Work\\Problem-Solving-Book\\林璇英电动力学题解做题本\\电动力学题解-第三版-林璇英.pdf",
+  "render_seconds": 0.047,
+  "ocr_seconds": 22.313
+}

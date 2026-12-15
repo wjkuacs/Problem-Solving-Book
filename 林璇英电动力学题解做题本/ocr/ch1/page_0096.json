@@ -1,0 +1,337 @@
+{
+  "mode": "region",
+  "regions": 24,
+  "markdown": "总电势为\n\n$$\n\\varphi = \\varphi_ {e} + \\frac {e}{4 \\pi \\varepsilon_ {0} r} = \\frac {e}{4 \\pi \\varepsilon_ {0}} \\left(\\frac {1}{a} + \\frac {1}{r}\\right) \\mathrm{e} ^ {- \\frac {2 r}{a}} \\tag{1.56.4}\n$$\n\n总电场强度为\n\n$$\n\\boldsymbol {E} = \\boldsymbol {E} _ {e} + \\frac {e \\boldsymbol {r}}{4 \\pi \\varepsilon_ {0} r ^ {3}} = \\frac {e}{4 \\pi \\varepsilon_ {0}} \\left(2 \\frac {r ^ {2}}{a ^ {2}} + 2 \\frac {r}{a} + 1\\right) \\mathrm{e} ^ {- \\frac {2 r}{a}} \\frac {\\boldsymbol {r}}{r ^ {3}} \\tag{1.56.5}\n$$\n\n【别解】电荷量分布在无空间里产生电势的公式为\n\n$$\n\\varphi = \\frac {1}{4 \\pi \\varepsilon_ {0}} \\int_ {V} \\frac {\\rho (r ^ {\\prime}) \\mathrm{d} V ^ {\\prime}}{| r - r ^ {\\prime} |} \\tag{1.56.6}\n$$\n\n式中\n\n$$\n\\left| \\dot {\\boldsymbol {r}} - \\boldsymbol {r} ^ {\\prime} \\right| = \\sqrt {r ^ {2} + r ^ {\\prime 2} - 2 \\boldsymbol {r} \\cdot \\boldsymbol {r} ^ {\\prime}} > 0 \\tag{1.56.7}\n$$\n\n是点源 \\(r'\\) 到场点 \\(r\\) 的距离. 故电子电荷产生的电势为(参看图 1.56)\n\n图1.56\n\n$$\n\\begin{array}{l} \\varphi_ {e} = \\frac {1}{4 \\pi \\varepsilon_ {0}} \\int_ {V} \\frac {\\rho \\left(\\boldsymbol {r} ^ {\\prime}\\right) \\mathrm {d} V ^ {\\prime}}{\\left| \\boldsymbol {r} - \\boldsymbol {r} ^ {\\prime} \\right|} \\\\ = - \\frac {e}{4 \\pi^ {2} \\varepsilon_ {0} a ^ {3}} \\int_ {\\pi} \\frac {\\mathrm {e} ^ {- \\frac {2 r ^ {\\prime}}{a}} \\mathrm {d} V ^ {\\prime}}{\\sqrt {r ^ {2} + r ^ {\\prime 2} - 2 r} \\mathrm {d} r ^ {\\prime}} \\\\ = - \\frac {e}{4 \\pi^ {2} \\varepsilon_ {0} a ^ {3}} \\int_ {0} ^ {\\infty} \\int_ {0} ^ {\\pi} \\left[ \\frac {r}{\\sqrt {r ^ {2} + r ^ {\\prime 2} - 2 r r ^ {\\prime}}} \\frac {\\sin \\theta \\mathrm {d} r ^ {\\prime}}{\\cos \\theta} \\mathrm {d} \\theta \\right] \\\\ = - \\frac {e}{2 \\pi \\varepsilon_ {0}} \\frac {e}{a} \\int_ {0} ^ {\\infty} \\mathrm {e} ^ {\\frac {2 r ^ {\\prime}}{a}} r ^ {\\prime} \\left[ \\sqrt {r ^ {2} + r ^ {\\prime 2} - 2 r r ^ {\\prime}} \\cos \\theta \\right] ^ {\\pi} \\mathrm {d} r ^ {\\prime} \\\\ \\end{array}\n$$\n\n由于(1.56.7)式，在 \\(r^{\\prime}<r\\) 时， \\(\\sqrt{r^{2}+r^{\\prime2}-2rr^{\\prime}}=r-r^{\\prime}\\)；而在 \\(r^{\\prime}>r\\) 时，则应取 \\(\\sqrt{r^{2}+r^{\\prime2}-2rr^{\\prime}}=r^{\\prime}-r\\)。故上面的积分便为\n\n$$\n\\begin{array}{l} \\varphi_ {e} = - \\frac {e}{2 \\pi \\varepsilon_ {0} a ^ {3} r} \\int_ {0} ^ {r} \\mathrm{e} ^ {- \\frac {2 r}{a}} r ^ {\\prime} [ r + r ^ {\\prime} - (r - r ^ {\\prime}) a ] \\mathrm{d} r ^ {\\prime} - \\frac {e}{2 \\pi \\varepsilon_ {0} a ^ {3} r} \\int_ {r} ^ {\\infty} \\mathrm{e} ^ {- \\frac {2 r}{a}} [ r + r ^ {\\prime} - (r ^ {\\prime} - r) ] \\mathrm{d} r ^ {\\prime} \\\\ = - \\frac {e}{\\pi \\varepsilon_ {0} a ^ {3} r} \\int_ {0} ^ {r} \\mathrm{e} ^ {- \\frac {2 r}{a}} r ^ {\\prime} \\mathrm{d} r ^ {\\prime} - \\frac {e}{\\pi \\varepsilon_ {0} a ^ {3}} \\int_ {r} ^ {\\infty} \\mathrm{e} ^ {- \\frac {2 r}{a}} r ^ {\\prime} \\mathrm{d} r ^ {\\prime} \\\\ = \\frac {e}{4 \\pi \\varepsilon_ {0}} \\left[ \\left(\\frac {1}{a} + \\frac {1}{r}\\right) \\mathrm{e} ^ {- \\frac {2 r}{a}} - \\frac {1}{r} \\right] \\end{array} \\tag {1.56.8}\n$$\n\n电子电荷产生的电场强度为\n\n$$\n\\begin{array}{r l} E _ {e} & = - \\nabla \\varphi_ {e} = - \\frac {e}{4 \\pi \\varepsilon_ {0}} \\nabla \\left[ \\left(\\frac {1}{a} + \\frac {1}{r}\\right) \\mathrm{e} ^ {- \\frac {2 r}{a}} - \\frac {1}{r} \\right] \\\\ & = \\frac {e}{4 \\pi \\varepsilon_ {0}} \\left[ \\left(2 \\frac {r ^ {2}}{a ^ {2}} + 2 \\frac {r}{a} + 1\\right) \\mathrm{e} ^ {- \\frac {2 r}{a}} - 1 \\right] \\frac {r}{r ^ {3}} \\end{array} \\tag{1.56.9}\n$$\n\n根据叠加原理即可得出 \\(\\varphi\\) 和 \\(E\\).\n\n1. 57 设基态氢原子中电子电荷量的密度分布为",
+  "region_results": [
+    {
+      "bbox": [
+        130,
+        71,
+        160,
+        84
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 609,
+      "chars": 2
+    },
+    {
+      "bbox": [
+        450,
+        70,
+        577,
+        86
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 327,
+      "chars": 6
+    },
+    {
+      "bbox": [
+        143,
+        109,
+        245,
+        127
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 344,
+      "chars": 4
+    },
+    {
+      "bbox": [
+        319,
+        135,
+        702,
+        169
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1358,
+      "chars": 173
+    },
+    {
+      "bbox": [
+        831,
+        142,
+        925,
+        160
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 359,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        96,
+        175,
+        245,
+        193
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 344,
+      "chars": 6
+    },
+    {
+      "bbox": [
+        260,
+        201,
+        764,
+        235
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1984,
+      "chars": 265
+    },
+    {
+      "bbox": [
+        832,
+        208,
+        925,
+        225
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 405,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        140,
+        241,
+        695,
+        260
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 484,
+      "chars": 22
+    },
+    {
+      "bbox": [
+        398,
+        265,
+        625,
+        304
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1045,
+      "chars": 131
+    },
+    {
+      "bbox": [
+        833,
+        276,
+        925,
+        293
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 375,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        94,
+        310,
+        151,
+        328
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 282,
+      "chars": 2
+    },
+    {
+      "bbox": [
+        330,
+        336,
+        702,
+        357
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1217,
+      "chars": 162
+    },
+    {
+      "bbox": [
+        833,
+        339,
+        926,
+        356
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 407,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        95,
+        364,
+        780,
+        383
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 734,
+      "chars": 47
+    },
+    {
+      "bbox": [
+        166,
+        546,
+        238,
+        562
+      ],
+      "label": "figure_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 343,
+      "chars": 5
+    },
+    {
+      "bbox": [
+        361,
+        392,
+        887,
+        573
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 5687,
+      "chars": 931
+    },
+    {
+      "bbox": [
+        100,
+        586,
+        931,
+        634
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1657,
+      "chars": 178
+    },
+    {
+      "bbox": [
+        98,
+        643,
+        930,
+        765
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 5375,
+      "chars": 809
+    },
+    {
+      "bbox": [
+        146,
+        776,
+        439,
+        795
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 375,
+      "chars": 12
+    },
+    {
+      "bbox": [
+        282,
+        804,
+        756,
+        885
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 2750,
+      "chars": 388
+    },
+    {
+      "bbox": [
+        836,
+        857,
+        929,
+        875
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 405,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        100,
+        895,
+        420,
+        913
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 531,
+      "chars": 31
+    },
+    {
+      "bbox": [
+        146,
+        918,
+        651,
+        937
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 500,
+      "chars": 24
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2515,
+    "completion_tokens": 1609,
+    "total_tokens": 4124
+  },
+  "layout_ms": 3796,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "3ba63c6d6832191223cba319be9a01599f27a7ccb96a208f82359e99ac24a969",
+  "schema": 1,
+  "cache_key": "de10e573cc7fc721ccce63bda6fe760a3b992e4c85d2d5deecdb31a5fac34344",
+  "pdf_page": 96,
+  "source": "D:\\Work\\Problem-Solving-Book\\林璇英电动力学题解做题本\\电动力学题解-第三版-林璇英.pdf",
+  "render_seconds": 0.063,
+  "ocr_seconds": 31.828
+}

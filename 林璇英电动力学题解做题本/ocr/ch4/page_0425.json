@@ -1,0 +1,272 @@
+{
+  "mode": "region",
+  "regions": 19,
+  "markdown": "辐射的平均能流密度和总功率的计算同(4.10.9)式和(4.10.10)式.\n\n【讨论】由电四极矩算出 \\(A\\) 的(4.10.6)式比由两个电偶极子叠加算出 \\(A\\) 的(4.10.17)式，多出一项\n\n$$\n\\Delta A (r, t) = - \\frac {\\mu_ {0} \\omega^ {2} q _ {0} a ^ {2}}{1 2 \\pi c} \\frac {e ^ {i (k r - \\omega t)}}{r} e _ {r} \\tag{4.10.21}\n$$\n\n由于 \\(B=\\nabla \\times A=i k e_{r} \\times A\\)，故这一项对辐射场的 \\(B\\) 无贡献。由 \\(E=c B \\times e_{r}\\) 知它对 \\(E\\) 也无贡献，因而对 \\(\\bar{S}\\) 和 \\(P\\) 都没有贡献。\n\n根据规范不变性，对于同一个电磁场，E 和 B 都是唯一的，而 A 和  \\( \\varphi \\)  却可以有多组值.\n\n【别解】用振动电四极场的公式直接计算。如果电动电四极场的公式，可直接用公式算出电四极下：将直接代式的电四极Q直接代入公式求得\n\n$$\n\\begin{array}{l} A (\\boldsymbol {r}, t) = \\frac {\\mu_ {0}}{2 4 \\pi c r} \\boldsymbol {e} _ {r} \\cdot \\frac {\\mathrm{d} ^ {2} Q (t ^ {\\prime})}{\\mathrm{d} t ^ {\\prime 2}} \\\\ = \\frac {\\mu_ {0}}{2 4 \\pi c r} \\boldsymbol {e} _ {r} \\cdot \\frac {\\mathrm{d} ^ {2}}{\\mathrm{d} t ^ {\\prime 2}} \\left[ - 4 q _ {0} \\mathrm{e} ^ {- \\mathrm{i} \\omega t ^ {\\prime}} a ^ {2} \\left(- \\frac {1}{2} \\boldsymbol {e} _ {x} \\boldsymbol {e} _ {x} - \\frac {1}{2} \\boldsymbol {e} _ {y} \\boldsymbol {e} _ {y} + \\boldsymbol {e} _ {z} \\boldsymbol {e} _ {z}\\right) \\right] \\\\ = \\frac {\\mu_ {0} \\omega^ {2} q _ {0} \\mathrm{e} ^ {- \\mathrm{i} \\omega t ^ {\\prime}} a ^ {2}}{6 \\pi c r} \\boldsymbol {e} _ {r} \\cdot \\left(- \\frac {1}{2} \\boldsymbol {e} _ {x} \\boldsymbol {e} _ {x} - \\frac {1}{2} \\boldsymbol {e} _ {y} \\boldsymbol {e} _ {y} + \\boldsymbol {e} _ {z} \\boldsymbol {e} _ {z}\\right) \\\\ = \\frac {\\mu_ {0} \\omega^ {2} q _ {0} a ^ {2}}{1 2 \\pi c} \\frac {\\mathrm{e} ^ {\\mathrm{i} (\\theta - \\omega t)}}{r} \\left[ (3 \\cos^ {2} \\theta - 1) \\boldsymbol {e} _ {r} - \\left(\\frac {3}{2} \\sin 2 \\theta\\right) \\boldsymbol {e} _ {\\theta} \\right] \\end{array} \\tag{4.10.22}\n$$\n\n其中利用了(4.10.5)式.\n\n将 \\(Q\\) 直接代入磁感强度的公式得\n\n$$\n\\begin{array}{l} \\boldsymbol {B} (\\boldsymbol {r}, t) = \\frac {\\mu_ {0}}{2 4 \\pi c ^ {2} r} \\left[ \\boldsymbol {e} _ {r} \\cdot \\frac {\\mathrm{d} ^ {3} \\boldsymbol {Q} (t ^ {\\prime})}{\\mathrm{d} t ^ {\\prime 3}} \\right] \\times \\boldsymbol {e} _ {r} \\\\ = \\frac {\\mu_ {0} (- \\mathrm{i} \\omega) ^ {3}}{2 4 \\pi c ^ {2} r} (- 4 q _ {0} \\mathrm{e} ^ {- \\mathrm{i} \\omega t ^ {\\prime}} a ^ {2}) \\left[ \\boldsymbol {e} _ {r} \\cdot \\left(- \\frac {1}{2} \\boldsymbol {e} _ {x} \\boldsymbol {e} _ {x} - \\frac {1}{2} \\boldsymbol {e} _ {y} \\boldsymbol {e} _ {y} + \\boldsymbol {e} _ {z} \\boldsymbol {e} _ {z}\\right) \\right] \\times \\boldsymbol {e} _ {r} \\\\ = - \\frac {\\mathrm{i} \\mu_ {0} \\omega^ {3} q _ {0} a ^ {2}}{8 \\pi c ^ {2}} \\frac {\\mathrm{e} ^ {\\mathrm{i} (b r - \\omega t)}}{r} \\sin 2 \\theta \\boldsymbol {e} _ {\\phi} \\end{array} \\tag{4.10.23}\n$$\n\n$$\n\\boldsymbol {E} (\\boldsymbol {r}, t) = c \\boldsymbol {B} \\times \\boldsymbol {e} _ {r} := - \\frac {\\mathrm{i} \\mu_ {0} \\omega^ {3} q a ^ {2}}{8 \\pi c} \\frac {\\mathrm{e} ^ {- (\\mathrm{i} \\pi r - \\omega t)}}{r} \\sin 2 \\theta e _ {\\theta} \\tag{4,10,24}\n$$\n\n辐射的平均能流密度和总功率的计算同(4.10.9)式和(4.10.10)式.\n\n4. 11 在 \\(x-y\\) 平面内对 \\(q_{1}, q_{2}\\) 分布着正电荷，形成一个乐电四极子负电荷。如图所示，由正负电荷之间的线线上有频率为 \\(\\omega\\) 的交流电流，使得每个电荷量都相同如下变化：\\(q_{1} = q_{2} e^{-i\\omega t}\\)，\\(q_{1} = q_{2} e^{-i\\omega t}\\)。设 \\(\\omega a\\) 和 \\(\\omega b\\) 比 \\(c\\)（真空）差很多，试算电四极子发出的辐射场的矢势 \\(A\\)、磁感强度 \\(B\\) 和电场强度 \\(E\\) 以及平均能密度 \\(\\overline{S}\\) 和辐射的总功率 \\(P\\)。",
+  "region_results": [
+    {
+      "bbox": [
+        374,
+        62,
+        584,
+        79
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 405,
+      "chars": 10
+    },
+    {
+      "bbox": [
+        825,
+        64,
+        862,
+        78
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 234,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        104,
+        101,
+        798,
+        121
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 546,
+      "chars": 38
+    },
+    {
+      "bbox": [
+        61,
+        125,
+        898,
+        167
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 828,
+      "chars": 63
+    },
+    {
+      "bbox": [
+        312,
+        171,
+        644,
+        210
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1032,
+      "chars": 123
+    },
+    {
+      "bbox": [
+        788,
+        182,
+        895,
+        200
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 280,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        59,
+        217,
+        900,
+        260
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1077,
+      "chars": 134
+    },
+    {
+      "bbox": [
+        62,
+        264,
+        897,
+        305
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 672,
+      "chars": 59
+    },
+    {
+      "bbox": [
+        60,
+        311,
+        900,
+        377
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 750,
+      "chars": 62
+    },
+    {
+      "bbox": [
+        137,
+        383,
+        817,
+        553
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 6421,
+      "chars": 1122
+    },
+    {
+      "bbox": [
+        790,
+        527,
+        896,
+        545
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 280,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        61,
+        561,
+        312,
+        579
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 344,
+      "chars": 15
+    },
+    {
+      "bbox": [
+        107,
+        585,
+        453,
+        603
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 344,
+      "chars": 20
+    },
+    {
+      "bbox": [
+        108,
+        609,
+        853,
+        736
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 4703,
+      "chars": 821
+    },
+    {
+      "bbox": [
+        791,
+        711,
+        896,
+        728
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 311,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        108,
+        746,
+        588,
+        784
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1469,
+      "chars": 238
+    },
+    {
+      "bbox": [
+        791,
+        757,
+        896,
+        773
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 296,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        109,
+        791,
+        802,
+        809
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 547,
+      "chars": 38
+    },
+    {
+      "bbox": [
+        61,
+        816,
+        901,
+        929
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 2436,
+      "chars": 306
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2027,
+    "completion_tokens": 1594,
+    "total_tokens": 3621
+  },
+  "layout_ms": 2969,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "3ba63c6d6832191223cba319be9a01599f27a7ccb96a208f82359e99ac24a969",
+  "schema": 1,
+  "cache_key": "de10e573cc7fc721ccce63bda6fe760a3b992e4c85d2d5deecdb31a5fac34344",
+  "pdf_page": 425,
+  "source": "D:\\Work\\Problem-Solving-Book\\林璇英电动力学题解做题本\\电动力学题解-第三版-林璇英.pdf",
+  "render_seconds": 0.078,
+  "ocr_seconds": 26.047
+}

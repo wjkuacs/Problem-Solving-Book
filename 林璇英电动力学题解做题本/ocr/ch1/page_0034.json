@@ -1,0 +1,389 @@
+{
+  "mode": "region",
+  "regions": 28,
+  "markdown": "$$\n\\begin{array}{l} = (\\nabla \\cdot m) \\nabla \\frac {1}{r} + (m \\cdot \\nabla) \\nabla \\frac {1}{r} - \\left[ \\nabla \\cdot \\left(\\nabla \\frac {1}{r}\\right) \\right] m - \\left[ \\left(\\nabla \\frac {1}{r}\\right) \\cdot \\nabla \\right] m \\\\ = (m \\cdot \\nabla) \\nabla \\frac {1}{r} - \\left[ \\nabla^ {2} \\frac {1}{r} \\right] m \\end{array} \\tag {1.} \\tag{1.14.2}\n$$\n\n其中\n\n$$\n\\begin{array}{l} \\nabla^ {2} \\frac {1}{r} = \\sum_ {i = 1} ^ {3} \\frac {\\partial}{\\partial x _ {i} ^ {2}} \\frac {1}{r} = \\sum_ {i = 1} ^ {3} \\frac {\\partial}{\\partial x _ {i}} \\left(- \\frac {1}{r ^ {2}} \\frac {\\partial r}{\\partial x _ {i}}\\right) = - \\sum_ {i = 1} ^ {3} \\frac {\\partial}{\\partial x _ {i}} \\left(\\frac {x _ {i}}{r ^ {3}}\\right) \\\\ = - \\sum_ {i = 1} ^ {3} \\left(\\frac {1}{r ^ {3}} - \\frac {3}{r ^ {4}} \\frac {x _ {i}}{\\partial x _ {i}} \\frac {\\partial r}{\\partial x _ {i}}\\right) = - \\frac {3}{r ^ {3}} + \\frac {3 r ^ {2}}{r ^ {5}} = 0, \\quad r \\neq 0 \\\\ \\end{array} \\tag{1.14.3}\n$$\n\n所以\n\n$$\n\\nabla \\times \\boldsymbol {A} = (\\boldsymbol {m} \\cdot \\nabla) \\nabla \\frac {1}{r}, \\quad r \\neq 0 \\tag{1.14.4}\n$$\n\n又\n\n$$\n\\begin{array}{l} \\nabla \\varphi = \\nabla \\left(\\frac {m \\cdot r}{r ^ {3}}\\right) = - \\nabla \\left[ m \\cdot \\left(\\nabla \\frac {1}{r}\\right) \\right] \\\\ = - m \\times \\left[ \\nabla \\times \\left(\\nabla \\frac {1}{r}\\right) \\right] - \\left(\\nabla \\frac {1}{r}\\right) \\times (\\nabla \\times m) - (m \\cdot \\nabla) \\nabla \\cdot \\frac {1}{r} - \\left(\\left(\\nabla \\frac {1}{r}\\right) \\cdot \\nabla\\right) m \\\\ = - (m \\cdot \\nabla) \\nabla \\frac {1}{r}. \\end{array} \\tag {1.14.5}\n$$\n\n比较(1.14.4)和(1.14.5)的式即得，当 \\(r \\neq 0\\) 时，便有\n\n$$\n\\nabla \\times \\boldsymbol {A} = - \\nabla \\varphi \\tag{1.14.6}\n$$\n\n【别证】选取坐标系，使 \\(m\\) 沿 \\(z\\) 轴，即\n\n$$\nm = m e _ {z} \\tag{1.14.7}\n$$\n\n于是\n\n$$\n\\nabla \\left(\\frac {m \\cdot r}{r ^ {3}}\\right) = \\nabla \\left(\\frac {m e _ {z} \\cdot r}{r ^ {3}}\\right) = \\nabla \\left(\\frac {m z}{r ^ {3}}\\right) = m \\nabla \\left(\\frac {z}{r ^ {3}}\\right) \\tag{1.14.8}\n$$\n\n而\n\n$$\n\\nabla \\times \\left(\\frac {m \\times r}{r ^ {3}}\\right) = m \\left[ \\nabla \\cdot \\left(\\frac {r}{r ^ {3}}\\right) \\right] ^ {- 1} (m \\cdot \\nabla) \\frac {r}{r ^ {3}} \\tag{1.14.9}\n$$\n\n因为 \\(r \\neq 0\\) 时，\\(\\nabla \\cdot \\left( \\frac{r}{r^3} \\right) = 0\\)，所以\n\n$$\n\\begin{array}{r l} \\nabla \\times \\left(\\frac {m \\times r}{r ^ {3}}\\right) & = - (m \\cdot \\nabla) \\frac {r}{r ^ {3}} = - m \\frac {\\partial r}{\\partial z r ^ {3}} \\\\ & = m \\frac {\\partial}{\\partial z} \\nabla \\frac {1}{r} = m \\nabla \\frac {\\partial}{\\partial z} \\frac {1}{r} = - m \\nabla \\left(\\frac {z}{r ^ {3}}\\right) \\end{array} \\tag{1, 14, 10}\n$$\n\n比较(1.14.8)和(1.14.10)两式即得(1.14.6)式.",
+  "region_results": [
+    {
+      "bbox": [
+        136,
+        70,
+        165,
+        84
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 452,
+      "chars": 2
+    },
+    {
+      "bbox": [
+        455,
+        69,
+        581,
+        85
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 359,
+      "chars": 6
+    },
+    {
+      "bbox": [
+        159,
+        109,
+        873,
+        187
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 2390,
+      "chars": 336
+    },
+    {
+      "bbox": [
+        837,
+        160,
+        931,
+        178
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 359,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        101,
+        195,
+        156,
+        214
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 312,
+      "chars": 2
+    },
+    {
+      "bbox": [
+        191,
+        219,
+        802,
+        307
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 3891,
+      "chars": 584
+    },
+    {
+      "bbox": [
+        837,
+        279,
+        931,
+        297
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 390,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        102,
+        315,
+        158,
+        334
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 280,
+      "chars": 2
+    },
+    {
+      "bbox": [
+        337,
+        341,
+        701,
+        377
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 890,
+      "chars": 102
+    },
+    {
+      "bbox": [
+        837,
+        350,
+        931,
+        368
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 391,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        104,
+        386,
+        134,
+        402
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 1
+    },
+    {
+      "bbox": [
+        110,
+        413,
+        929,
+        529
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 3125,
+      "chars": 468
+    },
+    {
+      "bbox": [
+        104,
+        539,
+        639,
+        558
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 765,
+      "chars": 43
+    },
+    {
+      "bbox": [
+        445,
+        565,
+        597,
+        584
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 577,
+      "chars": 52
+    },
+    {
+      "bbox": [
+        839,
+        565,
+        931,
+        582
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 406,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        148,
+        590,
+        543,
+        609
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 561,
+      "chars": 29
+    },
+    {
+      "bbox": [
+        468,
+        620,
+        568,
+        635
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 407,
+      "chars": 17
+    },
+    {
+      "bbox": [
+        839,
+        616,
+        932,
+        634
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 375,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        104,
+        643,
+        160,
+        660
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 2
+    },
+    {
+      "bbox": [
+        270,
+        671,
+        766,
+        703
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1500,
+      "chars": 193
+    },
+    {
+      "bbox": [
+        839,
+        678,
+        931,
+        695
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 375,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        105,
+        714,
+        136,
+        732
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 280,
+      "chars": 1
+    },
+    {
+      "bbox": [
+        296,
+        741,
+        744,
+        775
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1297,
+      "chars": 166
+    },
+    {
+      "bbox": [
+        839,
+        749,
+        932,
+        766
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 422,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        104,
+        790,
+        443,
+        817
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 811,
+      "chars": 70
+    },
+    {
+      "bbox": [
+        246,
+        831,
+        795,
+        908
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 2157,
+      "chars": 332
+    },
+    {
+      "bbox": [
+        827,
+        880,
+        933,
+        899
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 437,
+      "chars": 11
+    },
+    {
+      "bbox": [
+        106,
+        917,
+        602,
+        935
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 702,
+      "chars": 34
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2840,
+    "completion_tokens": 1297,
+    "total_tokens": 4137
+  },
+  "layout_ms": 3733,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "3ba63c6d6832191223cba319be9a01599f27a7ccb96a208f82359e99ac24a969",
+  "schema": 1,
+  "cache_key": "de10e573cc7fc721ccce63bda6fe760a3b992e4c85d2d5deecdb31a5fac34344",
+  "pdf_page": 34,
+  "source": "D:\\Work\\Problem-Solving-Book\\林璇英电动力学题解做题本\\电动力学题解-第三版-林璇英.pdf",
+  "render_seconds": 0.063,
+  "ocr_seconds": 28.343
+}

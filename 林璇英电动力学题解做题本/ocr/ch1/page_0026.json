@@ -1,0 +1,272 @@
+{
+  "mode": "region",
+  "regions": 19,
+  "markdown": "$$\n\\begin{array}{l} + g _ {x} \\frac {\\partial f _ {z}}{\\partial x} + g _ {y} \\frac {\\partial f _ {z}}{\\partial y} + g _ {z} \\frac {\\partial f _ {z}}{\\partial z} \\\\ - f _ {x} \\frac {\\partial g _ {z}}{\\partial x} - f _ {y} \\frac {\\partial g _ {z}}{\\partial y} - f _ {z} \\frac {\\partial g _ {z}}{\\partial z} \\\\ = [ f (\\nabla \\cdot \\boldsymbol {g}) ] _ {z} - [ \\boldsymbol {g} (\\nabla \\cdot \\boldsymbol {f}) ] _ {z} \\\\ + [ (\\boldsymbol {g} \\cdot \\nabla) \\boldsymbol {f} ] _ {z} - [ (\\boldsymbol {f} \\cdot \\nabla) \\boldsymbol {g} ] _ {z} \\end{array} \\tag{1.5.27}\n$$\n\n综合(1.5.25)、(1.5.26)、(1.5.27)三式，即得(1.5.20)式.\n\n1. 6 试证明： \\(\\nabla \\times (\\nabla \\times f) = \\nabla (\\nabla \\cdot f) - \\nabla^2 f.\\)\n\n【证】∇是矢量算符，它兼有矢量和求导两种性质。作为矢量，它遵守矢量代数的运算规则；作为求导算符，它要对它右边的每个量起作用。\n\n根据矢量代数的三重积公式\n\n$$\na \\times (b \\times c) = b (a \\cdot c) - (a \\cdot b) c \\tag{1.6.1}\n$$\n\n令 \\(a=\\nabla, b=\\nabla, c=f\\)，代入上式便得\n\n$$\n\\nabla \\times (\\nabla \\times f) = \\nabla (\\nabla \\cdot f) - \\nabla^ {2} f \\tag{1.6.2}\n$$\n\n【别证】取笛卡儿坐标系，用分量式证明．用下标 \\(x,y,z\\) 分别表示分量， \\(\\nabla \\times (\\nabla \\times f)\\) 的 \\(x,y,z\\) 分量分别为\n\n$$\n\\begin{array}{r l} \\left[ \\nabla \\times (\\nabla \\times f) \\right] _ {x} & = \\frac {\\partial}{\\partial y} \\left(\\frac {\\partial f _ {y}}{\\partial x} - \\frac {\\partial f _ {x}}{\\partial y}\\right) - \\frac {\\partial}{\\partial z} \\left(\\frac {\\partial f _ {x}}{\\partial z} - \\frac {\\partial f _ {z}}{\\partial x}\\right) \\\\ & = \\frac {\\partial^ {2} f _ {y}}{\\partial y \\partial x} - \\frac {\\partial^ {2} f _ {x}}{\\partial y ^ {2}} - \\frac {\\partial^ {2} f _ {x}}{\\partial z ^ {2}} + \\frac {\\partial^ {2} f _ {z}}{\\partial z \\partial x} \\\\ & = \\frac {\\partial}{\\partial x} \\left(\\frac {\\partial f _ {x}}{\\partial x} + \\frac {\\partial f _ {y}}{\\partial y} + \\frac {\\partial f _ {z}}{\\partial z}\\right) - \\frac {\\partial^ {2} f _ {x}}{\\partial x ^ {2}} - \\frac {\\partial^ {2} f _ {x}}{\\partial y ^ {2}} - \\frac {\\partial^ {2} f _ {x}}{\\partial z ^ {2}} \\\\ & = \\left[ \\nabla (\\nabla \\cdot f) \\right] _ {x} - \\left[ \\nabla^ {2} f \\right] _ {x} \\end{array} \\tag{1.6.3}\n$$\n\n$$\n\\begin{array}{r l} \\left[ \\nabla \\times (\\nabla \\times f) \\right] _ {y} & = \\frac {\\partial}{\\partial z} \\left(\\frac {\\partial f _ {z}}{\\partial y} - \\frac {\\partial f _ {y}}{\\partial z}\\right) - \\frac {\\partial}{\\partial x} \\left(\\frac {\\partial f _ {y}}{\\partial x} - \\frac {\\partial f _ {x}}{\\partial y}\\right) \\\\ & = \\frac {\\partial^ {2} f _ {z}}{\\partial z \\partial y} - \\frac {\\partial^ {2} f _ {y}}{\\partial z ^ {2}} - \\frac {\\partial^ {2} f _ {y}}{\\partial x ^ {2}} + \\frac {\\partial^ {2} f _ {x}}{\\partial x \\partial y} \\\\ & = \\frac {\\partial}{\\partial y} \\left(\\frac {\\partial f _ {x}}{\\partial x} + \\frac {\\partial f _ {y}}{\\partial y} + \\frac {\\partial f _ {z}}{\\partial z}\\right) - \\frac {\\partial^ {2} f _ {y}}{\\partial x ^ {2}} - \\frac {\\partial^ {2} f _ {y}}{\\partial y ^ {2}} - \\frac {\\partial^ {2} f _ {y}}{\\partial z ^ {2}} \\\\ & = [ \\nabla (\\nabla \\cdot f) ] _ {y} - [ \\nabla^ {2} f ] _ {y} \\end{array} \\tag{1.6.4}\n$$\n\n$$\n\\begin{array}{r l} {[ \\nabla \\times (\\nabla \\times \\boldsymbol {f}) ] _ {z}} & = \\frac {\\partial}{\\partial x} \\left(\\frac {\\partial f _ {x}}{\\partial z} - \\frac {\\partial f _ {z}}{\\partial x}\\right) - \\frac {\\partial}{\\partial y} \\left(\\frac {\\partial f _ {z}}{\\partial y} - \\frac {\\partial f _ {y}}{\\partial z}\\right) \\\\ & = \\frac {\\partial^ {2} f _ {x}}{\\partial x \\partial z} - \\frac {\\partial^ {2} f _ {z}}{\\partial x ^ {2}} - \\frac {\\partial^ {2} f _ {z}}{\\partial y ^ {2}} + \\frac {\\partial^ {2} f _ {y}}{\\partial y \\partial z} \\\\ & = \\frac {\\partial}{\\partial z} \\left(\\frac {\\partial f _ {x}}{\\partial x} + \\frac {\\partial f _ {y}}{\\partial y} + \\frac {\\partial f _ {z}}{\\partial z}\\right) - \\frac {\\partial^ {2} f _ {z}}{\\partial x ^ {2}} - \\frac {\\partial^ {2} f _ {z}}{\\partial y ^ {2}} - \\frac {\\partial^ {2} f _ {z}}{\\partial z ^ {2}} \\end{array}\n$$",
+  "region_results": [
+    {
+      "bbox": [
+        134,
+        68,
+        154,
+        82
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 500,
+      "chars": 1
+    },
+    {
+      "bbox": [
+        455,
+        67,
+        581,
+        84
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 327,
+      "chars": 6
+    },
+    {
+      "bbox": [
+        344,
+        108,
+        684,
+        242
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 3172,
+      "chars": 545
+    },
+    {
+      "bbox": [
+        836,
+        224,
+        930,
+        241
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 358,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        146,
+        246,
+        739,
+        265
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 829,
+      "chars": 43
+    },
+    {
+      "bbox": [
+        146,
+        269,
+        632,
+        288
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 859,
+      "chars": 85
+    },
+    {
+      "bbox": [
+        101,
+        293,
+        933,
+        334
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 905,
+      "chars": 62
+    },
+    {
+      "bbox": [
+        148,
+        339,
+        443,
+        358
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 359,
+      "chars": 12
+    },
+    {
+      "bbox": [
+        341,
+        363,
+        694,
+        380
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 655,
+      "chars": 57
+    },
+    {
+      "bbox": [
+        848,
+        363,
+        930,
+        380
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 391,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        101,
+        385,
+        479,
+        404
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 625,
+      "chars": 36
+    },
+    {
+      "bbox": [
+        344,
+        409,
+        694,
+        427
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 780,
+      "chars": 77
+    },
+    {
+      "bbox": [
+        849,
+        409,
+        930,
+        426
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 407,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        101,
+        432,
+        933,
+        472
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1062,
+      "chars": 94
+    },
+    {
+      "bbox": [
+        186,
+        478,
+        849,
+        633
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 5358,
+      "chars": 947
+    },
+    {
+      "bbox": [
+        850,
+        617,
+        931,
+        634
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 375,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        187,
+        641,
+        849,
+        796
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 5359,
+      "chars": 925
+    },
+    {
+      "bbox": [
+        851,
+        779,
+        932,
+        796
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 375,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        189,
+        801,
+        846,
+        934
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 4594,
+      "chars": 863
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2103,
+    "completion_tokens": 1638,
+    "total_tokens": 3741
+  },
+  "layout_ms": 3922,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "3ba63c6d6832191223cba319be9a01599f27a7ccb96a208f82359e99ac24a969",
+  "schema": 1,
+  "cache_key": "de10e573cc7fc721ccce63bda6fe760a3b992e4c85d2d5deecdb31a5fac34344",
+  "pdf_page": 26,
+  "source": "D:\\Work\\Problem-Solving-Book\\林璇英电动力学题解做题本\\电动力学题解-第三版-林璇英.pdf",
+  "render_seconds": 0.078,
+  "ocr_seconds": 31.375
+}

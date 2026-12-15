@@ -1,0 +1,376 @@
+{
+  "mode": "region",
+  "regions": 27,
+  "markdown": "【解】以圆环心 \\(O\\) 为圆心，轴线为 \\(z\\) 轴，坐标系如图 2-8 所示。根据平面 \\(z\\) 与圆心在 \\(z\\) 轴同面平行于 \\(x\\) 轴的圆周运动，换 \\(z\\) 为 \\(E\\) 的大圆相同。换句话说，此大小与取 \\(\\phi = 0\\) 的 \\(z\\) 场点上的 \\(E\\) 均匀圆环点作为场点，计算均匀圆环点，因此产生 \\(E\\) 对 \\(E\\)。\n\n在圆环上 S 处，电荷元为\n\n$$\n\\mathrm{d} q = \\frac {q}{2 \\pi} \\mathrm{d} \\phi^ {\\prime} \\tag{2.28.1}\n$$\n\n由图2.28，源点S和场点P的位矢为\n\n$$\n\\text {源点} S: \\quad r _ {S} = a \\cos \\phi^ {\\prime} e _ {x} + a \\sin \\phi^ {\\prime} e _ {y}\n$$\n\n图2.28\n\n场点 \\(P\\)：\\(r = r\\sin \\theta e_x + r\\cos \\theta e_x\\)\n\n式中 \\(e_{x}, e_{y}, e_{z}\\) 是笛卡儿坐标系的三个基矢。由(2.28.2)、(2.28.3)两式得源点 S 到场点 P 的位矢为\n\n$$\n\\boldsymbol {R} = \\boldsymbol {r} - \\boldsymbol {r} _ {S} = (r \\sin \\theta - a \\cos \\phi^ {\\prime}) \\boldsymbol {e} _ {x} - a \\sin \\phi^ {\\prime} \\boldsymbol {e} _ {y} + r \\cos \\theta \\boldsymbol {e} _ {z} \\tag{2.28.4}\n$$\n\n$$\nR ^ {2} = a ^ {2} + r ^ {2} - 2 a r \\sin \\theta \\cos \\phi^ {\\prime} \\tag{2.28.5}\n$$\n\n根据库仑定律，dq 在 \\(P(r,\\theta,0)\\) 点产生的电场强度为\n\n$$\n\\mathrm{d} \\boldsymbol {E} = \\frac {\\mathrm{d} q}{4 \\pi \\varepsilon_ {0}} \\frac {\\boldsymbol {R}}{R ^ {3}} = \\frac {q}{8 \\pi^ {2} \\varepsilon_ {0}} \\frac {\\boldsymbol {R}}{R ^ {3}} \\mathrm{d} \\phi^ {\\prime} = \\frac {q}{8 \\pi^ {2} \\varepsilon_ {0}} \\frac {(r \\sin \\theta - a \\cos \\phi^ {\\prime}) \\boldsymbol {e} _ {x} - a \\sin \\phi^ {\\prime} \\boldsymbol {e} _ {y} + r \\cos \\theta \\boldsymbol {e} _ {z}}{(a ^ {2} + r ^ {2} - 2 a r \\sin \\theta \\cos \\phi^ {\\prime}) ^ {3 / 2}} \\mathrm{d} \\phi^ {\\prime} \\tag{2.28.6}\n$$\n\n积分，便得 \\(P\\) 点的电场强度为\n\n$$\n\\begin{array}{l} E = \\frac {q}{8 \\pi^ {2} \\varepsilon_ {0}} \\int_ {0} ^ {2 \\pi} \\frac {(r \\sin \\theta - a \\cos \\phi^ {\\prime}) e _ {x} - a \\sin \\phi^ {\\prime} e _ {y} + r \\cos \\theta e _ {z}}{(a ^ {2} + r ^ {2} - 2 a r \\sin \\theta \\cos \\phi^ {\\prime}) ^ {3 / 2}} \\mathrm{d} \\phi^ {\\prime} \\\\ = \\frac {q}{8 \\pi^ {2} \\varepsilon_ {0}} [ (r \\sin \\theta I _ {1} - a I _ {2}) e _ {x} - a I _ {3} e _ {y} + r \\cos \\theta I _ {1} e _ {z} ] \\end{array} \\tag{2.28.7}\n$$\n\n式中 \\(I_{1}, I_{2}, I_{3}\\) 是三个不同的积分，比较复杂，下面作专门计算.\n\n(1) 第一个积分\n\n$$\n\\begin{array}{l} I _ {1} = \\int_ {0} ^ {2 \\pi} \\frac {\\mathrm{d} \\phi^ {\\prime}}{(a ^ {2} + r ^ {2} - 2 a r \\sin \\theta \\cos \\phi^ {\\prime}) ^ {3 / 2}} \\\\ = \\frac {1}{(a ^ {2} + r ^ {2}) ^ {2} - (- 2 a r \\sin \\theta) ^ {2}} \\int_ {0} ^ {2 \\pi} \\frac {a ^ {2} + r ^ {2} - 2 a r \\sin \\theta \\cos \\phi^ {\\prime}}{\\sqrt {a ^ {2} + r ^ {2} - 2 a r \\sin \\theta \\cos \\phi^ {\\prime}}} \\mathrm{d} \\phi^ {\\prime} \\\\ = \\frac {1}{(a ^ {2} + r ^ {2} + 2 a r \\sin \\theta) (a ^ {2} + r ^ {2} - 2 a r \\sin \\theta)} \\int_ {0} ^ {2 \\pi} \\sqrt {a ^ {2} + r ^ {2} - 2 a r \\sin \\theta \\cos \\phi^ {\\prime}} \\mathrm{d} \\phi^ {\\prime} \\end{array} \\tag{2.28.8}\n$$",
+  "region_results": [
+    {
+      "bbox": [
+        146,
+        76,
+        183,
+        90
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 436,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        464,
+        75,
+        591,
+        92
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 266,
+      "chars": 6
+    },
+    {
+      "bbox": [
+        108,
+        114,
+        941,
+        206
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1797,
+      "chars": 187
+    },
+    {
+      "bbox": [
+        551,
+        209,
+        812,
+        228
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 358,
+      "chars": 13
+    },
+    {
+      "bbox": [
+        846,
+        244,
+        939,
+        262
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 313,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        667,
+        239,
+        786,
+        272
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 577,
+      "chars": 61
+    },
+    {
+      "bbox": [
+        507,
+        278,
+        894,
+        297
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 469,
+      "chars": 18
+    },
+    {
+      "bbox": [
+        551,
+        301,
+        896,
+        322
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 811,
+      "chars": 95
+    },
+    {
+      "bbox": [
+        276,
+        437,
+        350,
+        453
+      ],
+      "label": "figure_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 266,
+      "chars": 5
+    },
+    {
+      "bbox": [
+        847,
+        327,
+        938,
+        344
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        551,
+        350,
+        862,
+        369
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 545,
+      "chars": 52
+    },
+    {
+      "bbox": [
+        847,
+        376,
+        939,
+        392
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 313,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        505,
+        399,
+        944,
+        465
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 936,
+      "chars": 76
+    },
+    {
+      "bbox": [
+        273,
+        470,
+        780,
+        491
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1360,
+      "chars": 209
+    },
+    {
+      "bbox": [
+        847,
+        471,
+        940,
+        489
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 327,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        391,
+        494,
+        664,
+        515
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 655,
+      "chars": 71
+    },
+    {
+      "bbox": [
+        848,
+        496,
+        939,
+        512
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 313,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        156,
+        519,
+        688,
+        538
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 514,
+      "chars": 39
+    },
+    {
+      "bbox": [
+        146,
+        544,
+        908,
+        584
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 3094,
+      "chars": 502
+    },
+    {
+      "bbox": [
+        847,
+        591,
+        939,
+        608
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 327,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        110,
+        615,
+        421,
+        633
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 375,
+      "chars": 19
+    },
+    {
+      "bbox": [
+        236,
+        638,
+        817,
+        725
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 3016,
+      "chars": 448
+    },
+    {
+      "bbox": [
+        848,
+        696,
+        939,
+        713
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 311,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        109,
+        732,
+        734,
+        751
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 577,
+      "chars": 49
+    },
+    {
+      "bbox": [
+        161,
+        755,
+        330,
+        774
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 282,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        158,
+        779,
+        931,
+        916
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 4233,
+      "chars": 626
+    },
+    {
+      "bbox": [
+        848,
+        923,
+        940,
+        940
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 327,
+      "chars": 8
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2797,
+    "completion_tokens": 1363,
+    "total_tokens": 4160
+  },
+  "layout_ms": 2985,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "3ba63c6d6832191223cba319be9a01599f27a7ccb96a208f82359e99ac24a969",
+  "schema": 1,
+  "cache_key": "de10e573cc7fc721ccce63bda6fe760a3b992e4c85d2d5deecdb31a5fac34344",
+  "pdf_page": 178,
+  "source": "D:\\Work\\Problem-Solving-Book\\林璇英电动力学题解做题本\\电动力学题解-第三版-林璇英.pdf",
+  "render_seconds": 0.047,
+  "ocr_seconds": 26.187
+}

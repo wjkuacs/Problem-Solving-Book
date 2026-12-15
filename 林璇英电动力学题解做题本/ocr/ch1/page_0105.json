@@ -1,0 +1,285 @@
+{
+  "mode": "region",
+  "regions": 20,
+  "markdown": "\\(A(r)\\)的积分表达式，并计算 \\(r \\gg a\\) 处的矢势和磁感强度.\n\n【解】我们根据电流产生矢势的公式\n\n$$\n\\boldsymbol {A} (\\boldsymbol {r}) = \\frac {\\mu_ {0}}{4 \\pi} \\int_ {V} \\frac {\\boldsymbol {j} \\left(\\boldsymbol {r} ^ {\\prime}\\right) \\mathrm{d} V ^ {\\prime}}{\\left| \\boldsymbol {r} - \\boldsymbol {r} ^ {\\prime} \\right|} \\tag{1.62.1}\n$$\n\n求矢势 \\(A(r)\\) 的积分表达式. 由图 1.62(2) 可得\n\n$$\n\\begin{array}{r l} \\boldsymbol {j} (\\boldsymbol {r} ^ {\\prime}) & = \\rho (\\boldsymbol {r} ^ {\\prime}) \\boldsymbol {v} ^ {\\prime} = \\frac {3 Q}{4 \\pi a ^ {3}} \\boldsymbol {\\omega} \\times \\boldsymbol {r} ^ {\\prime} \\\\ & = \\frac {3 Q}{4 \\pi a ^ {3}} \\omega r ^ {\\prime} \\sin \\theta^ {\\prime} (- \\sin \\phi^ {\\prime} \\boldsymbol {e} _ {x} + \\cos \\phi^ {\\prime} \\boldsymbol {e} _ {y}). \\end{array} \\tag{1,62,2}\n$$\n\n代入(1.62.1)式得\n\n$$\n\\begin{array}{l} A (\\boldsymbol {r}) = \\frac {3 \\mu_ {0} Q \\omega}{(4 \\pi) ^ {2} a ^ {3}} \\int_ {V} \\frac {r ^ {\\prime} \\sin \\theta^ {\\prime} (- \\sin \\phi^ {\\prime} e _ {x} + \\cos \\phi^ {\\prime} e _ {y}) \\mathrm{d} V ^ {\\prime}}{| \\boldsymbol {r} - \\boldsymbol {r} ^ {\\prime} |} \\\\ = \\frac {3 \\mu_ {0} Q \\omega}{(4 \\pi) ^ {2} a ^ {3}} \\int_ {0} ^ {\\pi} \\int_ {0} ^ {2 \\pi} \\frac {r ^ {\\prime 3} \\sin \\frac {\\theta}{2} \\theta^ {\\prime} (- \\sin \\phi^ {\\prime} e _ {x} + \\cos \\phi^ {\\prime} e _ {y}) \\mathrm{d} r ^ {\\prime} \\mathrm{d} \\theta^ {\\prime} \\mathrm{d} \\phi^ {\\prime}}{\\sqrt {r ^ {2} + r ^ {\\prime 2} - 2 r r ^ {\\prime} [ \\cos \\theta \\cos \\theta^ {\\prime} + \\sin \\theta \\sin \\theta^ {\\prime} \\cos (\\phi - \\phi^ {\\prime}) ]}} \\end{array} \\tag{1.62.3}\n$$\n\n图1.62(1)\n\n图1.62(2)\n\n由于轴对称性，对于 \\(r\\) 小 \\(A\\) 同 \\(r\\) 是相同的各点，\\(A\\) 的方程 \\(= A\\) 是同，但 \\(A\\) 的比小 \\(A\\) 为 \\(= A\\) 是相同的。因此，为计算为 \\(\\phi\\) 我们取 \\(P\\) 和的方程为 \\(\\phi = \\phi\\) 即以 \\(r\\) 和 \\(z\\) 轴构成上 \\(x\\) 为 \\(z - x\\) 的轴，向上延伸\n\n$$\nA (r) = \\frac {3 \\mu_ {0} Q \\omega}{(4 \\pi) ^ {2} a ^ {3}} \\int_ {0} ^ {a} \\int_ {0} ^ {\\pi} \\int_ {0} ^ {2 \\pi} \\frac {r ^ {\\prime 3} \\sin^ {2} \\theta^ {\\prime} (- \\sin \\phi^ {\\prime} e _ {x} + \\cos \\phi^ {\\prime} e _ {y}) \\mathrm{d} r ^ {\\prime} \\mathrm{d} \\theta^ {\\prime} \\mathrm{d} \\phi^ {\\prime}}{\\sqrt {r ^ {2} + r ^ {\\prime 2} - 2 r r ^ {\\prime} (\\cos \\theta \\cos \\theta^ {\\prime} + \\sin \\theta \\sin \\theta^ {\\prime} \\cos \\phi^ {\\prime})}} \\tag{1.62.4}\n$$\n\n因为\n\n$$\n\\int_ {0} ^ {2 \\pi} \\frac {1}{\\sqrt {r ^ {2} + r ^ {\\prime 2}}} \\frac {- \\sin \\phi^ {\\prime} \\mathrm{d} \\phi^ {\\prime}}{\\sqrt {r ^ {2} + r ^ {\\prime 2} - 2 r r ^ {\\prime} (\\cos \\theta \\cos \\theta^ {\\prime} + \\sin \\theta \\sin \\theta^ {\\prime} \\cos \\phi^ {\\prime})}} = 0 \\tag{1.62.5}\n$$",
+  "region_results": [
+    {
+      "bbox": [
+        348,
+        62,
+        618,
+        78
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 515,
+      "chars": 13
+    },
+    {
+      "bbox": [
+        836,
+        64,
+        864,
+        78
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 328,
+      "chars": 2
+    },
+    {
+      "bbox": [
+        59,
+        102,
+        623,
+        121
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 625,
+      "chars": 41
+    },
+    {
+      "bbox": [
+        109,
+        126,
+        501,
+        145
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 436,
+      "chars": 16
+    },
+    {
+      "bbox": [
+        358,
+        149,
+        604,
+        189
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1500,
+      "chars": 222
+    },
+    {
+      "bbox": [
+        802,
+        160,
+        897,
+        178
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 407,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        64,
+        196,
+        537,
+        214
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 656,
+      "chars": 34
+    },
+    {
+      "bbox": [
+        261,
+        221,
+        712,
+        296
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 2452,
+      "chars": 395
+    },
+    {
+      "bbox": [
+        804,
+        270,
+        897,
+        286
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 390,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        65,
+        303,
+        263,
+        321
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 452,
+      "chars": 12
+    },
+    {
+      "bbox": [
+        100,
+        325,
+        868,
+        418
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 4828,
+      "chars": 747
+    },
+    {
+      "bbox": [
+        804,
+        424,
+        898,
+        441
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 421,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        198,
+        676,
+        298,
+        692
+      ],
+      "label": "figure_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 390,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        625,
+        675,
+        725,
+        691
+      ],
+      "label": "figure_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 422,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        68,
+        705,
+        904,
+        772
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1875,
+      "chars": 189
+    },
+    {
+      "bbox": [
+        131,
+        779,
+        843,
+        825
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 3125,
+      "chars": 451
+    },
+    {
+      "bbox": [
+        807,
+        831,
+        902,
+        848
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 407,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        70,
+        859,
+        125,
+        876
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 327,
+      "chars": 2
+    },
+    {
+      "bbox": [
+        212,
+        886,
+        763,
+        929
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1922,
+      "chars": 272
+    },
+    {
+      "bbox": [
+        808,
+        897,
+        902,
+        914
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 390,
+      "chars": 8
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 1972,
+    "completion_tokens": 1184,
+    "total_tokens": 3156
+  },
+  "layout_ms": 4047,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "3ba63c6d6832191223cba319be9a01599f27a7ccb96a208f82359e99ac24a969",
+  "schema": 1,
+  "cache_key": "de10e573cc7fc721ccce63bda6fe760a3b992e4c85d2d5deecdb31a5fac34344",
+  "pdf_page": 105,
+  "source": "D:\\Work\\Problem-Solving-Book\\林璇英电动力学题解做题本\\电动力学题解-第三版-林璇英.pdf",
+  "render_seconds": 0.047,
+  "ocr_seconds": 25.984
+}

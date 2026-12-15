@@ -1,0 +1,18 @@
+\begin{tikzpicture}[scale=0.95]
+  % Parallel-plate transmission line width w, separation s, length l
+  \draw[axis] (0,0) -- (0,1.8) node[left] {$y$};
+  \draw[axis] (0,0) -- (2.4,0.8) node[right] {$x$};
+  \draw[axis] (0,0) -- (2.8,-1.5) node[right] {$z$};
+  \node[below left] at (0,0) {$O$};
+  % Top plate
+  \draw[thick] (0,0.5) -- (1.8,1.1) -- (4.0,-0.1) -- (2.2,-0.7) -- cycle;
+  % Bottom plate
+  \draw[thick] (0,0) -- (2.2,-1.2) -- (4.0,-0.5) -- (4.0,-0.1);
+  \draw[dashed] (0,0) -- (1.8,0.6) -- (4.0,-0.5);
+  \draw[<->] (0,-0.15) -- (2.1,-1.3) node[midway,fill=white,inner sep=1pt] {$l$};
+  \draw[<->] (2.2,-1.3) -- (4.0,-0.6) node[midway,fill=white,inner sep=1pt] {$w$};
+  \draw[->] (4.25,0.25) -- (4.25,-0.1);
+  \draw[->] (4.25,-0.85) -- (4.25,-0.5);
+  \node[right] at (4.25,-0.3) {$s$};
+  \node[below=8pt] at (2.0,-1.4) {\small 图 3.43};
+\end{tikzpicture}

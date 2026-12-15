@@ -1,0 +1,14 @@
+\begin{tikzpicture}[scale=0.95]
+  % Two moving charges q1 (at O with v along x) and q2 (at P with u)
+  \draw[axis] (0,0) -- (2.7,0) node[right] {$x$};
+  \draw[axis] (0,0) -- (0,2.6) node[left] {$y$};
+  \draw[axis] (0,0) -- (-0.9,-0.8) node[below left] {$z$};
+  \node[above left] at (0,0) {$O$};
+  \fill (0,0) circle (1.4pt) node[below right] {$q_1$};
+  \draw[vec] (0,0) -- (1.2,0) node[below] {$\vec{v}$};
+  \coordinate (P) at (1.1,1.9);
+  \fill (P) circle (1.4pt) node[above left] {$P$} node[below right] {$q_2$};
+  \draw[vec] (0,0) -- (P) node[midway,below right] {$\vec{r}$};
+  \draw[vec] (P) -- (2.1,2.3) node[above] {$\vec{u}$};
+  \node[below=8pt] at (0.8,-0.8) {\small 图 5.52};
+\end{tikzpicture}

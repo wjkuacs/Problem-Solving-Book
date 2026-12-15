@@ -1,0 +1,28 @@
+\begin{tikzpicture}[scale=0.95]
+  % Planar quadrupole in x-y plane (4.11)
+  \draw[axis] (-1.6,0) -- (1.9,0) node[right] {$x$};
+  \draw[axis] (0,-1.2) -- (0,1.6) node[left] {$y$};
+  \node[below left] at (0,0) {$O$};
+  % Top dipole p2 at y=b/2
+  \draw[thick] (-1.0,0.65) -- (1.0,0.65);
+  \draw (-1.0,0.65) circle (0.08) node[left=2pt] {$q$};
+  \node at (-1.0,0.65) {\tiny $+$};
+  \draw (1.0,0.65) circle (0.08) node[right=2pt] {$-q$};
+  \node at (1.0,0.65) {\tiny $-$};
+  \node[below left=-1pt] at (0,0.65) {\small $\vec{p}_2$};
+  % Bottom dipole p1 at y=-b/2
+  \draw[thick] (-1.0,-0.65) -- (1.0,-0.65);
+  \draw (-1.0,-0.65) circle (0.08) node[left=2pt] {$-q$};
+  \node at (-1.0,-0.65) {\tiny $-$};
+  \draw (1.0,-0.65) circle (0.08) node[right=2pt] {$q$};
+  \node at (1.0,-0.65) {\tiny $+$};
+  \node[below left=-1pt] at (0,-0.65) {\small $\vec{p}_1$};
+  % Dimensions a/2 and b/2
+  \draw[<->] (-1.0,0.95) -- (0,0.95) node[midway,fill=white,inner sep=1pt] {\small $a/2$};
+  \draw[<->] (0,0.95) -- (1.0,0.95) node[midway,fill=white,inner sep=1pt] {\small $a/2$};
+  \draw (-1.0,0.75) -- (-1.0,1.05);
+  \draw (1.0,0.75) -- (1.0,1.05);
+  \draw[<->] (0.35,0) -- (0.35,0.65) node[midway,right] {\small $b/2$};
+  \draw[<->] (0.35,-0.65) -- (0.35,0) node[midway,right] {\small $b/2$};
+  \node[below=6pt] at (0,-1.25) {\small 图 4.11};
+\end{tikzpicture}

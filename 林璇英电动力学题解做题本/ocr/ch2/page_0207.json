@@ -1,0 +1,415 @@
+{
+  "mode": "region",
+  "regions": 30,
+  "markdown": "(2) 由后面 2.39 题的结果 (2.39.14) 式，令其中 \\(U_{1}=V_{0}, U_{2}=-V_{0}\\)，即得\n\n$$\n\\varphi (r, \\phi) = \\frac {2 V _ {0}}{\\pi} \\arctan \\left(\\frac {2 a r \\sin \\phi}{a ^ {2} - r ^ {2}}\\right) \\tag{2.38.11}\n$$\n\n2. 39 一无穷长直导体薄圆筒，厚度可略去不计，横截面的半径为 \\(a\\)。这圆筒分成相等的两片，互相绝缘，一片的电势为 \\(U_{1}\\)，另一片的电势为 \\(U_{2}\\)。试求：(1) 圆筒内的电势；(2) 圆筒内表面上电荷量的面密度。\n\n图2.39\n\n【解】（1）原圆简轴线上一点O为原点，轴线为z轴，\n\n取柱坐标系，使两片的边界在 \\(r = a\\) 和 \\(\\phi = 0\\) 以及 \\(\\phi = \\pi\\) 处，如图2.39所示。根据对称性，知所求的电势 \\(\\varphi\\) 与 \\(z\\) 无关。在筒内无自由电荷，故电势 \\(\\varphi\\) 满足拉普拉斯方程\n\n$$\n\\nabla^ {2} \\varphi = \\frac {1}{r} \\frac {\\partial}{\\partial r} \\left(r \\frac {\\partial \\varphi}{\\partial r}\\right) + \\frac {1}{r ^ {2}} \\frac {\\partial^ {2} \\varphi}{\\partial \\phi^ {2}} = 0 \\tag{2.39.1}\n$$\n\n\\(\\varphi\\) 应满足单值条件 \\(\\varphi(r, \\phi + 2\\pi) = \\varphi(r, \\phi)\\)，并且在 \\(r = 0\\) 处为有限值。由分离变数法得出，方程(2.39.1)的满足这些条件的解为\n\n$$\n\\varphi (r, \\phi) = A _ {0} + \\sum_ {n = 1} ^ {\\infty} r ^ {n} (A _ {n} \\cos n \\phi + B _ {n} \\sin n \\phi) \\tag{2.39.2}\n$$\n\n\\(\\varphi\\) 的边界条件为\n\n$$\n\\varphi (a, \\phi^ {\\prime}) = \\left\\{ \\begin{array}{l l} U _ {1}, & 0 <  \\phi^ {\\prime} <  \\pi \\\\ U _ {2}, & \\pi <  \\phi^ {\\prime} <  2 \\pi \\end{array} \\right. \\tag{2.39.3}\n$$\n\n下面由边界条件定系数，由(2.39.2)、(2.39.3)两式得\n\n$$\n\\varphi (a, \\phi^ {\\prime}) = A _ {0} + \\sum_ {n = 1} ^ {\\infty} a ^ {n} (A _ {n} \\cos n \\phi^ {\\prime} + B _ {n} \\sin n \\phi^ {\\prime}) = \\left\\{ \\begin{array}{l l} U _ {1}, & 0 <  \\phi^ {\\prime} <  \\pi \\\\ U _ {2}, & \\pi <  \\phi^ {\\prime} <  2 \\pi \\end{array} \\right. \\tag{2.39.4}\n$$\n\n由三角函数的正交性得\n\n$$\nA _ {0} = \\frac {1}{2 \\pi} \\int_ {0} ^ {2 \\pi} \\varphi (a, \\phi^ {\\prime}) \\mathrm{d} \\phi^ {\\prime} = \\frac {1}{2 \\pi} \\left[ \\int_ {0} ^ {\\pi} U _ {1} \\mathrm{d} \\phi^ {\\prime} + \\int_ {\\pi} ^ {2 \\pi} U _ {2} \\mathrm{d} \\phi^ {\\prime} \\right] = \\frac {U _ {1} + U _ {2}}{2} \\tag{2.39.5}\n$$\n\n$$\n\\int_ {0} ^ {2 \\pi} \\varphi (a, \\phi^ {\\prime}) \\cos n \\phi^ {\\prime} \\mathrm{d} \\phi^ {\\prime} = a ^ {n} A _ {n} \\int_ {0} ^ {2 \\pi} \\cos^ {2} n \\phi^ {\\prime} \\mathrm{d} \\phi^ {\\prime} = \\pi a ^ {n} A _ {n}, \\quad n = 1, 2, 3, \\dots \\tag{2.39.6}\n$$\n\n$$\n\\int_ {0} ^ {2 \\pi} \\varphi (a, \\phi^ {\\prime}) \\sin n \\phi^ {\\prime} \\mathrm{d} \\phi^ {\\prime} = a ^ {n} B _ {n} \\int_ {0} ^ {2 \\pi} \\sin^ {2} n \\phi^ {\\prime} \\mathrm{d} \\phi^ {\\prime} = \\pi a ^ {n} B _ {n}, \\quad n = 1, 2, 3, \\dots \\tag{2.39.7}\n$$\n\n由(2.39.4)、(2.39.6)两式得\n\n$$\n\\begin{array}{l} A _ {n} = \\frac {1}{\\pi a ^ {n}} \\int_ {0} ^ {\\pi x} \\varphi (a, \\phi^ {\\prime}) \\cos n \\phi^ {\\prime} \\mathrm{d} \\phi^ {\\prime} = \\frac {1}{\\pi a ^ {n}} \\left(\\int_ {0} ^ {\\pi} U _ {1} \\cos n \\phi^ {\\prime} \\mathrm{d} \\phi^ {\\prime} + \\int_ {\\pi} ^ {2 \\pi} U _ {2} \\cos n \\phi^ {\\prime} \\mathrm{d} \\phi^ {\\prime}\\right) \\\\ = \\frac {1}{n \\pi a ^ {n}} \\left(U _ {1} \\sin n \\phi^ {\\prime} \\Big | _ {0} ^ {\\pi} + U _ {2} \\sin n \\phi^ {\\prime} \\Big | _ {0} ^ {2 \\pi}\\right) = 0, \\quad n = 1, 2, 3, \\dots \\end{array} \\tag {2.3} \\tag{2.39.8}\n$$",
+  "region_results": [
+    {
+      "bbox": [
+        368,
+        64,
+        597,
+        81
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 484,
+      "chars": 11
+    },
+    {
+      "bbox": [
+        827,
+        66,
+        863,
+        80
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 218,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        61,
+        104,
+        659,
+        146
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 781,
+      "chars": 66
+    },
+    {
+      "bbox": [
+        198,
+        152,
+        523,
+        188
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 843,
+      "chars": 110
+    },
+    {
+      "bbox": [
+        552,
+        160,
+        659,
+        178
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        65,
+        194,
+        662,
+        285
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1219,
+      "chars": 122
+    },
+    {
+      "bbox": [
+        752,
+        275,
+        825,
+        291
+      ],
+      "label": "figure_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 280,
+      "chars": 5
+    },
+    {
+      "bbox": [
+        104,
+        289,
+        662,
+        308
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 437,
+      "chars": 25
+    },
+    {
+      "bbox": [
+        66,
+        313,
+        901,
+        359
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1250,
+      "chars": 137
+    },
+    {
+      "bbox": [
+        306,
+        366,
+        663,
+        405
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1140,
+      "chars": 194
+    },
+    {
+      "bbox": [
+        804,
+        375,
+        898,
+        393
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        68,
+        411,
+        903,
+        455
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1031,
+      "chars": 116
+    },
+    {
+      "bbox": [
+        258,
+        462,
+        708,
+        502
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 905,
+      "chars": 110
+    },
+    {
+      "bbox": [
+        805,
+        472,
+        898,
+        489
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        68,
+        505,
+        236,
+        526
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 18
+    },
+    {
+      "bbox": [
+        318,
+        529,
+        653,
+        573
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1140,
+      "chars": 163
+    },
+    {
+      "bbox": [
+        805,
+        542,
+        900,
+        559
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 296,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        68,
+        578,
+        622,
+        598
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 516,
+      "chars": 32
+    },
+    {
+      "bbox": [
+        77,
+        603,
+        790,
+        648
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1797,
+      "chars": 272
+    },
+    {
+      "bbox": [
+        806,
+        616,
+        900,
+        633
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 280,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        69,
+        677,
+        312,
+        696
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 280,
+      "chars": 10
+    },
+    {
+      "bbox": [
+        155,
+        702,
+        786,
+        738
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1859,
+      "chars": 279
+    },
+    {
+      "bbox": [
+        806,
+        710,
+        901,
+        728
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 312,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        64,
+        745,
+        782,
+        781
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1594,
+      "chars": 238
+    },
+    {
+      "bbox": [
+        806,
+        754,
+        900,
+        770
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 250,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        67,
+        786,
+        782,
+        821
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1625,
+      "chars": 238
+    },
+    {
+      "bbox": [
+        807,
+        795,
+        901,
+        812
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        70,
+        827,
+        373,
+        846
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 436,
+      "chars": 21
+    },
+    {
+      "bbox": [
+        112,
+        851,
+        854,
+        928
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 3266,
+      "chars": 543
+    },
+    {
+      "bbox": [
+        807,
+        902,
+        902,
+        920
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 8
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3035,
+    "completion_tokens": 1552,
+    "total_tokens": 4587
+  },
+  "layout_ms": 4484,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "3ba63c6d6832191223cba319be9a01599f27a7ccb96a208f82359e99ac24a969",
+  "schema": 1,
+  "cache_key": "de10e573cc7fc721ccce63bda6fe760a3b992e4c85d2d5deecdb31a5fac34344",
+  "pdf_page": 207,
+  "source": "D:\\Work\\Problem-Solving-Book\\林璇英电动力学题解做题本\\电动力学题解-第三版-林璇英.pdf",
+  "render_seconds": 0.093,
+  "ocr_seconds": 28.719
+}

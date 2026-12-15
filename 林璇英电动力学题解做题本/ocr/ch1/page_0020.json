@@ -1,0 +1,311 @@
+{
+  "mode": "region",
+  "regions": 22,
+  "markdown": "$$\n\\nabla \\varphi = \\frac {\\partial \\varphi}{\\partial r} e _ {r} + \\frac {1}{r} \\frac {\\partial \\varphi}{\\partial \\theta} e _ {\\theta} + \\frac {1}{r \\sin \\theta} \\frac {\\partial \\varphi}{\\partial \\phi} e _ {\\phi} \\tag{1.1.10}\n$$\n\n$$\n\\begin{array}{l} \\nabla \\cdot \\boldsymbol {A} = \\frac {1}{r ^ {2} \\sin \\theta} \\left[ \\frac {\\partial}{\\partial r} \\left(r ^ {2} \\sin \\theta A _ {r}\\right) + \\frac {\\partial}{\\partial \\theta} \\left(r \\sin \\theta A _ {\\theta}\\right) + \\frac {\\partial}{\\partial \\phi} \\left(r A _ {\\phi}\\right) \\right] \\\\ = \\frac {1}{r} \\frac {\\partial \\left(r ^ {2} A _ {r}\\right)}{\\partial r} + \\frac {1}{r \\sin \\theta} \\frac {\\partial (\\sin \\theta A _ {\\theta})}{\\partial \\theta} + \\frac {1}{r \\sin \\theta} \\frac {\\partial A _ {\\phi}}{\\partial \\phi} \\\\ \\end{array} \\tag{1.1.11}\n$$\n\n$$\n\\begin{array}{l} \\nabla \\times \\boldsymbol {A} = \\frac {1}{r ^ {2} \\sin \\theta} \\left[ \\frac {\\partial}{\\partial \\theta} (r \\sin \\theta A _ {\\phi}) - \\frac {\\partial}{\\partial \\phi} (r A _ {\\theta}) \\right] \\boldsymbol {e} _ {r} + \\frac {1}{r \\sin \\theta} \\left[ \\frac {\\partial A _ {r}}{\\partial \\phi} - \\frac {\\partial}{\\partial r} (r \\sin \\theta A _ {\\phi}) \\right] \\boldsymbol {e} _ {\\theta} \\\\ \\quad + \\frac {1}{r} \\left[ \\frac {\\partial}{\\partial r} (r A _ {\\theta}) - \\frac {\\partial A _ {r}}{\\partial \\theta} \\right] \\boldsymbol {e} _ {\\phi} \\\\ = \\frac {1}{r \\sin \\theta} \\left[ \\frac {\\partial (\\sin \\theta A _ {\\phi})}{\\partial \\theta} - \\frac {\\partial A _ {\\theta}}{\\partial \\phi} \\right] \\boldsymbol {e} _ {r} + \\frac {1}{r} \\left[ \\frac {1}{\\sin \\theta} \\frac {\\partial A _ {r}}{\\partial \\phi} - \\frac {\\partial (r A _ {\\phi})}{\\partial r} \\right] \\boldsymbol {e} _ {\\theta} \\\\ \\quad + \\frac {1}{r} \\left[ \\frac {\\partial (r A _ {\\theta})}{\\partial r} - \\frac {\\partial A _ {r}}{\\partial \\theta} \\right] \\boldsymbol {e} _ {\\phi} \\end{array} \\tag {1.1} \\tag{1, 1, 12}\n$$\n\n1. 2 \\(\\nabla^2\\varphi\\) 定义为空间中的散度，即 \\(\\nabla^2 \\nabla \\cdot (\\nabla \\varphi)\\) 的正正定义定义，即 \\(\\nabla^2 \\varphi\\) 在正交曲线坐标系中的表示，由此写\n\n【解】根据1.1题中 \\(\\nabla \\varphi\\) 和 \\(\\nabla \\cdot A\\) 的表达式和 \\(\\nabla^2\\varphi\\) 的定义，得\n\n$$\n\\nabla^ {2} \\varphi = \\frac {1}{h _ {1} h _ {2} h _ {3}} \\left[ \\frac {\\partial}{\\partial u _ {1}} \\left(\\frac {h _ {2} h _ {3}}{h _ {1}} \\frac {\\partial \\varphi}{\\partial u _ {1}}\\right) + \\frac {\\partial}{\\partial u _ {2}} \\left(\\frac {h _ {3} h _ {1}}{h _ {2}} \\frac {\\partial \\varphi}{\\partial u _ {2}}\\right) + \\frac {\\partial}{\\partial u _ {3}} \\left(\\frac {h _ {1} h _ {2}}{h _ {3}} \\frac {\\partial \\varphi}{\\partial u _ {3}}\\right) \\right] \\tag{1.2.1}\n$$\n\n根据1.1题所列的标度因子，在柱坐标系\n\n$$\n\\begin{array}{l} \\nabla^ {2} \\varphi = \\frac {1}{r} \\left[ \\frac {\\partial}{\\partial r} \\left(r \\frac {\\partial \\varphi}{\\partial r}\\right) + \\frac {\\partial}{\\partial r} \\left(r \\frac {\\partial \\varphi}{\\partial \\phi}\\right) + \\frac {\\partial}{\\partial z} \\left(r \\frac {\\partial \\varphi}{\\partial z}\\right) \\right] \\\\ = \\frac {1}{r} \\frac {\\partial}{\\partial r} \\left(r \\frac {\\partial \\varphi}{\\partial r}\\right) + \\frac {1}{r ^ {2}} \\frac {\\partial^ {2} \\varphi}{\\partial \\phi^ {2}} + \\frac {\\partial^ {2} \\varphi}{\\partial z ^ {2}} \\\\ \\end{array} \\tag{1.2.2}\n$$\n\n在球坐标系\n\n$$\n\\begin{array}{l} \\nabla^ {2} \\varphi = \\frac {1}{r ^ {2} \\sin \\theta} \\left[ \\frac {\\partial}{\\partial r} \\left(r ^ {2} \\sin \\theta \\frac {\\partial \\varphi}{\\partial r}\\right) + \\frac {\\partial}{\\partial \\theta} \\left(\\frac {r \\sin \\theta}{r} \\frac {\\partial \\varphi}{\\partial \\theta}\\right) + \\frac {\\partial}{\\partial \\phi} \\left(\\frac {r}{r \\sin \\theta} \\frac {\\partial \\varphi}{\\partial \\phi}\\right) \\right] \\\\ = \\frac {1}{r ^ {2}} \\frac {\\partial}{\\partial r} \\left(r ^ {2} \\frac {\\partial \\varphi}{\\partial r}\\right) + \\frac {1}{r ^ {2} \\sin \\theta} \\frac {\\partial}{\\partial \\theta} \\left(\\sin \\theta \\frac {\\partial \\varphi}{\\partial \\theta}\\right) + \\frac {1}{r ^ {2} \\sin^ {2} \\theta} \\frac {\\partial^ {2} \\varphi}{\\partial \\phi^ {2}} \\\\ \\end{array} \\tag{1.2.3}\n$$\n\n1. 3 以 \\(\\nabla^2\\) 表示拉普拉斯算符，试证明\n\n$$\n\\nabla^ {2} (u v) = v \\nabla^ {2} u + u \\nabla^ {2} v + 2 (\\nabla u) \\cdot (\\nabla v)\n$$\n\n【证法一】在一般正交曲线坐标系中，\\(\\nabla^{2}f\\) 的表达式为（见1.2题）\n\n$$\n\\nabla^ {2} f = \\frac {1}{h _ {1} h _ {2} h _ {3}} \\left[ \\frac {\\partial}{\\partial u _ {1}} \\left(\\frac {h _ {2} h _ {3}}{h _ {1}} \\frac {\\partial f}{\\partial u _ {1}}\\right) + \\frac {\\partial}{\\partial u _ {2}} \\left(\\frac {h _ {3} h _ {1}}{h _ {2}} \\frac {\\partial f}{\\partial u _ {2}}\\right) + \\frac {\\partial}{\\partial u _ {3}} \\left(\\frac {h _ {1} h _ {2}}{h _ {3}} \\frac {\\partial f}{\\partial u _ {3}}\\right) \\right]\n$$",
+  "region_results": [
+    {
+      "bbox": [
+        136,
+        68,
+        156,
+        82
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 327,
+      "chars": 1
+    },
+    {
+      "bbox": [
+        456,
+        67,
+        582,
+        83
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 359,
+      "chars": 6
+    },
+    {
+      "bbox": [
+        249,
+        108,
+        606,
+        146
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1405,
+      "chars": 213
+    },
+    {
+      "bbox": [
+        836,
+        116,
+        930,
+        135
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 391,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        224,
+        153,
+        810,
+        232
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 3140,
+      "chars": 552
+    },
+    {
+      "bbox": [
+        838,
+        203,
+        931,
+        221
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 390,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        134,
+        238,
+        903,
+        399
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 6030,
+      "chars": 1069
+    },
+    {
+      "bbox": [
+        839,
+        374,
+        932,
+        391
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 438,
+      "chars": 10
+    },
+    {
+      "bbox": [
+        104,
+        408,
+        934,
+        475
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1233,
+      "chars": 127
+    },
+    {
+      "bbox": [
+        149,
+        480,
+        773,
+        500
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 891,
+      "chars": 82
+    },
+    {
+      "bbox": [
+        170,
+        507,
+        867,
+        546
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 2780,
+      "chars": 451
+    },
+    {
+      "bbox": [
+        851,
+        552,
+        933,
+        570
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 344,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        151,
+        577,
+        573,
+        596
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 483,
+      "chars": 19
+    },
+    {
+      "bbox": [
+        276,
+        604,
+        767,
+        688
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 2922,
+      "chars": 555
+    },
+    {
+      "bbox": [
+        853,
+        659,
+        934,
+        676
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 344,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        105,
+        696,
+        230,
+        714
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 311,
+      "chars": 5
+    },
+    {
+      "bbox": [
+        202,
+        723,
+        841,
+        807
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 3984,
+      "chars": 763
+    },
+    {
+      "bbox": [
+        854,
+        778,
+        934,
+        796
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 375,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        151,
+        815,
+        547,
+        834
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 609,
+      "chars": 32
+    },
+    {
+      "bbox": [
+        305,
+        841,
+        738,
+        858
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 937,
+      "chars": 89
+    },
+    {
+      "bbox": [
+        151,
+        866,
+        837,
+        885
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 734,
+      "chars": 45
+    },
+    {
+      "bbox": [
+        175,
+        893,
+        868,
+        932
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 2655,
+      "chars": 427
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2318,
+    "completion_tokens": 1908,
+    "total_tokens": 4226
+  },
+  "layout_ms": 3859,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "3ba63c6d6832191223cba319be9a01599f27a7ccb96a208f82359e99ac24a969",
+  "schema": 1,
+  "cache_key": "de10e573cc7fc721ccce63bda6fe760a3b992e4c85d2d5deecdb31a5fac34344",
+  "pdf_page": 20,
+  "source": "D:\\Work\\Problem-Solving-Book\\林璇英电动力学题解做题本\\电动力学题解-第三版-林璇英.pdf",
+  "render_seconds": 0.063,
+  "ocr_seconds": 35.078
+}

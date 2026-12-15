@@ -1,0 +1,24 @@
+\begin{tikzpicture}[scale=0.95]
+  % Two spacecraft A and B moving in opposite directions along y at c/2, separated by d
+  \draw[axis] (0,0) -- (2.8,0) node[right] {$x$};
+  \draw[axis] (0,0) -- (0,3.0) node[left] {$y$};
+  \node[below left] at (0,0) {$O$};
+  \node[left] at (0,1.5) {$\Sigma$};
+  % Trajectory lines
+  \draw[dashed] (0.7,0.4) -- (0.7,2.8);
+  \draw[dashed] (2.0,0.0) -- (2.0,2.4);
+  % Spacecraft A (moving down)
+  \draw[thick] (0.55,2.5) -- (0.85,2.5) -- (0.85,2.15) -- (0.70,1.95) -- (0.55,2.15) -- cycle;
+  \node[left] at (0.55,2.35) {\small A};
+  \draw[->] (0.45,2.4) -- (0.45,2.0) node[left,pos=0.5] {\small $\frac{c}{2}$};
+  % Spacecraft B (moving up)
+  \draw[thick] (1.85,0.35) -- (2.15,0.35) -- (2.15,0.70) -- (2.00,0.90) -- (1.85,0.70) -- cycle;
+  \node[right] at (2.15,0.5) {\small B};
+  \draw[->] (2.25,0.45) -- (2.25,0.85) node[right,pos=0.5] {\small $\frac{c}{2}$};
+  % Closest approach dash-dot line
+  \draw[dash dot] (0.7,1.5) -- (2.0,1.5);
+  \draw[<->] (0.7,-0.25) -- (2.0,-0.25) node[midway,fill=white,inner sep=1pt] {$d$};
+  \draw (0.7,-0.1) -- (0.7,-0.35);
+  \draw (2.0,-0.1) -- (2.0,-0.35);
+  \node[below=6pt] at (1.35,-0.35) {\small 图 5.17(1)};
+\end{tikzpicture}

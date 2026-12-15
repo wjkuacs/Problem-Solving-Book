@@ -1,0 +1,23 @@
+\begin{tikzpicture}[scale=0.95]
+  % Square planar quadrupole side a, diagonal at angle theta to x-axis
+  \draw[axis] (-1.6,0) -- (2.1,0) node[below] {$x$};
+  \draw[axis] (0,-1.6) -- (0,2.1) node[left] {$y$};
+  \node[below left] at (0,0) {$O$};
+  % Diagonal at 35 deg, radius 1.25
+  \coordinate (Q1) at (35:1.25);
+  \coordinate (Q2) at (125:1.25);
+  \coordinate (Q3) at (215:1.25);
+  \coordinate (Q4) at (305:1.25);
+  \draw[thick] (Q1) -- (Q2) -- (Q3) -- (Q4) -- cycle;
+  \draw (Q1) -- (Q3);
+  \draw (0.42,0) arc (0:35:0.42) node[midway,right=-1pt] {\small $\theta$};
+  \filldraw[fill=white,thick] (Q1) circle (0.08) node[above right=1pt] {$q$};
+  \filldraw[fill=white,thick] (Q2) circle (0.08) node[left=2pt] {$-q$};
+  \filldraw[fill=white,thick] (Q3) circle (0.08) node[below=2pt] {$q$};
+  \filldraw[fill=white,thick] (Q4) circle (0.08) node[right=2pt] {$-q$};
+  \path (Q1) -- (Q2) node[midway,above] {$a$};
+  \path (Q2) -- (Q3) node[midway,left] {$a$};
+  \path (Q3) -- (Q4) node[midway,below] {$a$};
+  \path (Q4) -- (Q1) node[midway,right] {$a$};
+  \node[below=6pt] at (0.2,-1.65) {\small 图 2.70};
+\end{tikzpicture}

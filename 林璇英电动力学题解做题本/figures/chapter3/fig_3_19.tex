@@ -1,0 +1,17 @@
+\begin{tikzpicture}[scale=0.95]
+  % Total internal reflection at interface
+  \draw[thick] (-1.8,0) -- (1.8,0);
+  \draw[dashed] (0,-0.4) -- (0,1.9) node[right] {$N$};
+  \node[above left] at (-0.7,0.05) {\small $\varepsilon_1,\mu_1$};
+  \node[below left] at (-0.7,-0.05) {\small $\varepsilon_2,\mu_2$};
+  \node[below right] at (0.4,-0.05) {\small $\varepsilon_2\mu_2<\varepsilon_1\mu_1$};
+  % Critical ray
+  \draw[dashed] (-1.6,0.5) -- (0,0);
+  \draw (0,0.45) arc (90:162:0.45) node[above] {\small $\theta_c$};
+  % Incident ray theta1 > theta_c
+  \draw[->] (-1.4,1.2) -- (0,0);
+  \draw[->] (0,0) -- (1.4,1.2);
+  \draw (0,0.85) arc (90:139:0.85) node[above left=-2pt] {\small $\theta_1$};
+  \node[above] at (0.95,0.9) {\small 全反射};
+  \node[below=6pt] at (0,-0.45) {\small 图 3.19(1)};
+\end{tikzpicture}
