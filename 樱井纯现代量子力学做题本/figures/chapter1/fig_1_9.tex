@@ -1,0 +1,40 @@
+\begin{tikzpicture}[scale=1.15,>=Latex]
+  % 3D coordinate axes
+  \coordinate (O) at (0,0);
+  \coordinate (X) at (-1.5,-1.05);
+  \coordinate (Y) at (2.8,0);
+  \coordinate (Z) at (0,2.8);
+  % Unit vector n and its projection on xy-plane
+  \coordinate (P) at (1.05,-0.55);
+  \coordinate (N) at (1.05,2.25);
+
+  % Exact intersections for parallelogram on xy-plane:
+  % P + t*(1,0) hits O--X at (-0.7857, -0.55)
+  \coordinate (Px) at (-0.786,-0.55);
+  % P + s*(1.5,1.05) hits O--Y at (1.8357, 0)
+  \coordinate (Py) at (1.836,0);
+
+  % Axes
+  \draw[axis] (O) -- (X) node[below left] {$x$};
+  \draw[axis] (O) -- (Y) node[below] {$y$};
+  \draw[axis] (O) -- (Z) node[left] {$z$};
+
+  % Dashed drop lines
+  \draw[dashed,thin] (N) -- (P);
+  \draw[dashed,thin] (P) -- (Py);
+  \draw[dashed,thin] (P) -- (Px);
+
+  % Projection line on xy-plane
+  \draw[thin] (O) -- (P);
+
+  % Vector n
+  \draw[->,very thick] (O) -- (N) node[above right] {$\hat{\vec{n}}$};
+
+  % Polar angle beta (between z-axis and n)
+  \draw[thin] (0,0.85) arc[start angle=90, end angle=65, radius=0.85];
+  \node at (0.2,1.08) {$\beta$};
+
+  % Azimuthal angle alpha (between x-axis and projection P)
+  \draw[thin] (-0.52,-0.364) arc[start angle=215, end angle=332.35, radius=0.635];
+  \node at (0.12,-0.83) {$\alpha$};
+\end{tikzpicture}

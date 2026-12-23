@@ -1,0 +1,389 @@
+{
+  "mode": "region",
+  "regions": 28,
+  "markdown": "散射\n\n(a) 推导 \\(s\\) 波 \\((l = 0)\\) 相移的表达式. （求解这个简单的问题，你不需要知道球贝塞尔函数的详细性质！）\n\n(b) 在极端低能极限 \\(k \\to 0\\) 下，总截面 \\(\\sigma[\\sigma = \\int (d\\sigma / d\\Omega)d\\Omega]\\) 是什么？将你的答案与几何截面 \\(\\pi a^2\\) 相比较。可以不必证明而假设：\n\n$$\n\\frac {d \\sigma}{d \\Omega} = | f (\\theta) | ^ {2},\n$$\n\n$$\nf (\\theta) = \\left(\\frac {1}{k}\\right) \\sum_ {l = 0} ^ {\\infty} (2 l + 1) e ^ {i \\delta_ {l}} \\sin \\delta_ {l} P _ {l} (\\cos \\theta).\n$$\n\n6. 8 通过下列的位势，用 \\(\\delta_l = \\Delta(b)|_{b=l/k}\\) 求高能散射的相移，(a) 高斯型势，\\(V = V_0 \\exp(-r^2 / a^2)\\)，(b) 汤川势，\\(V = V_0 \\exp(-\\mu r) / \\mu r\\)。证明这样的一种说法的正确性：在 \\(l \\gg kR\\) 时，随 \\(l\\) (\\(k\\) 固定) 增加，\\(\\delta_l\\) 非常迅速地趋于零，其中 \\(R\\) 为势的“力程”。[\\(\\Delta(b)\\) 的公式在 (6.5.14) 式中给出。]\n\n## 6. 9 (a) 证明\n\n$$\n\\frac {\\hbar^ {2}}{2 m} \\langle \\mathbf {x} | \\frac {1}{E - H _ {0} + i \\varepsilon} | \\mathbf {x} ^ {\\prime} \\rangle = - i k \\sum_ {l} \\sum_ {m} Y _ {l} ^ {m} (\\hat {\\mathbf {r}}) Y _ {l} ^ {m *} (\\hat {\\mathbf {r}} ^ {\\prime}) j _ {l} (k r _ {< }) h _ {l} ^ {(1)} (k r _ {>}),\n$$\n\n其中 \\(r_{<}(r_{>})\\) 表示 \\(r\\) 和 \\(r'\\) 中比较小（比较大）的那个.\n\n(b) 对球对称势，李普曼-施温格方程能用球面波写成：\n\n$$\n\\left| E l m (+) \\right\\rangle = \\left| E l m \\right\\rangle + \\frac {1}{E - H _ {0} + i \\epsilon} V \\left| E l m (+) \\right\\rangle .\n$$\n\n利用（a），证明在 \\(\\mathbf{x}\\) 表象写出这个方程时，导致径向函数 \\(A_{l}(k;r)\\) 满足一个如下的方程：\n\n$$\n\\begin{array}{l} A _ {l} (k; r) = j _ {l} (k r) - \\frac {2 m i k}{\\hbar^ {2}} \\\\ \\times \\int_ {0} ^ {\\infty} j _ {l} (k r _ {< }) h _ {l} ^ {(1)} (k r _ {>}) V (r ^ {\\prime}) A _ {l} (k; r ^ {\\prime}) r ^ {\\prime 2} d r ^ {\\prime}. \\end{array}\n$$\n\n通过取 \\(r\\) 很大，还可得到\n\n$$\n\\begin{array}{l} f _ {l} (k) = e ^ {i \\delta_ {l}} \\frac {\\sin \\delta_ {l}}{k} \\\\ = - \\left(\\frac {2 m}{\\hbar^ {2}}\\right) \\int_ {0} ^ {\\infty} j _ {l} (k r) A _ {l} (k; r) V (r) r ^ {2} d r. \\end{array}\n$$\n\n## 6.10 考虑被一个排斥的 \\(\\delta\\) 壳形势\n\n$$\n\\left(\\frac {2 m}{\\hbar^ {2}}\\right) V (r) = \\gamma \\delta (r - R), \\quad (\\gamma > 0)\n$$\n\n的散射.\n\n(a) 建立一个方程，确定作为 \\(k\\) (\\(E = \\hbar^2 k^2 / 2m\\)) 的函数的 \\(s\\) 波相移 \\(\\delta_0\\).\n\n(b) 现在假定 \\(\\gamma\\) 非常大，\n\n$$\n\\gamma \\gg \\frac {1}{R}, k.\n$$\n\n证明：如果 \\(\\tan(kR)\\) 不靠近零，所得到的 \\(s\\) 波相移就像正文中讨论的硬球散射的结果。还要证明当 \\(\\tan(kR)\\) 接近于零（但不精确为零），就可能有共振行为；即，随 \\(k\\) 增大，\\(\\cot\\delta_{0}\\) 从正的一边通过零。保留 \\(1/\\gamma\\) 量级的项，近似地确定共振的位置；将它们与这样的一个粒子的束缚态能量比较，该粒子被禁闭在一个相同半径的球势阱\n\n$$\nV = 0, \\quad r <  R; \\quad V = \\infty , \\quad r > R\n$$\n\n的内部，还要求一个由\n\n$$\n\\Gamma = \\frac {- 2}{[ d (\\cot \\delta_ {0}) / d E ] | _ {E = E _ {r}}}\n$$\n\n定义的共振宽度\\(\\Gamma\\)的近似表达式，特别要注意，当\\(\\gamma\\)变得很大的时候，共振就变得非常的尖锐。（注意：对这个问题的一种不同且更为精致的做法请见Gottfried 1966，131～141页，其中讨论了由\\(A_{i}\\)",
+  "region_results": [
+    {
+      "bbox": [
+        96,
+        20,
+        131,
+        33
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 405,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        449,
+        19,
+        659,
+        35
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 265,
+      "chars": 11
+    },
+    {
+      "bbox": [
+        141,
+        63,
+        190,
+        77
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 203,
+      "chars": 2
+    },
+    {
+      "bbox": [
+        140,
+        83,
+        983,
+        118
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 671,
+      "chars": 65
+    },
+    {
+      "bbox": [
+        141,
+        123,
+        984,
+        160
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 984,
+      "chars": 124
+    },
+    {
+      "bbox": [
+        363,
+        166,
+        497,
+        194
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 484,
+      "chars": 54
+    },
+    {
+      "bbox": [
+        353,
+        202,
+        722,
+        233
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 968,
+      "chars": 137
+    },
+    {
+      "bbox": [
+        91,
+        237,
+        984,
+        295
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 2172,
+      "chars": 264
+    },
+    {
+      "bbox": [
+        93,
+        299,
+        227,
+        314
+      ],
+      "label": "paragraph_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 312,
+      "chars": 11
+    },
+    {
+      "bbox": [
+        282,
+        320,
+        842,
+        349
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1827,
+      "chars": 282
+    },
+    {
+      "bbox": [
+        140,
+        354,
+        602,
+        369
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 531,
+      "chars": 51
+    },
+    {
+      "bbox": [
+        141,
+        375,
+        616,
+        389
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 437,
+      "chars": 27
+    },
+    {
+      "bbox": [
+        356,
+        397,
+        774,
+        423
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 875,
+      "chars": 136
+    },
+    {
+      "bbox": [
+        140,
+        429,
+        899,
+        445
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 671,
+      "chars": 67
+    },
+    {
+      "bbox": [
+        323,
+        453,
+        800,
+        513
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1625,
+      "chars": 247
+    },
+    {
+      "bbox": [
+        142,
+        519,
+        363,
+        535
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 328,
+      "chars": 17
+    },
+    {
+      "bbox": [
+        349,
+        541,
+        727,
+        603
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1437,
+      "chars": 207
+    },
+    {
+      "bbox": [
+        93,
+        609,
+        393,
+        624
+      ],
+      "label": "paragraph_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 422,
+      "chars": 31
+    },
+    {
+      "bbox": [
+        413,
+        630,
+        727,
+        660
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 671,
+      "chars": 90
+    },
+    {
+      "bbox": [
+        152,
+        664,
+        226,
+        679
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 250,
+      "chars": 4
+    },
+    {
+      "bbox": [
+        151,
+        685,
+        742,
+        700
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 719,
+      "chars": 77
+    },
+    {
+      "bbox": [
+        152,
+        706,
+        363,
+        721
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 312,
+      "chars": 24
+    },
+    {
+      "bbox": [
+        525,
+        728,
+        611,
+        754
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 375,
+      "chars": 31
+    },
+    {
+      "bbox": [
+        151,
+        760,
+        985,
+        837
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1655,
+      "chars": 205
+    },
+    {
+      "bbox": [
+        407,
+        842,
+        734,
+        857
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 516,
+      "chars": 55
+    },
+    {
+      "bbox": [
+        152,
+        863,
+        355,
+        878
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 265,
+      "chars": 10
+    },
+    {
+      "bbox": [
+        461,
+        884,
+        677,
+        913
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 609,
+      "chars": 74
+    },
+    {
+      "bbox": [
+        151,
+        917,
+        987,
+        954
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 983,
+      "chars": 123
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 2896,
+    "completion_tokens": 1346,
+    "total_tokens": 4242
+  },
+  "layout_ms": 2922,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "7619d555f74eb7d57cc2609bc3a2fae7ccd546c2c99e28168a3341739d462b8e",
+  "schema": 1,
+  "cache_key": "a3c49c714e8d6e145c9afab2a056d1de3df188008c01c4f6893b7e0d914446c2",
+  "pdf_page": 336,
+  "source": "D:\\Work\\Problem-Solving-Book\\樱井纯现代量子力学做题本\\现代量子力学_第2版_樱井纯(J.J.Sakurai).pdf",
+  "render_seconds": 0.078,
+  "ocr_seconds": 24.047
+}

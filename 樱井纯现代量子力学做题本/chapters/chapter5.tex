@@ -1,0 +1,530 @@
+% 第 5 章：近似方法（共 42 题）
+\bookchapter{5}{近似方法}
+
+\begin{problem}{习题 5.1}{第 5 章\quad 近似方法}
+一个（一维）简谐振子受到一个微扰
+
+\[
+\lambda H _ {1} = b x,
+\]
+
+其中 $b$ 是一个实常数.
+
+(a) 计算基态的能移到最低的非零级.
+
+(b) 严格求解这个问题，并与（a）中得到的结果比较，可以不加证明地假定
+
+\[
+\langle u _ {n ^ {\prime}} | x | u _ {n} \rangle = \sqrt {\frac {\hbar}{2 m \omega}} (\sqrt {n + 1} \delta_ {n ^ {\prime}, n + 1} + \sqrt {n} \delta_ {n ^ {\prime}, n - 1}).
+\]
+\end{problem}
+
+\begin{problem}{习题 5.2}{第 5 章\quad 近似方法}
+在非简并的时间无关的微扰论中，在微扰能量本征态（ $|k\rangle$ ）中找到相应的无微扰本征态（ $|k^{(0)}\rangle$ ）的概率是什么？求解这个问题至 $g^{2}$ 级.
+\end{problem}
+
+\begin{problem}{习题 5.3}{第 5 章\quad 近似方法}
+考虑一个粒子处于一个二维势阱中
+
+\[
+V _ {0} = \left\{ \begin{array}{l l} 0, & \mbox{\songti 对于} 0 \leqslant x \leqslant L, 0 \leqslant y \leqslant L \\ \infty & \mbox{\songti 其他}. \end{array} \right.
+\]
+
+写出基态和第一激发态的能量本征函数。现在加入一个如下形式的时间无关微扰：
+
+\[
+V _ {1} = \left\{ \begin{array}{l l} \lambda x y, & \mbox{\songti 对于} 0 \leqslant x \leqslant L, 0 \leqslant y \leqslant L \\ 0 & \mbox{\songti 其他}. \end{array} \right.
+\]
+
+求基态和第一激发态的零级能量本征函数和一级能移.
+\end{problem}
+
+\begin{problem}{习题 5.4}{第 5 章\quad 近似方法}
+考虑一个二维各向同性谐振子，其哈密顿量为
+
+\[
+H _ {0} = \frac {p _ {x} ^ {2}}{2 m} + \frac {p _ {y} ^ {2}}{2 m} + \frac {m \omega^ {2}}{2} (x ^ {2} + y ^ {2}).
+\]
+
+(a) 三个最低态的能量是什么？是否有简并？
+
+(b) 现在加入一个微扰
+
+\[
+V = \delta m \omega^ {2} x y,
+\]
+
+其中 $\delta$ 是一个远小于 1 的无量纲实数。找到这三个最低能态中每个态的零级能量本征右矢和相应的到一级的能量［即在 (a) 中得到的无微扰的能量加上一级能移］。
+
+(c) 精确求解 $H_{0} + V$ 问题. 与 (b) 中得到的微扰结果比较. [可使用 $\langle n' | x | n \rangle = \sqrt{\hbar / 2m\omega}\left(\sqrt{n+1}\delta_{n',n+1} + \sqrt{n}\delta_{n',n-1}\right)$.]
+\end{problem}
+
+\begin{problem}{习题 5.5}{第 5 章\quad 近似方法}
+对（5.1.50）式给出的一维谐振子和一个额外的微扰 $V=\frac{1}{2}\varepsilon m\omega^{2}x^{2}$ 建立（5.1.54）式。证明其他所有的矩阵元 $V_{k0}$ 为零。
+\end{problem}
+
+\begin{problem}{习题 5.6}{第 5 章\quad 近似方法}
+（取自 Merzbacher 1970.）一个稍微各向异性的三维谐振子有 $\omega_z \approx \omega_x = \omega_y$。一个带电粒子在这个振子的场中移动并在同时遭遇到一个在 $x$ 方向的均匀磁场。假定塞曼分裂与由各向异性产生的分裂可比，但小于 $h\omega$，计算到第一级的第一激发态各分量的能量。讨论各种极限情况。
+\end{problem}
+
+\begin{problem}{习题 5.7}{第 5 章\quad 近似方法}
+一个有非简并基态的单电子原子放在了一个 $z$ 方向的均匀电场中。通过考虑 $ez$ 在算出的一级微扰态矢上的期待值，得到基态感应电偶极矩的近似表达式。证明同一个表达式也可以从算出的二级的基态能移 $\Delta = -\alpha |\vec{E}|^2 / 2$ 得到。（注意：$\alpha$ 是极化度。）忽略自旋。
+\end{problem}
+
+\begin{problem}{习题 5.8}{第 5 章\quad 近似方法}
+估算下面给出的矩阵元（或期待值）。无论哪个为零，使用简单的对称性（或其他）论据，解释它为什么为零。
+
+(a) $\langle n = 2, l = 1, m = 0 | x | n = 2, l = 0, m = 0 \rangle$.
+
+(b) $\langle n = 2, l = 1, m = 0 | p_z | n = 2, l = 0, m = 0 \rangle$.
+
+［在（a）和（b）中，$|nlm\rangle$ 表示一个忽略了自旋的非相对论氢原子的能量本征右矢。］
+
+(c) 一个量子数为 $j=9/2$，$m=7/2$，$l=4$ 的电子在中心势场的 $\langle L_{z} \rangle$
+
+(d) 一个 $s$ 态电子偶素的 $\langle$ 单态，$m_S = 0 \mid S_z^{(\epsilon -)} - S_z^{(\epsilon +)} \mid$ 三重态，$m_S = 0 \rangle$.
+
+(e) 一个氢分子基态的 $\langle S^{(1)} \cdot S^{(2)} \rangle$.
+\end{problem}
+
+\begin{problem}{习题 5.9}{第 5 章\quad 近似方法}
+一个由 $|n, l=1, m=\pm 1, 0\rangle$（忽略自旋）描绘的 $p$ 轨道电子受到一个势
+
+\[
+V = \lambda (x ^ {2} - y ^ {2}) \quad (\lambda = \mbox{\songti 常数}).
+\]
+
+的作用
+
+(a) 求出“正确”的、使该微扰对角化的零级能量本征态。不必详细地估算能移，但要证明原来的三重简并现在已被完全解除。
+
+(b) 因为 $V$ 是时间反演不变的且不再存在任何简并，我们期待在 (a) 中得到的每一个能量本征态在时间反演下都变到它自身（最多差一个相因子或符号）。明确地检查这点。
+\end{problem}
+
+\begin{problem}{习题 5.10}{第 5 章\quad 近似方法}
+考虑一个无自旋的粒子处于一个二维无穷深方势阱
+
+\[
+V = \left\{ \begin{array}{l l} 0, & \mbox{\songti 对} 0 \leqslant x \leqslant a, 0 \leqslant y \leqslant a \\ \infty , & \mbox{\songti 其他}. \end{array} \right.
+\]
+
+中.
+
+(a) 三个最低态的能量本征值是什么？存在任何简并吗？
+
+(b) 现在加入一个势
+
+\[
+V _ {1} = \lambda x y, \quad 0 \leqslant x \leqslant a, 0 \leqslant y \leqslant a.
+\]
+
+取其为弱微扰，回答下述问题：
+
+(i) 对这三个态中的每一个，由微扰引起的能移对 $\lambda$ 是线性的还是二次的？
+
+(ii) 得到精确到 $\lambda$ 阶的三个最低态的能移的表达式，（不必计算可能出现的积分。）
+
+（iii）对这三个能态，画出无微扰和无着微扰时的能级扰态定地指明哪个无微扰态联系着哪个微扰态。
+\end{problem}
+
+\begin{problem}{习题 5.11}{第 5 章\quad 近似方法}
+一个双态系统的哈密顿量矩阵能被写为
+
+\[
+\mathcal {H} = \left( \begin{array}{c c} E _ {1} ^ {0} & \lambda \Delta \\ \lambda \Delta & E _ {2} ^ {0} \end{array} \right)
+\]
+
+很清楚，无微扰问题（$\lambda = 0$）的能量本征函数由
+
+\[
+\phi_ {1} ^ {(0)} = \left( \begin{array}{c} 1 \\ 0 \end{array} \right), \qquad \phi_ {2} ^ {(0)} = \left( \begin{array}{c} 0 \\ 1 \end{array} \right)
+\]
+
+给出.
+
+(a) 精确求解这个问题以找到能量本征函数 $\psi_{1}$ 和 $\psi_{2}$，及能量本征值 $E_{1}$ 和 $E_{2}$.
+
+(b) 假定 $\lambda |\Delta| \ll |E_1^0 - E_2^0|$ 的使用时征函数微扰论，求能量样的问题到一级的能量本征函数和到二级的能量本征值，并与 (a) 中得到的准确结果比
+
+(c) 假定两个无微扰的能量是“几乎简并”的，即
+
+\[
+\left| E _ {1} ^ {0} - E _ {2} ^ {0} \right| \ll \lambda | \Delta |.
+\]
+
+证明（a）中得到的精确结论应常像这个问题 $E_{1}^{*}$ 严格等于 $E_{2}^{*}$，而把简则微结论应用于这个问题时所期待的结果。
+\end{problem}
+
+\begin{problem}{习题 5.12}{第 5 章\quad 近似方法}
+（这是一个棘手的问题，因为在第一个态和第二个态之间的简并在第一级没有被解除。也可参看Gottfried 1966，397页，习题1.）这个问题取自于Schiff 1968，295页，习题4.一个具有三个无微扰态的系统由微扰哈密顿量矩阵
+
+\[
+\left( \begin{array}{c c c} E _ {1} & 0 & a \\ 0 & E _ {1} & b \\ a ^ {*} & b ^ {*} & E _ {2} \end{array} \right)
+\]
+
+描述，其中 $E_{2} > E_{1}$。a 和 b 两个量被看作微扰，它们是相同量级但比 $E_{2} - E_{1}$ 小的量。使用二级非简并微扰论计算微扰的本征值。（这个过程正确吗？）然后，对角化这个矩阵以找到精确的本征值。最后，使用二级简并微扰论。比较得到的三个结果。
+\end{problem}
+
+\begin{problem}{习题 5.13}{第 5 章\quad 近似方法}
+在下述情况下计算氢的 $2S_{1/2}$ 和 $2P_{1/2}$ 能级的斯塔克效应，在那里场 $\varepsilon$ 足够的弱以至 $e\in a_0$ 小于精细结构，但要计入兰姆位移 $\delta$ ($\delta=1,057\text{MHz}$)（即在计算中忽略 $2P_{3/2}$ 能级）。证明：当 $e\in a_0\ll\delta$ 时，能移对 $\varepsilon$ 是二次的；而当 $e\in a_0\gg\delta$ 时，能移对 $\varepsilon$ 是线性的。（所需的径向积分是 $\langle 2s|r|2p\rangle = 3\sqrt{3}a_0$。）简要地讨论这个问题的时间反演结果（如果有的话）。这个问题取自于 Gottfried 1966，习题 7-3.
+\end{problem}
+
+\begin{problem}{习题 5.14}{第 5 章\quad 近似方法}
+忽略自旋-轨道力和相对论修正（兰姆位移），计算氢原子的 $n = 3$ 能级的最低非零级斯塔克效应，不仅求对最低非零级的能移，而且还要求相应的零级本征右矢.
+\end{problem}
+
+\begin{problem}{习题 5.15}{第 5 章\quad 近似方法}
+假定电子具有一个类似于自旋磁矩（即正比于 $\sigma$ 的 $\mu_{el}$）的非常小的内禀电偶极矩。把假定的一 $\mu_{el} \cdot E$ 相互作用视为一个小微扰，在不存在任何外部电磁场的情况下，定性地讨论钠原子（$Z=11$）的能级是如何改变的。能级移动是一级的还是二级的？明确指出哪些态彼此相混合，求受微扰影响的最低能级的能移表达式。自始至终假设只有价电子经受假定的相互作用。
+\end{problem}
+
+\begin{problem}{习题 5.16}{第 5 章\quad 近似方法}
+考虑一个粒子被一个球对称势 $V(r)$ 束缚于一个固定的中心.
+
+(a) 对所有的 s 态，基态和激发态，证明
+
+\[
+\left| \psi (0) \right| ^ {2} = \left(\frac {m}{2 \pi \hbar^ {2}}\right) \left\langle \frac {d V}{d r} \right\rangle .
+\]
+
+(b) 对一个三维各向同性、实和氢现这等的基态，检验上发关系。关意：实际上发现这个关系在猜测一个夸克和一个反夸克间势的形式时是很有用的
+\end{problem}
+
+\begin{problem}{习题 5.17}{第 5 章\quad 近似方法}
+(a) 一个刚性转子处于一个垂直于其转轴的磁场中，假设它的哈密顿量具有如下形式（Merzbacher 1970，习题 17-1）
+
+\[
+\mathrm{AL} ^ {2} + \mathrm{BL} _ {\mathrm{z}} + \mathrm{CL} _ {\mathrm{y}}
+\]
+
+如果磁场的二次项被忽略的话. 假设 $B \gg C$，将微扰论用到最低非零级以获得近似的能量本征值.
+
+(b) 考虑一个单电子（如，碱金属）原子的矩阵元
+
+\[
+\langle n ^ {\prime} l ^ {\prime} m _ {l} ^ {\prime} m _ {s} ^ {\prime} | (3 z ^ {2} - r ^ {2}) | n l m _ {l} m _ {s} \rangle ,
+\]
+
+\[
+\langle n ^ {\prime} l ^ {\prime} m _ {l} ^ {\prime} m _ {s} ^ {\prime} | x y | n l m _ {l} m _ {s} \rangle .
+\]
+
+对 $\Delta l$，$\Delta m_{l}$ 和 $\Delta m_{s}$ 写出选择定则。证明你的答案是合理的。
+\end{problem}
+
+\begin{problem}{习题 5.18}{第 5 章\quad 近似方法}
+对基态氢原子 $\left[\langle\vec{x}|0\rangle=(1/\sqrt{\pi a_{0}^{3}})e^{-r/a_{0}}\right]$ 计算二次塞曼效应，它是由于取到第一级的哈密顿量中通常被忽略的 $e^{2}\vec{A}^{2}/2m_{e}c^{2}$ 项引起的。把能移写成
+
+\[
+\Delta = - \frac {1}{2} \chi \vec{B} ^ {2}
+\]
+
+并求抗磁磁化率 $\chi$ 的表达式，下述定积分可能是有用的
+
+\[
+\int_ {0} ^ {\infty} e ^ {- \alpha r} r ^ {n} d r = \frac {n !}{\alpha^ {n + 1}},
+\]
+\end{problem}
+
+\begin{problem}{习题 5.19}{第 5 章\quad 近似方法}
+（Merzbacher 1970，448页，习题11.）对氦（He）的波函数，使用
+
+\[
+\psi (\vec{x} _ {1}, \vec{x} _ {2}) = (Z _ {\mbox{\songti 有效}} ^ {3} / \pi a _ {0} ^ {3}) \exp \left[ \frac {- Z _ {\mbox{\songti 有效}} (r _ {1} + r _ {2})}{a _ {0}} \right]
+\]
+
+其中 $Z_{\mbox{\songti 有效}}=2-5/16$，它是使用变分法得到的。抗磁磁化率的测量值是 $1.88 \times 10^{-6}\,\mathrm{cm}^{3}/\mathrm{mole}$。
+
+如果系统处在由矢势 $\vec{A} = (1 / 2)\vec{B}\times \vec{r}$ 描写的一个均匀磁场中，使用对于在磁场中原子电子的哈密顿量，确定一个零角动量态的到 $B^{2}$ 量级的能量变化.
+
+用 $E = -(1 / 2)\chi B^2$ 定义原子的抗磁磁化率 $\chi$ ，计算基态氦原子的 $\chi$ ，并将其与测量值比较.
+\end{problem}
+
+\begin{problem}{习题 5.20}{第 5 章\quad 近似方法}
+使用试探波函数
+
+\[
+\langle x | \widetilde {0} \rangle = e ^ {- \beta | x |}
+\]
+
+其中 $\beta$ 作为变分参数，估算一维简谐振子的基态能量。可以使用
+
+\[
+\int_ {0} ^ {\infty} e ^ {- a x} x ^ {n} d x = \frac {n !}{\alpha^ {n + 1}}.
+\]
+\end{problem}
+
+\begin{problem}{习题 5.21}{第 5 章\quad 近似方法}
+以
+
+\[
+\psi = \left\{ \begin{array}{l l} c (\alpha - | x |), & | x | <  \alpha \\ 0, & | x | > \alpha \end{array} \right. \quad (\alpha \mbox{\songti 为变分参数})
+\]
+
+作为试探波函数，用变分法估算微分方程
+
+\[
+\frac {d ^ {2} \psi}{d x ^ {2}} + (\lambda - | x |) \psi = 0, \mbox{\songti 对} | x | \rightarrow \infty \quad \psi \rightarrow 0
+\]
+
+的最小本征值（$\lambda$）（注意：$d\psi/dx$ 在 $x=0$ 处是不连续的）。下列数值对该问题可能是有用的
+
+\[
+3 ^ {1 / 3} = 1. 4 4 2, \quad 5 ^ {1 / 3} = 1. 7 1 0, \quad 3 ^ {2 / 3} = 2. 0 8 0, \quad \pi^ {2 / 3} = 2. 1 4 5.
+\]
+
+可以证明最小本征值的精确值是1.019.
+\end{problem}
+
+\begin{problem}{习题 5.22}{第 5 章\quad 近似方法}
+考虑一个一维简谐振子，它的经典角频率是 $\omega_{0}$。已知在 $t < 0$ 时，它处于基态。在 $t > 0$ 时，还存在一个时间相关的势
+
+\[
+V (t) = F _ {0} x \cos \omega t,
+\]
+
+其中，$F_{0}$ 在空间和时间上都是常数。使用时间相关微扰论到最低的非零级，求作为时间函数的期待值 $\langle x\rangle$。这个做法对 $\omega \simeq \omega_{0}$ 适用吗？[可以使用 $\langle n^{\prime}|x|n\rangle = \sqrt{\hbar/2m\omega_{0}}(\sqrt{n+1}\delta_{n^{\prime},n+1} + \sqrt{n}\delta_{n^{\prime},n-1})$.]
+\end{problem}
+
+\begin{problem}{习题 5.23}{第 5 章\quad 近似方法}
+一个一维谐振子在 $t < 0$ 时处于它的基态。在 $t \geq 0$ 时，它受到一个沿 $x$ 方向的时间相关但在空间上均匀的力（不是势！）的作用
+
+\[
+F (t) = F _ {0} e ^ {- t / \tau}.
+\]
+
+(a) 将时间相关的微扰论用到第一级，求振子在 $t > 0$ 时处于它的第一激发态的概率。证明该表达式在 $t \to \infty$（$\tau$ 有限）的极限与时间无关。这是合理的还是令人吃惊的？
+
+(b) 能发现更高的激发态吗？可使用
+
+\[
+\langle n ^ {\prime} | x | n \rangle = \sqrt {\hbar / 2 m \omega} (\sqrt {n} \delta_ {n ^ {\prime}, n - 1} + \sqrt {n + 1} \delta_ {n ^ {\prime}, n + 1}).
+\]
+\end{problem}
+
+\begin{problem}{习题 5.24}{第 5 章\quad 近似方法}
+考虑一个粒子被束缚在一个简谐振子势中。最初（$t<0$）它处于基态。在 $t=0$ 时，一个形式为
+
+\[
+H ^ {\prime} (x, t) = A x ^ {2} e ^ {- t / \tau}
+\]
+
+的微扰加了进来，使用时，系关微扰到，计算在足够长跃迁间（t > 给）后，系统跃迁到一个给定的激态的概率。考虑所有态。
+\end{problem}
+
+\begin{problem}{习题 5.25}{第 5 章\quad 近似方法}
+一个双态系统的无微扰哈密顿量由
+
+\[
+H _ {0} = \left( \begin{array}{c c} E _ {1} ^ {0} & 0 \\ 0 & E _ {2} ^ {0} \end{array} \right)
+\]
+
+给出。除此之外还存在一个时间相关的微扰
+
+\[
+V (t) = \left( \begin{array}{c c} 0 & \lambda \cos \omega t \\ \lambda \cos \omega t & 0 \end{array} \right) (\lambda \mbox{\songti 是实数}).
+\]
+
+(a) 系统在 $t = 0$ 时处于由下式表示的第一个态
+
+使用时间相关微扰论并假定 $E_{1}^{0}-E_{2}^{0}$ 不靠近 $\pm h\omega$，推导找到该系统处于由下式表示的第二个态 $\begin{pmatrix}0\\1\end{pmatrix}$
+
+的、作为 $t(t > 0)$ 的函数的概率.
+
+(b) 为什么当 $E_{1}^{0}-E_{2}^{0}$ 接近 $\pm\hbar\omega$ 时，这个做法就不适用了？
+\end{problem}
+
+\begin{problem}{习题 5.26}{第 5 章\quad 近似方法}
+一个角频率为 $\omega$ 的一维简谐振子受到一个空间均匀但时间相关的力（不是势！）
+
+\[
+F (t) = \frac {(F _ {0} \tau / \omega)}{(\tau^ {2} + t ^ {2})}, - \infty <  t <  \infty
+\]
+
+的作用，在 $t = -\infty$ 时该振子处于基态。使用到一级的时间相关微积分，计算振子在 $t = +\infty$ 时处于第一激发态的概率。
+
+对专家们的挑战： $F(t)$  是这样归一化的，以致给予振子的冲量
+
+\[
+\int F (t) d t
+\]
+
+总是一样的，即不依赖于 $\tau$；甚至在 $\tau \gg 1 / \omega$ 时，激发的概率基本上是可忽略的。这是否合理？[x 的矩阵元为 $\langle n' | x | n \rangle = (\hbar / 2m\omega)^{1/2} (\sqrt{n}\delta_{n', n-1} + \sqrt{n+1}\delta_{n', n+1})$.]
+\end{problem}
+
+\begin{problem}{习题 5.27}{第 5 章\quad 近似方法}
+考虑一个在某时间相关势的影响下做一维运动的粒子。假设这个问题的能级和相应的本征函数都是已知的。现在使这个粒子受到一个由时间相关势描述的移动脉冲的作用
+
+\[
+V (t) = A \delta (x - c t).
+\]
+
+(a) 假设知道粒子在 $t = u(x)$ 时处于统在 $t$ 它的能量本征数是 $\langle x | t = u_f(x)\rangle$。求系统在 $t = +\infty$ 时处于能量本征函数为 $\langle x | f\rangle = u_f(x)$ 的激发态的概率。
+
+(b) 通过把 $\delta$ 函数脉冲看作是谐波微扰的叠加，从物理上解释（a）中的结果；回顾
+
+\[
+\delta (x - c t) = \frac {1}{2 \pi c} \int_ {- \infty} ^ {\infty} d \omega e ^ {i \omega [ (x / c) - t ]}.
+\]
+
+强调能量守恒所起的作用，该守恒律即使在量子力学中也成立，只要微扰已经打开了很长的时间。
+\end{problem}
+
+\begin{problem}{习题 5.28}{第 5 章\quad 近似方法}
+一个处于基态 $[ (n,l,m) = (1,0,0)]$ 的氢原子被加入一个电容器的极板之间。现在加入一个如下的时间相关但空间为 $x$ 的电场（不是势！）
+
+\[
+\vec{E} = \left\{ \begin{array}{l l} 0, & t <  0 \\ \vec{E} _ {0} e ^ {- t / \tau}, & t > 0 \end{array} \right. (\vec{E} _ {0} \mbox{\songti 在正} z \mbox{\songti 方向}).
+\]
+
+使用一级时间相关微扰论，计算在 $t \gg \tau$ 时，发现这个原子在三个 $2p$ 态 $(n, l, m) = (2, 1, \pm 1$ 或 $0)$ 中的每一个态的概率。对 $2s$ 态 $(n, l, m) = (2, 0, 0)$ 重复这个问题。不需要试图计算径向积分，但要完成所有的其他积分（对角度和时间）。
+\end{problem}
+
+\begin{problem}{习题 5.29}{第 5 章\quad 近似方法}
+考虑由两个自旋 $1/2$ 的粒子组成的复合系统。在 $t < 0$ 时，哈密顿量不依赖于自旋，并能通过恰当地调整能标使其为零。在 $t > 0$ 时，哈密顿量由
+
+\[
+H = \left(\frac {4 \Delta}{\hbar^ {2}}\right) \vec{S} _ {1} \cdot \vec{S} _ {2}
+\]
+
+给出. 假定在 $t \leqslant 0$ 时，系统处于 $|+-\rangle$ 态. 作为时间的函数，找出它处于如下几个态：$|++\rangle$，$|+-\rangle$，$|-+\rangle$ 和 $|--\rangle$ 中的每一个态的概率.
+
+(a) 通过精确地求解这个问题.
+
+(b) 通过在下面的条件下求解这个问题：假设一级时间相关微扰论是有效的，而 $H$ 作为微扰在 $t = 0$ 时加入。在什么条件下，（b）给出正确的结果？
+\end{problem}
+
+\begin{problem}{习题 5.30}{第 5 章\quad 近似方法}
+考虑一个 $E_{1} < E_{2}$ 的双能级系统。存在一个时间相关的势，它以如下方式联系着这两个能级：
+
+\[
+V _ {1 1} = V _ {2 2} = 0, \quad V _ {1 2} = \gamma e ^ {i \varphi l}, \quad V _ {2 1} = \gamma e ^ {- i \varphi l} \quad (\gamma \mbox{\songti 为实数})
+\]
+
+已知在 $t = 0$ 时，只有较低的能级被占据，即 $c_{1}(0) = 1, c_{2}(0) = 0.$
+
+(a) 通过精确求解耦合微分方程
+
+\[
+i \hbar \dot {c} _ {k} = \sum_ {n = 1} ^ {2} V _ {k n} (t) e ^ {i \omega_ {k n} t} c _ {n}, \quad (k = 1, 2)
+\]
+
+求 $t > 0$ 时的 $\left|c_{1}(t)\right|^{2}$ 和 $\left|c_{2}(t)\right|^{2}$.
+
+(b) 使用时间相关的微扰时的最低近似级求解同样的两种解。比较小，分值时的两种近似解，分别处理下列两种情况：(i) 与 $\omega_{2}$ 的差别非常大；(ii) $\omega$ 近 $\omega_{21}$.
+
+(a) 的答案（拉比公式）
+
+\[
+\left| c _ {2} (t) \right| ^ {2} = \frac {\gamma^ {2} / \hbar^ {2}}{\gamma^ {2} / \hbar^ {2} + (\omega - \omega_ {2 1}) ^ {2} / 4} \sin^ {2} \left\{\left[ \frac {\gamma^ {2}}{\hbar^ {2}} + \frac {(\omega - \omega_ {2 1}) ^ {2}}{4} \right] ^ {1 / 2} t \right\},
+\]
+
+\[
+\left| c _ {1} (t) \right| ^ {2} = 1 - \left| c _ {2} (t) \right| ^ {2}.
+\]
+\end{problem}
+
+\begin{problem}{习题 5.31}{第 5 章\quad 近似方法}
+证明微扰 $V \rightarrow Ve^{\eta'}$ 的缓慢加入（参见 Baym 1969，257 页）能从（5.7.36）式的第二项产生贡献。
+\end{problem}
+
+\begin{problem}{习题 5.32}{第 5 章\quad 近似方法}
+(a) 考虑在第 3 章习题 3.4 中已求解的电子偶素问题。当存在沿 z 轴的均匀且稳定的磁场 B 时，哈密顿量由
+
+\[
+H = A \vec{S} _ {1} \cdot \vec{S} _ {2} + \left(\frac {e B}{m _ {e} c}\right) (S _ {1 z} - S _ {2 z})
+\]
+
+给出. 使用简并的时间无关微扰论（代替对角化哈密顿量矩阵）求解这个问题以获得所有四个态的能级，把 $H$ 中的第一和第二项分别视为 $H_{0}$ 和 $V$. 将你的结果与精确表达式
+
+\[
+\begin{array}{l l} E = - \left(\frac {\hbar^ {2} A}{4}\right) \left[ 1 \pm 2 \sqrt {1 + 4 \left(\frac {e B}{m _ {c} c \hbar A}\right) ^ {2}} \right] & \left\{ \begin{array}{l l} \mbox{\songti 单态} & m = 0 \\ \mbox{\songti 三重态} & m = 0 \end{array} \right. \\ E = \frac {\hbar^ {2} A}{4} & \mbox{\songti 三重态} \quad m = \pm 1, \end{array}
+\]
+
+相比较，式中三重态（单态）$m=0$ 表示那个在 $B \to 0$ 时变成一个具有 $m=0$ 的纯三重态（单态）的态.
+
+(b) 现在试图通过引入一个“正确”频率的振动磁场来引起两个 $m = 0$ 态之间的跃迁（经过受激发射和吸收）。应该把磁场取为沿着 $z$ 轴方向还是沿着 $x$ （或 $y$）轴方向？证明你的选择。（假设原始静磁场一直是沿着 $z$ 轴方向的。）
+
+(c) 计算到一级的本征矢量.
+\end{problem}
+
+\begin{problem}{习题 5.33}{第 5 章\quad 近似方法}
+重复习题5.32的问题，但用氢原子的哈密顿量
+
+\[
+H = A \vec{S} _ {1} \cdot \vec{S} _ {2} ^ {\top} + \left(\frac {e B}{m _ {e} c}\right) \vec{S} _ {1} \cdot \vec{B},
+\]
+
+其中在超精细项 $AS_{1} \cdot S_{2}$ 中，$S_{1}$ 是电子自旋，$S_{2}$ 是质子自旋。[注意：这里的问题与电子偶素情况比较有较小的对称性。]
+\end{problem}
+
+\begin{problem}{习题 5.34}{第 5 章\quad 近似方法}
+考虑一个受激原子自发发射一个光子。这个过程被称为一个 E1 跃迁。假定原子的磁量子数减小一个单位。发射出光子的角分布是什么样的？也要讨论光子的极化，要注意整个系统（原子加上光子）的角动量守恒。
+\end{problem}
+
+\begin{problem}{习题 5.35}{第 5 章\quad 近似方法}
+考虑由一个电子与一个单电荷（Z=1）氚核（$^{3}\text{H}$）组成的原子。开始系统处于基态（n=1，l=0）。假如系统经受 $\beta$ 衰变，原子核的电荷突然增加了一个单位（实际上发射出一个电子和一个反中微子）。这意味着氚原子核（称为氚核）转变成一个质量为 3（$^{3}\text{He}$）的氦（Z=2）原子核。
+
+(a) 求系统处于产生的氦离子基态的概率。氢的波函数由
+
+\[
+\phi_ {n = 1, l = 0} (\vec{x}) = \frac {1}{\sqrt {\pi}} \left(\frac {Z}{a _ {0}}\right) ^ {3 / 2} e ^ {- Z r / a _ {0}}
+\]
+
+给出.
+
+(b) 氚 $\beta$ 衰变中可用的能量约为 $18\,\mathrm{keV}$，且 $^3\mathrm{He}$ 原子的尺度约为 $1\,\text{\AA}$。检查跃迁的时间标度 $T$ 满足瞬变近似合理性的判据。
+\end{problem}
+
+\begin{problem}{习题 5.36}{第 5 章\quad 近似方法}
+证明由（5.6.23）式定义的 $\vec{A}_n(\vec{R})$ 是一个纯的实量.
+\end{problem}
+
+\begin{problem}{习题 5.37}{第 5 章\quad 近似方法}
+考虑一个中子处于这样的一个磁场中，该磁场与 z 轴成固定的 $\theta$ 角但沿着 $\phi$ 方向缓慢转动。这就是说，磁场的端点在球表面的“纬度”$\pi-\theta$ 上勾画出一个圆。由（5.6.23）式对自旋向上的态具体计算贝里势 A，取它的旋度，并确定贝里相位 $\gamma_{+}$。从而，对于一条曲线 C 的这个特殊例子证明（5.6.42）式。[提示：请见 The Adiabatic Theorem and Berry's Phase, B. R. Holstein, Am. J. Phys. 57 (1989) 1079.]
+\end{problem}
+
+\begin{problem}{习题 5.38}{第 5 章\quad 近似方法}
+一个氢原子的基态（$n=1, l=0$）受到一个如下的一个时间相关势
+
+\[
+V (\vec{x}, t) = V _ {0} \cos (k z - \omega t)
+\]
+
+的作用。使用时间相关微扰论，对量p计电子被发射出来的跃迁（即对表达式中的波函数如何计算电子的角分布（假设对于z轮定点的角），假设讨论这个问题与一些电子对应的相似性和不同处。（注意：初始波函数可参见习题5.35。如果有归一化问题，最终的波函数应为
+
+\[
+\psi_ {f} (\vec{x}) = \left(\frac {1}{L ^ {3 / 2}}\right) e ^ {i \vec{p} \cdot x / \hbar}
+\]
+
+L 非常大，但应能够证明可观测的效应是不依赖于 L 的.)
+\end{problem}
+
+\begin{problem}{习题 5.39}{第 5 章\quad 近似方法}
+约束在一维运动的一个质量为 m 的粒子，被一个无限深势阱
+
+\[
+V = \infty \quad \mbox{\songti 对} x < 0, x > L,
+\]
+
+\[
+V = 0 \quad \mbox{\songti 对} \quad 0 \leqslant x \leqslant L.
+\]
+
+禁闭在 $0 < x < L$ 的范围达式（在高能量下，作为 $E$ 的单位的态密度达式（即单位能量间隔中的态的数量）。（检查你的数据！）
+\end{problem}
+
+\begin{problem}{习题 5.40}{第 5 章\quad 近似方法}
+角频率为 $\omega$ 的线极化光入射到一个单电子“原子”上，它的波函数可由一个角频率为 $\omega_0$ 的三维各向同性的谐振子基态来近似。倘若所放出的动量为 $hk_f$ 的电子能被视为处于平面波态（使用的坐标系展示在图 5.12 中），证明放出一个光电子的微分截面由下式给出：
+
+\[
+\begin{array}{l} \frac {d \sigma}{d \Omega} = \frac {4 \alpha \hbar^ {2} k _ {f} ^ {3}}{m ^ {2} \omega \omega_ {0}} \sqrt {\frac {\pi \hbar}{m \omega_ {0}}} \exp \left\{- \frac {\hbar}{m \omega_ {0}} \left[ k _ {f} ^ {2} + \left(\frac {\omega}{c}\right) ^ {2} \right] \right\} \\ \times \sin^ {2} \theta \cos^ {2} \phi \exp \left[ \left(\frac {2 \hbar k _ {f} \omega}{m \omega_ {0} c}\right) \cos \theta \right]. \end{array}
+\]
+\end{problem}
+
+\begin{problem}{习题 5.41}{第 5 章\quad 近似方法}
+求基态氢原子具有特定动量 $\vec{p}'$ 的概率 $|\phi (\vec{p}')|^2 d^3 p'$. (这是一个很好的三维傅里叶变换的练习. 为进行角积分, 选择 $z$ 轴沿 $\vec{p}$ 方向.)
+\end{problem}
+
+\begin{problem}{习题 5.42}{第 5 章\quad 近似方法}
+求氢原子的 $\tau(2p\rightarrow1s)$ 的表达式，证明它等于 $1.6\times10^{-9}$ s.
+\end{problem}

@@ -1,0 +1,493 @@
+{
+  "mode": "region",
+  "regions": 36,
+  "markdown": "$$\n\\langle \\mathbf {x} ^ {\\prime} | \\mathbf {p} ^ {\\prime} \\rangle = \\left[ \\frac {1}{(2 \\pi \\hbar) ^ {3 / 2}} \\right] \\exp \\left(\\frac {i \\mathbf {p} ^ {\\prime} \\cdot \\mathbf {x} ^ {\\prime}}{\\hbar}\\right), \\tag{1.7:50}\n$$\n\n所以有\n\n$$\n\\psi_ {a} ^ {\\prime} \\left(\\mathbf {x} ^ {\\prime}\\right) = \\left[ \\frac {1}{(2 \\pi \\hbar) ^ {3 / 2}} \\right] \\int d ^ {3} p ^ {\\prime} \\exp \\left(\\frac {i \\mathbf {p} ^ {\\prime} \\cdot \\mathbf {x} ^ {\\prime}}{\\hbar}\\right) \\psi_ {a} ^ {\\prime} \\left(\\mathbf {p} ^ {\\prime}\\right) \\tag{1.7.51a}\n$$\n\n和\n\n$$\n\\phi_ {a} \\left(\\mathbf {p} ^ {\\prime}\\right) = \\left[ \\frac {1}{(2 \\pi \\hbar) ^ {3 / 2}} \\right] \\int d ^ {3} x ^ {\\prime} \\exp \\left(\\frac {- i \\mathbf {p} ^ {\\prime} \\cdot \\mathbf {x} ^ {\\prime}}{\\hbar}\\right) \\psi_ {a} \\left(\\mathbf {x} ^ {\\prime}\\right). \\tag{1.7.51b}\n$$\n\n核对一下波函数的量纲是有意思的。在一维问题中，归一化条件（1.6.8）式意味着 \\(|\\langle x'|\\alpha\\rangle|^2\\) 具有长度倒数的量纲，因此，波函数本身必须有（长度）\\(^{-1/2}\\) 的量纲。与之相比，三维问题中的波函数一定有（长度）\\(^{-3/2}\\) 的量纲，因为 \\(|\\langle x'|\\alpha\\rangle|^2\\) 对全空间体积积分之后必须为 1（无量纲）。\n\n## 习题\n\n## 1.1 证明\n\n$$\n[ A B, C D ] = - A C \\{D, B \\} + A \\{C, B \\} D - C \\{D, A \\} B + \\{C, A \\} D B.\n$$\n\n1. 2 假定一个 \\(2 \\times 2\\) 矩阵 \\(X\\)（不一定是厄米或幺正矩阵）被写成\n\n$$\nX = a _ {0} + \\sigma \\cdot \\mathrm{a},\n$$\n\n其中 \\(a_0\\) 和 \\(a_{1,2,3}\\) 都是数.\n\n(3) \\(a_{0}\\) 和 \\(a_{k}\\) (\\(k=1,2,3\\)) 与 \\(\\operatorname{tr}(X)\\) 和 \\(\\operatorname{tr}(\\sigma_{k}X)\\) 有什么样的关系？\n\n(b) 利用矩阵元 \\(X_{ij}\\) 求出 \\(a_0\\) 和 \\(a_k\\).\n\n1. 3 证明一个 \\(2 \\times 2\\) 矩阵 \\(\\pmb{a} \\cdot \\pmb{a}\\) 的行列式在如下变换中不变：\n\n$$\n\\boldsymbol {\\sigma} \\cdot \\mathrm{a} \\rightarrow \\boldsymbol {\\sigma} \\cdot \\mathrm{a} ^ {\\prime} \\equiv \\exp \\left(\\frac {i \\boldsymbol {\\sigma} \\cdot \\hat {\\mathbf {n}} \\phi}{2}\\right) \\boldsymbol {\\sigma} \\cdot \\mathrm{a} \\exp \\left(\\frac {- i \\boldsymbol {\\sigma} \\cdot \\hat {\\mathbf {n}} \\phi}{2}\\right).\n$$\n\n当 \\(\\hat{\\mathbf{n}}\\) 沿 \\(z\\) 正方向时，利用 \\(a_{k}\\) 求出 \\(a_{k}^{\\prime}\\) 并解释你的结果.\n\n1. 4 利用左矢-右矢代数规则证明或计算下列各式：\n\n(a) \\(\\operatorname{tr}(XY) = \\operatorname{tr}(YX)\\)，其中 \\(X\\) 和 \\(Y\\) 都是算符.\n\n(b) \\((XY)^{\\dagger} = Y^{\\dagger}X^{\\dagger}\\)，其中 \\(X\\) 和 \\(Y\\) 都是算符.\n\n(c) 在左矢-右矢形式下 \\(\\exp[if(A)] = ?\\) 其中 \\(A\\) 是厄米算符，其本征值是已知的.\n\n(d) \\(\\sum a' \\psi_{a'}^*(\\mathbf{x}') \\psi_{a'}(\\mathbf{x}'')\\)，其中 \\(\\psi_{a'}(\\mathbf{x}') = \\langle \\mathbf{x}' | a' \\rangle\\)。\n\n1. 5 (a) 考虑两个右矢 \\(|\\alpha\\rangle, |\\beta\\rangle\\)，假为已知 \\(|\\alpha\\rangle\\)，\\(\\langle a''|a\\rangle\\)，…和 \\(\\langle a'|b\\rangle\\)，\\(\\langle a''|b\\rangle\\)，…的值为已知，其中 \\(|\\alpha\\rangle, |\\beta\\rangle\\)，…在该基下的完备集。求在该基下算符 \\(|\\alpha\\rangle\\langle b|\\) 的矩阵表示。\n\n(b) 现在考虑一个自旋 \\(\\frac{1}{2}\\) 系统，设 \\(|\\alpha\\rangle\\) 和 \\(|\\beta\\rangle\\) 分别为 \\(|s_z = \\hbar / 2\\rangle\\) 和 \\(|s_x = \\hbar / 2\\rangle\\) 态。写出在通常 \\((s_z\\) 对角）的基下，与 \\(|\\alpha\\rangle\\langle\\beta|\\) 对应的方阵的显示式.\n\n1. 6 假定 \\(|i\\rangle\\) 和 \\(|j\\rangle\\) 都是某厄米算符 \\(A\\) 的本征右矢，在什么条件下 \\(|i\\rangle + |j\\rangle\\) 也是 \\(A\\) 的一个本征右矢，证明答案的正确性.\n\n1. 7 考虑被厄米算符 \\(A\\) 的本征右矢 \\(\\{|a'\\rangle\\}\\) 所张的一个右矢空间。不存在任何简并。\n\n(a) 证明\n\n$$\n\\prod_ {a ^ {\\prime}} (A - a ^ {\\prime})\n$$\n\n是零算符.\n\n(b) 解释\n\n$$\n\\prod_ {a ^ {*} \\neq a ^ {\\prime}} \\frac {(A - a ^ {\\prime \\prime})}{(a ^ {\\prime} - a ^ {\\prime \\prime})}\n$$",
+  "region_results": [
+    {
+      "bbox": [
+        383,
+        14,
+        544,
+        29
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 483,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        894,
+        15,
+        919,
+        27
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 250,
+      "chars": 2
+    },
+    {
+      "bbox": [
+        294,
+        56,
+        660,
+        90
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1422,
+      "chars": 207
+    },
+    {
+      "bbox": [
+        832,
+        65,
+        922,
+        82
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 360,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        33,
+        95,
+        107,
+        112
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 217,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        245,
+        117,
+        708,
+        154
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1907,
+      "chars": 282
+    },
+    {
+      "bbox": [
+        821,
+        127,
+        922,
+        143
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 327,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        33,
+        158,
+        64,
+        173
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 250,
+      "chars": 1
+    },
+    {
+      "bbox": [
+        229,
+        179,
+        721,
+        214
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1781,
+      "chars": 263
+    },
+    {
+      "bbox": [
+        820,
+        189,
+        922,
+        205
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 327,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        30,
+        219,
+        928,
+        303
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1905,
+      "chars": 208
+    },
+    {
+      "bbox": [
+        34,
+        320,
+        87,
+        336
+      ],
+      "label": "paragraph_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 219,
+      "chars": 2
+    },
+    {
+      "bbox": [
+        33,
+        353,
+        127,
+        368
+      ],
+      "label": "paragraph_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 312,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        203,
+        373,
+        749,
+        388
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 921,
+      "chars": 83
+    },
+    {
+      "bbox": [
+        31,
+        394,
+        587,
+        409
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 640,
+      "chars": 49
+    },
+    {
+      "bbox": [
+        408,
+        415,
+        550,
+        428
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 500,
+      "chars": 42
+    },
+    {
+      "bbox": [
+        71,
+        433,
+        274,
+        448
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 500,
+      "chars": 31
+    },
+    {
+      "bbox": [
+        72,
+        453,
+        623,
+        468
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1077,
+      "chars": 112
+    },
+    {
+      "bbox": [
+        73,
+        474,
+        357,
+        489
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 562,
+      "chars": 42
+    },
+    {
+      "bbox": [
+        34,
+        494,
+        544,
+        508
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 797,
+      "chars": 67
+    },
+    {
+      "bbox": [
+        250,
+        513,
+        699,
+        544
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1717,
+      "chars": 314
+    },
+    {
+      "bbox": [
+        69,
+        548,
+        528,
+        563
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 828,
+      "chars": 79
+    },
+    {
+      "bbox": [
+        32,
+        569,
+        477,
+        584
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 468,
+      "chars": 26
+    },
+    {
+      "bbox": [
+        70,
+        588,
+        473,
+        603
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 687,
+      "chars": 76
+    },
+    {
+      "bbox": [
+        71,
+        608,
+        443,
+        623
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 734,
+      "chars": 70
+    },
+    {
+      "bbox": [
+        71,
+        628,
+        772,
+        643
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 780,
+      "chars": 58
+    },
+    {
+      "bbox": [
+        80,
+        647,
+        505,
+        663
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1000,
+      "chars": 130
+    },
+    {
+      "bbox": [
+        34,
+        668,
+        923,
+        706
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1782,
+      "chars": 248
+    },
+    {
+      "bbox": [
+        77,
+        715,
+        923,
+        758
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1625,
+      "chars": 203
+    },
+    {
+      "bbox": [
+        34,
+        764,
+        925,
+        799
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1125,
+      "chars": 117
+    },
+    {
+      "bbox": [
+        32,
+        804,
+        759,
+        820
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 764,
+      "chars": 62
+    },
+    {
+      "bbox": [
+        82,
+        824,
+        165,
+        839
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 281,
+      "chars": 6
+    },
+    {
+      "bbox": [
+        448,
+        845,
+        558,
+        873
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 500,
+      "chars": 44
+    },
+    {
+      "bbox": [
+        81,
+        874,
+        171,
+        890
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 296,
+      "chars": 5
+    },
+    {
+      "bbox": [
+        83,
+        895,
+        167,
+        909
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 282,
+      "chars": 6
+    },
+    {
+      "bbox": [
+        441,
+        915,
+        561,
+        947
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 812,
+      "chars": 110
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3561,
+    "completion_tokens": 1541,
+    "total_tokens": 5102
+  },
+  "layout_ms": 16000,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "7619d555f74eb7d57cc2609bc3a2fae7ccd546c2c99e28168a3341739d462b8e",
+  "schema": 1,
+  "cache_key": "a3c49c714e8d6e145c9afab2a056d1de3df188008c01c4f6893b7e0d914446c2",
+  "pdf_page": 57,
+  "source": "D:\\Work\\Problem-Solving-Book\\樱井纯现代量子力学做题本\\现代量子力学_第2版_樱井纯(J.J.Sakurai).pdf",
+  "render_seconds": 0.078,
+  "ocr_seconds": 45.656
+}

@@ -1,0 +1,454 @@
+{
+  "mode": "region",
+  "regions": 33,
+  "markdown": "$$\n= = c _ {j m} \\left\\langle \\alpha^ {\\prime} j \\| \\mathbf {V} \\| \\alpha j \\right\\rangle\n$$\n\n其中 \\(c_{jm}\\) 不依赖于 \\(\\alpha\\)，\\(\\alpha'\\) 和 \\(\\mathbf{V}\\)，并且 \\(V_{0,\\pm 1}\\) 的矩阵元都正比于双线矩阵元（有时也称为约化矩阵元）。此外，\\(c_{jm}\\) 不依赖于 \\(m\\)，因为 \\(\\mathbf{J} \\cdot \\mathbf{V}\\) 是一个标量算符，所以也可以把它写做 \\(c_j\\)。因为 \\(c_j\\) 不依赖于 \\(\\mathbf{V}\\)，即使使 \\(\\mathbf{V} \\to \\mathbf{J}\\) 和 \\(\\alpha' \\to \\alpha\\)，（3.11.42）式仍成立，即\n\n$$\n\\langle \\alpha , j m | \\mathbf {J} ^ {2} | \\alpha , j m \\rangle = c _ {j} \\langle \\alpha j \\| \\mathbf {J} \\| \\alpha j \\rangle . \\tag{3.11.43}\n$$\n\n返回到应用号 \\(V_{q}\\) 和 \\(J_{q}\\) 的坐标纳-埃卡特定理，有\n\n$$\n\\frac {\\langle \\alpha^ {\\prime} , j m ^ {\\prime} | V _ {q} | \\alpha , j m \\rangle}{\\langle \\alpha , j m ^ {\\prime} | J _ {q} | \\alpha , j m \\rangle} = \\frac {\\langle \\alpha^ {\\prime} j \\| \\mathbf {V} \\| \\alpha j \\rangle}{\\langle \\alpha j \\| \\mathbf {J} \\| \\alpha j \\rangle} \\tag{3.11.44}\n$$\n\n但是我们可以利用（3.11.42）式和（3.11.43）式把（3.11.44）式的右边写成 \\(\\langle \\alpha', jm | \\mathbf{J} \\cdot \\mathbf{V} | \\alpha, jm \\rangle / \\langle \\alpha, jm | \\mathbf{J}^2 | \\alpha, jm \\rangle\\)。此外，（3.11.43）式的左边正是 \\(j(j + 1)h^2\\)。所以\n\n$$\n\\langle \\alpha^ {\\prime}, j m ^ {\\prime} | V _ {q} | \\alpha , j m \\rangle = \\frac {\\langle \\alpha^ {\\prime} , j m | \\mathbf {J} \\cdot \\mathbf {V} | \\alpha , j m \\rangle}{\\hbar^ {2} j (j + 1)} \\langle j m ^ {\\prime} | J _ {q} | j m \\rangle , \\tag{3.11.45}\n$$\n\n投影定理得证.\n\n随后的章节将给出这个定理的一些应用.\n\n## 习题\n\n3. 1 求 \\(\\sigma_y = \\begin{pmatrix} 0 & -i \\\\ i & 0 \\end{pmatrix}\\) 的本征值和本征矢。假定一个电子处在自旋态 \\(\\begin{pmatrix} \\alpha \\\\ \\beta \\end{pmatrix}\\) 上。如果测得 \\(s_y\\)，结果为 \\(h/2\\) 的概率是什么？\n\n3. 2 对于一个自旋 \\(\\frac{1}{2}\\) 的粒子，在存在一个磁场 \\(\\mathbf{B} = B_x\\hat{\\mathbf{x}} + B_y\\hat{\\mathbf{y}} + B_z\\hat{\\mathbf{z}}\\) 情况下，通过利用泡利矩阵显式结构，求哈密顿量\n\n$$\nH = - \\frac {2 \\mu}{\\hbar} \\mathbf {S} \\cdot \\mathbf {B}\n$$\n\n的本征值.\n\n## 3.3 考虑由\n\n$$\nU = \\frac {a _ {0} + i \\sigma \\cdot \\mathbf {a}}{a _ {0} - i \\sigma \\cdot \\mathbf {a}},\n$$\n\n定义的 \\(2 \\times 2\\) 矩阵，其中 \\(a_{0}\\) 是一个实数，而 \\(\\mathbf{a}\\) 是一个有着实分量的三维矢量.\n\n(a) 证明 \\(U\\) 是幺正的和么模的.\n\n(b) 一般地说，一个 \\(2 \\times 2\\) 的正么模矩阵告示一个三维旋转，借助于 \\(a_{0}, a_{1}, a_{2}\\) 和 \\(a_{3}\\)，求适合于 \\(U\\) 的转动轴和转角。\n\n3. 4 在存在一个沿 \\(z\\) 方向的均匀磁场情况下，一个电子-正电子系统的时间相关哈密顿量可以写成\n\n$$\nH = A \\mathbf {S} ^ {(e ^ {-})} \\cdot \\mathbf {S} ^ {(e ^ {+})} + \\left(\\frac {e B}{m c}\\right) (S _ {z} ^ {(e ^ {-})} - S _ {z} ^ {(e ^ {+})}),\n$$\n\n假定系统的自旋函数由 \\(\\chi_{+}^{(e^{-})}\\chi_{-}^{(e^{+})}\\) 给出.\n\n(a) 在 \\(A \\to 0\\)，\\(eB/mc \\neq 0\\) 的极限下，它是 \\(H\\) 的本征函数吗？如果它是，能量本征值是什么？如果它不是，\\(H\\) 的期待值是什么？\n\n(b) 当 \\(eB/mc \\rightarrow 0\\)，\\(A \\neq 0\\) 时，求解同样的问题.\n\n3. 5 考虑一个自旋为1的粒子，求\n\n$$\nS _ {z} (S _ {z} + \\hbar) (S _ {z} - \\hbar) \\quad \\text {和} S _ {x} (S _ {x} + \\hbar) (S _ {x} - \\hbar)\n$$\n\n的矩阵元.\n\n3. 6 设一个刚体的哈密顿量为",
+  "region_results": [
+    {
+      "bbox": [
+        83,
+        19,
+        117,
+        31
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 406,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        438,
+        19,
+        646,
+        33
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 280,
+      "chars": 11
+    },
+    {
+      "bbox": [
+        430,
+        61,
+        623,
+        79
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 625,
+      "chars": 90
+    },
+    {
+      "bbox": [
+        77,
+        83,
+        971,
+        146
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 2172,
+      "chars": 295
+    },
+    {
+      "bbox": [
+        354,
+        150,
+        696,
+        168
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 827,
+      "chars": 131
+    },
+    {
+      "bbox": [
+        867,
+        151,
+        968,
+        166
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 297,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        79,
+        173,
+        573,
+        190
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 515,
+      "chars": 41
+    },
+    {
+      "bbox": [
+        348,
+        195,
+        705,
+        230
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1406,
+      "chars": 277
+    },
+    {
+      "bbox": [
+        867,
+        204,
+        968,
+        220
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 296,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        81,
+        234,
+        971,
+        275
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1578,
+      "chars": 215
+    },
+    {
+      "bbox": [
+        244,
+        280,
+        807,
+        313
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1390,
+      "chars": 244
+    },
+    {
+      "bbox": [
+        867,
+        288,
+        968,
+        303
+      ],
+      "label": "formula_number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 312,
+      "chars": 9
+    },
+    {
+      "bbox": [
+        80,
+        318,
+        229,
+        336
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 265,
+      "chars": 7
+    },
+    {
+      "bbox": [
+        125,
+        348,
+        524,
+        366
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 312,
+      "chars": 18
+    },
+    {
+      "bbox": [
+        81,
+        382,
+        135,
+        399
+      ],
+      "label": "paragraph_title",
+      "bucket": "text",
+      "ok": true,
+      "ms": 219,
+      "chars": 2
+    },
+    {
+      "bbox": [
+        78,
+        415,
+        973,
+        473
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1218,
+      "chars": 173
+    },
+    {
+      "bbox": [
+        79,
+        479,
+        972,
+        526
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1156,
+      "chars": 143
+    },
+    {
+      "bbox": [
+        486,
+        531,
+        620,
+        559
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 530,
+      "chars": 60
+    },
+    {
+      "bbox": [
+        131,
+        565,
+        221,
+        580
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 219,
+      "chars": 5
+    },
+    {
+      "bbox": [
+        80,
+        585,
+        195,
+        600
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 312,
+      "chars": 10
+    },
+    {
+      "bbox": [
+        473,
+        627,
+        626,
+        655
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 718,
+      "chars": 91
+    },
+    {
+      "bbox": [
+        127,
+        660,
+        780,
+        675
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 687,
+      "chars": 72
+    },
+    {
+      "bbox": [
+        131,
+        680,
+        399,
+        696
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 375,
+      "chars": 22
+    },
+    {
+      "bbox": [
+        128,
+        700,
+        972,
+        736
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 922,
+      "chars": 101
+    },
+    {
+      "bbox": [
+        80,
+        740,
+        924,
+        756
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 577,
+      "chars": 52
+    },
+    {
+      "bbox": [
+        367,
+        762,
+        735,
+        790
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1062,
+      "chars": 148
+    },
+    {
+      "bbox": [
+        129,
+        794,
+        463,
+        811
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 594,
+      "chars": 55
+    },
+    {
+      "bbox": [
+        129,
+        816,
+        971,
+        851
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 890,
+      "chars": 90
+    },
+    {
+      "bbox": [
+        131,
+        855,
+        530,
+        870
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 547,
+      "chars": 53
+    },
+    {
+      "bbox": [
+        81,
+        876,
+        390,
+        891
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 375,
+      "chars": 18
+    },
+    {
+      "bbox": [
+        357,
+        895,
+        746,
+        911
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 922,
+      "chars": 107
+    },
+    {
+      "bbox": [
+        131,
+        916,
+        221,
+        931
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 218,
+      "chars": 5
+    },
+    {
+      "bbox": [
+        80,
+        936,
+        352,
+        952
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 343,
+      "chars": 16
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3386,
+    "completion_tokens": 1397,
+    "total_tokens": 4783
+  },
+  "layout_ms": 2922,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "7619d555f74eb7d57cc2609bc3a2fae7ccd546c2c99e28168a3341739d462b8e",
+  "schema": 1,
+  "cache_key": "a3c49c714e8d6e145c9afab2a056d1de3df188008c01c4f6893b7e0d914446c2",
+  "pdf_page": 202,
+  "source": "D:\\Work\\Problem-Solving-Book\\樱井纯现代量子力学做题本\\现代量子力学_第2版_樱井纯(J.J.Sakurai).pdf",
+  "render_seconds": 0.078,
+  "ocr_seconds": 25.625
+}

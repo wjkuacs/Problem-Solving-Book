@@ -1,0 +1,402 @@
+{
+  "mode": "region",
+  "regions": 29,
+  "markdown": "$$\n\\mathbf {E} = \\left\\{ \\begin{array}{l l} 0, & t <  0 \\\\ \\mathbf {E} _ {0} e ^ {- t / \\tau}, & t > 0 \\end{array} \\right. (\\mathbf {E} _ {0} \\text {在正} z \\text {方向}).\n$$\n\n使用一级时间相关微扰论，计算在 \\(t \\gg \\tau\\) 时，发现这个原子在三个 \\(2p\\) 态 \\((n, l, m) = (2, 1, \\pm 1\\) 或 \\(0)\\) 中的每一个态的概率。对 \\(2s\\) 态 \\((n, l, m) = (2, 0, 0)\\) 重复这个问题。不需要试图计算径向积分，但要完成所有的其他积分（对角度和时间）。\n\n5. 29 考虑由两个自旋 \\(1/2\\) 的粒子组成的复合系统。在 \\(t < 0\\) 时，哈密顿量不依赖于自旋，并能通过恰当地调整能标使其为零。在 \\(t > 0\\) 时，哈密顿量由\n\n$$\nH = \\left(\\frac {4 \\Delta}{\\hbar^ {2}}\\right) \\mathbf {S} _ {1} \\cdot \\mathbf {S} _ {2}\n$$\n\n给出. 假定在 \\(t \\leqslant 0\\) 时，系统处于 \\(|+-\\rangle\\) 态. 作为时间的函数，找出它处于如下几个态：\\(|++\\rangle\\)，\\(|+-\\rangle\\)，\\(|-+\\rangle\\) 和 \\(|--\\rangle\\) 中的每一个态的概率.\n\n(a) 通过精确地求解这个问题.\n\n(b) 通过在下面的条件下求解这个问题：假设一级时间相关微扰论是有效的，而 \\(H\\) 作为微扰在 \\(t = 0\\) 时加入。在什么条件下，（b）给出正确的结果？\n\n5. 30 考虑一个 \\(E_{1} < E_{2}\\) 的双能级系统。存在一个时间相关的势，它以如下方式联系着这两个能级：\n\n$$\nV _ {1 1} = V _ {2 2} = 0, \\quad V _ {1 2} = \\gamma e ^ {i \\varphi l}, \\quad V _ {2 1} = \\gamma e ^ {- i \\varphi l} \\quad (\\gamma \\text {为实数})\n$$\n\n已知在 \\(t = 0\\) 时，只有较低的能级被占据，即 \\(c_{1}(0) = 1, c_{2}(0) = 0.\\)\n\n(a) 通过精确求解耦合微分方程\n\n$$\ni \\hbar \\dot {c} _ {k} = \\sum_ {n = 1} ^ {2} V _ {k n} (t) e ^ {i \\omega_ {k n} t} c _ {n}, \\quad (k = 1, 2)\n$$\n\n求 \\(t > 0\\) 时的 \\(\\left|c_{1}(t)\\right|^{2}\\) 和 \\(\\left|c_{2}(t)\\right|^{2}\\).\n\n(b) 使用时间相关的微扰时的最低近似级求解同样的两种解。比较小，分值时的两种近似解，分别处理下列两种情况：(i) 与 \\(\\omega_{2}\\) 的差别非常大；(ii) \\(\\omega\\) 近 \\(\\omega_{21}\\).\n\n(a) 的答案（拉比公式）\n\n$$\n\\left| c _ {2} (t) \\right| ^ {2} = \\frac {\\gamma^ {2} / \\hbar^ {2}}{\\gamma^ {2} / \\hbar^ {2} + (\\omega - \\omega_ {2 1}) ^ {2} / 4} \\sin^ {2} \\left\\{\\left[ \\frac {\\gamma^ {2}}{\\hbar^ {2}} + \\frac {(\\omega - \\omega_ {2 1}) ^ {2}}{4} \\right] ^ {1 / 2} t \\right\\},\n$$\n\n$$\n\\left| c _ {1} (t) \\right| ^ {2} = 1 - \\left| c _ {2} (t) \\right| ^ {2}.\n$$\n\n5. 31 证明微扰 \\(V \\rightarrow Ve^{\\eta'}\\) 的缓慢加入（参见 Baym 1969，257 页）能从（5.7.36）式的第二项产生贡献。\n\n5. 32 (a) 考虑在第 3 章习题 3.4 中已求解的电子偶素问题。当存在沿 z 轴的均匀且稳定的磁场 B 时，哈密顿量由\n\n$$\nH = A \\mathbf {S} _ {1} \\cdot \\mathbf {S} _ {2} + \\left(\\frac {e B}{m _ {e} c}\\right) (S _ {1 z} - S _ {2 z})\n$$\n\n给出. 使用简并的时间无关微扰论（代替对角化哈密顿量矩阵）求解这个问题以获得所有四个态的能级，把 \\(H\\) 中的第一和第二项分别视为 \\(H_{0}\\) 和 \\(V\\). 将你的结果与精确表达式\n\n$$\n\\begin{array}{l l} E = - \\left(\\frac {\\hbar^ {2} A}{4}\\right) \\left[ 1 \\pm 2 \\sqrt {1 + 4 \\left(\\frac {e B}{m _ {c} c \\hbar A}\\right) ^ {2}} \\right] & \\left\\{ \\begin{array}{l l} \\text {单态} & m = 0 \\\\ \\text {三重态} & m = 0 \\end{array} \\right. \\\\ E = \\frac {\\hbar^ {2} A}{4} & \\text {三重态} \\quad m = \\pm 1, \\end{array}\n$$\n\n相比较，式中三重态（单态）\\(m=0\\) 表示那个在 \\(B \\to 0\\) 时变成一个具有 \\(m=0\\) 的纯三重态（单态）的态.\n\n(b) 现在试图通过引入一个“正确”频率的振动磁场来引起两个 \\(m = 0\\) 态之间的跃迁（经过受激发射和吸收）。应该把磁场取为沿着 \\(z\\) 轴方向还是沿着 \\(x\\) （或 \\(y\\)）轴方向？证明你的选择。（假设原始静磁场一直是沿着 \\(z\\) 轴方向的。）\n\n(c) 计算到一级的本征矢量.\n\n## 5.33 重复习题5.32的问题，但用氢原子的哈密顿量\n\n$$\nH = A \\mathbf {S} _ {1} \\cdot \\mathbf {S} _ {2} ^ {\\top} + \\left(\\frac {e B}{m _ {e} c}\\right) \\mathbf {S} _ {1} \\cdot \\mathbf {B},\n$$",
+  "region_results": [
+    {
+      "bbox": [
+        378,
+        11,
+        539,
+        26
+      ],
+      "label": "header",
+      "bucket": "text",
+      "ok": true,
+      "ms": 468,
+      "chars": 8
+    },
+    {
+      "bbox": [
+        885,
+        11,
+        919,
+        24
+      ],
+      "label": "number",
+      "bucket": "text",
+      "ok": true,
+      "ms": 234,
+      "chars": 3
+    },
+    {
+      "bbox": [
+        298,
+        55,
+        696,
+        90
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1172,
+      "chars": 168
+    },
+    {
+      "bbox": [
+        82,
+        95,
+        920,
+        151
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1452,
+      "chars": 176
+    },
+    {
+      "bbox": [
+        25,
+        155,
+        920,
+        191
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 953,
+      "chars": 93
+    },
+    {
+      "bbox": [
+        420,
+        196,
+        580,
+        225
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 718,
+      "chars": 91
+    },
+    {
+      "bbox": [
+        84,
+        229,
+        919,
+        266
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1077,
+      "chars": 142
+    },
+    {
+      "bbox": [
+        87,
+        271,
+        352,
+        286
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 312,
+      "chars": 16
+    },
+    {
+      "bbox": [
+        85,
+        291,
+        922,
+        324
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 766,
+      "chars": 82
+    },
+    {
+      "bbox": [
+        26,
+        330,
+        875,
+        345
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 702,
+      "chars": 62
+    },
+    {
+      "bbox": [
+        245,
+        350,
+        759,
+        367
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1062,
+      "chars": 146
+    },
+    {
+      "bbox": [
+        83,
+        371,
+        650,
+        386
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 671,
+      "chars": 60
+    },
+    {
+      "bbox": [
+        87,
+        391,
+        366,
+        407
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 313,
+      "chars": 16
+    },
+    {
+      "bbox": [
+        331,
+        413,
+        670,
+        446
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1000,
+      "chars": 112
+    },
+    {
+      "bbox": [
+        84,
+        448,
+        373,
+        464
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 686,
+      "chars": 77
+    },
+    {
+      "bbox": [
+        84,
+        468,
+        923,
+        504
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 984,
+      "chars": 116
+    },
+    {
+      "bbox": [
+        125,
+        508,
+        334,
+        523
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 312,
+      "chars": 13
+    },
+    {
+      "bbox": [
+        205,
+        528,
+        745,
+        560
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1781,
+      "chars": 264
+    },
+    {
+      "bbox": [
+        207,
+        564,
+        411,
+        581
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 687,
+      "chars": 76
+    },
+    {
+      "bbox": [
+        29,
+        585,
+        908,
+        601
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 843,
+      "chars": 85
+    },
+    {
+      "bbox": [
+        29,
+        605,
+        924,
+        641
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 750,
+      "chars": 64
+    },
+    {
+      "bbox": [
+        353,
+        647,
+        653,
+        676
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 890,
+      "chars": 113
+    },
+    {
+      "bbox": [
+        85,
+        679,
+        924,
+        715
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 922,
+      "chars": 98
+    },
+    {
+      "bbox": [
+        231,
+        720,
+        778,
+        788
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 1969,
+      "chars": 317
+    },
+    {
+      "bbox": [
+        88,
+        795,
+        907,
+        811
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 733,
+      "chars": 67
+    },
+    {
+      "bbox": [
+        89,
+        816,
+        925,
+        871
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 1141,
+      "chars": 135
+    },
+    {
+      "bbox": [
+        91,
+        876,
+        333,
+        890
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 327,
+      "chars": 15
+    },
+    {
+      "bbox": [
+        31,
+        896,
+        494,
+        911
+      ],
+      "label": "text",
+      "bucket": "text",
+      "ok": true,
+      "ms": 452,
+      "chars": 30
+    },
+    {
+      "bbox": [
+        372,
+        916,
+        634,
+        945
+      ],
+      "label": "display_formula",
+      "bucket": "formula",
+      "ok": true,
+      "ms": 984,
+      "chars": 135
+    }
+  ],
+  "usage": {
+    "prompt_tokens": 3029,
+    "completion_tokens": 1609,
+    "total_tokens": 4638
+  },
+  "layout_ms": 2859,
+  "concurrency": 1,
+  "model": "longwayxu/xiaomi-ocr-0:bf16",
+  "dpi": 144,
+  "max_tokens": 4096,
+  "num_ctx": 8192,
+  "source_sha256": "7619d555f74eb7d57cc2609bc3a2fae7ccd546c2c99e28168a3341739d462b8e",
+  "schema": 1,
+  "cache_key": "a3c49c714e8d6e145c9afab2a056d1de3df188008c01c4f6893b7e0d914446c2",
+  "pdf_page": 293,
+  "source": "D:\\Work\\Problem-Solving-Book\\樱井纯现代量子力学做题本\\现代量子力学_第2版_樱井纯(J.J.Sakurai).pdf",
+  "render_seconds": 0.094,
+  "ocr_seconds": 27.391
+}
