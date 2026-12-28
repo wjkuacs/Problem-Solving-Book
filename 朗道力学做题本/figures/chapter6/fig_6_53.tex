@@ -1,21 +1,26 @@
 \begin{tikzpicture}[scale=1.05]
-  \coordinate (O) at (0,0);
-  \draw[thick] (O) -- (2.2,1.9);
-  \draw[thick] (O) -- (-1.6,-1.1) -- (1.8,-1.1) -- (3.4,0);
-  \draw[thick] (O) -- (3.4,0);
-  \draw[thick] (-1.6,-1.1) -- (-1.6,1.1) -- (2.2,1.9) -- (2.2,0);
-  \coordinate (A) at (-1.0,0.3);
-  \coordinate (D) at (0.6,1.0);
-  \coordinate (C) at (-0.9,-0.8);
-  \coordinate (B) at (1.5,-0.25);
+  \coordinate (O) at (-1.7,-1.0);
+  \coordinate (P) at (1.4,0.75);
+  \coordinate (W1) at (-1.7,1.25);
+  \coordinate (W2) at (1.4,3.0);
+  \coordinate (F1) at (2.1,-1.0);
+  \coordinate (F2) at (5.2,0.75);
+  % Vertical wall and horizontal floor
+  \draw[thick] (O) -- (W1) -- (W2) -- (P) -- cycle;
+  \draw[thick] (O) -- (F1) -- (F2) -- (P);
+  % Points C on crease, A directly above C on wall, D horizontally along wall, B on floor
+  \coordinate (C) at ($(O)!0.22!(P)$);
+  \coordinate (A) at ($(C)+(0,1.25)$);
+  \coordinate (D) at ($(A)+0.55*(P)-0.55*(O)$);
+  \coordinate (B) at (2.4,-0.25);
+  % Rod AB and horizontal ropes AD, BC
   \draw[very thick] (A) -- (B);
   \draw[thin] (A) -- (D);
-  \draw[thin] (C) -- (B);
-  \draw[dashed] (C) -- (1.2,0.5);
-  \fill (A) circle (1.8pt) node[left] {$A$};
-  \fill (B) circle (1.8pt) node[right] {$B$};
-  \filldraw[fill=white] (C) circle (2pt) node[below left] {$C$};
-  \filldraw[fill=white] (D) circle (2pt) node[above right] {$D$};
-  \pic[draw,angle radius=5.5mm,angle eccentricity=1.4,"$\alpha$" {font=\small}] {angle = A--B--C};
-  \node[font=\small] at (-0.15,-0.28) {$\beta$};
+  \draw[thin] (B) -- (C);
+  \fill (A) circle (1.8pt) node[left=2pt] {$A$};
+  \fill (B) circle (1.8pt) node[right=2pt] {$B$};
+  \filldraw[fill=white,thick] (C) circle (2pt) node[below right=1pt] {$C$};
+  \filldraw[fill=white,thick] (D) circle (2pt) node[above=2pt] {$D$};
+  \pic[draw,angle radius=7mm,angle eccentricity=1.3,"$\alpha$" {font=\small}] {angle = A--B--C};
+  \pic[draw,angle radius=9mm,angle eccentricity=1.3,"$\beta$" {font=\small}] {angle = B--C--P};
 \end{tikzpicture}
